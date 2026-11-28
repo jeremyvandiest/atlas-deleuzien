@@ -301,3 +301,10 @@
 .a3r-sch-inline{display:inline;appearance:none;border:0;background:transparent;color:#28535b;font:inherit;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .a3r-sch-inline:focus-visible{outline:2px solid #a8834c;outline-offset:3px}
 @media(max-width:540px){.a3r-sch-map{padding:9px 4px;margin-inline:-12px}.a3r-sch-map svg.a3r-sch-wide{display:none}.a3r-sch-map svg.a3r-sch-mobile{display:block;max-width:340px}}
+
+/* T02 : lecteur de recherche partagé, figures adaptées au téléphone. */
+.a3r-research-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.a3r-research-grid>div{border:1px solid #d9cdb8;border-radius:10px;padding:12px;min-width:0}
+.a3r-st-map svg.a3r-st-svg{max-width:430px;width:100%;height:auto}
+.a3r-st-map .a3r-link{white-space:normal;max-width:100%}
+@media(max-width:540px){.a3r-research-grid{grid-template-columns:1fr}.a3r-st-map svg.a3r-st-svg{max-width:340px}}
