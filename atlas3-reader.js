@@ -693,18 +693,58 @@
       '<h3>Comprendre</h3><p>'+e(t.definition)+'</p><h3>Un exemple</h3><p>'+e(t.example)+'</p><h3>Distinguer</h3><p>'+e(t.distinction)+'</p><h3>Notions associées</h3>'+schTermLinks(t.related)+'<p class="a3r-quiet">Repères : '+e(t.source)+'</p><button type="button" class="a3r-link" onclick="Atlas3Reader.closeNotion()">Revenir à la lecture</button></div>';
     modal.hidden=false;modal.querySelector('.a3r-notion-close')?.focus();
   }
+  function schWrap(value,max){
+    const rows=[];let line='';
+    for(const word of String(value).split(/\s+/)){if(line && (line+' '+word).length>max){rows.push(line);line=word;}else line+=(line?' ':'')+word;}
+    if(line)rows.push(line);return rows;
+  }
+  function schMapSvg(i,mobile){
+    const g=schMapLayout[i],small=i===3||i===5;
+    const custom=i===3?[[130,37],[65,118],[130,198],[195,118],[65,280],[130,362],[195,280]]:i===5?[[130,37],[130,115],[65,200],[130,282],[195,200]]:null;
+    const width=mobile?260:340,height=mobile?(i===3?408:i===5?328:g.h+18):g.h;
+    const coords=g.n.map(([x,y])=>[mobile?(x===170?130:x<170?65:195):x,mobile?y+8:y]);
+    const pos=mobile&&custom?custom:coords;
+    const lines=g.l.map(([a,b])=>{const x=pos[a],y=pos[b];return '<line x1="'+x[0]+'" y1="'+x[1]+'" x2="'+y[0]+'" y2="'+y[1]+'" stroke="#927b60" stroke-width="1.5"/>';}).join('');
+    const nodes=g.n.map(([, ,t,u],k)=>{
+      const [x,y]=pos[k],narrow=mobile?x!==130:small&&k!==0&&!(i===5&&k===1),w=mobile?(narrow?122:194):(narrow?104:158),h=mobile?66:60;
+      const fs=mobile?13:narrow?11:12,ss=mobile?11.5:narrow?10:11;
+      const title=schWrap(t,mobile?(narrow?15:23):(narrow?13:20)),sub=schWrap(u,mobile?(narrow?17:26):(narrow?15:23));
+      const total=title.length*(fs+1)+sub.length*(ss+1)+3;let at=y-total/2;
+      const text=(rows,size,color,bold)=>rows.map(row=>{at+=size+1;return '<text x="'+x+'" y="'+at+'" text-anchor="middle" fill="'+color+'" font-size="'+size+'"'+(bold?' font-weight="600"':'')+'>'+e(row)+'</text>';}).join('');
+      const a=text(title,fs,'#253b40',true);at+=3;const b=text(sub,ss,'#445b60',false);
+      return '<g><rect x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" rx="8" fill="'+(k===0?'#e3ece8':'#faf6ee')+'" stroke="#ab9a80"/>'+a+b+'</g>';
+    }).join('');
+    return '<svg class="'+(mobile?'a3r-sch-mobile':'a3r-sch-wide')+'" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+width+' '+height+'" role="img" aria-label="'+e(g.c)+'">'+lines+nodes+'</svg>';
+  }
   function schMap(i){
-    const m=schmitz.maps[i],g=schMapLayout[i],small=i===3||i===5;
-    const w=small?104:158;
-    const lines=g.l.map(([a,b])=>{const x=g.n[a],y=g.n[b];return '<line x1="'+x[0]+'" y1="'+x[1]+'" x2="'+y[0]+'" y2="'+y[1]+'" stroke="#927b60" stroke-width="1.5"/>';}).join('');
-    const nodes=g.n.map(([x,y,t,u],k)=>{const width=(small&&k!==0&&!(i===5&&k===1))?w:158;return '<g><rect x="'+(x-width/2)+'" y="'+(y-25)+'" width="'+width+'" height="50" rx="8" fill="'+(k===0?'#e3ece8':'#faf6ee')+'" stroke="#ab9a80"/><text x="'+x+'" y="'+(y-3)+'" text-anchor="middle" fill="#253b40" font-size="'+(small&&k!==0?10.5:12)+'" font-weight="600">'+e(t)+'</text><text x="'+x+'" y="'+(y+12)+'" text-anchor="middle" fill="#445b60" font-size="'+(small&&k!==0?10:11)+'">'+e(u)+'</text></g>';}).join('');
-    return '<figure class="a3r-sch-map"><h3>'+e(m.title)+'</h3><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 '+g.h+'" role="img" aria-label="'+e(m.title+' : '+g.c)+'">'+lines+nodes+'</svg><figcaption>'+e(g.c)+'</figcaption>'+schTermLinks(m.terms)+'</figure>';
+    const m=schmitz.maps[i],g=schMapLayout[i];
+    return '<figure class="a3r-sch-map"><h3>'+e(m.title)+'</h3>'+schMapSvg(i,false)+schMapSvg(i,true)+'<figcaption>'+e(g.c)+'</figcaption>'+schTermLinks(m.terms)+'</figure>';
+  }
+  const schInline=[
+    [['introjection','SCH02'],['fait subjectif','SCH14']],
+    [['Leib','SCH03'],['Körper','SCH04'],['resserrement et l’amplitude','SCH06'],['espace sans surface','SCH05']],
+    [['Einleibung','SCH09'],['suggestions de mouvement','SCH19'],['caractères synesthésiques','SCH20']],
+    [['registres atmosphériques','SCH27'],['humeur non dirigée','SCH28'],['sentiments centrés sur un thème','SCH30'],['demi-choses','SCH13']],
+    [['présence primitive','SCH16'],['auto-attribution','SCH17'],['situation personnelle','SCH25'],['Émancipation et régression personnelles','SCH18'],['prise de position','SCH23']],
+    [['espace directionnel','SCH31'],['qualités-passerelles','SCH21'],['habiter','SCH32']],
+    [['atmosphère de la scène','SCH12'],['Leib','SCH03'],['Einleibung','SCH09']]
+  ];
+  function schInlineText(c,i){
+    const raw=c.development,spans=[];
+    for(const [word,id] of schInline[i]){
+      const needle=word.replace(/’/g,"'"),start=raw.indexOf(needle);
+      if(start>=0&&schTerms[id])spans.push({start,end:start+needle.length,id});
+    }
+    spans.sort((a,b)=>a.start-b.start);
+    let html='',last=0;
+    for(const x of spans){if(x.start<last)continue;html+=e(raw.slice(last,x.start))+'<button class="a3r-sch-inline" type="button" onclick="Atlas3Reader.openSchmitzTerm(\''+x.id+'\')">'+e(raw.slice(x.start,x.end))+'</button>';last=x.end;}
+    return html+e(raw.slice(last));
   }
   function schResearchPortal(){
     return '<section class="a3r-transversal-after"><h2>Approfondir une question</h2><p>Corps, espace et relation : pourquoi un même lieu n’est-il pas éprouvé de la même manière ?</p>'+schLink()+'</section>';
   }
   function schPage(){
-    const chapters=schmitz.chapters.map((c,i)=>'<details class="a3r-section" id="'+e(c.id)+'"'+(i===0?' open':'')+'><summary><span class="a3r-section-count">'+String(i+1).padStart(2,'0')+'</span>'+e(c.title)+'</summary><div class="a3r-prose"><h3>Découvrir</h3><p>'+e(c.example)+'</p><h3>Comprendre</h3><p>'+e(c.development)+'</p>'+schTermLinks(c.terms)+schChapterMaps[i].map(schMap).join('')+'<h3>Prolonger la question</h3><div class="a3r-mini-links">'+schRelated[i].map(p=>btn('atlas3/'+p,schLabels[p])).join('')+'</div><p class="a3r-quiet">Repères : '+e(c.sources)+'</p></div></details>').join('');
+    const chapters=schmitz.chapters.map((c,i)=>'<details class="a3r-section" id="'+e(c.id)+'"'+(i===0?' open':'')+'><summary><span class="a3r-section-count">'+String(i+1).padStart(2,'0')+'</span>'+e(c.title)+'</summary><div class="a3r-prose"><h3>Découvrir</h3><p>'+e(c.example)+'</p><h3>Comprendre</h3><p>'+schInlineText(c,i)+'</p>'+schTermLinks(c.terms)+schChapterMaps[i].map(schMap).join('')+'<h3>Prolonger la question</h3><div class="a3r-mini-links">'+schRelated[i].map(p=>btn('atlas3/'+p,schLabels[p])).join('')+'</div><p class="a3r-quiet">Repères : '+e(c.sources)+'</p></div></details>').join('');
     const p=schmitz.partition;
     const sources=schmitz.sources.map(s=>'<li><strong>'+e(s.id)+'</strong> · <a href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">'+e(s.title)+'</a><p>'+e(s.status)+'</p></li>').join('');
     const body='<div class="a3r-wrap">'+crumb('Corps, espace et relation')+'<header class="a3r-hero"><h1>Hermann Schmitz — Le corps senti et les atmosphères</h1><p>Deux personnes entrent dans la même pièce sans l’éprouver de la même manière. Comment une situation nous affecte-t-elle avant que nous la nommions ?</p></header>'+section('Explorer les sept problèmes','<div class="a3r-reader-controls"><button type="button" onclick="Atlas3Reader.toggleSections(true)">Tout ouvrir</button><button type="button" onclick="Atlas3Reader.toggleSections(false)">Tout refermer</button></div><div class="a3r-sections">'+chapters+'</div>')+
