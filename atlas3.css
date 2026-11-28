@@ -295,3 +295,9 @@
 .a3r-sch-map figcaption{font:13px/1.6 system-ui,sans-serif;color:#44575a;margin:8px 0 14px}
 .a3r-sch-map .a3r-mini-links{display:flex;flex-wrap:wrap;gap:7px}
 @media(max-width:480px){.a3r-sch-map{padding:9px 4px}.a3r-sch-map .a3r-link{font-size:12px;overflow-wrap:anywhere}}
+
+/* T01 V6 — separate readable mobile/desktop figures; hidden variant excluded from accessibility tree. */
+.a3r-sch-map svg.a3r-sch-mobile{display:none}
+.a3r-sch-inline{display:inline;appearance:none;border:0;background:transparent;color:#28535b;font:inherit;padding:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.a3r-sch-inline:focus-visible{outline:2px solid #a8834c;outline-offset:3px}
+@media(max-width:540px){.a3r-sch-map{padding:9px 4px;margin-inline:-12px}.a3r-sch-map svg.a3r-sch-wide{display:none}.a3r-sch-map svg.a3r-sch-mobile{display:block;max-width:340px}}
