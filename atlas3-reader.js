@@ -828,7 +828,8 @@
   function closeNotion(){
     const modal=document.getElementById('a3r-notion-modal');if(!modal)return;
     modal.hidden=true;modal.innerHTML='';winnicottTrail=[];
-    if(termFocus?.isConnected)termFocus.focus();
+    const origin=termFocus;termFocus=null;termSource=null;
+    if(origin?.isConnected)origin.focus({preventScroll:true});
   }
 
   function openEditorialTerm(id,index,back=false){
@@ -855,7 +856,8 @@
         '<button class="a3r-link" type="button" onclick="Atlas3Reader.closeNotion()">Revenir à la lecture</button></div>';
       modal.hidden=false;modal.querySelector('.a3r-notion-close')?.focus();return;
     }
-    termSource=null;termFocus=document.activeElement;
+    termSource=null;
+    if(modal.hidden||!modal.contains(document.activeElement))termFocus=document.activeElement;
     modal.innerHTML='<div class="a3r-notion-dialog" role="dialog" aria-modal="true" aria-labelledby="a3r-notion-title">'+
       '<button class="a3r-notion-close" type="button" onclick="Atlas3Reader.closeNotion()" aria-label="Fermer la notion">✕</button>'+
       '<div class="a3r-eyebrow">NOTION SITUÉE</div><h2 id="a3r-notion-title">'+e(t.term)+'</h2><p>'+e(t.definition)+'</p>'+
@@ -876,12 +878,12 @@
   function goToNotionSource(){
     const id=termSource;closeNotion();
     const d=document.getElementById(id);
-    if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});d.querySelector('summary')?.focus();}
+    if(d)jumpToSection(id);
   }
   window.addEventListener('keydown',event=>{
     const modal=document.getElementById('a3r-notion-modal');
     if(!modal||modal.hidden)return;
-    if(event.key==='Escape'){closeNotion();return;}
+    if(event.key==='Escape'){event.preventDefault();closeNotion();return;}
     if(event.key!=='Tab')return;
     const controls=[...modal.querySelectorAll('button:not([disabled]),a[href]')].filter(el=>el.getClientRects().length>0);
     if(!controls.length)return;
@@ -892,7 +894,10 @@
   });
   function jumpToSection(id){
     const x=document.getElementById(id);if(!x)return;
-    x.open=true;x.scrollIntoView({behavior:'smooth',block:'start'});x.querySelector('summary')?.focus();
+    for(let el=x;el;el=el.parentElement)if(el.tagName==='DETAILS')el.open=true;
+    const focus=x.tagName==='DETAILS'?x.querySelector('summary'):(x.tagName==='SPAN'&&/^H[1-6]$/.test(x.nextElementSibling?.tagName||'')?x.nextElementSibling:x);
+    if(focus){if(focus.tagName!=='SUMMARY')focus.setAttribute('tabindex','-1');focus.focus({preventScroll:true});}
+    x.scrollIntoView({behavior:'auto',block:'start'});
   }
   window.Atlas3Reader={
     closeNotion,openNotion,openEditorialTerm,goToNotionSource,jumpToSection,jungJump,jcJump,jcOpenTerm,ansaJump,ansaOpenTerm,gendlinJump,gendlinOpenTerm,
