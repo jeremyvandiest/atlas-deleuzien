@@ -287,3 +287,11 @@
 .a3r-long-table th,.a3r-long-table td{padding:9px 12px;border:1px solid #d6ccbd;text-align:left;vertical-align:top;min-width:125px}
 .a3r-editorial-prose .a3r-inline-notion{font:inherit}
 @media(max-width:690px){.a3r-editorial-prose{padding:15px 13px 20px}.a3r-editorial-terms{padding:0 3px}}
+
+/* T01 — figures pédagogiques Schmitz, localisées au lecteur Atlas 3. */
+.a3r-sch-map{margin:22px 0;padding:14px 10px;border:1px solid #d9cdb8;border-radius:10px;background:#fffdfa;min-width:0}
+.a3r-sch-map h3{margin:0 0 12px!important;font:500 19px/1.35 Georgia,serif}
+.a3r-sch-map svg{display:block;width:100%;max-width:540px;height:auto;margin:0 auto;font-family:system-ui,sans-serif}
+.a3r-sch-map figcaption{font:13px/1.6 system-ui,sans-serif;color:#44575a;margin:8px 0 14px}
+.a3r-sch-map .a3r-mini-links{display:flex;flex-wrap:wrap;gap:7px}
+@media(max-width:480px){.a3r-sch-map{padding:9px 4px}.a3r-sch-map .a3r-link{font-size:12px;overflow-wrap:anywhere}}
