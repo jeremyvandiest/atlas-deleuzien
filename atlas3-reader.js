@@ -773,7 +773,7 @@
     case 'ST-M01': {
       h=230;c='Quatre contours possibles, sans mesure du vécu.';
       const paths=['M12 55 L34 55 Q39 55 42 12 Q47 53 68 55 H110','M12 55 C40 55 75 28 110 12','M12 12 C44 12 63 53 110 55','M12 55 Q29 3 47 35 T80 35 T110 50'];
-      ['Surgissement','Déploiement','Retrait','Oscillation'].forEach((t,i)=>{const x=8+(i%2)*140,y=12+Math.floor(i/2)*108;b+='<g transform="translate('+x+' '+y+')">'+stText(60,15,t,13,true)+'<g transform="translate(0 20)">'+stLine(10,4,10,62)+stLine(10,62,116,62)+stCurve(paths[i])+'</g>'+stText(84,98,'Temps',11)+'</g>';});break;}
+      ['Surgissement','Déploiement','Retrait','Oscillation'].forEach((t,i)=>{const x=8+(i%2)*140,y=12+Math.floor(i/2)*108;b+='<g transform="translate('+x+' '+y+')">'+stText(60,15,t,13,true)+'<g transform="translate(0 20)">'+stLine(10,4,10,62)+stLine(10,62,116,62)+stCurve(paths[i])+'</g>'+stText(84,98,'Temps',13)+'</g>';});break;}
     case 'ST-M02':
       h=276;c='Cinq dimensions d’une configuration ; aucune causalité entre les branches.';
       [[140,27],[55,92],[225,92],[55,239],[225,239]].forEach(p=>b+=stLine(140,162,p[0],p[1]));
@@ -786,7 +786,7 @@
       b+=stLine(140,48,140,84)+stLine(140,132,70,172)+stLine(140,132,210,172)+stBox(46,6,188,42,['Échange ordinaire'])+stBox(40,84,200,48,['Moment décisif','Suite incertaine'],true)+stBox(4,172,132,68,['Rencontre','Possibilité nouvelle'])+stBox(144,172,132,68,['Autre issue','Pas de changement']);break;
     case 'ST-M05':
       h=225;c='Les domaines coexistent ; les débuts dessinés ne fixent aucun âge normatif.';
-      ['Soi émergent','Soi noyau','Soi subjectif','Soi verbal'].forEach((t,i)=>{const x=7+i*26,y=12+i*46;b+='<rect x="'+x+'" y="'+y+'" width="'+(273-x)+'" height="33" rx="5" fill="'+(i%2?'#eee3d3':'#e2ece7')+'" stroke="'+stStroke+'"/>'+stText(x+(273-x)/2,y+21,t,13,true);});b+=stLine(7,205,273,205)+stText(45,220,'Début',11)+stText(241,220,'Durée de vie',11);break;
+      ['Soi émergent','Soi noyau','Soi subjectif','Soi verbal'].forEach((t,i)=>{const x=7+i*26,y=12+i*46;b+='<rect x="'+x+'" y="'+y+'" width="'+(273-x)+'" height="33" rx="5" fill="'+(i%2?'#eee3d3':'#e2ece7')+'" stroke="'+stStroke+'"/>'+stText(x+(273-x)/2,y+21,t,13,true);});b+=stLine(7,205,273,205)+stText(45,220,'Début',13)+stText(235,220,'Durée de vie',13);break;
     case 'ST-M06':
       h=238;c='Quatre dimensions de l’action propre, sans moi caché.';
       [[67,39],[213,39],[67,198],[213,198]].forEach(p=>b+=stLine(140,119,p[0],p[1]));b+=stBox(62,92,156,54,['Déplacer un objet','Une même situation'],true)+stBox(4,6,126,66,['Agentivité','Mon action'])+stBox(150,6,126,66,['Cohérence','Unité corporelle'])+stBox(4,165,126,66,['Affectivité','Mon éprouvé'])+stBox(150,165,126,66,['Continuité','Dans le temps']);break;
@@ -798,17 +798,17 @@
       h=236;c='Le vécu et le langage se croisent sans se remplacer.';
       b+=stLine(140,59,70,92)+stLine(140,59,210,92)+stLine(210,154,210,180)+stBox(55,6,170,53,['Une expérience','Geste, son, lieu'],true)+stBox(4,92,132,62,['Qualité éprouvée','Non épuisée'])+stBox(144,92,132,62,['Formulation','Sens partagé'])+stBox(144,180,132,49,['Nouveaux récits']);break;
     case 'ST-M09':
-      h=180;c='Le présent vécu inclut des horizons temporels ; pas de durée universelle.';
-      b+='<rect x="10" y="12" width="260" height="104" rx="7" fill="#e2ece7" stroke="'+stStroke+'"/>'+stCurve('M20 88 Q42 79 62 46 T104 58 T146 44 T188 64 T230 42 T260 77')+stLine(140,8,140,124,true)+stText(66,108,'Ce qui vient',12)+stText(217,108,'Ce qui est attendu',12)+stText(140,142,'Maintenant',13,true)+stText(140,166,'Unité temporelle éprouvée',13);break;
+      h=195;c='Le présent vécu inclut des horizons temporels ; pas de durée universelle.';
+      b+='<rect x="10" y="12" width="260" height="104" rx="7" fill="#e2ece7" stroke="'+stStroke+'"/>'+stCurve('M20 78 C42 78 44 42 62 42 S87 83 104 70 S128 35 146 42 S172 82 188 70 S216 32 230 43 S248 75 260 68')+stLine(140,8,140,124,true)+stText(70,133,'Passé immédiat',13)+stText(210,133,'Attente',13)+stText(140,158,'Maintenant',13,true)+stText(140,182,'Unité temporelle éprouvée',13);break;
     case 'ST-M10':
       h=200;c='Un décalage peut ouvrir une autre trajectoire, ou rester sans effet.';
-      b+=stCurve('M20 25 C80 45 130 100 258 170',true)+stCurve('M20 25 Q72 28 90 85 Q120 154 153 99 T258 133')+stText(62,17,'Départ',12,true)+stText(55,112,'Décalage',12)+stText(160,78,'Ajustement',12)+stText(231,122,'Autre issue',12)+stText(196,190,'Trajet anticipé',12);break;
+      b+=stCurve('M20 25 C80 45 130 100 258 170',true)+stCurve('M20 25 Q72 28 90 85 Q120 154 153 99 T258 133')+stText(62,17,'Départ',13,true)+stText(48,117,'Décalage',13)+stText(153,65,'Ajustement',13)+stText(225,99,'Autre issue',13)+stText(196,190,'Trajet anticipé',13);break;
     case 'ST-M11':
-      h=240;c='Des profils voisins peuvent traverser plusieurs médias ; le contraste reste possible.';
-      ['Voix','Geste','Lumière'].forEach((t,i)=>{let y=8+i*76;b+='<rect x="6" y="'+y+'" width="268" height="66" rx="7" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(48,y+37,t,13,true)+'<g transform="translate(100 '+(y+8)+')">'+stCurve('M4 43 C45 43 86 4 160 6')+(i===2?stCurve('M4 6 C60 5 100 43 160 43',true):'')+'</g>';});break;
+      h=268;c='Des profils voisins peuvent traverser plusieurs médias ; le contraste reste possible.';
+      ['Voix','Geste','Lumière'].forEach((t,i)=>{let y=8+i*76;b+='<rect x="6" y="'+y+'" width="268" height="66" rx="7" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(48,y+37,t,13,true)+'<g transform="translate(100 '+(y+8)+')">'+stCurve('M4 43 C45 43 86 4 160 6')+(i===2?stCurve('M4 6 C60 5 100 43 160 43',true):'')+'</g>';});b+=stCurve('M12 251 H36',true)+stText(156,255,'Variante en contraste',13);break;
     case 'ST-M12':
       h=210;c='Les largeurs figurent des durées relatives, non l’intensité émotionnelle.';
-      ['Cadence régulière','Accélération'].forEach((t,k)=>{let y=10+k*98;b+=stText(140,y+13,t,13,true);let x=8;const ws=k?[148,76,40]:[88,88,88];ws.forEach((w,i)=>{b+='<rect x="'+x+'" y="'+(y+25)+'" width="'+(w-4)+'" height="49" rx="4" fill="#e2ece7" stroke="'+stStroke+'"/><circle cx="'+(x+w/2)+'" cy="'+(y+39)+'" r="5" fill="'+stInk+'"/>'+stLine(x+w/2,y+44,x+w/2,y+64);x+=w;});});b+=stText(247,205,'Temps',11);break;
+      ['Cadence régulière','Accélération'].forEach((t,k)=>{let y=10+k*98;b+=stText(140,y+13,t,13,true);let x=8;const ws=k?[148,76,40]:[88,88,88];ws.forEach((w,i)=>{b+='<rect x="'+x+'" y="'+(y+25)+'" width="'+(w-4)+'" height="49" rx="4" fill="#e2ece7" stroke="'+stStroke+'"/><circle cx="'+(x+w/2)+'" cy="'+(y+39)+'" r="5" fill="'+stInk+'"/>'+stLine(x+w/2,y+44,x+w/2,y+64);x+=w;});});b+=stText(247,205,'Temps',13);break;
     case 'ST-M13':
       h=245;c='La direction peut se préciser en agissant ; aucune branche n’est obligatoire.';
       b+=stLine(140,54,140,83)+stLine(140,133,70,171)+stLine(140,133,210,171)+stBox(42,6,196,48,['Orientation initiale'],true)+stBox(32,83,216,50,['Action en situation','Réponse du partenaire'])+stBox(4,171,132,62,['Poursuivre','Préciser le but'])+stBox(144,171,132,62,['Réorienter','Ou suspendre']);break;
