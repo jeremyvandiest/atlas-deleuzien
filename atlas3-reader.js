@@ -199,13 +199,15 @@
     return '<nav class="a3r-v15-form-links" aria-label="Approches sensibles, philosophiques et cliniques"><strong>Approches complémentaires</strong><div>'+
       relevant.map(x=>btn('atlas3/approche/'+x.id,x.title)).join('')+'</div></nav>';
   }
+  const foundationIds=["ansa","gendlin","winnicott","jung","jodorowsky"];
   function approachesIndex(){
     const ed=edition15();if(!ed?.approaches)return '';
-    const cards=ed.approaches.map(x=>'<button type="button" class="a3r-approach-choice" onclick="go(\'atlas3/approche/'+x.id+'\')"><strong>'+e(x.title)+'</strong>'+
-      '<small>'+e(x.domain)+'</small><span>'+e(x.question)+'</span></button>').join('');
-    return '<section class="a3r-approaches-index"><h2>'+ed.approaches.length+' approches pour approfondir</h2><p>Ansa, Gendlin, Winnicott, Jung, l’IFS, Buber et Yalom abordent des problèmes distincts du sentir, du jeu, de la création et de la relation. Chaque fiche conserve sa méthode, ses sources et ses limites.</p>'+ 
-      '<div class="a3r-v15-form-grid">'+cards+'</div></section>';
+    const card=x=>'<button type="button" class="a3r-approach-choice" onclick="go(\'atlas3/approche/'+x.id+'\')"><strong>'+e(x.title)+'</strong><small>'+e(x.domain)+'</small><span>'+e(x.question)+'</span></button>';
+    const core=foundationIds.map(id=>ed.approaches.find(x=>x.id===id)).filter(Boolean);
+    const others=ed.approaches.filter(x=>!foundationIds.includes(x.id));
+    return '<section class="a3r-approaches-index"><h2>Cinq fondations du sentir</h2><p>Accueillir ce qui advient, préciser une expérience, devenir capable de jouer, élaborer des images et inventer des actes. Cinq recherches distinctes, sans méthode unique.</p><div class="a3r-v15-form-grid">'+core.map(card).join('')+'</div><details class="a3r-v15-library"><summary>Autres approches · '+others.length+' dossiers</summary><p>Dialogue, apprentissage somatique et modèles cliniques : des éclairages complémentaires, non des étapes à suivre.</p><div class="a3r-v15-form-grid">'+others.map(card).join('')+'</div></details></section>';
   }
+
   function approachPage(id){
     const ed=edition15(),x=ed?.approaches?.find(z=>z.id===id);if(!x)return missing();
     const termCard=t=>'<details class="a3r-v15-term"><summary>'+e(t.term)+'</summary><p>'+e(t.definition)+'</p></details>';
@@ -229,14 +231,15 @@
     return shell(content,{title:'Atlas 3 · '+x.title,sub:'Dossier critique'});
   }
 
+  const theatreCore=["stanislavski","mchekhov","meisner","lecoq"];
+  const theatreExtra=["brook","strasberg","brecht","spolin","johnstone","viewpoints","grotowski","boal"];
+  const theatreWriters=["moliere","racine","shakespeare","tchekhov","koltes","beckett"];
   function formsIndex(){
     const ed=edition15();if(!ed||!Array.isArray(ed.forms))return '';
-    const cards=ed.forms.map(x=>'<div class="a3r-v15-form-card"><strong>'+e(x.title)+'</strong><p>'+e(x.problem)+'</p>'+
-      btn('atlas3/forme/'+x.id,'Lire ce dossier')+'</div>').join('');
-    return '<details class="a3r-v15-library"><summary>Écoles et formes de théâtre · '+ed.forms.length+' dossiers</summary>'+ 
-      '<p>Découvrir le problème propre à chaque tradition, ses moyens de jeu, une situation concrète et les textes qui la documentent.</p>'+ 
-      '<div class="a3r-v15-form-grid">'+cards+'</div></details>';
+    const cards=ids=>ids.map(id=>ed.forms.find(x=>x.id===id)).filter(Boolean).map(x=>'<div class="a3r-v15-form-card"><strong>'+e(x.title)+'</strong><p>'+e(x.problem)+'</p>'+btn('atlas3/forme/'+x.id,'Lire ce dossier')+'</div>').join('');
+    return '<section class="a3r-approaches-index"><h2>Les moyens du jeu et de la composition</h2><p>Quatre écoles constituent le noyau : action, imagination, écoute et mouvement.</p>'+btn('atlas3/ecoles','Comparer les quatre écoles','a3r-action')+'<div class="a3r-v15-form-grid">'+cards(theatreCore)+'</div><details class="a3r-v15-library"><summary>Approches complémentaires · '+theatreExtra.length+' dossiers</summary><p>Espace, mémoire affective, improvisation, rapport au public et conditions sociales de l’action.</p><div class="a3r-v15-form-grid">'+cards(theatreExtra)+'</div></details><details class="a3r-v15-library"><summary>Dramaturgies et écritures · '+theatreWriters.length+' dossiers</summary><p>Le texte, la prosodie, le silence, le comique et la durée possèdent leurs propres contraintes de composition.</p><div class="a3r-v15-form-grid">'+cards(theatreWriters)+'</div></details></section>';
   }
+
   function formsForChapter(id){
     const ed=edition15();if(!ed||!ed.forms)return '';
     const forms=ed.forms.filter(x=>x.related.includes(id));if(!forms.length)return '';
@@ -598,6 +601,7 @@
       '<div class="a3r-v15-step a3r-discovery"><h3>1 · Découvrir : quel problème cette tradition rencontre-t-elle ?</h3><p>'+e(x.problem)+'</p></div>'+
       '<details class="a3r-v15-depth" open><summary>2 · Comprendre ce que cette école fait travailler</summary><p>'+e(x.operation)+'</p><h3>Une situation de découverte</h3><p>'+e(x.scene)+'</p></details>'+
       '<details class="a3r-v15-depth"><summary>3 · Approfondir : singularité, contrepoint et limite</summary><p>'+e(x.contrast)+'</p><p><strong>Ce qu’il ne faut pas conclure :</strong> '+e(x.limit)+'</p>'+reference+'</details></article>'+editorialExpansion(id)+
+      (theatreCore.includes(id)?'<section class="a3r-v15-related"><h2>Choisir un moyen de jeu</h2>'+btn('atlas3/ecoles','Comparer les quatre écoles')+'</section>':'')+
       '<section class="a3r-v15-related"><h2>Revenir à l’expérience</h2><p>La situation présentée est une création pédagogique d’Atlas 3. Les textes de chaque école permettent d’en approfondir les méthodes historiques.</p><div class="a3r-mini-links">'+related+scenes+'</div></section>'+
       btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
     return shell(body,{title:'Atlas 3 · '+x.title,sub:'Bibliothèque des formes'});
@@ -644,19 +648,41 @@
     return shell(body,{title:'Atlas 3 · Eidogonie'});
   }
 
+  function orientationPage(){
+    const blocks=[
+      ['Rencontre et affect','Une scène change quand le partenaire retarde sa réponse. Le changement concerne ce que les personnages peuvent faire ensemble ; il ne se réduit pas à une émotion nommée.','Ansa interroge la disponibilité ; Gendlin, la manière dont une situation se précise dans l’expérience.','approche/ansa','approche/gendlin'],
+      ['Différence et devenir','Un même rôle joué dans deux circonstances fait apparaître deux conduites. La variation n’est pas nécessairement la révélation d’une identité déjà donnée.','Jung explore le rapport du moi aux figures psychiques ; Jodorowsky et Costa, l’invention de formes et d’actes. Leur horizon de totalité ou d’essence ne devient pas un présupposé Atlas.','approche/jung','approche/jodorowsky'],
+      ['Individuation et milieu','Un cadre de répétition redistribue les possibilités d’initiative. Les capacités ne sont pas seulement des propriétés déjà détenues par chacun.','Winnicott interroge les conditions développementales du jeu ; Simondon la genèse de l’individu et du milieu ; Guattari la subjectivation. Les trois problèmes restent distincts.','approche/winnicott','eidogonie/milieu'],
+      ['Virtuel et actualisation','Une situation dramatique peut prendre plusieurs formes. Le virtuel deleuzien n’est cependant ni un catalogue de versions possibles ni un ressenti non formulé.','L’eidogonie étudie comment une forme apparaît et devient opérante ; cette enquête ne constitue pas une définition du virtuel.','eidogonie/invention','eidogonie'],
+      ['Composition et percepts','Le bruit d’une clé hors champ peut construire une attente. L’œuvre ne se réduit pas aux perceptions et émotions personnelles de l’artiste.','Bachelard étudie la rencontre de l’image poétique ; Chekhov le travail de l’image dans le jeu. La consistance esthétique reste un autre problème.','eidogonie/oeuvre','forme/mchekhov']
+    ];
+    return shell('<div class="a3r-wrap">'+crumb('Orientation philosophique')+'<header class="a3r-hero"><h1>Une recherche sur le sentir</h1><p>Deleuze constitue notre horizon ontologique, non une grille qui oblige toutes les autres pensées à dire la même chose.</p></header>'+blocks.map(([title,example,argument,p1,p2])=>section(title,'<p>'+e(example)+'</p><p>'+e(argument)+'</p><div class="a3r-mini-links">'+btn('atlas3/'+p1,'Première piste')+btn('atlas3/'+p2,'Autre piste')+'</div>')).join('')+section('Approfondir dans les autres Atlas','<p>Ces rapprochements sont des propositions de lecture, pas de nouvelles définitions canoniques.</p><div class="a3r-mini-links">'+btn('atlas1','Atlas 1 · Deleuze')+btn('atlas2','Atlas 2 · Les œuvres')+'</div>')+btn('atlas3','Revenir au Théâtre du sentir')+'</div>',{title:'Atlas 3 · Orientation philosophique'});
+  }
+  function theatreComparison(){
+    const rows=[
+      ['stanislavski','Que cherche à accomplir le personnage ?','Fixer une action concrète et un obstacle ; jouer la même réplique avec deux tâches distinctes.','Examiner si les conduites et les adaptations changent, pas si une émotion a été produite.'],
+      ['mchekhov','Comment une image transforme-t-elle l’interprétation ?','Essayer deux qualités imaginaires du même espace, sans les illustrer ni modifier le texte.','Observer ce qui se transforme dans l’allure, la voix, la relation et la composition.'],
+      ['meisner','Comment la réponse du partenaire modifie-t-elle une action ?','Préparer une tâche fictive ; laisser le partenaire changer une circonstance convenue.','Comparer la réponse effective et celle anticipée. L’écoute ne supprime ni texte ni préparation.'],
+      ['lecoq','Comment le mouvement devient-il forme théâtrale ?','Partir d’une qualité de matière ou de mouvement, puis la transposer dans une entrée.','Vérifier ce que la transposition rend perceptible plutôt que sa ressemblance littérale.']
+    ];
+    const ed=edition15();if(!ed)return missing();
+    return shell('<div class="a3r-wrap">'+crumb('Comparer les écoles')+'<header class="a3r-hero"><h1>Quatre écoles, quatre problèmes</h1><p>Une scène simple : deux personnes attendent une réponse derrière une porte. Aucun souvenir personnel n’est exigé. Choisir une piste selon le problème ; il ne s’agit pas d’un cursus ni d’exercices historiques.</p></header>'+rows.map(([id,question,practice,review])=>section(ed.forms.find(f=>f.id===id).title,'<p><strong>'+e(question)+'</strong></p><p>'+e(practice)+'</p><p>'+e(review)+'</p>'+btn('atlas3/forme/'+id,'Approfondir le dossier'))).join('')+section('Comparer les résultats','<p>Conserver les circonstances de départ et comparer une variation à la fois. Distinguer ce que l’interprète rapporte, ce que le partenaire observe et ce que la forme rend perceptible. Une piste peut ne rien changer ou faire surgir un autre problème.</p>'+btn('atlas3/salon','Choisir une scène originale')+btn('atlas3/eidogonie','De l’image à l’œuvre'))+btn('atlas3','Revenir au Théâtre du sentir')+'</div>',{title:'Atlas 3 · Comparer les écoles'});
+  }
+
   function index(){
     const parts=data.parts.map(part=>{
       const links=part.chapters.map(id=>{const c=chapterMap[id];return '<li>'+btn(chapterPath(id),String(c.number).padStart(2,'0')+' · '+c.title,'a3r-chapter-link')+'</li>';}).join('');
       return '<section class="a3r-part"><div class="a3r-eyebrow">Partie '+e(part.id)+'</div><h3>'+e(part.title)+'</h3><p>'+e(part.introduction)+'</p><ul>'+links+'</ul></section>';
     }).join('');
-    const body=`<div class="a3r-wrap"><header class="a3r-hero"><h1>Le Théâtre du sentir</h1><p>Se connaître, s’exprimer et rencontrer : explorer ses sensations, ses habitudes, ses façons d’imaginer, d’agir et d’entrer en relation. Le théâtre ouvre des possibilités d’expérience, mais aucune pratique artistique préalable n’est nécessaire.</p></header>
-      <section class="a3r-theory-after" aria-labelledby="a3r-theory-heading"><h2 id="a3r-theory-heading">Explorer sa propre expérience</h2><p class="a3r-entry-intro">Quinze chapitres répartis en cinq parties : partir d’une situation concrète, comprendre ce qu’elle révèle, approfondir les idées, puis essayer une variation dans sa vie quotidienne. Choisissez la question qui vous concerne ; aucun ordre n’est imposé.</p><div class="a3r-part-grid">${parts}</div></section>
+    const body=`<div class="a3r-wrap"><header class="a3r-hero"><h1>Le Théâtre du sentir</h1><p>Une recherche philosophique, existentielle et artistique sur le sentir. Comment les rencontres, le corps, les images et les relations ouvrent-ils des manières d’exister et de créer ?</p></header>
+      <section class="a3r-salon-portal"><h2>Commencer par une expérience</h2><p>Sept scènes originales à lire, observer ou interpréter. Les personnages, les gestes et les variations de jeu deviennent la matière d’une exploration sensible.</p>${btn('atlas3/salon','Explorer les sept scènes','a3r-action')}${btn('atlas3/chapitre-01','Partir du quotidien')}${btn('atlas3/ecoles','Choisir un moyen de jeu')}</section>
+      <section class="a3r-theory-after" aria-labelledby="a3r-theory-heading"><h2 id="a3r-theory-heading">Explorer sa propre expérience</h2><p class="a3r-entry-intro">Quinze chapitres répartis en cinq parties : partir d’une situation concrète, comprendre ce qu’elle révèle, approfondir les idées, puis essayer une variation dans sa vie quotidienne. Aucun ordre n’est imposé.</p><div class="a3r-part-grid">${parts}</div></section>
+      ${formsIndex()}
       ${approachesIndex()}
       ${eidPortal()}
-      <section class="a3r-transversal-after"><h2>Passerelles entre les trois Atlas</h2><p>Aborder une question du sentir par la création de concepts dans Atlas 1 ou par la construction des œuvres dans Atlas 2.</p><div class="a3r-mini-links">${data.passerelles.map(p=>btn('atlas3/passerelle/'+p.id,p.title)).join('')}</div></section>
-      <section class="a3r-salon-portal"><h2>Le Salon des possibles</h2><p>Sept scènes originales à lire, observer ou interpréter. Les personnages, les gestes et les variations de jeu deviennent la matière d’une exploration sensible.</p>${btn('atlas3/salon','Explorer les sept scènes','a3r-action')}</section>
+      <section class="a3r-transversal-after"><h2>Le sol philosophique</h2><p>Immanence, différence, devenir, affect et individuation : l’orientation deleuzienne et ses confrontations avec nos cinq fondations.</p>${btn('atlas3/orientation','Comprendre notre orientation')}</section>
       ${enquiriesIndex()}
-      ${formsIndex()}
+      <section class="a3r-transversal-after"><h2>Passerelles entre les trois Atlas</h2><p>Aborder une question du sentir par la création de concepts dans Atlas 1 ou par la construction des œuvres dans Atlas 2.</p><div class="a3r-mini-links">${data.passerelles.map(p=>btn('atlas3/passerelle/'+p.id,p.title)).join('')}</div></section>
     </div>`;
     return shell(body,{title:'Atlas 3 · Théâtre du sentir',sub:'Se connaître · S’exprimer · Rencontrer'});
   }
@@ -783,6 +809,8 @@
     const path=typeof current==='function'?current(): 'atlas3';
     const tail=String(path).replace(/^atlas3\/?/,'');
     if(!tail)return index();
+    if(tail==='orientation')return orientationPage();
+    if(tail==='ecoles')return theatreComparison();
     if(tail==='eidogonie')return eidPage();
     if(tail.startsWith('eidogonie/'))return eidPage(tail.slice(10));
     if(tail.startsWith('parcours/'))return parcours(tail.slice(9));
