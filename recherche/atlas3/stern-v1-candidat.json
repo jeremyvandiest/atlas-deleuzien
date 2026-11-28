@@ -1,0 +1,284 @@
+{
+  "version": "V1-cahier",
+  "status": "Recherche initiale, non intégrée",
+  "id": "stern",
+  "author": "Daniel N. Stern",
+  "terms": [
+    {
+      "id": "ST01",
+      "term": "Forme de vitalité",
+      "definition": "Configuration dynamique par laquelle un événement est éprouvé dans son déploiement.",
+      "example": "Une porte s'ouvre avec un élan qui se brise.",
+      "distinction": "Ne se réduit ni à une catégorie émotionnelle ni à la vigueur.",
+      "source": "S1 chap.2 résumé; S4 extrait",
+      "related": [
+        "ST02",
+        "ST03",
+        "ST04"
+      ]
+    },
+    {
+      "id": "ST02",
+      "term": "Affect de vitalité",
+      "definition": "Dans le vocabulaire de 1985, qualité dynamique de l'éprouvé liée aux variations de l'activité vivante.",
+      "example": "Une attente se densifie sans émotion clairement identifiée.",
+      "distinction": "Ne pas supposer que le terme de 2010 est un simple synonyme sans vérifier l'évolution du corpus.",
+      "source": "S2 passages sur vitality affects",
+      "related": [
+        "ST01",
+        "ST03"
+      ]
+    },
+    {
+      "id": "ST03",
+      "term": "Contour temporel",
+      "definition": "Profil de variation d'un événement au fil du temps.",
+      "example": "Une phrase s'accélère puis retombe.",
+      "distinction": "Le dessin d'une courbe est un modèle pédagogique, pas une mesure du vécu.",
+      "source": "S1 chap.2 résumé; S3",
+      "related": [
+        "ST01",
+        "ST04",
+        "ST08"
+      ]
+    },
+    {
+      "id": "ST04",
+      "term": "Force perçue",
+      "definition": "Qualité d'impulsion ou de résistance éprouvée dans un événement.",
+      "example": "Une main posée avec décision mais sans violence.",
+      "distinction": "Distincte d'une force physique mesurée.",
+      "source": "S1 chap.2 résumé; S4 extrait",
+      "related": [
+        "ST01",
+        "ST03"
+      ]
+    },
+    {
+      "id": "ST05",
+      "term": "Accordage affectif",
+      "definition": "Réponse expressive qui se rapporte à la qualité affective de l'expérience d'autrui sans devoir copier son acte.",
+      "example": "Un partenaire répond vocalement à un geste progressif.",
+      "distinction": "Une correspondance observable ne prouve pas l'identité des vécus.",
+      "source": "S2; S3",
+      "related": [
+        "ST06",
+        "ST07",
+        "ST08",
+        "ST09"
+      ]
+    },
+    {
+      "id": "ST06",
+      "term": "Imitation",
+      "definition": "Reproduction plus ou moins fidèle d'une conduite visible ou audible.",
+      "example": "Répéter le mouvement du bras.",
+      "distinction": "Peut soutenir le dialogue sans constituer nécessairement un accordage.",
+      "source": "S2; S3",
+      "related": [
+        "ST05",
+        "ST07"
+      ]
+    },
+    {
+      "id": "ST07",
+      "term": "Transposition intermodale",
+      "definition": "Correspondance entre des manifestations appartenant à des modalités différentes.",
+      "example": "Faire entendre par le rythme d'une phrase une dynamique gestuelle.",
+      "distinction": "Distincte de la copie et de la synesthésie clinique.",
+      "source": "S2; S3",
+      "related": [
+        "ST05",
+        "ST08",
+        "ST10"
+      ]
+    },
+    {
+      "id": "ST08",
+      "term": "Propriété amodale",
+      "definition": "Trait perceptif susceptible d'être reconnu dans plusieurs modalités, par exemple un rythme.",
+      "example": "Reconnaître une alternance longue-brève dans un geste et un son.",
+      "distinction": "Ne signifie pas perception sans sens ni identité de l'expérience.",
+      "source": "S2",
+      "related": [
+        "ST03",
+        "ST07"
+      ]
+    },
+    {
+      "id": "ST09",
+      "term": "Désaccordage",
+      "definition": "Écart entre la réponse et la dynamique à laquelle elle se rapporte.",
+      "example": "Une réponse arrive trop tôt et interrompt l'élan.",
+      "distinction": "Pas un diagnostic de défaut relationnel ; l'écart peut être volontaire ou involontaire.",
+      "source": "S2 passages sur misattunement",
+      "related": [
+        "ST05",
+        "ST11"
+      ]
+    },
+    {
+      "id": "ST10",
+      "term": "Intersubjectivité",
+      "definition": "Domaine des rapports dans lesquels les expériences subjectives deviennent mutuellement pertinentes.",
+      "example": "Deux partenaires modifient leur conduite en tenant compte d'une attente perçue.",
+      "distinction": "N'autorise pas à lire avec certitude les pensées d'autrui.",
+      "source": "S2; S5",
+      "related": [
+        "ST05",
+        "ST07",
+        "ST12"
+      ]
+    },
+    {
+      "id": "ST11",
+      "term": "Savoir relationnel implicite",
+      "definition": "Manières de participer à une relation qui ne dépendent pas nécessairement d'une formulation déclarative.",
+      "example": "Savoir quand céder la parole dans un dialogue familier.",
+      "distinction": "Ne pas confondre avec un souvenir refoulé ni une vérité cachée.",
+      "source": "S5 passages sur implicit relational knowing",
+      "related": [
+        "ST09",
+        "ST12",
+        "ST13"
+      ]
+    },
+    {
+      "id": "ST12",
+      "term": "Moment présent",
+      "definition": "Unité d'expérience vécue dans le déroulement d'une interaction, selon le modèle clinique étudié.",
+      "example": "Une pause change l'attente immédiate.",
+      "distinction": "Pas synonyme de pleine conscience ni d'instant mathématique.",
+      "source": "S5; S6 résumé",
+      "related": [
+        "ST11",
+        "ST13"
+      ]
+    },
+    {
+      "id": "ST13",
+      "term": "Moment décisif (now moment)",
+      "definition": "Moment où le cadre relationnel habituel devient incertain et sollicite une réponse singulière.",
+      "example": "Une réplique inattendue rend la suite indéterminée.",
+      "distinction": "N'implique ni réussite ni transformation obligatoire.",
+      "source": "S5 p.910–912",
+      "related": [
+        "ST12",
+        "ST14"
+      ]
+    },
+    {
+      "id": "ST14",
+      "term": "Moment de rencontre",
+      "definition": "Dans le modèle collectif de 1998, événement relationnel singulier qui transforme la compréhension implicite partagée de la relation.",
+      "example": "Deux partenaires trouvent une réponse nouvelle à une difficulté de scène ; analogie seulement.",
+      "distinction": "La transposition artistique ne constitue pas une validation clinique.",
+      "source": "S5 p.912; capture PDF indice 5",
+      "related": [
+        "ST11",
+        "ST13"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "ST-M01",
+      "title": "Une réplique, quatre dynamiques",
+      "terms": [
+        "ST01",
+        "ST02",
+        "ST03"
+      ],
+      "spec": "Quatre courbes temporelles illustratives, surgissement, déploiement, retrait, oscillation. Axes temps et intensité perçue ; pas de mesure."
+    },
+    {
+      "id": "ST-M02",
+      "title": "Dimensions d'une forme de vitalité",
+      "terms": [
+        "ST01",
+        "ST03",
+        "ST04"
+      ],
+      "spec": "Mouvement, temps, force, espace, direction reliés à une configuration centrale ; ni addition de scores ni flèche de causalité."
+    },
+    {
+      "id": "ST-M03",
+      "title": "Copier ou transposer",
+      "terms": [
+        "ST05",
+        "ST06",
+        "ST07",
+        "ST08"
+      ],
+      "spec": "Un geste ascendant ; deux réponses possibles, geste similaire ou réponse vocale de contour voisin. Aucune garantie sur le vécu."
+    },
+    {
+      "id": "ST-M04",
+      "title": "Une interaction peut bifurquer",
+      "terms": [
+        "ST11",
+        "ST12",
+        "ST13",
+        "ST14"
+      ],
+      "spec": "Continuité de l'échange, événement qui modifie l'attente, rencontre possible ou absence de transformation ; ne pas en faire un protocole."
+    }
+  ],
+  "partition": {
+    "id": "ST-P01",
+    "title": "Même réplique, autre dynamique",
+    "setup": "Deux interprètes A/B, observateur facultatif. A demande « Tu viens ? », B répond « Je suis là ». Une chaise, aucune consigne émotionnelle.",
+    "passes": [
+      "Conserver les tâches et le texte ; jouer une première fois.",
+      "Varier seulement le contour de la réponse B (progression, interruption ou décroissance).",
+      "A répond par une action nouvelle, pas en copiant le geste de B ; essayer éventuellement une correspondance de rythme.",
+      "Reprendre la scène avec un délai différent ; comparer les versions et la continuité de l'action."
+    ],
+    "review": "Comparer ce qui est observable (délai, rythme, geste), ce qui est rapporté librement et ce que la composition rend perceptible. Une variation peut rester sans effet ou rendre la scène moins juste.",
+    "limits": "Exercice artistique Atlas original, pas une expérience sur des nourrissons ni un traitement. Pas de confidences, contact ou intensité imposés ; possibilité d'interrompre."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Forms of Vitality (2010)",
+      "url": "https://academic.oup.com/book/1029",
+      "status": "Sommaire et résumés des chapitres 1, 2 et 5 consultés, pages 3–32 et 75–98 repérées. Livre non lu intégralement."
+    },
+    {
+      "id": "S2",
+      "title": "The Interpersonal World of the Infant (1985), chapitre 7",
+      "url": "https://nwkpsych.rutgers.edu/~kharber/selectedtopicsinsocialpsychology/READINGS/Stern%201985%20The%20sense%20of%20a%20subjective%20self%20OPTIONAL%20READING.pdf",
+      "status": "Extraits étendus l.11–28,58–75,102–109,121–144,194–213 consultés. Extraction défectueuse et répétitions massives vers l.276–378. Captures indices 0 et 3 en timeout. Entête du PDF attribue à tort Steele ; attribution Stern vérifiée au sommaire PEP S7. Pas lecture complète du chapitre."
+    },
+    {
+      "id": "S3",
+      "title": "Affect Attunement: The sharing of feeling states between mother and infant by means of inter-modal fluency (Stern, Hofer, Haft, Dore, 1985)",
+      "url": "https://nwkpsych.rutgers.edu/~kharber/emotions/Class%20Readings/PSYCHOLOGY%20OF%20EMOTIONS%20READINGS%202021/Stern_Dore.Affect%20Attunement.1985.pdf",
+      "status": "Passages l.0–56,75–105,126–134,208–222 consultés ; erreurs OCR et attribution d'entête instable ; capture indice 0 en timeout. Vérifier auteur/ordre et tableaux sur édition originale. Étude exploratoire, pas norme universelle."
+    },
+    {
+      "id": "S4",
+      "title": "The issue of vitality (2010), Nordic Journal of Music Therapy 19(2), 88–102",
+      "url": "https://doi.org/10.1080/08098131.2010.497634",
+      "status": "Notice éditeur vérifiée ; extrait introductif reproduit dans diaporama pédagogique Pécs https://psychiatry.pote.hu/tavoktatas/TT_105.pdf l.219–226 ; pas article intégral."
+    },
+    {
+      "id": "S5",
+      "title": "Boston Change Process Study Group (1998), Non-Interpretive Mechanisms in Psychoanalytic Therapy",
+      "url": "https://static1.squarespace.com/static/60ef8f3b562fab2367f4af5f/t/65f37d475e0fe13b66aeb2da/1710456135778/2Boston%2BChange%2BProcess%2BStudy%2BGroup%2B%281998%29.pdf",
+      "status": "Passages l.126,166–209,232–274 consultés ; capture indice 5 lisible sur savoir relationnel implicite. Modèle clinique collectif, non ouvrage individuel de Stern ; texte non intégralement collationné."
+    },
+    {
+      "id": "S6",
+      "title": "The Present Moment as a Critical Moment (2004), Negotiation Journal 20, 365–372",
+      "url": "https://doi.org/10.1111/j.1571-9979.2004.00029.x",
+      "status": "Résumé seul ; Le Moment présent en psychothérapie et dans la vie quotidienne non obtenu."
+    },
+    {
+      "id": "S7",
+      "title": "The Interpersonal World of the Infant (1985), sommaire PEP",
+      "url": "https://pep-web.org/books/zbk016",
+      "status": "Quatre domaines du soi repérés dans les titres de chapitres 3–8 ; lecture primaire des chapitres 1–6 et 8–11 à poursuivre, chapitre 3 aperçu seulement."
+    }
+  ]
+}
