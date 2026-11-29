@@ -308,3 +308,9 @@
 .a3r-st-map svg.a3r-st-svg{max-width:430px;width:100%;height:auto}
 .a3r-st-map .a3r-link{white-space:normal;max-width:100%}
 @media(max-width:540px){.a3r-research-grid{grid-template-columns:1fr}.a3r-st-map svg.a3r-st-svg{max-width:340px}}
+
+/* T03 — les partitions demeurent dans l'eidogonie, cartes de recherche communes. */
+.a3r-research-practice{border-top:1px solid #d9cdb8;padding:12px 0 8px;min-width:0}
+.a3r-research-practice h3{font:500 19px/1.4 Georgia,serif;margin:0 0 7px}
+.a3r-research-grid>div:last-child:nth-child(odd){grid-column:1/-1}
+.a3r-si-map .a3r-mini-links{margin-top:8px}
