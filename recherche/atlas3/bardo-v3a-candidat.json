@@ -1,0 +1,262 @@
+{
+  "id": "bardo",
+  "version": "T07-V3a",
+  "status": "V3 conditionnelle engagée par accord de continuation ; V2 documentaire ouverte, aucune intégration",
+  "base": {
+    "path": "recherche/atlas3/bardo-v2-5j-candidat.json",
+    "sha": "0f8a9f6bcee5b4d6dfd1fc9bf22bfb90951310f0",
+    "terms": 135,
+    "maps": 65,
+    "sources": 56,
+    "partitions": 5,
+    "continuousPages": 83,
+    "manualPages": 194
+  },
+  "access": [
+    {
+      "title": "Édition française de Philippe Cornu, Trédaniel 2003",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb38978224z",
+      "isbn": "9782844454270",
+      "status": "Notice BnF l.55–69 et 93–104 vérifiée ; exemplaire papier en magasin, pas accès numérique confirmé."
+    },
+    {
+      "title": "Édition anglaise officielle",
+      "url": "https://wisdomexperience.org/product/natural-liberation/?attribute_pa_format=ebook",
+      "status": "eBook affiché à 19,99 USD dans le résultat ; aucun achat."
+    },
+    {
+      "title": "Open Library",
+      "url": "https://openlibrary.org/books/OL657472M/Natural_liberation",
+      "status": "l.65–79,215–228 : localisation seulement, prêt numérique non confirmé."
+    }
+  ],
+  "comparativeSources": [
+    {
+      "id": "C1",
+      "title": "Deleuze, L'immanence : une vie…, Philosophie 47, 1995, pp.3–7",
+      "url": "https://journals.sagepub.com/doi/10.1177/026327697014002002",
+      "status": "Notice de la traduction 1997, notes et bibliographie ; texte complet verrouillé."
+    },
+    {
+      "id": "C2",
+      "title": "Deleuze, Immanence: A Life, traduction Anne Boyman",
+      "url": "https://sites.google.com/view/philosophy-texts/20th-century/french-thinkers/gilles-deleuze/immanence-a-life",
+      "status": "Transcription anglaise l.17–52 lue ; source non éditoriale, à collationner avec original français."
+    },
+    {
+      "id": "C3",
+      "title": "Deleuze, Pure Immanence, extrait PDF",
+      "url": "https://www.after1968.org/app/webroot/uploads/deleuze-immanence.pdf",
+      "status": "Extraction l.0–96,98–124 ; trois captures 0–2 échouées ; extraction lacunaire près de la fin, recoupée par C2. Pas de vérification visuelle."
+    },
+    {
+      "id": "C4",
+      "title": "See et Bradley (dir.), Deleuze and Buddhism, Palgrave, 2016",
+      "url": "https://link.springer.com/book/10.1057/978-1-137-56706-2",
+      "status": "Sommaire et présentation l.75–147 ; livre non lu."
+    },
+    {
+      "id": "C5",
+      "title": "Simon Duffy, Deleuze, Spinoza and the Question of Reincarnation in the Mahāyāna Tradition",
+      "url": "https://link.springer.com/chapter/10.1057/978-1-137-56706-2_3",
+      "status": "Résumé, note 2 l.124–126 et bibliographie ; chapitre non lu. Corrélation différence/vacuité proposée, non argumentée dans ce chapitre selon la note."
+    },
+    {
+      "id": "C6",
+      "title": "Deleuze, L'immanence : une vie…, réédition bilingue Educação & Realidade 27(2), 2002, pp.10–18",
+      "url": "https://scispace.com/pdf/a-imanencia-uma-vida-3roymcpi9s.pdf",
+      "status": "Texte français pp.11,13,15,17, six notes et mention de publication originelle p.18 ; captures indices 1,3,5,7,8 réussies. Texte français intégral de la réédition consulté ; fac-similé de Philosophie 47 (1995) non obtenu."
+    },
+    {
+      "id": "C7",
+      "title": "Deleuze et Guattari, Qu'est-ce que la philosophie ?, Minuit 1991, chapitre 2",
+      "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_Qu_est_Ce_Que_La_Philosophie.pdf",
+      "status": "OCR français : fenêtres l.392–466,483–535,546–552,578–594,614–616 ; ch.4 l.887–892 repéré. Captures indices 19,24,29 échouées (timeout, 502, taille). Lecture ciblée, non chapitre intégral. Pagination imprimée pp.38–59, repères à vérifier visuellement."
+    },
+    {
+      "id": "C8",
+      "title": "Mipham, Une Lampe qui dissipe les ténèbres (1906), Lotsawa House, traduction française",
+      "url": "https://www.lotsawahouse.org/fr/tibetan-masters/mipham/lamp-to-dispel-darkness",
+      "status": "Texte l.29–95 consulté, trois instructions et colophon ; ne pas confondre avec le cycle Karma Lingpa. Original non collationné."
+    }
+  ],
+  "rechecks": [
+    {
+      "source": "S21",
+      "scope": "Mipham, l.27–63, traduction intégrale courte, bibliographie l.64–74."
+    },
+    {
+      "source": "S44",
+      "scope": "p.126, PDF indice 4, capture réussie."
+    },
+    {
+      "source": "S47",
+      "scope": "p.177, PDF indice 3, capture réussie."
+    },
+    {
+      "source": "S13/S21",
+      "scope": "Version française de Vincent Thibault 2024, d'après Pearcey 2016, l.27–69, texte complet et édition tibétaine indiquée vol.32 pp.368–370. Même texte que S21, non témoin indépendant."
+    }
+  ],
+  "axes": [
+    {
+      "id": "BC01",
+      "title": "Fondement et plan d'immanence",
+      "terms": [
+        "BT13",
+        "BT20",
+        "BT112",
+        "BT124"
+      ],
+      "evidence": [
+        "S21 l.29–50",
+        "S44 p.126",
+        "C2 l.17–27",
+        "C6 pp.11,13",
+        "C7 ch.2 l.392–466,483–535,614–616",
+        "C8 l.35–73",
+        "S13 l.29–50"
+      ],
+      "claim": "Comparaison de quatre problèmes distincts : non-substantialité, statut de la connaissance, pluralité des plans, fonction de la pratique. La conscience est coextensive de droit au champ chez Deleuze 1995 mais ne le définit pas ; Mipham caractérise rigpa par une connaissance non dualiste et non fabriquée. Dans QPh, chaque plan philosophique sélectionne des mouvements, tandis que LE plan est non-pensé immanent à chacun. Ne pas attribuer de dualisme à Mipham, ni assimiler le plan à un état de conscience, ni déclarer le Dzogchen transcendant par le seul mot fondement."
+    },
+    {
+      "id": "BC02",
+      "title": "Reconnaissance et production de nouveauté",
+      "terms": [
+        "BT12",
+        "BT33",
+        "BT36",
+        "BT117",
+        "BT129"
+      ],
+      "evidence": [
+        "S44 p.126",
+        "S47 p.177",
+        "C2 l.39–42"
+      ],
+      "claim": "Reconnaître la nature et cultiver la voie ne se confondent pas avec l'actualisation de singularités. Ne pas affirmer que la tradition nie toute transformation conventionnelle, ni que le virtuel est un stock de possibles."
+    },
+    {
+      "id": "BC03",
+      "title": "Singularité impersonnelle et non-soi",
+      "terms": [
+        "BT19",
+        "BT43",
+        "BT123"
+      ],
+      "evidence": [
+        "C2 l.28–37",
+        "S21 l.29–49"
+      ],
+      "claim": "Le desserrement de l'identification au moi est un problème commun, non une identité entre anātman et singularisation. À confronter avec Nāgārjuna et Différence et répétition."
+    },
+    {
+      "id": "BC04",
+      "title": "Transition et événement",
+      "terms": [
+        "BT01",
+        "BT08",
+        "BT10",
+        "BT78",
+        "BT134"
+      ],
+      "evidence": [
+        "C2 l.28–34",
+        "S2 et S20 selon V2"
+      ],
+      "claim": "Le seuil de la mort chez Dickens sert à penser une vie qui n'est pas limitée à ce seuil ; les bardos relèvent d'une typologie et d'une cosmologie de la libération. Aucune conclusion de survie individuelle chez Deleuze."
+    },
+    {
+      "id": "BC05",
+      "title": "Sentir comme passage",
+      "terms": [
+        "BT37",
+        "BT82",
+        "BT122",
+        "BT133"
+      ],
+      "evidence": [
+        "C2 l.17–19",
+        "S21 l.30–36"
+      ],
+      "claim": "L'exemple théâtral d'un changement de rythme entre deux partenaires permet d'interroger la variation de puissance, non de prouver une doctrine bouddhique. Distinguer affect, sensation et sentiment à partir des textes ultérieurs."
+    },
+    {
+      "id": "BC06",
+      "title": "Éthique et effets",
+      "terms": [
+        "BT28",
+        "BT40",
+        "BT50",
+        "BT75",
+        "BT130",
+        "BT135"
+      ],
+      "evidence": [
+        "S47 p.177",
+        "C2 l.28–32"
+      ],
+      "claim": "La conduite et les effets sur autrui ne peuvent être effacés par une expérience de non-saisie. La neutralité de l'événement dans le texte de Deleuze ne vaut pas indifférence morale ; éthique spinoziste à lire avant synthèse."
+    }
+  ],
+  "next": "V3b : Différence et répétition, chap. III (recognition), IV (virtuel/actualisation) et V (intensité/individuation), sources primaires avant Simondon ; garder S31 ouverte, ne pas modifier Atlas 1/2.",
+  "findingsV3a": [
+    {
+      "id": "BC01a",
+      "title": "Décentrement sans identité doctrinale",
+      "refs": [
+        "BT13",
+        "BT20",
+        "BT123"
+      ],
+      "source": "C6 p.11 ; S13 l.29–49",
+      "analysis": "Le décentrement du moi n'implique pas une même théorie de la connaissance. Le champ transcendantal n'est pas un contenu mental vécu, même si la conscience lui est coextensive de droit. Rigpa est caractérisé par une connaissance de sa nature sans séparation dualiste."
+    },
+    {
+      "id": "BC01b",
+      "title": "Fondement et instauration",
+      "refs": [
+        "BT112",
+        "BT124",
+        "BT129"
+      ],
+      "source": "C7 l.445–466,533–535,614–616 ; C8 l.51–54,88–92",
+      "analysis": "Nature non produite et familiarisation sont distinguées chez Mipham. Chez Deleuze-Guattari, chaque plan philosophique est instauré, sélectif et variable, mais LE plan absolu ne se réduit pas à une invention arbitraire de la personne. Ne pas opposer grossièrement découverte et fabrication."
+    },
+    {
+      "id": "BC01c",
+      "title": "Indétermination, vacuité et chaos",
+      "refs": [
+        "BT20",
+        "BT38",
+        "BT112"
+      ],
+      "source": "C7 l.462–466 ; S13 l.38–50",
+      "analysis": "Le chaos se caractérise par une vitesse de disparition des déterminations, non par l'absence de déterminations ; la vacuité concerne l'absence d'existence intrinsèque, non une vitesse de dissolution. Problèmes hétérogènes."
+    },
+    {
+      "id": "BC01d",
+      "title": "Expérience non conceptuelle et création des concepts",
+      "refs": [
+        "BT31",
+        "BT33",
+        "BT118"
+      ],
+      "source": "C7 l.392–400,445–458 ; C8 l.51–73",
+      "analysis": "La compréhension préphilosophique du plan n'est pas une certification contemplative ; elle ne dispense pas de créer les concepts. Chez Mipham, la reconnaissance doit être distinguée de la torpeur et de la saisie d'un état de clarté ; il ne s'agit pas d'un programme de création conceptuelle."
+    },
+    {
+      "id": "BC01e",
+      "title": "Épreuve du sentir en situation",
+      "refs": [
+        "BT75",
+        "BT82",
+        "BT117",
+        "BT130",
+        "BT135"
+      ],
+      "source": "Hypothèse Atlas issue de BC01a–d",
+      "analysis": "Distinguer ce qu'un acteur perçoit déjà mais n'avait pas remarqué, ce que la modification de la relation produit effectivement et la manière dont il interprète ces différences. Un changement peut comprendre ces trois opérations à la fois. Aucun des trois ne suffit à conclure à une nature éveillée."
+    }
+  ]
+}
