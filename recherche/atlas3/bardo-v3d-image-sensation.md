@@ -1,0 +1,20 @@
+# T07 — V3d : image, Figure et puissance du sensible
+V3 conditionnelle, V2 documentaire ouverte ; aucun changement applicatif.
+
+## Sources et couverture
+C18 https://www.rodoni.ch/A9/deleuze-bacon.pdf : Deleuze, Francis Bacon. Logique de la sensation (1981), réédition Seuil ; OCR français ch.VI l.823–901,909–934 ; VIII l.1392–1450,1510–1543,1573–1606 ; IX l.1607–1638 ; XII l.2456–2532 ; XVII l.4159–4225 ; sommaire l.4480–4514. Captures indices 0,20,29,47 en échec (13,4 Mo). Consultation de passages, non lecture intégrale de l'ouvrage ni des chapitres. Aucun fac-similé redistribué.
+C19 https://deleuze.cla.purdue.edu/wp-content/uploads/2017/11/Sur-la-Peinture-31-Mars-2-Juin-1981-Revise-2023-2.pdf : cours en français, transcription révisée 2023. Fenêtres l.253–279,434–436,465–474,481–493,1054–1059 ; captures réussies indices 21,22,38,39 (pp.22–23,39–40). C20 https://deleuze.cla.purdue.edu/lecture/lecture-01/ : traduction anglaise et notice du cours du 31 mars 1981, recoupement ciblé, non source indépendante ; aucun audio écouté. Pas de séminaire intégral étudié.
+S2 https://www.lotsawahouse.org/fr/tibetan-masters/karma-lingpa/root-verses-six-bardos : cinquième strophe l.175–206 par fenêtres ; version française d'après Pearcey, pas de collation tibétaine. Les autres références BT proviennent du registre V2.5j.
+QPh chapitre 7 : réouverture du PDF C7 échouée (35 Mo). Affect et percept doivent être approfondis avec Spinoza en V3e ; ne pas les déclarer couverts ici.
+
+## Résultats
+BC05a : la sensation ne se réduit pas à la représentation ni au sentiment subjectif. La Figure est rapportée à la sensation, plutôt qu'au seul objet représenté. Le passage entre niveaux n'est pas une échelle émotionnelle. L'unité du sentant et du senti ne se confond pas avec la reconnaissance de rigpa. C18 ch.VI.
+BC05b : la déformation picturale est un rapport à la force, non la simple transformation d'une forme. C19 pp.39–40 précise l'exemple d'un dos d'homme. Ne pas confondre force, manifestation religieuse, énergie physique et affect. Le geste immobile peut devenir sensible à travers sa relation à l'espace et aux autres.
+BC05c : la puissance d'une sensation se distingue du spectacle violent. C18 VIII oppose une lecture de la mort à partir de la vie à la fascination du spectacle de mort. Ne pas universaliser cette esthétique ; ne pas convertir les manifestations courroucées en images profanes destinées à provoquer une crise.
+BC05d : diagramme comme intervention picturale locale, ouverture et risque d'échec ; la composition doit en exploiter les effets. C19 pp.22–23 : singularité historique du diagramme, non recette universelle. Ce n'est ni mandala ni schéma explicatif. Le chaos pictural ne doit pas devenir un chaos psychique imposé.
+BC05e : au ch.IX, la résonance entre figures ouvre une conception de composition qui ne repose pas seulement sur la narration. Hypothèse Atlas : une qualité relationnelle peut émerger entre deux acteurs ; cela ne démontre pas une conscience commune.
+BC05f : S2 l.175–206 situe la reconnaissance des manifestations dans la voie religieuse. L'image artistique ne tire pas sa force d'une garantie de vérité spirituelle. Comparer les opérations sans assimiler leurs finalités.
+BC05g : proposition profane, tendre une feuille ; changer une pause ou une position, observer, composer, garder ou écarter la variation. Aucune consigne émotionnelle ou contact imposé. Distinguer représentation, effet sensible, rapport produit. Candidate à validation V4, pas de nouvelle partition dans le registre.
+
+## Bilan
+30 résultats comparatifs cumulés, 20 repères comparatifs, 128 renvois aux notices vérifiés. SHA de base inchangé : 135 notices, 65 cartes, 56 repères documentaires, 5 partitions. Aucun ajout à la couverture continue de Natural Liberation (83/194 selon cahiers antérieurs). Choix : poursuivre V3e sur affect, éthique et puissance, en y reportant l'étude ciblée de percept/affect et en conservant la dette de lecture. Aucun changement Atlas 1/2 ni code applicatif.
