@@ -1,0 +1,912 @@
+{
+  "id": "simondon",
+  "author": "Gilbert Simondon",
+  "version": "T03-V3",
+  "status": "Recherche cumulative sur corpus accessible ; non intégrée",
+  "prior": [
+    "eidogonie-simondon-cahier-v1.md",
+    "eidogonie-image-oeuvre-v2.md"
+  ],
+  "terms": [
+    {
+      "id": "SI01",
+      "term": "Individuation",
+      "definition": "Opération par laquelle une organisation individuelle prend consistance dans une situation qui la rend possible.",
+      "example": "Une solution de jeu apparaît lors de la répétition et modifie l'ensemble des rapports.",
+      "distinction": "L'individuation ontologique n'est ni la recherche d'une identité authentique ni une méthode de perfectionnement personnel.",
+      "source": "S1 introduction, p.24–25; S2 résumé",
+      "related": [
+        "SI02",
+        "SI03",
+        "SI04",
+        "SI05"
+      ]
+    },
+    {
+      "id": "SI02",
+      "term": "Préindividuel",
+      "definition": "Réalité non épuisée par les formes individuelles, comportant des potentiels et des différences susceptibles d'individuations.",
+      "example": "Analogie : une scène comporte encore des rapports inexplorés malgré une première version stable.",
+      "distinction": "Ni matière informe, ni inconscient jungien, ni réserve de ressources psychologiques mesurable.",
+      "source": "S1 introduction; S2 résumé",
+      "related": [
+        "SI01",
+        "SI03",
+        "SI05",
+        "SI06"
+      ]
+    },
+    {
+      "id": "SI03",
+      "term": "Métastabilité",
+      "definition": "Régime dans lequel un système conserve des potentiels de transformation malgré une certaine tenue.",
+      "example": "Une scène fonctionne, mais certaines relations entre les éléments peuvent encore changer.",
+      "distinction": "Ne pas assimiler aux états de stress, à une instabilité générale ou à une mesure d'énergie psychique. Le changement n'est ni forcément favorable ni une exigence éthique (S6 discussion).",
+      "source": "S2 résumé; D1 p.44",
+      "related": [
+        "SI02",
+        "SI06",
+        "SI07"
+      ]
+    },
+    {
+      "id": "SI04",
+      "term": "Couple individu-milieu",
+      "definition": "Coémergence de l'individu et du milieu qui lui correspond dans une opération d'individuation.",
+      "example": "Une manière de jouer et une organisation de l'espace prennent forme ensemble.",
+      "distinction": "Un milieu n'est pas simplement un décor extérieur ni un individu agrandi.",
+      "source": "S1 introduction p.25",
+      "related": [
+        "SI01",
+        "SI08",
+        "SI16",
+        "SI41"
+      ]
+    },
+    {
+      "id": "SI05",
+      "term": "Déphasage",
+      "definition": "Différenciation de l'être en phases au cours de son devenir.",
+      "example": "Analogie : une nouvelle organisation distingue des fonctions jusque-là non séparées.",
+      "distinction": "Ne pas comprendre comme simple retard temporel ni comme dissociation clinique.",
+      "source": "S1 introduction l.269–270; S2",
+      "related": [
+        "SI01",
+        "SI02"
+      ]
+    },
+    {
+      "id": "SI06",
+      "term": "Disparation",
+      "definition": "Hétérogénéité entre des ordres qui ne disposent pas encore d'une dimension commune de résolution.",
+      "example": "Le rythme de la parole et les déplacements imposent des rapports incompatibles dans une version de la scène.",
+      "distinction": "Ne se réduit pas à une opposition entre deux personnes, une contradiction logique ou une hésitation.",
+      "source": "S1 introduction l.265–267; D1 p.44–45",
+      "related": [
+        "SI03",
+        "SI07",
+        "SI09"
+      ]
+    },
+    {
+      "id": "SI07",
+      "term": "Transduction",
+      "definition": "Opération de structuration qui se propage en prenant appui sur les transformations déjà réalisées dans un domaine.",
+      "example": "Une relation nouvelle entre deux gestes entraîne une réorganisation progressive des entrées et des silences.",
+      "distinction": "Ni transmission d'un modèle inchangé, ni imitation, ni loi universelle d'apprentissage.",
+      "source": "S1 introduction l.284; S3 texte 13, p.161",
+      "related": [
+        "SI01",
+        "SI06",
+        "SI09",
+        "SI28",
+        "SI34"
+      ]
+    },
+    {
+      "id": "SI08",
+      "term": "Critique du schème hylémorphique",
+      "definition": "Critique d'une explication qui fait de la forme et de la matière préexistantes les seuls principes de la prise de forme.",
+      "example": "Un décor n'est pas un support passif exécutant une idée de mise en scène ; sa construction et ses usages modifient le projet.",
+      "distinction": "Il ne s'agit pas de nier que les plans et matériaux existent, mais d'expliquer leur opération concrète.",
+      "source": "S1 introduction p.24; S2",
+      "related": [
+        "SI01",
+        "SI04",
+        "SI07"
+      ]
+    },
+    {
+      "id": "SI09",
+      "term": "Information (sens ontogénétique)",
+      "definition": "Exigence ou amorce de structuration qui n'a de sens que relativement aux potentiels et incompatibilités d'un système.",
+      "example": "Le bruit imprévu d'un accessoire devient pertinent pour une scène dont le rythme pose problème.",
+      "distinction": "Ni message en soi, ni quantité de bits, ni injonction de changement.",
+      "source": "S1 introduction l.265–267",
+      "related": [
+        "SI03",
+        "SI06",
+        "SI07",
+        "SI17",
+        "SI26",
+        "SI27"
+      ]
+    },
+    {
+      "id": "SI10",
+      "term": "Individuation vitale",
+      "definition": "Poursuite de la structuration et de l'organisation du vivant au cours de son existence.",
+      "example": "Un organisme se modifie au cours de ses rapports à un milieu.",
+      "distinction": "Le cristal est un paradigme partiel ; ne pas identifier croissance biologique et création artistique.",
+      "source": "S3 texte 13 p.161; remarque p.282",
+      "related": [
+        "SI01",
+        "SI04",
+        "SI11"
+      ]
+    },
+    {
+      "id": "SI11",
+      "term": "Individuation psychique",
+      "definition": "Problématisation du vivant par lui-même, qui exige de nouvelles formes de relation.",
+      "example": "Une difficulté ne concerne plus seulement l'exécution d'une tâche mais la manière de s'y engager.",
+      "distinction": "Ce n'est ni une étape universelle du développement ni un diagnostic. Simondon précise ailleurs le terme d'individualisation pour la structuration d'un vivant déjà individué (S4 pp.132–134).",
+      "source": "S1 introduction l.241–264; S3 texte 14",
+      "related": [
+        "SI10",
+        "SI12",
+        "SI13",
+        "SI14",
+        "SI35",
+        "SI36"
+      ]
+    },
+    {
+      "id": "SI12",
+      "term": "Affectivité",
+      "definition": "Dimension relationnelle qui articule la réalité individuée et ce qui demeure ouvert à d'autres individuations.",
+      "example": "Une difficulté éprouvée n'est pas épuisée par le récit qu'en fait l'acteur.",
+      "distinction": "Ne pas réduire à une liste d'émotions, ni assimiler au felt sense ou aux affects de vitalité.",
+      "source": "S3 pp.242,251; S1 l.261",
+      "related": [
+        "SI11",
+        "SI13",
+        "SI14",
+        "SI24",
+        "SI25"
+      ]
+    },
+    {
+      "id": "SI13",
+      "term": "Émotion (sens simondonien)",
+      "definition": "Processus dont la structuration engage une individuation qui excède les seules structures déjà constituées du sujet.",
+      "example": "Analogie : une tension dans une répétition prend un sens différent lorsque le groupe transforme le jeu.",
+      "distinction": "Thèse ontologique forte, distincte du sens courant et des catégories cliniques ; aucune nécessité de provoquer une émotion.",
+      "source": "S3 p.251; S4 l.7444–7536",
+      "related": [
+        "SI12",
+        "SI14",
+        "SI16"
+      ]
+    },
+    {
+      "id": "SI14",
+      "term": "Transindividuel",
+      "definition": "Dimension des relations dans lesquelles les potentiels des sujets contribuent à une individuation collective.",
+      "example": "Plusieurs interprètes inventent une organisation qui transforme aussi leurs possibilités respectives de jeu.",
+      "distinction": "Ni fusion affective, ni simple échange entre personnes déjà constituées, ni entité spirituelle démontrée.",
+      "source": "S1 l.241–264; S4 l.7431–7443",
+      "related": [
+        "SI02",
+        "SI13",
+        "SI15",
+        "SI16",
+        "SI29",
+        "SI33",
+        "SI38",
+        "SI39"
+      ]
+    },
+    {
+      "id": "SI15",
+      "term": "Interindividuel",
+      "definition": "Rapports établis entre individus envisagés dans leurs caractères déjà constitués.",
+      "example": "Deux collègues distribuent des tâches selon leurs rôles existants.",
+      "distinction": "Les rapports ordinaires ne sont pas inférieurs par principe ; ils peuvent coexister avec d'autres processus.",
+      "source": "S4 l.7427–7443,6884–6897",
+      "related": [
+        "SI14",
+        "SI16"
+      ]
+    },
+    {
+      "id": "SI16",
+      "term": "Individuation collective",
+      "definition": "Genèse propre d'une relation collective, non dérivable d'une simple addition des individualités existantes.",
+      "example": "Le groupe invente une partition commune qui redistribue des fonctions jusque-là séparées.",
+      "distinction": "Ne pas appeler transindividuel tout travail d'équipe ou toute synchronisation.",
+      "source": "S1 l.241; S4 l.7431–7443",
+      "related": [
+        "SI04",
+        "SI14",
+        "SI15",
+        "SI17"
+      ]
+    },
+    {
+      "id": "SI17",
+      "term": "Signification",
+      "definition": "Organisation nouvelle dans laquelle des éléments jusque-là disparates deviennent compatibles ou pertinents les uns pour les autres.",
+      "example": "Un retard jusque-là gênant devient une attente signifiante dans la construction d'une scène.",
+      "distinction": "Ce n'est pas seulement un signe verbal, ni un sens symbolique arbitrairement imposé.",
+      "source": "S1 l.265–267; S4 l.7503–7509",
+      "related": [
+        "SI06",
+        "SI09",
+        "SI16",
+        "SI26",
+        "SI39"
+      ]
+    },
+    {
+      "id": "SI18",
+      "term": "Subconscience affective",
+      "definition": "Chez Simondon, dimension relationnelle entre conscience explicite et organisation de l'action, caractérisée par affectivité et émotivité.",
+      "example": "Un geste change avant que l'interprète puisse formuler la raison de cette modification.",
+      "distinction": "Notion philosophique historiquement située, non structure cérébrale ni théorie validée du refoulement.",
+      "source": "S3 texte 14, p.242",
+      "related": [
+        "SI11",
+        "SI12",
+        "SI13"
+      ]
+    },
+    {
+      "id": "SI19",
+      "term": "Angoisse (problème philosophique)",
+      "definition": "Limite de la tentative par laquelle le sujet voudrait résoudre seul ce qui le dépasse en tant qu'individu.",
+      "example": "Le concept invite à examiner les limites de l'autosuffisance, sans mettre en scène une épreuve personnelle.",
+      "distinction": "Ne pas assimiler à un trouble anxieux, romantiser la souffrance ou prescrire une confrontation à l'angoisse.",
+      "source": "S4 l.5260–5284,5344–5373; S1 l.262",
+      "related": [
+        "SI11",
+        "SI12",
+        "SI14"
+      ]
+    },
+    {
+      "id": "SI20",
+      "term": "Singularité préindividuelle",
+      "definition": "Dans la lecture deleuzienne de Simondon, singularité liée à la distribution des potentiels sans présupposer une individualité constituée.",
+      "example": "Une configuration comporte des points de transformation qui ne sont pas encore une solution déterminée.",
+      "distinction": "Ne pas réduire à un trait unique de personnalité ; ne pas déclarer identiques préindividuel et virtuel.",
+      "source": "D1 p.44",
+      "related": [
+        "SI02",
+        "SI03",
+        "SI06"
+      ]
+    },
+    {
+      "id": "SI21",
+      "term": "Perception comme individuation",
+      "definition": "Constitution d’une organisation perceptive dans le rapport actif d'un sujet et de son milieu.",
+      "example": "Une chaise devient un appui pertinent dans une action scénique.",
+      "distinction": "Ne pas confondre changement de fonction perçue et transformation matérielle de l'objet.",
+      "source": "S4 pp.76–77,92–93",
+      "related": [
+        "SI01",
+        "SI04",
+        "SI06",
+        "SI17",
+        "SI40",
+        "SI41"
+      ]
+    },
+    {
+      "id": "SI22",
+      "term": "Prégnance perceptive",
+      "definition": "Portée d'une organisation perceptive pour le problème vécu, à distinguer de sa précision formelle.",
+      "example": "Un bruit indistinct prend une importance décisive dans une scène d'attente.",
+      "distinction": "Ni netteté sensorielle, ni intensité émotionnelle mesurable, ni qualité esthétique garantie.",
+      "source": "S4 pp.92–93",
+      "related": [
+        "SI21",
+        "SI12",
+        "SI23"
+      ]
+    },
+    {
+      "id": "SI23",
+      "term": "Netteté perceptive",
+      "definition": "Degré de distinction des traits d'une perception.",
+      "example": "Un objet est clairement visible sans jouer aucun rôle dans la scène.",
+      "distinction": "Une perception nette n'est pas nécessairement prégnante.",
+      "source": "S4 pp.92–93",
+      "related": [
+        "SI21",
+        "SI22"
+      ]
+    },
+    {
+      "id": "SI24",
+      "term": "Polarité affective",
+      "definition": "Orientation qualitative d'une affection selon le modèle proposé par Simondon.",
+      "example": "L'approche et le retrait peuvent devenir deux tendances simultanées dans une situation fictive.",
+      "distinction": "Ne pas convertir les couples du texte en échelle universelle des émotions.",
+      "source": "S3 p.251",
+      "related": [
+        "SI12",
+        "SI13",
+        "SI25"
+      ]
+    },
+    {
+      "id": "SI25",
+      "term": "Préémotivité",
+      "definition": "Ouverture de l'affectivité à une coordination qui n'est pas encore accomplie dans le modèle de Simondon.",
+      "example": "Une situation fait apparaître plusieurs orientations de jeu sans qu'une seule organise encore l'ensemble.",
+      "distinction": "Ce n'est ni une phase chronométrable ni un état clinique.",
+      "source": "S3 p.251",
+      "related": [
+        "SI12",
+        "SI13",
+        "SI24"
+      ]
+    },
+    {
+      "id": "SI26",
+      "term": "Signal",
+      "definition": "Élément transmis ou repéré dont la présence ne suffit pas à instituer une signification.",
+      "example": "Le bruit d'une porte est audible dans deux montages différents.",
+      "distinction": "Ne pas confondre la transmission du signal avec la genèse du sens.",
+      "source": "S4 pp.126–127; S6 l.144–157",
+      "related": [
+        "SI09",
+        "SI17",
+        "SI27"
+      ]
+    },
+    {
+      "id": "SI27",
+      "term": "Tension d'information",
+      "definition": "Hypothèse d'une capacité structurante d'un schème relativement à des domaines qui peuvent le recevoir.",
+      "example": "Une proposition de rythme devient opérante pour plusieurs scènes différentes.",
+      "distinction": "Ne pas mesurer en bits, en volts ou en intensité émotionnelle ; analogie discutée dans S6.",
+      "source": "S6 pp.740–742",
+      "related": [
+        "SI09",
+        "SI26",
+        "SI28"
+      ]
+    },
+    {
+      "id": "SI28",
+      "term": "Modulation (prise de forme)",
+      "definition": "Dans la conférence de 1960, opération où une structuration agit sur des potentiels disponibles dans le milieu.",
+      "example": "Une consigne modifie les rapports entre gestes déjà disponibles.",
+      "distinction": "Ne pas assimiler une consigne scénique à un modulateur technique.",
+      "source": "S6 p.742",
+      "related": [
+        "SI07",
+        "SI08",
+        "SI27"
+      ]
+    },
+    {
+      "id": "SI29",
+      "term": "Groupe d'intériorité",
+      "definition": "Dimension collective à laquelle un sujet participe et dont l'appartenance contribue à sa personnalité sociale.",
+      "example": "Une troupe développe des usages et une histoire auxquels ses membres prennent part.",
+      "distinction": "Ni groupe nécessairement bienveillant ni intériorité privée.",
+      "source": "S4 pp.178–180",
+      "related": [
+        "SI14",
+        "SI16",
+        "SI30",
+        "SI31"
+      ]
+    },
+    {
+      "id": "SI30",
+      "term": "Groupe d'extériorité",
+      "definition": "Dimension du rapport à des personnes ou groupes qui ne participent pas au même ensemble d'appartenance.",
+      "example": "La troupe négocie avec une autre équipe qui ne partage pas ses habitudes.",
+      "distinction": "Ni ennemi par définition ni catégorie fixe de personne.",
+      "source": "S4 pp.178–180",
+      "related": [
+        "SI29",
+        "SI31",
+        "SI15"
+      ]
+    },
+    {
+      "id": "SI31",
+      "term": "Frontière de participation",
+      "definition": "Zone relationnelle où les appartenances et rapports à d'autres groupes se rencontrent.",
+      "example": "Un nouvel interprète rejoint la répétition et fait apparaître des conventions jusque-là tacites.",
+      "distinction": "Ne pas transformer en frontière spatiale absolue ou en obligation d'intégration.",
+      "source": "S4 pp.178–181",
+      "related": [
+        "SI29",
+        "SI30",
+        "SI32"
+      ]
+    },
+    {
+      "id": "SI32",
+      "term": "Personnalité psychosociale",
+      "definition": "Organisation de la personnalité qui se constitue avec l'individuation du groupe.",
+      "example": "L'arrivée d'un partenaire transforme les rôles de l'ensemble, pas seulement le sien.",
+      "distinction": "Ni masque social entièrement imposé, ni personnalité psychométrique.",
+      "source": "S4 pp.184–185",
+      "related": [
+        "SI16",
+        "SI29",
+        "SI31"
+      ]
+    },
+    {
+      "id": "SI33",
+      "term": "Syncristallisation",
+      "definition": "Analogie employée par Simondon pour penser la formation conjointe du groupe et de ses membres.",
+      "example": "Un projet collectif inédit redistribue les initiatives de chacun.",
+      "distinction": "Ce n'est pas une cristallisation physique ni une preuve expérimentale d'un collectif.",
+      "source": "S4 pp.184–185",
+      "related": [
+        "SI07",
+        "SI14",
+        "SI32"
+      ]
+    },
+    {
+      "id": "SI34",
+      "term": "Paradigmatisme transductif",
+      "definition": "Démarche qui cherche des rapports opératoires analogues entre domaines distincts.",
+      "example": "Mettre en regard une prise de forme matérielle et une réorganisation scénique en explicitant leurs différences.",
+      "distinction": "Ne pas transférer des lois physiques vers la psychologie sans justification ; Simondon reconnaît le statut de postulat.",
+      "source": "S6 discussion pp.755–757",
+      "related": [
+        "SI07",
+        "SI27",
+        "SI28"
+      ]
+    },
+    {
+      "id": "SI35",
+      "term": "Sujet",
+      "definition": "Réalité qui comprend l'individu constitué et les potentiels préindividuels qui lui restent associés ; elle peut se prolonger dans le transindividuel.",
+      "example": "Un interprète ne se réduit pas à ses rôles déjà acquis.",
+      "distinction": "Ni moi conscient, ni substance contenant deux substances ; le texte envisage également le sujet comme unité des trois phases.",
+      "source": "S4 pp.200–201,205–206",
+      "related": [
+        "SI02",
+        "SI11",
+        "SI14",
+        "SI16"
+      ],
+      "eidLinks": [
+        "EID02",
+        "GUA01"
+      ]
+    },
+    {
+      "id": "SI36",
+      "term": "Individualisation",
+      "definition": "Nouvelle structuration d'un vivant déjà individué ; Simondon l'emploie notamment pour préciser le statut du psychisme.",
+      "example": "Analogie : différencier plusieurs fonctions au sein d'une pratique déjà constituée.",
+      "distinction": "Ni individualisme ni séparation du corps et de la pensée en substances indépendantes ; le terme est employé dans un sens restreint à cet endroit.",
+      "source": "S4 pp.132–134, l.6006–6041",
+      "related": [
+        "SI01",
+        "SI10",
+        "SI11",
+        "SI35"
+      ]
+    },
+    {
+      "id": "SI37",
+      "term": "Unité psychosomatique relationnelle",
+      "definition": "Unité du vivant qui se maintient à travers la différenciation et les rapports fonctionnels du psychique et du corporel.",
+      "example": "Un changement de formulation et un changement de geste peuvent se soutenir mutuellement.",
+      "distinction": "Thèse ontogénétique, non modèle anatomique ni preuve d'efficacité d'une technique somatique.",
+      "source": "S4 p.133",
+      "related": [
+        "SI36",
+        "SI18",
+        "SI12"
+      ]
+    },
+    {
+      "id": "SI38",
+      "term": "Résonance interne du collectif",
+      "definition": "Réciprocité organisatrice entre les participants d'une individuation collective.",
+      "example": "Une proposition modifie les possibilités des autres, dont les réponses transforment la première proposition.",
+      "distinction": "Ni synchronisation automatique ni phénomène acoustique ; l'exemple ne prouve pas le transindividuel.",
+      "source": "S4 pp.206–208, l.7222–7232",
+      "related": [
+        "SI14",
+        "SI16",
+        "SI33",
+        "SI35"
+      ]
+    },
+    {
+      "id": "SI39",
+      "term": "Signification transindividuelle",
+      "definition": "Rapport de sens qui se constitue entre les sujets, et ne se réduit pas au message qui le véhicule.",
+      "example": "Une convention scénique devient opérante dans une relation de jeu, au-delà de sa formulation.",
+      "distinction": "Ne pas nier la puissance créatrice du langage chez d'autres auteurs ; thèse propre à Simondon.",
+      "source": "S4 pp.200–201, l.6952–6992",
+      "related": [
+        "SI17",
+        "SI26",
+        "SI14",
+        "SI38"
+      ],
+      "eidLinks": [
+        "GUA03",
+        "EID03"
+      ]
+    },
+    {
+      "id": "SI40",
+      "term": "Caractère d'appel",
+      "definition": "Dimension de la réalité esthétique susceptible d'orienter un geste et une participation.",
+      "example": "Le poids d'un rideau, sa lumière et sa disposition invitent à une certaine manière de le traverser.",
+      "distinction": "Ni message caché, ni commande universelle d'une réaction, ni preuve de propriété magique.",
+      "source": "S9 p.3 (extrait MEOT)",
+      "related": [
+        "SI21",
+        "SI22",
+        "SI41",
+        "SI42"
+      ],
+      "eidLinks": [
+        "EID01",
+        "EID05"
+      ]
+    },
+    {
+      "id": "SI41",
+      "term": "Réalité esthétique préobjective",
+      "definition": "Relation qualitative du vivant au monde qui n'est pas encore découpée en objet indépendant pour la perception.",
+      "example": "Avant de reconnaître précisément une matière, sa présence peut infléchir une manière d'avancer.",
+      "distinction": "Ne pas identifier au préindividuel en général, à un stade infantile, ni à l'atmosphère de Schmitz.",
+      "source": "S9 p.3",
+      "related": [
+        "SI04",
+        "SI21",
+        "SI40",
+        "SI42"
+      ],
+      "eidLinks": [
+        "BAC02"
+      ]
+    },
+    {
+      "id": "SI42",
+      "term": "Participation esthétique",
+      "definition": "Rapport actif dans lequel le geste trouve un support de réalité et rencontre les qualités d'une situation.",
+      "example": "Une sculpture invite à varier la distance et le point de vue, sans prescrire un parcours unique.",
+      "distinction": "Ne pas confondre participation avec interaction numérique, assentiment ou abolition de la consistance de l'œuvre.",
+      "source": "S9 p.3",
+      "related": [
+        "SI40",
+        "SI41",
+        "SI39"
+      ],
+      "eidLinks": [
+        "EID05",
+        "EID06"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "SI-M01",
+      "title": "L'individuation produit un couple",
+      "terms": [
+        "SI01",
+        "SI02",
+        "SI03",
+        "SI04",
+        "SI05"
+      ],
+      "spec": "Champ de potentiels, opération, émergence conjointe individu/milieu ; potentiels non épuisés. Pas de réservoir psychique ou succession rigide."
+    },
+    {
+      "id": "SI-M02",
+      "title": "Deux ordres sans dimension commune",
+      "terms": [
+        "SI06",
+        "SI07",
+        "SI09",
+        "SI17"
+      ],
+      "spec": "Deux rapports hétérogènes, une transformation qui établit une dimension de compatibilité ; ne pas préfigurer la solution."
+    },
+    {
+      "id": "SI-M03",
+      "title": "Une structure en train de se propager",
+      "terms": [
+        "SI07",
+        "SI03",
+        "SI08"
+      ],
+      "spec": "Trois zones d'un domaine ; chaque région structurée sert de condition à une autre. Pas de copie à l'identique, exemple analogique."
+    },
+    {
+      "id": "SI-M04",
+      "title": "Du sujet à l'individuation collective",
+      "terms": [
+        "SI11",
+        "SI12",
+        "SI13",
+        "SI14",
+        "SI16"
+      ],
+      "spec": "Sujets avec dimensions déjà individuées et préindividuelles ; relation collective possible et transformation des rapports ; pas de fusion, pas d'échelle d'intensité."
+    },
+    {
+      "id": "SI-M05",
+      "title": "Interindividuel et transindividuel",
+      "terms": [
+        "SI14",
+        "SI15",
+        "SI16"
+      ],
+      "spec": "Comparer répartition de rôles déjà établis et situation où les rôles se redéfinissent ; exemples Atlas, pas test de présence du transindividuel."
+    },
+    {
+      "id": "SI-M06",
+      "title": "Singularité et individualité",
+      "terms": [
+        "SI02",
+        "SI03",
+        "SI20",
+        "SI06"
+      ],
+      "spec": "Champ comportant plusieurs différences et points de transformation, puis configurations possibles. Présenter comme lecture deleuzienne de Simondon ; virtuel non identifié au préindividuel."
+    },
+    {
+      "id": "SI-M07",
+      "title": "La perception transforme le rapport à une situation",
+      "terms": [
+        "SI21",
+        "SI04",
+        "SI22",
+        "SI23"
+      ],
+      "spec": "Une chaise, trois fonctions scéniques selon une action : obstacle, appui, médiation. Distinguer support matériel et organisation perceptive."
+    },
+    {
+      "id": "SI-M08",
+      "title": "Deux axes : netteté et prégnance",
+      "terms": [
+        "SI21",
+        "SI22",
+        "SI23"
+      ],
+      "spec": "Matrice qualitative, quatre exemples fictifs. Aucun score clinique, ni mesure du pouvoir affectif."
+    },
+    {
+      "id": "SI-M09",
+      "title": "Sensation, affection et nouvelles organisations",
+      "terms": [
+        "SI12",
+        "SI13",
+        "SI24",
+        "SI25",
+        "SI21"
+      ],
+      "spec": "Deux problèmes distincts : coordination perceptive, coordination affective avec action et collectif ; pas de chaîne d'états émotionnels ni de chronologie."
+    },
+    {
+      "id": "SI-M10",
+      "title": "Un même signal, des rapports différents",
+      "terms": [
+        "SI26",
+        "SI17",
+        "SI27",
+        "SI28"
+      ],
+      "spec": "Un bruit de porte dans deux montages ; même signal fictif, organisation et fonction distinctes. Distinguer exemple artistique et concept ontogénétique."
+    },
+    {
+      "id": "SI-M11",
+      "title": "Le groupe et ses frontières de participation",
+      "terms": [
+        "SI29",
+        "SI30",
+        "SI31",
+        "SI32",
+        "SI33"
+      ],
+      "spec": "Troupe et équipe partenaire, frontière relationnelle ; arrivée d'un membre, redistribution possible des rôles. Aucun classement moral des groupes."
+    },
+    {
+      "id": "SI-M12",
+      "title": "Le devenir ne garantit pas une amélioration",
+      "terms": [
+        "SI03",
+        "SI07",
+        "SI34"
+      ],
+      "spec": "Une situation ouverte à plusieurs réorganisations, dont certaines appauvrissent ou empêchent la création ; possibilité de maintenir la forme existante. Ne pas figurer une trajectoire de progrès obligatoire."
+    },
+    {
+      "id": "SI-M13",
+      "title": "L'individu n'épuise pas le sujet",
+      "terms": [
+        "SI35",
+        "SI02",
+        "SI36",
+        "SI37"
+      ],
+      "spec": "Individu constitué et potentiels associés, relation ouverte au transindividuel ; éviter deux substances ou compartiments. Distinguer individualisation et individualisme."
+    },
+    {
+      "id": "SI-M14",
+      "title": "Une signification ne se réduit pas à un message",
+      "terms": [
+        "SI39",
+        "SI38",
+        "SI26",
+        "SI17"
+      ],
+      "spec": "Un signal et deux sujets ; faire apparaître le rapport qui rend le signal significatif. Pas de garantie d'accord."
+    },
+    {
+      "id": "SI-M15",
+      "title": "Objet, geste et monde",
+      "terms": [
+        "SI40",
+        "SI41",
+        "SI42",
+        "SI21"
+      ],
+      "spec": "Un rideau dans un espace scénique, appel à différentes orientations du geste, qualités du milieu et choix de participation. Ni causalité fixe, ni confusion avec l'autonomie de l'œuvre."
+    },
+    {
+      "id": "SI-M16",
+      "title": "Genèse, rencontre et consistance de l'œuvre",
+      "terms": [
+        "SI01",
+        "SI42",
+        "SI40"
+      ],
+      "eidLinks": [
+        "EID03",
+        "EID05",
+        "EID06"
+      ],
+      "spec": "Trois questions parallèles : comment la forme est inventée, comment elle rencontre un sujet, comment elle tient par ses moyens. Pas de chaîne obligatoire ni d'équivalence entre Simondon et Deleuze-Guattari."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Simondon, L’Individuation à la lumière des notions de forme et d’information, introduction",
+      "url": "https://pdfcoffee.com/simondon-gilbert-lx27individuation-a-la-lumiere-des-notions-de-forme-et-dx27information-pdf-free.html",
+      "status": "Transcription HTML OCR non collationnée ; l.163–186 (pp.24–25), 241–267,269–270,284,302,323 consultées. Ce miroir ne contient pas tout le livre ; aucune lecture intégrale revendiquée. Vérifier sur Millon."
+    },
+    {
+      "id": "S2",
+      "title": "Résumé de sa thèse par Gilbert Simondon, reproduit sur le site simondon.fr",
+      "url": "https://simondon.fr/site/content/biographie",
+      "status": "l.114–125 consultées ; texte synthétique de l'auteur, distinct du livre."
+    },
+    {
+      "id": "S3",
+      "title": "Éduscol, Gilbert Simondon, juillet 2021 — extraits primaires de ILFI et Imagination et invention",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra21lyceegtphilosimondon-72546.pdf",
+      "status": "Texte 13 l.839–876 (ILFI p.161, remarque p.282) ; textes 14–15 l.880–935 (ILFI p.242 et p.251), capture indice 19 vérifiée ; texte 16 (ILFI p.244) et 17 (II p.164), capture indice 20 vérifiée. Introduction pédagogique distinguée des extraits d'auteur. V2 : capture indice 19 relue, texte 15, distinction sensation/affection/perception/émotion."
+    },
+    {
+      "id": "S4",
+      "title": "L’Individuation psychique et collective, transcription OCR d'une édition séparée",
+      "url": "https://fr.scribd.com/document/281446398/Gilbert-Simondon-L-Individuation-Psychique-Et-Co",
+      "status": "Fenêtres l.3841–3859,5260–5284,5309–5374,5443–5461,6884–6897,7256–7311,7431–7536 (pp.212–213 de l'édition OCR) ; OCR défectueux, pagination distincte de Millon 2017, vérifier avant citation. Pas lecture suivie ni collation. V2 : nouvelle extraction (11615 lignes, décalages par rapport à V1) ; fenêtres l.3587–3591,3827–3844,4509–4555,5746–5798,6167–6225,6234–6285,6402–6455,7215–7221. Pages imprimées Aubier 76–77,92–93,126–127,178–185. Ne pas réutiliser les numéros de lignes V1 comme invariants. V3 : l.5972–6017,6021–6041 (individuation/individualisation),6952–6992 (sujet et signification),7149–7184 et 7222–7254 (collectif et persistance des significations) consultées. Pages Aubier 132–134,200–201,205–208 ; transcription non collationnée."
+    },
+    {
+      "id": "S5",
+      "title": "Sommaire de L’Individuation à la lumière des notions de forme et d’information",
+      "url": "https://simondon.fr/site/content/publications-et-%C5%93uvres?q=content/ILFI-TABLE",
+      "status": "Sommaire l.189–264 : psychique pp.229–284 ; collectif pp.285–306 ; conclusion p.307. Certains chiffres tronqués. Ne pas inférer le contenu d'une section non lue."
+    },
+    {
+      "id": "D1",
+      "title": "Gilles Deleuze, recension de L’individu et sa genèse physico-biologique (1966), traduction anglaise, Pli 12 (2001)",
+      "url": "https://journals.warwick.ac.uk/index.php/pli/article/download/2330/1734/12735",
+      "status": "l.43–118 et capture indice 1 (pp.44–45) vérifiées ; différence intensive, singularité, disparation et note de traduction sur adaptation. Pas lecture intégrale de la recension ni de Différence et répétition."
+    },
+    {
+      "id": "E1",
+      "title": "Cahier Atlas eidogonie-simondon V1",
+      "url": "https://github.com/jeremyvandiest/atlas-deleuzien/blob/main/recherche/atlas3/eidogonie-simondon-cahier-v1.md",
+      "status": "Relu intégralement comme document interne ; conserver S1–S6 de ce cahier avec leur propre numérotation. Source secondaire de travail Atlas, pas une nouvelle lecture de Simondon."
+    },
+    {
+      "id": "E2",
+      "title": "Cahier Atlas eidogonie-image-oeuvre V2",
+      "url": "https://github.com/jeremyvandiest/atlas-deleuzien/blob/main/recherche/atlas3/eidogonie-image-oeuvre-v2.md",
+      "status": "Relu intégralement comme document interne ; conserver EID01–06 et partitions. La section objet esthétique (PUF p.178) demeure à collationner. Ne pas dupliquer."
+    },
+    {
+      "id": "S6",
+      "title": "Simondon, Forme, information et potentiels, conférence et discussion du 27 février 1960",
+      "url": "https://simondongilbert.wordpress.com/wp-content/uploads/2015/08/philosc25_simondon_1960.pdf",
+      "status": "PDF de la transcription d'une réédition, l.0–9,132–180,181–195,282–321,365–373,408 consultées. Captures indices 7 et 14 réussies (pp.730,737). En-têtes courants erronés 1956 ; date 1960 confirmée par S7. Interventions de Wahl, Marcel et Hyppolite distinguées de la réponse de Simondon. Pas lecture suivie de la conférence entière."
+    },
+    {
+      "id": "S7",
+      "title": "Société française de philosophie, notice de la séance Forme, information, potentiels",
+      "url": "https://www.sofrphilo.fr/forme-information-potentiels/",
+      "status": "Notice de la conférence 1960, Bulletin 54/5 ; confirmation bibliographique, pas texte intégral."
+    },
+    {
+      "id": "S8",
+      "title": "Jérôme Millon, L’individuation à la lumière des notions de forme et d’information",
+      "url": "https://www.millon.fr/livres/201-philosophie-krisis-simondon-gilbert-l-individuation-%C3%A0-la-lumi%C3%A8re-des-notions-de-forme-et-d-information.html",
+      "status": "Sommaire de l'édition réunie, repérage des sections psychique et collective ; ne pas convertir les pages Aubier en pages Millon sans collation."
+    },
+    {
+      "id": "S9",
+      "title": "Simondon, Du mode d’existence des objets techniques (1958), III, ch. II, I : Pensée technique et pensée esthétique",
+      "url": "https://www.devenirenseignant.gouv.fr/media/16249/download",
+      "status": "Extrait primaire reproduit dans le sujet officiel CAPES philosophie 2025, p.3 ; texte intégral de cet extrait l.68–115 consulté, capture PDF indice 2 vérifiée. Le livre et la section entière de MEOT ne sont pas lus. Ne remplace pas Imagination et invention p.178."
+    },
+    {
+      "id": "S10",
+      "title": "Simondon, L’imagination et l’invention, Bulletin de psychologie 19-245 (1965), p.231",
+      "url": "https://www.persee.fr/doc/bupsy_0007-4403_1965_num_19_245_7597?pageId=T1_231",
+      "status": "Plan et conclusion du plan, l.50–62 : caractère cyclique et nouvel a priori objectif détaché. Transcription HTML, pas fac-similé collationné."
+    },
+    {
+      "id": "S11",
+      "title": "Simondon, L’imagination et l’invention, Bulletin de psychologie 19-250 (1966), pp.1184–1185",
+      "url": "https://www.persee.fr/doc/bupsy_0007-4403_1966_num_19_250_7705?pageId=T1_1185",
+      "status": "p.1184 relue l.40–50 (URL sans pageId) et p.1185 l.47–49. Distinction des moyens de médiation, pas lecture intégrale. Tentatives pp.1200–1203 inaccessibles."
+    },
+    {
+      "id": "S12",
+      "title": "Simondon, Imagination et invention, extraits dans L’Invention dans les techniques, Seuil 2005",
+      "url": "https://fr.scribd.com/document/419427415/extraits-simondon",
+      "status": "Sommaire l.312–328 et transition l.3937–3980 vérifiés. Le texte numérisé saute directement du titre « objet esthétique » à la conclusion ; aucun accès au contenu de cette section. Confirme la lacune E2 ; pas de lecture intégrale ni substitution."
+    },
+    {
+      "id": "S13",
+      "title": "TK-21, IX — Gilbert Simondon — Imagination et invention",
+      "url": "https://www.tk-21.com/IX-Gilbert-Simondon-Imagination-et",
+      "status": "Commentaire secondaire, déjà repéré en E2 ; consulté sur les couches et le rapport de l’objet esthétique à l’utilité et à l’imagination. Pistes à vérifier sur PUF pp.178–182, non notices validées de Simondon."
+    }
+  ],
+  "eidogonieAudit": {
+    "canonical": "atlas3-reader.js / eidogonie",
+    "notices": 22,
+    "chapters": 5,
+    "partitions": 5,
+    "reused": [
+      "EID01",
+      "EID02",
+      "EID03",
+      "EID04",
+      "EID05",
+      "EID06",
+      "GUA01",
+      "GUA03",
+      "BAC02"
+    ],
+    "existingRoutes": [
+      "eidogonie/invention",
+      "eidogonie/oeuvre",
+      "eidogonie/milieu"
+    ],
+    "partitionRoutes": [
+      "eidogonie/invention",
+      "eidogonie/oeuvre"
+    ],
+    "decision": "Réutiliser les notices et partitions existantes, aucun doublon ni modification du corpus EID. Liens candidats, non implémentés."
+  }
+}
