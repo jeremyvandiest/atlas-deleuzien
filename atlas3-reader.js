@@ -783,7 +783,7 @@
       h=270;c='Les régions structurées servent de condition aux suivantes ; ce n’est pas une copie.';
       [0,1,2].forEach(i=>{
         const y=5+i*88;b+='<rect x="8" y="'+y+'" width="264" height="68" rx="6" fill="#faf6ee" stroke="#b5a48c"/>';
-        for(let k=0;k<3;k++){const x=22+k*49;b+='<rect x="'+x+'" y="'+(y+10)+'" width="43" height="47" rx="4" fill="'+(k<=i?'#e2ece7':'#f7f0e6')+'" stroke="'+(k<=i?stStroke:'#b5a48c')+'"/>';if(k<=i)b+=siDots(x,y+10,[[10,12],[30,12],[20,24],[10,35],[30,35]]);}
+        for(let k=0;k<3;k++){const x=22+k*49;b+='<rect x="'+x+'" y="'+(y+10)+'" width="43" height="47" rx="4" fill="'+(k<=i?'#e2ece7':'#f7f0e6')+'" stroke="'+(k<=i?stStroke:'#b5a48c')+'"/>';if(k<=i)b+=siDots(x,y+10,[[10,12],[30,12],[20,24],[10,35],[30,35]].map(([dx,dy])=>[dx+(k===1?3:k===2?-3:0),dy+(k===1?(dx===20?-5:2):k===2?(dx===20?5:-2):0)]));}
         b+=stText(223,y+27,'Région '+(i+1),13,true)+stText(223,y+45,'structurée',13);if(i<2)b+=siArrow(140,y+68,140,y+85);
       });break;
     case 'SI-M04':
@@ -791,19 +791,19 @@
       b+=siBox(4,5,132,64,['Sujet A','Potentiels'],true)+siBox(144,5,132,64,['Sujet B','Potentiels'],true)+stLine(70,69,140,95)+stLine(210,69,140,95)+siBox(25,95,230,58,['Relation en devenir','Individuation collective'],true)+stLine(140,153,70,184)+stLine(140,153,210,184)+siBox(4,184,132,61,['Sujet A','Autres rapports'])+siBox(144,184,132,61,['Sujet B','Autres rapports']);break;
     case 'SI-M05':
       h=242;c='Les rapports interindividuels et transindividuels peuvent coexister ; ni l’un ni l’autre ne garantit une bonne relation.';
-      b+=stText(140,17,'Interindividuel',14,true)+siBox(5,29,103,48,['Rôle A'])+siBox(172,29,103,48,['Rôle B'])+siArrow(108,53,172,53)+stText(140,96,'Échange entre rôles constitués',12)+stLine(10,113,270,113,true)+stText(140,137,'Transindividuel',14,true);
-      b+='<rect x="5" y="149" width="270" height="86" rx="13" fill="#e2ece7" stroke="'+stStroke+'" stroke-dasharray="4 3"/>'+siCircle(54,178,23,true)+siCircle(226,178,23,true)+stText(54,182,'A',14,true)+stText(226,182,'B',14,true)+stCurve('M78 169 Q140 134 202 169')+stCurve('M78 187 Q140 218 202 187')+stText(140,224,'Les rapports se reconfigurent',12);break;
+      b+=stText(140,17,'Interindividuel',14,true)+siBox(5,29,103,48,['Rôle A'])+siBox(172,29,103,48,['Rôle B'])+siArrow(108,47,172,47)+siArrow(172,59,108,59)+stText(140,96,'Échange entre rôles constitués',13)+stLine(10,113,270,113,true)+stText(140,137,'Transindividuel',14,true);
+      b+='<rect x="5" y="149" width="270" height="86" rx="13" fill="#e2ece7" stroke="'+stStroke+'" stroke-dasharray="4 3"/>'+siCircle(54,178,23,true)+siCircle(226,178,23,true)+stText(54,182,'A',14,true)+stText(226,182,'B',14,true)+stCurve('M78 169 Q140 150 202 169')+stCurve('M78 187 Q140 207 202 187')+stText(140,224,'Les rapports se reconfigurent',13);break;
     case 'SI-M06':
       h=243;c='Lecture deleuzienne : des singularités ne présupposent pas une individualité déjà formée.';
-      b+='<rect x="9" y="7" width="262" height="105" rx="9" fill="#e2ece7" stroke="'+stStroke+'"/>'+stText(140,26,'Champ de différences',13,true)+siDots(25,35,[[8,15],[45,41],[75,8],[97,55],[127,25],[163,49],[189,11],[221,35]])+stLine(140,112,70,145,true)+stLine(140,112,210,145,true)+siBox(4,145,132,72,['Configuration A','Une organisation'])+siBox(144,145,132,72,['Configuration B','Autre organisation'])+stText(140,237,'Pas un catalogue de possibles',12);break;
+      b+='<rect x="9" y="7" width="262" height="105" rx="9" fill="#e2ece7" stroke="'+stStroke+'"/>'+stText(140,26,'Champ de différences',13,true)+siDots(25,35,[[8,15],[45,41],[75,8],[97,55],[127,25],[163,49],[189,11],[221,35]])+siArrow(140,112,140,145)+siBox(25,145,230,72,['Une individuation','Organisation constituée'],true)+stText(140,237,'Pas un catalogue de possibles',13);break;
     case 'SI-M07':
       h=249;c='Un même objet peut entrer dans plusieurs organisations perceptives selon la situation.';
-      ['Obstacle','Appui','Médiation'].forEach((t,i)=>{const y=5+i*80;b+='<rect x="6" y="'+y+'" width="268" height="72" rx="7" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(65,y+30,t,13,true)+stText(65,y+48,['Contourner','S’orienter','Rencontrer'][i],12);const x=170;b+='<path d="M'+x+' '+(y+15)+' V'+(y+42)+' H'+(x+29)+' V'+(y+59)+' M'+x+' '+(y+42)+' V'+(y+59)+' M'+(x+29)+' '+(y+42)+' V'+(y+15)+'" fill="none" stroke="'+stGold+'" stroke-width="3"/>'+siCircle(145,y+18,6,true)+stCurve(i===0?'M145 '+(y+30)+' Q140 '+(y+64)+' 225 '+(y+61):i===1?'M145 '+(y+30)+' L166 '+(y+42):'M145 '+(y+30)+' Q205 '+(y+5)+' 237 '+(y+40));});break;
+      ['Obstacle','Appui','Médiation'].forEach((t,i)=>{const y=5+i*80;b+='<rect x="6" y="'+y+'" width="268" height="72" rx="7" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(65,y+30,t,13,true)+stText(65,y+48,['Contourner','S’orienter','Rencontrer'][i],13);const x=170;b+='<path d="M'+x+' '+(y+10)+' V'+(y+36)+' H'+(x+29)+' V'+(y+56)+' M'+x+' '+(y+36)+' V'+(y+56)+'" fill="none" stroke="'+stGold+'" stroke-width="3" stroke-linecap="round"/>'+siCircle(140,y+20,6,true)+stCurve(i===0?'M140 '+(y+30)+' C137 '+(y+61)+' 215 '+(y+68)+' 229 '+(y+41):i===1?'M140 '+(y+30)+' L165 '+(y+35):'M140 '+(y+30)+' Q197 '+(y+4)+' 237 '+(y+28),true);if(i===2)b+=siCircle(244,y+28,6,true);});break;
     case 'SI-M08':
       h=243;c='Netteté et prégnance sont distinctes ; les quatre cas sont qualitatifs, non des mesures.';
       b+=stText(151,17,'Prégnance forte',13,true);
       b+=siBox(5,29,132,78,['Bruit indistinct','Attente modifiée'],true)+siBox(143,29,132,78,['Visage reconnu','Moment décisif'],true)+siBox(5,114,132,78,['Bruit de fond','Sans importance'])+siBox(143,114,132,78,['Meuble visible','Sans rôle']);
-      b+=stText(140,208,'Prégnance faible',13,true)+stText(70,232,'Peu net',12)+stText(210,232,'Très net',12);break;
+      b+=stText(140,208,'Prégnance faible',13,true)+stText(70,232,'Peu net',13)+stText(210,232,'Très net',13);break;
     case 'SI-M09':
       h=230;c='Deux problèmes d’organisation, non une succession obligatoire de stades psychiques.';
       b+=siBox(5,5,130,52,['Sensations'])+siBox(145,5,130,52,['Affections'])+siArrow(70,57,70,88)+siArrow(210,57,210,88)+siBox(5,88,130,66,['Organisation','perceptive'],true)+siBox(145,88,130,66,['Coordination','affective'],true)+stLine(70,154,70,178)+stLine(210,154,210,178)+siBox(5,178,130,46,['Perception'])+siBox(145,178,130,46,['Action et collectif']);break;
@@ -811,12 +811,12 @@
       h=229;c='Le même signal sonore prend une fonction différente selon les rapports du montage.';
       b+=siBox(35,5,210,62,['Bruit de porte','Même signal'],true)+stLine(140,67,70,100)+stLine(140,67,210,100)+siBox(4,100,132,65,['Montage A','Quelqu’un attend'])+siBox(144,100,132,65,['Montage B','Isolement voulu'])+siArrow(70,165,70,185)+siArrow(210,165,210,185)+siBox(4,185,132,38,['Annonce'],true)+siBox(144,185,132,38,['Interruption'],true);break;
     case 'SI-M11':
-      h=242;c='Une frontière d’appartenance est relationnelle ; l’arrivée d’un membre peut modifier les rôles.';
+      h=282;c='Une frontière d’appartenance est relationnelle ; l’arrivée d’un partenaire peut modifier les rôles.';
       b+='<rect x="5" y="5" width="270" height="118" rx="12" fill="#e2ece7" stroke="'+stStroke+'"/>'+stText(140,25,'Troupe',14,true);
-      [45,110,175,235].forEach((x,i)=>{b+=siCircle(x,63,16,true)+stText(x,68,String(i+1),13,true);if(i<3)b+=stLine(x+16,63,[110,175,235][i]-16,63);});b+=stText(140,108,'Habitudes de participation',12)+stLine(140,123,140,166,true)+stText(193,145,'Frontière',12)+siCircle(140,185,18)+stText(140,189,'N',13,true)+stText(140,226,'Nouveau partenaire',13);break;
+      [45,110,175,235].forEach((x,i)=>{b+=siCircle(x,63,16,true)+stText(x,68,String(i+1),13,true);if(i<3)b+=stLine(x+16,63,[110,175,235][i]-16,63);});b+=stText(140,108,'Habitudes de participation',13)+stLine(140,123,140,172,true)+stText(196,149,'Frontière',13)+'<rect x="26" y="172" width="228" height="103" rx="10" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(140,192,'Équipe partenaire',13,true)+siCircle(86,220,16)+siCircle(140,220,16)+siCircle(194,220,16)+stText(86,224,'N',13,true)+stText(140,259,'Autres appartenances',13);break;
     case 'SI-M12':
       h=250;c='Une transformation peut être féconde, neutre ou dommageable ; aucune morale du changement.';
-      b+=siBox(31,5,218,50,['Situation existante'],true)+stLine(140,55,140,72)+stLine(48,72,232,72)+siArrow(48,72,48,101)+siArrow(140,72,140,101)+siArrow(232,72,232,101)+siBox(4,101,88,76,['Garder','la forme'])+siBox(96,101,88,76,['Nouvelle','possibilité'],true)+siBox(188,101,88,76,['Perte','de moyens'])+stText(140,202,'Évaluer selon la situation',13,true)+stText(140,227,'Pas selon la nouveauté seule',12);break;
+      b+=siBox(31,5,218,50,['Situation existante'],true)+stLine(140,55,140,72)+stLine(48,72,232,72)+siArrow(48,72,48,101)+siArrow(140,72,140,101)+siArrow(232,72,232,101)+siBox(4,101,88,76,['Garder','la forme'])+siBox(96,101,88,76,['Nouvelle','possibilité'],true)+siBox(188,101,88,76,['Perte','de moyens'])+stText(140,202,'Évaluer selon la situation',13,true)+stText(140,227,'Pas selon la nouveauté seule',13);break;
     case 'SI-M13':
       h=216;c='Le sujet excède l’individu constitué ; les deux dimensions ne sont pas deux substances.';
       b+='<rect x="6" y="5" width="268" height="205" rx="15" fill="#e2ece7" stroke="'+stStroke+'"/>'+stText(140,26,'Sujet',15,true)+siBox(14,47,122,94,['Individu','Organisation','constituée'])+siBox(144,47,122,94,['Préindividuel','Potentiels','associés'])+stLine(136,100,144,100)+stLine(75,141,75,157)+stLine(205,141,205,157)+stLine(75,157,205,157)+siBox(29,164,222,37,['Ouverture relationnelle'],true);break;
