@@ -124,7 +124,7 @@
         "MI09",
         "MI10"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -155,7 +155,7 @@
         "MI07",
         "MI08"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "motif ou formulation de Michaux — paraphrase"
     },
     {
@@ -269,7 +269,7 @@
         "MI18",
         "MI19"
       ],
-      "level": "essentiel",
+      "level": "approfondissement",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -285,7 +285,7 @@
         "MI17",
         "MI19"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -333,7 +333,7 @@
         "MI13",
         "MI20"
       ],
-      "level": "essentiel",
+      "level": "approfondissement",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -382,7 +382,7 @@
         "MI23",
         "MI25"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -417,7 +417,7 @@
         "MI23",
         "MI25"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -433,7 +433,7 @@
         "MI18",
         "MI28"
       ],
-      "level": "essentiel",
+      "level": "approfondissement",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -498,7 +498,7 @@
         "MI32",
         "MI33"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "motif de Michaux — reformulation Atlas"
     },
     {
@@ -515,7 +515,7 @@
         "MI31",
         "MI34"
       ],
-      "level": "essentiel",
+      "level": "approfondissement",
       "kind": "outil de lecture ou de composition Atlas"
     },
     {
@@ -532,7 +532,7 @@
         "MI31",
         "MI34"
       ],
-      "level": "approfondissement",
+      "level": "exploration",
       "kind": "motif ou formulation de Michaux — paraphrase"
     },
     {
@@ -602,7 +602,7 @@
         "MI36",
         "MI38"
       ],
-      "level": "essentiel",
+      "level": "approfondissement",
       "kind": "concept deleuzien — confrontation"
     },
     {
