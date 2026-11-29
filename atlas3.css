@@ -314,3 +314,6 @@
 .a3r-research-practice h3{font:500 19px/1.4 Georgia,serif;margin:0 0 7px}
 .a3r-research-grid>div:last-child:nth-child(odd){grid-column:1/-1}
 .a3r-si-map .a3r-mini-links{margin-top:8px}
+
+/* T04 — cartes du travail des images, sans modifier les lecteurs précédents. */
+.a3r-vf-map figcaption{overflow-wrap:break-word}
