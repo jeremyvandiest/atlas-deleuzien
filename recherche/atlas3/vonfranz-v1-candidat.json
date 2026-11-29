@@ -1,0 +1,314 @@
+{
+  "id": "vonfranz",
+  "author": "Marie-Louise von Franz",
+  "version": "T04-V1",
+  "status": "Recherche ciblée ; non intégrée",
+  "terms": [
+    {
+      "id": "VF01",
+      "term": "Constellation narrative",
+      "definition": "Organisation des figures, objets et relations au sein d'un récit, examinée dans son devenir.",
+      "example": "Une maison change de fonction quand celui qui en avait la clé la remet à un autre.",
+      "distinction": "Catégorie pédagogique Atlas ; ne pas identifier cette organisation au complexe jungien.",
+      "source": "S1 ch. III; S2 pp.39–40",
+      "related": [
+        "VF02",
+        "VF03",
+        "VF04",
+        "VF10"
+      ]
+    },
+    {
+      "id": "VF02",
+      "term": "Configuration initiale",
+      "definition": "Repérage des circonstances et des personnages au commencement de l'histoire.",
+      "example": "Un roi doit régler sa succession et trois fils occupent des positions inégales.",
+      "distinction": "Une absence narrative ne prouve pas un manque psychologique chez un lecteur.",
+      "source": "S2 p.39; S3",
+      "related": [
+        "VF01",
+        "VF03",
+        "VF05"
+      ]
+    },
+    {
+      "id": "VF03",
+      "term": "Problème du récit",
+      "definition": "Difficulté qui organise les transformations et les épreuves du conte.",
+      "example": "La succession ne peut être décidée par les critères déjà disponibles.",
+      "distinction": "Distinguer le problème dramatique observable de sa traduction psychologique hypothétique.",
+      "source": "S2 p.39; S3",
+      "related": [
+        "VF02",
+        "VF04",
+        "VF07"
+      ]
+    },
+    {
+      "id": "VF04",
+      "term": "Péripéties et dénouement",
+      "definition": "Transformations du récit et organisation de son issue, qui peut aussi demeurer négative ou ouverte.",
+      "example": "Les épreuves répétées aboutissent à une modification de la succession.",
+      "distinction": "Pas de structure universelle obligatoire ni de guérison promise.",
+      "source": "S2 p.40; S3",
+      "related": [
+        "VF03",
+        "VF05",
+        "VF11"
+      ]
+    },
+    {
+      "id": "VF05",
+      "term": "Dramatis personae",
+      "definition": "Examen comparatif des figures présentes au début et à la fin du récit.",
+      "example": "Le roi et ses fils sont rejoints par de nouvelles figures au fil des épreuves.",
+      "distinction": "Compter les personnages aide à remarquer des changements, non à déduire un sens numérologique.",
+      "source": "S2 p.39",
+      "related": [
+        "VF01",
+        "VF02",
+        "VF04"
+      ]
+    },
+    {
+      "id": "VF06",
+      "term": "Amplification",
+      "definition": "Mise en rapport d'un motif avec d'autres occurrences culturelles afin d'ouvrir des pistes de lecture.",
+      "example": "Une porte est rapprochée de seuils d'hospitalité, d'interdiction ou de passage dans d'autres récits.",
+      "distinction": "Ni libre association illimitée ni dictionnaire de significations fixes ; provenance des parallèles nécessaire.",
+      "source": "S1 ch. III l.450–454; S2 p.43",
+      "related": [
+        "VF07",
+        "VF08",
+        "VF09"
+      ]
+    },
+    {
+      "id": "VF07",
+      "term": "Retour au contexte",
+      "definition": "Examen de ce que les rapprochements éclairent réellement dans le récit particulier.",
+      "example": "La porte du conte permet une rencontre ; une porte semblable ailleurs peut enfermer.",
+      "distinction": "Ne pas sélectionner uniquement les parallèles confirmant l'hypothèse initiale.",
+      "source": "S1 ch. III l.451–454; S2 p.43",
+      "related": [
+        "VF01",
+        "VF06",
+        "VF09"
+      ]
+    },
+    {
+      "id": "VF08",
+      "term": "Motif",
+      "definition": "Élément reconnaissable d'une histoire susceptible d'apparaître sous d'autres formes ou dans d'autres récits.",
+      "example": "Une plume qui oriente un déplacement.",
+      "distinction": "Le motif observable n'est pas en lui-même la preuve d'un archétype universel.",
+      "source": "S1 ch. IV; S3/S4",
+      "related": [
+        "VF06",
+        "VF10",
+        "VF12"
+      ]
+    },
+    {
+      "id": "VF09",
+      "term": "Interprétation psychologique",
+      "definition": "Dans la démarche de Von Franz, reformulation du récit dans les catégories de la psychologie analytique.",
+      "example": "Proposer que le renversement d'une hiérarchie représente un changement de rapport aux ressources négligées.",
+      "distinction": "Hypothèse historiquement située ; ni sens littéral ni diagnostic ni vérité cachée certaine.",
+      "source": "S1 ch. III l.455–465; S2 p.44",
+      "related": [
+        "VF06",
+        "VF07",
+        "VF10",
+        "VF13"
+      ]
+    },
+    {
+      "id": "VF10",
+      "term": "Figure archétypique",
+      "definition": "Dans le modèle jungien de Von Franz, figure narrative susceptible de manifester une configuration archétypique plutôt qu'un portrait psychologique réaliste.",
+      "example": "Un roi de conte peut être étudié comme position dans un récit et comme figure symbolique.",
+      "distinction": "Ne pas confondre personnage, personne réelle, archétype et image archétypique ; revoir les notices Jung.",
+      "source": "S5 préface pp.vii–viii (citations reproduites)",
+      "related": [
+        "VF01",
+        "VF08",
+        "VF09",
+        "VF12"
+      ]
+    },
+    {
+      "id": "VF11",
+      "term": "Répétition avec déplacement",
+      "definition": "Outil de lecture Atlas : observer ce qui change lors du retour d'une épreuve ou d'un motif.",
+      "example": "Le même trajet conduit successivement à des objets puis à une rencontre.",
+      "distinction": "N'est pas un terme technique attribué à Von Franz ; ne pas y imposer une loi de progression ou une équivalence deleuzienne.",
+      "source": "S3/S4; transposition Atlas",
+      "related": [
+        "VF04",
+        "VF08",
+        "VF12"
+      ]
+    },
+    {
+      "id": "VF12",
+      "term": "Variante du récit",
+      "definition": "Version distincte d'un conte, issue de sa transmission ou de ses réélaborations.",
+      "example": "Comparer les formulations allemandes de 1819 et 1857 sans les fondre.",
+      "distinction": "La différence peut être éditoriale, historique, linguistique ou narrative ; elle ne révèle pas nécessairement une différence psychique.",
+      "source": "S3/S4; S6",
+      "related": [
+        "VF06",
+        "VF08",
+        "VF11"
+      ]
+    },
+    {
+      "id": "VF13",
+      "term": "Compensation (piste de lecture)",
+      "definition": "Hypothèse jungienne selon laquelle une image peut contrebalancer une orientation consciente devenue unilatérale.",
+      "example": "Une fiction place une ressource du côté d'une figure initialement négligée.",
+      "distinction": "Ne pas supposer une conscience collective homogène, ni déduire un diagnostic ou une prescription du conte.",
+      "source": "S1 ch. V l.715–718; S2 question finale",
+      "related": [
+        "VF09",
+        "VF10",
+        "VF14"
+      ]
+    },
+    {
+      "id": "VF14",
+      "term": "Pluralité interprétative",
+      "definition": "Distinction Atlas entre ce que le texte montre, les lectures qu'il autorise et leur éventuelle réception.",
+      "example": "Deux lecteurs voient dans une descente un déplacement de l'autorité ou une rencontre avec l'inconnu.",
+      "distinction": "Von Franz reconnaît la relativité de son interprétation ; la pluralité ne signifie pas que toute lecture soit également étayée.",
+      "source": "S1 ch. III l.457–465; S5; S6",
+      "related": [
+        "VF07",
+        "VF09",
+        "VF13"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "VF-M01",
+      "title": "De la configuration initiale à l'issue",
+      "terms": [
+        "VF01",
+        "VF02",
+        "VF03",
+        "VF04",
+        "VF05"
+      ],
+      "spec": "Présenter trois configurations du même récit, avec modifications des rapports et issue éventuellement ouverte ; ne pas transformer en structure obligatoire."
+    },
+    {
+      "id": "VF-M02",
+      "title": "Amplifier puis revenir au récit",
+      "terms": [
+        "VF06",
+        "VF07",
+        "VF08",
+        "VF09"
+      ],
+      "spec": "Une maison au centre, parallèles possibles refuge/prison/héritage, retour à sa fonction concrète. Exemple Atlas, pas catalogue universel."
+    },
+    {
+      "id": "VF-M03",
+      "title": "Les Trois Plumes : changer de direction",
+      "terms": [
+        "VF03",
+        "VF08",
+        "VF11",
+        "VF12"
+      ],
+      "spec": "Deux déplacements latéraux et une plume tombée près d'une trappe ; trois demandes successives et quatrième épreuve. Séparer récit Grimm et hypothèses psychologiques."
+    },
+    {
+      "id": "VF-M04",
+      "title": "Trois niveaux de lecture",
+      "terms": [
+        "VF09",
+        "VF10",
+        "VF12",
+        "VF14"
+      ],
+      "spec": "Trois colonnes ou bandes : faits et transmission, hypothèses symboliques, décision de composition. Ne pas assigner une identité psychique à un personnage."
+    },
+    {
+      "id": "VF-M05",
+      "title": "Une interprétation reste révisable",
+      "terms": [
+        "VF06",
+        "VF07",
+        "VF09",
+        "VF13",
+        "VF14"
+      ],
+      "spec": "Hypothèse confrontée à des détails concordants et discordants, autres lectures possibles, retour à l'œuvre. Distinguer confirmation textuelle et résonance subjective."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Marie-Louise von Franz, An Introduction to the Interpretation of Fairy Tales (édition ancienne numérisée)",
+      "url": "https://s3.us-west-1.wasabisys.com/luminist/EB/U%20-%20V/von%20Franz%20-%20An%20Introduction%20to%20the%20Interpretation%20of%20Fairy%20Tales.pdf",
+      "status": "PDF indexé, 2229 lignes. Sommaire l.48–62, ch.II l.245–289, ch.III l.394–424 et 448–465, ch.IV l.470–537, ch.V l.691–718, ch.VI l.899–905 consultés par fenêtres. Capture indice 30 refusée (24,36 Mo). Édition et pagination à collationner ; pas de lecture intégrale."
+    },
+    {
+      "id": "S2",
+      "title": "Seattle Jung Society, Why Jungians Read Fairy Tales (extraits de l'édition révisée)",
+      "url": "https://jungseattle.org/wp-content/uploads/2023/08/Why-Jungians-Read-Fairy-Tales.pdf",
+      "status": "Feuille pédagogique reproduisant des extraits pp.37–44 ; totalité de la feuille et capture indice 0 vérifiées, pas monographie."
+    },
+    {
+      "id": "S3",
+      "title": "Grimm, Die drei Federn, 1819, KHM 63, pp.347–350",
+      "url": "https://de.wikisource.org/wiki/Die_drei_Federn_(1819)",
+      "status": "Transcription relue l.148–175, signalée doublement corrigée sur scans. Conte complet dans cette transcription ; fac-similé non collationné."
+    },
+    {
+      "id": "S4",
+      "title": "Grimm, Die drei Federn, 1857, KHM 63, pp.344–347",
+      "url": "https://de.wikisource.org/wiki/Die_drei_Federn_(1857)",
+      "status": "Métadonnées et ouverture l.144–163 consultées ; édition finale distincte ; fin à relire avant comparaison exhaustive."
+    },
+    {
+      "id": "S5",
+      "title": "MIT OpenCourseWare, Popular Culture and Narrative: Use and Abuse of the Fairy Tale (2015), notes critiques sur Von Franz",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-culture-and-narrative-use-and-abuse-of-the-fairy-tale-fall-2015/f4b0f9dfdedb7fe37514fbccdcaed487_MIT21L_430F15_Marie.pdf",
+      "status": "l.0–25, capture indice 0 vérifiée. Citations de la préface révisée pp.vii–ix distinctes des remarques critiques de l'enseignant. Ne pas prendre le commentaire pour une démonstration scientifique."
+    },
+    {
+      "id": "S6",
+      "title": "Jack Zipes, How the Grimm Brothers Saved the Fairy Tale (2015), Humanities / NEH",
+      "url": "https://www.neh.gov/humanities/2015/marchapril/feature/how-the-grimm-brothers-saved-the-fairy-tale",
+      "status": "l.60–79,102–127 consultées. Contrepoint historique sur édition, transmission, et contexte social."
+    },
+    {
+      "id": "S7",
+      "title": "The Interpretation of Fairy Tales, édition révisée, Shambhala",
+      "url": "https://www.shambhala.com/products/interpretation-of-fairy-tales-revised-edition",
+      "status": "Notice bibliographique, édition 1996 ; pas texte intégral."
+    },
+    {
+      "id": "S8",
+      "title": "Shadow and Evil in Fairy Tales, Shambhala",
+      "url": "https://www.shambhala.com/products/shadow-and-evil-in-fairy-tales-revised-edition",
+      "status": "Notice bibliographique, territoire suivant ; contenu non lu."
+    }
+  ],
+  "partition": {
+    "id": "VF-P01",
+    "title": "Une image, trois fonctions",
+    "setup": "Deux interprètes, une clé et une porte imaginaire ; scène fictive, sans récit intime.",
+    "passes": [
+      "Jouer une rencontre où la clé permet l'accès à un lieu attendu.",
+      "Rejouer avec la clé comme obstacle ou signe d'exclusion, sans changer l'objet.",
+      "Imaginer deux parallèles narratifs, puis revenir à la fonction exacte du geste dans chaque version."
+    ],
+    "review": "Décrire ce qui est visible, proposer deux interprétations compatibles ou incompatibles avec les détails, puis choisir une composition. L'image a-t-elle besoin d'une explication pour agir ?",
+    "limits": "Partition originale Atlas, non technique clinique de Von Franz ; aucune induction de souvenirs ni attribution de traits psychiques."
+  }
+}
