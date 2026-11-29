@@ -1,0 +1,684 @@
+{
+  "id": "bardo",
+  "version": "T07-V3d",
+  "status": "V3 conditionnelle : Figure, forces, diagramme, sensation et manifestations ; V2 ouverte ; aucune intégration",
+  "base": {
+    "path": "recherche/atlas3/bardo-v2-5j-candidat.json",
+    "sha": "0f8a9f6bcee5b4d6dfd1fc9bf22bfb90951310f0",
+    "terms": 135,
+    "maps": 65,
+    "sources": 56,
+    "partitions": 5,
+    "continuousPages": 83,
+    "manualPages": 194
+  },
+  "access": [
+    {
+      "title": "Édition française de Philippe Cornu, Trédaniel 2003",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb38978224z",
+      "isbn": "9782844454270",
+      "status": "Notice BnF l.55–69 et 93–104 vérifiée ; exemplaire papier en magasin, pas accès numérique confirmé."
+    },
+    {
+      "title": "Édition anglaise officielle",
+      "url": "https://wisdomexperience.org/product/natural-liberation/?attribute_pa_format=ebook",
+      "status": "eBook affiché à 19,99 USD dans le résultat ; aucun achat."
+    },
+    {
+      "title": "Open Library",
+      "url": "https://openlibrary.org/books/OL657472M/Natural_liberation",
+      "status": "l.65–79,215–228 : localisation seulement, prêt numérique non confirmé."
+    }
+  ],
+  "comparativeSources": [
+    {
+      "id": "C1",
+      "title": "Deleuze, L'immanence : une vie…, Philosophie 47, 1995, pp.3–7",
+      "url": "https://journals.sagepub.com/doi/10.1177/026327697014002002",
+      "status": "Notice de la traduction 1997, notes et bibliographie ; texte complet verrouillé."
+    },
+    {
+      "id": "C2",
+      "title": "Deleuze, Immanence: A Life, traduction Anne Boyman",
+      "url": "https://sites.google.com/view/philosophy-texts/20th-century/french-thinkers/gilles-deleuze/immanence-a-life",
+      "status": "Transcription anglaise l.17–52 lue ; source non éditoriale, à collationner avec original français."
+    },
+    {
+      "id": "C3",
+      "title": "Deleuze, Pure Immanence, extrait PDF",
+      "url": "https://www.after1968.org/app/webroot/uploads/deleuze-immanence.pdf",
+      "status": "Extraction l.0–96,98–124 ; trois captures 0–2 échouées ; extraction lacunaire près de la fin, recoupée par C2. Pas de vérification visuelle."
+    },
+    {
+      "id": "C4",
+      "title": "See et Bradley (dir.), Deleuze and Buddhism, Palgrave, 2016",
+      "url": "https://link.springer.com/book/10.1057/978-1-137-56706-2",
+      "status": "Sommaire et présentation l.75–147 ; livre non lu."
+    },
+    {
+      "id": "C5",
+      "title": "Simon Duffy, Deleuze, Spinoza and the Question of Reincarnation in the Mahāyāna Tradition",
+      "url": "https://link.springer.com/chapter/10.1057/978-1-137-56706-2_3",
+      "status": "Résumé, note 2 l.124–126 et bibliographie ; chapitre non lu. Corrélation différence/vacuité proposée, non argumentée dans ce chapitre selon la note."
+    },
+    {
+      "id": "C6",
+      "title": "Deleuze, L'immanence : une vie…, réédition bilingue Educação & Realidade 27(2), 2002, pp.10–18",
+      "url": "https://scispace.com/pdf/a-imanencia-uma-vida-3roymcpi9s.pdf",
+      "status": "Texte français pp.11,13,15,17, six notes et mention de publication originelle p.18 ; captures indices 1,3,5,7,8 réussies. Texte français intégral de la réédition consulté ; fac-similé de Philosophie 47 (1995) non obtenu."
+    },
+    {
+      "id": "C7",
+      "title": "Deleuze et Guattari, Qu'est-ce que la philosophie ?, Minuit 1991, chapitre 2",
+      "url": "https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_Qu_est_Ce_Que_La_Philosophie.pdf",
+      "status": "OCR français : fenêtres l.392–466,483–535,546–552,578–594,614–616 ; ch.4 l.887–892 repéré. Captures indices 19,24,29 échouées (timeout, 502, taille). Lecture ciblée, non chapitre intégral. Pagination imprimée pp.38–59, repères à vérifier visuellement."
+    },
+    {
+      "id": "C8",
+      "title": "Mipham, Une Lampe qui dissipe les ténèbres (1906), Lotsawa House, traduction française",
+      "url": "https://www.lotsawahouse.org/fr/tibetan-masters/mipham/lamp-to-dispel-darkness",
+      "status": "Texte l.29–95 consulté, trois instructions et colophon ; ne pas confondre avec le cycle Karma Lingpa. Original non collationné."
+    },
+    {
+      "id": "C9",
+      "title": "Deleuze, Différence et répétition, PUF 1968, extrait numérique français",
+      "url": "https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf",
+      "status": "Ch.III pp.174–176,182,188–190 par extraction l.1703–1725,1788–1792,1848–1874 ; capture indice 182 échouée (taille). Extraction indexée ne couvre pas IV–V ; aucune lecture intégrale. V3c : ch.II, fenêtres l.941–970,985–1000,1055–1098,1158,1176–1206 (pp.96–99,102–103,108–112,118–122 environ selon pagination imprimée visible). Captures indices 96,110,120 échouées (25,8 Mo). Pas de lecture continue."
+    },
+    {
+      "id": "C10",
+      "title": "Différence et répétition, notes de lecture provisoires hébergées par Université de Tokyo",
+      "url": "https://www.l.u-tokyo.ac.jp/philosophy/pdf/deleuze_dr.pdf",
+      "status": "Citations et résumés, non édition primaire : l.1470–1488,2039–2044,2150–2169,2313–2328,2428–2452,2494–2498,2571–2586. Captures indices zéro 47 et 58 réussies. Typos et lacunes ; citations à collationner."
+    },
+    {
+      "id": "C11",
+      "title": "John Protevi, recension de Peter Hallward, Out of This World",
+      "url": "https://ndpr.nd.edu/reviews/out-of-this-world-deleuze-and-the-philosophy-of-creation/",
+      "status": "Recension l.46–79 lue ; repères DR pp.314–327, notamment 317,323–325. Interprétation secondaire et débat, pas lecture de Hallward."
+    },
+    {
+      "id": "C12",
+      "title": "Deleuze, La méthode de dramatisation, séance du 28 janvier 1967",
+      "url": "https://www.sofrphilo.fr/la-methode-de-dramatisation/",
+      "status": "Notice institutionnelle l.35–40, séance vérifiée ; argument initial repéré dans résultat d'une réédition de L'île déserte, non texte intégral. V3b-bis : notice officielle recontrôlée l.35–40 ; C14–15 témoins textuels retrouvés, lecture ciblée de la conférence et discussion."
+    },
+    {
+      "id": "C13",
+      "title": "Deleuze, Difference and Repetition, traduction Paul Patton",
+      "url": "https://static1.squarespace.com/static/619c221f6addfe04124c8b97/t/66b1351393c2f87f002b8518/1722889504635/Deleuze_Difference%2Band%2BRepetition%2Bby%2BGilles%2BDeleuze.pdf",
+      "status": "Extraits indexés l.1538–1545,1593–1596,1648,1845–1867 ; consultation ciblée de la traduction, extraction ne couvre pas le livre entier."
+    },
+    {
+      "id": "C14",
+      "title": "Deleuze, La méthode de dramatisation, dans L'île déserte et autres textes, Minuit 2002, éd. David Lapoujade",
+      "url": "https://altanweeri.net/wp-content/uploads/2025/11/LIle-deserte.-Textes-et-entretiens-1953-1974-Gilles-Deleuze-Z-Library-1.pdf",
+      "status": "Témoin numérique non authentifié ; couverture PDF indice 0 vérifiée, texte et débat par fenêtres l.1348–1430,1445–1587,1591–1620. Fenêtres non continues ; pas de lecture intégrale ni collation de chaque page, aucune reproduction du document. Original Bulletin SFP 61(3), 1967, pp.89–118."
+    },
+    {
+      "id": "C15",
+      "title": "Deleuze, The Method of Dramatization, transcription anglaise",
+      "url": "https://inquietando.wordpress.com/textos-2/the-method-of-dramatization-by-gilles-deleuze/",
+      "status": "Fenêtres l.4–48,75–99,133–153,202–214,265–283,325–337,357–376. Traduction non authentifiée, recoupement ciblé, pas lecture intégrale."
+    },
+    {
+      "id": "C16",
+      "title": "Deleuze, Différence et répétition, PUF, témoin OCR français",
+      "url": "https://fr.scribd.com/document/703769399/DELEUZE-Diffe-rence-et-Re-pe-tition-Presses-Universitaires-de-France-PUF-2000",
+      "status": "OCR public non authentifié : l.11808–11841 (269–270),11964–11984,12021–12043,12086–12119,12506–12531 (fin IV/début V),13919–13937 (317),13983–13994,14156–14218 (322–324),14272–14325 (325–326). Passages primaires retrouvés, pas collation visuelle ni lecture intégrale."
+    },
+    {
+      "id": "C17",
+      "title": "Deleuze, Logique du sens, Minuit 1969, séries XXI–XXIII",
+      "url": "https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf",
+      "status": "OCR français, séries XXI pp.174–179, XXII pp.188–189 (fin ciblée), XXIII pp.190–196 ; fenêtres l.1864–1932,2015–2104. Captures indices 175,190 échouées (52,2 Mo). Pagination imprimée repérée dans OCR ; pas fac-similé vérifié, ni lecture continue de l'ensemble du livre."
+    },
+    {
+      "id": "C18",
+      "title": "Deleuze, Francis Bacon. Logique de la sensation, 1981, réédition Seuil",
+      "url": "https://www.rodoni.ch/A9/deleuze-bacon.pdf",
+      "status": "OCR français, ch.VI l.823–901,909–934 ; VIII l.1392–1450,1510–1543,1573–1606 ; IX l.1607–1638 ; XII l.2456–2532 ; XVII l.4159–4225 ; sommaire l.4480–4514. Captures indices zéro 0,20,29,47 échouées (13,4 Mo) ; lecture ciblée, non chapitre entier ni édition critique."
+    },
+    {
+      "id": "C19",
+      "title": "Deleuze, Sur la peinture, cours 31 mars–2 juin 1981, transcription française révisée 2023",
+      "url": "https://deleuze.cla.purdue.edu/wp-content/uploads/2017/11/Sur-la-Peinture-31-Mars-2-Juin-1981-Revise-2023-2.pdf",
+      "status": "Fenêtres l.253–279 (diagramme),434–436,465–474,481–493 (fait pictural et forces),1054–1059. Captures réussies indices 21,22,38,39 = pp.22–23 et 39–40. Pas d'audio écouté ni séminaire intégral lu."
+    },
+    {
+      "id": "C20",
+      "title": "The Deleuze Seminars, Painting and the Question of Concepts, lecture 01, 31 mars 1981",
+      "url": "https://deleuze.cla.purdue.edu/lecture/lecture-01/",
+      "status": "Passages anglais sur diagramme et singularité stylistique, notice des révisions et de l'édition Lapoujade 2023. Traduction du même cours, pas témoin doctrinal indépendant."
+    }
+  ],
+  "rechecks": [
+    {
+      "source": "S21",
+      "scope": "Mipham, l.27–63, traduction intégrale courte, bibliographie l.64–74."
+    },
+    {
+      "source": "S44",
+      "scope": "p.126, PDF indice 4, capture réussie."
+    },
+    {
+      "source": "S47",
+      "scope": "p.177, PDF indice 3, capture réussie."
+    },
+    {
+      "source": "S13/S21",
+      "scope": "Version française de Vincent Thibault 2024, d'après Pearcey 2016, l.27–69, texte complet et édition tibétaine indiquée vol.32 pp.368–370. Même texte que S21, non témoin indépendant."
+    },
+    {
+      "source": "C8",
+      "scope": "Mipham, Une Lampe qui dissipe les ténèbres : passage sur distinction torpeur et reconnaissance non dualiste, contrôle ciblé."
+    },
+    {
+      "source": "C8",
+      "scope": "Mipham, l.51–66 : nature intemporelle, distinction du vide mental et rigpa, clarté avec/sans saisie et familiarisation."
+    },
+    {
+      "source": "S20",
+      "scope": "Minling Terchen, l.110–120 vérifiées directement : durée contemplative, jours humains, activation des tendances et possibilité de réorientation dans un cadre doctrinal. https://www.lotsawahouse.org/tibetan-masters/minling-terchen/liberation-upon-hearing"
+    },
+    {
+      "source": "S2",
+      "scope": "Cinquième strophe, l.175–206 par fenêtres : manifestation de la présence éveillée et peur des figures ; traduction française de Vincent Thibault d'après Pearcey. Aucun nouveau passage continu de S31."
+    }
+  ],
+  "axes": [
+    {
+      "id": "BC01",
+      "title": "Fondement et plan d'immanence",
+      "terms": [
+        "BT13",
+        "BT20",
+        "BT112",
+        "BT124"
+      ],
+      "evidence": [
+        "S21 l.29–50",
+        "S44 p.126",
+        "C2 l.17–27",
+        "C6 pp.11,13",
+        "C7 ch.2 l.392–466,483–535,614–616",
+        "C8 l.35–73",
+        "S13 l.29–50"
+      ],
+      "claim": "Comparaison de quatre problèmes distincts : non-substantialité, statut de la connaissance, pluralité des plans, fonction de la pratique. La conscience est coextensive de droit au champ chez Deleuze 1995 mais ne le définit pas ; Mipham caractérise rigpa par une connaissance non dualiste et non fabriquée. Dans QPh, chaque plan philosophique sélectionne des mouvements, tandis que LE plan est non-pensé immanent à chacun. Ne pas attribuer de dualisme à Mipham, ni assimiler le plan à un état de conscience, ni déclarer le Dzogchen transcendant par le seul mot fondement."
+    },
+    {
+      "id": "BC02",
+      "title": "Reconnaissance et production de nouveauté",
+      "terms": [
+        "BT12",
+        "BT33",
+        "BT36",
+        "BT117",
+        "BT129"
+      ],
+      "evidence": [
+        "S44 p.126",
+        "S47 p.177",
+        "C2 l.39–42",
+        "C9 pp.174–190 (passages)",
+        "C10 indices 47,58",
+        "C11 l.60–69",
+        "C14 exposé et débat ciblés",
+        "C16 pp.269–270,317,323,325–326"
+      ],
+      "claim": "Reconnaître la nature et cultiver la voie ne se confondent pas avec l'actualisation de singularités. Ne pas affirmer que la tradition nie toute transformation conventionnelle, ni que le virtuel est un stock de possibles."
+    },
+    {
+      "id": "BC03",
+      "title": "Singularité impersonnelle et non-soi",
+      "terms": [
+        "BT19",
+        "BT43",
+        "BT123"
+      ],
+      "evidence": [
+        "C2 l.28–37",
+        "S21 l.29–49",
+        "C10 l.2571–2586",
+        "C11 l.49–53"
+      ],
+      "claim": "Le desserrement de l'identification au moi est un problème commun, non une identité entre anātman et singularisation. À confronter avec Nāgārjuna et Différence et répétition."
+    },
+    {
+      "id": "BC04",
+      "title": "Transition et événement",
+      "terms": [
+        "BT01",
+        "BT08",
+        "BT10",
+        "BT78",
+        "BT134"
+      ],
+      "evidence": [
+        "C2 l.28–34",
+        "S2 et S20 selon V2",
+        "C14 l.1525–1529",
+        "C9 ch.II passages pp.96–122",
+        "C17 séries XXI et XXIII, pp.174–179,190–196",
+        "S20 l.110–120"
+      ],
+      "claim": "Le seuil de la mort chez Dickens sert à penser une vie qui n'est pas limitée à ce seuil ; les bardos relèvent d'une typologie et d'une cosmologie de la libération. Aucune conclusion de survie individuelle chez Deleuze."
+    },
+    {
+      "id": "BC05",
+      "title": "Sentir comme passage",
+      "terms": [
+        "BT37",
+        "BT82",
+        "BT122",
+        "BT133"
+      ],
+      "evidence": [
+        "C2 l.17–19",
+        "S21 l.30–36",
+        "C18 ch.VI,VIII,IX,XII,XVII (passages)",
+        "C19 pp.22–23,39–40",
+        "S2 l.175–206"
+      ],
+      "claim": "L'exemple théâtral d'un changement de rythme entre deux partenaires permet d'interroger la variation de puissance, non de prouver une doctrine bouddhique. Distinguer affect, sensation et sentiment à partir des textes ultérieurs."
+    },
+    {
+      "id": "BC06",
+      "title": "Éthique et effets",
+      "terms": [
+        "BT28",
+        "BT40",
+        "BT50",
+        "BT75",
+        "BT130",
+        "BT135"
+      ],
+      "evidence": [
+        "S47 p.177",
+        "C2 l.28–32",
+        "C17 pp.177–179,188–189"
+      ],
+      "claim": "La conduite et les effets sur autrui ne peuvent être effacés par une expérience de non-saisie. La neutralité de l'événement dans le texte de Deleuze ne vaut pas indifférence morale ; éthique spinoziste à lire avant synthèse."
+    }
+  ],
+  "next": "V3e : éthique immanente, affect et puissance (Spinoza, philosophie pratique ; Éthique III–IV), percept/affect dans Qu'est-ce que la philosophie ?, compassion, non-saisie et responsabilité. Le PDF de QPh n'a pas pu être rouvert (taille), chapitre 7 non étudié dans V3d ; éviter de déclarer le volet affect achevé. V2 Natural Liberation ouverte. V4 unification après audit.",
+  "findingsV3a": [
+    {
+      "id": "BC01a",
+      "title": "Décentrement sans identité doctrinale",
+      "refs": [
+        "BT13",
+        "BT20",
+        "BT123"
+      ],
+      "source": "C6 p.11 ; S13 l.29–49",
+      "analysis": "Le décentrement du moi n'implique pas une même théorie de la connaissance. Le champ transcendantal n'est pas un contenu mental vécu, même si la conscience lui est coextensive de droit. Rigpa est caractérisé par une connaissance de sa nature sans séparation dualiste."
+    },
+    {
+      "id": "BC01b",
+      "title": "Fondement et instauration",
+      "refs": [
+        "BT112",
+        "BT124",
+        "BT129"
+      ],
+      "source": "C7 l.445–466,533–535,614–616 ; C8 l.51–54,88–92",
+      "analysis": "Nature non produite et familiarisation sont distinguées chez Mipham. Chez Deleuze-Guattari, chaque plan philosophique est instauré, sélectif et variable, mais LE plan absolu ne se réduit pas à une invention arbitraire de la personne. Ne pas opposer grossièrement découverte et fabrication."
+    },
+    {
+      "id": "BC01c",
+      "title": "Indétermination, vacuité et chaos",
+      "refs": [
+        "BT20",
+        "BT38",
+        "BT112"
+      ],
+      "source": "C7 l.462–466 ; S13 l.38–50",
+      "analysis": "Le chaos se caractérise par une vitesse de disparition des déterminations, non par l'absence de déterminations ; la vacuité concerne l'absence d'existence intrinsèque, non une vitesse de dissolution. Problèmes hétérogènes."
+    },
+    {
+      "id": "BC01d",
+      "title": "Expérience non conceptuelle et création des concepts",
+      "refs": [
+        "BT31",
+        "BT33",
+        "BT118"
+      ],
+      "source": "C7 l.392–400,445–458 ; C8 l.51–73",
+      "analysis": "La compréhension préphilosophique du plan n'est pas une certification contemplative ; elle ne dispense pas de créer les concepts. Chez Mipham, la reconnaissance doit être distinguée de la torpeur et de la saisie d'un état de clarté ; il ne s'agit pas d'un programme de création conceptuelle."
+    },
+    {
+      "id": "BC01e",
+      "title": "Épreuve du sentir en situation",
+      "refs": [
+        "BT75",
+        "BT82",
+        "BT117",
+        "BT130",
+        "BT135"
+      ],
+      "source": "Hypothèse Atlas issue de BC01a–d",
+      "analysis": "Distinguer ce qu'un acteur perçoit déjà mais n'avait pas remarqué, ce que la modification de la relation produit effectivement et la manière dont il interprète ces différences. Un changement peut comprendre ces trois opérations à la fois. Aucun des trois ne suffit à conclure à une nature éveillée."
+    }
+  ],
+  "findingsV3b": [
+    {
+      "id": "BC02a",
+      "title": "Récognition, reconnaissance, rencontre",
+      "refs": [
+        "BT12",
+        "BT13",
+        "BT31",
+        "BT33",
+        "BT123"
+      ],
+      "source": "C9 pp.174–176,182,188–190 ; C8",
+      "analysis": "La récognition suppose l'accord des facultés sur l'identité de l'objet ; Deleuze critique sa promotion en modèle de pensée, pas son usage ordinaire. La reconnaissance Dzogchen ne vise pas l'identité d'un objet ; la rencontre deleuzienne fait naître un problème et un exercice discordant des facultés, non une reconnaissance du fondement."
+    },
+    {
+      "id": "BC02b",
+      "title": "Virtuel et possible : une différence de statut",
+      "refs": [
+        "BT112",
+        "BT124",
+        "BT129",
+        "BT133"
+      ],
+      "source": "C10 indice 47, DR pp.269–276 à collationner",
+      "analysis": "Le virtuel est réel sans être actuel : rapports différentiels et singularités, non catalogue de scénarios ni essence cachée. L'actualisation procède par différenciation et ne ressemble pas à une copie. La nature primordiale du Dzogchen ne se confond pas avec ce registre problématique."
+    },
+    {
+      "id": "BC02c",
+      "title": "Différentiation, individuation, dramatisation, différenciation",
+      "refs": [
+        "BT35",
+        "BT53",
+        "BT112",
+        "BT129",
+        "BT135"
+      ],
+      "source": "C10 indices 47,58 ; C11 l.60–69 (DR 317,323–325)",
+      "analysis": "Quatre fonctions selon l'ordre des raisons : détermination virtuelle, champ/processus intensif d'individuation, dynamismes spatio-temporels, actualisation en qualités et étendues. Ne pas lire comme quatre étapes linéaires ni identifier virtuel et intensif. Intensité individuante = différence constitutive d'une genèse, pas force d'émotion."
+    },
+    {
+      "id": "BC02d",
+      "title": "Apprentissage et familiarisation",
+      "refs": [
+        "BT33",
+        "BT118",
+        "BT130",
+        "BT135"
+      ],
+      "source": "C13 l.1845–1867 ; C10 l.1470–1488 ; S47 p.177",
+      "analysis": "Chez Deleuze, apprendre engage la compréhension du problème et la transformation des capacités ; le chemin d'apprentissage n'est pas entièrement prévisible. La familiarisation Dzogchen vise la continuité de la reconnaissance. Proximité pratique sans finalité commune. La violence de la rencontre est un concept, pas permission de brutaliser un élève."
+    },
+    {
+      "id": "BC03a",
+      "title": "Singularité préindividuelle et absence de soi",
+      "refs": [
+        "BT19",
+        "BT43",
+        "BT123"
+      ],
+      "source": "C10 l.2438–2452,2571–2586 ; C11 l.49–53",
+      "analysis": "Dépasser le moi constitué ne supprime pas la singularité : individu et champ préindividuel demeurent distincts. Ne pas identifier la genèse de l'individu à anātman ou à une fusion dans un universel. Le débat sur le statut ontologique de l'intensif reste ouvert."
+    },
+    {
+      "id": "BC02e",
+      "title": "Conséquence scénique : faire varier les conditions",
+      "refs": [
+        "BT37",
+        "BT75",
+        "BT82",
+        "BT133",
+        "BT135"
+      ],
+      "source": "Hypothèse Atlas à partir de BC02a–d",
+      "analysis": "Deux partenaires rejouent une phrase en variant une seule relation (distance ou rythme, selon accord préalable). Observer ce qui apparaît, ce qui change effectivement dans l'action, ce qui est interprété. La situation dramatique ne se réduit pas à l'intention initiale ni à l'émotion amplifiée. Exemple profane, non expérimentation ontologique ni technique de méditation."
+    }
+  ],
+  "findingsV3bBis": [
+    {
+      "id": "BC02f",
+      "title": "Dramatisation et conditions génétiques",
+      "refs": [
+        "BT33",
+        "BT37",
+        "BT75",
+        "BT82",
+        "BT133"
+      ],
+      "source": "C14 l.1372–1377,1491–1497 ; C16 l.14179–14207",
+      "analysis": "La dramatisation désigne des déterminations dynamiques préextensives et préqualitatives, pas une mise en scène volontaire de l'Idée. Deleuze applique lui-même le terme à une colère dans la discussion. Hypothèse Atlas : étudier rythme, distance et réponse du partenaire plutôt que postuler un contenu affectif à exprimer ; ne pas prétendre observer directement le virtuel."
+    },
+    {
+      "id": "BC02g",
+      "title": "Distinct-obscur et clair-confus",
+      "refs": [
+        "BT13",
+        "BT20",
+        "BT115",
+        "BT117",
+        "BT122"
+      ],
+      "source": "C14 l.1354–1355 ; C16 l.12086–12119,14272–14325 ; C8 l.51–66",
+      "analysis": "L'Idée virtuelle est déterminée sans être une représentation actuelle ; l'individu exprime clairement certains rapports et confusément les autres. Chez Mipham, la clarté contemplative est distinguée de la saisie d'une expérience. Ces usages de clarté, obscurité et confusion ne sont pas commensurables ; l'obscur deleuzien n'est pas l'ignorance religieuse."
+    },
+    {
+      "id": "BC03b",
+      "title": "Sujets-ébauches et non-soi",
+      "refs": [
+        "BT19",
+        "BT43",
+        "BT123",
+        "BT124"
+      ],
+      "source": "C14 l.1390–1395,1491–1497 ; C15 l.133–149",
+      "analysis": "Le sujet larvaire est corrélatif de dynamismes génétiques que le sujet constitué ne soutient pas nécessairement ; il ne désigne ni un stade spirituel, ni l'absence de soi substantiel, ni un état à rechercher. Les capacités et limites des acteurs constitués doivent être respectées."
+    },
+    {
+      "id": "BC04a",
+      "title": "Dynamismes et pluralité des espaces-temps",
+      "refs": [
+        "BT78",
+        "BT125",
+        "BT134"
+      ],
+      "source": "C14 l.1525–1529 ; C16 l.11981–11983",
+      "analysis": "Dans sa réponse à Jacques Merleau-Ponty, Deleuze insiste sur la variabilité des compositions spatiales et temporelles de l'actualisation. Ce point ouvre V3c ; aucun rapprochement immédiat avec le présent primordial ou les durées du bardo."
+    },
+    {
+      "id": "BC02h",
+      "title": "Communication des disparates et singularisation",
+      "refs": [
+        "BT25",
+        "BT37",
+        "BT53",
+        "BT89",
+        "BT135"
+      ],
+      "source": "C14 l.1384,1390–1395 ; C16 l.13919–13937",
+      "analysis": "Le précurseur sombre appartient à la théorie de la mise en communication de séries disparates. Il n'est ni un signe occulté ni une causalité magique. La lecture du champ intensif comme registre autonome demeure une question exégétique. L'ordre des raisons est confirmé par le texte français p.323 ; il n'est pas une recette de développement."
+    }
+  ],
+  "findingsV3c": [
+    {
+      "id": "BC04b",
+      "title": "Habitude constituante et tendances karmiques",
+      "refs": [
+        "BT29",
+        "BT53",
+        "BT130"
+      ],
+      "source": "C9 pp.96–99,102–103 ; S20 l.114–116",
+      "analysis": "La contraction passive constitue le présent vivant et son attente ; bag chags désigne des tendances qui conditionnent les apparitions et la conduite, dans une cosmologie karmique. Comparer les effets de répétition sans identifier les statuts génétiques ni présupposer des vies antérieures."
+    },
+    {
+      "id": "BC04c",
+      "title": "Passé pur et remémoration",
+      "refs": [
+        "BT18",
+        "BT73",
+        "BT125",
+        "BT130"
+      ],
+      "source": "C9 pp.108–112 ; S18 et S20 selon V2",
+      "analysis": "La mémoire transcendantale fonde le passage du présent ; le passé pur n'est ni souvenir conscient ni mémoire de vies passées. La remémoration du Bardo rend disponible une instruction ou une reconnaissance ; elle ne désigne pas l'être du passé bergsonien."
+    },
+    {
+      "id": "BC04d",
+      "title": "Césure, éternel retour et renaissance",
+      "refs": [
+        "BT08",
+        "BT10",
+        "BT43",
+        "BT89",
+        "BT129"
+      ],
+      "source": "C9 pp.119–122 ; S20 l.113–120",
+      "analysis": "La troisième synthèse redistribue l'avant et l'après à partir d'une césure et affirme l'autonomie du nouveau, plutôt que le retour de l'identité. La renaissance karmique appartient à une autre doctrine de continuité et de libération. Une rupture biographique n'est pas automatiquement la troisième synthèse."
+    },
+    {
+      "id": "BC04e",
+      "title": "Chronos, Aiôn et temporalités contemplatives",
+      "refs": [
+        "BT78",
+        "BT125",
+        "BT134"
+      ],
+      "source": "C17 pp.190–196 ; S20 l.112–115",
+      "analysis": "Chronos est temps corporel des présents relatifs ; Aiôn est division du présent en passé-futur, temps des événements incorporels, avec instant sans épaisseur. Distinguer bon Chronos et subversion du présent, et l'instant opératoire d'Aiôn. Le jour méditatif du Bardo est relatif à la familiarisation, non identique à Aiôn ; le présent primordial n'est pas son instant."
+    },
+    {
+      "id": "BC04f",
+      "title": "Événement, effectuation et contre-effectuation",
+      "refs": [
+        "BT37",
+        "BT75",
+        "BT82",
+        "BT96",
+        "BT100"
+      ],
+      "source": "C17 pp.174–179,188–189,196",
+      "analysis": "L'événement est le sens exprimé, distinct sans être séparé de l'état de choses où il s'effectue ; contre-effectuer revient à dégager cette dimension sans nier l'effectuation. L'acteur figure un opérateur de cette différence, pas une conscience contemplative. Ne pas assimiler à la reconnaissance de la dharmatā."
+    },
+    {
+      "id": "BC06a",
+      "title": "Impersonnalité et responsabilité",
+      "refs": [
+        "BT28",
+        "BT40",
+        "BT50",
+        "BT75"
+      ],
+      "source": "C17 pp.177–179 ; BT40 et BT75 selon V2",
+      "analysis": "L'impersonnalité de l'événement ne déresponsabilise pas l'auteur d'un tort. La critique de l'oppression à la fin de la série XXI interdit une lecture comme simple résignation. L'Atlas ne prescrit ni acceptation obligatoire du malheur, ni mise en danger pour accéder à un événement."
+    },
+    {
+      "id": "BC04g",
+      "title": "Partition candidate : rejouer une attente",
+      "refs": [
+        "BT73",
+        "BT75",
+        "BT82",
+        "BT130",
+        "BT135"
+      ],
+      "source": "Proposition Atlas, distincte de C9 et C17",
+      "analysis": "Une scène fictive : deux partenaires jouent la réception d'un message ordinaire attendu, puis modifient les pauses et la formulation. Observer habitudes d'attente, durée matérielle et sens de l'événement scénique. Ne pas confondre variations dramaturgiques et synthèses transcendantales, ne pas simuler la mort ni rejouer un traumatisme. Candidat à V4, non ajouté aux cinq partitions du registre."
+    }
+  ],
+  "findingsV3d": [
+    {
+      "id": "BC05a",
+      "title": "Sensation et Figure",
+      "refs": [
+        "BT37",
+        "BT82",
+        "BT83",
+        "BT133"
+      ],
+      "source": "C18 ch.VI pp.39–42, l.823–901",
+      "analysis": "Le rapport entre sentant et senti engage le corps et la rencontre ; la Figure est la forme rapportée à la sensation, non à la seule représentation. Une sensation n'est pas simplement un sentiment nommé, ni rigpa. Ne pas convertir le vocabulaire du système nerveux de Deleuze en résultat neuroscientifique."
+    },
+    {
+      "id": "BC05b",
+      "title": "Force et déformation",
+      "refs": [
+        "BT14",
+        "BT25",
+        "BT37",
+        "BT82",
+        "BT83"
+      ],
+      "source": "C18 ch.VIII pp.57–59 ; C19 pp.39–40",
+      "analysis": "La force conditionne le sensible sans lui être identique ; la déformation picturale rend perceptible un rapport de forces. Les manifestations religieuses de la dharmatā ne sont pas des forces picturales ou physiques. Un corps scénique immobile peut composer l'attente, la résistance ou la pesanteur sans les illustrer."
+    },
+    {
+      "id": "BC05c",
+      "title": "Violence de la sensation et sensationnel",
+      "refs": [
+        "BT27",
+        "BT40",
+        "BT82",
+        "BT135"
+      ],
+      "source": "C18 ch.VI l.909–924, ch.VIII l.1510–1543,1573–1590",
+      "analysis": "Deleuze distingue puissance de la peinture et spectacle violent. Dans le Bardo, les formes courroucées participent à une doctrine de la reconnaissance ; ne pas les réduire à un choc esthétique. L'Atlas n'exige ni terreur, ni exposition traumatique, ni violence exercée sur l'acteur."
+    },
+    {
+      "id": "BC05d",
+      "title": "Diagramme localisé et émergence",
+      "refs": [
+        "BT25",
+        "BT53",
+        "BT116",
+        "BT133",
+        "BT135"
+      ],
+      "source": "C18 ch.XII l.2456–2528, ch.XVII l.4185–4204 ; C19 l.253–279 ; C20",
+      "analysis": "Le diagramme est une opération picturale qui perturbe localement des coordonnées préexistantes et doit déboucher sur de nouveaux rapports. Il ne garantit pas la réussite et n'est ni carte conceptuelle ni mandala rituel. Transposition scénique : une variation limitée, avec possibilité de retour, suivie d'un travail de composition."
+    },
+    {
+      "id": "BC05e",
+      "title": "Résonance et composition collective",
+      "refs": [
+        "BT75",
+        "BT82",
+        "BT83",
+        "BT133"
+      ],
+      "source": "C18 ch.IX p.65, l.1607–1638",
+      "analysis": "La coexistence de figures peut être composée par des rapports de sensation sans narration comme principe exclusif. Hypothèse Atlas : la relation entre partenaires peut former une qualité sensible qui ne se réduit pas aux intentions individuelles. Ne pas déduire une fusion psychique ou une conscience commune."
+    },
+    {
+      "id": "BC05f",
+      "title": "Manifestation reconnue et sensation composée",
+      "refs": [
+        "BT09",
+        "BT12",
+        "BT14",
+        "BT20",
+        "BT77",
+        "BT112",
+        "BT131"
+      ],
+      "source": "S2 l.175–206 ; C18 ch.VIII l.1392–1416 ; C19 p.39",
+      "analysis": "Karma Lingpa situe les manifestations dans l'horizon de reconnaissance de la présence éveillée. La peinture deleuzienne compose une sensation qui rend perceptibles ses conditions. La puissance expressive du Dzogchen ne se confond ni avec l'affect spinoziste ni avec la Figure. Aucun jugement sur la vérité des croyances à partir de leur efficacité artistique."
+    },
+    {
+      "id": "BC05g",
+      "title": "Partition candidate : une posture, plusieurs rapports",
+      "refs": [
+        "BT37",
+        "BT75",
+        "BT82",
+        "BT133",
+        "BT135"
+      ],
+      "source": "Proposition Atlas à partir de BC05a–f",
+      "analysis": "Deux partenaires choisissent un geste simple (tendre une feuille). Jouer avec pauses et positions initiales convenues ; faire varier un seul paramètre à la fois ; garder ou écarter la variation selon les rapports qu'elle produit. Pas d'effort forcé, de contact imposé, ni de consigne d'éprouver une émotion déterminée. Observation : ce qui est représenté, ce qui devient sensible, ce qui change dans la relation. Candidate V4, non ajoutée aux cinq partitions du registre."
+    }
+  ]
+}
