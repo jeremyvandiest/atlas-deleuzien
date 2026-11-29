@@ -1064,7 +1064,7 @@
       h=185;c='Dans Plume, le décalage entre événements et réponses est un principe dramaturgique, non un modèle de conduite.';
       b+=line(18,130,266,130)+line(18,12,18,130)+path('M24 113 L100 91 L176 58 L258 25',stGold,3)+path('M24 117 H258',stStroke,3);
       [24,100,176,258].forEach((x,i)=>b+=dot(x,[113,91,58,25][i],4,stGold)+dot(x,117,4,stStroke));
-      b+=txt(140,16,'Événements',true)+txt(93,106,'Réponse stable')+txt(140,155,'Suite du récit')+txt(140,174,'Schéma qualitatif');break;
+      b+=txt(140,16,'Événements',true)+txt(210,105,'Réponse stable')+txt(140,155,'Suite du récit')+txt(140,174,'Schéma qualitatif');break;
     case 'MI-M15':
       h=244;c='Le récit de rêve implique remémoration, sélection et composition ; les liens ne sont pas des causalités établies.';
       b+=box(4,5,132,57,['Situation diurne'])+box(144,5,132,57,['Rêve remémoré'],true)+line(136,33,144,33,true)+line(210,62,140,86,true)+box(12,86,256,58,['Note','Sélection de fragments'])+siArrow(140,144,140,168)+box(12,168,256,62,['Récit écrit','Reprise et ajouts'],true);break;
