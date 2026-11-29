@@ -1,0 +1,2153 @@
+{
+  "id": "bardo",
+  "author": "Bardo Thödol / Karma Lingpa",
+  "version": "T07-V2.3e",
+  "status": "Recherche cumulative non intégrée ; ch.1–11 couverts en traduction, V2.4 prochaine ; V3 suspendue",
+  "terms": [
+    {
+      "id": "BT01",
+      "term": "Bardo (bar do)",
+      "definition": "Dans ce corpus, état intermédiaire ou transition située, au sens religieux tibétain.",
+      "example": "Le rêve et le mourir sont distingués comme deux situations de transition.",
+      "distinction": "Ne pas appeler automatiquement bardo toute crise ou émotion ; six catégories doctrinales, non six étapes universelles.",
+      "source": "S1–S3",
+      "related": [
+        "BT02",
+        "BT05",
+        "BT06",
+        "BT07",
+        "BT08",
+        "BT09",
+        "BT10",
+        "BT78"
+      ]
+    },
+    {
+      "id": "BT02",
+      "term": "Karling Zhitro",
+      "definition": "Cycle associé à Karma Lingpa, dont dérive l'anthologie courte de la Grande Libération par l'écoute. L'édition Dorje traduit cette compilation et deux textes supplémentaires.",
+      "example": "Distinguer la collection religieuse et une édition traduite de quelques-uns de ses textes.",
+      "distinction": "Le cycle n'est pas un traité occidental unique ; ne pas affirmer que le volume Penguin épuise toutes les traditions du cycle.",
+      "source": "S3; S5; S16; S18 PDF 38–41,47–49",
+      "related": [
+        "BT01",
+        "BT03",
+        "BT04",
+        "BT11"
+      ]
+    },
+    {
+      "id": "BT03",
+      "term": "Terma et tertön",
+      "definition": "Dans la tradition Nyingma, enseignement-trésor révélé et personne qui le découvre ou le transmet comme tel.",
+      "example": "Karma Lingpa est nommé comme révélateur du cycle.",
+      "distinction": "Catégorie de transmission traditionnelle ; distinguer attribution, révélation et histoire attestée. Pas preuve de provenance surnaturelle.",
+      "source": "S3; S4",
+      "related": [
+        "BT02",
+        "BT04",
+        "BT11"
+      ]
+    },
+    {
+      "id": "BT04",
+      "term": "Transmission et édition",
+      "definition": "Distinction Atlas entre autorité de la tradition, histoire des rédactions, traduction et interprétation éditoriale. La compilation courte a sa propre histoire, différente du cycle étendu.",
+      "example": "Dawa-Samdup traduit, Evans-Wentz compile et annote ; Dorje traduit dans un autre projet.",
+      "distinction": "Ne pas attribuer les commentaires de l'éditeur au texte tibétain ; histoire Jung à vérifier séparément.",
+      "source": "S5–S12; S16–S18, PDF 37–49",
+      "related": [
+        "BT02",
+        "BT03",
+        "BT11",
+        "BT15",
+        "BT49",
+        "BT50"
+      ]
+    },
+    {
+      "id": "BT05",
+      "term": "Bardo de cette vie (skye gnas)",
+      "definition": "Cadre de l'existence présente, orienté par l'apprentissage du Dharma.",
+      "example": "La première strophe place étude, réflexion et méditation au premier plan.",
+      "distinction": "Pas programme de productivité ou injonction à l'urgence ; vie et pratique situées dans une tradition.",
+      "source": "S2 l.31–63",
+      "related": [
+        "BT01",
+        "BT06",
+        "BT07",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT06",
+      "term": "Bardo du rêve (rmi lam)",
+      "definition": "État du rêve pris comme domaine de reconnaissance et de pratique dans la tradition.",
+      "example": "Le texte distingue le rêve de l'expérience ordinaire de veille.",
+      "distinction": "Ne pas confondre rêve lucide, interprétation psychologique et réalisation bouddhique ; aucun exercice de sommeil induit.",
+      "source": "S2 l.67–99",
+      "related": [
+        "BT01",
+        "BT05",
+        "BT07",
+        "BT12",
+        "BT66"
+      ]
+    },
+    {
+      "id": "BT07",
+      "term": "Bardo du samādhi (bsam gtan)",
+      "definition": "Domaine de l'absorption méditative, avec stabilité et pratiques tantriques propres à cette transmission.",
+      "example": "La troisième strophe nomme des phases de pratique distinctes.",
+      "distinction": "Ne pas réduire samādhi à détente, concentration professionnelle ou dissociation ; pas transmission d'initiation.",
+      "source": "S2 l.103–135",
+      "related": [
+        "BT01",
+        "BT05",
+        "BT06",
+        "BT12"
+      ]
+    },
+    {
+      "id": "BT08",
+      "term": "Bardo du mourir (’chi kha)",
+      "definition": "Transition de la mort dans le cadre doctrinal du texte.",
+      "example": "Le verset du mourir rappelle l'impermanence et la non-saisie.",
+      "distinction": "Ni description médicale de l'arrêt des fonctions vitales ni invitation à provoquer la mort ; soins et souhaits du mourant priment.",
+      "source": "S2 l.139–171; S8",
+      "related": [
+        "BT01",
+        "BT09",
+        "BT11",
+        "BT16",
+        "BT17",
+        "BT22",
+        "BT65",
+        "BT67",
+        "BT68"
+      ]
+    },
+    {
+      "id": "BT09",
+      "term": "Bardo de la dharmatā (chos nyid)",
+      "definition": "Domaine où, selon le corpus, les apparitions manifestent la nature de la réalité et appellent la reconnaissance.",
+      "example": "Le verset rapproche manifestations et présence éveillée.",
+      "distinction": "Ne pas présenter comme fait observé après la mort, ni comme simple théâtre intérieur de l'ego.",
+      "source": "S2 l.175–207; S13; S14",
+      "related": [
+        "BT01",
+        "BT08",
+        "BT10",
+        "BT12",
+        "BT13",
+        "BT14",
+        "BT23",
+        "BT25"
+      ]
+    },
+    {
+      "id": "BT10",
+      "term": "Bardo du devenir (srid pa)",
+      "definition": "Transition vers une nouvelle naissance, sous le cadre du karma et de la libération dans le bouddhisme tibétain.",
+      "example": "La sixième strophe évoque orientation, actes et devenir.",
+      "distinction": "Srid pa ne signifie pas le devenir de Deleuze ; renaissance = doctrine religieuse, pas fait démontré.",
+      "source": "S2 l.211–244; S15",
+      "related": [
+        "BT01",
+        "BT08",
+        "BT09",
+        "BT16",
+        "BT29",
+        "BT30",
+        "BT69"
+      ]
+    },
+    {
+      "id": "BT11",
+      "term": "Libération par l'écoute (thos grol)",
+      "definition": "Fonction sotériologique attribuée à l'enseignement entendu, notamment dans la récitation funéraire.",
+      "example": "Un texte est adressé à un destinataire dans le contexte rituel de la tradition.",
+      "distinction": "Ne pas promettre un effet post-mortem ni reproduire un rite sans consentement et transmission ; écoute artistique = autre registre.",
+      "source": "S3; S8 l.143–158; S14",
+      "related": [
+        "BT02",
+        "BT03",
+        "BT04",
+        "BT08",
+        "BT12",
+        "BT16",
+        "BT74",
+        "BT75",
+        "BT76"
+      ]
+    },
+    {
+      "id": "BT12",
+      "term": "Reconnaissance (ngo shes)",
+      "definition": "Dans le verset de la dharmatā, reconnaître ce qui apparaît comme manifestation de la présence éveillée.",
+      "example": "Le texte différencie apparition et manière de la reconnaître.",
+      "distinction": "Pas simple identification d'une émotion, ni affirmation que le monde extérieur serait imaginaire ; pas équivalence Jung/Deleuze.",
+      "source": "S2 l.175–207; S1 l.189–207; S13",
+      "related": [
+        "BT06",
+        "BT07",
+        "BT09",
+        "BT13",
+        "BT14",
+        "BT18",
+        "BT27",
+        "BT31",
+        "BT32",
+        "BT37",
+        "BT76",
+        "BT79"
+      ]
+    },
+    {
+      "id": "BT13",
+      "term": "Rigpa (rig pa)",
+      "definition": "Dans le contexte Dzogchen, présence éveillée, distinguée d'une conscience ordinaire objectivante.",
+      "example": "Mipham associe cette notion à la vacuité et à la clarté.",
+      "distinction": "Éclairage d'un autre auteur tibétain, non citation du Bardo ; ne pas identifier au moi, au Soi jungien ou au plan d'immanence.",
+      "source": "S2 l.187–190; S13 l.29–47",
+      "related": [
+        "BT09",
+        "BT12",
+        "BT14",
+        "BT16",
+        "BT19",
+        "BT20",
+        "BT32",
+        "BT34"
+      ]
+    },
+    {
+      "id": "BT14",
+      "term": "Paisible et courroucé (zhi khro)",
+      "definition": "Polarité iconographique et doctrinale de manifestations du cycle, liées à l'éveil.",
+      "example": "Le manuscrit Rubin réunit des figures d'aspects très différents.",
+      "distinction": "Distinguer l'ensemble usuel 42/58, les 60 figures courroucées du ch.5 avec le couple supplémentaire Mahottara/Krodheśvarī, et les 110 hommages du ch.6 avec huit figures additionnelles. Les détenteurs de connaissance constituent une assemblée distincte. Aucune psychologie des déités.",
+      "source": "S3; S2; S18 ch.5–6 PDF 94–113,118–133 et notes 400,402; S14–S15",
+      "related": [
+        "BT02",
+        "BT09",
+        "BT12",
+        "BT13",
+        "BT25",
+        "BT26",
+        "BT84"
+      ]
+    },
+    {
+      "id": "BT15",
+      "term": "Trois niveaux de lecture",
+      "definition": "Outil Atlas : distinguer texte transmis, commentaire historique ou doctrinal, et transposition contemporaine.",
+      "example": "Une glose de Jung et un verset tibétain ont des statuts différents.",
+      "distinction": "Pas de hiérarchie de vérité entre cultures ; identifier les responsabilités et les limites de chaque discours.",
+      "source": "S5–S12",
+      "related": [
+        "BT02",
+        "BT04",
+        "BT11",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT16",
+      "term": "Libération et saṃsāra",
+      "definition": "Dans le cadre doctrinal du texte, la libération vise à ne plus être pris dans le cycle des renaissances ; elle n'est pas la mort du corps.",
+      "example": "La finale des versets inscrit l'enseignement dans une visée qui concerne les êtres.",
+      "distinction": "Ne pas confondre avec disparition personnelle, guérison, ou épanouissement individuel ; approfondir éthique et compassion en V2.",
+      "source": "S2 l.293–295; S3; S8; S14",
+      "related": [
+        "BT05",
+        "BT08",
+        "BT10",
+        "BT11",
+        "BT13",
+        "BT15",
+        "BT28",
+        "BT29",
+        "BT39"
+      ]
+    },
+    {
+      "id": "BT17",
+      "term": "Claire lumière (’od gsal)",
+      "definition": "Luminosité de l'esprit dans la doctrine, non réductible à une lumière physique.",
+      "example": "Deux traducteurs choisissent claire lumière et rayonnement intérieur pour rendre le même terme.",
+      "distinction": "Pas de signe médical, de phénomène à rechercher ni d'identification à une sensation visuelle.",
+      "source": "S8 l.233–236; S18 l.268–272,9157–9161",
+      "related": [
+        "BT08",
+        "BT09",
+        "BT12",
+        "BT13",
+        "BT18",
+        "BT67"
+      ]
+    },
+    {
+      "id": "BT18",
+      "term": "Luminosité du fondement et de la voie",
+      "definition": "Distinction traditionnelle entre nature de l'esprit et familiarisation à sa reconnaissance.",
+      "example": "La métaphore mère/enfant articule ce qui est reconnu et la reconnaissance cultivée.",
+      "distinction": "Deux dimensions doctrinales non substantielles ; p.258 rapproche leur rencontre de retrouvailles. Distinguer les formulations locales de la définition générale fondement/voie. Aucun résultat post-mortem garanti.",
+      "source": "S18 PDF 187–188,225–231,258; ch.8 notes 43–45 PDF 409, ch.11 I note 34 PDF 420; S20 l.91",
+      "related": [
+        "BT12",
+        "BT13",
+        "BT17",
+        "BT19",
+        "BT65",
+        "BT67",
+        "BT76",
+        "BT78"
+      ]
+    },
+    {
+      "id": "BT19",
+      "term": "Sems et rigpa",
+      "definition": "Le commentaire introductif du Dalaï-Lama distingue conscience ordinaire dualisante et présence éveillée dans le Dzogchen.",
+      "example": "La distinction ne revient pas à opposer une pensée mauvaise à une pensée agréable.",
+      "distinction": "Différence doctrinale, pas division anatomique ni diagnostic de dissociation ; pas équivalence avec Soi/moi.",
+      "source": "S18 commentaire du Dalaï-Lama, PDF 25–26; S21 l.30",
+      "related": [
+        "BT13",
+        "BT17",
+        "BT18",
+        "BT20"
+      ]
+    },
+    {
+      "id": "BT20",
+      "term": "Vacuité et clarté",
+      "definition": "Chez Mipham, ces dimensions de la nature de l'esprit ne sont pas séparées de l'activité compatissante.",
+      "example": "Le reflet de la lune sur l'eau peut éclairer l'idée d'une apparition sans existence intrinsèque.",
+      "distinction": "Ne pas assimiler vacuité au néant, à la suppression des perceptions ou à l'inexistence du monde ; illustration doctrinale, non preuve.",
+      "source": "S21 l.30,48; S18 capture 230",
+      "related": [
+        "BT13",
+        "BT17",
+        "BT19",
+        "BT21",
+        "BT28",
+        "BT34",
+        "BT38"
+      ]
+    },
+    {
+      "id": "BT21",
+      "term": "Trikāya",
+      "definition": "Trois dimensions de l'éveil dans le Mahāyāna : réalité, jouissance ou parfait accomplissement, émanation.",
+      "example": "Dorje distingue dharmakāya, sambhogakāya et nirmāṇakāya dans le glossaire.",
+      "distinction": "La triade n'épuise pas toutes les classifications : ch.11 III p.274 et note 18 présentent aussi le svabhāvikakāya. Ni corps matériels ni stades successifs.",
+      "source": "S18 glossaire (V2 l.8646–8661); PDF 274, note 18 PDF 427; S21 l.30",
+      "related": [
+        "BT13",
+        "BT20",
+        "BT22",
+        "BT23",
+        "BT24",
+        "BT72",
+        "BT86"
+      ]
+    },
+    {
+      "id": "BT22",
+      "term": "Dharmakāya",
+      "definition": "Dimension de la réalité de l'éveil, liée à la vacuité et à la luminosité dans ce corpus.",
+      "example": "Le texte associe sa réalisation à la reconnaissance de la luminosité du fondement.",
+      "distinction": "Pas âme éternelle, substance ou garantie de survie ; distinction avec une description médicale.",
+      "source": "S8 l.233–239; S18 l.8660–8661",
+      "related": [
+        "BT08",
+        "BT17",
+        "BT18",
+        "BT21"
+      ]
+    },
+    {
+      "id": "BT23",
+      "term": "Sambhogakāya",
+      "definition": "Dimension de l'éveil appelée corps de parfaite jouissance ou de parfait accomplissement ; liée ici aux formes lumineuses des déités.",
+      "example": "Le glossaire rapproche ce kāya des assemblées paisibles et courroucées.",
+      "distinction": "Formes doctrinales et rituelles, non objets empiriquement observés après la mort ni image mentale au sens clinique.",
+      "source": "S18 l.8657–8659; S20 l.99–104",
+      "related": [
+        "BT09",
+        "BT14",
+        "BT21",
+        "BT24",
+        "BT25"
+      ]
+    },
+    {
+      "id": "BT24",
+      "term": "Nirmāṇakāya",
+      "definition": "Dimension de manifestation de l'éveil sous des formes accessibles aux êtres, selon la doctrine.",
+      "example": "Śākyamuni constitue un exemple traditionnel de manifestation.",
+      "distinction": "Ne pas confondre avec incarnation d'une âme fixe ou incorporation théâtrale ; pas carte de réincarnation individuelle.",
+      "source": "S18 l.8651–8653; S8 l.550",
+      "related": [
+        "BT10",
+        "BT21",
+        "BT22",
+        "BT23",
+        "BT30"
+      ]
+    },
+    {
+      "id": "BT25",
+      "term": "Transformation des manifestations",
+      "definition": "Le texte présente les figures courroucées comme transformations des paisibles, et non comme un second camp ennemi.",
+      "example": "Ratnasambhava et Ratna Heruka appartiennent à une même famille iconographique.",
+      "distinction": "La transformation des paisibles en courroucées relève du récit doctrinal. Le texte articule aussi vacuité et luminosité à ces deux ensembles (p.261, note 12), sans opposer deux substances. Pas de typologie des émotions.",
+      "source": "S18 PDF 251,255–258,261; S22; S8",
+      "related": [
+        "BT09",
+        "BT14",
+        "BT23",
+        "BT26",
+        "BT27",
+        "BT83",
+        "BT84"
+      ]
+    },
+    {
+      "id": "BT26",
+      "term": "Cinq familles éveillées",
+      "definition": "Organisation des figures en cinq familles éveillées, articulées aux connaissances éveillées et aux agrégats dans les ch.5–6.",
+      "example": "Le chapitre 11 associe Vairocana à une forme de connaissance éveillée, et Amoghasiddhi à une autre.",
+      "distinction": "Variantes explicites entre chapitres et témoins (notes Dorje PDF 399–402). Ni typologie de personnalité ni code symbolique universel.",
+      "source": "S18 ch.5 PDF 94–98; ch.6 PDF 118–119; S22",
+      "related": [
+        "BT14",
+        "BT23",
+        "BT25",
+        "BT27",
+        "BT55",
+        "BT56",
+        "BT80"
+      ]
+    },
+    {
+      "id": "BT27",
+      "term": "Peur, familiarité et reconnaissance",
+      "definition": "Dans le récit rituel, les manifestations peuvent être difficiles à reconnaître sous l'effet de la peur et des tendances acquises.",
+      "example": "Le passage aux formes courroucées accentue cette difficulté dans le texte.",
+      "distinction": "Ne pas conclure que la peur réelle serait une faute ou que le danger réel serait une illusion ; ne pas provoquer de terreur.",
+      "source": "S18 l.4906–4907,5055–5062; S19 l.128–135",
+      "related": [
+        "BT12",
+        "BT18",
+        "BT25",
+        "BT28",
+        "BT29",
+        "BT79",
+        "BT81",
+        "BT82"
+      ]
+    },
+    {
+      "id": "BT28",
+      "term": "Bodhicitta et compassion",
+      "definition": "Orientation vers l'éveil pour le bien des êtres, et non recherche d'un accomplissement seulement personnel.",
+      "example": "Le texte ancien formule l'intention de bénéficier aux êtres ; Mipham lie présence éveillée et énergie compatissante.",
+      "distinction": "Ne pas réduire à une émotion bienveillante ou à une obligation de se sacrifier ; doctrine du Mahāyāna.",
+      "source": "S8 l.220–225; S18 glossaire l.8614–8617; S21 l.30",
+      "related": [
+        "BT11",
+        "BT16",
+        "BT20",
+        "BT27",
+        "BT29",
+        "BT47",
+        "BT48",
+        "BT52"
+      ]
+    },
+    {
+      "id": "BT29",
+      "term": "Karma et tendances acquises",
+      "definition": "Dans la doctrine, les actes passés et les dispositions conditionnent les expériences et le devenir.",
+      "example": "Le récit du miroir du karma dramatise les conséquences des actes.",
+      "distinction": "Ne pas attribuer maladie, violence subie ou malheur d'une personne à ses actes passés ; le récit religieux ne permet aucun diagnostic ni prédiction. S23 contrepoint distinct à approfondir.",
+      "source": "S19 l.193–195; S18 l.5111; S20 l.144; S23",
+      "related": [
+        "BT10",
+        "BT16",
+        "BT27",
+        "BT28",
+        "BT30",
+        "BT40",
+        "BT61",
+        "BT87",
+        "BT89"
+      ]
+    },
+    {
+      "id": "BT30",
+      "term": "Corps mental et renaissance",
+      "definition": "Mode d'existence post-mortem décrit dans le cadre doctrinal du bardo de la renaissance, marqué par l'héritage des tendances et l'émergence d'une condition future.",
+      "example": "Le Book II distingue ce corps doctrinal du corps de chair.",
+      "distinction": "La note 9 distingue intensification perceptive karmique et attributs de l'éveil. Aucun fait établi sur la conscience après la mort, aucune assimilation à un double astral ni application à une personne vivante.",
+      "source": "S18 PDF 267–273, notes 3–11 PDF 426; S19 l.130–145",
+      "related": [
+        "BT10",
+        "BT16",
+        "BT24",
+        "BT29",
+        "BT89"
+      ]
+    },
+    {
+      "id": "BT31",
+      "term": "Introduction directe (ngo sprod)",
+      "definition": "Transmission située de la reconnaissance de la nature de l'esprit, et non simple description de cette nature.",
+      "example": "Distinguer lire une instruction et la recevoir dans sa tradition.",
+      "distinction": "La lecture d'Atlas n'est ni une initiation ni une autorisation de pratique.",
+      "source": "S18 p.71; S24 l.18–23",
+      "related": [
+        "BT03",
+        "BT04",
+        "BT12",
+        "BT13",
+        "BT32"
+      ]
+    },
+    {
+      "id": "BT32",
+      "term": "Présence non fabriquée",
+      "definition": "Dans la perspective du chapitre 4, la reconnaissance ne produit pas la présence éveillée comme un objet nouveau.",
+      "example": "Différence logique entre fabriquer un objet et reconnaître une propriété.",
+      "distinction": "Ne pas postuler une entité cachée immuable, ni faire de la non-fabrication une dispense d'apprentissage.",
+      "source": "S18 pp.72,75–76,87–88; S24 l.28–36",
+      "related": [
+        "BT13",
+        "BT18",
+        "BT20",
+        "BT31",
+        "BT33"
+      ]
+    },
+    {
+      "id": "BT33",
+      "term": "Familiarisation expérientielle",
+      "definition": "La pratique vise la reconnaissance effective, distincte de l'assentiment intellectuel.",
+      "example": "Savoir décrire une saveur n'est pas l'avoir éprouvée.",
+      "distinction": "L'expérience subjective n'établit pas à elle seule une vérité scientifique ni un degré spirituel.",
+      "source": "S18 pp.87–88; S24 l.19–20",
+      "related": [
+        "BT12",
+        "BT18",
+        "BT32",
+        "BT34",
+        "BT73"
+      ]
+    },
+    {
+      "id": "BT34",
+      "term": "Non-dualité",
+      "definition": "Refus doctrinal de poser la présence éveillée dans un rapport entre deux termes intrinsèquement séparés.",
+      "example": "Le texte questionne le couple observateur/observé.",
+      "distinction": "Ni fusion des personnes, ni suppression du discernement, de l'agentivité ou des limites corporelles.",
+      "source": "S18 pp.75,80–82; S24 l.33–35",
+      "related": [
+        "BT13",
+        "BT19",
+        "BT20",
+        "BT32",
+        "BT35",
+        "BT63"
+      ]
+    },
+    {
+      "id": "BT35",
+      "term": "Vue, méditation, conduite, fruit",
+      "definition": "Quatre dimensions du chemin, relues dans le chapitre 4 depuis la présence éveillée.",
+      "example": "Distinguer comprendre un principe, le rapport à l'expérience, la manière d'agir et la visée.",
+      "distinction": "Leur unité doctrinale n'abolit pas les obligations éthiques ni l'apprentissage ; pas étapes psychométriques.",
+      "source": "S18 pp.79–82",
+      "related": [
+        "BT05",
+        "BT07",
+        "BT28",
+        "BT33",
+        "BT34"
+      ]
+    },
+    {
+      "id": "BT36",
+      "term": "Auto-libération (rang grol)",
+      "definition": "Notion Dzogchen : la libération de la saisie est pensée au sein de ce qui apparaît.",
+      "example": "Dans le texte, les pensées ne sont pas simplement des obstacles à éliminer.",
+      "distinction": "Ne pas confondre avec une suppression volontaire des pensées, une technique de dissociation ou une garantie d'apaisement.",
+      "source": "S18 pp.76–77,85–86; S24 l.19,36",
+      "related": [
+        "BT12",
+        "BT13",
+        "BT27",
+        "BT32",
+        "BT37"
+      ]
+    },
+    {
+      "id": "BT37",
+      "term": "Apparition et saisie",
+      "definition": "Le chapitre distingue l'apparition d'une forme et son appréhension comme réalité intrinsèque.",
+      "example": "Voir une forme ambiguë puis lui attribuer une interprétation est un exemple profane de distinction, non de réalisation.",
+      "distinction": "Ne pas conclure que les événements extérieurs, douleurs ou dangers seraient inventés par la personne.",
+      "source": "S18 pp.85–86",
+      "related": [
+        "BT09",
+        "BT12",
+        "BT20",
+        "BT34",
+        "BT36"
+      ]
+    },
+    {
+      "id": "BT38",
+      "term": "Métaphore provisoire",
+      "definition": "Outil Atlas : séparer ce qu'une analogie rend intelligible de ce qu'elle ne peut pas représenter.",
+      "example": "Le ciel suggère l'ouverture, mais ne possède pas de connaissance.",
+      "distinction": "Le chapitre explicite cette limite ; ne pas réifier les schémas ni spatialiser rigpa.",
+      "source": "S18 p.84",
+      "related": [
+        "BT13",
+        "BT15",
+        "BT20",
+        "BT34",
+        "BT82"
+      ]
+    },
+    {
+      "id": "BT39",
+      "term": "Saṃsāra et nirvāṇa : nature et reconnaissance",
+      "definition": "Le chapitre relie leur distinction à l'ignorance ou à la reconnaissance, sans poser deux natures ultimes indépendantes.",
+      "example": "Distinguer identité doctrinale de nature et différence de condition.",
+      "distinction": "La souffrance et la libération ne deviennent pas indifférentes au niveau vécu ou éthique ; aucun raccourci vers une doctrine de l'immanence.",
+      "source": "S18 pp.73,82–84; S24 l.35",
+      "related": [
+        "BT16",
+        "BT28",
+        "BT32",
+        "BT34",
+        "BT37"
+      ]
+    },
+    {
+      "id": "BT40",
+      "term": "Registres ultime et conventionnel",
+      "definition": "Problème de lecture : articuler le refus de réifier les oppositions avec l'exigence de responsabilité, présente au cœur du même chapitre.",
+      "example": "L'absence d'existence intrinsèque n'exonère personne de réparer un tort.",
+      "distinction": "La note 14 associe explicitement critique de la substantialité et relation entre actes vertueux et leurs effets. Ne pas gommer la tension des registres ; ni nier un dommage réel ni attribuer un malheur à une faute karmique.",
+      "source": "S18 ch.4 PDF 87–88; ch.7 PDF 138,155,158–164; ch.11 II note 14 PDF 425",
+      "related": [
+        "BT15",
+        "BT20",
+        "BT28",
+        "BT29",
+        "BT35",
+        "BT39",
+        "BT58",
+        "BT59",
+        "BT60",
+        "BT61",
+        "BT62",
+        "BT63",
+        "BT83"
+      ]
+    },
+    {
+      "id": "BT41",
+      "term": "Cinq agrégats (skandha)",
+      "definition": "Analyse bouddhique de la personne en cinq ensembles interdépendants : forme, sensation, discrimination, formations et conscience.",
+      "example": "Distinguer une sensation corporelle, sa reconnaissance et les dispositions qui orientent une réponse.",
+      "distinction": "Catégories doctrinales, non cinq organes ni cinq parties fixes du psychisme. Le commentaire du Dalaï-Lama ne représente pas toute la diversité bouddhique.",
+      "source": "S18 commentaire introductif, PDF 17–18",
+      "related": [
+        "BT19",
+        "BT20",
+        "BT34",
+        "BT42",
+        "BT43"
+      ]
+    },
+    {
+      "id": "BT42",
+      "term": "Production conditionnée (pratītyasamutpāda)",
+      "definition": "Les phénomènes sont intelligibles par leurs conditions et relations, non par une existence intrinsèque indépendante.",
+      "example": "Une parole prend un sens différent selon les circonstances et le destinataire.",
+      "distinction": "L'exemple ordinaire n'établit ni la doctrine des douze liens ni le karma post-mortem. Ne pas assimiler cette doctrine à la transduction simondonienne.",
+      "source": "S18 commentaire, PDF 18–19",
+      "related": [
+        "BT20",
+        "BT29",
+        "BT37",
+        "BT41",
+        "BT43"
+      ]
+    },
+    {
+      "id": "BT43",
+      "term": "Continuité sans soi substantiel",
+      "definition": "Problème bouddhique : penser une continuité conditionnée de l'expérience sans âme indépendante et permanente.",
+      "example": "Un processus peut rester identifiable tout en changeant.",
+      "distinction": "L'analogie de continuité ne prouve pas la survie de la conscience ou la renaissance. Distinguer argument doctrinal et démonstration empirique.",
+      "source": "S18 commentaire, PDF 17–23",
+      "related": [
+        "BT10",
+        "BT29",
+        "BT30",
+        "BT41",
+        "BT42",
+        "BT89"
+      ]
+    },
+    {
+      "id": "BT44",
+      "term": "Préliminaires (ngöndro)",
+      "definition": "Ensemble de conditions préparatoires du chemin tantrique, associant orientation existentielle, engagement religieux et transmission.",
+      "example": "Le premier chapitre situe la reconnaissance dans un apprentissage antérieur.",
+      "distinction": "Ne pas convertir le chapitre en routine de développement personnel, ni reproduire les prescriptions de pratique.",
+      "source": "S18 ch.1, PDF 50–63",
+      "related": [
+        "BT05",
+        "BT28",
+        "BT31",
+        "BT45",
+        "BT46",
+        "BT49"
+      ]
+    },
+    {
+      "id": "BT45",
+      "term": "Impermanence (anitya)",
+      "definition": "Caractère non permanent de ce qui est conditionné ; le chapitre 1 en fait un motif d'orientation vers la voie.",
+      "example": "Une saison se transforme et ne peut être maintenue à volonté.",
+      "distinction": "La conscience de la finitude n'est pas une injonction à précipiter la mort ni à vivre dans l'urgence. Distinguer impermanence et inconsistance d'une œuvre.",
+      "source": "S18 ch.1, PDF 51–53,55",
+      "related": [
+        "BT05",
+        "BT16",
+        "BT20",
+        "BT42",
+        "BT44",
+        "BT65"
+      ]
+    },
+    {
+      "id": "BT46",
+      "term": "Refuge (śaraṇa)",
+      "definition": "Engagement religieux qui situe la voie relativement au Bouddha, à ses enseignements et à la communauté ; le chapitre distingue aussi des formes intérieure et secrète.",
+      "example": "Le texte articule références collectives et doctrine de la nature de l'esprit.",
+      "distinction": "Ne pas assimiler le refuge à un refuge mental, à une technique d'apaisement ou à l'abandon du jugement.",
+      "source": "S18 ch.1, PDF 54–55",
+      "related": [
+        "BT03",
+        "BT28",
+        "BT31",
+        "BT44",
+        "BT49"
+      ]
+    },
+    {
+      "id": "BT47",
+      "term": "Quatre incommensurables",
+      "definition": "Orientation mahāyāna de bienveillance, compassion, joie pour autrui et équanimité.",
+      "example": "L'équanimité peut être distinguée de l'indifférence, et la compassion du désir de contrôler autrui.",
+      "distinction": "Ni absence d'émotions ni obligation à subir un tort ; aucune prescription d'exercice rituel.",
+      "source": "S18 ch.1, PDF 56–57; glossaire l.14134–14139",
+      "related": [
+        "BT28",
+        "BT35",
+        "BT40",
+        "BT44",
+        "BT48"
+      ]
+    },
+    {
+      "id": "BT48",
+      "term": "Corps, parole, esprit",
+      "definition": "Trois domaines de l'activité et de la transformation éthique et religieuse dans le corpus.",
+      "example": "Un engagement peut avoir des effets différents dans les actes, les mots et les intentions.",
+      "distinction": "Pas trois substances ni correspondance directe avec les trois kāyas ; distinguer responsabilité, acte et interprétation.",
+      "source": "S18 ch.1, PDF 51,56,62–63",
+      "related": [
+        "BT21",
+        "BT28",
+        "BT29",
+        "BT40",
+        "BT47"
+      ]
+    },
+    {
+      "id": "BT49",
+      "term": "Lignée et initiation (abhiṣeka)",
+      "definition": "Le Vajrayāna inscrit certaines pratiques dans une transmission qualifiée, dont les initiations constituent une condition religieuse.",
+      "example": "Un texte disponible ne remplace pas la relation d'enseignement décrite par la tradition.",
+      "distinction": "Atlas n'est ni un maître ni une initiation ; le respect du consentement, de la sécurité et du droit de quitter une relation demeure indispensable.",
+      "source": "S18 commentaire PDF 27–28; ch.1 PDF 60–63; ch.2 PDF 64",
+      "related": [
+        "BT03",
+        "BT04",
+        "BT31",
+        "BT44",
+        "BT46",
+        "BT50",
+        "BT74"
+      ]
+    },
+    {
+      "id": "BT50",
+      "term": "Discernement dans la relation au maître",
+      "definition": "Le contexte éditorial du ch.2 demande un examen préalable des qualités du maître et de la motivation de l'élève avant l'engagement.",
+      "example": "Une autorité revendiquée ne suffit pas à établir la compétence ou l'intégrité.",
+      "distinction": "Le texte valorise ensuite la dévotion ; notre garde-fou éthique contemporain interdit d'en déduire une obéissance sans limites, le secret sur les abus ou l'abandon du consentement.",
+      "source": "S18 contexte ch.2, PDF 64",
+      "related": [
+        "BT04",
+        "BT15",
+        "BT31",
+        "BT40",
+        "BT49",
+        "BT60",
+        "BT62"
+      ]
+    },
+    {
+      "id": "BT51",
+      "term": "Trois poisons (kleśa)",
+      "definition": "Ignorance, désir-attachement et aversion : dispositions qui entretiennent l'existence conditionnée.",
+      "example": "Distinguer la présence d'un état affectif de l'action qui en résulte.",
+      "distinction": "Catégories bouddhiques, pas trois diagnostics ni condamnation générale de toute émotion.",
+      "source": "S18 ch.2, PDF 65–66; commentaire PDF 27",
+      "related": [
+        "BT16",
+        "BT25",
+        "BT27",
+        "BT29",
+        "BT52"
+      ]
+    },
+    {
+      "id": "BT52",
+      "term": "Libération sans renoncement aux trois poisons",
+      "definition": "Dans la prière du ch.2, la transformation est pensée selon la logique tantrique de reconnaissance plutôt que par simple exclusion préalable des états conditionnés.",
+      "example": "Le fait de reconnaître une colère ne rend pas nécessaire de la traduire en acte agressif.",
+      "distinction": "L'exemple profane n'est pas un exercice tantrique. Le texte ne justifie ni violence ni impulsivité ; ses préconditions éthiques sont explicitées par le commentaire moderne.",
+      "source": "S18 ch.2, PDF 65–67; commentaire PDF 27–28",
+      "related": [
+        "BT21",
+        "BT25",
+        "BT28",
+        "BT36",
+        "BT40",
+        "BT51"
+      ]
+    },
+    {
+      "id": "BT53",
+      "term": "Tendances habituelles (bag chags)",
+      "definition": "Dispositions acquises qui orientent répétitivement l'expérience et l'action ; leur libération est un enjeu du chapitre 5.",
+      "example": "Un acteur revient systématiquement au même geste malgré un changement de partenaire.",
+      "distinction": "Exemple Atlas, pas définition psychologique exhaustive du karma ni preuve de dispositions issues de vies antérieures.",
+      "source": "S18 ch.5 PDF 89,91,114",
+      "related": [
+        "BT29",
+        "BT33",
+        "BT36",
+        "BT52",
+        "BT54"
+      ]
+    },
+    {
+      "id": "BT54",
+      "term": "Pureté naturelle de la perception",
+      "definition": "Dans le cadre tantrique, la familiarisation à la nature éveillée des manifestations concerne aussi les tendances habituelles.",
+      "example": "Distinguer une manifestation et le jugement habituel que l'on porte sur elle.",
+      "distinction": "Ne pas assimiler à la pensée positive ; ne rend pas bénins les événements dommageables.",
+      "source": "S18 ch.5 PDF 89,114–116; ch.6 PDF 118–122",
+      "related": [
+        "BT12",
+        "BT20",
+        "BT32",
+        "BT37",
+        "BT53",
+        "BT55"
+      ]
+    },
+    {
+      "id": "BT55",
+      "term": "Cinq connaissances éveillées (jñāna)",
+      "definition": "Cinq connaissances éveillées associées aux familles tantriques : étendue de réalité, miroir, égalité, discernement, accomplissement. Les correspondances ne sont pas fixes d'un passage à l'autre.",
+      "example": "Une connaissance de discernement n'est pas identique à l'attachement qui lui est associé dans la classification.",
+      "distinction": "Ch.6 associe Vairocana à la forme et Vajrasattva à la conscience ; ch.11 I inverse ces agrégats dans la première paire. Les couleurs des luminosités sont aussi interverties entre les apparitions distinctes et combinées (note 48). Les couleurs des corps sont à distinguer des luminosités. Aucune typologie psychologique.",
+      "source": "S18 ch.6 PDF 118–119; ch.11 I PDF 234,236,245, notes 44–45,48,51 PDF 422",
+      "related": [
+        "BT26",
+        "BT41",
+        "BT51",
+        "BT52",
+        "BT54"
+      ]
+    },
+    {
+      "id": "BT56",
+      "term": "Mandala et activité perceptive",
+      "definition": "Le chapitre 6 inscrit les agrégats, les consciences et leurs objets dans des correspondances iconographiques et religieuses.",
+      "example": "La même iconographie peut servir de support à plusieurs opérations rituelles.",
+      "distinction": "Ne pas prendre la distribution des figures pour une cartographie anatomique, cognitive ou clinique.",
+      "source": "S18 ch.6 PDF 118–123; ch.5 PDF 107–109",
+      "related": [
+        "BT14",
+        "BT25",
+        "BT26",
+        "BT41",
+        "BT55",
+        "BT57"
+      ]
+    },
+    {
+      "id": "BT57",
+      "term": "Corps, parole et image dans le rite",
+      "definition": "Outil Atlas : distinguer la matérialité de l'hommage, la parole rituelle et la forme représentée, dont le ch.6 décrit l'articulation.",
+      "example": "Dans un spectacle profane, geste, texte et décor ne jouent pas nécessairement le même rôle.",
+      "distinction": "Comparaison de fonctions, non assimilation du rite au théâtre ni invitation à l'imiter.",
+      "source": "S18 ch.6 contexte PDF 117 et conclusion 133",
+      "related": [
+        "BT11",
+        "BT15",
+        "BT48",
+        "BT56",
+        "BT58",
+        "BT64",
+        "BT71"
+      ]
+    },
+    {
+      "id": "BT58",
+      "term": "Obscurcissements (sgrib pa)",
+      "definition": "Dans la doctrine, obstacles à la réalisation ; les chapitres 5–7 associent purification, dispositions et conduite.",
+      "example": "Une disposition récurrente peut limiter le discernement sans définir toute la personne.",
+      "distinction": "Ne pas confondre obscurcissement avec pathologie, culpabilité ou absence de pureté morale. Typologie à approfondir avec notes et glossaire.",
+      "source": "S18 ch.5 PDF 93,114; ch.6 PDF 117,133; ch.7 PDF 134",
+      "related": [
+        "BT20",
+        "BT29",
+        "BT40",
+        "BT53",
+        "BT59"
+      ]
+    },
+    {
+      "id": "BT59",
+      "term": "Confession et quatre puissances antidotales",
+      "definition": "Les quatre puissances décrites dans le contexte éditorial articulent appui religieux, antidote rituel, regret et résolution ; le chapitre déploie la confession dans six registres d'adresse.",
+      "example": "Distinguer l'aveu d'un tort de l'engagement à modifier sa conduite.",
+      "distinction": "Ne pas confondre l'aveu, la réparation d'engagements religieux, les conséquences concrètes et le pardon d'autrui. Aucun exercice de confession personnelle, aucun devoir de se réconcilier avec une personne nuisible.",
+      "source": "S18 contexte PDF 134–135 et ch.7 137–165, notamment 164",
+      "related": [
+        "BT28",
+        "BT40",
+        "BT48",
+        "BT50",
+        "BT58",
+        "BT60",
+        "BT61",
+        "BT63",
+        "BT64"
+      ]
+    },
+    {
+      "id": "BT60",
+      "term": "Samaya et trois ensembles de vœux",
+      "definition": "Dans le cadre nyingma, les engagements tantriques s'articulent aux disciplines de libération individuelle et à l'engagement du bodhisattva.",
+      "example": "Une personne peut avoir plusieurs obligations de nature différente sans que l'une annule les autres.",
+      "distinction": "Engagements religieux situés ; ils ne sauraient légitimer la coercition, l'isolement, la dissimulation d'un abus ou l'abandon du consentement.",
+      "source": "S18 ch.7 PDF 162–164, note 30 PDF 405",
+      "related": [
+        "BT28",
+        "BT40",
+        "BT48",
+        "BT49",
+        "BT50",
+        "BT59"
+      ]
+    },
+    {
+      "id": "BT61",
+      "term": "Irréversibilité de l'acte et transformation de ses suites",
+      "definition": "Problème de lecture : la lamentation du ch.7 distingue le passé irrévocable de l'espoir de modifier sa maturation karmique.",
+      "example": "Une parole blessante ne peut être rendue inexistante ; une conduite ultérieure peut néanmoins être différente.",
+      "distinction": "Ne pas confondre purification religieuse, pardon, réparation concrète et annulation des effets. Pas d'explication karmique imposée aux victimes.",
+      "source": "S18 ch.7 PDF 155–158",
+      "related": [
+        "BT29",
+        "BT40",
+        "BT53",
+        "BT58",
+        "BT59"
+      ]
+    },
+    {
+      "id": "BT62",
+      "term": "Égocentrisme et appropriation de la voie",
+      "definition": "La note 19 de Dorje situe Rudra dans un récit traditionnel où une pratique mal comprise peut renforcer l'égocentrisme.",
+      "example": "Une personne peut invoquer son expertise pour éviter de répondre de ses actes.",
+      "distinction": "Rudra est une figure narrative religieuse ; pas un diagnostic, pas une assimilation au moi jungien, pas une légitimation de violence rituelle.",
+      "source": "S18 ch.7 PDF 154–158, note 19 PDF 404",
+      "related": [
+        "BT15",
+        "BT34",
+        "BT40",
+        "BT50",
+        "BT52",
+        "BT60"
+      ]
+    },
+    {
+      "id": "BT63",
+      "term": "Confession de la vue",
+      "definition": "La cinquième partie examine la saisie des oppositions comme mode de méconnaissance doctrinale.",
+      "example": "Une distinction utile peut devenir une opposition figée lorsqu'on lui attribue un statut absolu.",
+      "distinction": "Ne pas supprimer les distinctions pratiques entre consentement et contrainte, dommage et soin, vrai et faux. La note 24 signale une variante textuelle.",
+      "source": "S18 ch.7 PDF 158–162, note 24 PDF 404",
+      "related": [
+        "BT20",
+        "BT34",
+        "BT35",
+        "BT37",
+        "BT39",
+        "BT40"
+      ]
+    },
+    {
+      "id": "BT64",
+      "term": "Voix collective et voix singulière",
+      "definition": "Outil de lecture dramaturgique Atlas : repérer le changement d'énonciation entre une adresse collective et une plainte personnelle.",
+      "example": "Dans une pièce profane, une parole chorale et un monologue n'ont pas le même effet d'adresse.",
+      "distinction": "Distinction formelle, non assimilation du rite au théâtre ; le lecteur n'est pas invité à confesser sa vie ni à jouer une déité.",
+      "source": "S18 ch.7 PDF 137–154,154–158,162–165",
+      "related": [
+        "BT11",
+        "BT15",
+        "BT57",
+        "BT59",
+        "BT62",
+        "BT88"
+      ]
+    },
+    {
+      "id": "BT65",
+      "term": "Valeur du corps et finitude",
+      "definition": "Le contexte du ch.8 associe la préservation du corps à l'orientation religieuse de l'existence, malgré son impermanence.",
+      "example": "La conscience de la fragilité d'une chose peut motiver le soin qu'on lui apporte.",
+      "distinction": "Ne pas assimiler finitude à fatalisme ou à renoncement aux soins. Le corps comme demeure de déités est une représentation religieuse.",
+      "source": "S18 PDF 166–168,188",
+      "related": [
+        "BT05",
+        "BT08",
+        "BT28",
+        "BT44",
+        "BT45",
+        "BT70",
+        "BT72"
+      ]
+    },
+    {
+      "id": "BT66",
+      "term": "Signe, présage et interprétation",
+      "definition": "Outil Atlas : distinguer un phénomène, son attribution de sens et la validité de la conclusion que l'on en tire.",
+      "example": "Une porte entrouverte peut prendre un sens dramaturgique selon le contexte de la scène, sans constituer une preuve sur la vie réelle.",
+      "distinction": "Les présages du ch.8 ne sont pas des instruments médicaux validés ; aucun rêve, changement sensoriel ou affectif n'établit un pronostic de mort. Aucun test de présage proposé.",
+      "source": "S18 PDF 166–185; note 7 PDF 406",
+      "related": [
+        "BT04",
+        "BT06",
+        "BT15",
+        "BT37",
+        "BT38",
+        "BT65"
+      ]
+    },
+    {
+      "id": "BT67",
+      "term": "Dissolution des éléments",
+      "definition": "Modèle doctrinal du mourir qui relie changements corporels, perception et éléments traditionnels.",
+      "example": "Le modèle articule ce que décrit le texte et ce qu'il attribue à l'expérience du mourant.",
+      "distinction": "Ni chronologie médicale ni transformation chimique ; séquences variables selon les sources. Aucun protocole de reproduction ni critère pour constater un décès.",
+      "source": "S18 PDF 185–187; notes 34–39 PDF 407–408",
+      "related": [
+        "BT08",
+        "BT17",
+        "BT19",
+        "BT41",
+        "BT65",
+        "BT68"
+      ]
+    },
+    {
+      "id": "BT68",
+      "term": "Souffle et énergie vitale (rlung)",
+      "definition": "Notion de physiologie traditionnelle tibétaine distincte de la respiration mesurable au sens biomédical.",
+      "example": "Le commentaire distingue plusieurs registres de souffle dans son modèle.",
+      "distinction": "Pas d'équivalence avec le système nerveux ni preuve de conscience après arrêt respiratoire. Aucun exercice de rétention, modification respiratoire ou test proposé.",
+      "source": "S18 note 10 PDF 406, note 44 PDF 409",
+      "related": [
+        "BT08",
+        "BT17",
+        "BT30",
+        "BT67"
+      ]
+    },
+    {
+      "id": "BT69",
+      "term": "Six domaines de renaissance",
+      "definition": "Cadre cosmologique du saṃsāra : dieux, demi-dieux, humains, animaux, esprits affamés et enfers.",
+      "example": "Une cosmologie religieuse et sa transposition littéraire ont des statuts distincts.",
+      "distinction": "Cadre cosmologique, non diagnostic. Les correspondances dispositions/domaines du ch.11 I ne sont pas uniformes, comme le signalent les notes 44–45/55. Aucun pronostic sur le destin d'un défunt.",
+      "source": "S18 PDF 189–191; notes 46–49 PDF 409",
+      "related": [
+        "BT10",
+        "BT16",
+        "BT29",
+        "BT30",
+        "BT43",
+        "BT66"
+      ]
+    },
+    {
+      "id": "BT70",
+      "term": "Protection rituelle (’chi bslu)",
+      "definition": "Rites auxquels la tradition attribue une fonction de protection de la vie ; le commentaire distingue des formes générales et particulières.",
+      "example": "Un rite religieux peut avoir une fonction collective sans être un traitement médical.",
+      "distinction": "Aucune efficacité préventive ou thérapeutique établie par le texte ; pratiques particulières peu répandues selon le contexte éditorial. Aucun rite reproduit.",
+      "source": "S18 PDF 193–201; notes 1,24,28 PDF 410–413",
+      "related": [
+        "BT04",
+        "BT28",
+        "BT57",
+        "BT65",
+        "BT66",
+        "BT71"
+      ]
+    },
+    {
+      "id": "BT71",
+      "term": "Effigie et substitution symbolique",
+      "definition": "Un objet figuratif reçoit dans le rite un statut de substitut ; son rôle ne se réduit pas à sa ressemblance.",
+      "example": "Dans un théâtre de marionnettes, un objet peut représenter un personnage absent.",
+      "distinction": "Analogie formelle uniquement. Ne pas attribuer de pouvoir causal surnaturel à l'image ni reproduire les procédés rituels.",
+      "source": "S18 PDF 195–201; notes 10–12 PDF 411",
+      "related": [
+        "BT15",
+        "BT38",
+        "BT56",
+        "BT57",
+        "BT70"
+      ]
+    },
+    {
+      "id": "BT72",
+      "term": "Transfert de conscience (’pho ba)",
+      "definition": "Ensemble de pratiques religieuses liées au mourir, différenciées selon les dispositions du pratiquant dans le chapitre 10.",
+      "example": "Le terme appartient à une conception traditionnelle de la conscience et du corps subtil.",
+      "distinction": "Ne pas confondre avec déplacement physique vérifiable de la conscience, projection astrale ou méthode à essayer. Le texte même met en garde contre son application prématurée ; aucun protocole, signe ou manipulation transcrit.",
+      "source": "S18 PDF 202–204,207–217; notes 1–4,22 PDF 413–414",
+      "related": [
+        "BT08",
+        "BT17",
+        "BT21",
+        "BT31",
+        "BT65",
+        "BT68"
+      ]
+    },
+    {
+      "id": "BT73",
+      "term": "Remémoration et disponibilité",
+      "definition": "Problème du ch.10 : rendre disponible une instruction précédemment reçue dans une situation changeante.",
+      "example": "Un acteur peut avoir compris une indication mais ne pas la retrouver lorsqu'il joue avec un partenaire.",
+      "distinction": "Le rappel dans une activité artistique n'est ni une réalisation religieuse ni une pratique de transfert. Aucune simulation de mort ni état modifié.",
+      "source": "S18 PDF 203,207–211,217",
+      "related": [
+        "BT11",
+        "BT18",
+        "BT33",
+        "BT53",
+        "BT72",
+        "BT74",
+        "BT75",
+        "BT76"
+      ]
+    },
+    {
+      "id": "BT74",
+      "term": "Clarification par autrui et par soi",
+      "definition": "Le chapitre 10 distingue l'explicitation par une personne de la tradition et la remémoration autonome, selon le contexte et la familiarisation.",
+      "example": "Au théâtre, une indication extérieure et une reprise autonome n'occupent pas nécessairement la même fonction.",
+      "distinction": "Ne pas identifier le partenaire à un guide spirituel. Dans le soin, consentement et souhaits de la personne priment ; aucune efficacité post-mortem attestée.",
+      "source": "S18 PDF 208–210; note 16 PDF 414",
+      "related": [
+        "BT11",
+        "BT31",
+        "BT33",
+        "BT50",
+        "BT64",
+        "BT73"
+      ]
+    },
+    {
+      "id": "BT75",
+      "term": "Adresse située et qualité de présence",
+      "definition": "Le commentaire introductif de Khamtrul Rinpoche distingue l'accomplissement d'une récitation de l'attention au destinataire et souligne la qualité vocale de l'adresse.",
+      "example": "Au théâtre, une réplique préparée peut perdre sa pertinence si l'acteur ignore la réponse de son partenaire.",
+      "distinction": "La comparaison porte sur l'adresse, non sur l'efficacité du rite. Respect du consentement et des soins ; aucune transposition des prescriptions corporelles ou funéraires.",
+      "source": "S18 PDF 218–222; partie I note 21 PDF 418–419",
+      "related": [
+        "BT11",
+        "BT31",
+        "BT57",
+        "BT64",
+        "BT73",
+        "BT74",
+        "BT85",
+        "BT90"
+      ]
+    },
+    {
+      "id": "BT76",
+      "term": "Pluralité des voies de reconnaissance",
+      "definition": "La partie I distingue compréhension, reconnaissance et familiarité, et distribue plusieurs possibilités de reconnaissance selon les dispositions du destinataire.",
+      "example": "Un enseignement peut être reformulé plutôt que répété à l'identique lorsque la compréhension n'est pas acquise.",
+      "distinction": "Classification religieuse située ; ne pas classer les personnes selon leur valeur ou promettre une libération après décès.",
+      "source": "S18 PDF 225,230–231,247,250",
+      "related": [
+        "BT12",
+        "BT18",
+        "BT28",
+        "BT33",
+        "BT53",
+        "BT74",
+        "BT81",
+        "BT90"
+      ]
+    },
+    {
+      "id": "BT77",
+      "term": "Déité de méditation (yi dam)",
+      "definition": "Figure propre à une transmission tantrique, dont le statut d'apparition non substantielle est précisé dans la traduction Dorje.",
+      "example": "Une figure littéraire peut avoir une présence sensible sans être une personne matérielle.",
+      "distinction": "La comparaison esthétique ne définit pas une déité ; la divergence de formulation avec Evans-Wentz demeure à collationner en tibétain. Aucun exercice de visualisation rituelle.",
+      "source": "S18 PDF 230, note 31 PDF 420; S8 l.249–255",
+      "related": [
+        "BT14",
+        "BT20",
+        "BT25",
+        "BT31",
+        "BT38",
+        "BT71"
+      ]
+    },
+    {
+      "id": "BT78",
+      "term": "Temporalités et classifications du bardo",
+      "definition": "Les notes distinguent les six bardos, les subdivisions locales de la luminosité et le calendrier rituel des proches.",
+      "example": "Un récit peut ordonner ses événements autrement que le temps de sa lecture.",
+      "distinction": "L'indice 271 précise que la durée n'est pas fixée dans le récit même. Distinguer calendrier rituel, temporalité narrative et durée clinique ; aucune durée de conscience post-mortem établie.",
+      "source": "S18 PDF 225,231–234,271,286, notes I 20,36,38–41",
+      "related": [
+        "BT01",
+        "BT08",
+        "BT09",
+        "BT10",
+        "BT17",
+        "BT18"
+      ]
+    },
+    {
+      "id": "BT79",
+      "term": "Attraction, aversion et valeur attribuée",
+      "definition": "Le récit oppose la familiarité attirante de certaines manifestations à d'autres perçues comme éprouvantes, dans son propre cadre sotériologique.",
+      "example": "Une couleur discrète peut attirer le regard plus qu'une couleur vive selon l'organisation d'une image.",
+      "distinction": "Ne pas en déduire que la peur serait une erreur, la douleur un bien, ou l'intensité la preuve d'une valeur. Aucun choix de lumière ou exposition à la peur prescrit.",
+      "source": "S18 PDF 234–247, notes 44–45,48 PDF 422",
+      "related": [
+        "BT27",
+        "BT37",
+        "BT53",
+        "BT54",
+        "BT55",
+        "BT66"
+      ]
+    },
+    {
+      "id": "BT80",
+      "term": "Détenteurs de connaissance (vidyādhara) et ḍākinīs",
+      "definition": "Assemblée distincte dans la partie I, associée à la connaissance éveillée dans le contexte tantrique.",
+      "example": "Son emplacement dans la composition du texte ne correspond pas au décompte usuel des cent déités.",
+      "distinction": "Ne pas réduire ces figures à des traits psychologiques ni copier une iconographie sacrée ; inventaire détaillé à vérifier aux annexes.",
+      "source": "S18 PDF 247–250, notes 55–56 PDF 423",
+      "related": [
+        "BT14",
+        "BT25",
+        "BT26",
+        "BT55",
+        "BT56",
+        "BT78"
+      ]
+    },
+    {
+      "id": "BT81",
+      "term": "Familiarisation iconographique",
+      "definition": "Dans la partie II, la fréquentation antérieure de représentations est associée à la reconnaissance des déités.",
+      "example": "Une silhouette déjà connue peut être identifiée sous un éclairage nouveau.",
+      "distinction": "La reconnaissance visuelle ordinaire ne prouve pas une réalisation religieuse. Aucun entraînement par images terrifiantes.",
+      "source": "S18 PDF 252,265–266",
+      "related": [
+        "BT14",
+        "BT25",
+        "BT33",
+        "BT53",
+        "BT76",
+        "BT77"
+      ]
+    },
+    {
+      "id": "BT82",
+      "term": "Statut de la figure et effet éprouvé",
+      "definition": "Outil Atlas issu de l'analogie du lion empaillé : distinguer la forme perçue, ce qu'elle est et son effet.",
+      "example": "Un accessoire de scène peut évoquer un animal sans en être un.",
+      "distinction": "Ne pas confondre une image avec une menace effective, ni nier les dangers réels. La peur peut être légitime.",
+      "source": "S18 PDF 258",
+      "related": [
+        "BT15",
+        "BT27",
+        "BT38",
+        "BT66",
+        "BT71",
+        "BT79"
+      ]
+    },
+    {
+      "id": "BT83",
+      "term": "Puissance expressive de la présence éveillée",
+      "definition": "Dans la partie II, les apparitions relèvent de la puissance expressive de la présence éveillée selon le Dzogchen.",
+      "example": "Le problème est celui du rapport entre une forme et sa condition d'apparition.",
+      "distinction": "Ni théorie causale des hallucinations, ni affirmation que le monde extérieur serait produit par un moi. L'expression deleuzienne reste à distinguer en V3.",
+      "source": "S18 PDF 258,260–263; note 12 PDF 425",
+      "related": [
+        "BT13",
+        "BT20",
+        "BT22",
+        "BT23",
+        "BT25",
+        "BT37",
+        "BT86"
+      ]
+    },
+    {
+      "id": "BT84",
+      "term": "Assemblées courroucées et périmètres",
+      "definition": "La partie II organise cinquante-huit figures en plusieurs groupes ; deux ensembles de gardiennes occupent des places distinctes.",
+      "example": "Une composition peut comporter plusieurs groupes ayant des fonctions et des positions différentes.",
+      "distinction": "Ne pas uniformiser les noms et attributs : note 6 corrige les noms des gardiennes, notes 7–11 signalent des variantes. Aucun mandala prescriptif.",
+      "source": "S18 PDF 254–262, notes 6–11 PDF 424–425",
+      "related": [
+        "BT14",
+        "BT26",
+        "BT55",
+        "BT56",
+        "BT80"
+      ]
+    },
+    {
+      "id": "BT85",
+      "term": "Alternance entre adresse et aspiration",
+      "definition": "Outil de lecture Atlas : la partie II passe d'une parole adressée à un destinataire à une prière formulée à la première personne.",
+      "example": "Un changement de personne grammaticale peut modifier la fonction d'une réplique.",
+      "distinction": "Ne pas convertir une prière bouddhique en autosuggestion ni reproduire une récitation funéraire.",
+      "source": "S18 PDF 263–265",
+      "related": [
+        "BT11",
+        "BT57",
+        "BT64",
+        "BT74",
+        "BT75"
+      ]
+    },
+    {
+      "id": "BT86",
+      "term": "Svabhāvikakāya (corps d'essentialité)",
+      "definition": "Quatrième kāya dans certaines classifications : inséparabilité de la vacuité et de la luminosité.",
+      "example": "La distinction de plusieurs aspects ne suppose pas plusieurs substances.",
+      "distinction": "Ne pas en faire un quatrième corps physique ou une essence personnelle. La note 18 signale une variation de classification ; la référence à Dudjom Rinpoche reste à lire.",
+      "source": "S18 PDF 274, note 18 PDF 427",
+      "related": [
+        "BT13",
+        "BT20",
+        "BT21",
+        "BT22",
+        "BT23",
+        "BT24",
+        "BT83"
+      ]
+    },
+    {
+      "id": "BT87",
+      "term": "Yama Dharmarāja et miroir des actes",
+      "definition": "Figure et dispositif narratif de jugement, associés aux conséquences karmiques dans le récit.",
+      "example": "Le miroir transforme le passé en objet de confrontation dramatique.",
+      "distinction": "Ne pas confondre jugement religieux et justice humaine ; aucune prédiction sur un défunt ni attribution d'un dommage subi à sa faute. Les notes 15–17 renvoient au ch.13.",
+      "source": "S18 PDF 273–274, notes 15–17 PDF 427; S19",
+      "related": [
+        "BT29",
+        "BT40",
+        "BT61",
+        "BT62",
+        "BT64",
+        "BT88"
+      ]
+    },
+    {
+      "id": "BT88",
+      "term": "Deux témoins des actes",
+      "definition": "Les figures associées aux actes vertueux et non vertueux matérialisent le contraste éthique dans la scène du jugement.",
+      "example": "Un dramaturge peut distribuer des témoignages divergents entre plusieurs personnages.",
+      "distinction": "Ne pas réduire ces figures à des sous-personnalités ou à des structures psychanalytiques ; la traduction psychologique du vocabulaire mérite examen en V3.",
+      "source": "S18 PDF 273, note 15 PDF 427",
+      "related": [
+        "BT15",
+        "BT59",
+        "BT64",
+        "BT87"
+      ]
+    },
+    {
+      "id": "BT89",
+      "term": "Réorientation et conditions du devenir",
+      "definition": "Problème de lecture : rapport entre les tendances héritées, la possibilité de reconnaissance et l'horizon religieux d'une nouvelle existence.",
+      "example": "Une habitude de jeu peut être transformée sans effacer l'histoire qui l'a constituée.",
+      "distinction": "Ne pas identifier renaissance et devenir deleuzien, ni convertir la doctrine en théorie de manifestation par la pensée ou en méthode de sélection d'une naissance.",
+      "source": "S18 PDF 268,286,291–293",
+      "related": [
+        "BT10",
+        "BT29",
+        "BT30",
+        "BT43",
+        "BT53",
+        "BT76"
+      ]
+    },
+    {
+      "id": "BT90",
+      "term": "Rappel et reprise après une difficulté",
+      "definition": "Outil de lecture Atlas : le texte renouvelle l'adresse lorsque la reconnaissance n'a pas eu lieu ; la conclusion explicite cette architecture.",
+      "example": "Un enseignant peut varier l'exemple au lieu de répéter une consigne incomprise.",
+      "distinction": "La pluralité des propositions est une analogie pédagogique, non un protocole rituel ; ne pas reprendre les promesses de succès du texte comme garanties.",
+      "source": "S18 PDF 273–275,286,292–294",
+      "related": [
+        "BT11",
+        "BT33",
+        "BT73",
+        "BT74",
+        "BT75",
+        "BT76",
+        "BT89"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "BT-M01",
+      "title": "Cycle, texte, édition",
+      "terms": [
+        "BT02",
+        "BT03",
+        "BT04",
+        "BT15"
+      ],
+      "spec": "Emboîtement du cycle et des textes ; distinguer transmission traditionnelle et éditions occidentales ; ne pas figer le corpus en un arbre exhaustif."
+    },
+    {
+      "id": "BT-M02",
+      "title": "Six bardos : deux groupes de situations",
+      "terms": [
+        "BT01",
+        "BT05",
+        "BT06",
+        "BT07",
+        "BT08",
+        "BT09",
+        "BT10"
+      ],
+      "spec": "Deux ensembles : vie incluant rêve et méditation ; mourir, dharmatā, devenir dans la doctrine. Pas de calendrier objectif ni six étapes successives obligatoires."
+    },
+    {
+      "id": "BT-M03",
+      "title": "Les trois bardos de la vie",
+      "terms": [
+        "BT05",
+        "BT06",
+        "BT07",
+        "BT12"
+      ],
+      "spec": "Trois contextes distincts, reliés par l'objectif de la voie ; rêve et samādhi non expériences requises du lecteur Atlas."
+    },
+    {
+      "id": "BT-M04",
+      "title": "La parole adressée",
+      "terms": [
+        "BT04",
+        "BT11",
+        "BT15"
+      ],
+      "spec": "Distinguer texte, officiant, destinataire et contexte rituel ; aucune recette d'accompagnement funéraire ni efficacité affirmée."
+    },
+    {
+      "id": "BT-M05",
+      "title": "Reconnaissance et apparition",
+      "terms": [
+        "BT09",
+        "BT12",
+        "BT13",
+        "BT14"
+      ],
+      "spec": "Deux opérations : apparition selon le texte et reconnaissance de sa nature selon la doctrine ; ne pas dessiner une psychologie de l'ego, ni prétendre représenter rigpa."
+    },
+    {
+      "id": "BT-M06",
+      "title": "Trois lectures, trois statuts",
+      "terms": [
+        "BT04",
+        "BT13",
+        "BT15",
+        "BT16"
+      ],
+      "spec": "Texte tibétain, commentaire occidental, analogie Atlas : comparaison horizontale sans fusion ; afficher le statut de chaque proposition."
+    },
+    {
+      "id": "BT-M07",
+      "title": "Luminosité du fondement et de la voie",
+      "terms": [
+        "BT17",
+        "BT18",
+        "BT12"
+      ],
+      "spec": "Deux descriptions doctrinales mises en regard ; métaphore mère/enfant, pas deux substances, pas séquence de mort ni promesse."
+    },
+    {
+      "id": "BT-M08",
+      "title": "Vacuité, clarté, compassion",
+      "terms": [
+        "BT13",
+        "BT19",
+        "BT20",
+        "BT28"
+      ],
+      "spec": "Trois aspects inséparables chez Mipham, aucun noyau observateur ni contenant mental ; triade de mots sur relations sans flèche causale."
+    },
+    {
+      "id": "BT-M09",
+      "title": "Les trois kāyas",
+      "terms": [
+        "BT21",
+        "BT22",
+        "BT23",
+        "BT24",
+        "BT86"
+      ],
+      "spec": "Trois dimensions de l'éveil reliées sans étages, sans hiérarchie temporelle ni trois corps physiques ; termes et traductions explicites. Ajouter une variante à quatre kāyas, sans hiérarchie spatiale ni corps supplémentaire : p.274, note 18."
+    },
+    {
+      "id": "BT-M10",
+      "title": "Paisible et courroucé : une relation de transformation",
+      "terms": [
+        "BT14",
+        "BT25",
+        "BT26",
+        "BT27"
+      ],
+      "spec": "Une famille, deux modalités iconographiques ; Ratnasambhava et Ratna Heruka nommés, formes abstraites non sacrées ; ni bien/mal ni conversion d'émotion."
+    },
+    {
+      "id": "BT-M11",
+      "title": "Apparition, familiarité, reconnaissance",
+      "terms": [
+        "BT12",
+        "BT18",
+        "BT25",
+        "BT27"
+      ],
+      "spec": "Plusieurs relations de lecture ; apparition et reconnaissance distinctes ; familiarité peut conditionner reconnaissance selon le texte. Aucun schéma de conduite face au danger."
+    },
+    {
+      "id": "BT-M12",
+      "title": "L'éthique et le devenir",
+      "terms": [
+        "BT10",
+        "BT16",
+        "BT28",
+        "BT29",
+        "BT30"
+      ],
+      "spec": "Distinguer actes/tendances, horizon religieux de renaissance et orientation compassionnelle ; pas jugement de la souffrance réelle, pas prédiction."
+    },
+    {
+      "id": "BT-M13",
+      "title": "Reconnaître et fabriquer",
+      "terms": [
+        "BT31",
+        "BT32",
+        "BT33"
+      ],
+      "spec": "Comparer deux problèmes logiques sans représenter rigpa comme objet possédé ; distinguer familiarisation et production."
+    },
+    {
+      "id": "BT-M14",
+      "title": "Quatre dimensions de la voie",
+      "terms": [
+        "BT34",
+        "BT35",
+        "BT28",
+        "BT40"
+      ],
+      "spec": "Vue, méditation, conduite, fruit : quatre champs reliés sans flèche de progrès ; contexte religieux explicite."
+    },
+    {
+      "id": "BT-M15",
+      "title": "Apparition, saisie et discernement",
+      "terms": [
+        "BT36",
+        "BT37",
+        "BT39"
+      ],
+      "spec": "Distinguer apparition, interprétation et reconnaissance dans le texte ; aucune suggestion de danger illusoire ou de manipulation mentale."
+    },
+    {
+      "id": "BT-M16",
+      "title": "Une analogie a une limite",
+      "terms": [
+        "BT38",
+        "BT13",
+        "BT20",
+        "BT15"
+      ],
+      "spec": "Deux colonnes : ciel et nature de l'esprit ; ouverture comme rapprochement, conscience comme différence ; aucun symbole de noyau psychique."
+    },
+    {
+      "id": "BT-M17",
+      "title": "La personne comme ensemble conditionné",
+      "terms": [
+        "BT41",
+        "BT42",
+        "BT43"
+      ],
+      "spec": "Cinq catégories en réseau, sans centre substantiel. Ne pas représenter des parties du cerveau ou un schéma de l'au-delà."
+    },
+    {
+      "id": "BT-M18",
+      "title": "L'éthique de la préparation",
+      "terms": [
+        "BT44",
+        "BT45",
+        "BT46",
+        "BT47",
+        "BT48"
+      ],
+      "spec": "Conditions, orientation et activité : carte conceptuelle du chapitre 1, non ordre d'exécution des rites."
+    },
+    {
+      "id": "BT-M19",
+      "title": "La transmission et ses conditions",
+      "terms": [
+        "BT31",
+        "BT49",
+        "BT50",
+        "BT04"
+      ],
+      "spec": "Distinguer texte, enseignant, examen préalable, tradition et consentement contemporain. Aucun schéma d'initiation."
+    },
+    {
+      "id": "BT-M20",
+      "title": "Trois poisons et trois kāyas",
+      "terms": [
+        "BT21",
+        "BT22",
+        "BT23",
+        "BT24",
+        "BT51",
+        "BT52"
+      ],
+      "spec": "Mettre en regard les correspondances de la prière (ignorance/réalité, attachement/parfaite jouissance, aversion/émanation) ; trait pointillé de relation doctrinale, pas flèche de conversion automatique."
+    },
+    {
+      "id": "BT-M21",
+      "title": "Du cycle à l'édition",
+      "terms": [
+        "BT02",
+        "BT03",
+        "BT04",
+        "BT15"
+      ],
+      "spec": "Chronologie historique distinguant récit de révélation, compilation tardive, témoins manuscrits et traduction de 2005. Pas chronologie certifiée des événements surnaturels."
+    },
+    {
+      "id": "BT-M22",
+      "title": "Familiarité et transformation des habitudes",
+      "terms": [
+        "BT33",
+        "BT53",
+        "BT54"
+      ],
+      "spec": "Deux rapports à la récurrence : automatisme et familiarisation. Carte comparative de problèmes, pas protocole de méditation."
+    },
+    {
+      "id": "BT-M23",
+      "title": "Cinq familles, cinq connaissances",
+      "terms": [
+        "BT26",
+        "BT41",
+        "BT51",
+        "BT55"
+      ],
+      "spec": "Table du ch.6 exclusivement (PDF 118–119), avec comparaison distincte du ch.11 I 234/236 : inversion des deux agrégats forme/conscience. Distinguer couleurs des corps et des luminosités ; note 48, inversion blanc/bleu entre deux séquences. Aucune table de correspondance universelle."
+    },
+    {
+      "id": "BT-M24",
+      "title": "Cent figures et cent dix hommages",
+      "terms": [
+        "BT14",
+        "BT25",
+        "BT26",
+        "BT56"
+      ],
+      "spec": "42 + 58 = 100 ; le ch.5 inclut deux figures supplémentaires parmi les courroucées ; le ch.6 dénombre aussi huit projectrices supplémentaires dans ses 110 hommages. Afficher le périmètre des décomptes, pas une représentation de mandala rituel."
+    },
+    {
+      "id": "BT-M25",
+      "title": "L'hommage comme articulation de formes",
+      "terms": [
+        "BT48",
+        "BT56",
+        "BT57",
+        "BT58"
+      ],
+      "spec": "Distinguer trois dimensions du rite, corporelle, verbale, imaginale, sans reproduire les prescriptions rituelles."
+    },
+    {
+      "id": "BT-M26",
+      "title": "Reconnaissance et responsabilité",
+      "terms": [
+        "BT40",
+        "BT48",
+        "BT58",
+        "BT59",
+        "BT61"
+      ],
+      "spec": "Quatre puissances dans le contexte éditorial et distinction Atlas entre regret, modification de conduite et réparation ; aucun rite ni pardon exigé."
+    },
+    {
+      "id": "BT-M27",
+      "title": "Un acte passé, des suites ouvertes",
+      "terms": [
+        "BT29",
+        "BT53",
+        "BT59",
+        "BT61"
+      ],
+      "spec": "Diagramme temporel original : acte irrévocable, conséquences, possibilités de réparation et de conduite nouvelle. Ne pas promettre effacement karmique."
+    },
+    {
+      "id": "BT-M28",
+      "title": "La voie peut-elle devenir un objet d'appropriation ?",
+      "terms": [
+        "BT34",
+        "BT50",
+        "BT60",
+        "BT62"
+      ],
+      "spec": "Distinguer prétention et conduite observable ; associer la note sur Rudra comme récit traditionnel et un exemple profane explicitement indépendant. Pas diagnostic ni culpabilisation."
+    },
+    {
+      "id": "BT-M29",
+      "title": "Les deux registres de la confession",
+      "terms": [
+        "BT40",
+        "BT59",
+        "BT63",
+        "BT64"
+      ],
+      "spec": "Deux plans de lecture : statut des oppositions et responsabilité située. Montrer aussi l'alternance du pluriel et du singulier ; ne pas opposer définitivement doctrine et éthique."
+    },
+    {
+      "id": "BT-M30",
+      "title": "Phénomène, sens, validité",
+      "terms": [
+        "BT15",
+        "BT37",
+        "BT38",
+        "BT66"
+      ],
+      "spec": "Trois cases distinctes ; exemple profane d'une porte sur scène. Aucune correspondance entre signe physique ou rêve et pronostic de mort."
+    },
+    {
+      "id": "BT-M31",
+      "title": "Le corps dans le temps de l'existence",
+      "terms": [
+        "BT05",
+        "BT45",
+        "BT65",
+        "BT67"
+      ],
+      "spec": "Relier finitude et attention au corps, sans tableau des étapes du décès ni représentation de signaux à surveiller."
+    },
+    {
+      "id": "BT-M32",
+      "title": "Modèle traditionnel et description clinique",
+      "terms": [
+        "BT08",
+        "BT15",
+        "BT67",
+        "BT68",
+        "BT69"
+      ],
+      "spec": "Deux registres de discours et une zone de non-équivalence ; aucun paramètre clinique, geste sur un mourant ou scénario post-mortem présumé vérifiable."
+    },
+    {
+      "id": "BT-M33",
+      "title": "Représentation, substitution et efficacité",
+      "terms": [
+        "BT57",
+        "BT66",
+        "BT70",
+        "BT71"
+      ],
+      "spec": "Trois statuts distingués, illustration profane d'un objet de scène ; aucune recette rituelle."
+    },
+    {
+      "id": "BT-M34",
+      "title": "Une consigne disponible dans une situation nouvelle",
+      "terms": [
+        "BT33",
+        "BT53",
+        "BT73",
+        "BT74"
+      ],
+      "spec": "Exemple de répétition théâtrale ordinaire : consigne comprise, rencontrée en situation, reformulée avec ou sans partenaire. Ne pas transposer la pratique de mort."
+    },
+    {
+      "id": "BT-M35",
+      "title": "Le corpus comme ensemble de voies articulées",
+      "terms": [
+        "BT04",
+        "BT11",
+        "BT21",
+        "BT65",
+        "BT70",
+        "BT72"
+      ],
+      "spec": "Relations documentaires entre ch.8,9,10,11,12,14 ; liens non procéduraux, pas d'arbre décisionnel de soin ou de mort."
+    },
+    {
+      "id": "BT-M36",
+      "title": "Une parole adressée, non une récitation mécanique",
+      "terms": [
+        "BT11",
+        "BT64",
+        "BT74",
+        "BT75"
+      ],
+      "spec": "Schéma profane du rapport entre texte, voix, situation et partenaire ; l'écoute des réponses modifie la façon de jouer. Aucun rite funéraire reproduit."
+    },
+    {
+      "id": "BT-M37",
+      "title": "Comprendre, reconnaître, se familiariser",
+      "terms": [
+        "BT12",
+        "BT18",
+        "BT33",
+        "BT76"
+      ],
+      "spec": "Trois dimensions non nécessairement successives ; exemple artistique du rapport à une consigne. Distinguer l'enseignement Dzogchen de l'exemple."
+    },
+    {
+      "id": "BT-M38",
+      "title": "Plusieurs ordres de lecture du temps",
+      "terms": [
+        "BT01",
+        "BT08",
+        "BT09",
+        "BT78"
+      ],
+      "spec": "Mettre en regard classification des six bardos et divisions textuelles de la luminosité. Mentionner calendrier rituel séparément ; ni frise biologique ni temps d'expérience mesurable."
+    },
+    {
+      "id": "BT-M39",
+      "title": "Une correspondance dépend de son contexte",
+      "terms": [
+        "BT26",
+        "BT55",
+        "BT56",
+        "BT79",
+        "BT80"
+      ],
+      "spec": "Comparer deux tableaux partiels ch.6 et ch.11, avec légende explicite des différences d'agrégats et de couleurs. Figures abstraites, aucune instruction de contemplation."
+    },
+    {
+      "id": "BT-M40",
+      "title": "Une image, un statut, un effet",
+      "terms": [
+        "BT38",
+        "BT66",
+        "BT71",
+        "BT82"
+      ],
+      "spec": "Exemple original d'un animal représenté par un accessoire : forme, contexte de fabrication, effet de réception. Ne pas recréer une frayeur ni confondre expérience esthétique et reconnaissance religieuse."
+    },
+    {
+      "id": "BT-M41",
+      "title": "Les cinquante-huit : structure et variantes",
+      "terms": [
+        "BT14",
+        "BT25",
+        "BT56",
+        "BT84"
+      ],
+      "spec": "Décompte documentaire 10 Herukas et parèdres + 8 Gaurī + 8 Piśācī + 4 gardiennes + 28 Īśvarī (24 yoginī + 4 autres gardiennes). Deux groupes de quatre distincts ; note 6 et variantes 7–11. Diagramme de regroupements abstraits, pas mandala rituel."
+    },
+    {
+      "id": "BT-M42",
+      "title": "L'adresse change de voix",
+      "terms": [
+        "BT64",
+        "BT75",
+        "BT85"
+      ],
+      "spec": "Trois formes grammaticales à comparer dans un texte profane : description, adresse à la deuxième personne, souhait à la première personne. Ne pas reproduire les prières."
+    },
+    {
+      "id": "BT-M43",
+      "title": "Le jugement comme scène de confrontation",
+      "terms": [
+        "BT29",
+        "BT61",
+        "BT87",
+        "BT88"
+      ],
+      "spec": "Disposition abstraite des fonctions de témoignage, mémoire et jugement, préparer comparaison ch.13. Ne pas reproduire les supplices ni présenter une justice surnaturelle comme factuelle."
+    },
+    {
+      "id": "BT-M44",
+      "title": "Héritage et possibilités de transformation",
+      "terms": [
+        "BT30",
+        "BT43",
+        "BT53",
+        "BT89"
+      ],
+      "spec": "Exemple profane d'une habitude de jeu dans un contexte nouveau, distinguer héritage, situation et réponse. Pas de carte de renaissance."
+    },
+    {
+      "id": "BT-M45",
+      "title": "Reprise de l'adresse et pluralité pédagogique",
+      "terms": [
+        "BT33",
+        "BT74",
+        "BT76",
+        "BT90"
+      ],
+      "spec": "Une compréhension incertaine donne lieu à une reformulation volontaire dans un exercice artistique neutre. Pas de séquence de conduite post-mortem."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Karma Lingpa, Root Verses on the Six Bardos, tr. Adam Pearcey (2016)",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/karma-lingpa/root-verses-six-bardos",
+      "status": "Texte tibétain et traduction anglaise : ouverture, l.31–35, 189–207, 277–295. Recoupement ponctuel, non collation intégrale."
+    },
+    {
+      "id": "S2",
+      "title": "Karma Lingpa, Les versets fondamentaux sur les six bardos, tr. Vincent Thibault (2026)",
+      "url": "https://www.lotsawahouse.org/fr/tibetan-masters/karma-lingpa/root-verses-six-bardos",
+      "status": "Version 1.0-20261117, fondée sur Pearcey 2016 (l.299–303). Six strophes et finale consultées par fenêtres l.31–99,107–135,139–171,175–207,211–244,248–295 ; pas collation du tibétain. Texte de référence V1 ; paraphrases."
+    },
+    {
+      "id": "S3",
+      "title": "Lotsawa House, Karling Zhitro",
+      "url": "https://www.lotsawahouse.org/topics/karling-zhitro/",
+      "status": "l.22–53 : cycle, versets et autres textes ; certains signalés restreints. Index, non lecture des textes restreints."
+    },
+    {
+      "id": "S4",
+      "title": "The Treasury of Lives, The Modes of Transmission of Nyingma Teachings",
+      "url": "https://treasuryoflives.org/bo/foundations/view/9",
+      "status": "l.77–86,94–96,124–135 : catégories et statut traditionnel des trésors ; ne pas substituer ces récits à une preuve historique."
+    },
+    {
+      "id": "S5",
+      "title": "Bryan J. Cuevas, The Hidden History of The Tibetan Book of the Dead (2003)",
+      "url": "https://academic.oup.com/book/50280",
+      "status": "Résumé éditeur l.2509–2512 et accès institutionnel ; monographie non obtenue."
+    },
+    {
+      "id": "S6",
+      "title": "Donald S. Lopez Jr., The Tibetan Book of the Dead: A Biography (2011)",
+      "url": "https://press.princeton.edu/books/ebook/9781400838042/the-tibetan-book-of-the-dead-0",
+      "status": "Présentation éditeur l.73–74 ; thèse sur la réception théosophique, pas lecture intégrale."
+    },
+    {
+      "id": "S7",
+      "title": "Dawa-Samdup / Evans-Wentz, The Tibetan Book of the Dead (1927), Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Tibetan_Book_of_the_Dead",
+      "status": "Préface l.183–199 et sommaire l.259–269 ; transcription de l'édition ancienne, non collationnée ; ne pas la confondre avec édition de 1957."
+    },
+    {
+      "id": "S8",
+      "title": "Dawa-Samdup / Evans-Wentz, Book I (1927)",
+      "url": "https://en.wikisource.org/wiki/The_Tibetan_Book_of_the_Dead/Book_1",
+      "status": "l.110–114,136–158 : cadre de la libération par l'écoute et rôle du lecteur ; lecture ciblée, non protocole. Terminologie anglaise ancienne et annotations à distinguer. V2 : l.174–177,192,220–239,240–265,271–278 et 535,628 comparées à Dorje. Ne pas transposer les prescriptions corporelles ou funéraires. V2.3c : l.143–177,214–297 revues en comparaison, divergence l.250 confirmée dans transcription ; original imprimé 1927 non vérifié."
+    },
+    {
+      "id": "S9",
+      "title": "Gyurme Dorje (trad.), Graham Coleman et Thupten Jinpa (éd.), Penguin Classics, The Tibetan Book of the Dead",
+      "url": "https://www.penguinrandomhouse.com/books/288210/the-tibetan-book-of-the-dead-by-gyurme-dorje/",
+      "status": "Notice éditeur l.206–242, édition papier 30/01/2007, 592 pages, ISBN 9780143104940. Édition de référence à obtenir, pas texte lu. V2 : exemplaire numérique repéré séparément S18, passages consultés, pas collation intégrale."
+    },
+    {
+      "id": "S10",
+      "title": "Orient Foundation, Publications",
+      "url": "https://orient.org/publications/",
+      "status": "l.27–36 : projet de traduction, première publication indiquée 2005. Distinction entre première parution et édition américaine 2007."
+    },
+    {
+      "id": "S11",
+      "title": "University of Virginia, exposition Tibetan Book of the Dead, traductions",
+      "url": "https://explore.lib.virginia.edu/exhibits/show/dead/texts/translations1",
+      "status": "Résultat indexé : rôle Dawa-Samdup, réécriture Evans-Wentz, première publication anglaise du commentaire Jung en 1957 ; ouverture 403, pas lecture directe. Date exacte original allemand à collationner en V3."
+    },
+    {
+      "id": "S12",
+      "title": "Francesca Fremantle et Chögyam Trungpa, The Tibetan Book of the Dead (1975), Shambhala",
+      "url": "https://www.shambhala.com/the-tibetan-book-of-the-dead-9781611806960.html",
+      "status": "Notice éditeur indexée, traduction/commentaire distincts ; pas texte lu."
+    },
+    {
+      "id": "S13",
+      "title": "Mipham, L'essence de l'esprit, Lotsawa House",
+      "url": "https://www.lotsawahouse.org/fr/tibetan-masters/mipham/essence-of-mind",
+      "status": "l.29–47 : texte traditionnel distinct du cycle Karma Lingpa ; éclairage doctrinal rigpa, vacuité et clarté ; pas équivalence avec l'ontologie Atlas."
+    },
+    {
+      "id": "S14",
+      "title": "Rubin Museum, Text and Illuminations of the Hundred Peaceful and Wrathful Deities, F1998.16.5",
+      "url": "https://rubinmuseum.org/collection/f1998-16-5/",
+      "status": "l.49–75 : notice de manuscrit illustré tibétain vers XVe siècle ; iconographie et usage décrits par le musée. Pas analyse directe de chaque planche."
+    },
+    {
+      "id": "S15",
+      "title": "Rubin Museum, Peaceful and Wrathful Deities of the Bardo, C2006.66.543",
+      "url": "https://rubinmuseum.org/collection/c2006-66-543/",
+      "status": "l.8–19,37–48 : peinture Tibet central XVIIe–XVIIIe siècles ; notice, pas examen détaillé de reproduction. 49 jours comme cadre doctrinal/rituel, non durée constatée."
+    },
+    {
+      "id": "S16",
+      "title": "Oxford Research Encyclopedia, Tibetan Book of the Dead (Bardo Thödol)",
+      "url": "https://academic.oup.com/edited-volume/62249/chapter-abstract/551358451?login=false",
+      "status": "Résultat indexé : corpus composite, contexte Nyingma, Dzogchen et transmission. Ouverture 500 ; ne pas prétendre lecture de l'article."
+    },
+    {
+      "id": "S17",
+      "title": "Shambhala, Some History of Shambhala Publications",
+      "url": "https://www.shambhala.com/pages/history2",
+      "status": "Résultat indexé : traduction 1975 et commentaire orienté vers les vivants. Source éditeur, non étude historique indépendante."
+    },
+    {
+      "id": "S18",
+      "title": "Gyurme Dorje (trad.), Graham Coleman et Thupten Jinpa (éd.), The Tibetan Book of the Dead, Penguin",
+      "url": "https://kadampa-center.org/sites/default/files/The%20Tibetan%20Book%20of%20the%20Dead%20First%20Complete%20Translation%20%28Penguin%20Classics%20Deluxe%20Edition%29.pdf",
+      "status": "PDF 10411 lignes indexées ; captures indices 0 (titre), 230 (luminosité de la voie), 242 (Amoghasiddhi et répétition de l'adresse), 251 (partie II, figures courroucées) examinées. Passages l.268–272,4621–4628,4631–4638,4660–4667,4692–4706,4716–4723,4730,4906–4907,4939–4970,5028–5036,5051–5062,5111–5115,8614–8617,8646–8663,9157–9161,9170–9186 ; sommaire l.10264–10312. PDF accessible publiquement, autorisation de republication non établie : aucun fichier ou extrait long conservé ; pas lecture intégrale, pas collation tibétaine. V2.1a : nouvelle indexation 17129 lignes (ancienne numérotation V2 non équivalente). Captures consécutives indices PDF 68–88, 21 pages : ch.3 et 4, contexte, texte et conclusion, lecture suivie de toutes les pages. Notes de fin et texte tibétain non collationnés. Préface et ch.1–2 restent V2.1b. V2.1b : captures de tous les indices PDF 17–67 (51 pages, dont image 45 et signature 36), commentaire du Dalaï-Lama 17–29, introduction Coleman 30–36, histoire littéraire Dorje 37–49, ch.1 50–63, ch.2 64–67. Remerciements l.93–171 (p.13–15), copyright l.72–86, index thématique l.16777–16795. Fenêtres 236–275,374–413,521–557,655–697,800–834,933–974,1082–1120. Notes, manuscrits tibétains et annexes non collationnés. La présence publique du PDF ne prouve pas l'autorisation de redistribution. V2.2a : captures consécutives PDF indices 89–136 (48 pages), ch.5 89–116 et ch.6 117–133 complets, ch.7 seulement 134–136. Notes 400 (ch.5 note 28), 402 (ch.6 note 23), 403 (début notes ch.7) vérifiées en capture ; fenêtres l.11661–11712,11743–11809. Explication éditoriale des décomptes 58/60 et 100/110. Autres notes non collationnées. V2.2b : captures de tous les indices PDF 134–165 (32 pages, 29 nouvelles + raccord 134–136) et notes ch.7 indices 403–405, notes 1–32. Limites ch.8 vérifiées à l'indice 166, note 7 ch.8 à 406 seulement repérée. Note 19 Rudra, note 24 variante entre DR et Delhi, note 30 trois vœux, note 31 texte-support distinct, note 32 sceaux de transmission. Aucun témoin tibétain indépendamment collationné. V2.3a : ch.8 indices PDF 166–192 inclus (27 pages). Captures réussies 166–171,173–186,188–192 (25) ; 172 et 187 échecs capture, lecture extraction l.4966–5001 et 5465–5499 respectivement. Limite ch.9 et ouverture 193–194 repérées. Notes 1–53, captures 405–409 ; notes 7,34,39,43–45 notamment. Variabilité des séquences et différences de témoins. Glossaire luminosité 500–501 et ignorance 489 consultés par extraction. Aucun tableau prédictif ni procédure reproduit. V2.3b : captures consécutives PDF 193–217 (25 pages, ch.9 193–201, ch.10 202–217), notes ch.9 1–28 et ch.10 1–32, captures 410–415. Limite ch.11 vérifiée 218 ; contexte 218–220 et début notes 416 consultés en anticipation, non ch.11 complet. Notes 24–25/28 ch.9 : incertitude et variante/mauvais emplacement ; ch.10 note 18 référence non identifiée, note 22 diversité des traditions. Aucune procédure ni reproduction de PDF. V2.3c : captures continues PDF 218–250 (33 pages : contexte 218–222 et totalité partie I 223–250), ouverture partie II 251. Notes partie I 1–56 (captures 416–423), début partie II 424. Note 20/36 classifications, 39/41 temporalité, 31 apparence non substantielle, 44–45/48/51/55 variations ; ch.6 118–119 revérifiées. Comparaison S8 l.143–177,214–297 ciblée. Pas de rite ni collation tibétaine. V2.3d : partie II indices PDF 251–266 (16 pages), captures 251–258 et 260–266 (15), indice 259 deux échecs de capture, extraction l.7914–7948 consultée. Colophon 266, partie III ouverture 267 vérifiés. Notes II 1–14, captures 424–425. Notes 6–11 (variantes), 12 (référence Longchenpa), 14 (vue et causalité). Ouvrages cités non lus ; pas collation tibétaine. V2.3e : toutes les captures PDF indices 267–294 (28 pages, partie III complète) ; notes III 1–40 indices 426–429 ; ouverture ch.12 indice 295 vérifiée. Note 3 Vasubandhu, 9/11 distinction facultés, 14 omission DR, 15–17 ch.13, 18 quatrième kāya, 28/29 classifications et embryologie, 33 ch.4, 36/38–40 renvois ch.10/12/3/14/5. Sources citées par Dorje non déclarées lues. Aucune collation tibétaine."
+    },
+    {
+      "id": "S19",
+      "title": "Dawa-Samdup / Evans-Wentz, Book II (1927), Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Tibetan_Book_of_the_Dead/Book_2",
+      "status": "l.100–105,125–145,193–195 consultées ; devenir, corps mental et miroir karmique. Transcription non collationnée ; récit religieux, non preuve empirique."
+    },
+    {
+      "id": "S20",
+      "title": "Minling Terchen (Gyurme Dorje, auteur tibétain distinct du traducteur contemporain), Liberation Upon Hearing, Lotsawa House",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/minling-terchen/liberation-upon-hearing",
+      "status": "l.91,97–100,104–106,144,159 consultées ; autre texte Nyingma, contexte doctrinal et luminosité mère/enfant, compassion et karma. Ne pas attribuer au cycle Karma Lingpa ni confondre les deux Gyurme Dorje. Aucune procédure méditative reproduite."
+    },
+    {
+      "id": "S21",
+      "title": "Mipham, The Essence of Mind, Lotsawa House",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/mipham/essence-of-mind",
+      "status": "l.30,48 : vacuité, connaissance et énergie compatissante ; trois kāyas inséparables. Texte parallèle à S13, pas témoin indépendant ; ne pas lire comme texte de Karma Lingpa."
+    },
+    {
+      "id": "S22",
+      "title": "Rubin Museum, Ratnasambhava, Ratna Heruka and Peaceful and Wrathful Deities of the Bardo, C2006.66.417",
+      "url": "https://rubinmuseum.org/collection/c2006-66-417/",
+      "status": "Notice indexée : paire iconographique Ratnasambhava/Ratna Heruka et union sagesse/moyen ; pas analyse visuelle directe de cette peinture."
+    },
+    {
+      "id": "S23",
+      "title": "Sīvaka Sutta, SN 36.21, traduction Thanissaro Bhikkhu",
+      "url": "https://www.dhammatalks.org/suttas/SN/SN36_21.html",
+      "status": "Résumé indexé de la note du traducteur ; contrepoint du canon pāli à une lecture déterministe du karma ; texte du sutta à lire directement en V3/V4. Ne pas attribuer cette nuance au chapitre 11 de Dorje."
+    },
+    {
+      "id": "S24",
+      "title": "John Myrdhin Reynolds, Self-Liberation through Seeing with Naked Awareness, extrait publié sur le site du traducteur",
+      "url": "https://vajranatha.com/self-liberation-through-seeing-with-naked-awareness/",
+      "status": "L.18–21 présentation et critique d'Evans-Wentz/Jung ; l.22–38 extrait d'ouverture, traduction alternative 1989/2000, non intégralité de l'édition. Les affirmations religieuses de la présentation ne sont pas des faits médicaux."
+    },
+    {
+      "id": "S25",
+      "title": "Patrul Rinpoche, Special Teaching of the Wise and Glorious King, Lotsawa House",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/patrul-rinpoche/tsik-sum-nedek-commentary",
+      "status": "Résultat indexé : auto-libération des pensées, tradition des trois énoncés de Garab Dorje ; piste doctrinale, non lecture directe dans cette unité."
+    },
+    {
+      "id": "S26",
+      "title": "Dawa-Samdup / Evans-Wentz, édition avec commentaire de Jung, exemplaire numérisé hébergé par Jungian Center",
+      "url": "https://jungiancenter.org/wp-content/uploads/2022/01/Jung-on-Tibetan-Book-of-the-Dead.pdf",
+      "status": "Extraction l.2283–2303 : p.99 imprimée, formulation affirmative corroborant S8 l.250. Pas de capture de cette page ni vérification de la date d'édition ; ne pas identifier au fac-similé 1927. Commentaire Jung non lu dans cette unité. Dette V2.5 et V3."
+    }
+  ],
+  "partitions": [
+    {
+      "id": "BT-P01",
+      "title": "Une parole, trois contextes",
+      "setup": "Deux lecteurs volontaires, texte profane original de deux phrases, 8–10 minutes. Aucun rite, aucun récit de mort personnel, aucun travail de sommeil ou état modifié.",
+      "passes": [
+        "Écrire une phrase fictive décrivant un lieu et une deuxième qui invite à observer un objet de ce lieu.",
+        "Lire une première fois comme une description, puis comme une indication de jeu adressée à un partenaire.",
+        "Comparer la fonction des mots selon le contexte, les pauses et l'adresse ; le partenaire reste libre de ne pas suivre la proposition.",
+        "Distinguer la description, l'instruction et l'effet produit, sans les confondre avec une récitation bouddhique."
+      ],
+      "review": "Comment une parole change-t-elle de fonction selon le destinataire et la situation ? Que permet le contexte, que ne garantit-il pas ?",
+      "limits": "Partition originale profane Atlas, étude de l'adresse théâtrale. Aucun mantra, aucune imitation funéraire, aucune promesse de libération, aucune induction."
+    },
+    {
+      "id": "BT-P02",
+      "title": "Une forme, deux apparitions",
+      "setup": "Deux personnes volontaires ou seul, deux feuilles et un objet ordinaire, 8 minutes. Situation profane et neutre ; aucune image rituelle, peur provoquée ou méditation.",
+      "passes": [
+        "Dessiner deux versions très simples du même objet, par exemple une tasse vue de face et de côté.",
+        "Décrire séparément ce qui change et ce qui demeure dans les deux dessins, sans attribuer de sens psychologique.",
+        "Composer deux indications scéniques différentes à partir des dessins, par exemple une orientation du regard ou une distance.",
+        "Comparer comment le changement de présentation modifie le rapport à l'objet ; le partenaire peut refuser ou modifier la proposition."
+      ],
+      "review": "Une différence d'apparence entraîne-t-elle nécessairement une différence de nature ? Qu'est-ce qui relève de la description, de l'interprétation et de la composition ?",
+      "limits": "Exercice original de perception et de composition ; ne prétend pas enseigner rigpa, imiter une déité ou transposer le rite funéraire. Ni induction ni expérience de danger."
+    }
+  ],
+  "coverage": "S2 six strophes et finale par fenêtres, S1 contrôle ponctuel, S8 ouverture Book I 1927, S13 extrait Mipham. Histoire : notices et résumés S3–S7, S9–S12, S16–S17. S11 403, S16 500 ; aucun livre majeur collationné intégralement. V2 : S18 édition Dorje accessible, captures PDF 0,230,242,251 et fenêtres chapitre 11, commentaire introductif, glossaire ; S8/S19 1927 comparaisons ciblées, S20/S21 autres textes Nyingma, S22 notice iconographique, S23 résumé indexé d'un contrepoint pāli. Pas de collation intégrale, aucun rite reproduit. V2.1a : 21 captures consécutives PDF indices 68–88, chapitres 3 et 4 complets en traduction anglaise, contexte et conclusion inclus. S24 extrait parallèle Reynolds. Notes de fin, tibétain, introductions et ch.1–2 non collationnés ; V2.1b obligatoire. S25 piste indexée. V2.1b : lecture de toutes les pages PDF 17–67 (51 pages dont image 45 et signature 36) ; commentaire du Dalaï-Lama, introduction Coleman, histoire Dorje, ch.1–2 entiers. Avec V2.1a, indices 17–88 consécutifs couverts. Remerciements 13–15 lus par extraction ; crédits illustrations p.16 non lus entièrement, à revoir avec annexes. Notes de fin, tibétain et manuscrits non collationnés. V2.2a : 48 indices consécutifs 89–136, ch.5–6 entiers (45 pages), ch.7 début (3 pages). Notes 400,402,403 inspectées, fenêtres 11661–11712 et 11743–11809. Couverture continue 17–136 (120 pages). Ch.7 137–165 restant, ch.8 commence 166. V3 suspendue. V2.2b : 32 captures consécutives PDF 134–165, y compris contexte, six parties et colophon, notes 1–32 indices 403–405. 29 nouvelles pages continues ; indices 17–165 (149 pages) cumulés. Ch.8 démarre 166 ; ch.11 partiellement étudié V2. V2.3a : ch.8 PDF 166–192, 25 captures + 2 pages en extraction textuelle (172,187), notes 1–53 PDF 405–409. Ensemble continu 17–192 (176 indices). Ch.9 ouverture 193–194 repérée, non lu. Pas de collation tibétaine. V2.3b : 25 captures PDF 193–217, ch.9 et 10 entiers ; notes 1–28 et 1–32 indices 410–415. Couverture suivie 17–217 (201 indices). Ch.11 contexte 218–220 et début notes 416 repérés ; non intégral. V2.3c : 33 pages continues PDF 218–250 (contexte et partie I entière), notes I 1–56 indices 416–423, raccord II 251 et 424. Couverture continue 17–250 (234 indices), dix chapitres entiers et ch.11 partiel ; ch.6 118–119 revérifiés. S8 et S26 comparaison ciblée, fac-similé 1927 et tibétain non collationnés. V2.3d : indices 251–266, 15 captures et p.259 extraction l.7914–7948, notes 1–14 PDF 424–425 ; limite III 267 confirmée. Couverture continue 17–266 (250 indices), ch.1–10 entiers, ch.11 I–II. Original non collationné. V2.3e : 28 captures consécutives 267–294, notes III 1–40 aux indices 426–429 ; limite ch.12 295. Couverture continue 17–294 (278 indices), chapitre 11 complet (218–294, 77 indices et 110 notes). Original et notes de certains chapitres non collationnés."
+}
