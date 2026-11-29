@@ -1004,7 +1004,7 @@
     case 'MI-M02':
       h=243;c='La marque peut susciter plusieurs rapprochements ; un code conventionnel fixe une correspondance.';
       b+=panel(52,5,176,63)+path('M124 53 L140 19 L157 52 M130 39 H151',stInk,4)+line(140,68,70,90)+line(140,68,210,90);
-      b+=box(4,90,132,68,['Rapprochements','Angle, appui','ou tension'],true)+box(144,90,132,68,['Code convenu','Ex. lettre A','dans un alphabet'])+box(12,185,256,45,['Pas de sens psychique fixé']);break;
+      b+=box(4,90,132,68,['Rapprochements','Angle, appui','ou tension'],true)+box(144,90,132,68,['Code convenu','Lettre A','dans un alphabet'])+box(12,185,256,45,['Pas de sens psychique fixé']);break;
     case 'MI-M03':
       h=208;c='L’œil rencontre des densités, orientations et blancs ; la durée d’exécution reste inconnue.';
       b+=panel(10,5,260,162,'#fffdfa');
@@ -1012,7 +1012,7 @@
       b+=path('M21 57 Q100 65 143 56 T253 56 M23 110 Q130 116 250 111',stGold,1.5,true)+txt(140,192,'Densité · direction · blanc',true);break;
     case 'MI-M04':
       h=223;c='Le temps du geste, celui du regard et celui de la reprise ne sont pas interchangeables.';
-      [['Production','Geste effectué'],['Lecture','Parcours du regard'],['Reprise','Autre composition']].forEach((t,i)=>{const y=8+i*70;b+=panel(5,y,270,60)+txt(68,y+21,t[0],true)+txt(68,y+42,t[1])+line(145,y+45,264,y+45);});
+      [['Production','Geste effectué'],['Lecture','Parcours du regard'],['Reprise','Autre composition']].forEach((t,i)=>{const y=8+i*70;b+=panel(5,y,270,60)+txt(68,y+21,t[0],true)+stText(68,y+42,t[1],12)+line(145,y+45,264,y+45);});
       b+=path('M152 35 Q172 12 195 35 T256 32')+path('M151 106 H173 V94 H208 V105 H256',stGold,2)+path('M152 177 Q184 150 208 177 T255 171',stInk,2);break;
     case 'MI-M05':
       h=245;c='Une trace lue comme partition peut appeler plusieurs gestes ; la composition est une nouvelle œuvre.';
@@ -1064,7 +1064,7 @@
       h=185;c='Dans Plume, le décalage entre événements et réponses est un principe dramaturgique, non un modèle de conduite.';
       b+=line(18,130,266,130)+line(18,12,18,130)+path('M24 113 L100 91 L176 58 L258 25',stGold,3)+path('M24 117 H258',stStroke,3);
       [24,100,176,258].forEach((x,i)=>b+=dot(x,[113,91,58,25][i],4,stGold)+dot(x,117,4,stStroke));
-      b+=txt(171,18,'Événements',true)+txt(170,110,'Réponse stable')+txt(140,155,'Suite du récit')+txt(140,174,'Schéma qualitatif');break;
+      b+=txt(140,16,'Événements',true)+txt(93,106,'Réponse stable')+txt(140,155,'Suite du récit')+txt(140,174,'Schéma qualitatif');break;
     case 'MI-M15':
       h=244;c='Le récit de rêve implique remémoration, sélection et composition ; les liens ne sont pas des causalités établies.';
       b+=box(4,5,132,57,['Situation diurne'])+box(144,5,132,57,['Rêve remémoré'],true)+line(136,33,144,33,true)+line(210,62,140,86,true)+box(12,86,256,58,['Note','Sélection de fragments'])+siArrow(140,144,140,168)+box(12,168,256,62,['Récit écrit','Reprise et ajouts'],true);break;
@@ -1078,7 +1078,7 @@
       b+=txt(46,102,'Figuration')+txt(140,102,'Perturbation')+txt(234,102,'Possibilité')+line(234,112,70,146)+line(234,112,210,146)+box(4,146,132,55,['Retenir','et composer'],true)+box(144,146,132,55,['Écarter','ou reprendre'])+box(8,219,264,43,['Ni absence ni envahissement']);break;
     case 'MI-M18':
       h=229;c='Croissance, décroissance et maintien peuvent composer des rapports rythmiques sans définir trois psychologies.';
-      [['Croissant',[12,24,43,70,106,151,207,264]],['Décroissant',[12,69,114,150,177,196,208,220]],['Constant',[12,48,84,120,156,192,228,264]]].forEach(([t,xs],i)=>{const y=8+i*73;b+=txt(140,y+13,t,true);xs.forEach(x=>b+=mark(x,y+25,0,4,28));if(i<2)b+=line(8,y+65,272,y+65);});break;
+      [['Croissant',[12,24,43,70,106,151,207,264]],['Décroissant',[12,69,125,170,206,233,252,264]],['Constant',[12,48,84,120,156,192,228,264]]].forEach(([t,xs],i)=>{const y=8+i*73;b+=txt(140,y+13,t,true);xs.forEach(x=>b+=mark(x,y+25,0,4,28));if(i<2)b+=line(8,y+65,272,y+65);});break;
     default:throw Error('Unknown Michaux figure '+id);
     }
     return {svg:stSvg(h,b,c),caption:c};
