@@ -880,7 +880,7 @@
     case 'VF-M03':
       h=309;c='Dans Les Trois Plumes, le troisième fils trouve une autre direction. Les épreuves appartiennent au récit Grimm, non à une carte de la psyché.';
       b+=stBox(59,5,162,45,['Succession royale'],true)+stLine(140,50,140,65)+stLine(46,65,234,65)+stLine(46,65,46,84)+stLine(140,65,140,84)+stLine(234,65,234,84);
-      [['Un fils','Au loin'],['Troisième','Tout près'],['Un fils','Au loin']].forEach((x,i)=>b+=stBox(4+i*94,84,84,53,x,i===1));
+      [['Un fils','À gauche'],['Troisième','Tout près'],['Un fils','À droite']].forEach((x,i)=>b+=stBox(4+i*94,84,84,53,x,i===1));
       b+=siArrow(140,137,140,159)+stBox(34,159,212,48,['Passage souterrain'],true)+siArrow(140,207,140,227)+stBox(10,227,260,73,['Tapis · anneau · épouse','Puis une quatrième épreuve','Renversement de la succession']);break;
     case 'VF-M04':
       h=224;c='Le fait narratif, l’hypothèse symbolique et la composition artistique ne se déduisent pas automatiquement les uns des autres.';
@@ -896,7 +896,7 @@
       b+=stBox(35,5,210,56,['Tendance méconnue','Reconnaître'],true)+stLine(140,61,70,95)+stLine(140,61,210,95)+stBox(4,95,132,75,['Expression','constructive','possible'])+stBox(144,95,132,75,['Conduite','nuisible','à limiter'])+stBox(17,190,246,45,['Discernement situé']);break;
     case 'VF-M08':
       h=300;c='La conduite de Vassilissa appartient à un récit particulier ; elle ne prescrit jamais le silence face à un abus.';
-      b+=stBox(20,5,240,47,['Mission imposée'])+siArrow(140,52,140,75)+stBox(5,75,132,64,['Poupée','Aide'],true)+stBox(143,75,132,64,['Baba Yaga','Rencontre'])+stLine(71,139,140,164)+stLine(209,139,140,164)+stBox(20,164,240,57,['Questions posées','et questions retenues'])+siArrow(140,221,140,244)+stBox(20,244,240,49,['Retour de l’héroïne'],true);break;
+      b+=stBox(20,5,240,47,['Mission imposée'])+stLine(140,52,140,63)+stLine(71,63,209,63)+siArrow(71,63,71,75)+siArrow(209,63,209,75)+stBox(5,75,132,64,['Poupée','Aide'],true)+stBox(143,75,132,64,['Baba Yaga','Rencontre'])+stLine(71,139,140,164)+stLine(209,139,140,164)+stBox(20,164,240,57,['Questions posées','et questions retenues'])+siArrow(140,221,140,244)+stBox(20,244,240,49,['Retour de l’héroïne'],true);break;
     case 'VF-M09':
       h=225;c='Distinguer ce qui est observable, ce qui est attribué et la réponse possible. Un danger réel doit être pris au sérieux.';
       b+=vfStack([['Fait observable','Une parole, un geste'],['Attribution','Intention supposée'],['Réponse','Vérifier, poser une limite']]);break;
@@ -914,10 +914,10 @@
       b+=stBox(52,5,176,50,['Figure de l’enfant'],true)+stLine(140,55,70,88)+stLine(140,55,210,88)+stBox(4,88,132,78,['Ouverture','Possibilité','créatrice'])+stBox(144,88,132,78,['Fixation','Engagement','suspendu'])+stText(140,198,'Lire la constellation',13,true)+stText(140,216,'plutôt que classer la personne',13);break;
     case 'VF-M14':
       h=300;c='Donner forme à une image demande des essais, des reprises et des limites ; s’arrêter est également possible.';
-      b+=vfStack([['Élan imaginatif','Une image de départ'],['Essai concret','Geste, cadre, matière'],['Forme provisoire','Reprise ou arrêt']]);b+=stCurve('M35 211 C2 211 2 26 12 26',true)+stText(140,255,'L’image se transforme',13,true)+stText(140,275,'au contact des moyens',13);break;
+      b+=vfStack([['Élan imaginatif','Une image de départ'],['Essai concret','Geste, cadre, matière'],['Forme provisoire','Reprise ou arrêt']]);b+=stCurve('M12 184 Q4 184 4 172 V42 Q4 34 12 34',true)+stText(140,255,'L’image se transforme',13,true)+stText(140,275,'au contact des moyens',13);break;
     case 'VF-M15':
       h=233;c='Répéter une technique, reproduire un effet et transformer une relation sont des opérations distinctes.';
-      b+=stBox(30,5,220,50,['Même scène reprise'],true)+stLine(140,55,70,88)+stLine(140,55,210,88)+stBox(4,88,132,73,['Reproduire','un effet passé'])+stBox(144,88,132,73,['Varier','un rapport'],true)+stBox(12,181,256,45,['Comparer les deux formes']);break;
+      b+=stBox(30,5,220,50,['Même scène reprise'],true)+stLine(140,55,140,70)+stLine(47,70,233,70)+stLine(47,70,47,88)+stLine(140,70,140,88)+stLine(233,70,233,88)+stBox(4,88,86,73,['Répéter','un moyen'])+stBox(97,88,86,73,['Reproduire','un effet'])+stBox(190,88,86,73,['Varier','un rapport'],true)+stBox(12,181,256,45,['Comparer les formes']);break;
     case 'VF-M16':
       h=277;c='Le vase historique, sa lecture jungienne et le cadre artistique sont trois plans distincts.';
       b+='<path d="M118 13 H162 M129 13 V34 Q91 68 119 88 Q140 104 161 88 Q189 68 151 34 V13" fill="#e2ece7" stroke="'+stStroke+'" stroke-width="2"/>'+stText(140,118,'Vase historique',13,true)+stBox(12,135,256,60,['Lecture jungienne','Concentration du travail'])+stBox(12,207,256,60,['Cadre artistique','Reprendre un motif'],true);break;
