@@ -1,0 +1,809 @@
+{
+  "id": "vonfranz",
+  "author": "Marie-Louise von Franz",
+  "version": "T04-V3",
+  "status": "Cahier cumulatif, non intégré ; corpus partiel",
+  "terms": [
+    {
+      "id": "VF01",
+      "term": "Constellation narrative",
+      "definition": "Organisation des figures, objets et relations au sein d'un récit, examinée dans son devenir.",
+      "example": "Une maison change de fonction quand celui qui en avait la clé la remet à un autre.",
+      "distinction": "Catégorie pédagogique Atlas ; ne pas identifier cette organisation au complexe jungien.",
+      "source": "S1 ch. III; S2 pp.39–40",
+      "related": [
+        "VF02",
+        "VF03",
+        "VF04",
+        "VF10"
+      ]
+    },
+    {
+      "id": "VF02",
+      "term": "Configuration initiale",
+      "definition": "Repérage des circonstances et des personnages au commencement de l'histoire.",
+      "example": "Un roi doit régler sa succession et trois fils occupent des positions inégales.",
+      "distinction": "Une absence narrative ne prouve pas un manque psychologique chez un lecteur.",
+      "source": "S2 p.39; S3",
+      "related": [
+        "VF01",
+        "VF03",
+        "VF05"
+      ]
+    },
+    {
+      "id": "VF03",
+      "term": "Problème du récit",
+      "definition": "Difficulté qui organise les transformations et les épreuves du conte.",
+      "example": "La succession ne peut être décidée par les critères déjà disponibles.",
+      "distinction": "Distinguer le problème dramatique observable de sa traduction psychologique hypothétique.",
+      "source": "S2 p.39; S3",
+      "related": [
+        "VF02",
+        "VF04",
+        "VF07"
+      ]
+    },
+    {
+      "id": "VF04",
+      "term": "Péripéties et dénouement",
+      "definition": "Transformations du récit et organisation de son issue, qui peut aussi demeurer négative ou ouverte.",
+      "example": "Les épreuves répétées aboutissent à une modification de la succession.",
+      "distinction": "Pas de structure universelle obligatoire ni de guérison promise.",
+      "source": "S2 p.40; S3",
+      "related": [
+        "VF03",
+        "VF05",
+        "VF11",
+        "VF24",
+        "VF25"
+      ]
+    },
+    {
+      "id": "VF05",
+      "term": "Dramatis personae",
+      "definition": "Examen comparatif des figures présentes au début et à la fin du récit.",
+      "example": "Le roi et ses fils sont rejoints par de nouvelles figures au fil des épreuves.",
+      "distinction": "Compter les personnages aide à remarquer des changements, non à déduire un sens numérologique.",
+      "source": "S2 p.39",
+      "related": [
+        "VF01",
+        "VF02",
+        "VF04"
+      ]
+    },
+    {
+      "id": "VF06",
+      "term": "Amplification",
+      "definition": "Mise en rapport d'un motif avec d'autres occurrences culturelles afin d'ouvrir des pistes de lecture.",
+      "example": "Une porte est rapprochée de seuils d'hospitalité, d'interdiction ou de passage dans d'autres récits.",
+      "distinction": "Ni libre association illimitée ni dictionnaire de significations fixes ; provenance des parallèles nécessaire.",
+      "source": "S1 ch. III l.450–454; S2 p.43",
+      "related": [
+        "VF07",
+        "VF08",
+        "VF09",
+        "VF26"
+      ]
+    },
+    {
+      "id": "VF07",
+      "term": "Retour au contexte",
+      "definition": "Examen de ce que les rapprochements éclairent réellement dans le récit particulier.",
+      "example": "La porte du conte permet une rencontre ; une porte semblable ailleurs peut enfermer.",
+      "distinction": "Ne pas sélectionner uniquement les parallèles confirmant l'hypothèse initiale.",
+      "source": "S1 ch. III l.451–454; S2 p.43",
+      "related": [
+        "VF01",
+        "VF06",
+        "VF09",
+        "VF21"
+      ]
+    },
+    {
+      "id": "VF08",
+      "term": "Motif",
+      "definition": "Élément reconnaissable d'une histoire susceptible d'apparaître sous d'autres formes ou dans d'autres récits.",
+      "example": "Une plume qui oriente un déplacement.",
+      "distinction": "Le motif observable n'est pas en lui-même la preuve d'un archétype universel.",
+      "source": "S1 ch. IV; S3/S4",
+      "related": [
+        "VF06",
+        "VF10",
+        "VF12"
+      ]
+    },
+    {
+      "id": "VF09",
+      "term": "Interprétation psychologique",
+      "definition": "Dans la démarche de Von Franz, reformulation du récit dans les catégories de la psychologie analytique.",
+      "example": "Proposer que le renversement d'une hiérarchie représente un changement de rapport aux ressources négligées.",
+      "distinction": "Hypothèse historiquement située ; ni sens littéral ni diagnostic ni vérité cachée certaine.",
+      "source": "S1 ch. III l.455–465; S2 p.44",
+      "related": [
+        "VF06",
+        "VF07",
+        "VF10",
+        "VF13"
+      ]
+    },
+    {
+      "id": "VF10",
+      "term": "Figure archétypique",
+      "definition": "Dans le modèle jungien de Von Franz, figure narrative susceptible de manifester une configuration archétypique plutôt qu'un portrait psychologique réaliste.",
+      "example": "Un roi de conte peut être étudié comme position dans un récit et comme figure symbolique.",
+      "distinction": "Ne pas confondre personnage, personne réelle, archétype et image archétypique ; revoir les notices Jung.",
+      "source": "S5 préface pp.vii–viii (citations reproduites)",
+      "related": [
+        "VF01",
+        "VF08",
+        "VF09",
+        "VF12",
+        "VF19"
+      ]
+    },
+    {
+      "id": "VF11",
+      "term": "Répétition avec déplacement",
+      "definition": "Outil de lecture Atlas : observer ce qui change lors du retour d'une épreuve ou d'un motif.",
+      "example": "Le même trajet conduit successivement à des objets puis à une rencontre.",
+      "distinction": "N'est pas un terme technique attribué à Von Franz ; ne pas y imposer une loi de progression ou une équivalence deleuzienne.",
+      "source": "S3/S4; transposition Atlas",
+      "related": [
+        "VF04",
+        "VF08",
+        "VF12",
+        "VF34"
+      ]
+    },
+    {
+      "id": "VF12",
+      "term": "Variante du récit",
+      "definition": "Version distincte d'un conte, issue de sa transmission ou de ses réélaborations.",
+      "example": "Comparer les formulations allemandes de 1819 et 1857 sans les fondre.",
+      "distinction": "La différence peut être éditoriale, historique, linguistique ou narrative ; elle ne révèle pas nécessairement une différence psychique. V2 : les deux transcriptions Grimm 1819 et 1857 sont désormais lues jusqu'au dénouement ; le retour du ring et l'épreuve finale sont communs.",
+      "source": "S3/S4; S6",
+      "related": [
+        "VF06",
+        "VF08",
+        "VF11"
+      ]
+    },
+    {
+      "id": "VF13",
+      "term": "Compensation (piste de lecture)",
+      "definition": "Hypothèse jungienne selon laquelle une image peut contrebalancer une orientation consciente devenue unilatérale.",
+      "example": "Une fiction place une ressource du côté d'une figure initialement négligée.",
+      "distinction": "Ne pas supposer une conscience collective homogène, ni déduire un diagnostic ou une prescription du conte.",
+      "source": "S1 ch. V l.715–718; S2 question finale",
+      "related": [
+        "VF09",
+        "VF10",
+        "VF14",
+        "VF16",
+        "VF28"
+      ]
+    },
+    {
+      "id": "VF14",
+      "term": "Pluralité interprétative",
+      "definition": "Distinction Atlas entre ce que le texte montre, les lectures qu'il autorise et leur éventuelle réception.",
+      "example": "Deux lecteurs voient dans une descente un déplacement de l'autorité ou une rencontre avec l'inconnu.",
+      "distinction": "Von Franz reconnaît la relativité de son interprétation ; la pluralité ne signifie pas que toute lecture soit également étayée.",
+      "source": "S1 ch. III l.457–465; S5; S6",
+      "related": [
+        "VF07",
+        "VF09",
+        "VF13",
+        "VF23"
+      ]
+    },
+    {
+      "id": "VF15",
+      "term": "Compagnon d'ombre",
+      "definition": "Figure qui accompagne ou double le héros et dont la fonction peut être complémentaire, antagoniste ou changeante.",
+      "example": "Un personnage négligé connaît un chemin que le protagoniste ignore.",
+      "distinction": "Ne pas attribuer automatiquement à tout compagnon une fonction d'ombre ; renvoyer au concept jungien existant.",
+      "source": "S9 ch.VII l.3145–3165,3594–3625",
+      "related": [
+        "VF10",
+        "VF01",
+        "VF16"
+      ]
+    },
+    {
+      "id": "VF16",
+      "term": "Ombre positive",
+      "definition": "Expression jungienne pour des qualités ou possibilités méconnues qui peuvent enrichir une existence.",
+      "example": "Le héros accepte l'aide d'une figure qu'il avait initialement méprisée.",
+      "distinction": "Ne pas confondre valeur narrative, valeur morale et valeur clinique ; le terme ne crée pas une nouvelle catégorie d'archétype.",
+      "source": "S9 ch.VII l.3145–3156,3594–3625; S11",
+      "related": [
+        "VF15",
+        "VF13",
+        "VF17"
+      ]
+    },
+    {
+      "id": "VF17",
+      "term": "Discernement de l'ombre",
+      "definition": "Question de savoir quelles tendances méconnues peuvent trouver une expression et lesquelles doivent être limitées.",
+      "example": "Dans une scène, une colère fictive devient une adresse ferme plutôt qu'une agression.",
+      "distinction": "Reconnaissance n'implique pas passage à l'acte ; ne pas décider à la place d'une personne de ce qui constitue son ombre.",
+      "source": "S11; S10 ch.8 pp.210–213",
+      "related": [
+        "VF16",
+        "VF18",
+        "VF20"
+      ]
+    },
+    {
+      "id": "VF18",
+      "term": "Projection et attribution",
+      "definition": "Problème du rapport entre une attribution faite à autrui et ce que le sujet pourrait méconnaître en lui-même, dans le cadre jungien.",
+      "example": "Un personnage suppose une intention hostile sans avoir encore entendu son partenaire.",
+      "distinction": "Ne jamais déduire que toute perception de danger est une projection ; ne pas invalider les faits, ni diagnostiquer autrui. Renvoi au dossier Jung.",
+      "source": "S11 l.148–169,170–201",
+      "related": [
+        "VF09",
+        "VF17",
+        "VF19",
+        "VF27"
+      ]
+    },
+    {
+      "id": "VF19",
+      "term": "Ombre collective dans le conte",
+      "definition": "Dans le modèle de Von Franz, figure narrative représentant ce qu'une conscience collective ne reconnaît pas, plutôt que l'ombre biographique d'un individu précis.",
+      "example": "Le chien auxiliaire et le rival hostile du prince Ring sont rapprochés de deux fonctions d'ombre.",
+      "distinction": "Hypothèse théorique, pas preuve d'une psyché collective homogène ni équivalence entre personnage réel et figure archétypique.",
+      "source": "S9 ch.VII l.3139–3165",
+      "related": [
+        "VF10",
+        "VF15",
+        "VF18"
+      ]
+    },
+    {
+      "id": "VF20",
+      "term": "Mal et responsabilité",
+      "definition": "Problème éthique distinct de la seule méconnaissance psychique : examiner les conduites, leurs effets et les choix de réponse.",
+      "example": "Une figure fictive cause du tort ; la scène explore les conséquences sans expliquer ce tort par un symbole unique.",
+      "distinction": "Une interprétation ne disculpe pas une conduite nuisible ; le mal ne se réduit pas à l'ombre. Catégorie de synthèse Atlas.",
+      "source": "S10 ch.8 pp.190–191,210–213; S8",
+      "related": [
+        "VF17",
+        "VF18",
+        "VF21",
+        "VF23"
+      ]
+    },
+    {
+      "id": "VF21",
+      "term": "Tabou et limite narrative",
+      "definition": "Interdit, seuil ou condition qui organise les actions possibles d'un conte.",
+      "example": "Une héroïne demande ce qu'elle a aperçu dehors mais ne pose pas une autre question.",
+      "distinction": "Ni obéissance universelle ni prescription d'accepter un abus. Examiner qui impose la limite, pourquoi et avec quels effets.",
+      "source": "S10 ch.8 pp.190–201",
+      "related": [
+        "VF03",
+        "VF07",
+        "VF20",
+        "VF22"
+      ]
+    },
+    {
+      "id": "VF22",
+      "term": "Auxiliaire et ressource",
+      "definition": "Figure ou objet qui rend une action possible sans se confondre avec la volonté du protagoniste.",
+      "example": "La poupée de Vassilissa rend réalisables certaines tâches de la fiction.",
+      "distinction": "Ne pas attribuer une efficacité surnaturelle à un objet réel ni assimiler l'auxiliaire à une partie psychique certaine.",
+      "source": "S10 ch.8 pp.192–198; S9 ch.VII",
+      "related": [
+        "VF15",
+        "VF21",
+        "VF23"
+      ]
+    },
+    {
+      "id": "VF23",
+      "term": "Réponse située",
+      "definition": "Principe de lecture selon lequel les conduites pertinentes varient selon les rapports de forces et la situation du récit.",
+      "example": "Deux scènes de menace se résolvent l'une par un retrait, l'autre par la recherche d'un allié.",
+      "distinction": "Ne pas généraliser une conduite de conte à un conflit réel ; la sécurité et la responsabilité ne sont pas des variables symboliques. Synthèse Atlas.",
+      "source": "S8 notice; S10 pp.210–213",
+      "related": [
+        "VF14",
+        "VF20",
+        "VF21",
+        "VF22"
+      ]
+    },
+    {
+      "id": "VF24",
+      "term": "Dramaturgie du rêve",
+      "definition": "Lecture du rêve rapporté à partir de sa configuration initiale, de ses transformations et de son issue.",
+      "example": "Un récit de rêve commence dans une salle familière, puis un accès change et la scène s'interrompt.",
+      "distinction": "Un outil d'interprétation, non une structure démontrée de tous les rêves. Ne pas compléter artificiellement un récit lacunaire.",
+      "source": "S13 l.25–36",
+      "related": [
+        "VF01",
+        "VF04",
+        "VF25"
+      ]
+    },
+    {
+      "id": "VF25",
+      "term": "Lysis",
+      "definition": "Dénouement d'un rêve rapporté auquel Von Franz accorde un poids interprétatif particulier.",
+      "example": "Une porte demeure fermée lorsque le récit s'arrête.",
+      "distinction": "L'issue n'est pas forcément une solution ni une consigne à exécuter.",
+      "source": "S13 l.29–36",
+      "related": [
+        "VF24",
+        "VF04",
+        "VF14"
+      ]
+    },
+    {
+      "id": "VF26",
+      "term": "Association personnelle",
+      "definition": "Rapport qu'une personne établit spontanément entre une image de son rêve et son expérience.",
+      "example": "Une gare évoque pour deux rêveurs des expériences différentes.",
+      "distinction": "Ne pas substituer les associations de l'interprète à celles du rêveur ; une absence d'association ne prouve pas un archétype.",
+      "source": "S13 l.30–44; S14 pp.35–36",
+      "related": [
+        "VF06",
+        "VF07",
+        "VF24"
+      ]
+    },
+    {
+      "id": "VF27",
+      "term": "Niveaux subjectif et objectif",
+      "definition": "Distinction entre une lecture des figures du rêve relativement au psychisme du rêveur et une lecture attentive à ses rapports avec des personnes ou événements extérieurs.",
+      "example": "Un personnage rêvé peut faire penser à un proche ou à une attitude propre, sans que le rêve permette de trancher seul.",
+      "distinction": "Les images ne prouvent pas une intention réelle d'autrui, une faute personnelle ou un événement futur.",
+      "source": "S13 l.45–54; S15 l.1125–1140",
+      "related": [
+        "VF18",
+        "VF26",
+        "VF28"
+      ]
+    },
+    {
+      "id": "VF28",
+      "term": "Complémentarité du rêve",
+      "definition": "Dans la théorie jungienne, hypothèse selon laquelle le rêve ajoute à la conscience un aspect insuffisamment reconnu, sans forcément lui opposer son contraire.",
+      "example": "Une scène imaginaire rend sensible un attachement jusque-là peu formulé.",
+      "distinction": "À distinguer de la compensation corrective (VF13) et de la continuité empirique entre veille et rêve ; pas de message garanti.",
+      "source": "S15 l.1139–1149",
+      "related": [
+        "VF13",
+        "VF27",
+        "VF29"
+      ]
+    },
+    {
+      "id": "VF29",
+      "term": "Dialogue longitudinal avec les rêves",
+      "definition": "Considérer plusieurs récits de rêve et leur contexte pour mettre à l'épreuve des interprétations provisoires.",
+      "example": "Un motif de passage revient sous des formes différentes ; les hypothèses sont révisées en fonction des nouveaux récits.",
+      "distinction": "Synthèse méthodologique Atlas inspirée de S15, pas procédé validé de diagnostic ; ne pas sélectionner uniquement les rêves concordants.",
+      "source": "S15 l.1147–1155",
+      "related": [
+        "VF14",
+        "VF24",
+        "VF28"
+      ]
+    },
+    {
+      "id": "VF30",
+      "term": "Puer Aeternus",
+      "definition": "Figure jungienne du jeune éternel, dont Von Franz étudie l'identification problématique et la capacité de renouvellement.",
+      "example": "Dans une fiction, un personnage imagine de nouvelles vies sans parvenir à donner forme à une seule.",
+      "distinction": "Ni diagnostic reconnu ni type applicable à toute personne jeune ou créative ; les catégories sexuelles pathologisantes du texte sont invalides.",
+      "source": "S17 pp.7–10,34–35; S18 p.9",
+      "related": [
+        "VF10",
+        "VF31",
+        "VF32"
+      ]
+    },
+    {
+      "id": "VF31",
+      "term": "Vie provisoire",
+      "definition": "Notion empruntée à H.G. Baynes : attitude où la vie véritable paraît toujours devoir commencer plus tard.",
+      "example": "Un personnage ne commence aucun projet concret, car il attend les conditions parfaites.",
+      "distinction": "Ne pas assimiler attente prudente, précarité ou changement d'orientation à un trouble.",
+      "source": "S17 pp.8,64",
+      "related": [
+        "VF30",
+        "VF32",
+        "VF33"
+      ]
+    },
+    {
+      "id": "VF32",
+      "term": "Double valence de l'enfant",
+      "definition": "Dans la lecture de Von Franz, l'image de l'enfant peut être liée à la créativité ou à un attachement empêchant d'autres engagements.",
+      "example": "Deux récits présentent une même figure enfantine, mais celle-ci ouvre une rencontre dans l'un et suspend toute action dans l'autre.",
+      "distinction": "Pas de code positif/négatif fixe ni condamnation de la spontanéité ; examiner les fonctions narratives.",
+      "source": "S17 pp.34–35",
+      "related": [
+        "VF30",
+        "VF15",
+        "VF33"
+      ]
+    },
+    {
+      "id": "VF33",
+      "term": "Continuité du travail créateur",
+      "definition": "Question posée par Von Franz du maintien d'une activité au-delà des moments de fascination.",
+      "example": "Un réalisateur réalise un premier essai de montage, puis reprend les raccords moins stimulants.",
+      "distinction": "Ne pas confondre engagement avec épuisement, travail subi ou prescription de guérison ; reconnaître ressources, repos et limites.",
+      "source": "S17 pp.10–11,46–47 (passage l.1207–1223 à collationner)",
+      "related": [
+        "VF31",
+        "VF32",
+        "VF34"
+      ]
+    },
+    {
+      "id": "VF34",
+      "term": "Renouvellement sans reproduction",
+      "definition": "Chez Von Franz, mise en garde contre la volonté de recréer à l'identique une expérience créatrice passée.",
+      "example": "Un acteur retrouve une situation de jeu mais change son adresse au lieu de reproduire l'émotion de la veille.",
+      "distinction": "Ce n'est pas une loi de l'inspiration ; répétition technique, reprise et variation demeurent fécondes. Ne pas assimiler au concept deleuzien de répétition.",
+      "source": "S17 pp.110–111",
+      "related": [
+        "VF11",
+        "VF32",
+        "VF33",
+        "VF35"
+      ]
+    },
+    {
+      "id": "VF35",
+      "term": "Incarnation de l'image",
+      "definition": "Terme de synthèse Atlas : passage d'une possibilité imaginative à une forme, une action ou un objet déterminés qui peuvent être repris et transformés.",
+      "example": "Une image de lumière devient un choix de cadrage puis un plan filmé.",
+      "distinction": "Ne pas confondre avec matérialisation surnaturelle ou réalisation d'un archétype ; distinguer de l'incorporation et de l'invention déjà traitées en eidogonie.",
+      "source": "S17 pp.19–20,110–111; synthèse Atlas",
+      "related": [
+        "VF30",
+        "VF33",
+        "VF34",
+        "VF09"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "VF-M01",
+      "title": "De la configuration initiale à l'issue",
+      "terms": [
+        "VF01",
+        "VF02",
+        "VF03",
+        "VF04",
+        "VF05"
+      ],
+      "spec": "Présenter trois configurations du même récit, avec modifications des rapports et issue éventuellement ouverte ; ne pas transformer en structure obligatoire."
+    },
+    {
+      "id": "VF-M02",
+      "title": "Amplifier puis revenir au récit",
+      "terms": [
+        "VF06",
+        "VF07",
+        "VF08",
+        "VF09"
+      ],
+      "spec": "Une maison au centre, parallèles possibles refuge/prison/héritage, retour à sa fonction concrète. Exemple Atlas, pas catalogue universel."
+    },
+    {
+      "id": "VF-M03",
+      "title": "Les Trois Plumes : changer de direction",
+      "terms": [
+        "VF03",
+        "VF08",
+        "VF11",
+        "VF12"
+      ],
+      "spec": "Deux déplacements latéraux et une plume tombée près d'une trappe ; trois demandes successives et quatrième épreuve. Séparer récit Grimm et hypothèses psychologiques."
+    },
+    {
+      "id": "VF-M04",
+      "title": "Trois niveaux de lecture",
+      "terms": [
+        "VF09",
+        "VF10",
+        "VF12",
+        "VF14"
+      ],
+      "spec": "Trois colonnes ou bandes : faits et transmission, hypothèses symboliques, décision de composition. Ne pas assigner une identité psychique à un personnage."
+    },
+    {
+      "id": "VF-M05",
+      "title": "Une interprétation reste révisable",
+      "terms": [
+        "VF06",
+        "VF07",
+        "VF09",
+        "VF13",
+        "VF14"
+      ],
+      "spec": "Hypothèse confrontée à des détails concordants et discordants, autres lectures possibles, retour à l'œuvre. Distinguer confirmation textuelle et résonance subjective."
+    },
+    {
+      "id": "VF-M06",
+      "title": "Deux compagnons, deux fonctions",
+      "terms": [
+        "VF15",
+        "VF16",
+        "VF19"
+      ],
+      "spec": "Prince Ring, chien Snati-Snati et rival Rauder : distinguer aide et opposition. Interprétation de Von Franz en second niveau, sans supposer que les personnages représentent littéralement deux parties du lecteur."
+    },
+    {
+      "id": "VF-M07",
+      "title": "Reconnaître n'est pas obéir",
+      "terms": [
+        "VF16",
+        "VF17",
+        "VF18",
+        "VF20"
+      ],
+      "spec": "Tendance méconnue : distinguer reconnaissance, possibilité d'expression constructive et limite d'une conduite nuisible ; aucune prescription ou test psychologique."
+    },
+    {
+      "id": "VF-M08",
+      "title": "Vassilissa : ressources, limites et relations",
+      "terms": [
+        "VF21",
+        "VF22",
+        "VF23"
+      ],
+      "spec": "Mission imposée, aide de la poupée, rencontre de Baba Yaga, questions retenues et retour ; ne pas présenter le silence comme devoir dans une situation abusive."
+    },
+    {
+      "id": "VF-M09",
+      "title": "Distinguer attribution, fait et réponse",
+      "terms": [
+        "VF18",
+        "VF17",
+        "VF20",
+        "VF23"
+      ],
+      "spec": "Dans une scène fictive, séparer parole observable, interprétation de l'intention, autres hypothèses et choix de réponse ; le danger réel doit être pris au sérieux."
+    },
+    {
+      "id": "VF-M10",
+      "title": "Lire un rêve comme une dramaturgie",
+      "terms": [
+        "VF24",
+        "VF25",
+        "VF04"
+      ],
+      "spec": "Exposition, péripéties, lysis ; possibilité d'absence d'issue, pas de structure universelle."
+    },
+    {
+      "id": "VF-M11",
+      "title": "Association personnelle et amplification",
+      "terms": [
+        "VF26",
+        "VF06",
+        "VF07",
+        "VF27"
+      ],
+      "spec": "Même image, associations personnelles différentes ; parallèles culturels éventuels ; hypothèses révisables et retour au récit."
+    },
+    {
+      "id": "VF-M12",
+      "title": "Un rêve n'est pas un verdict",
+      "terms": [
+        "VF27",
+        "VF28",
+        "VF29",
+        "VF18"
+      ],
+      "spec": "Récit, contexte éveillé, hypothèses subjective/objectif ; distinction preuve externe, interprétation et fait rapporté. Pas de prédiction."
+    },
+    {
+      "id": "VF-M13",
+      "title": "L'enfant : ouverture ou fixation",
+      "terms": [
+        "VF30",
+        "VF31",
+        "VF32"
+      ],
+      "spec": "Deux fonctions possibles de la figure dans un récit ; ne pas classer les personnes, ni opposer créativité et maturité."
+    },
+    {
+      "id": "VF-M14",
+      "title": "De l'élan à une forme",
+      "terms": [
+        "VF31",
+        "VF33",
+        "VF35"
+      ],
+      "spec": "Élan imaginatif, essai matériel, reprises, forme provisoire ; retour à l'image possible, arrêt légitime ; pas de morale du travail."
+    },
+    {
+      "id": "VF-M15",
+      "title": "Renouveler plutôt que reproduire",
+      "terms": [
+        "VF34",
+        "VF33",
+        "VF11",
+        "VF35"
+      ],
+      "spec": "Même situation artistique, deux reprises : copie d'un résultat passé et variation d'un rapport ; ni hiérarchie obligatoire ni équivalence avec Deleuze."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Marie-Louise von Franz, An Introduction to the Interpretation of Fairy Tales (édition ancienne numérisée)",
+      "url": "https://s3.us-west-1.wasabisys.com/luminist/EB/U%20-%20V/von%20Franz%20-%20An%20Introduction%20to%20the%20Interpretation%20of%20Fairy%20Tales.pdf",
+      "status": "PDF indexé, 2229 lignes. Sommaire l.48–62, ch.II l.245–289, ch.III l.394–424 et 448–465, ch.IV l.470–537, ch.V l.691–718, ch.VI l.899–905 consultés par fenêtres. Capture indice 30 refusée (24,36 Mo). Édition et pagination à collationner ; pas de lecture intégrale. V2 : nouvelle tentative d'ouverture bloquée par taille 24,36 Mo ; transcription alternative S9."
+    },
+    {
+      "id": "S2",
+      "title": "Seattle Jung Society, Why Jungians Read Fairy Tales (extraits de l'édition révisée)",
+      "url": "https://jungseattle.org/wp-content/uploads/2023/08/Why-Jungians-Read-Fairy-Tales.pdf",
+      "status": "Feuille pédagogique reproduisant des extraits pp.37–44 ; totalité de la feuille et capture indice 0 vérifiées, pas monographie."
+    },
+    {
+      "id": "S3",
+      "title": "Grimm, Die drei Federn, 1819, KHM 63, pp.347–350",
+      "url": "https://de.wikisource.org/wiki/Die_drei_Federn_(1819)",
+      "status": "Transcription relue l.148–175, signalée doublement corrigée sur scans. Conte complet dans cette transcription ; fac-similé non collationné."
+    },
+    {
+      "id": "S4",
+      "title": "Grimm, Die drei Federn, 1857, KHM 63, pp.344–347",
+      "url": "https://de.wikisource.org/wiki/Die_drei_Federn_(1857)",
+      "status": "Métadonnées et ouverture l.144–163 consultées ; édition finale distincte ; fin à relire avant comparaison exhaustive. V2 : l.144–171 relues jusqu'au dénouement, transcription complète du conte ; pas de fac-similé collationné."
+    },
+    {
+      "id": "S5",
+      "title": "MIT OpenCourseWare, Popular Culture and Narrative: Use and Abuse of the Fairy Tale (2015), notes critiques sur Von Franz",
+      "url": "https://ocw.mit.edu/courses/21l-430-popular-culture-and-narrative-use-and-abuse-of-the-fairy-tale-fall-2015/f4b0f9dfdedb7fe37514fbccdcaed487_MIT21L_430F15_Marie.pdf",
+      "status": "l.0–25, capture indice 0 vérifiée. Citations de la préface révisée pp.vii–ix distinctes des remarques critiques de l'enseignant. Ne pas prendre le commentaire pour une démonstration scientifique."
+    },
+    {
+      "id": "S6",
+      "title": "Jack Zipes, How the Grimm Brothers Saved the Fairy Tale (2015), Humanities / NEH",
+      "url": "https://www.neh.gov/humanities/2015/marchapril/feature/how-the-grimm-brothers-saved-the-fairy-tale",
+      "status": "l.60–79,102–127 consultées. Contrepoint historique sur édition, transmission, et contexte social."
+    },
+    {
+      "id": "S7",
+      "title": "The Interpretation of Fairy Tales, édition révisée, Shambhala",
+      "url": "https://www.shambhala.com/products/interpretation-of-fairy-tales-revised-edition",
+      "status": "Notice bibliographique, édition 1996 ; pas texte intégral."
+    },
+    {
+      "id": "S8",
+      "title": "Shadow and Evil in Fairy Tales, Shambhala",
+      "url": "https://www.shambhala.com/products/shadow-and-evil-in-fairy-tales-revised-edition",
+      "status": "Notice bibliographique, territoire suivant ; contenu non lu."
+    },
+    {
+      "id": "S9",
+      "title": "Von Franz, An Introduction to the Interpretation of Fairy Tales, Spring Publications 1971 (transcription HTML)",
+      "url": "https://studylib.net/doc/27480021/von-franz---an-introduction-to-the-interpretation-of-fair...",
+      "status": "Extraction 5968 lignes ; sommaire l.40–73, ch.VI l.3043–3092, ch.VII l.3139–3167,3227–3258,3594–3625,3867–3903,3921–3967,4541–4544 et 4633–4688 consultés. OCR ; provenance et variantes éditoriales à collationner. Pas lecture suivie complète."
+    },
+    {
+      "id": "S10",
+      "title": "Von Franz, Shadow and Evil in Fairy Tales, chapitre 8, Taboos, pp.190–213 (extrait numérisé)",
+      "url": "https://www.janvaneyck.nl/site/assets/files/2526/shadow_and_evil_in_fairy_tales_marie-louise_von_franz-ilovepdf-compressed.pdf",
+      "status": "Extraction 292 lignes, l.27–97 (Vassilissa),110–127,233–257,261–262 consultées ; captures PDF indices 0,5,11 vérifiées (pp.190–191,200–201,212–213). Il s'agit d'un extrait du chapitre 8, non du livre entier ; premier cours sur l'ombre non obtenu."
+    },
+    {
+      "id": "S11",
+      "title": "Von Franz, The Realization of the Shadow, passage de Man and His Symbols (reproduction en ligne)",
+      "url": "https://carljungdepthpsychologysite.blog/2020/01/28/franz-5/",
+      "status": "l.148–201 consultées, reproduction non éditoriale ; pagination originale à vérifier. À distinguer de Shadow and Evil. Piste pour projection, discernement, décision consciente."
+    },
+    {
+      "id": "S12",
+      "title": "Oregon Friends of Jung, Shadow and evil in fairytales (notice de bibliothèque)",
+      "url": "https://ofj.org/library/shadow-and-evil-in-fairytales/",
+      "status": "Notice confirme deux séries de conférences : ombre 1957 et mal 1964. Ne prouve pas lecture intégrale."
+    },
+    {
+      "id": "S13",
+      "title": "Von Franz / Fraser Boa, The Way of the Dream, The Structure of Dreams (reproduction)",
+      "url": "https://carljungdepthpsychologysite.blog/2023/03/24/dreams-20/",
+      "status": "l.25–37,45–54 consultées ; entretien reproduit hors éditeur, pagination à collationner. Pas lecture intégrale ni visionnage du film."
+    },
+    {
+      "id": "S14",
+      "title": "The Way of the Dream, anthology of excerpts",
+      "url": "https://carljungdepthpsychologysite.blog/2023/05/08/dream-anthology/",
+      "status": "l.40–44 (pp.33,35–36), l.139 (p.216) repérées. Extraits non collationnés ; affirmation de survie après mort = croyance/interprétation, pas preuve."
+    },
+    {
+      "id": "S15",
+      "title": "Von Franz, Dreams: A Study of the Dreams of Jung, Descartes, Socrates, and Other Historical Figures, Shambhala 1998",
+      "url": "https://www.everand.com/book/770535532/Dreams-A-Study-of-the-Dreams-of-Jung-Descartes-Socrates-and-Other-Historical-Figures",
+      "status": "Aperçu légal, l.70–92 et 1125–1155, sections The Dream as an Expression of an Inner Drama et Who Composes a Series of Dream Images. Lecture de passages, non du recueil entier ; pagination non affichée."
+    },
+    {
+      "id": "S16",
+      "title": "Scarpelli et al., What about dreams? State of the art and open questions (2022), Journal of Sleep Research",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9539486/",
+      "status": "l.110–115,143–149 consultées ; revue de littérature, continuité veille/rêve et questions ouvertes ; ne valide pas une herméneutique symbolique particulière."
+    },
+    {
+      "id": "S17",
+      "title": "Von Franz, The Problem of the Puer Aeternus, Inner City Books 2000, reproduction numérique",
+      "url": "https://elysianfields.se/attachments/marie-louise-von-franz-marie-luise-von-franz-the-problem-of-the-puer-aeternus-2000-libg-pdf.14296/",
+      "status": "l.127–164,184–228,470–477,827–851,1207–1223,1619–1639,2924–2953,5819–5831,5859–5870 consultées. Captures indices 5 (pp.10–11) et 10 (pp.19–20) lisibles ; reproduction recomposée, pas fac-similé de l'édition imprimée. Douze conférences non lues intégralement ; remarques homophobes et stéréotypes historiques à distinguer de la recherche."
+    },
+    {
+      "id": "S18",
+      "title": "Von Franz, Puer Aeternus, aperçu allemand Jungiana",
+      "url": "https://www.jungiana.ch/fileadmin/jungiana/pdf/Puer_Aeternus.pdf",
+      "status": "Sommaire l.8–20, capture indice 2 (Einleitung p.9) vérifiée. Confirme le cadre historique de l'identification au puer et les présupposés pathologisants ; pas lecture du livre."
+    },
+    {
+      "id": "S19",
+      "title": "Oregon Friends of Jung, The problem of the puer aeternus",
+      "url": "https://ofj.org/library/the-problem-of-the-puer-aeternus/",
+      "status": "l.65–75 : douze conférences hiver 1959–1960 ; éditions 1970,1980,2000 distinctes. La deuxième ajoute des passages, la troisième revient au texte initial ; ne pas fusionner les paginations."
+    },
+    {
+      "id": "S20",
+      "title": "Oregon Friends of Jung, The way of the dream",
+      "url": "https://ofj.org/library/the-way-of-the-dream/",
+      "status": "l.75–77 sommaire du livre de 361 pages, lié à la série filmée de dix heures ; notice distincte de l'édition 239 pages 1994. Pas visionnage."
+    },
+    {
+      "id": "S21",
+      "title": "Von Franz, Puer Aeternus, conclusion de l'édition 1980 (extrait Speaking of Jung)",
+      "url": "https://speakingofjung.com/blog/2019/5/23/puer-aeternus",
+      "status": "l.41–57, pp.290–292 selon le site ; comparaison puer/senex et deux œuvres. Édition différente de S17, extrait secondairement reproduit ; ne pas attribuer ses ajouts à l'édition 2000."
+    }
+  ],
+  "partition": {
+    "id": "VF-P01",
+    "title": "Une image, trois fonctions",
+    "setup": "Deux interprètes, une clé et une porte imaginaire ; scène fictive, sans récit intime.",
+    "passes": [
+      "Jouer une rencontre où la clé permet l'accès à un lieu attendu.",
+      "Rejouer avec la clé comme obstacle ou signe d'exclusion, sans changer l'objet.",
+      "Imaginer deux parallèles narratifs, puis revenir à la fonction exacte du geste dans chaque version."
+    ],
+    "review": "Décrire ce qui est visible, proposer deux interprétations compatibles ou incompatibles avec les détails, puis choisir une composition. L'image a-t-elle besoin d'une explication pour agir ?",
+    "limits": "Partition originale Atlas, non technique clinique de Von Franz ; aucune induction de souvenirs ni attribution de traits psychiques."
+  },
+  "partitionDiscernement": {
+    "id": "VF-P02",
+    "title": "Le même personnage, deux rapports",
+    "setup": "Deux interprètes, une chaise, une porte fictive, une réplique neutre. Choisir une situation imaginaire et un niveau d'intensité confortable.",
+    "passes": [
+      "A demande à B de déplacer la chaise ; B propose une aide que A refuse.",
+      "Rejouer : la même proposition crée un obstacle, non parce que B serait intérieurement mauvais mais parce que le rapport spatial et l'objectif fictif changent.",
+      "Faire une troisième version où A établit une limite claire. Comparer les trois fonctions du partenaire sans modifier son identité."
+    ],
+    "review": "Séparer conduite observable, interprétation possible et choix de mise en scène. Qu'est-ce qui rend chaque rapport perceptible ?",
+    "limits": "Ne pas demander aux acteurs d'incarner leur ombre personnelle ni de révéler un souvenir ; ne pas imposer de contact ou de confrontation."
+  },
+  "partitionIncarnation": {
+    "id": "VF-P03",
+    "title": "Une image qui devient scène",
+    "setup": "Inventer une image de fiction : une lampe éclaire un objet que personne ne touche. Pas de rêve intime exigé.",
+    "passes": [
+      "Écrire trois lignes : configuration, transformation, issue ouverte ou fermée.",
+      "Choisir une contrainte concrète de jeu, de cadre ou de lumière et réaliser un essai bref.",
+      "Reprendre l'essai en modifiant une relation, plutôt qu'en recherchant l'émotion de la première version."
+    ],
+    "review": "Comparer les deux essais : ce que la composition rend perceptible, ce que l'on imaginait, ce qui résiste à l'explication. Une version inachevée peut rester féconde.",
+    "limits": "Partition artistique Atlas, pas méthode d'analyse des rêves ; aucun diagnostic ni incitation à négliger repos, sécurité ou limites personnelles."
+  }
+}
