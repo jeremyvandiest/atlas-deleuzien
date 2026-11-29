@@ -1,0 +1,320 @@
+{
+  "id": "hillman",
+  "author": "James Hillman",
+  "version": "T05-V1",
+  "status": "Recherche ciblée, non intégrée",
+  "terms": [
+    {
+      "id": "HI01",
+      "term": "Âme comme perspective",
+      "definition": "Point de vue réflexif et imaginatif à partir duquel les événements acquièrent une épaisseur vécue.",
+      "example": "Une rue familière devient matière à une expérience de solitude, de rencontre ou de mémoire.",
+      "distinction": "Hillman ne pose pas simplement une substance spirituelle ; ne pas transformer sa perspective en mécanisme causal ou en preuve métaphysique.",
+      "source": "S1 pp.x–xi",
+      "related": [
+        "HI02",
+        "HI03",
+        "HI04"
+      ]
+    },
+    {
+      "id": "HI02",
+      "term": "Soul-making (faire âme)",
+      "definition": "Travail d'approfondissement et de différenciation de l'expérience dans le registre imaginal.",
+      "example": "Une rencontre demeure ouverte à plusieurs résonances plutôt qu'à une explication définitive.",
+      "distinction": "Ni obligation de rendre toute expérience douloureuse féconde, ni résultat thérapeutique garanti.",
+      "source": "S1 pp.x–xi; S3",
+      "related": [
+        "HI01",
+        "HI03",
+        "HI06"
+      ]
+    },
+    {
+      "id": "HI03",
+      "term": "Image-fantaisie",
+      "definition": "Dans le modèle hillmanien, donnée première du psychisme, irréductible à la copie d'une perception ou au produit volontaire du moi.",
+      "example": "Une image de fiction oriente l'écriture au-delà de l'intention initiale.",
+      "distinction": "Thèse de psychologie archétypale, non démonstration cognitive ; ne pas assimiler au percept deleuzien, au préindividuel ou à toute image visuelle.",
+      "source": "S1 p.xi",
+      "related": [
+        "HI01",
+        "HI04",
+        "HI05"
+      ]
+    },
+    {
+      "id": "HI04",
+      "term": "Personnification",
+      "definition": "Mode imaginal qui laisse apparaître une figure avec ses qualités et son point de vue plutôt que comme simple abstraction.",
+      "example": "L'attente prend la forme d'un personnage qui n'agit pas comme le protagoniste le voudrait.",
+      "distinction": "Ne pas croire qu'une figure fictive existe physiquement ; ne pas confondre avec la personnification littéraire au sens étroit ni avec une technique clinique à pratiquer seul.",
+      "source": "S1 ch.I; S3",
+      "related": [
+        "HI03",
+        "HI05",
+        "HI06",
+        "HI07"
+      ]
+    },
+    {
+      "id": "HI05",
+      "term": "Allégorie et réduction conceptuelle",
+      "definition": "Distinction entre une figure singulière et sa traduction en un concept censé l'épuiser.",
+      "example": "Un chien dans un rêve raconté ne se réduit pas au mot instinct.",
+      "distinction": "Une lecture conceptuelle peut éclairer un récit ; l'erreur serait de la tenir pour son unique réalité. Outil Atlas issu de la critique hillmanienne.",
+      "source": "S1 pp.33–35",
+      "related": [
+        "HI03",
+        "HI04",
+        "HI11"
+      ]
+    },
+    {
+      "id": "HI06",
+      "term": "Séparatio",
+      "definition": "Différenciation des figures permettant, chez Hillman, une prise de distance avec l'identification immédiate.",
+      "example": "Dans une scène fictive, deux personnages formulent des demandes incompatibles sans qu'un narrateur les réconcilie.",
+      "distinction": "Ne pas rechercher une dissociation ou une perte de cohésion ; métaphore alchimique, non prescription clinique.",
+      "source": "S1 pp.31–32",
+      "related": [
+        "HI04",
+        "HI07",
+        "HI08"
+      ]
+    },
+    {
+      "id": "HI07",
+      "term": "Psyché polycentrique",
+      "definition": "Modèle d'une pluralité de perspectives et de figures que le moi n'épuise pas.",
+      "example": "Plusieurs personnages d'une fiction disposent de manières propres de comprendre le même événement.",
+      "distinction": "Pas de diagnostic de personnalités multiples ; l'autonomie imaginale n'est pas une autonomie ontologique démontrée.",
+      "source": "S1 pp.31–35",
+      "related": [
+        "HI04",
+        "HI06",
+        "HI08",
+        "HI09"
+      ]
+    },
+    {
+      "id": "HI08",
+      "term": "Moi comme perspective particulière",
+      "definition": "Chez Hillman, le moi remplit une fonction pratique et littérale sans pouvoir prétendre représenter la totalité du psychisme.",
+      "example": "Le narrateur d'un film ignore ce que les autres personnages comprennent de sa conduite.",
+      "distinction": "Le moi n'est ni à détruire ni à nier ; jugement, responsabilité et action demeurent nécessaires.",
+      "source": "S1 pp.48–49",
+      "related": [
+        "HI06",
+        "HI07",
+        "HI10"
+      ]
+    },
+    {
+      "id": "HI09",
+      "term": "Polythéisme psychologique",
+      "definition": "Manière de penser plusieurs configurations imaginales sans subordonner systématiquement leurs différences à un seul principe.",
+      "example": "Une même intrigue devient lisible sous des perspectives de conflit, de perte, de désir et de loi.",
+      "distinction": "Ne prescrit aucun culte ; ne pas confondre avec les religions polythéistes historiques, ni avec le pluralisme ontologique de Deleuze.",
+      "source": "S1 pp.170–171",
+      "related": [
+        "HI07",
+        "HI10",
+        "HI12"
+      ]
+    },
+    {
+      "id": "HI10",
+      "term": "Littéralisme",
+      "definition": "Dans la critique de Hillman, fixation d'une perspective qui se prend pour la seule réalité possible.",
+      "example": "Dire qu'un personnage est uniquement un symbole de jalousie et ne plus examiner ses actions.",
+      "distinction": "La critique du littéralisme n'autorise pas à nier les faits, les maladies ou le danger ; les descriptions littérales ont aussi une fonction.",
+      "source": "S1 pp.48–49",
+      "related": [
+        "HI05",
+        "HI08",
+        "HI11"
+      ]
+    },
+    {
+      "id": "HI11",
+      "term": "Autonomie imaginale",
+      "definition": "Exigence de laisser les figures manifester leurs rapports et singularités sans les conformer immédiatement aux attentes du moi.",
+      "example": "Un auteur suit les conséquences d'une réplique imprévue dans une scène inventée.",
+      "distinction": "Une notion de travail imaginal, non reconnaissance d'entités surnaturelles ; pas d'induction autonome d'hallucinations ou d'états dissociatifs.",
+      "source": "S1 pp.37–38",
+      "related": [
+        "HI03",
+        "HI04",
+        "HI05",
+        "HI06"
+      ]
+    },
+    {
+      "id": "HI12",
+      "term": "Retour imaginal à la Grèce",
+      "definition": "Usage par Hillman du répertoire mythique grec comme multiplicité de perspectives pour relire l'expérience.",
+      "example": "Une tragédie offre plusieurs orientations de lecture qui ne se laissent pas réduire à une morale unique.",
+      "distinction": "Distinguer reconstruction moderne, histoire religieuse et texte antique ; la Grèce n'est ni origine universelle ni modèle supérieur de culture.",
+      "source": "S1 pp.30–31,170–171",
+      "related": [
+        "HI09",
+        "HI07",
+        "HI05"
+      ]
+    },
+    {
+      "id": "HI13",
+      "term": "Décentrement de l'interprète",
+      "definition": "Question de savoir dans quelle mesure une démarche imaginative demeure commandée par les attentes de celui qui la conduit.",
+      "example": "Un metteur en scène laisse une proposition inattendue du partenaire modifier la scène.",
+      "distinction": "Synthèse Atlas d'une difficulté soulevée par Hillman ; le décentrement n'implique ni abandon de la direction ni abolition du consentement.",
+      "source": "S1 pp.37–38; S4",
+      "related": [
+        "HI08",
+        "HI10",
+        "HI11",
+        "HI07"
+      ]
+    },
+    {
+      "id": "HI14",
+      "term": "Psychodramatique",
+      "definition": "Manière dont Hillman décrit les rapports entre figures du psychisme sur le modèle de relations dramatiques plutôt que seulement de forces abstraites.",
+      "example": "Une scène composée de figures qui se contredisent sans qu'une seule voix détienne la totalité du sens.",
+      "distinction": "Ne pas confondre avec le psychodrame de Moreno, la théorie de l'acteur ou un modèle expérimental du psychisme.",
+      "source": "S1 pp.22–23,32–33",
+      "related": [
+        "HI04",
+        "HI07",
+        "HI08",
+        "HI13"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "HI-M01",
+      "title": "L'âme comme perspective",
+      "terms": [
+        "HI01",
+        "HI02",
+        "HI03"
+      ],
+      "spec": "Événement et expérience : une médiation réfléchie et imaginative, non mécanisme causal ni substance distincte."
+    },
+    {
+      "id": "HI-M02",
+      "title": "Une figure n'est pas une étiquette",
+      "terms": [
+        "HI03",
+        "HI04",
+        "HI05"
+      ],
+      "spec": "Une figure de chien et trois détails singuliers (distance, mouvement, relation) ; comparer avec réduction à un concept unique. Fiction, non dictionnaire de rêves."
+    },
+    {
+      "id": "HI-M03",
+      "title": "Une scène polycentrique",
+      "terms": [
+        "HI06",
+        "HI07",
+        "HI08",
+        "HI14"
+      ],
+      "spec": "Quatre personnages dont un narrateur, relations distinctes, aucun sommet qui absorbe tous les autres ; le narrateur garde une fonction."
+    },
+    {
+      "id": "HI-M04",
+      "title": "Différencier sans dissocier",
+      "terms": [
+        "HI06",
+        "HI08",
+        "HI11"
+      ],
+      "spec": "Une pluralité de perspectives sur une scène fictive peut être distinguée puis composée ; aucun état de rupture psychique à rechercher."
+    },
+    {
+      "id": "HI-M05",
+      "title": "Les figures mythiques et leurs statuts",
+      "terms": [
+        "HI09",
+        "HI12",
+        "HI10"
+      ],
+      "spec": "Trois plans distincts : mythe historique, perspective psychologique, composition artistique ; aucune conversion religieuse ni équivalence ontologique."
+    },
+    {
+      "id": "HI-M06",
+      "title": "Écouter l'image et exercer le jugement",
+      "terms": [
+        "HI11",
+        "HI13",
+        "HI05"
+      ],
+      "spec": "Proposition imaginative, contraintes et réponse du partenaire ; retour à une décision de composition révisable ; aucune induction clinique."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "James Hillman, Re-Visioning Psychology (Harper & Row, 1975), PDF numérisé",
+      "url": "https://davidbaker.net/wp-content/uploads/2025/01/Hillman-Revisioning-Psychology.pdf",
+      "status": "7959 lignes indexées, sommaire l.24–57, introduction pp.x–xi l.123–196, ch.I l.1291–1318,1620–1686,1687–1786,1787–1845,1935–1983,2373–2442 ; ch.IV pp.170–171 l.7047–7123. Consultations par fenêtres, pas lecture suivie. Captures indices 9 et 41 bloquées (20,95 Mo) ; transcription non collationnée. Pagination imprimée à vérifier."
+    },
+    {
+      "id": "S2",
+      "title": "Re-Visioning Psychology, transcription HTML alternative",
+      "url": "https://pdfcoffee.com/james-hillman-re-visioning-psychology-harper-amp-row-1975-pdf-free.html",
+      "status": "2232 lignes ; sommaire et passages l.80–84,239,306–307,374,1204–1216 repérés ; contrôle textuel ponctuel, pas source indépendante ni lecture intégrale."
+    },
+    {
+      "id": "S3",
+      "title": "James Hillman Archive, Soul-making depends upon the ability to personify",
+      "url": "https://jameshillmanarchive.com/2026/06/30/soul-making-depends-upon-the-ability-to-personify/",
+      "status": "Extrait du ch.I attribué à Hillman, résultat indexé consulté ; reproduction non fac-similée, provenance éditoriale à vérifier."
+    },
+    {
+      "id": "S4",
+      "title": "James Hillman Archive, The psyche reflects upon itself",
+      "url": "https://jameshillmanarchive.com/2026/06/30/the-psyche-reflects-upon-itself/",
+      "status": "Extrait ch.I l.3–7 lu ; reproduction distincte, pas édition critique."
+    },
+    {
+      "id": "S5",
+      "title": "Oregon Friends of Jung, Re-visioning psychology",
+      "url": "https://ofj.org/library/re-visioning-psychology-2/",
+      "status": "Sommaire indexé de la réédition 1992 et indication de nouvelle préface ; pas texte intégral."
+    },
+    {
+      "id": "S6",
+      "title": "David Tacey, James Hillman: the unmaking of a psychologist. Part one: His legacy (2014)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25155670/",
+      "status": "Résumé l.233–253 et références des réponses critiques ; article intégral non consulté. Contrepoint sur le développement ; ne pas reprendre la psychobiographie de Hillman comme fait ou diagnostic."
+    },
+    {
+      "id": "S7",
+      "title": "Re-Visioning Psychology, Harper Collins 1977, notice Google Books",
+      "url": "https://books.google.com/books?id=w_crIrsdAMEC",
+      "status": "Référence déjà présente dans atlas3-v15.js (t2-hillman), notice bibliographique seulement. Ne pas transposer la pagination d'une édition à l'autre."
+    },
+    {
+      "id": "S8",
+      "title": "An Inquiry into Image, référence existante dans Atlas 3",
+      "url": "https://www.springpublications.com/springjournal/hillman_inquiry_into_image.html",
+      "status": "Référence t3-hillman présente dans atlas3-v15.js ; accès et texte à vérifier en V3 ; aucune nouvelle lecture de cet essai à ce stade."
+    }
+  ],
+  "partition": {
+    "id": "HI-P01",
+    "title": "Une scène sans voix souveraine",
+    "setup": "Trois interprètes volontaires et un quatrième regard extérieur ; une scène fictive autour d'une lettre posée sur une table, sans matériau intime.",
+    "passes": [
+      "Chaque personnage dispose d'une tâche concrète différente : transmettre, retarder, comprendre. Jouer une version courte.",
+      "Reprendre la situation en conservant les tâches, mais en changeant l'ordre des prises de parole et des déplacements.",
+      "Composer une troisième version sans qu'un personnage soit obligé d'expliquer la signification de tous les autres."
+    ],
+    "review": "Comparer les relations devenues perceptibles, les décisions de composition et ce qui reste indéterminé. Le regard extérieur décrit d'abord les gestes et les paroles.",
+    "limits": "Partition artistique Atlas, non méthode clinique de Hillman. Pas de personnification de voix entendues, de dissociation recherchée ou d'interprétation des acteurs. Le cadre et la responsabilité de chacun restent nécessaires."
+  }
+}
