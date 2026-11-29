@@ -1,0 +1,431 @@
+{
+  "id": "bardo",
+  "author": "Bardo Thödol / Karma Lingpa",
+  "version": "T07-V1",
+  "status": "Ouverture de recherche non intégrée ; six strophes étudiées par fenêtres, corpus principal partiel",
+  "terms": [
+    {
+      "id": "BT01",
+      "term": "Bardo (bar do)",
+      "definition": "Dans ce corpus, état intermédiaire ou transition située, au sens religieux tibétain.",
+      "example": "Le rêve et le mourir sont distingués comme deux situations de transition.",
+      "distinction": "Ne pas appeler automatiquement bardo toute crise ou émotion ; six catégories doctrinales, non six étapes universelles.",
+      "source": "S1–S3",
+      "related": [
+        "BT02",
+        "BT05",
+        "BT06",
+        "BT07",
+        "BT08",
+        "BT09",
+        "BT10"
+      ]
+    },
+    {
+      "id": "BT02",
+      "term": "Karling Zhitro",
+      "definition": "Cycle de textes et de pratiques associé aux déités paisibles et courroucées, dont relève la Libération par l'écoute.",
+      "example": "Distinguer la collection religieuse et une édition traduite de quelques-uns de ses textes.",
+      "distinction": "Le cycle n'est pas un traité occidental unique ; ne pas affirmer que le volume Penguin épuise toutes les traditions du cycle.",
+      "source": "S3; S5; S16",
+      "related": [
+        "BT01",
+        "BT03",
+        "BT04",
+        "BT11"
+      ]
+    },
+    {
+      "id": "BT03",
+      "term": "Terma et tertön",
+      "definition": "Dans la tradition Nyingma, enseignement-trésor révélé et personne qui le découvre ou le transmet comme tel.",
+      "example": "Karma Lingpa est nommé comme révélateur du cycle.",
+      "distinction": "Catégorie de transmission traditionnelle ; distinguer attribution, révélation et histoire attestée. Pas preuve de provenance surnaturelle.",
+      "source": "S3; S4",
+      "related": [
+        "BT02",
+        "BT04",
+        "BT11"
+      ]
+    },
+    {
+      "id": "BT04",
+      "term": "Transmission et édition",
+      "definition": "Distinction Atlas entre tradition d'autorité, histoire des textes, traduction et cadre interprétatif de l'éditeur.",
+      "example": "Dawa-Samdup traduit, Evans-Wentz compile et annote ; Dorje traduit dans un autre projet.",
+      "distinction": "Ne pas attribuer les commentaires de l'éditeur au texte tibétain ; histoire Jung à vérifier séparément.",
+      "source": "S5–S12; S16–S17",
+      "related": [
+        "BT02",
+        "BT03",
+        "BT11",
+        "BT15"
+      ]
+    },
+    {
+      "id": "BT05",
+      "term": "Bardo de cette vie (skye gnas)",
+      "definition": "Cadre de l'existence présente, orienté par l'apprentissage du Dharma.",
+      "example": "La première strophe place étude, réflexion et méditation au premier plan.",
+      "distinction": "Pas programme de productivité ou injonction à l'urgence ; vie et pratique situées dans une tradition.",
+      "source": "S2 l.31–63",
+      "related": [
+        "BT01",
+        "BT06",
+        "BT07",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT06",
+      "term": "Bardo du rêve (rmi lam)",
+      "definition": "État du rêve pris comme domaine de reconnaissance et de pratique dans la tradition.",
+      "example": "Le texte distingue le rêve de l'expérience ordinaire de veille.",
+      "distinction": "Ne pas confondre rêve lucide, interprétation psychologique et réalisation bouddhique ; aucun exercice de sommeil induit.",
+      "source": "S2 l.67–99",
+      "related": [
+        "BT01",
+        "BT05",
+        "BT07",
+        "BT12"
+      ]
+    },
+    {
+      "id": "BT07",
+      "term": "Bardo du samādhi (bsam gtan)",
+      "definition": "Domaine de l'absorption méditative, avec stabilité et pratiques tantriques propres à cette transmission.",
+      "example": "La troisième strophe nomme des phases de pratique distinctes.",
+      "distinction": "Ne pas réduire samādhi à détente, concentration professionnelle ou dissociation ; pas transmission d'initiation.",
+      "source": "S2 l.103–135",
+      "related": [
+        "BT01",
+        "BT05",
+        "BT06",
+        "BT12"
+      ]
+    },
+    {
+      "id": "BT08",
+      "term": "Bardo du mourir (’chi kha)",
+      "definition": "Transition de la mort dans le cadre doctrinal du texte.",
+      "example": "Le verset du mourir rappelle l'impermanence et la non-saisie.",
+      "distinction": "Ni description médicale de l'arrêt des fonctions vitales ni invitation à provoquer la mort ; soins et souhaits du mourant priment.",
+      "source": "S2 l.139–171; S8",
+      "related": [
+        "BT01",
+        "BT09",
+        "BT11",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT09",
+      "term": "Bardo de la dharmatā (chos nyid)",
+      "definition": "Domaine où, selon le corpus, les apparitions manifestent la nature de la réalité et appellent la reconnaissance.",
+      "example": "Le verset rapproche manifestations et présence éveillée.",
+      "distinction": "Ne pas présenter comme fait observé après la mort, ni comme simple théâtre intérieur de l'ego.",
+      "source": "S2 l.175–207; S13; S14",
+      "related": [
+        "BT01",
+        "BT08",
+        "BT10",
+        "BT12",
+        "BT13",
+        "BT14"
+      ]
+    },
+    {
+      "id": "BT10",
+      "term": "Bardo du devenir (srid pa)",
+      "definition": "Transition vers une nouvelle naissance, sous le cadre du karma et de la libération dans le bouddhisme tibétain.",
+      "example": "La sixième strophe évoque orientation, actes et devenir.",
+      "distinction": "Srid pa ne signifie pas le devenir de Deleuze ; renaissance = doctrine religieuse, pas fait démontré.",
+      "source": "S2 l.211–244; S15",
+      "related": [
+        "BT01",
+        "BT08",
+        "BT09",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT11",
+      "term": "Libération par l'écoute (thos grol)",
+      "definition": "Fonction sotériologique attribuée à l'enseignement entendu, notamment dans la récitation funéraire.",
+      "example": "Un texte est adressé à un destinataire dans le contexte rituel de la tradition.",
+      "distinction": "Ne pas promettre un effet post-mortem ni reproduire un rite sans consentement et transmission ; écoute artistique = autre registre.",
+      "source": "S3; S8 l.143–158; S14",
+      "related": [
+        "BT02",
+        "BT03",
+        "BT04",
+        "BT08",
+        "BT12",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT12",
+      "term": "Reconnaissance (ngo shes)",
+      "definition": "Dans le verset de la dharmatā, reconnaître ce qui apparaît comme manifestation de la présence éveillée.",
+      "example": "Le texte différencie apparition et manière de la reconnaître.",
+      "distinction": "Pas simple identification d'une émotion, ni affirmation que le monde extérieur serait imaginaire ; pas équivalence Jung/Deleuze.",
+      "source": "S2 l.175–207; S1 l.189–207; S13",
+      "related": [
+        "BT06",
+        "BT07",
+        "BT09",
+        "BT13",
+        "BT14"
+      ]
+    },
+    {
+      "id": "BT13",
+      "term": "Rigpa (rig pa)",
+      "definition": "Dans le contexte Dzogchen, présence éveillée, distinguée d'une conscience ordinaire objectivante.",
+      "example": "Mipham associe cette notion à la vacuité et à la clarté.",
+      "distinction": "Éclairage d'un autre auteur tibétain, non citation du Bardo ; ne pas identifier au moi, au Soi jungien ou au plan d'immanence.",
+      "source": "S2 l.187–190; S13 l.29–47",
+      "related": [
+        "BT09",
+        "BT12",
+        "BT14",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT14",
+      "term": "Paisible et courroucé (zhi khro)",
+      "definition": "Polarité iconographique et doctrinale de manifestations du cycle, liées à l'éveil.",
+      "example": "Le manuscrit Rubin réunit des figures d'aspects très différents.",
+      "distinction": "Ne pas coder paisible=bon et courroucé=mauvais, ni assimiler ces figures à des parties de personnalité. Étude détaillée V2.",
+      "source": "S3; S2 l.204–207; S14–S15",
+      "related": [
+        "BT02",
+        "BT09",
+        "BT12",
+        "BT13"
+      ]
+    },
+    {
+      "id": "BT15",
+      "term": "Trois niveaux de lecture",
+      "definition": "Outil Atlas : distinguer texte transmis, commentaire historique ou doctrinal, et transposition contemporaine.",
+      "example": "Une glose de Jung et un verset tibétain ont des statuts différents.",
+      "distinction": "Pas de hiérarchie de vérité entre cultures ; identifier les responsabilités et les limites de chaque discours.",
+      "source": "S5–S12",
+      "related": [
+        "BT02",
+        "BT04",
+        "BT11",
+        "BT16"
+      ]
+    },
+    {
+      "id": "BT16",
+      "term": "Libération et saṃsāra",
+      "definition": "Dans le cadre doctrinal du texte, la libération vise à ne plus être pris dans le cycle des renaissances ; elle n'est pas la mort du corps.",
+      "example": "La finale des versets inscrit l'enseignement dans une visée qui concerne les êtres.",
+      "distinction": "Ne pas confondre avec disparition personnelle, guérison, ou épanouissement individuel ; approfondir éthique et compassion en V2.",
+      "source": "S2 l.293–295; S3; S8; S14",
+      "related": [
+        "BT05",
+        "BT08",
+        "BT10",
+        "BT11",
+        "BT13",
+        "BT15"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "BT-M01",
+      "title": "Cycle, texte, édition",
+      "terms": [
+        "BT02",
+        "BT03",
+        "BT04",
+        "BT15"
+      ],
+      "spec": "Emboîtement du cycle et des textes ; distinguer transmission traditionnelle et éditions occidentales ; ne pas figer le corpus en un arbre exhaustif."
+    },
+    {
+      "id": "BT-M02",
+      "title": "Six bardos : deux groupes de situations",
+      "terms": [
+        "BT01",
+        "BT05",
+        "BT06",
+        "BT07",
+        "BT08",
+        "BT09",
+        "BT10"
+      ],
+      "spec": "Deux ensembles : vie incluant rêve et méditation ; mourir, dharmatā, devenir dans la doctrine. Pas de calendrier objectif ni six étapes successives obligatoires."
+    },
+    {
+      "id": "BT-M03",
+      "title": "Les trois bardos de la vie",
+      "terms": [
+        "BT05",
+        "BT06",
+        "BT07",
+        "BT12"
+      ],
+      "spec": "Trois contextes distincts, reliés par l'objectif de la voie ; rêve et samādhi non expériences requises du lecteur Atlas."
+    },
+    {
+      "id": "BT-M04",
+      "title": "La parole adressée",
+      "terms": [
+        "BT04",
+        "BT11",
+        "BT15"
+      ],
+      "spec": "Distinguer texte, officiant, destinataire et contexte rituel ; aucune recette d'accompagnement funéraire ni efficacité affirmée."
+    },
+    {
+      "id": "BT-M05",
+      "title": "Reconnaissance et apparition",
+      "terms": [
+        "BT09",
+        "BT12",
+        "BT13",
+        "BT14"
+      ],
+      "spec": "Deux opérations : apparition selon le texte et reconnaissance de sa nature selon la doctrine ; ne pas dessiner une psychologie de l'ego, ni prétendre représenter rigpa."
+    },
+    {
+      "id": "BT-M06",
+      "title": "Trois lectures, trois statuts",
+      "terms": [
+        "BT04",
+        "BT13",
+        "BT15",
+        "BT16"
+      ],
+      "spec": "Texte tibétain, commentaire occidental, analogie Atlas : comparaison horizontale sans fusion ; afficher le statut de chaque proposition."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Karma Lingpa, Root Verses on the Six Bardos, tr. Adam Pearcey (2016)",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/karma-lingpa/root-verses-six-bardos",
+      "status": "Texte tibétain et traduction anglaise : ouverture, l.31–35, 189–207, 277–295. Recoupement ponctuel, non collation intégrale."
+    },
+    {
+      "id": "S2",
+      "title": "Karma Lingpa, Les versets fondamentaux sur les six bardos, tr. Vincent Thibault (2026)",
+      "url": "https://www.lotsawahouse.org/fr/tibetan-masters/karma-lingpa/root-verses-six-bardos",
+      "status": "Version 1.0-20261117, fondée sur Pearcey 2016 (l.299–303). Six strophes et finale consultées par fenêtres l.31–99,107–135,139–171,175–207,211–244,248–295 ; pas collation du tibétain. Texte de référence V1 ; paraphrases."
+    },
+    {
+      "id": "S3",
+      "title": "Lotsawa House, Karling Zhitro",
+      "url": "https://www.lotsawahouse.org/topics/karling-zhitro/",
+      "status": "l.22–53 : cycle, versets et autres textes ; certains signalés restreints. Index, non lecture des textes restreints."
+    },
+    {
+      "id": "S4",
+      "title": "The Treasury of Lives, The Modes of Transmission of Nyingma Teachings",
+      "url": "https://treasuryoflives.org/bo/foundations/view/9",
+      "status": "l.77–86,94–96,124–135 : catégories et statut traditionnel des trésors ; ne pas substituer ces récits à une preuve historique."
+    },
+    {
+      "id": "S5",
+      "title": "Bryan J. Cuevas, The Hidden History of The Tibetan Book of the Dead (2003)",
+      "url": "https://academic.oup.com/book/50280",
+      "status": "Résumé éditeur l.2509–2512 et accès institutionnel ; monographie non obtenue."
+    },
+    {
+      "id": "S6",
+      "title": "Donald S. Lopez Jr., The Tibetan Book of the Dead: A Biography (2011)",
+      "url": "https://press.princeton.edu/books/ebook/9781400838042/the-tibetan-book-of-the-dead-0",
+      "status": "Présentation éditeur l.73–74 ; thèse sur la réception théosophique, pas lecture intégrale."
+    },
+    {
+      "id": "S7",
+      "title": "Dawa-Samdup / Evans-Wentz, The Tibetan Book of the Dead (1927), Wikisource",
+      "url": "https://en.wikisource.org/wiki/The_Tibetan_Book_of_the_Dead",
+      "status": "Préface l.183–199 et sommaire l.259–269 ; transcription de l'édition ancienne, non collationnée ; ne pas la confondre avec édition de 1957."
+    },
+    {
+      "id": "S8",
+      "title": "Dawa-Samdup / Evans-Wentz, Book I (1927)",
+      "url": "https://en.wikisource.org/wiki/The_Tibetan_Book_of_the_Dead/Book_1",
+      "status": "l.110–114,136–158 : cadre de la libération par l'écoute et rôle du lecteur ; lecture ciblée, non protocole. Terminologie anglaise ancienne et annotations à distinguer."
+    },
+    {
+      "id": "S9",
+      "title": "Gyurme Dorje (trad.), Graham Coleman et Thupten Jinpa (éd.), Penguin Classics, The Tibetan Book of the Dead",
+      "url": "https://www.penguinrandomhouse.com/books/288210/the-tibetan-book-of-the-dead-by-gyurme-dorje/",
+      "status": "Notice éditeur l.206–242, édition papier 30/01/2007, 592 pages, ISBN 9780143104940. Édition de référence à obtenir, pas texte lu."
+    },
+    {
+      "id": "S10",
+      "title": "Orient Foundation, Publications",
+      "url": "https://orient.org/publications/",
+      "status": "l.27–36 : projet de traduction, première publication indiquée 2005. Distinction entre première parution et édition américaine 2007."
+    },
+    {
+      "id": "S11",
+      "title": "University of Virginia, exposition Tibetan Book of the Dead, traductions",
+      "url": "https://explore.lib.virginia.edu/exhibits/show/dead/texts/translations1",
+      "status": "Résultat indexé : rôle Dawa-Samdup, réécriture Evans-Wentz, première publication anglaise du commentaire Jung en 1957 ; ouverture 403, pas lecture directe. Date exacte original allemand à collationner en V3."
+    },
+    {
+      "id": "S12",
+      "title": "Francesca Fremantle et Chögyam Trungpa, The Tibetan Book of the Dead (1975), Shambhala",
+      "url": "https://www.shambhala.com/the-tibetan-book-of-the-dead-9781611806960.html",
+      "status": "Notice éditeur indexée, traduction/commentaire distincts ; pas texte lu."
+    },
+    {
+      "id": "S13",
+      "title": "Mipham, L'essence de l'esprit, Lotsawa House",
+      "url": "https://www.lotsawahouse.org/fr/tibetan-masters/mipham/essence-of-mind",
+      "status": "l.29–47 : texte traditionnel distinct du cycle Karma Lingpa ; éclairage doctrinal rigpa, vacuité et clarté ; pas équivalence avec l'ontologie Atlas."
+    },
+    {
+      "id": "S14",
+      "title": "Rubin Museum, Text and Illuminations of the Hundred Peaceful and Wrathful Deities, F1998.16.5",
+      "url": "https://rubinmuseum.org/collection/f1998-16-5/",
+      "status": "l.49–75 : notice de manuscrit illustré tibétain vers XVe siècle ; iconographie et usage décrits par le musée. Pas analyse directe de chaque planche."
+    },
+    {
+      "id": "S15",
+      "title": "Rubin Museum, Peaceful and Wrathful Deities of the Bardo, C2006.66.543",
+      "url": "https://rubinmuseum.org/collection/c2006-66-543/",
+      "status": "l.8–19,37–48 : peinture Tibet central XVIIe–XVIIIe siècles ; notice, pas examen détaillé de reproduction. 49 jours comme cadre doctrinal/rituel, non durée constatée."
+    },
+    {
+      "id": "S16",
+      "title": "Oxford Research Encyclopedia, Tibetan Book of the Dead (Bardo Thödol)",
+      "url": "https://academic.oup.com/edited-volume/62249/chapter-abstract/551358451?login=false",
+      "status": "Résultat indexé : corpus composite, contexte Nyingma, Dzogchen et transmission. Ouverture 500 ; ne pas prétendre lecture de l'article."
+    },
+    {
+      "id": "S17",
+      "title": "Shambhala, Some History of Shambhala Publications",
+      "url": "https://www.shambhala.com/pages/history2",
+      "status": "Résultat indexé : traduction 1975 et commentaire orienté vers les vivants. Source éditeur, non étude historique indépendante."
+    }
+  ],
+  "partitions": [
+    {
+      "id": "BT-P01",
+      "title": "Une parole, trois contextes",
+      "setup": "Deux lecteurs volontaires, texte profane original de deux phrases, 8–10 minutes. Aucun rite, aucun récit de mort personnel, aucun travail de sommeil ou état modifié.",
+      "passes": [
+        "Écrire une phrase fictive décrivant un lieu et une deuxième qui invite à observer un objet de ce lieu.",
+        "Lire une première fois comme une description, puis comme une indication de jeu adressée à un partenaire.",
+        "Comparer la fonction des mots selon le contexte, les pauses et l'adresse ; le partenaire reste libre de ne pas suivre la proposition.",
+        "Distinguer la description, l'instruction et l'effet produit, sans les confondre avec une récitation bouddhique."
+      ],
+      "review": "Comment une parole change-t-elle de fonction selon le destinataire et la situation ? Que permet le contexte, que ne garantit-il pas ?",
+      "limits": "Partition originale profane Atlas, étude de l'adresse théâtrale. Aucun mantra, aucune imitation funéraire, aucune promesse de libération, aucune induction."
+    }
+  ],
+  "coverage": "S2 six strophes et finale par fenêtres, S1 contrôle ponctuel, S8 ouverture Book I 1927, S13 extrait Mipham. Histoire : notices et résumés S3–S7, S9–S12, S16–S17. S11 403, S16 500 ; aucun livre majeur collationné intégralement."
+}
