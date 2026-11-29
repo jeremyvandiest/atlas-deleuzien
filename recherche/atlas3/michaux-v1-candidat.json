@@ -1,0 +1,347 @@
+{
+  "id": "michaux",
+  "author": "Henri Michaux",
+  "version": "T06-V1",
+  "status": "Recherche initiale, non intégrée, corpus primaire partiel",
+  "terms": [
+    {
+      "id": "MI01",
+      "term": "Pré-geste",
+      "definition": "Orientation éprouvée qui n'a pas encore la détermination du geste visible, telle que le poème la suggère.",
+      "example": "Avant de poser la main sur une table, un élan peut rester indéterminé.",
+      "distinction": "Notion poétique, pas mesure neurophysiologique ni équivalent du felt sense.",
+      "source": "S1 l.144–146; S4 l.158–174",
+      "related": [
+        "MI02",
+        "MI03",
+        "MI04"
+      ]
+    },
+    {
+      "id": "MI02",
+      "term": "Geste graphique",
+      "definition": "Action matérielle qui dépose ou transforme une marque sur un support.",
+      "example": "Un trait se courbe au contact du papier.",
+      "distinction": "Ne pas déduire l'état intérieur exact du geste.",
+      "source": "S3 l.28–34; S5",
+      "related": [
+        "MI01",
+        "MI03",
+        "MI05"
+      ]
+    },
+    {
+      "id": "MI03",
+      "term": "Trace",
+      "definition": "Marque persistante issue d'une action, observable indépendamment de l'expérience de son auteur.",
+      "example": "Une tache sombre s'étale sur une feuille.",
+      "distinction": "Catégorie Atlas : indice matériel, pas transcription transparente de la psyché.",
+      "source": "S3 l.28–34; S5; S6",
+      "related": [
+        "MI02",
+        "MI04",
+        "MI06"
+      ]
+    },
+    {
+      "id": "MI04",
+      "term": "Actualisation graphique",
+      "definition": "Hypothèse critique selon laquelle un mouvement se réalise autrement dans le dessin plutôt que d'y être simplement représenté.",
+      "example": "L'élan du bras devient une ligne interrompue qui appelle une autre direction.",
+      "distinction": "Hypothèse formulée par le commentaire S3, non citation de Michaux ni transduction au sens strict.",
+      "source": "S3 l.51–54",
+      "related": [
+        "MI01",
+        "MI02",
+        "MI03",
+        "MI05"
+      ]
+    },
+    {
+      "id": "MI05",
+      "term": "Signe sans lexique fixe",
+      "definition": "Marque qui évoque ou produit des rapports sans correspondance stable avec un mot.",
+      "example": "Une figure bifurquée évoque une tension ou une ramification.",
+      "distinction": "Ne pas prétendre déchiffrer une langue universelle.",
+      "source": "S1 l.163–188; S4 l.182–185",
+      "related": [
+        "MI03",
+        "MI06",
+        "MI07"
+      ]
+    },
+    {
+      "id": "MI06",
+      "term": "Rythme graphique",
+      "definition": "Rapports entre les marques, leurs intervalles, leurs densités et leurs directions.",
+      "example": "Une suite serrée alterne avec de grands espaces blancs.",
+      "distinction": "Catégorie Atlas ; pas reconstruction certaine de la vitesse d'exécution.",
+      "source": "S6; S4 l.181; S9",
+      "related": [
+        "MI03",
+        "MI05",
+        "MI08",
+        "MI09"
+      ]
+    },
+    {
+      "id": "MI07",
+      "term": "Fidélité au transitoire",
+      "definition": "Recherche poétique de formes capables de répondre au caractère changeant de l'expérience.",
+      "example": "Un texte change d'orientation sans résoudre toutes ses tensions.",
+      "distinction": "Le transitoire n'est pas une obligation d'instabilité personnelle.",
+      "source": "S1 l.180–192",
+      "related": [
+        "MI01",
+        "MI05",
+        "MI08"
+      ]
+    },
+    {
+      "id": "MI08",
+      "term": "Variation sérielle",
+      "definition": "Différenciation des formes au sein d'une suite, sans identité obligatoire entre les figures.",
+      "example": "Six traits diffèrent en courbure et en espacement.",
+      "distinction": "Lecture Atlas d'une double page, pas analyse de la totalité de l'édition.",
+      "source": "S1 l.149–162; S6",
+      "related": [
+        "MI06",
+        "MI07",
+        "MI09",
+        "MI10"
+      ]
+    },
+    {
+      "id": "MI09",
+      "term": "Temporalité de lecture",
+      "definition": "Durée produite par le parcours du regard à travers les rapports spatiaux du livre.",
+      "example": "Regarder une page lentement puis en suivant une diagonale.",
+      "distinction": "Ne pas confondre temps du geste, ordre éditorial et parcours du regard.",
+      "source": "S6; S7",
+      "related": [
+        "MI06",
+        "MI08",
+        "MI10",
+        "MI11"
+      ]
+    },
+    {
+      "id": "MI10",
+      "term": "Pluralité motrice",
+      "definition": "Figuration poétique de capacités et orientations multiples d'un être.",
+      "example": "Une figure dessinée semble se prolonger dans plusieurs directions.",
+      "distinction": "Ne pas assimiler aux parties psychiques IFS, aux archétypes ou à une dissociation.",
+      "source": "S1 l.102–122",
+      "related": [
+        "MI01",
+        "MI07",
+        "MI08"
+      ]
+    },
+    {
+      "id": "MI11",
+      "term": "Transposition intermédiatique",
+      "definition": "Création d'une nouvelle organisation sensible à partir d'une forme dans un autre médium.",
+      "example": "Une marque angulaire inspire une pause et une réorientation du bras.",
+      "distinction": "Notion Atlas, pas restitution du geste originel ; exemple historique Chouinard.",
+      "source": "S7; S11",
+      "related": [
+        "MI02",
+        "MI06",
+        "MI09",
+        "MI12"
+      ]
+    },
+    {
+      "id": "MI12",
+      "term": "Composition autonome",
+      "definition": "Organisation de rapports qui tient dans le médium choisi, distincte du vécu qui a déclenché l'activité.",
+      "example": "Une suite de gestes garde sa force même sans récit biographique.",
+      "distinction": "Passerelle EID06, non doctrine attribuée à Michaux.",
+      "source": "S7; S11",
+      "related": [
+        "MI04",
+        "MI09",
+        "MI11",
+        "MI13"
+      ]
+    },
+    {
+      "id": "MI13",
+      "term": "Dessaisissement créateur",
+      "definition": "Piste de recherche sur le déplacement de la maîtrise préalable par la rencontre de la matière.",
+      "example": "Une tache imprévue réoriente le dessin.",
+      "distinction": "D'après S8/S9, provisoire : ni perte de contrôle recherchée ni rejet de toute technique.",
+      "source": "S8 l.23–25; S9 l.41–43",
+      "related": [
+        "MI02",
+        "MI04",
+        "MI12",
+        "MI14"
+      ]
+    },
+    {
+      "id": "MI14",
+      "term": "Trois temporalités du geste",
+      "definition": "Distinction Atlas entre effectuer un geste, observer une trace, et composer ou rejouer autrement.",
+      "example": "Tracer puis regarder puis inventer un déplacement.",
+      "distinction": "Les opérations peuvent se recroiser ; aucune reconstruction du geste initial garantie.",
+      "source": "S3; S7; S11",
+      "related": [
+        "MI02",
+        "MI03",
+        "MI09",
+        "MI11"
+      ]
+    }
+  ],
+  "maps": [
+    {
+      "id": "MI-M01",
+      "title": "Pré-geste, geste, trace",
+      "terms": [
+        "MI01",
+        "MI02",
+        "MI03",
+        "MI04"
+      ],
+      "spec": "Montrer plusieurs orientations possibles avant le trait, une marque déposée puis un retour de la perception sur le geste ; pas de chaîne causale mesurée."
+    },
+    {
+      "id": "MI-M02",
+      "title": "Un signe sans dictionnaire",
+      "terms": [
+        "MI03",
+        "MI05",
+        "MI07"
+      ],
+      "spec": "Comparer une marque angulaire, plusieurs rapprochements possibles et un code conventionnel ; aucun sens psychique déduit."
+    },
+    {
+      "id": "MI-M03",
+      "title": "Rythme de la page",
+      "terms": [
+        "MI06",
+        "MI08",
+        "MI09"
+      ],
+      "spec": "Suite originale de points et traits génériques : variation de densité, direction et blanc ; pas de copie de Michaux."
+    },
+    {
+      "id": "MI-M04",
+      "title": "Trois temps distincts",
+      "terms": [
+        "MI02",
+        "MI03",
+        "MI09",
+        "MI14"
+      ],
+      "spec": "Geste effectué, parcours de lecture et reprise dans un autre médium : lignes temporelles distinctes."
+    },
+    {
+      "id": "MI-M05",
+      "title": "Du dessin à la scène",
+      "terms": [
+        "MI09",
+        "MI11",
+        "MI12"
+      ],
+      "spec": "Une trace lue comme partition, plusieurs gestes possibles puis composition ; Chouinard comme exemple historique, sans copier sa chorégraphie."
+    },
+    {
+      "id": "MI-M06",
+      "title": "L'image à l'épreuve du matériau",
+      "terms": [
+        "MI02",
+        "MI04",
+        "MI12",
+        "MI13"
+      ],
+      "spec": "Deux voies possibles : proposition préalable ou forme rencontrée dans le geste ; retours entre observation et action, aucune hiérarchie."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Henri Michaux, Mouvements, poème français (1951), Cerise Press",
+      "url": "https://www.cerisepress.com/02/06/movements",
+      "status": "Texte français l.13–193 consulté par fenêtres recouvrantes couvrant ce segment ; reproduction avec mention Gallimard, coquilles possibles ; pas collation de l'original ni postface ni 64 planches intégrales."
+    },
+    {
+      "id": "S2",
+      "title": "Bibliothèque nationale de Tunisie, Mouvements, édition 1951",
+      "url": "https://www.bibliotheque.nat.tn/CATG/doc/SYRACUSE/1025103/mouvements",
+      "status": "Notice bibliographique, 64 dessins, poème et postface, tirage ; pas texte."
+    },
+    {
+      "id": "S3",
+      "title": "Les Mouvements de Henri Michaux, Gestes à l’œuvre (2008, rééd. 2015)",
+      "url": "https://www.academia.edu/4452283/_Les_Mouvements_de_Henri_Michaux_Gestes_%C3%A0_l%C5%93uvre_Barbara_Formis_dir_2008_r%C3%A9ed_2015_p_112_127",
+      "status": "Étude secondaire l.2–4,28–34,51–54,82–88 ; citations de postface et Sur ma peinture via commentaire, non consultées dans édition primaire."
+    },
+    {
+      "id": "S4",
+      "title": "ITEM, Les dessins et les manuscrits de Michaux",
+      "url": "https://www.item.ens.fr/articles-en-ligne/?idtexte=les-dessins-et-les-manuscrits-de-michaux&pagename=articles-en-ligne",
+      "status": "Commentaire génétique l.156–185 ; distingue manuscrit, graphismes, avant-langue ; hypothèses du commentateur, non doctrines attestées de Michaux."
+    },
+    {
+      "id": "S5",
+      "title": "MoMA, Untitled (Mouvements), 1950–51",
+      "url": "https://www.moma.org/collection/works/479571",
+      "status": "Notice l.61–80 : encre sur papier, 32 × 24 cm, objet 373.2024 ; droits signalés, pas de reproduction intégrée."
+    },
+    {
+      "id": "S6",
+      "title": "Photographies de l'édition originale, Mouvements",
+      "url": "https://www.proantic.com/1545068-henri-michaux-mouvements-edition-originale-64-dessins-1951-gallimard.html",
+      "status": "Reproduction photographique de double page observée ; source commerciale, provenance et intégralité non établies."
+    },
+    {
+      "id": "S7",
+      "title": "Compagnie Marie Chouinard, Henri Michaux : Mouvements",
+      "url": "https://www.mariechouinard.com/fran%C3%A7ais/oeuvres/henri-michaux-mouvements/",
+      "status": "Fiche de production consultée, solo 2005 et groupe 2011 ; version anglaise précise lecture séquentielle et projection des dessins. Spectacle entier non visionné."
+    },
+    {
+      "id": "S8",
+      "title": "Vera Mihailovich-Dickman, Saisir-dessaisir, une dynamique de création",
+      "url": "https://cyagora.cyu.fr/version-francaise/cahiers-dagora-revue-en-humanites/numero-1-ecritures-creatives-et-processus-de-creation/henri-michaux-saisir-dessaisir-une-dynamique-de-creation",
+      "status": "Résumé l.20–25 ; piste Émergences-Résurgences 1972, non lecture intégrale."
+    },
+    {
+      "id": "S9",
+      "title": "Jean-Michel Maulpoix, Henri Michaux et le livre des rythmes (1988)",
+      "url": "https://www.persee.fr/doc/litra_0989-4322_1988_num_3_1_1252?pageId=T1_102",
+      "status": "Page 102, l.34–44 consultées ; extrait d'Émergences-Résurgences cité ; piste Par la voie des rythmes (1974), non lecture directe."
+    },
+    {
+      "id": "S10",
+      "title": "The Drawing Center, Drawing Papers 14, Emergences/Resurgences",
+      "url": "https://drawingcenter.org/shop/product/dp-014-henri-michaux-regular",
+      "status": "Notice éditoriale ; traduction Richard Sieburth repérée via Cerise Press, texte non obtenu."
+    },
+    {
+      "id": "S11",
+      "title": "Atlas 3, Eidogonie V2 — De l’image à l’œuvre",
+      "url": "https://github.com/jeremyvandiest/atlas-deleuzien/blob/main/recherche/atlas3/eidogonie-image-oeuvre-v2.md",
+      "status": "Sections I–II relues. Source interne de comparaison, non source Michaux. Dette Simondon p.178 maintenue."
+    }
+  ],
+  "partitions": [
+    {
+      "id": "MI-P01",
+      "title": "Une trace, trois gestes",
+      "setup": "Feuille, crayon ou feutre, espace libre ; seul ou à deux ; 12 minutes. Gestes ordinaires, confortables, sans recherche d'état modifié.",
+      "passes": [
+        "Tracer six marques simples en variant seulement la direction, la longueur et les intervalles.",
+        "Regarder les traces sans reconstituer la psychologie de celui qui les a faites. Choisir trois rapports observables.",
+        "Transposer une marque en geste de la main, une deuxième en rythme vocal doux, une troisième en déplacement de faible amplitude. Chaque transposition est une invention.",
+        "Assembler les trois propositions en une courte séquence, puis modifier un intervalle. Comparer ce que la variation fait exister."
+      ],
+      "review": "Qu'est-ce qui est conservé du dessin ? Qu'est-ce qui est ajouté par le corps, le temps et la composition ? Les traces peuvent-elles appeler plusieurs gestes ?",
+      "limits": "Partition originale Atlas ; ni exercice de Michaux ni reproduction de Chouinard ; pas d'interprétation psychologique, pas de substances, de privation de sommeil ou d'induction."
+    }
+  ],
+  "coverage": "Poème français Mouvements l.13–193 consulté par fenêtres recouvrantes ; double page photographique observée ; postface via citations secondaires, œuvre complète non collationnée. S7 fiche de production, non captation. Émergences-Résurgences et Par la voie des rythmes repérés, V2."
+}
