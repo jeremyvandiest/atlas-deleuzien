@@ -1111,7 +1111,7 @@
       case 'BT-M08':
         h=206;b=line(140,53,70,96)+line(140,53,210,96)+line(70,96,210,96)+line(70,120,140,162)+line(210,120,140,162)+box(59,7,162,46,['Nature de l’esprit'],true)+box(4,87,116,43,['Vacuité'])+box(160,87,116,43,['Clarté'])+box(78,151,124,44,['Compassion']);break;
       case 'BT-M37':
-        h=203;b=line(140,48,66,142)+line(140,48,214,142)+line(66,142,214,142)+box(58,8,164,52,['Compréhension'],true)+box(4,131,132,52,['Reconnaissance'])+box(144,131,132,52,['Familiarisation'])+txt(140,102,'Trois dimensions',12);break;
+        h=224;b=line(140,60,70,131)+line(140,60,210,131)+line(136,157,144,157)+box(58,8,164,52,['Compréhension'])+box(4,131,132,52,['Reconnaissance'])+box(144,131,132,52,['Familiarisation'])+txt(140,209,'Trois dimensions liées',12);break;
       case 'BT-M60':
         h=186;b=box(4,8,132,111,['Fondement','Non produit'],true)+box(144,8,132,111,['Voie','Reconnaissance','Maturation'])+line(136,65,144,65,true)+txt(140,147,'Deux registres,',12)+txt(140,164,'non deux substances',12);break;
       case 'BT-M59':
@@ -1123,14 +1123,14 @@
       case 'BT-M36':
         h=225;b=line(70,47,140,94)+line(210,47,140,94)+line(140,138,140,168,true)+box(4,5,132,42,['Texte et voix'])+box(144,5,132,42,['Situation'])+box(42,94,196,44,['Adresse au partenaire'],true)+box(29,168,222,44,['Réponse non garantie']);break;
       case 'BT-M50':
-        h=238;b=[[66,30],[214,30],[66,103],[214,103],[66,194],[214,194]].map(p=>line(140,151,p[0],p[1])).join('')+box(4,6,124,48,['Masque'])+box(152,6,124,48,['Corps'])+box(4,79,124,48,['Voix'])+box(152,79,124,48,['Espace'])+box(4,170,124,48,['Objet'])+box(152,170,124,48,['Relation'])+box(77,133,126,36,['Rôle composé'],true);break;
+        h=250;b=line(66,53,110,98)+line(214,53,170,98)+line(87,125,99,125)+line(181,125,193,125)+line(110,151,66,197)+line(170,151,214,197)+box(4,7,124,46,['Masque'])+box(152,7,124,46,['Corps'])+box(4,102,83,46,['Voix'])+box(193,102,83,46,['Espace'])+box(4,197,124,46,['Objet'])+box(152,197,124,46,['Relation'])+box(99,98,82,53,['Rôle','composé'],true);break;
       case 'BT-M26':
         h=285;b=box(7,6,266,39,['Quatre puissances (texte)'],true)+box(4,54,132,45,['Appui religieux'])+box(144,54,132,45,['Antidote rituel'])+box(4,106,132,45,['Regret'])+box(144,106,132,45,['Résolution'])+line(10,163,270,163,true)+txt(140,184,'Lecture Atlas',13,true)+box(4,196,132,73,['Modification','de conduite'])+box(144,196,132,73,['Réparation','et responsabilité']);break;
       case 'BT-M65':
         h=270;b=box(6,6,268,43,['Ordre des figures'],true)+line(140,49,140,64)+line(70,64,210,64)+line(70,64,70,80)+line(210,64,210,80)+box(4,80,132,79,['Karma Lingpa','Paisibles puis','courroucées'])+box(144,80,132,79,['Tsele','Courroucées','puis paisibles'])+box(6,177,268,80,['Autre distinction : durée','Jour contemplatif','Jour humain']);break;
       case 'BT-X01':
       case 'BT-X02':
-        h=202;b=line(140,48,66,142)+line(140,48,214,142)+line(66,142,214,142)+box(74,8,132,52,nodes[0],true)+box(4,131,132,52,nodes[1])+box(144,131,132,52,nodes[2])+txt(140,101,id==='BT-X01'?'Expérience':'Sentir',13,true);break;
+        h=224;b=line(140,60,70,131)+line(140,60,210,131)+line(136,157,144,157)+box(74,8,132,52,nodes[0])+box(4,131,132,52,nodes[1])+box(144,131,132,52,nodes[2])+box(96,86,88,30,[id==='BT-X01'?'Expérience':'Sentir'],true)+txt(140,209,'Sans hiérarchie ni ordre imposé',12);break;
       case 'BT-X03':
         h=253;b=line(140,123,140,51)+line(140,123,66,86)+line(140,123,214,86)+line(140,123,66,201)+line(140,123,214,201)+box(74,7,132,44,['Situation'])+box(4,63,124,46,['Différences'])+box(152,63,124,46,['Dynamismes'])+box(4,178,124,46,['Émergence'])+box(152,178,124,46,['Interprétation'])+box(75,111,130,49,['Genèse','du sensible'],true);break;
     }
