@@ -1,0 +1,776 @@
+{
+  "version": "T08-V3b",
+  "status": "Neuf chapitres rédigés, douze SVG générés, non intégrés ; V3c à poursuivre",
+  "base": {
+    "registry": "df828e6be6934891a28a28200d4a980a09b69767",
+    "architecture": "412d9e0310798fb30a5dc3cd2f71daeffcf57f96",
+    "existingApp": "5e8b15489df591149d9013c2d2388fc11c6d8c2b"
+  },
+  "chapters": [
+    {
+      "id": "GR-C01",
+      "title": "La trajectoire d'une recherche",
+      "question": "Pourquoi les finalités du travail changent-elles sans que tout le métier précédent disparaisse ?",
+      "aim": "Comparer périodes, documents, institutions et finalités, puis situer les emprunts aux traditions.",
+      "limit": "Ne pas raconter les périodes comme une marche nécessaire vers une vérité ultime.",
+      "terms": [
+        "GR01",
+        "GR05",
+        "GR11",
+        "GR12",
+        "GR16",
+        "GR17",
+        "GR19",
+        "GR23",
+        "GR28",
+        "GR49",
+        "GR88",
+        "GR95",
+        "GR96",
+        "GR102",
+        "GR132",
+        "GR137",
+        "GR139"
+      ],
+      "entryTerms": [
+        "GR01",
+        "GR05",
+        "GR11",
+        "GR16"
+      ],
+      "opening": "Un plateau peut être presque vide et produire une expérience d'une grande complexité. À l'inverse, réunir des personnes sans spectacle ni décor ne suffit pas à créer une rencontre. Ces deux constats permettent de suivre les déplacements de Grotowski sans raconter sa recherche comme une simple disparition progressive du théâtre.",
+      "sections": [
+        [
+          "Soustraire pour découvrir",
+          "Dans le texte de 1965, le théâtre pauvre isole les rapports entre acteur et spectateur en interrogeant la nécessité des moyens disponibles. La pauvreté n'est donc pas un style à imiter. Dans le discours de Skara, le maquillage peut redevenir légitime lorsqu'il répond au problème de la scène. Avec Gurawski, la disposition de l'espace devient elle-même une opération de composition : changer la place du spectateur change les lignes de regard, d'écoute et de proximité. Ces dispositifs ne garantissent pas pour autant une réception déterminée.",
+          "G1 pp.19–21 ; G10 p.191 ; G12–13"
+        ],
+        [
+          "Changer de finalité",
+          "Dans le parathéâtre, le centre se déplace vers les rapports entre participants. Le Théâtre des sources déplace encore l'enquête vers les conditions de perception et les techniques du corps ; Objective Drama organise une recherche sur des structures performatives. Le programme d'Irvine (1983–1992) continue après l'installation de Grotowski en Italie en 1986. L'art comme véhicule travaille ensuite une composition orientée d'abord vers ceux qui l'accomplissent. Les périodes se chevauchent et le métier acquis peut circuler entre elles.",
+          "G3–6 ; G7 pp.118–122 ; G16 pp.32–35 ; G20 extraits"
+        ],
+        [
+          "Lire les différences plutôt que les effacer",
+          "Le chercheur tardif relit ses propres expériences : il critique notamment les conventions nouvelles du parathéâtre et le contact devenu obligation. Cette autocritique ne constitue ni une évaluation indépendante de tous les projets ni une raison d'écarter les collaborateurs. Une histoire de la recherche doit distinguer les textes contemporains, les témoignages rétrospectifs et les documents institutionnels. Pour l'Atlas, le problème n'est pas de choisir le dernier Grotowski contre le premier, mais de comprendre ce qu'autorise chaque dispositif.",
+          "G3 ; G16 pp.32–33 ; G7 pp.120–121"
+        ]
+      ],
+      "exercise": "Comparer un même événement fictif selon trois finalités : donner à voir une scène, rencontrer un partenaire, examiner sa propre manière d'agir. Qu'est-ce qui doit changer dans le dispositif ?",
+      "takeaway": "Une technique ne définit pas à elle seule une recherche : sa finalité et la situation de son emploi comptent.",
+      "renderedMaps": [
+        "GR-M01"
+      ]
+    },
+    {
+      "id": "GR-C02",
+      "title": "L'impulsion et l'action physique",
+      "question": "Qu'est-ce qui distingue un déplacement observable d'une action engagée dans une situation ?",
+      "aim": "Distinguer impulsion, geste, activité, orientation et action ; revenir aux situations concrètes.",
+      "limit": "Aucune interprétation anatomique des impulsions ni commande émotionnelle.",
+      "terms": [
+        "GR03",
+        "GR58",
+        "GR59",
+        "GR65",
+        "GR108",
+        "GR110",
+        "GR120",
+        "GR121",
+        "GR127",
+        "GR129"
+      ],
+      "entryTerms": [
+        "GR03",
+        "GR110",
+        "GR129"
+      ],
+      "opening": "Une personne pose une lettre sur une table. La description du mouvement ne dit pas si elle rend une lettre, annonce un départ ou invite quelqu'un à la lire. L'action physique pose la question de ce que fait un corps dans un ensemble de rapports.",
+      "sections": [
+        [
+          "Du mouvement à l'action",
+          "Richards décrit son embarras lorsqu'il fixe les déplacements d'une improvisation sans retrouver ce qui les rendait nécessaires. Une action n'est pas un mouvement auquel on ajouterait après coup une émotion ; elle s'organise relativement à une tâche, un destinataire et des circonstances. Le partenaire peut être réel ou fictif. Cette distinction permet de donner à la répétition des repères concrets, plutôt que des objectifs affectifs tels que devenir triste ou produire de l'intensité.",
+          "G7 pp.25–31,37–38"
+        ],
+        [
+          "Une impulsion n'est pas une instruction",
+          "Le texte de 1965 insiste sur la non-séparation de l'impulsion et de l'acte, alors que les notes de 1966 et la conférence de Liège citée par Richards isolent analytiquement une amorce presque imperceptible. L'écart n'oblige pas à choisir entre deux doctrines : il faut distinguer l'analyse des composantes et la qualité d'un acte accompli. L'intention incarnée, formulée dans les dernières pages de Richards, désigne une orientation dans la situation, non la commande mentale d'un résultat émotionnel. Les localisations corporelles avancées historiquement ne constituent pas une physiologie démontrée.",
+          "G1 p.16 ; G10 pp.158–159,170–173 ; G7 pp.93–98"
+        ],
+        [
+          "Apprendre à discerner",
+          "La découverte de Richards dans une marche ordinaire invite à ne pas faire de l'organicité un synonyme de spectacle, d'énergie apparente ou de virtuosité. Une action simple peut laisser apparaître une articulation du geste, de l'attention et de l'adresse. Le métier consiste aussi à reconnaître ce qui empêche ou soutient cette articulation. Le dossier Stanislavski existant fournit un contrepoint : les études jouées et les actions physiques s'inscrivent dans sa recherche tardive sur la fiction et le rôle ; Grotowski déplace leurs finalités. Richards transmet sa propre lecture de cette filiation, non une histoire exhaustive des deux méthodes.",
+          "G7 pp.3–8,65–69 ; Atlas3 Stanislavski V2, section VI"
+        ]
+      ],
+      "exercise": "Déposer une feuille dans deux situations fictives : offrir une information ou mettre fin à un échange. Comparer la fonction de l'action, pas la qualité psychologique de la personne.",
+      "takeaway": "Le mouvement décrit ce qui change de position ; l'action interroge le rapport qui se transforme.",
+      "renderedMaps": [
+        "GR-M58"
+      ]
+    },
+    {
+      "id": "GR-C03",
+      "title": "La partition vivante et la genèse de la forme",
+      "question": "Comment reprendre une structure sans reproduire mécaniquement une expérience ?",
+      "aim": "Étudier émergence, précision, variantes, transitions, reprises et deux voies de composition.",
+      "limit": "La structure n'est ni un algorithme de création ni la seule forme possible de liberté.",
+      "terms": [
+        "GR04",
+        "GR10",
+        "GR18",
+        "GR42",
+        "GR43",
+        "GR47",
+        "GR56",
+        "GR61",
+        "GR62",
+        "GR68",
+        "GR69",
+        "GR75",
+        "GR90",
+        "GR91",
+        "GR105",
+        "GR106",
+        "GR111",
+        "GR115",
+        "GR122",
+        "GR124",
+        "GR125",
+        "GR126",
+        "GR128"
+      ],
+      "entryTerms": [
+        "GR04",
+        "GR61",
+        "GR124",
+        "GR125"
+      ],
+      "opening": "Une partition peut être parfaitement reconnaissable sans que l'expérience de chacune de ses reprises soit identique. Ce paradoxe constitue un enjeu central pour notre recherche sur la genèse des formes.",
+      "sections": [
+        [
+          "Précision et disponibilité",
+          "Dans l'entretien avec Bablet, la partition organise des rapports plutôt qu'une simple série de mouvements. Richards décrit ensuite l'apprentissage de paramètres stables et variables dans le travail avec Maud Robart et Tiga. La rigueur protège certains repères de la dispersion ; elle ne doit pas interdire que la situation actuelle modifie la réalisation. L'accident peut devenir un matériau de composition mais il peut également être écarté. Une pause choisie n'est pas nécessairement une rupture de l'oeuvre.",
+          "G10 pp.136,181–182 ; G7 pp.19–21,81–82"
+        ],
+        [
+          "Deux chemins et plusieurs temporalités",
+          "Richards distingue une voie allant de la composition vers l'organicité et une autre allant du processus organique vers la composition. Ces voies ne définissent pas deux types humains. Dans une même recherche, l'artiste peut alterner exploration, fixation provisoire, comparaison et révision. Fixer prématurément une découverte peut en restreindre le développement ; maintenir indéfiniment une proposition ouverte peut empêcher de lui donner une consistance. La temporalité de l'évaluation est elle-même un problème de composition.",
+          "G7 pp.68–70,80–82,89–91 ; G10 p.202"
+        ],
+        [
+          "La répétition devient une enquête",
+          "L'approfondissement du familier et des micro-actions transforme la manière de répéter. Une structure simple peut faire apparaître des différences de rythme, d'adresse ou de transition. L'Atlas rapproche cette question de la critique deleuzienne d'une répétition réduite à la reproduction du même ; il ne prétend pas identifier la partition à la répétition ontologique de Différence et répétition. Dans le domaine de l'Eidogonie, la conséquence pratique est de conserver des versions et de rendre les décisions révisables, plutôt que chercher constamment une idée entièrement nouvelle.",
+          "G7 pp.85–91 ; G16 pp.38–39 ; rapprochement Atlas"
+        ]
+      ],
+      "exercise": "Fixer trois actions fictives, les reprendre en changeant une seule variable puis décrire ce que la différence rend possible. Une version écrite ou dessinée suffit.",
+      "takeaway": "La partition n'est pas la répétition d'un état : elle rend la différence travaillable.",
+      "renderedMaps": [
+        "GR-M56",
+        "GR-M22"
+      ]
+    },
+    {
+      "id": "GR-C04",
+      "title": "Imaginaire, mémoire et matériau personnel",
+      "question": "Comment un souvenir, une image ou un matériau fictif devient-il une action composée ?",
+      "aim": "Séparer association, actualisation, organisation scénique et sens produit.",
+      "limit": "Aucun dévoilement intime ni restitution historique d'une mémoire n'est exigé.",
+      "terms": [
+        "GR21",
+        "GR30",
+        "GR33",
+        "GR34",
+        "GR37",
+        "GR44",
+        "GR45",
+        "GR46",
+        "GR51",
+        "GR63",
+        "GR70",
+        "GR74",
+        "GR79",
+        "GR80",
+        "GR92",
+        "GR107",
+        "GR112",
+        "GR114",
+        "GR130"
+      ],
+      "entryTerms": [
+        "GR51",
+        "GR63",
+        "GR74"
+      ],
+      "opening": "Une image intérieure peut être intensément éprouvée sans produire une forme artistique convaincante. Elle peut aussi transformer très discrètement une action. Il faut donc distinguer ce que l'image apporte au processus et ce que l'oeuvre devient.",
+      "sections": [
+        [
+          "L'image au travail",
+          "Les exercices plastiques de 1959–1962 utilisent des associations pour engendrer des gestes plutôt que constituer un dictionnaire de signes. L'image peut être une ressource dynamique, non un objet que l'acteur devrait copier. Chekhov fournit un contrepoint documenté dans notre dossier existant : l'incorporation d'une image préparée permet de ne plus devoir se la représenter constamment au cours du jeu. Les deux pédagogies ne sont pas identiques ; elles posent néanmoins la question du passage d'une image à une qualité d'action.",
+          "G10 pp.105–108,170–172 ; Atlas3 Michael Chekhov, section II"
+        ],
+        [
+          "La mémoire est un matériau, non une preuve",
+          "Richards distingue dans ses notes de travail les actions et les associations. Le texte de Skara décrit une mémoire corporelle dans un langage que l'Atlas n'interprète pas comme un stockage littéral dans les tissus. Un souvenir transformé, une situation inventée et un document peuvent tous nourrir une composition. L'emploi artistique d'un matériau n'établit ni sa fidélité historique ni sa vérité psychologique. Les associations préparatoires peuvent rester privées ; le personnage peut même jouer le rôle d'un écran entre le matériau intime et ce qui est présenté.",
+          "G7 pp.11–12,30–31,58–65,77–79,98 ; G10 p.186"
+        ],
+        [
+          "Ce que la composition ajoute",
+          "Dans la rencontre américaine, Grotowski distingue la révélation du matériau et sa structuration. L'entretien Glantz oppose également le travail du metteur en scène à celui d'un analyste. Notre dossier Jung V3 distingue pareillement création psychique et composition artistique, mais les raisons et les registres théoriques diffèrent. On peut travailler une tension fictive, une contradiction ou une image sans chercher son sens biographique caché ni exiger sa résolution. L'autonomie de la forme interdit de juger sa valeur d'après la seule authenticité supposée de l'expérience source.",
+          "G10 pp.201–202,229–233 ; Atlas3 Jung V3"
+        ]
+      ],
+      "exercise": "Choisir une image fictive, écrire deux gestes qu'elle pourrait orienter, puis composer un enchaînement. Rien n'oblige à communiquer le matériau préparatoire.",
+      "takeaway": "Une image ou un souvenir ne devient pas automatiquement une oeuvre ; la composition en transforme les possibilités.",
+      "renderedMaps": [
+        "GR-M30"
+      ]
+    },
+    {
+      "id": "GR-C05",
+      "title": "Corps, voix et espace sensible",
+      "question": "Comment des lignes corporelles, vocales et spatiales hétérogènes peuvent-elles se composer ?",
+      "aim": "Étudier contraste, adresse, qualités sonores et signification sensible.",
+      "limit": "Les modèles de résonance historiques ne sont pas des cartes anatomiques ; aucun entraînement à risque ni chant initiatique repris.",
+      "terms": [
+        "GR25",
+        "GR38",
+        "GR50",
+        "GR52",
+        "GR53",
+        "GR54",
+        "GR55",
+        "GR57",
+        "GR60",
+        "GR71",
+        "GR73",
+        "GR135",
+        "GR136"
+      ],
+      "entryTerms": [
+        "GR38",
+        "GR53",
+        "GR135"
+      ],
+      "opening": "Une scène peut associer une voix tendre à un mouvement brutal, ou un geste calme à une parole inquiète. L'expérience sensible de l'oeuvre tient alors à la coexistence de qualités hétérogènes, non à une émotion unique.",
+      "sections": [
+        [
+          "Polyphonie et contraste",
+          "Les exercices plastiques et le témoignage de Flaszen sur Akropolis rendent visibles des lignes corporelles et sonores distinctes. Elles peuvent se contredire ou se prolonger, et l'objet scénique peut changer de fonction. Cette pluralité n'est pas un diagnostic de la personne ; elle constitue une manière de composer. Dans Dr Faustus ou Le Prince constant, les rapports spatiaux entre public et acteurs participent aussi de la construction, sans qu'une proximité physique garantisse la participation sensible.",
+          "G10 pp.55–77,102–108 ; G12–13"
+        ],
+        [
+          "Éprouver, décrire, vérifier",
+          "Grotowski lui-même signale dans une note de 1959–1962 la portée conventionnelle du vocabulaire des résonateurs. L'acteur peut éprouver une vibration ou imaginer une direction vocale sans que cette image désigne un organe acoustique validé. Il faut séparer la sensation rapportée, les propriétés physiques audibles et l'explication causale. Le signe sensible de Skara ouvre une question parallèle : on peut être affecté par une organisation sans savoir immédiatement en formuler le sens.",
+          "G10 p.117 note, pp.143–145,167–168,193"
+        ],
+        [
+          "La voix dans l'espace et dans la tradition",
+          "L'appendice tardif distingue mélodie, tempo-rythme et sonorité. Une même mélodie peut recevoir des interprétations différentes ; les traditions attribuent également des significations et fonctions particulières aux chants. L'Atlas peut comparer ces dimensions sans détacher un chant initiatique de son histoire ni attribuer des propriétés thérapeutiques à une fréquence. L'articulation de lignes vocales, corporelles et spatiales devient une ressource de composition, non une méthode respiratoire à reproduire.",
+          "G7 pp.126–128 ; G10 pp.131–138"
+        ]
+      ],
+      "exercise": "Comparer deux lectures confortables d'une phrase ordinaire : garder les mots, changer une pause ou l'adresse. Décrire ce qui est audible et ce qui est éprouvé sans les confondre.",
+      "takeaway": "La pluralité expressive se compose ; elle ne doit pas être ramenée à un code des émotions ou à une anatomie imaginaire.",
+      "renderedMaps": [
+        "GR-M62"
+      ]
+    },
+    {
+      "id": "GR-C06",
+      "title": "Attention, milieu et rencontre",
+      "question": "Comment l'action transforme-t-elle ce à quoi nous sommes disponibles ?",
+      "aim": "Distinguer contact, refus, attention, intensité, situation et vécu.",
+      "limit": "Pas d'effacement de la culture ni de contact ou d'état exceptionnel imposé.",
+      "terms": [
+        "GR22",
+        "GR27",
+        "GR67",
+        "GR76",
+        "GR77",
+        "GR87",
+        "GR97",
+        "GR98",
+        "GR99",
+        "GR100",
+        "GR101",
+        "GR118",
+        "GR119"
+      ],
+      "entryTerms": [
+        "GR22",
+        "GR97",
+        "GR118"
+      ],
+      "opening": "Une personne peut être très affectée et cependant peu attentive à ce qui se passe autour d'elle. Inversement, une rencontre discrète peut transformer profondément la manière de percevoir sans produire d'état spectaculaire.",
+      "sections": [
+        [
+          "Le contact comme relation",
+          "Les notes de Marijnen associent contact, observation, sollicitation et réaction. L'Atlas en propose une boucle heuristique : une réponse modifie la situation qui la rend possible. Le contact ne requiert pas le toucher, ni la fusion des participants. Dans la conférence de 1985, Grotowski réévalue ses recherches participatives en reconnaissant la nécessité de pouvoir ne pas entrer en contact. La liberté relationnelle inclut donc la distance et l'interruption.",
+          "G10 pp.149,164–165 ; G16 pp.32–33"
+        ],
+        [
+          "L'attention en circulation",
+          "Motions et le récit de Watching chez Richards permettent de distinguer la disponibilité au milieu, au corps et à autrui de la recherche d'intensité intérieure. Le Théâtre des sources s'interroge sur les habitudes de perception en référence à Mauss. Cette recherche peut être rapprochée du dossier Ansa, qui distingue attention ordinaire et attention volontaire et évoque une attention divisée ; son cadre spirituel n'est pas celui de l'enquête théâtrale. Le dossier Gendlin, de son côté, travaille le corps et la situation comme interaction, non la seule observation de contenus intérieurs.",
+          "G7 pp.52–57,87 ; G20 extraits ; Atlas3 Ansa V3 et Gendlin V6"
+        ],
+        [
+          "Être seul à côté d'autrui",
+          "L'Atlas distingue coexistence, relation choisie et isolement subi. Winnicott examine la capacité d'être seul en présence d'un autre dans une théorie du développement ; Grotowski travaille des configurations concrètes d'activité. La rencontre des deux dossiers rend visible l'importance d'un environnement fiable, mais ne permet pas de déduire une histoire développementale de la qualité de présence d'un acteur. Dans notre orientation d'immanence, la variation des rapports sensibles reste une piste plus précise que la recherche supposée d'une perception pure antérieure à la culture.",
+          "G20 extraits ; Atlas3 Winnicott V19 ; G16 pp.33–35"
+        ]
+      ],
+      "exercise": "Choisir une activité tranquille dans un espace partagé, sans coordination imposée, puis distinguer ce qui a été perçu de ce qui a été interprété.",
+      "takeaway": "La disponibilité ne se mesure pas par l'intensité d'un vécu ; elle se joue également dans les rapports présents.",
+      "renderedMaps": [
+        "GR-M52",
+        "GR-M37"
+      ]
+    },
+    {
+      "id": "GR-C07",
+      "title": "Composition, montage et réception",
+      "question": "Que produit une œuvre qui excède le vécu et l'intention de celui qui la compose ?",
+      "aim": "Étudier la relation scène/public, les lignes autonomes et les hypothèses de réception.",
+      "limit": "Ne pas confondre réception observée, intention du metteur en scène et expérience supposée.",
+      "terms": [
+        "GR09",
+        "GR31",
+        "GR32",
+        "GR36",
+        "GR39",
+        "GR40",
+        "GR41",
+        "GR66",
+        "GR104",
+        "GR113",
+        "GR116",
+        "GR123",
+        "GR131"
+      ],
+      "entryTerms": [
+        "GR09",
+        "GR113",
+        "GR123"
+      ],
+      "opening": "Une scène construite à partir d'une association personnelle peut être reçue autrement que ne l'imaginait son auteur. L'écart n'est pas automatiquement un défaut : il devient une question de montage et de réception.",
+      "sections": [
+        [
+          "Trois plans",
+          "À Botinaccio, Richards rapporte la difficulté de transmettre une signification qui lui semblait évidente. Il faut distinguer l'expérience de l'artiste, l'organisation perceptible de l'oeuvre et la réception du spectateur. Un retour peut décrire ce qui est vu, proposer une interprétation ou rapporter une qualité éprouvée : ces opérations ne sont pas équivalentes. La lisibilité ne doit pas devenir une obligation de réalisme, ni l'ambiguïté être valorisée sans examen.",
+          "G7 pp.34–39"
+        ],
+        [
+          "Composer des lignes autonomes",
+          "Main Action articule des propositions individuelles qui ne procèdent pas nécessairement des mêmes associations. Dans le récit sur Le Prince constant, le matériau de Cieślak ne se confond pas avec le destin représenté du personnage. Une scène peut donc produire un événement commun à partir de lignes hétérogènes. L'analogie avec le cinéma est opératoire : un rapport entre son et image peut engendrer un sens qui ne réside dans aucun des deux isolément. Il faut néanmoins distinguer les reconstructions de Grotowski et les archives effectivement examinées.",
+          "G7 pp.63–65,122–124 ; G13 ; G16 pp.38–39"
+        ],
+        [
+          "La consistance de l'oeuvre",
+          "Dans notre projet, Atlas 2 examine l'organisation singulière des oeuvres, Atlas 3 explore leurs conditions sensibles de production et de réception. Le rapprochement avec la distinction deleuzienne entre les percepts et les perceptions vécues, les affects et les affections personnelles, ouvre une question précise : comment une composition peut-elle soutenir des qualités au-delà de l'état de celui qui l'a produite ? Cette formulation demeure une piste comparative à collationner dans Qu'est-ce que la philosophie ? ; elle ne sert pas à attribuer rétroactivement une esthétique deleuzienne à Grotowski.",
+          "G7 pp.35–39,63–65 ; rapprochement Atlas vers Deleuze et Guattari"
+        ]
+      ],
+      "exercise": "Présenter une forme fictive très courte à un observateur volontaire ; distinguer son retour descriptif, interprétatif et sensible, sans exiger d'accord avec l'intention.",
+      "takeaway": "L'oeuvre n'est ni le simple reflet du vécu de son auteur ni l'identité des expériences de ses spectateurs.",
+      "renderedMaps": [
+        "GR-M50"
+      ]
+    },
+    {
+      "id": "GR-C08",
+      "title": "Éthique, pédagogie et autonomie",
+      "question": "Comment une transmission peut-elle augmenter les ressources de la personne sans la soumettre ?",
+      "aim": "Confronter les principes déclarés aux pratiques rapportées ; distinguer recherche, consentement et soin.",
+      "limit": "Droit au refus, au retrait, à la confidentialité, au signalement et à des conditions de travail justes.",
+      "terms": [
+        "GR02",
+        "GR20",
+        "GR24",
+        "GR26",
+        "GR29",
+        "GR35",
+        "GR48",
+        "GR64",
+        "GR72",
+        "GR78",
+        "GR81",
+        "GR82",
+        "GR86",
+        "GR93",
+        "GR109",
+        "GR117"
+      ],
+      "entryTerms": [
+        "GR02",
+        "GR26",
+        "GR72",
+        "GR81"
+      ],
+      "opening": "Si l'acteur ne parvient pas à réaliser une action, faut-il lui donner une ressource technique, modifier le cadre, ou retirer une consigne qui gêne son engagement ? Cette question importe autant à la pédagogie qu'à la création.",
+      "sections": [
+        [
+          "La via negativa comme problème de métier",
+          "En 1965, Grotowski oppose son orientation à une accumulation de moyens expressifs. Son évolution ne supprime pas l'apprentissage : une difficulté peut venir d'un manque de coordination, d'une consigne inadaptée ou d'un rapport de travail défavorable. L'Atlas distingue une entrave à une tâche artistique et une limite qui protège la personne. La première peut faire l'objet d'une enquête ; la seconde ne doit pas être traitée comme un obstacle à abattre.",
+          "G1 pp.16–18 ; G10 pp.162–163,177–180"
+        ],
+        [
+          "Confronter principes et pratiques",
+          "Bablet et Grotowski évoquent un cadre où les propositions ne sont pas retournées contre leur auteur. Pourtant Marijnen rapporte une gifle et Richards décrit des pressions, des interventions physiques intrusives, de la fatigue et des conditions non rémunérées. Ces témoignages interdisent de présenter les idéaux déclarés comme des protections effectivement assurées. Pour le Théâtre du sentir, consentement, arrêt sans sanction, retour critique sur le travail plutôt que sur l'identité et possibilité de signaler un abus sont des conditions positives de la recherche. Les moyens coercitifs sont écartés même si un témoin en rapporte des effets artistiques.",
+          "G10 pp.149–150,180,215–222 ; G7 pp.10–11,51–52,69–73,129–130"
+        ],
+        [
+          "L'autonomie comme critère de transmission",
+          "Dans l'entretien Glantz, Grotowski distingue le métier de la création de la cure et refuse le rôle de directeur analyste. Richards montre également l'écart entre une découverte vécue et une compétence que l'on peut retravailler. Le dossier Winnicott rappelle que la spontanéité dépend d'un cadre et que certaines adaptations ordinaires ont une fonction protectrice. Cette comparaison ne fait pas du théâtre une thérapie : elle nous aide à poser la question du soutien concret à l'initiative et à la capacité de choisir, de discuter ou de partir.",
+          "G10 pp.229–233 ; G7 pp.9–14 ; Atlas3 Winnicott V19"
+        ]
+      ],
+      "exercise": "Face à une difficulté dans une scène fictive, proposer trois modifications réversibles : changer la tâche, ajuster le cadre ou fournir un appui technique. L'interprète décide si et comment essayer.",
+      "takeaway": "Une transmission créatrice augmente les possibilités de la personne ; elle ne demande pas l'abandon de son autonomie.",
+      "renderedMaps": [
+        "GR-M47"
+      ]
+    },
+    {
+      "id": "GR-C09",
+      "title": "L'art comme véhicule et ses limites",
+      "question": "L'acte transforme-t-il celui qui l'accomplit, et que devient alors la finalité artistique ?",
+      "aim": "Distinguer représentation, montage chez les participants, verticalité, témoins et transmission ; confronter l'essence au devenir.",
+      "limit": "Aucune hiérarchie universelle des états, croyance imposée, preuve d'énergie ou reproduction rituelle.",
+      "terms": [
+        "GR06",
+        "GR07",
+        "GR08",
+        "GR13",
+        "GR14",
+        "GR15",
+        "GR83",
+        "GR84",
+        "GR85",
+        "GR89",
+        "GR94",
+        "GR103",
+        "GR133",
+        "GR134",
+        "GR138"
+      ],
+      "entryTerms": [
+        "GR06",
+        "GR13",
+        "GR14",
+        "GR84",
+        "GR138"
+      ],
+      "opening": "Une action est-elle nécessairement destinée à un public ? Peut-elle avoir pour finalité première une transformation de celui qui l'accomplit tout en conservant une exigence de composition ? C'est le problème du dernier Grotowski.",
+      "sections": [
+        [
+          "Deux sièges du montage",
+          "L'appendice à Richards distingue une composition orientée vers la perception du public et une composition dont le montage opère principalement chez les participants. Les témoins peuvent être présents sans constituer les destinataires premiers de l'Action. La distinction ne dispense pas de précision formelle : l'opus possède des repères construits et répétés. Grotowski laisse ouverte la question de la coexistence des deux finalités. Notre Atlas doit examiner séparément la consistance d'une oeuvre et les transformations rapportées par ceux qui l'accomplissent.",
+          "G7 pp.119–125,129–135"
+        ],
+        [
+          "Performer, Je-Je, verticalité",
+          "Le texte Performer propose une présence attentive dans l'acte et une orientation vers l'essence ; l'appendice développe une verticalité spirituelle, avec montée vers le subtil et retour vers le corps. Il ne faut ni réduire ces propositions à un programme de concentration, ni en faire des mécanismes physiologiques. Le Grotowski de 1985 rattache la conscience morale à la formation culturelle tandis que Performer la rapporte à l'essence : l'écart des textes doit demeurer visible. La figure du Performer n'est pas un rang de valeur humaine.",
+          "G15 extraction ; G16 p.34 ; G7 pp.125–130"
+        ],
+        [
+          "Confrontation avec notre ontologie",
+          "L'Atlas conserve l'immanence et les devenirs comme orientation philosophique, sans effacer l'horizon spirituel de Grotowski. L'art comme véhicule rend pensable une pratique de transformation qui ne soit pas nécessairement production publique. Mais le retour à l'essence, la verticalité et l'hypothèse d'un commun antérieur aux différences demandent une confrontation critique : la transformation peut également se comprendre comme genèse de rapports nouveaux plutôt que découverte d'une nature préalable. Hadot, Deleuze et Simondon constituent des pistes distinctes à approfondir ; ce chapitre ne présume pas l'équivalence de leurs concepts. Les chants traditionnels et les rites demeurent dans leur contexte.",
+          "G15 ; G16 pp.33–40 ; G7 pp.125–135 ; rapprochement Atlas"
+        ]
+      ],
+      "exercise": "Distinguer, pour une activité créatrice choisie, les critères d'une forme partageable et les questions que sa pratique ouvre chez soi. Aucun état spirituel à atteindre.",
+      "takeaway": "La transformation par l'art constitue un problème philosophique ; elle n'est ni une promesse de guérison ni une hiérarchie universelle des existences.",
+      "renderedMaps": [
+        "GR-M03",
+        "GR-M36"
+      ]
+    }
+  ],
+  "renderedMaps": [
+    {
+      "id": "GR-M01",
+      "title": "Trajectoire : des finalités qui se déplacent",
+      "caption": "Les périodes se chevauchent ; les techniques circulent. Repères G1, G3–6, G7.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 400\" role=\"img\" aria-labelledby=\"GR-M01-t GR-M01-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M01-t\">Trajectoire : des finalités qui se déplacent</title><desc id=\"GR-M01-d\">Les périodes se chevauchent ; les techniques circulent. Repères G1, G3–6, G7.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"400\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"120\" y=\"26\" width=\"400\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"51\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Théâtre pauvre</text><text x=\"320\" y=\"72\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Relation scène-public</text><path d=\"M320 78 L320 91\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"120\" y=\"91\" width=\"400\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"116\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Parathéâtre</text><text x=\"320\" y=\"137\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Rencontre</text><path d=\"M320 143 L320 156\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"120\" y=\"156\" width=\"400\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"181\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Théâtre des sources</text><text x=\"320\" y=\"202\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Perception</text><path d=\"M320 208 L320 221\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"120\" y=\"221\" width=\"400\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"246\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Objective Drama</text><text x=\"320\" y=\"267\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Structures</text><path d=\"M320 273 L320 286\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"120\" y=\"286\" width=\"400\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"311\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Art comme véhicule</text><text x=\"320\" y=\"332\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Transformation</text></svg>"
+    },
+    {
+      "id": "GR-M58",
+      "title": "Impulsion, intention et action",
+      "caption": "Distinctions de lecture, pas une chaîne physiologique. G1 p.16 ; G7 pp.93–98.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M58-t GR-M58-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M58-t\">Impulsion, intention et action</title><desc id=\"GR-M58-d\">Distinctions de lecture, pas une chaîne physiologique. G1 p.16 ; G7 pp.93–98.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"12\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"108\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Amorce perceptible ou non</text><text x=\"108\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Impulsion</text><path d=\"M204 115 L223 115\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"224\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Orientation dans la situation</text><text x=\"320\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Intention incarnée</text><path d=\"M416 115 L435 115\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"436\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"532\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Action manifeste</text><text x=\"532\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Rapport transformé</text></svg>"
+    },
+    {
+      "id": "GR-M56",
+      "title": "Deux voies de composition",
+      "caption": "Deux voies parmi d'autres, non types de personnes. G7 pp.80–82.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 260\" role=\"img\" aria-labelledby=\"GR-M56-t GR-M56-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M56-t\">Deux voies de composition</title><desc id=\"GR-M56-d\">Deux voies parmi d'autres, non types de personnes. G7 pp.80–82.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"260\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"45\" y=\"25\" width=\"240\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"165\" y=\"56\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Composition</text><rect x=\"355\" y=\"25\" width=\"240\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"475\" y=\"56\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Organicité</text><path d=\"M165 77 L165 99\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><path d=\"M475 77 L475 99\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"45\" y=\"99\" width=\"240\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"165\" y=\"130\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Organicité</text><rect x=\"355\" y=\"99\" width=\"240\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"475\" y=\"130\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Composition</text><path d=\"M165 151 L275 178\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><path d=\"M475 151 L365 178\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"155\" y=\"178\" width=\"330\" height=\"55\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"210.5\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Action structurée et vivante</text></svg>"
+    },
+    {
+      "id": "GR-M22",
+      "title": "Partition et variation",
+      "caption": "Repères stables, réalisations différentes ; courbes fictives. G10 pp.181–182.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M22-t GR-M22-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M22-t\">Partition et variation</title><desc id=\"GR-M22-d\">Repères stables, réalisations différentes ; courbes fictives. G10 pp.181–182.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><circle cx=\"85\" cy=\"112\" r=\"6\" fill=\"#263e3c\"/><text x=\"85\" y=\"211\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Approcher</text><circle cx=\"320\" cy=\"112\" r=\"6\" fill=\"#263e3c\"/><text x=\"320\" y=\"211\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Adresser</text><circle cx=\"555\" cy=\"112\" r=\"6\" fill=\"#263e3c\"/><text x=\"555\" y=\"211\" font-size=\"14\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Attendre</text><path d=\"M85 112 Q202 10 320 112 Q437 210 555 112\" stroke=\"#547c70\" stroke-width=\"4\" fill=\"none\"/><path d=\"M85 112 Q202 214 320 112 Q437 12 555 112\" stroke=\"#b48b5d\" stroke-width=\"4\" fill=\"none\"/><text x=\"140\" y=\"32\" font-size=\"14\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Reprise A</text><text x=\"500\" y=\"32\" font-size=\"14\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Reprise B</text></svg>"
+    },
+    {
+      "id": "GR-M30",
+      "title": "Du matériau à l'oeuvre",
+      "caption": "Modèle Atlas ; le matériau peut être entièrement fictif. G10 pp.201–202.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M30-t GR-M30-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M30-t\">Du matériau à l'oeuvre</title><desc id=\"GR-M30-d\">Modèle Atlas ; le matériau peut être entièrement fictif. G10 pp.201–202.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"12\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"108\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Image ou souvenir</text><text x=\"108\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Association</text><path d=\"M204 115 L223 115\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"224\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Mise en forme</text><text x=\"320\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Sélection et montage</text><path d=\"M416 115 L435 115\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"436\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"532\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Oeuvre</text><text x=\"532\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Consistance propre</text></svg>"
+    },
+    {
+      "id": "GR-M62",
+      "title": "Trois dimensions du chant",
+      "caption": "Propriétés audibles et expérience subjective distinctes. G7 pp.126–128.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M62-t GR-M62-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M62-t\">Trois dimensions du chant</title><desc id=\"GR-M62-d\">Propriétés audibles et expérience subjective distinctes. G7 pp.126–128.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"225\" y=\"14\" width=\"190\" height=\"57\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"39\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Mélodie</text><text x=\"320\" y=\"60\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Ligne</text><rect x=\"30\" y=\"151\" width=\"245\" height=\"60\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"152.5\" y=\"176\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Tempo-rythme</text><text x=\"152.5\" y=\"197\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Organisation temporelle</text><rect x=\"365\" y=\"151\" width=\"245\" height=\"60\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"487.5\" y=\"176\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Sonorité</text><text x=\"487.5\" y=\"197\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Qualité audible</text><path d=\"M272 71 L172 151\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><path d=\"M368 71 L480 151\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><path d=\"M275 181 L365 181\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><text x=\"320\" y=\"117\" font-size=\"14\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Une même pratique vocale</text></svg>"
+    },
+    {
+      "id": "GR-M52",
+      "title": "Attention en circulation",
+      "caption": "Modèle Atlas, pas reproduction de Motions ni modèle neurologique. G7 pp.52–57.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M52-t GR-M52-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M52-t\">Attention en circulation</title><desc id=\"GR-M52-d\">Modèle Atlas, pas reproduction de Motions ni modèle neurologique. G7 pp.52–57.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"230\" y=\"10\" width=\"180\" height=\"48\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"39\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Milieu</text><rect x=\"450\" y=\"95\" width=\"175\" height=\"48\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"537.5\" y=\"124\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Autrui</text><rect x=\"230\" y=\"180\" width=\"180\" height=\"48\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"209\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Corps senti</text><rect x=\"15\" y=\"95\" width=\"175\" height=\"48\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"102.5\" y=\"124\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Action</text><path d=\"M320 58 L320 87\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><path d=\"M450 119 L399 119\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><path d=\"M320 151 L320 180\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><path d=\"M190 119 L241 119\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\"/><rect x=\"241\" y=\"87\" width=\"158\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"124\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Attention</text></svg>"
+    },
+    {
+      "id": "GR-M37",
+      "title": "Contact sans fusion",
+      "caption": "Le contact inclut le droit de ne pas entrer en contact. G16 pp.32–33.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M37-t GR-M37-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M37-t\">Contact sans fusion</title><desc id=\"GR-M37-d\">Le contact inclut le droit de ne pas entrer en contact. G16 pp.32–33.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><path d=\"M20 50 Q175 50 320 113 T620 50\" fill=\"none\" stroke=\"#547c70\" stroke-width=\"4\"/><path d=\"M20 185 Q175 185 320 113 T620 185\" fill=\"none\" stroke=\"#b48b5d\" stroke-width=\"4\"/><text x=\"120\" y=\"29\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Trajectoire A</text><text x=\"120\" y=\"220\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Trajectoire B</text><rect x=\"232\" y=\"87\" width=\"176\" height=\"52\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"118\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Rencontre possible</text><text x=\"485\" y=\"222\" font-size=\"14\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Choix · Distance · Refus</text></svg>"
+    },
+    {
+      "id": "GR-M50",
+      "title": "Intention, forme et réception",
+      "caption": "Trois plans irréductibles ; aucune transmission automatique. G7 pp.35–39.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M50-t GR-M50-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M50-t\">Intention, forme et réception</title><desc id=\"GR-M50-d\">Trois plans irréductibles ; aucune transmission automatique. G7 pp.35–39.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"12\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"108\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Artiste</text><text x=\"108\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Matériau</text><path d=\"M204 115 L223 115\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"224\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"320\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Oeuvre</text><text x=\"320\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Composition</text><path d=\"M416 115 L435 115\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"436\" y=\"83\" width=\"192\" height=\"64\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"532\" y=\"108\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Spectateur</text><text x=\"532\" y=\"129\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Réception</text></svg>"
+    },
+    {
+      "id": "GR-M47",
+      "title": "Rigueur sans coercition",
+      "caption": "Les deux dimensions sont compatibles ; ne pas inférer la sécurité du succès. G10 p.180 ; G7 pp.10–11.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M47-t GR-M47-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M47-t\">Rigueur sans coercition</title><desc id=\"GR-M47-d\">Les deux dimensions sont compatibles ; ne pas inférer la sécurité du succès. G10 p.180 ; G7 pp.10–11.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"20\" y=\"60\" width=\"288\" height=\"94\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"164\" y=\"85\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Exigence du métier</text><text x=\"164\" y=\"106\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Précision / reprise / critique</text><rect x=\"332\" y=\"60\" width=\"288\" height=\"94\" rx=\"9\" fill=\"#f0e5d7\" stroke=\"#72958c\"/><text x=\"476\" y=\"85\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Protection de la personne</text><text x=\"476\" y=\"106\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Choix / pause / retrait</text><text x=\"320\" y=\"199\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Distinction à préserver</text></svg>"
+    },
+    {
+      "id": "GR-M03",
+      "title": "Deux sièges du montage",
+      "caption": "Finalités distinctes ; témoins possibles dans le second cas. G7 pp.119–125.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 280\" role=\"img\" aria-labelledby=\"GR-M03-t GR-M03-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M03-t\">Deux sièges du montage</title><desc id=\"GR-M03-d\">Finalités distinctes ; témoins possibles dans le second cas. G7 pp.119–125.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"280\" rx=\"10\" fill=\"#f7faf8\"/><text x=\"320\" y=\"26\" font-size=\"16\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Représentation</text><rect x=\"25\" y=\"42\" width=\"270\" height=\"56\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"160\" y=\"75\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Composition scénique</text><path d=\"M295 70 L345 70\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"345\" y=\"42\" width=\"270\" height=\"56\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"480\" y=\"75\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Spectateur</text><text x=\"320\" y=\"150\" font-size=\"16\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Art comme véhicule</text><rect x=\"25\" y=\"164\" width=\"270\" height=\"56\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"160\" y=\"197\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Opus structuré</text><path d=\"M295 192 L345 192\" fill=\"none\" stroke=\"#69847c\" stroke-width=\"2\" marker-end=\"url(#arr)\"/><rect x=\"345\" y=\"164\" width=\"270\" height=\"56\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"480\" y=\"197\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Participants</text></svg>"
+    },
+    {
+      "id": "GR-M36",
+      "title": "Essence et devenir : divergence",
+      "caption": "Hypothèse comparative Atlas, non résumé exhaustif des ontologies. G15 ; G7 pp.125–130.",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 250\" role=\"img\" aria-labelledby=\"GR-M36-t GR-M36-d\" font-family=\"system-ui, sans-serif\"><title id=\"GR-M36-t\">Essence et devenir : divergence</title><desc id=\"GR-M36-d\">Hypothèse comparative Atlas, non résumé exhaustif des ontologies. G15 ; G7 pp.125–130.</desc><defs><marker id=\"arr\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0 0 L6 3 L0 6\" fill=\"#69847c\"/></marker></defs><rect width=\"640\" height=\"250\" rx=\"10\" fill=\"#f7faf8\"/><rect x=\"20\" y=\"60\" width=\"288\" height=\"94\" rx=\"9\" fill=\"#e1ede8\" stroke=\"#72958c\"/><text x=\"164\" y=\"85\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Grotowski : essence</text><text x=\"164\" y=\"106\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Origine et verticalité</text><rect x=\"332\" y=\"60\" width=\"288\" height=\"94\" rx=\"9\" fill=\"#f0e5d7\" stroke=\"#72958c\"/><text x=\"476\" y=\"85\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Deleuze : devenirs</text><text x=\"476\" y=\"106\" font-size=\"12\" font-weight=\"400\" text-anchor=\"middle\" fill=\"#263e3c\">Production de singularités</text><text x=\"320\" y=\"199\" font-size=\"15\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#263e3c\">Distinction à préserver</text></svg>"
+    }
+  ],
+  "remainingMapIds": [
+    "GR-M02",
+    "GR-M04",
+    "GR-M05",
+    "GR-M06",
+    "GR-M07",
+    "GR-M08",
+    "GR-M09",
+    "GR-M10",
+    "GR-M11",
+    "GR-M12",
+    "GR-M13",
+    "GR-M14",
+    "GR-M15",
+    "GR-M16",
+    "GR-M17",
+    "GR-M18",
+    "GR-M19",
+    "GR-M20",
+    "GR-M21",
+    "GR-M23",
+    "GR-M24",
+    "GR-M25",
+    "GR-M26",
+    "GR-M27",
+    "GR-M28",
+    "GR-M29",
+    "GR-M31",
+    "GR-M32",
+    "GR-M33",
+    "GR-M34",
+    "GR-M35",
+    "GR-M38",
+    "GR-M39",
+    "GR-M40",
+    "GR-M41",
+    "GR-M42",
+    "GR-M43",
+    "GR-M44",
+    "GR-M45",
+    "GR-M46",
+    "GR-M48",
+    "GR-M49",
+    "GR-M51",
+    "GR-M53",
+    "GR-M54",
+    "GR-M55",
+    "GR-M57",
+    "GR-M59",
+    "GR-M60",
+    "GR-M61",
+    "GR-M63",
+    "GR-M64"
+  ],
+  "comparativeStatus": "Dossiers Atlas existants Stanislavski, Chekhov, Gendlin, Winnicott, Ansa, Jung vérifiés dans atlas3-fondations.js ; Deleuze, Simondon, Hillman, Schmitz, Hadot restent à approfondir. Pas de nouvelle collation de textes primaires.",
+  "legacy": {
+    "path": "atlas3-fondations.js",
+    "blob": "5e8b15489df591149d9013c2d2388fc11c6d8c2b",
+    "edition": "Dossier de lecture V2 · action physique, acte total et périodes · 24 novembre 2026",
+    "terms": [
+      "Théâtre pauvre",
+      "Via negativa",
+      "Impulsion",
+      "Partition physique",
+      "Parathéâtre",
+      "Art as vehicle",
+      "Acte total",
+      "Action"
+    ],
+    "sections": 10,
+    "practices": 2,
+    "correspondence": [
+      {
+        "legacy": "Théâtre pauvre",
+        "id": "GR01"
+      },
+      {
+        "legacy": "Via negativa",
+        "id": "GR02"
+      },
+      {
+        "legacy": "Impulsion",
+        "id": "GR03"
+      },
+      {
+        "legacy": "Partition physique",
+        "id": "GR04"
+      },
+      {
+        "legacy": "Parathéâtre",
+        "id": "GR05"
+      },
+      {
+        "legacy": "Art as vehicle",
+        "id": "GR06"
+      },
+      {
+        "legacy": "Acte total",
+        "id": "GR07"
+      },
+      {
+        "legacy": "Action",
+        "id": "GR08"
+      }
+    ]
+  },
+  "existingPartitions": [
+    {
+      "id": "GR-P01",
+      "status": "reprise de la partition historique VI, non ajout applicatif",
+      "title": "L'objet qu'on ne veut pas laisser tomber",
+      "description": "Conserver situation et phrase ; retirer une consigne ou modifier une distance ; comparer l'adresse, la précision et la composition.",
+      "limits": "Aucune expérience intime requise, aucune épreuve imposée."
+    },
+    {
+      "id": "GR-P02",
+      "status": "reprise de l'enquête X",
+      "title": "Distinguer l'obstacle et l'appui",
+      "description": "Trois actions accessibles ; ajuster un paramètre de situation ; tester aussi une modification de la tâche plutôt que d'attribuer toute difficulté à l'acteur.",
+      "limits": "Retrait possible, pas de reproduction d'entraînement historique."
+    }
+  ],
+  "proposedPartitions": [
+    {
+      "id": "GR-P03-DRAFT",
+      "title": "Un geste, plusieurs actions",
+      "chapter": "GR-C02",
+      "terms": [
+        "GR03",
+        "GR110",
+        "GR129"
+      ],
+      "duration": "5–8 min",
+      "setup": "Seul ou à deux avec accord ; objet ordinaire, espace accessible ; aucune biographie nécessaire.",
+      "procedure": [
+        "Choisir un geste courant, par exemple déposer une feuille.",
+        "Construire deux situations fictives dans lesquelles le même geste a des fonctions différentes.",
+        "Réaliser ou décrire chacune ; noter ce qui change dans l'orientation, le rythme et le rapport."
+      ],
+      "observation": "Qu'est-ce qui demeure ? Qu'est-ce qui change ? Aucune bonne émotion attendue.",
+      "alternative": "Imaginer ou écrire les actions sans déplacement ; arrêter à tout moment."
+    },
+    {
+      "id": "GR-P04-DRAFT",
+      "title": "La même partition, une autre rencontre",
+      "chapter": "GR-C03",
+      "terms": [
+        "GR04",
+        "GR61",
+        "GR125",
+        "GR126"
+      ],
+      "duration": "8–12 min",
+      "setup": "Trois actions simples, deux reprises ; partenaire facultatif.",
+      "procedure": [
+        "Fixer trois repères d'une courte séquence fictive.",
+        "Reprendre la séquence, en laissant une variable libre : adresse, distance confortable ou durée.",
+        "Comparer les deux versions ; conserver, modifier ou supprimer un détail choisi."
+      ],
+      "observation": "Le repère reste-t-il reconnaissable ? Le rapport a-t-il changé ? Le retour n'est pas une note de performance.",
+      "alternative": "Utiliser un dessin ou un storyboard ; aucun effort, contact ou répétition obligatoire."
+    },
+    {
+      "id": "GR-P05-DRAFT",
+      "title": "L'œuvre n'est pas mon intention",
+      "chapter": "GR-C07",
+      "terms": [
+        "GR113",
+        "GR123",
+        "GR131"
+      ],
+      "duration": "10–15 min",
+      "setup": "Une proposition de 20–30 secondes, écrite, dessinée ou jouée ; observateur volontaire facultatif.",
+      "procedure": [
+        "Élaborer une courte forme à partir d'une situation entièrement fictive.",
+        "Demander un retour séparant description, interprétation et qualité éprouvée ; si seul, relire avec un autre cadrage.",
+        "Comparer intention et réception sans corriger automatiquement les écarts."
+      ],
+      "observation": "Quels effets semblent provenir de la composition et quels effets ne sont pas déterminés ?",
+      "alternative": "Aucun dévoilement d'association personnelle ; possibilité de refuser un commentaire."
+    },
+    {
+      "id": "GR-P06-DRAFT",
+      "title": "Faire place sans fusion",
+      "chapter": "GR-C06",
+      "terms": [
+        "GR87",
+        "GR100",
+        "GR118",
+        "GR119"
+      ],
+      "duration": "5–8 min",
+      "setup": "Deux personnes peuvent réaliser chacune une activité calme dans un lieu partagé ; seul, choisir une activité avec un élément du milieu.",
+      "procedure": [
+        "Choisir une activité et des limites convenues, sans synchronisation requise.",
+        "Remarquer, si souhaité, ce qui change lorsque l'autre agit ou que le milieu varie.",
+        "Noter une observation sur le rapport à l'espace, sans évaluer la personne."
+      ],
+      "observation": "Distinguer expérience personnelle, fait observable et hypothèse sur autrui.",
+      "alternative": "Distance, silence, pause et retrait possibles sans justification ; pas de rite ni de recherche de transe."
+    }
+  ],
+  "validation": {
+    "chapters": 9,
+    "sectionCount": 27,
+    "termIds": 139,
+    "renderedMaps": 12,
+    "specifiedNotRendered": 52,
+    "scope": "contrôles structurels uniquement ; rendu navigateur non vérifié"
+  },
+  "next": "V3c : approfondir confrontations et partitions, audit de lisibilité et rapprochement des familles de notices ; V4 intégration contrôlée."
+}
