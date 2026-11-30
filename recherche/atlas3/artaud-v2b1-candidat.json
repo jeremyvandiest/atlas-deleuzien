@@ -1,6 +1,6 @@
 {
   "version": "T09-V2b1",
-  "status": "Corpus 1938 étudié, audit ciblé IV–VI renforcé ; correspondance éditée étudiée ; aucune intégration",
+  "status": "Corpus 1938 étudié, audit de couverture textuelle IV–VI achevé ; correspondance éditée étudiée ; aucune intégration",
   "legacy": {
     "atlas1": {
       "path": "index.html",
@@ -1490,19 +1490,19 @@
       "id": "A10",
       "title": "Sur le Théâtre balinais, pp.56–72",
       "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/IV",
-      "status": "Transcription validée, passages étendus l.120–267 consultés ; pas de collation des scans."
+      "status": "Transcription validée ; l.120–267 recouvertes par fenêtres lors de l'audit V2b1, sans collation des scans."
     },
     {
       "id": "A11",
       "title": "Théâtre oriental et Théâtre occidental, pp.73–78",
       "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/V",
-      "status": "Transcription validée, l.120–154 consultées ; pas de collation des scans."
+      "status": "Transcription validée ; l.120–154 recouvertes par fenêtres lors de l'audit V2b1, sans collation des scans."
     },
     {
       "id": "A12",
       "title": "En finir avec les chefs-d'œuvre, pp.79–89",
       "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/VI",
-      "status": "Transcription validée, l.120–190 consultées en fenêtres ; pas de collation des scans."
+      "status": "Transcription validée ; l.120–190 recouvertes par fenêtres lors de l'audit V2b1, sans collation des scans."
     },
     {
       "id": "A13",
@@ -1585,19 +1585,19 @@
         "IV. Sur le Théâtre balinais",
         56,
         72,
-        "étudié A10"
+        "parcouru en continu A10 ; audit V2b1"
       ],
       [
         "V. Théâtre oriental et Théâtre occidental",
         73,
         78,
-        "étudié A11"
+        "parcouru en continu A11 ; audit V2b1"
       ],
       [
         "VI. En finir avec les chefs-d'œuvre",
         79,
         89,
-        "étudié A12"
+        "parcouru en continu A12 ; audit V2b1"
       ],
       [
         "VII. Le Théâtre et la Cruauté",
@@ -1644,9 +1644,9 @@
     ],
     "covered": 14,
     "total": 14,
-    "scope": "1938 : 14/14 ensembles, pp.7–154, 148 pages de plages éditoriales ; IV–VI revus par fenêtres ciblées, quelques lignes non attestées dans les fenêtres de cet audit ; aucun fac-similé collationné.",
+    "scope": "1938 : 14/14 ensembles, pp.7–154, 148 pages de plages éditoriales ; couverture textuelle IV–VI vérifiée par fenêtres jointives ; aucun fac-similé collationné ; autres références héritées non réauditées.",
     "debts": [
-      "Audit IV–VI renforcé, mais quelques lignes entre fenêtres restent à certifier ; contrôler les autres références héritées (notamment VII–VIII).",
+      "Contrôler les références héritées hors IV–VI (notamment VII–VIII) et collationner les fac-similés si nécessaire.",
       "Distinguer Correspondance avec Jacques Rivière 1923–1924, théâtre 1938 et écrits radiophoniques 1947–1948 ; repérer éditions.",
       "Van Gogh le suicidé de la société, textes sur le corps et la voix ; contextualiser Bali et autres traditions.",
       "Confrontation Deleuze/Guattari sur textes précis, non rétroprojection du CsO.",
