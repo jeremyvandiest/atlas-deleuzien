@@ -1447,7 +1447,7 @@
     if(id==='grotowski'){
       termSource=null;
       if(modal.hidden||!modal.contains(document.activeElement))termFocus=document.activeElement;
-      const related=(t.related||[]).filter(i=>Number.isInteger(i)&&d.terms[i]).map(i=>'<button type="button" class="a3r-link" onclick="Atlas3Reader.openEditorialTerm(\'grotowski\','+i+')">'+e(d.terms[i].term)+'</button>').join('');
+      const related=(t.related||[]).filter(i=>Number.isInteger(i)&&i!==index&&d.terms[i]).map(i=>'<button type="button" class="a3r-link" onclick="Atlas3Reader.openEditorialTerm(\'grotowski\','+i+')">'+e(d.terms[i].term)+'</button>').join('');
       const part=(title,value)=>value?'<h3>'+e(title)+'</h3><p>'+e(value)+'</p>':'';
       modal.innerHTML='<div class="a3r-notion-dialog" role="dialog" aria-modal="true" aria-labelledby="a3r-notion-title">'+
         '<button class="a3r-notion-close" type="button" onclick="Atlas3Reader.closeNotion()" aria-label="Fermer la notion">✕</button>'+
