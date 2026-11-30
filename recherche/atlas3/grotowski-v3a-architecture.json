@@ -1,0 +1,1130 @@
+{
+  "id": "grotowski",
+  "version": "T08-V3a-architecture",
+  "base": "T08-V2b4",
+  "baseBlob": "df828e6be6934891a28a28200d4a980a09b69767",
+  "status": "Architecture candidate validée structurellement ; pas intégrée ; notices non supprimées",
+  "chapters": [
+    {
+      "id": "GR-C01",
+      "title": "La trajectoire d'une recherche",
+      "question": "Pourquoi les finalités du travail changent-elles sans que tout le métier précédent disparaisse ?",
+      "aim": "Comparer périodes, documents, institutions et finalités, puis situer les emprunts aux traditions.",
+      "limit": "Ne pas raconter les périodes comme une marche nécessaire vers une vérité ultime.",
+      "terms": [
+        "GR01",
+        "GR05",
+        "GR11",
+        "GR12",
+        "GR16",
+        "GR17",
+        "GR19",
+        "GR23",
+        "GR28",
+        "GR49",
+        "GR88",
+        "GR95",
+        "GR96",
+        "GR102",
+        "GR132",
+        "GR137",
+        "GR139"
+      ],
+      "entryTerms": [
+        "GR01",
+        "GR05",
+        "GR11",
+        "GR16"
+      ]
+    },
+    {
+      "id": "GR-C02",
+      "title": "L'impulsion et l'action physique",
+      "question": "Qu'est-ce qui distingue un déplacement observable d'une action engagée dans une situation ?",
+      "aim": "Distinguer impulsion, geste, activité, orientation et action ; revenir aux situations concrètes.",
+      "limit": "Aucune interprétation anatomique des impulsions ni commande émotionnelle.",
+      "terms": [
+        "GR03",
+        "GR58",
+        "GR59",
+        "GR65",
+        "GR108",
+        "GR110",
+        "GR120",
+        "GR121",
+        "GR127",
+        "GR129"
+      ],
+      "entryTerms": [
+        "GR03",
+        "GR110",
+        "GR129"
+      ]
+    },
+    {
+      "id": "GR-C03",
+      "title": "La partition vivante et la genèse de la forme",
+      "question": "Comment reprendre une structure sans reproduire mécaniquement une expérience ?",
+      "aim": "Étudier émergence, précision, variantes, transitions, reprises et deux voies de composition.",
+      "limit": "La structure n'est ni un algorithme de création ni la seule forme possible de liberté.",
+      "terms": [
+        "GR04",
+        "GR10",
+        "GR18",
+        "GR42",
+        "GR43",
+        "GR47",
+        "GR56",
+        "GR61",
+        "GR62",
+        "GR68",
+        "GR69",
+        "GR75",
+        "GR90",
+        "GR91",
+        "GR105",
+        "GR106",
+        "GR111",
+        "GR115",
+        "GR122",
+        "GR124",
+        "GR125",
+        "GR126",
+        "GR128"
+      ],
+      "entryTerms": [
+        "GR04",
+        "GR61",
+        "GR124",
+        "GR125"
+      ]
+    },
+    {
+      "id": "GR-C04",
+      "title": "Imaginaire, mémoire et matériau personnel",
+      "question": "Comment un souvenir, une image ou un matériau fictif devient-il une action composée ?",
+      "aim": "Séparer association, actualisation, organisation scénique et sens produit.",
+      "limit": "Aucun dévoilement intime ni restitution historique d'une mémoire n'est exigé.",
+      "terms": [
+        "GR21",
+        "GR30",
+        "GR33",
+        "GR34",
+        "GR37",
+        "GR44",
+        "GR45",
+        "GR46",
+        "GR51",
+        "GR63",
+        "GR70",
+        "GR74",
+        "GR79",
+        "GR80",
+        "GR92",
+        "GR107",
+        "GR112",
+        "GR114",
+        "GR130"
+      ],
+      "entryTerms": [
+        "GR51",
+        "GR63",
+        "GR74"
+      ]
+    },
+    {
+      "id": "GR-C05",
+      "title": "Corps, voix et espace sensible",
+      "question": "Comment des lignes corporelles, vocales et spatiales hétérogènes peuvent-elles se composer ?",
+      "aim": "Étudier contraste, adresse, qualités sonores et signification sensible.",
+      "limit": "Les modèles de résonance historiques ne sont pas des cartes anatomiques ; aucun entraînement à risque ni chant initiatique repris.",
+      "terms": [
+        "GR25",
+        "GR38",
+        "GR50",
+        "GR52",
+        "GR53",
+        "GR54",
+        "GR55",
+        "GR57",
+        "GR60",
+        "GR71",
+        "GR73",
+        "GR135",
+        "GR136"
+      ],
+      "entryTerms": [
+        "GR38",
+        "GR53",
+        "GR135"
+      ]
+    },
+    {
+      "id": "GR-C06",
+      "title": "Attention, milieu et rencontre",
+      "question": "Comment l'action transforme-t-elle ce à quoi nous sommes disponibles ?",
+      "aim": "Distinguer contact, refus, attention, intensité, situation et vécu.",
+      "limit": "Pas d'effacement de la culture ni de contact ou d'état exceptionnel imposé.",
+      "terms": [
+        "GR22",
+        "GR27",
+        "GR67",
+        "GR76",
+        "GR77",
+        "GR87",
+        "GR97",
+        "GR98",
+        "GR99",
+        "GR100",
+        "GR101",
+        "GR118",
+        "GR119"
+      ],
+      "entryTerms": [
+        "GR22",
+        "GR97",
+        "GR118"
+      ]
+    },
+    {
+      "id": "GR-C07",
+      "title": "Composition, montage et réception",
+      "question": "Que produit une œuvre qui excède le vécu et l'intention de celui qui la compose ?",
+      "aim": "Étudier la relation scène/public, les lignes autonomes et les hypothèses de réception.",
+      "limit": "Ne pas confondre réception observée, intention du metteur en scène et expérience supposée.",
+      "terms": [
+        "GR09",
+        "GR31",
+        "GR32",
+        "GR36",
+        "GR39",
+        "GR40",
+        "GR41",
+        "GR66",
+        "GR104",
+        "GR113",
+        "GR116",
+        "GR123",
+        "GR131"
+      ],
+      "entryTerms": [
+        "GR09",
+        "GR113",
+        "GR123"
+      ]
+    },
+    {
+      "id": "GR-C08",
+      "title": "Éthique, pédagogie et autonomie",
+      "question": "Comment une transmission peut-elle augmenter les ressources de la personne sans la soumettre ?",
+      "aim": "Confronter les principes déclarés aux pratiques rapportées ; distinguer recherche, consentement et soin.",
+      "limit": "Droit au refus, au retrait, à la confidentialité, au signalement et à des conditions de travail justes.",
+      "terms": [
+        "GR02",
+        "GR20",
+        "GR24",
+        "GR26",
+        "GR29",
+        "GR35",
+        "GR48",
+        "GR64",
+        "GR72",
+        "GR78",
+        "GR81",
+        "GR82",
+        "GR86",
+        "GR93",
+        "GR109",
+        "GR117"
+      ],
+      "entryTerms": [
+        "GR02",
+        "GR26",
+        "GR72",
+        "GR81"
+      ]
+    },
+    {
+      "id": "GR-C09",
+      "title": "L'art comme véhicule et ses limites",
+      "question": "L'acte transforme-t-il celui qui l'accomplit, et que devient alors la finalité artistique ?",
+      "aim": "Distinguer représentation, montage chez les participants, verticalité, témoins et transmission ; confronter l'essence au devenir.",
+      "limit": "Aucune hiérarchie universelle des états, croyance imposée, preuve d'énergie ou reproduction rituelle.",
+      "terms": [
+        "GR06",
+        "GR07",
+        "GR08",
+        "GR13",
+        "GR14",
+        "GR15",
+        "GR83",
+        "GR84",
+        "GR85",
+        "GR89",
+        "GR94",
+        "GR103",
+        "GR133",
+        "GR134",
+        "GR138"
+      ],
+      "entryTerms": [
+        "GR06",
+        "GR13",
+        "GR14",
+        "GR84",
+        "GR138"
+      ]
+    }
+  ],
+  "entryCount": 32,
+  "termCount": 139,
+  "mapCount": 64,
+  "mapAssignments": [
+    {
+      "id": "GR-M01",
+      "primaryChapter": "GR-C01",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M02",
+      "primaryChapter": "GR-C08",
+      "crossChapters": [
+        "GR-C02",
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M03",
+      "primaryChapter": "GR-C09",
+      "crossChapters": [
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M04",
+      "primaryChapter": "GR-C01",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M05",
+      "primaryChapter": "GR-C09",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M06",
+      "primaryChapter": "GR-C03",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M07",
+      "primaryChapter": "GR-C01",
+      "crossChapters": [
+        "GR-C08",
+        "GR-C06"
+      ]
+    },
+    {
+      "id": "GR-M08",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C06",
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M09",
+      "primaryChapter": "GR-C08",
+      "crossChapters": [
+        "GR-C01"
+      ]
+    },
+    {
+      "id": "GR-M10",
+      "primaryChapter": "GR-C09",
+      "crossChapters": [
+        "GR-C08",
+        "GR-C04",
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M11",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M12",
+      "primaryChapter": "GR-C08",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M13",
+      "primaryChapter": "GR-C07",
+      "crossChapters": [
+        "GR-C04",
+        "GR-C05"
+      ]
+    },
+    {
+      "id": "GR-M14",
+      "primaryChapter": "GR-C07",
+      "crossChapters": [
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M15",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M16",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C06"
+      ]
+    },
+    {
+      "id": "GR-M17",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C03",
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M18",
+      "primaryChapter": "GR-C05",
+      "crossChapters": [
+        "GR-C04",
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M19",
+      "primaryChapter": "GR-C05",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M20",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M21",
+      "primaryChapter": "GR-C05",
+      "crossChapters": [
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M22",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C06"
+      ]
+    },
+    {
+      "id": "GR-M23",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C02",
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M24",
+      "primaryChapter": "GR-C08",
+      "crossChapters": [
+        "GR-C03",
+        "GR-C07"
+      ]
+    },
+    {
+      "id": "GR-M25",
+      "primaryChapter": "GR-C06",
+      "crossChapters": [
+        "GR-C05"
+      ]
+    },
+    {
+      "id": "GR-M26",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M27",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C05"
+      ]
+    },
+    {
+      "id": "GR-M28",
+      "primaryChapter": "GR-C08",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M29",
+      "primaryChapter": "GR-C05",
+      "crossChapters": [
+        "GR-C07",
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M30",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M31",
+      "primaryChapter": "GR-C06",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M32",
+      "primaryChapter": "GR-C04",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M33",
+      "primaryChapter": "GR-C08",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M34",
+      "primaryChapter": "GR-C09",
+      "crossChapters": [
+        "GR-C01"
+      ]
+    },
+    {
+      "id": "GR-M35",
+      "primaryChapter": "GR-C09",
+      "crossChapters": [
+        "GR-C06",
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M36",
+      "primaryChapter": "GR-C09",
+      "crossChapters": [
+        "GR-C04"
+      ]
+    },
+    {
+      "id": "GR-M37",
+      "primaryChapter": "GR-C06",
+      "crossChapters": [
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M38",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C04"
+      ]
+    },
+    {
+      "id": "GR-M39",
+      "primaryChapter": "GR-C01",
+      "crossChapters": [
+        "GR-C09",
+        "GR-C04",
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M40",
+      "primaryChapter": "GR-C01",
+      "crossChapters": [
+        "GR-C06",
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M41",
+      "primaryChapter": "GR-C06",
+      "crossChapters": [
+        "GR-C01"
+      ]
+    },
+    {
+      "id": "GR-M42",
+      "primaryChapter": "GR-C06",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M43",
+      "primaryChapter": "GR-C01",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M44",
+      "primaryChapter": "GR-C07",
+      "crossChapters": [
+        "GR-C01",
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M45",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M46",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C02",
+        "GR-C03"
+      ]
+    },
+    {
+      "id": "GR-M47",
+      "primaryChapter": "GR-C08",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M48",
+      "primaryChapter": "GR-C02",
+      "crossChapters": [
+        "GR-C04",
+        "GR-C06"
+      ]
+    },
+    {
+      "id": "GR-M49",
+      "primaryChapter": "GR-C03",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M50",
+      "primaryChapter": "GR-C07",
+      "crossChapters": [
+        "GR-C04",
+        "GR-C05"
+      ]
+    },
+    {
+      "id": "GR-M51",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M52",
+      "primaryChapter": "GR-C06",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M53",
+      "primaryChapter": "GR-C02",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M54",
+      "primaryChapter": "GR-C03",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M55",
+      "primaryChapter": "GR-C07",
+      "crossChapters": [
+        "GR-C04"
+      ]
+    },
+    {
+      "id": "GR-M56",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C02"
+      ]
+    },
+    {
+      "id": "GR-M57",
+      "primaryChapter": "GR-C03",
+      "crossChapters": [
+        "GR-C02"
+      ]
+    },
+    {
+      "id": "GR-M58",
+      "primaryChapter": "GR-C02",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M59",
+      "primaryChapter": "GR-C04",
+      "crossChapters": [
+        "GR-C07",
+        "GR-C08"
+      ]
+    },
+    {
+      "id": "GR-M60",
+      "primaryChapter": "GR-C01",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M61",
+      "primaryChapter": "GR-C09",
+      "crossChapters": []
+    },
+    {
+      "id": "GR-M62",
+      "primaryChapter": "GR-C05",
+      "crossChapters": [
+        "GR-C09"
+      ]
+    },
+    {
+      "id": "GR-M63",
+      "primaryChapter": "GR-C09",
+      "crossChapters": [
+        "GR-C01"
+      ]
+    },
+    {
+      "id": "GR-M64",
+      "primaryChapter": "GR-C01",
+      "crossChapters": []
+    }
+  ],
+  "overlapAudit": [
+    {
+      "family": "Impulsion et action",
+      "entry": "GR03",
+      "related": [
+        "GR108",
+        "GR110",
+        "GR120",
+        "GR129"
+      ],
+      "decision": "Conserver : distinguer amorce, choix d'action, organicité ordinaire et orientation."
+    },
+    {
+      "family": "Contact et rapport",
+      "entry": "GR22",
+      "related": [
+        "GR27",
+        "GR67",
+        "GR76",
+        "GR87",
+        "GR118"
+      ],
+      "decision": "Regrouper sous une famille ; distinguer structure, boucle, destinataire, refus et distribution de l'attention."
+    },
+    {
+      "family": "Partition et reprise",
+      "entry": "GR04",
+      "related": [
+        "GR42",
+        "GR61",
+        "GR111",
+        "GR125",
+        "GR126"
+      ],
+      "decision": "Regrouper ; la structure est distincte de l'actualisation et de la granularité."
+    },
+    {
+      "family": "Temporalité de la composition",
+      "entry": "GR75",
+      "related": [
+        "GR90",
+        "GR115",
+        "GR122",
+        "GR124",
+        "GR128"
+      ],
+      "decision": "Regrouper ; décision d'évaluer, révision, stabilisation, voies de genèse et correction."
+    },
+    {
+      "family": "Mémoire et imagination",
+      "entry": "GR63",
+      "related": [
+        "GR21",
+        "GR51",
+        "GR70",
+        "GR92",
+        "GR107"
+      ],
+      "decision": "Regrouper ; mémoire, association, composition et notation ne sont pas synonymes."
+    },
+    {
+      "family": "Montage et réception",
+      "entry": "GR13",
+      "related": [
+        "GR44",
+        "GR45",
+        "GR104",
+        "GR113",
+        "GR123",
+        "GR130"
+      ],
+      "decision": "Regrouper ; distinguer siège du montage, pluralité des lignes, réception et personnage."
+    },
+    {
+      "family": "Attention et présence",
+      "entry": "GR118",
+      "related": [
+        "GR84",
+        "GR94",
+        "GR97",
+        "GR119"
+      ],
+      "decision": "Maintenir : le Je-Je, la vigilance, la variation perceptive et l'intensité ne se confondent pas."
+    },
+    {
+      "family": "Autorité et autonomie",
+      "entry": "GR72",
+      "related": [
+        "GR24",
+        "GR26",
+        "GR35",
+        "GR78",
+        "GR86",
+        "GR109",
+        "GR117"
+      ],
+      "decision": "Entrée commune, notices historiques et éthiques distinctes ; vérifier non-redondance des formulations."
+    },
+    {
+      "family": "Art comme véhicule",
+      "entry": "GR06",
+      "related": [
+        "GR08",
+        "GR14",
+        "GR89",
+        "GR103",
+        "GR133",
+        "GR138"
+      ],
+      "decision": "Ne pas confondre finalité, opus, métaphysique, efficacité revendiquée et question ouverte."
+    },
+    {
+      "family": "Voix et sonorité",
+      "entry": "GR135",
+      "related": [
+        "GR25",
+        "GR53",
+        "GR54",
+        "GR55",
+        "GR136"
+      ],
+      "decision": "Regrouper ; distinguer acoustique, image, rythme, adresse et contexte rituel."
+    },
+    {
+      "family": "Tradition et transmission",
+      "entry": "GR139",
+      "related": [
+        "GR86",
+        "GR88",
+        "GR92",
+        "GR102",
+        "GR137"
+      ],
+      "decision": "Regrouper ; conserver les distinctions entre filiation, autonomie, analogie et validation."
+    },
+    {
+      "family": "Risque, intensité et forme",
+      "entry": "GR82",
+      "related": [
+        "GR35",
+        "GR62",
+        "GR119",
+        "GR127"
+      ],
+      "decision": "Maintenir : risque artistique réversible, sécurité de la personne, intensité et élan distincts."
+    }
+  ],
+  "legacy": {
+    "path": "atlas3-fondations.js",
+    "blob": "5e8b15489df591149d9013c2d2388fc11c6d8c2b",
+    "edition": "Dossier de lecture V2 · action physique, acte total et périodes · 24 novembre 2026",
+    "terms": [
+      "Théâtre pauvre",
+      "Via negativa",
+      "Impulsion",
+      "Partition physique",
+      "Parathéâtre",
+      "Art as vehicle",
+      "Acte total",
+      "Action"
+    ],
+    "sections": 10,
+    "practices": 2,
+    "correspondence": [
+      {
+        "legacy": "Théâtre pauvre",
+        "id": "GR01"
+      },
+      {
+        "legacy": "Via negativa",
+        "id": "GR02"
+      },
+      {
+        "legacy": "Impulsion",
+        "id": "GR03"
+      },
+      {
+        "legacy": "Partition physique",
+        "id": "GR04"
+      },
+      {
+        "legacy": "Parathéâtre",
+        "id": "GR05"
+      },
+      {
+        "legacy": "Art as vehicle",
+        "id": "GR06"
+      },
+      {
+        "legacy": "Acte total",
+        "id": "GR07"
+      },
+      {
+        "legacy": "Action",
+        "id": "GR08"
+      }
+    ]
+  },
+  "existingPartitions": [
+    {
+      "id": "GR-P01",
+      "status": "reprise de la partition historique VI, non ajout applicatif",
+      "title": "L'objet qu'on ne veut pas laisser tomber",
+      "description": "Conserver situation et phrase ; retirer une consigne ou modifier une distance ; comparer l'adresse, la précision et la composition.",
+      "limits": "Aucune expérience intime requise, aucune épreuve imposée."
+    },
+    {
+      "id": "GR-P02",
+      "status": "reprise de l'enquête X",
+      "title": "Distinguer l'obstacle et l'appui",
+      "description": "Trois actions accessibles ; ajuster un paramètre de situation ; tester aussi une modification de la tâche plutôt que d'attribuer toute difficulté à l'acteur.",
+      "limits": "Retrait possible, pas de reproduction d'entraînement historique."
+    }
+  ],
+  "proposedPartitions": [
+    {
+      "id": "GR-P03-DRAFT",
+      "title": "Un geste, plusieurs actions",
+      "chapter": "GR-C02",
+      "terms": [
+        "GR03",
+        "GR110",
+        "GR129"
+      ],
+      "duration": "5–8 min",
+      "setup": "Seul ou à deux avec accord ; objet ordinaire, espace accessible ; aucune biographie nécessaire.",
+      "procedure": [
+        "Choisir un geste courant, par exemple déposer une feuille.",
+        "Construire deux situations fictives dans lesquelles le même geste a des fonctions différentes.",
+        "Réaliser ou décrire chacune ; noter ce qui change dans l'orientation, le rythme et le rapport."
+      ],
+      "observation": "Qu'est-ce qui demeure ? Qu'est-ce qui change ? Aucune bonne émotion attendue.",
+      "alternative": "Imaginer ou écrire les actions sans déplacement ; arrêter à tout moment."
+    },
+    {
+      "id": "GR-P04-DRAFT",
+      "title": "La même partition, une autre rencontre",
+      "chapter": "GR-C03",
+      "terms": [
+        "GR04",
+        "GR61",
+        "GR125",
+        "GR126"
+      ],
+      "duration": "8–12 min",
+      "setup": "Trois actions simples, deux reprises ; partenaire facultatif.",
+      "procedure": [
+        "Fixer trois repères d'une courte séquence fictive.",
+        "Reprendre la séquence, en laissant une variable libre : adresse, distance confortable ou durée.",
+        "Comparer les deux versions ; conserver, modifier ou supprimer un détail choisi."
+      ],
+      "observation": "Le repère reste-t-il reconnaissable ? Le rapport a-t-il changé ? Le retour n'est pas une note de performance.",
+      "alternative": "Utiliser un dessin ou un storyboard ; aucun effort, contact ou répétition obligatoire."
+    },
+    {
+      "id": "GR-P05-DRAFT",
+      "title": "L'œuvre n'est pas mon intention",
+      "chapter": "GR-C07",
+      "terms": [
+        "GR113",
+        "GR123",
+        "GR131"
+      ],
+      "duration": "10–15 min",
+      "setup": "Une proposition de 20–30 secondes, écrite, dessinée ou jouée ; observateur volontaire facultatif.",
+      "procedure": [
+        "Élaborer une courte forme à partir d'une situation entièrement fictive.",
+        "Demander un retour séparant description, interprétation et qualité éprouvée ; si seul, relire avec un autre cadrage.",
+        "Comparer intention et réception sans corriger automatiquement les écarts."
+      ],
+      "observation": "Quels effets semblent provenir de la composition et quels effets ne sont pas déterminés ?",
+      "alternative": "Aucun dévoilement d'association personnelle ; possibilité de refuser un commentaire."
+    },
+    {
+      "id": "GR-P06-DRAFT",
+      "title": "Faire place sans fusion",
+      "chapter": "GR-C06",
+      "terms": [
+        "GR87",
+        "GR100",
+        "GR118",
+        "GR119"
+      ],
+      "duration": "5–8 min",
+      "setup": "Deux personnes peuvent réaliser chacune une activité calme dans un lieu partagé ; seul, choisir une activité avec un élément du milieu.",
+      "procedure": [
+        "Choisir une activité et des limites convenues, sans synchronisation requise.",
+        "Remarquer, si souhaité, ce qui change lorsque l'autre agit ou que le milieu varie.",
+        "Noter une observation sur le rapport à l'espace, sans évaluer la personne."
+      ],
+      "observation": "Distinguer expérience personnelle, fait observable et hypothèse sur autrui.",
+      "alternative": "Distance, silence, pause et retrait possibles sans justification ; pas de rite ni de recherche de transe."
+    }
+  ],
+  "comparisonAgenda": [
+    {
+      "id": "GR-X01",
+      "authors": [
+        "Deleuze",
+        "Grotowski"
+      ],
+      "problem": "Différence dans la répétition ; essence et devenir",
+      "refs": [
+        "GR04",
+        "GR85",
+        "GR125",
+        "GR138"
+      ],
+      "status": "hypothèse ; collation comparative à réaliser"
+    },
+    {
+      "id": "GR-X02",
+      "authors": [
+        "Gendlin",
+        "Grotowski"
+      ],
+      "problem": "Sens corporel et genèse de l'action",
+      "refs": [
+        "GR03",
+        "GR129",
+        "GR118"
+      ],
+      "status": "non équivalence"
+    },
+    {
+      "id": "GR-X03",
+      "authors": [
+        "Winnicott",
+        "Grotowski"
+      ],
+      "problem": "Cadre, jeu et autonomie",
+      "refs": [
+        "GR26",
+        "GR61",
+        "GR87",
+        "GR72"
+      ],
+      "status": "distinction des contextes"
+    },
+    {
+      "id": "GR-X04",
+      "authors": [
+        "Simondon",
+        "Grotowski"
+      ],
+      "problem": "Genèse de la forme et stabilisation",
+      "refs": [
+        "GR122",
+        "GR124",
+        "GR128"
+      ],
+      "status": "hypothèse comparative"
+    },
+    {
+      "id": "GR-X05",
+      "authors": [
+        "Schmitz",
+        "Ansa",
+        "Grotowski"
+      ],
+      "problem": "Milieu, disponibilité et spatialité",
+      "refs": [
+        "GR97",
+        "GR98",
+        "GR118"
+      ],
+      "status": "hypothèse comparative"
+    },
+    {
+      "id": "GR-X06",
+      "authors": [
+        "Jung",
+        "Hillman",
+        "Grotowski"
+      ],
+      "problem": "Image et mémoire, sans psychologie imposée",
+      "refs": [
+        "GR51",
+        "GR63",
+        "GR130",
+        "GR136"
+      ],
+      "status": "hypothèse comparative"
+    },
+    {
+      "id": "GR-X07",
+      "authors": [
+        "Hadot",
+        "Grotowski"
+      ],
+      "problem": "L'acte comme pratique de transformation",
+      "refs": [
+        "GR06",
+        "GR14",
+        "GR133",
+        "GR138"
+      ],
+      "status": "hypothèse comparative"
+    }
+  ],
+  "validation": {
+    "uniqueTerms": 139,
+    "missingTerms": 0,
+    "duplicatedPrimaryTerms": 0,
+    "uniqueMaps": 64,
+    "termLinks": 516,
+    "mapLinks": 257,
+    "scope": "validation d'identifiants, pas test applicatif ni évaluation empirique"
+  },
+  "next": "V3b : rédaction intégrale de chapitres, collation comparative sur Atlas existant, rendu effectif des cartes essentielles, audit des chevauchements et adaptation aux structures de l'application ; V4 intégration contrôlée."
+}
