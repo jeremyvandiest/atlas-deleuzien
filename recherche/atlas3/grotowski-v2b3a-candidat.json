@@ -1,0 +1,2613 @@
+{
+  "id": "grotowski",
+  "version": "T08-V2b3a",
+  "status": "Richards : préface et deux premiers chapitres parcourus en continu ; appendice encore partiel ; aucun code",
+  "legacy": {
+    "path": "atlas3-fondations.js",
+    "blob": "5e8b15489df591149d9013c2d2388fc11c6d8c2b",
+    "edition": "Dossier de lecture V2 · action physique, acte total et périodes · 24 novembre 2026",
+    "terms": [
+      "Théâtre pauvre",
+      "Via negativa",
+      "Impulsion",
+      "Partition physique",
+      "Parathéâtre",
+      "Art as vehicle",
+      "Acte total",
+      "Action"
+    ],
+    "sections": 10,
+    "practices": 2,
+    "correspondence": [
+      {
+        "legacy": "Théâtre pauvre",
+        "id": "GR01"
+      },
+      {
+        "legacy": "Via negativa",
+        "id": "GR02"
+      },
+      {
+        "legacy": "Impulsion",
+        "id": "GR03"
+      },
+      {
+        "legacy": "Partition physique",
+        "id": "GR04"
+      },
+      {
+        "legacy": "Parathéâtre",
+        "id": "GR05"
+      },
+      {
+        "legacy": "Art as vehicle",
+        "id": "GR06"
+      },
+      {
+        "legacy": "Acte total",
+        "id": "GR07"
+      },
+      {
+        "legacy": "Action",
+        "id": "GR08"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "GR01",
+      "term": "Théâtre pauvre",
+      "definition": "Recherche des conditions distinctives de l'art théâtral par soustraction. Skara p.191 autorise explicitement le maquillage si le travail le requiert : la soustraction est une enquête, pas une interdiction esthétique.",
+      "example": "Changer la place du public pour examiner la relation.",
+      "distinction": "Ni esthétique de pénurie ni interdiction générale des autres arts.",
+      "source": "G1 pp.19–21 ; G10 p.191",
+      "related": [
+        "GR01",
+        "GR02",
+        "GR09"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR02",
+      "term": "Via negativa",
+      "definition": "Orientation d'entraînement cherchant les entraves à l'action plutôt que l'accumulation d'effets.",
+      "example": "Retirer une consigne redondante.",
+      "distinction": "Ne nie pas le métier ; une limite protectrice n'est pas une entrave à supprimer.",
+      "source": "G1 pp.16–18",
+      "related": [
+        "GR03",
+        "GR04",
+        "GR10"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR03",
+      "term": "Impulsion",
+      "definition": "Engagement organique qui, dans l'idéal formulé en 1965, ne précède pas l'acte comme une instruction mentale séparée. G10 pp.170–173 distingue la genèse corporelle de la simple imitation ; la localisation anatomique avancée p.158 reste une hypothèse de travail historique. Les exercices isolent pédagogiquement l'impulsion en amont du geste (p.159), tandis que l'idéal de 1965 refuse leur séparation : distinguer analyse de l'acte et événement accompli.",
+      "example": "Observer la continuité d'un geste adressé.",
+      "distinction": "Ni réflexe mesuré ni preuve d'un état intérieur.",
+      "source": "G1 p.16 ; G10 pp.158,170–173 ; G10 pp.159,172",
+      "related": [
+        "GR02",
+        "GR04"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR04",
+      "term": "Partition physique",
+      "definition": "Organisation précise et répétable de l'action, distincte du processus que celle-ci rend possible. G10 pp.181–182 : la répétition organise aussi le rapport à autrui, pas seulement une série motrice.",
+      "example": "Conserver trois actions mais adapter leur adresse.",
+      "distinction": "Ni gestuelle mécanique ni improvisation obligatoire.",
+      "source": "G1 p.17 ; G7 p.122 ; G10 pp.181–182",
+      "related": [
+        "GR02",
+        "GR03",
+        "GR10"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR05",
+      "term": "Parathéâtre",
+      "definition": "Recherche participative de la rencontre au-delà de la fabrication de spectacles. G16 pp.32–33 : critique rétrospective des clichés participatifs et du contact imposé. G21 : Święto désigne une situation extra-quotidienne, et non un simple loisir ; objectif de rencontre, non spectacle.",
+      "example": "Distinguer un atelier de sa présentation publique.",
+      "distinction": "1969–1976 dates discutées ; pas simple théâtre interactif.",
+      "source": "G3 ; G7 p.120 ; G16 pp.32–33 ; G21 l.15–20",
+      "related": [
+        "GR06",
+        "GR11",
+        "GR12"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR06",
+      "term": "Art comme véhicule",
+      "definition": "Pratique tardive dans laquelle la composition est orientée principalement vers les pratiquants.",
+      "example": "Comparer les finalités d'une répétition et d'une présentation.",
+      "distinction": "Pas simple spectacle sans public ; dimension spirituelle située.",
+      "source": "G6 ; G7 pp.122–125",
+      "related": [
+        "GR08",
+        "GR13",
+        "GR14",
+        "GR15"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR07",
+      "term": "Acte total",
+      "definition": "Ambition de mobilisation intégrale de la personne dans l'acte, historiquement associée à l'exposition de soi.",
+      "example": "Distinguer engagement scénique et récit intime.",
+      "distinction": "Ne pas imposer un don personnel ou assimiler au vrai self.",
+      "source": "G1 pp.16,21–25 ; G3",
+      "related": [
+        "GR02",
+        "GR05",
+        "GR06",
+        "GR29",
+        "GR30",
+        "GR35",
+        "GR42",
+        "GR44",
+        "GR47"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR08",
+      "term": "Action",
+      "definition": "Nom propre d'une composition performative tardive, méticuleusement construite.",
+      "example": "Distinguer le nom de l'œuvre du mot action courant.",
+      "distinction": "Ne pas confondre Main Action à Irvine et Action à Pontedera.",
+      "source": "G5 ; G7 p.122",
+      "related": [
+        "GR06",
+        "GR13",
+        "GR16"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR09",
+      "term": "Relation acteur-spectateur",
+      "definition": "Disposition concrète de l'adresse, de la distance et de la perception dans chaque production.",
+      "example": "Comparer une scène frontale et latérale.",
+      "distinction": "Proximité physique ne signifie pas intimité ni participation.",
+      "source": "G1 pp.19–20",
+      "related": [
+        "GR01",
+        "GR13",
+        "GR32",
+        "GR39"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR10",
+      "term": "Artifice et processus",
+      "definition": "L'articulation formelle peut soutenir le processus de l'acteur au lieu de l'étouffer.",
+      "example": "Une phrase fixée laisse varier l'adresse.",
+      "distinction": "Spontanéité n'est pas absence de composition.",
+      "source": "G1 pp.17–18",
+      "related": [
+        "GR02",
+        "GR04",
+        "GR13"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR11",
+      "term": "Théâtre des sources",
+      "definition": "Recherche transculturelle sur les conditions de la perception et la source des techniques, hors finalité de spectacle. G16 pp.33–35,38 : distinction du projet de recherche de conditions communes et de l'étude ultérieure d'instruments précis. G20 l.1723–1744 : recherche des conditions de pratiques et non des origines historiques du théâtre ; référence explicite à Mauss.",
+      "example": "Étudier la variation d'attention dans un lieu ordinaire.",
+      "distinction": "Une source commune est une hypothèse de Grotowski, non universel démontré.",
+      "source": "G4 ; G7 pp.120–121 ; G16 pp.33–35,38 ; G20 l.1723–1744",
+      "related": [
+        "GR05",
+        "GR12",
+        "GR16"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR12",
+      "term": "Culture active et limites du collectif",
+      "definition": "Ouverture participative du parathéâtre et révision de ses résultats par Grotowski. G3 l.28–34 : retrait progressif de Grotowski dès 1976 ; sa critique ultérieure de l'animation ne résume pas les recherches autonomes des collaborateurs.",
+      "example": "Distinguer ambiance enthousiaste et découverte effective.",
+      "distinction": "L'intensité collective ne prouve pas une transformation ; consentement distinct.",
+      "source": "G3 ; G7 p.120 ; G3 l.28–34",
+      "related": [
+        "GR05",
+        "GR11"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR13",
+      "term": "Siège du montage",
+      "definition": "Distinction entre composition destinée à la perception du public et composition orientée vers les acteurs qui accomplissent l'Action.",
+      "example": "Comparer ce que joue l'acteur et ce que construit le spectateur.",
+      "distinction": "Pas exclusion absolue des témoins ni absence de forme.",
+      "source": "G7 pp.122–125",
+      "related": [
+        "GR06",
+        "GR08",
+        "GR09",
+        "GR14",
+        "GR44",
+        "GR45",
+        "GR49"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR14",
+      "term": "Verticalité",
+      "definition": "Orientation tardive vers une transformation spirituelle décrite avec le vocabulaire de l'organique, du subtil et de la présence. G16 pp.38–40 : verticalité de l'approfondissement d'une forme et de l'origine ; ne pas confondre avec l'échelle énergétique de G7.",
+      "example": "Repérer la différence entre projet spirituel et effet scénique.",
+      "distinction": "Ni axe physiologique ni échelle universelle de valeur ; pas intensité deleuzienne.",
+      "source": "G7 p.125 ; G16 pp.38–40",
+      "related": [
+        "GR06",
+        "GR13",
+        "GR15"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR15",
+      "term": "Organique et awareness",
+      "definition": "Tension formulée dans l'art comme véhicule entre vitalité corporelle et conscience non discursive. G16 pp.36–37 et G15 l.40–61 : vigilance et organicité ; hypothèses métaphysiques non converties en psychologie scientifique.",
+      "example": "Distinguer l'attention vécue de l'organisation corporelle.",
+      "distinction": "Pas équivalence avec rigpa, felt sense ni concept médical.",
+      "source": "G7 p.125 ; G16 pp.36–37 ; G15 l.40–61",
+      "related": [
+        "GR03",
+        "GR06",
+        "GR14"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR16",
+      "term": "Objective Drama",
+      "definition": "Programme de recherche à Irvine sur des effets attribués aux arts rituels, 1983–1992 avec changement de direction effective en 1986. G5 l.16–35 : programme 1983–1992, présence régulière de Grotowski jusqu'en 1986 ; évolution des activités et rôle des spécialistes. Le caractère objectif est un objectif, non une validation expérimentale.",
+      "example": "Comparer but déclaré et résultat documenté.",
+      "distinction": "Objectivité revendiquée, non validation expérimentale acquise.",
+      "source": "G5 l.16–36 ; G5 l.16–35",
+      "related": [
+        "GR08",
+        "GR11",
+        "GR17"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR17",
+      "term": "Main Action et transmission",
+      "definition": "Structure collective d'Irvine à laquelle Richards participe, ouvrant une collaboration prolongée à Pontedera. G5 l.29–35 : structures individuelles, composition collective Main Action ; rôle de James Slowiak et collaboration Richards. La préface de 1993 distingue la période d'apprentissage des actions physiques et l'orientation ultérieure de l'Art comme véhicule.",
+      "example": "Distinguer auteur, assistant et collaborateur.",
+      "distinction": "Le récit de Richards est situé ; pas transmission par lecture seule.",
+      "source": "G5 l.31–36 ; G7 préface ; G5 l.29–35 ; G7 préface, indices PDF 8–10",
+      "related": [
+        "GR08",
+        "GR16"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR18",
+      "term": "Répétition comme recherche",
+      "definition": "La répétition peut produire une découverte non prévue dans le projet initial.",
+      "example": "Conserver une variation intéressante plutôt que la forcer dans un plan.",
+      "distinction": "Ni improvisation permanente ni justification de tout accident.",
+      "source": "G7 pp.118–119",
+      "related": [
+        "GR04",
+        "GR10",
+        "GR13",
+        "GR56"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR19",
+      "term": "Technique positive et changement de finalité",
+      "definition": "La rétrospective de Grotowski distingue acquisition de capacités et recherche des obstacles singuliers ; certains exercices demeurent malgré ce changement de but.",
+      "example": "Un geste appris devient un matériau pour étudier une relation plutôt qu'un objectif à réussir.",
+      "distinction": "Ne pas transformer cette évolution en opposition universelle entre formation et créativité.",
+      "source": "G9 l.106–112 ; G10 capture 101",
+      "related": [
+        "GR02",
+        "GR04",
+        "GR10",
+        "GR57"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR20",
+      "term": "Exercice comme enquête",
+      "definition": "Un exercice sert à observer et modifier l'activité plutôt qu'à reproduire un résultat extérieur.",
+      "example": "Reprendre une action ordinaire et relever une difficulté concrète.",
+      "distinction": "Ne pas confondre enquête artistique et expérience scientifique contrôlée.",
+      "source": "G9 l.117–118,170–171",
+      "related": [
+        "GR18",
+        "GR19",
+        "GR23"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR21",
+      "term": "Associations et nomination",
+      "definition": "Les acteurs adaptent des exercices et leur donnent des noms à partir de leurs propres associations. Skara pp.185–186 précise la singularité concrète de l'association et de la mémoire corporelle ; ne pas exiger de souvenir intime.",
+      "example": "Deux acteurs donnent un titre différent à un déplacement commun.",
+      "distinction": "L'imaginaire n'est pas une image prescrite ni preuve d'une mémoire cachée.",
+      "source": "G9 l.117–118 ; G10 pp.185–186",
+      "related": [
+        "GR03",
+        "GR20"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR22",
+      "term": "Contact et réciprocité",
+      "definition": "Dans l'évolution de l'entraînement, réception et réponse aux sollicitations extérieures deviennent centrales. Le contact inclut ici l'adresse à un lieu et l'attente de sa réponse acoustique ; l'interprétation de la réciprocité est artistique, non attribution de conscience au lieu.",
+      "example": "Une réponse verbale conserve son texte mais prend acte d'un changement de partenaire.",
+      "distinction": "Ni contact physique obligatoire ni simple réflexe.",
+      "source": "G9 l.110–111 ; G10 l.2424–2430 ; G10 pp.140,164–165",
+      "related": [
+        "GR03",
+        "GR04",
+        "GR09"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR23",
+      "term": "Laboratoire et mémoire collective",
+      "definition": "Le modèle institutionnel de Bohr inspire une accumulation collective des recherches et des hypothèses, distincte du statut scientifique de celles-ci.",
+      "example": "Consigner versions, observations et désaccords d'un atelier.",
+      "distinction": "Ne pas attribuer une validation scientifique aux observations du laboratoire.",
+      "source": "G10 l.925–964, capture 98",
+      "related": [
+        "GR18",
+        "GR20",
+        "GR24",
+        "GR48"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR24",
+      "term": "Collaborer plutôt que dresser",
+      "definition": "La recherche du directeur se transforme au contact de ce que l'acteur apporte, au-delà de la simple reproduction d'une consigne.",
+      "example": "Une proposition inattendue modifie le projet de mise en scène.",
+      "distinction": "L'idéal déclaré de collaboration ne garantit pas l'absence de rapports de pouvoir.",
+      "source": "G10 l.966–969 ; capture 98",
+      "related": [
+        "GR07",
+        "GR23",
+        "GR26"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR25",
+      "term": "Voix adressée et milieu",
+      "definition": "Les notes de Marijnen décrivent une orientation de l'expression vocale vers l'espace et ses réponses acoustiques.",
+      "example": "Prononcer normalement une même phrase vers deux interlocuteurs consentants.",
+      "distinction": "Les images de résonateurs ne constituent pas une anatomie démontrée ; aucun cri ni contrainte respiratoire proposé.",
+      "source": "G10 l.1749–1781 ; capture 139 ; G9 l.110–112",
+      "related": [
+        "GR09",
+        "GR22",
+        "GR53",
+        "GR54",
+        "GR55"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR26",
+      "term": "Confiance et possibilité de proposition",
+      "definition": "Bablet et Grotowski distinguent réception d'une proposition et obligation de la conserver dans la composition. G10 p.180 précise que les propositions non retenues ne doivent pas être retournées contre l'acteur. Idéal déclaré, non preuve de la réalité institutionnelle.",
+      "example": "Écarter une variante sans juger la personne qui l'a proposée.",
+      "distinction": "Un discours de confiance n'est pas preuve historique de sécurité effective ; refus et retrait préservés.",
+      "source": "G10 l.2384–2393 ; G10 p.180",
+      "related": [
+        "GR24",
+        "GR22",
+        "GR35"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR27",
+      "term": "Partition de contact",
+      "definition": "Dans l'entretien Bablet, l'organisation de la partition est envisagée en fonction des échanges humains. G10 pp.181–183 : distinguer partenaire, destinataire et public présent ; le public n'est pas le critère unique de l'action. Skara pp.186–188 : contact renouvelé malgré la précision des repères ; partenaire imaginaire situé dans l'espace réel.",
+      "example": "Conserver les répliques mais écouter les réponses qui les précèdent.",
+      "distinction": "La répétition vivante n'est ni variation forcée ni recherche de confession.",
+      "source": "G10 l.2423–2430 ; G10 pp.181–183 ; G10 pp.186–188",
+      "related": [
+        "GR04",
+        "GR18",
+        "GR22"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR28",
+      "term": "Méthode et esthétique",
+      "definition": "Grotowski distingue les problèmes de formation des choix artistiques singuliers de ses productions. G10 pp.174–176,183–184 : la comparaison avec Brecht, Artaud et Stanislavski exprime le point de vue de Grotowski, non une histoire neutre de leurs méthodes.",
+      "example": "Une même capacité de précision peut servir deux esthétiques opposées.",
+      "distinction": "Ne pas confondre le théâtre pauvre avec la reproduction de son style.",
+      "source": "G10 l.2339–2341,2439–2452 ; G10 pp.174–176,183–184",
+      "related": [
+        "GR01",
+        "GR19",
+        "GR23"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR29",
+      "term": "Acteur saint et acteur courtisan",
+      "definition": "Opposition polémique du Nouveau Testament entre une conception sacrificielle du travail et une conception de l'acteur comme producteur d'effets destinés au public.",
+      "example": "Comparer une recherche de justesse à une recherche de séduction du spectateur.",
+      "distinction": "La sainteté est ici métaphorique ; le travail rémunéré n'est pas inférieur et l'intimité n'est pas une dette envers l'art.",
+      "source": "G10 pp.27–32,38–40",
+      "related": [
+        "GR01",
+        "GR02",
+        "GR07"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR30",
+      "term": "Rôle comme instrument de recherche",
+      "definition": "Le rôle devient chez Grotowski un moyen de confrontation avec soi, non simple imitation d'un personnage.",
+      "example": "Un rôle fictif interroge une habitude de jeu sans demander une confidence.",
+      "distinction": "Le présupposé de vérité cachée doit être distingué de la genèse deleuzienne ; aucune obligation de dévoilement.",
+      "source": "G10 pp.31–34,51",
+      "related": [
+        "GR07",
+        "GR10",
+        "GR31"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR31",
+      "term": "Idéogramme scénique",
+      "definition": "Articulation construite de gestes et de sons dont les rapports peuvent susciter des associations.",
+      "example": "Une phrase rassurante associée à une distance inhabituelle.",
+      "distinction": "Ni dictionnaire universel des gestes ni décodage fiable de la psyché.",
+      "source": "G10 pp.33–34",
+      "related": [
+        "GR04",
+        "GR10",
+        "GR30"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR32",
+      "term": "Spectateur et conduite",
+      "definition": "Le texte oppose la satisfaction morale éprouvée devant une fiction à la conduite effective en dehors du théâtre.",
+      "example": "Un personnage défend la justice ; le public peut approuver sans changer ses actes.",
+      "distinction": "Ne pas conclure qu'une représentation transforme nécessairement les conduites.",
+      "source": "G10 pp.23,34–36",
+      "related": [
+        "GR09",
+        "GR13",
+        "GR35"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR33",
+      "term": "Confrontation au mythe",
+      "definition": "Rencontre entre des représentations héritées et les contradictions d'une situation historique présente.",
+      "example": "Mettre en relation une histoire de promesse avec un geste contemporain de refus.",
+      "distinction": "Ni archétype jungien démontré ni universalité biologique du mythe.",
+      "source": "G10 pp.37–38,47–48,52–54",
+      "related": [
+        "GR30",
+        "GR34",
+        "GR36",
+        "GR46"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR34",
+      "term": "Texte comme catalyseur",
+      "definition": "Le texte dramatique garde son autonomie littéraire ; sa rencontre avec le jeu ouvre plusieurs compositions possibles.",
+      "example": "Une phrase ancienne reçoit deux adresses contemporaines distinctes.",
+      "distinction": "Ni illustration servile ni effacement arbitraire du texte ; pas de lecture unique.",
+      "source": "G10 pp.49–54",
+      "related": [
+        "GR30",
+        "GR33",
+        "GR37"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR35",
+      "term": "Autorité et non-nuisance",
+      "definition": "Tension explicite entre la discipline asymétrique du directeur et l'exigence de confiance et de non-nuisance qu'il énonce. Le témoignage p.149 rapporte une gifle administrée à une actrice comme intervention vocale ; le résultat allégué ne la justifie pas. p.169 condamne l'autostimulation par coups ; cette limite ne légitime pas les coups d'un enseignant. Déclaration III–V, VII–X : protection de l'intime et autonomie proclamées, mais discipline étendue à la vie privée et exigence de dénuement. Ne pas adopter ces obligations ; droit au refus, au signalement et au salaire.",
+      "example": "Séparer une correction de jeu d'un jugement sur la personne.",
+      "distinction": "Le discours ne prouve pas la sécurité historique ; les affirmations thérapeutiques de 1964 ne sont pas des garanties. Refus et retrait inconditionnels.",
+      "source": "G10 pp.39–47 ; G10 pp.149,165–166,169 ; G10 pp.215–222",
+      "related": [
+        "GR24",
+        "GR26",
+        "GR29",
+        "GR32"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR36",
+      "term": "Contrepoint texte-situation",
+      "definition": "Chez Flaszen, Akropolis déplace le contexte du texte de Wyspiański pour confronter les héritages culturels à l'histoire du XXe siècle.",
+      "example": "Dans une fiction ordinaire, déplacer une phrase cérémonielle dans une situation administrative.",
+      "distinction": "Ne pas réutiliser la Shoah comme exercice immersif ; distinguer commentaire de production et preuve historique.",
+      "source": "G10 pp.55–57",
+      "related": [
+        "GR31",
+        "GR33",
+        "GR34",
+        "GR38"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR37",
+      "term": "Objet à fonctions multiples",
+      "definition": "Dans Akropolis, l'activité scénique transforme la fonction des objets et compose le sens à partir de leurs qualités matérielles.",
+      "example": "Une boîte ordinaire devient siège, frontière ou support selon l'action.",
+      "distinction": "Ne pas confondre polyvalence dramaturgique et projection psychologique universelle.",
+      "source": "G10 pp.62–63",
+      "related": [
+        "GR01",
+        "GR36",
+        "GR38"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR38",
+      "term": "Polyphonie corporelle et vocale",
+      "definition": "Flaszen décrit une composition de registres corporels et sonores parfois contradictoires.",
+      "example": "Un geste retenu accompagne une phrase enthousiaste.",
+      "distinction": "Ne pas prendre la discordance formelle pour preuve d'une dissociation clinique.",
+      "source": "G10 p.64",
+      "related": [
+        "GR25",
+        "GR31",
+        "GR36",
+        "GR37",
+        "GR50",
+        "GR52"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR39",
+      "term": "Proximité sans participation",
+      "definition": "Dans Akropolis, la proximité spatiale accompagne une séparation dramaturgique entre les acteurs et les spectateurs.",
+      "example": "Deux observateurs peuvent être proches sans devenir personnages.",
+      "distinction": "Ne pas ériger l'abolition des distances en règle universelle ; consentement du public.",
+      "source": "G10 pp.57–58",
+      "related": [
+        "GR09",
+        "GR22",
+        "GR36"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR40",
+      "term": "Montage temporel",
+      "definition": "Réorganisation de la succession dramatique et de la place des fragments ; dans Dr Faustus le cadre du dernier repas organise des retours sur la vie.",
+      "example": "Déplacer le dernier fragment d'une scène au début.",
+      "distinction": "Ne pas prétendre à une conservation de tout le texte ; Barba mentionne omissions et ajouts. Le montage n'est pas en lui-même Aiôn.",
+      "source": "G10 pp.65–68,71–72",
+      "related": [
+        "GR34",
+        "GR36",
+        "GR13"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR41",
+      "term": "Position dramaturgique du public",
+      "definition": "L'espace assigne au public une position dans la composition, distincte de sa participation réelle.",
+      "example": "Placer les observateurs comme destinataires d'une annonce fictive, puis à distance.",
+      "distinction": "Les invités de Faustus et les observateurs du Prince sont des positions construites, pas des réactions garanties.",
+      "source": "G10 pp.65,72,76 ; G12–G13",
+      "related": [
+        "GR09",
+        "GR39",
+        "GR40",
+        "GR60"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR42",
+      "term": "Répétabilité de l'acte",
+      "definition": "Une découverte lors du travail individuel peut ne pas devenir une structure reproductible en représentation. G10 p.172 distingue les repères de l'acte et son intensité non reproductible à volonté.",
+      "example": "Une variation réussie une fois ne réapparaît pas nécessairement à la reprise.",
+      "distinction": "Reconstruction rétrospective de l'Institut sur Cynkutis, non verdict indépendant sur son jeu ; ne pas forcer l'état recherché.",
+      "source": "G12 l.35 ; G10 p.172",
+      "related": [
+        "GR04",
+        "GR07",
+        "GR18",
+        "GR27"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR43",
+      "term": "Variation et thème",
+      "definition": "Flaszen compare la relation au texte de Calderón/Słowacki à celle d'une variation musicale et de son thème.",
+      "example": "Recomposer la disposition des acteurs sans changer les répliques retenues.",
+      "distinction": "Fidélité revendiquée au sens, non garantie d'une interprétation définitive.",
+      "source": "G10 pp.75–77",
+      "related": [
+        "GR34",
+        "GR40"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR44",
+      "term": "Deux lignes du jeu",
+      "definition": "Dans le récit tardif de Grotowski, les actions et associations de Cieślak se rapportent à un souvenir heureux tandis que le montage produit la figure du martyr. Richards reproduit un témoignage rétrospectif de Grotowski sur le Prince constant ; le matériau de l'acteur et le sens dramaturgique ne se recouvrent pas.",
+      "example": "Un acteur joue une action de réunion imaginaire dans une scène d'adieu, avec une relation dramaturgique explicite.",
+      "distinction": "Témoignage rétrospectif, non accès au vécu de Cieślak. Pas de demande de souvenir intime ; la ligne privée ne signifie pas choix arbitraire.",
+      "source": "G7 pp.122–124 ; G13 l.20–25 ; G7 pp.14–16",
+      "related": [
+        "GR07",
+        "GR13",
+        "GR30",
+        "GR42"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR45",
+      "term": "Racine commune des lignes",
+      "definition": "Grotowski rapporte la relation entre l'activité de Cieślak et le montage à une lecture préalable du Cantique spirituel de Jean de la Croix.",
+      "example": "Relier deux lignes contrastées par un motif de fidélité fictive.",
+      "distinction": "Référence religieuse située ; l'Atlas propose une relation de composition sans présupposer une essence cachée.",
+      "source": "G7 p.123, capture 133",
+      "related": [
+        "GR33",
+        "GR44",
+        "GR13"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR46",
+      "term": "Malentendu fécond",
+      "definition": "Grotowski distingue la fécondité créatrice d'Artaud de la justesse de certaines de ses interprétations, notamment du théâtre balinais.",
+      "example": "Une interprétation inspire une création sans devenir une description exacte de son objet.",
+      "distinction": "Ne pas valider son jugement sur toutes les traditions ni confondre invention et vérité historique.",
+      "source": "G10 pp.78–83",
+      "related": [
+        "GR21",
+        "GR33",
+        "GR28"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR47",
+      "term": "Précision de l'imperceptible",
+      "definition": "Grotowski oppose aux effets superficiels de cruauté l'exigence d'une articulation précise de ce qui échappe à la perception habituelle.",
+      "example": "Une variation minime de l'adresse devient perceptible dans un jeu réglé.",
+      "distinction": "Ne pas convertir la métaphore du microscope en mesure scientifique ; aucune douleur ou transe exigée.",
+      "source": "G10 pp.79,84–87",
+      "related": [
+        "GR03",
+        "GR10",
+        "GR07"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR48",
+      "term": "Méthode ouverte et singularité",
+      "definition": "Exploration méthodique distingue les conditions du travail des recettes uniformes ; la méthode doit rester ouverte et individuelle. G10 pp.179–180 : exercice commun, réalisation individualisée ; ne pas imposer une interprétation psychologique des différences. p.161 : les exercices fournissent des éléments de composition, non une séquence scénique obligatoire ; p.163 distingue problème de coordination et association.",
+      "example": "Modifier une consigne selon la situation et consigner le résultat inattendu.",
+      "distinction": "L'ambition de dévoilement total et les allusions à la thérapie restent historiques, non normes ou garanties Atlas.",
+      "source": "G10 pp.89–93 ; G10 pp.179–180 ; G10 pp.160–163",
+      "related": [
+        "GR02",
+        "GR20",
+        "GR23",
+        "GR24",
+        "GR35"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR49",
+      "term": "Archive et montage documentaire",
+      "definition": "Le film connu du Prince constant combine images d'une représentation et bande sonore d'une autre ; le document n'est pas la représentation elle-même.",
+      "example": "Distinguer une captation montée d'un témoignage de spectateur.",
+      "distinction": "Aucun film visionné ici ; pas d'affirmation sur synchronisation exacte ni identité des versions.",
+      "source": "G13 l.39–41",
+      "related": [
+        "GR13",
+        "GR43",
+        "GR44"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR50",
+      "term": "Contraste plastique",
+      "definition": "Les exercices de composition explorent des orientations et qualités corporelles différentes, simultanées ou opposées.",
+      "example": "Un bras s'oriente vers un objet tandis que le regard s'adresse ailleurs, dans une amplitude confortable.",
+      "distinction": "Ni diagnostic de conflit psychique ni intensité physique forcée. Les vecteurs scéniques ne sont pas les intensités de Deleuze.",
+      "source": "G10 pp.102–104,108",
+      "related": [
+        "GR31",
+        "GR38",
+        "GR47"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR51",
+      "term": "Composition imaginative",
+      "definition": "Le geste est créé à partir d'une association plutôt que reproduit comme signe fixé d'avance ; la forme obtenue a sa logique.",
+      "example": "Évoquer une surface souple par un geste ordinaire, sans mimer un objet déterminé.",
+      "distinction": "Ne pas reprendre les généralisations sur les traditions ni les hypothèses de réactions primitives comme faits.",
+      "source": "G10 pp.105–106",
+      "related": [
+        "GR21",
+        "GR30",
+        "GR50"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR52",
+      "term": "Pluralité de l'expression corporelle",
+      "definition": "Des régions corporelles peuvent participer à des lignes expressives distinctes au sein d'une même composition.",
+      "example": "Un regard curieux accompagne une main qui hésite à prendre un objet.",
+      "distinction": "Ni carte anatomique des émotions ni interprétation psychologique des postures.",
+      "source": "G10 pp.104,108–109",
+      "related": [
+        "GR38",
+        "GR50",
+        "GR51"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR53",
+      "term": "Résonateur comme convention de travail",
+      "definition": "Le texte distingue explicitement, en note, sensation de résonance et démonstration physiologique d'un résonateur local. Les figures 64–65 (indice 151) documentent une convention historique, non une carte anatomique validée. Les observations et démonstrations de pp.167–168 ne prouvent pas le mécanisme causal allégué.",
+      "example": "Décrire une impression de vibration sans en déduire l'origine anatomique.",
+      "distinction": "Les affirmations sur la voix sont historiquement situées ; pas de prescription respiratoire ou vocale.",
+      "source": "G10 p.117 note ; pp.116–120 ; G10 pp.143–145,167–168",
+      "related": [
+        "GR25",
+        "GR54"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR54",
+      "term": "Imagination et espace vocal",
+      "definition": "L'action vocale prend pour partenaire l'environnement réel ou imaginé ; la qualité de l'adresse et du retour acoustique devient un problème scénique.",
+      "example": "Dire à volume ordinaire une phrase à un partenaire puis décrire l'effet du lieu.",
+      "distinction": "Ne pas provoquer de cris ni forcer une tessiture. Distinguer association imaginative, effet acoustique et interprétation.",
+      "source": "G10 pp.131–132,140–141,168",
+      "related": [
+        "GR21",
+        "GR25",
+        "GR53"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR55",
+      "term": "Rythme, phrase et accent",
+      "definition": "Le rythme de la parole comporte des variations, des accentuations et des rapports de sens ; il ne se réduit pas à un tempo uniforme.",
+      "example": "Lire une phrase neutre et varier l'accent logique, à voix confortable.",
+      "distinction": "Pas d'apnée ni de prescription de durée respiratoire. La transgression formelle ne dispense pas de sécurité.",
+      "source": "G10 pp.134–138",
+      "related": [
+        "GR25",
+        "GR40",
+        "GR54"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR56",
+      "term": "Accident intégré",
+      "definition": "Un écart involontaire peut devenir un élément de composition lorsque l'interprète l'articule au rôle.",
+      "example": "Un mot répété par inadvertance devient un motif scénique, si pertinent.",
+      "distinction": "Une erreur peut aussi nécessiter un arrêt ; ne pas intégrer un incident dangereux ou un refus comme matériau.",
+      "source": "G10 p.136",
+      "related": [
+        "GR18",
+        "GR42",
+        "GR55"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR57",
+      "term": "Respiration et changement de méthode",
+      "definition": "La rétrospective p.95 récuse en principe les exercices respiratoires directs de la première période ; Marijnen rapporte en 1966 une orientation par l'activité.",
+      "example": "Observer la différence entre une phrase adressée et une consigne abstraite, sans modifier volontairement le souffle.",
+      "distinction": "Pas de technique respiratoire validée ni d'interdiction générale de l'apprentissage vocal ; avis professionnel en cas de difficulté.",
+      "source": "G10 pp.95,111–114,148",
+      "related": [
+        "GR19",
+        "GR22",
+        "GR53"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR58",
+      "term": "Coordination du geste et du corps",
+      "definition": "Dans le témoignage de 1966, la coordination de plusieurs éléments préparés devient une activité d'adaptation ; un obstacle technique peut demander un ajustement pratique.",
+      "example": "Relier trois actions ordinaires en modifiant l'appui matériel si nécessaire.",
+      "distinction": "Les affirmations sur l'origine des impulsions ne sont pas des lois biomécaniques ; ne pas imiter les démonstrations acrobatiques.",
+      "source": "G10 pp.158,160,163",
+      "related": [
+        "GR04",
+        "GR03",
+        "GR42"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR59",
+      "term": "Penser par l'acte",
+      "definition": "Marijnen rapporte une formulation finale de Grotowski qui réinterprète l'injonction de ne pas penser en faveur d'une activité corporelle précise et responsable. p.169 place polémiquement la technique avant la philosophie ; p.173 réintroduit la pensée précise et responsable dans l'acte. Le droit de questionner et de suspendre l'action demeure. Rencontre américaine p.202 : structuration consciente à un moment approprié, variations individuelles ; aucune hostilité de principe à l'intelligence.",
+      "example": "Examiner une proposition en jouant une scène plutôt qu'en l'expliquant uniquement.",
+      "distinction": "Ni hostilité à la pensée discursive ni garantie que la spontanéité produit la beauté. Pas de risque physique imposé.",
+      "source": "G10 p.173 ; G10 pp.169,173 ; G10 p.202",
+      "related": [
+        "GR20",
+        "GR48",
+        "GR58"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR60",
+      "term": "Espace relationnel de Gurawski",
+      "definition": "Les planches du Laboratoire montrent des configurations distinctes des positions du public, des trajets, du regard et de l'écoute.",
+      "example": "Comparer trois plans abstraits d'un atelier : frontal, central et distribué.",
+      "distinction": "Les plans décrivent un dispositif et non la réception réelle ; attribuer le travail architectural à Gurawski.",
+      "source": "G10 indices 128–133,135–137, figures 41–57,59–63",
+      "related": [
+        "GR09",
+        "GR39",
+        "GR41"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR61",
+      "term": "Discipline et spontanéité",
+      "definition": "Deux exigences complémentaires de la création dans l'entretien de 1967 ; la précision de la forme ne dispense pas d'une disponibilité à l'événement.",
+      "example": "Reprendre une scène simple avec des repères précis et une écoute variable.",
+      "distinction": "Ni obéissance absolue ni spontanéité sans composition. La lecture de Meyerhold et Stanislavski est située.",
+      "source": "G10 pp.179,181–182",
+      "related": [
+        "GR04",
+        "GR18",
+        "GR27",
+        "GR42"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR62",
+      "term": "Préparation et événement non reproductible",
+      "definition": "Distinction entre travail des conditions et événement qui ne se laisse pas fixer d'avance. p.172 exige historiquement un climax tout en refusant sa reproduction ; l'Atlas retient la non-reproductibilité et refuse l'obligation du climax.",
+      "example": "Comparer deux reprises sans viser un pic d'intensité.",
+      "distinction": "Ne pas prescrire de climax, ni juger une expérience par son intensité.",
+      "source": "G10 p.172 ; G10 p.172",
+      "related": [
+        "GR42",
+        "GR61",
+        "GR18"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR63",
+      "term": "Mémoire corporelle et actualisation",
+      "definition": "Réactivation de possibilités d'action et d'associations dans une situation présente ; la distinction mémoire technique, associative et actualisation est une proposition Atlas. Skara p.186 associe mémoire et réaction corporelle dans un langage métaphorique ; ne pas prendre la formule de la peau qui se souvient pour un mécanisme scientifique. G15 l.62–75 : réminiscence hypothétique, non-littéralité reconnue ; mémoire et essence, relation déclarée inconnue.",
+      "example": "Reprendre une action familière dans une relation nouvelle, sans divulguer de souvenir.",
+      "distinction": "Ni mémoire littérale stockée dans les tissus ni preuve de récupération fidèle d'un souvenir. Théorie tardive à lire dans les primaires.",
+      "source": "G10 pp.179,181 ; G14 résumé ; G10 p.186 ; G15 l.62–75",
+      "related": [
+        "GR03",
+        "GR21",
+        "GR42",
+        "GR62"
+      ],
+      "level": "essentiel",
+      "register": "reconstruction Atlas"
+    },
+    {
+      "id": "GR64",
+      "term": "Correction située",
+      "definition": "Déplacer l'enquête de l'apparence d'une difficulté vers ses conditions techniques, relationnelles ou liées à la tâche. p.163 distingue une difficulté liée à l'association d'une difficulté matérielle de réalisation et introduit un appui technique. Ne pas attribuer automatiquement la difficulté au sujet.",
+      "example": "Modifier la distance ou simplifier une consigne avant de conclure à un blocage personnel.",
+      "distinction": "Aucun diagnostic psychologique ; les limites peuvent être protectrices. Les prescriptions historiques ne sont pas reprises.",
+      "source": "G10 pp.162–163,177–178 ; G10 pp.162–163",
+      "related": [
+        "GR02",
+        "GR20",
+        "GR35",
+        "GR48"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR65",
+      "term": "Tension modulée",
+      "definition": "La disponibilité n'est pas un état de relâchement permanent ; l'activité demande des variations selon la situation.",
+      "example": "Observer sans imposer un état corporel idéal.",
+      "distinction": "Ne pas en déduire de prescription respiratoire ou de diagnostic.",
+      "source": "G10 pp.177–178",
+      "related": [
+        "GR02",
+        "GR57",
+        "GR64"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR66",
+      "term": "Présence du public sans recherche d'approbation",
+      "definition": "Distinguer présence du spectateur, lisibilité dramaturgique et orientation de l'acteur vers l'approbation. Skara pp.198–199 attribue à Juliusz Osterwa le terme publicotropisme ; distinguer relation au public et recherche d'approbation.",
+      "example": "Comparer l'adresse au partenaire et la lisibilité de la scène pour un observateur.",
+      "distinction": "Ne pas transformer le vocabulaire polémique de Grotowski en condamnation des autres formes de théâtre.",
+      "source": "G10 pp.182–183 ; G10 pp.198–199",
+      "related": [
+        "GR09",
+        "GR32",
+        "GR41",
+        "GR27"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR67",
+      "term": "Boucle de contact",
+      "definition": "Les notes de 1966 décrivent un enchaînement contact, observation, stimulation, réaction ; l'Atlas le représente comme boucle où la réponse modifie la situation.",
+      "example": "Dire une phrase familière à un partenaire consentant et écouter sa réponse avant de reprendre.",
+      "distinction": "Schéma heuristique, non modèle causal exhaustif ; aucun contact physique requis.",
+      "source": "G10 pp.149,164–165",
+      "related": [
+        "GR22",
+        "GR25",
+        "GR27",
+        "GR58"
+      ],
+      "level": "essentiel",
+      "register": "reconstruction Atlas"
+    },
+    {
+      "id": "GR68",
+      "term": "Exercice et création distincts",
+      "definition": "L'exercice développe une disponibilité ou une ressource ; la scène exige sa transformation selon les rapports de l'œuvre. Rencontre américaine pp.210–212 : évolution des exercices, parfois suspendus pendant huit mois ; programme révisable, acteurs cochercheurs.",
+      "example": "Comparer une exploration d'un mouvement avec son emploi dans une scène.",
+      "distinction": "Ni transfert automatique ni prescription d'une séparation absolue pour toutes les écoles.",
+      "source": "G10 pp.150,161 ; G10 pp.210–212",
+      "related": [
+        "GR20",
+        "GR28",
+        "GR48",
+        "GR61"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR69",
+      "term": "Continuité par les transitions",
+      "definition": "Le lien entre des actions compte autant que leur précision isolée : anticiper la relation suivante sans fixer l'expérience. G16 p.39 : coupe et maintien de l'orientation dramaturgique ; la pause réelle reste légitime.",
+      "example": "Relier deux actions usuelles et observer ce qui se transforme entre elles.",
+      "distinction": "La continuité n'interdit ni pause ni arrêt ; elle n'est pas un impératif d'effort sans repos.",
+      "source": "G10 pp.155,160–163 ; G16 p.39",
+      "related": [
+        "GR04",
+        "GR47",
+        "GR58",
+        "GR64"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR70",
+      "term": "Association sans imitation",
+      "definition": "Différence entre reproduction de l'apparence d'un vivant et recherche d'une dynamique singulière par association ; la composition à partir de la forme demeure une autre voie.",
+      "example": "Évoquer une qualité de croissance sans copier la silhouette d'un arbre.",
+      "distinction": "Ni test d'authenticité personnelle ni identification symbolique obligatoire.",
+      "source": "G10 pp.170–172",
+      "related": [
+        "GR21",
+        "GR51",
+        "GR63",
+        "GR68"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR71",
+      "term": "Dissymétrie comme choix artistique",
+      "definition": "Marijnen rapporte l'opposition de Grotowski entre régularité gymnique et dynamique organique ; ce contraste oriente une recherche expressive située.",
+      "example": "Comparer un geste symétrique et une variation dissymétrique, sans hiérarchie prédéfinie.",
+      "distinction": "La symétrie n'est pas biologiquement inorganique ; pas de loi esthétique universelle.",
+      "source": "G10 pp.161,169–170",
+      "related": [
+        "GR38",
+        "GR50",
+        "GR52"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR72",
+      "term": "Intervention et autonomie",
+      "definition": "L'enseignant soutient la recherche sans interrompre inutilement le processus singulier ; l'idéal déclaré doit être confronté aux pratiques coercitives également rapportées. Déclaration IV p.216 et Glantz pp.231–233 : réciprocité créatrice revendiquée, fonctions distinctes ; ne pas déduire une égalité effective de pouvoir. Le récit de Yale rapporte des interventions physiques intrusives et une réception contrastée. L'admiration du témoin ne suffit pas à établir consentement ou sécurité.",
+      "example": "Choisir une consigne, demander l'accord, accepter refus, pause ou retrait.",
+      "distinction": "Aucune manipulation physique, intimidation, humiliation, diagnostic ou mise en danger. Un effet spectaculaire ne justifie pas un moyen nuisible.",
+      "source": "G10 pp.149–150,165–166,169 ; G10 pp.216,231–233 ; G7 pp.10–11",
+      "related": [
+        "GR24",
+        "GR26",
+        "GR35",
+        "GR64"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR73",
+      "term": "Signe sensible",
+      "definition": "Signe scénique perceptible sans compréhension discursive immédiate ; Grotowski le distingue du détail d'exercice et l'associe à une sélection des réactions.",
+      "example": "Observer la qualité d'un geste avant d'en proposer une lecture.",
+      "distinction": "Ni code universel ni preuve d'accès à l'intériorité de l'acteur.",
+      "source": "G10 p.193",
+      "related": [
+        "GR31",
+        "GR38",
+        "GR47",
+        "GR68"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR74",
+      "term": "Structuration du matériau révélé",
+      "definition": "La mise en forme du matériau personnel est une opération artistique distincte de sa simple révélation.",
+      "example": "Transformer un souvenir banal ou fictif en une action composée.",
+      "distinction": "Ni confession exigée ni garantie de guérison ; l'invention peut se passer d'autobiographie.",
+      "source": "G10 pp.201–202",
+      "related": [
+        "GR51",
+        "GR63",
+        "GR07",
+        "GR68"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR75",
+      "term": "Temporalité de l'évaluation",
+      "definition": "La recherche n'est pas guidée à chaque instant par un résultat prédéterminé ; l'organisation et l'évaluation redeviennent nécessaires lorsque le matériau est concret.",
+      "example": "Explorer plusieurs variantes puis comparer leurs effets dramaturgiques.",
+      "distinction": "Ni anti-intellectualisme ni garantie que tout processus produit une œuvre.",
+      "source": "G10 p.202",
+      "related": [
+        "GR18",
+        "GR59",
+        "GR62",
+        "GR74"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR76",
+      "term": "Partenaire sûr",
+      "definition": "Figure d'adresse indéterminée dans l'entretien américain : Grotowski distingue partenaire biographique, projection scénique et destinataire qu'il ne définit pas.",
+      "example": "Choisir un destinataire fictif précis pour une parole sans livrer de souvenir personnel.",
+      "distinction": "Ni présence surnaturelle établie, ni thérapeute, ni personne réelle tenue de fournir une sécurité absolue ; trois renaissances = récit historique, pas stades validés.",
+      "source": "G10 pp.203–205",
+      "related": [
+        "GR22",
+        "GR26",
+        "GR27",
+        "GR67"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR77",
+      "term": "Passivité créatrice",
+      "definition": "Disponibilité qui ne prédétermine pas les associations tout en permettant une activité orientée vers la situation ; le silence intervient comme condition possible.",
+      "example": "Laisser un bref espace avant de répondre, sans obligation de faire le vide.",
+      "distinction": "Ni immobilité obligatoire ni suppression de la pensée ni soumission au guide.",
+      "source": "G10 pp.207,209",
+      "related": [
+        "GR02",
+        "GR03",
+        "GR59",
+        "GR75"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR78",
+      "term": "Discrétion professionnelle",
+      "definition": "Protection du matériau intime contre les commentaires indiscrets, la moquerie et l'exploitation par les partenaires ou le directeur.",
+      "example": "Ne pas demander la biographie à l'origine d'un choix artistique ; convenir du partage autorisé.",
+      "distinction": "La confidentialité ne peut empêcher de demander de l'aide, signaler un abus ou contester une décision ; aucune confession obligatoire.",
+      "source": "G10 pp.209,216–218",
+      "related": [
+        "GR26",
+        "GR35",
+        "GR72",
+        "GR74"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR79",
+      "term": "Acte analogue",
+      "definition": "Dans l'entretien Glantz, l'acteur répond au défi de la situation fictive par un acte de son propre métier, qui ne reproduit pas littéralement le destin du personnage.",
+      "example": "Construire une réponse scénique au dilemme d'un personnage sans reproduire son danger.",
+      "distinction": "Analogie artistique, jamais équivalence réelle ; aucune mise en danger.",
+      "source": "G10 pp.224–225",
+      "related": [
+        "GR30",
+        "GR44",
+        "GR45",
+        "GR74"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR80",
+      "term": "Contradiction comme matériau",
+      "definition": "Dans l'entretien Glantz, les tensions non résolues peuvent nourrir la création lorsqu'elles sont structurées par le métier et la lucidité.",
+      "example": "Composer deux tendances opposées dans une scène fictive.",
+      "distinction": "Ni idéalisation de la souffrance ou de la maladie mentale ni obligation de conserver un conflit vécu ; différence deleuzienne non réductible à la contradiction.",
+      "source": "G10 pp.226,229–231,233",
+      "related": [
+        "GR38",
+        "GR52",
+        "GR74",
+        "GR79"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR81",
+      "term": "Création et cure",
+      "definition": "Grotowski refuse que le directeur se fasse analyste de l'acteur ; il défend un échange artistique réciproque et distingue la création de l'objectif de guérison.",
+      "example": "Formuler une proposition dramaturgique plutôt qu'une interprétation psychologique du partenaire.",
+      "distinction": "Les bénéfices thérapeutiques revendiqués ailleurs ne constituent pas une preuve clinique ; sa présentation des psychanalyses est polémique et non exhaustive.",
+      "source": "G10 pp.214,229–233",
+      "related": [
+        "GR24",
+        "GR35",
+        "GR72",
+        "GR78"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR82",
+      "term": "Risque d'échec artistique",
+      "definition": "Accepter qu'une proposition nouvelle puisse échouer plutôt que reproduire une solution assurée ; isoler ce risque créatif des injonctions historiques à l'épuisement.",
+      "example": "Essayer une option dramaturgique réversible puis l'abandonner si elle ne fonctionne pas.",
+      "distinction": "Aucun risque corporel ou psychique imposé, aucune fatigue recherchée ; la sécurité n'est pas l'ennemie de l'art.",
+      "source": "G10 pp.197,201,206",
+      "related": [
+        "GR18",
+        "GR35",
+        "GR62",
+        "GR75"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR83",
+      "term": "Performer (majuscule)",
+      "definition": "Figure d'une recherche existentielle par l'acte, au-delà du métier de représentation ; catégorie rare selon la note finale du texte.",
+      "example": "Distinguer la finalité d'une action de son genre artistique.",
+      "distinction": "Ni titre conféré aux participants du Workcenter ni rang de valeur humaine.",
+      "source": "G15 l.0–6,90–98",
+      "related": [
+        "GR06",
+        "GR07",
+        "GR15",
+        "GR17"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR84",
+      "term": "Je-Je",
+      "definition": "Articulation vécue entre engagement et présence attentive, formulée dans Performer avec un horizon intemporel.",
+      "example": "Remarquer les qualités d'une action quotidienne sans la juger.",
+      "distinction": "Ni dédoublement psychique, ni entité séparée démontrée ; ne pas assimiler au virtuel deleuzien.",
+      "source": "G15 l.40–61",
+      "related": [
+        "GR15",
+        "GR77",
+        "GR83",
+        "GR61"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR85",
+      "term": "Essence et processus",
+      "definition": "Orientation du texte de 1987 vers une singularité conçue comme non acquise socialement et une trajectoire personnelle.",
+      "example": "Comparer les hypothèses du retour et du devenir.",
+      "distinction": "Ni identité authentique prouvée ni destin prescriptif. Conscience : contraste avec la thèse culturelle de 1985.",
+      "source": "G15 l.19–39,62–89 ; G16 p.34",
+      "related": [
+        "GR63",
+        "GR83",
+        "GR84",
+        "GR14"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR86",
+      "term": "Transmission et disparition du maître",
+      "definition": "Le maître n'est pas la fin de la recherche ; l'appropriation de l'enseignement est singulière et la relation pédagogique peut devenir dispensable. La préface décrit le passage du doer à la responsabilité de conduire le travail ; c'est un récit interne de transmission, non une évaluation indépendante.",
+      "example": "Reprendre une proposition sans attendre systématiquement l'approbation du guide.",
+      "distinction": "Ni initiation obligatoire ni autorisation de gestes coercitifs ; indépendance et possibilité de quitter.",
+      "source": "G15 l.4–6,48–55 ; G7 préface, indices PDF 8–10",
+      "related": [
+        "GR24",
+        "GR26",
+        "GR72",
+        "GR84"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR87",
+      "term": "Contact et déconnexion",
+      "definition": "La coexistence de trajectoires distinctes rend possible un rapport qui ne s'impose pas à l'autre. G20 l.1745–1756 : solitude partagée et distance ; ne pas confondre avec la fusion du groupe.",
+      "example": "Deux personnes choisissent chacune une activité calme ; aucune interaction exigée.",
+      "distinction": "Ni isolement prescrit ni rejet du collectif ; refus et consentement constitutifs du cadre.",
+      "source": "G16 pp.32–33 ; G20 l.1745–1756",
+      "related": [
+        "GR22",
+        "GR12",
+        "GR67",
+        "GR72"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR88",
+      "term": "Avant les différences",
+      "definition": "Projet du Théâtre des sources de rechercher des conditions élémentaires communes sans fusionner les techniques traditionnelles. G20 l.1721–1722,1743–1744,1771–1784 : ancrage culturel et autonomie revendiqués, hypothèse d'un commun antérieur aux différences non établie.",
+      "example": "Comparer des questions de perception plutôt que reproduire un rite.",
+      "distinction": "Hypothèse de recherche située ; aucun invariant démontré, aucune universalisation des cultures.",
+      "source": "G16 pp.33–35,38 ; G20 l.1721–1722,1743–1744,1771–1784",
+      "related": [
+        "GR11",
+        "GR16",
+        "GR83",
+        "GR85"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR89",
+      "term": "Organon ou yantra",
+      "definition": "Nom donné en 1985 à des structures performatives travaillées comme instruments de recherche.",
+      "example": "Analyser comment une composition oriente l'attention, sans reprendre de technique rituelle.",
+      "distinction": "Ne pas assimiler au sens de yantra dans toutes les traditions ni garantir un effet objectif ou énergétique.",
+      "source": "G16 pp.37–38",
+      "related": [
+        "GR04",
+        "GR14",
+        "GR16",
+        "GR75"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR90",
+      "term": "Approfondissement vertical d'une forme",
+      "definition": "Reprise et transformation d'un matériau plutôt qu'accumulation indéfinie d'esquisses ; distinguer ce sens de la verticalité spirituelle.",
+      "example": "Réviser une scène courte puis comparer la version initiale et finale.",
+      "distinction": "Ni obligation de crise ni dévalorisation de l'exploration latérale.",
+      "source": "G16 pp.38–39 ; G18 extrait",
+      "related": [
+        "GR18",
+        "GR14",
+        "GR74",
+        "GR75"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR91",
+      "term": "Montage et continuité de la coupure",
+      "definition": "Une interruption visible peut conserver une orientation d'action ; articulation distincte des lignes vocales et motrices.",
+      "example": "Comparer deux montages d'une scène ou d'un film, avec continuité sonore ou visuelle.",
+      "distinction": "Ni maintien de tension physique ni interdiction de la pause.",
+      "source": "G16 pp.38–39 ; G18 extrait",
+      "related": [
+        "GR36",
+        "GR40",
+        "GR69",
+        "GR90"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR92",
+      "term": "Réminiscence et corporalité ancestrale",
+      "definition": "Enquête imaginative à partir de traces de transmission ; Grotowski admet la non-littéralité de la corporalité reconstituée.",
+      "example": "S'inspirer d'une archive publique ou d'une tradition librement choisie pour inventer une forme.",
+      "distinction": "Ni mémoire génétique de scènes ancestrales ni origine historique vérifiée ; aucune obligation de filiation biologique ou religieuse.",
+      "source": "G15 l.62–75 ; G16 pp.39–40 ; G19 extrait",
+      "related": [
+        "GR63",
+        "GR70",
+        "GR85",
+        "GR90"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR93",
+      "term": "Rébellion concrète et compétence",
+      "definition": "L'acte artistique peut rendre possibles de nouvelles formes de vie en travaillant concrètement ses moyens, selon la conférence de 1985.",
+      "example": "Créer une proposition plutôt que seulement déclarer une intention.",
+      "distinction": "Ne pas réduire toute révolte à la virtuosité ni reprendre les jugements historiques comme faits établis.",
+      "source": "G16 pp.30–32",
+      "related": [
+        "GR18",
+        "GR28",
+        "GR75",
+        "GR90"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR94",
+      "term": "Vigilance et organicité",
+      "definition": "Le texte de 1985 articule engagement instinctif et attention vigilante ; le texte de 1987 développe le Je-Je.",
+      "example": "Conserver le choix d'interrompre une activité et remarquer ce qui se passe.",
+      "distinction": "Ne pas reprendre les hypothèses du cerveau reptilien, de l'énergie ou les épreuves de perte de contrôle comme sciences ou exercices.",
+      "source": "G16 pp.34–37 ; G15 l.40–61",
+      "related": [
+        "GR15",
+        "GR35",
+        "GR84",
+        "GR89"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR95",
+      "term": "Święto : situation extraordinaire",
+      "definition": "Le manifeste Holiday oriente la rencontre vers une rupture temporaire avec les conventions du quotidien.",
+      "example": "Comparer une conversation ordinaire et une rencontre organisée autour d'un objet commun.",
+      "distinction": "Ni rite à reproduire, ni obligation de sincérité intégrale, ni dévalorisation du travail rémunéré.",
+      "source": "G20 l.1453–1458,1494–1499 ; G21 l.15–20",
+      "related": [
+        "GR05",
+        "GR07",
+        "GR12",
+        "GR87"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR96",
+      "term": "Cadre de rencontre et transfert",
+      "definition": "Hypothèse que les rapports expérimentés dans un lieu particulier peuvent modifier les rapports quotidiens.",
+      "example": "Noter si une expérience volontaire change une décision ultérieure.",
+      "distinction": "Aucun transfert garanti ; ne pas isoler les participants de leurs soutiens ni imposer un dévoilement.",
+      "source": "G20 l.1495–1497 ; G21 l.17–20",
+      "related": [
+        "GR95",
+        "GR26",
+        "GR87",
+        "GR72"
+      ],
+      "level": "essentiel",
+      "register": "reconstruction Atlas"
+    },
+    {
+      "id": "GR97",
+      "term": "Déconditionnement perceptif",
+      "definition": "Recherche d'une variation de perception par suspension temporaire de certaines habitudes corporelles, avec référence à Marcel Mauss.",
+      "example": "Comparer deux observations du même objet en changeant librement le point de vue.",
+      "distinction": "Ni perception pure ou préculturelle démontrée ni effacement de la culture ; pas de privation sensorielle.",
+      "source": "G20 l.1727–1744 ; G4 l.20–22",
+      "related": [
+        "GR11",
+        "GR19",
+        "GR88",
+        "GR94"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR98",
+      "term": "Mouvement de perception",
+      "definition": "Le mouvement participe à la perception du milieu plutôt que de n'être qu'un moyen d'atteindre une destination.",
+      "example": "Observer les changements visibles en se déplaçant naturellement dans un lieu familier.",
+      "distinction": "Ni transe prescrite ni technique de marche historique ; tenir compte de l'accessibilité.",
+      "source": "G20 l.1757–1768",
+      "related": [
+        "GR97",
+        "GR67",
+        "GR58",
+        "GR11"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR99",
+      "term": "Silence extérieur et expérience intérieure",
+      "definition": "Distinction entre comportement observable et expérience subjective, dont l'observateur ne peut établir directement le contenu.",
+      "example": "Comparer ce que l'on observe et ce que l'autre choisit de rapporter.",
+      "distinction": "Ne pas déduire d'un silence une absence de pensée ; aucune obligation de silence ou de témoignage.",
+      "source": "G20 l.1745–1751",
+      "related": [
+        "GR47",
+        "GR73",
+        "GR77",
+        "GR84"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR100",
+      "term": "Solitude côte à côte",
+      "definition": "La présence d'autrui peut être compatible avec une activité singulière et une distance librement choisie.",
+      "example": "Lire ou dessiner dans un espace partagé sans obligation d'interaction.",
+      "distinction": "Ni isolement imposé ni assimilation à la théorie développementale de Winnicott.",
+      "source": "G20 l.1745,1754–1756",
+      "related": [
+        "GR87",
+        "GR26",
+        "GR22",
+        "GR12"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR101",
+      "term": "Mouvement et repos",
+      "definition": "Coexistence possible d'une action en cours et d'un apaisement subjectif selon les témoignages rapportés.",
+      "example": "Remarquer les variations d'attention au cours d'une tâche usuelle.",
+      "distinction": "Ni repos physiologique mesuré ni état supérieur obligatoire ; références religieuses à contextualiser.",
+      "source": "G20 l.1757–1769",
+      "related": [
+        "GR98",
+        "GR65",
+        "GR94",
+        "GR77"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR102",
+      "term": "Vérification transculturelle située",
+      "definition": "Des participants de traditions différentes examinent si une action peut prendre sens au-delà de son contexte de départ.",
+      "example": "Comparer des retours volontaires sur une activité ordinaire et documenter aussi les divergences.",
+      "distinction": "Le résultat au sein d'un groupe sélectionné ne prouve pas une universalité ; respect des traditions et refus de l'appropriation.",
+      "source": "G20 l.1771–1784 ; G4 l.22–24",
+      "related": [
+        "GR88",
+        "GR89",
+        "GR97",
+        "GR86"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR103",
+      "term": "Objectivité recherchée",
+      "definition": "Le programme d'Irvine vise des effets performatifs distincts de leur seule signification symbolique ; il s'agit d'une ambition de recherche.",
+      "example": "Distinguer propriétés observables d'une forme, témoignages et hypothèses explicatives.",
+      "distinction": "Ni efficacité scientifique établie ni extraction neutre d'un rituel ; rapport original non consulté.",
+      "source": "G5 l.20–29",
+      "related": [
+        "GR16",
+        "GR89",
+        "GR102",
+        "GR53"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR104",
+      "term": "De la proposition individuelle au montage collectif",
+      "definition": "Les structures individuelles d'Irvine ont évolué vers des compositions coordonnées entre participants, puis Main Action.",
+      "example": "Comparer plusieurs propositions scéniques et construire un montage commun révisable.",
+      "distinction": "Ni succession obligatoire ni disparition de l'autonomie individuelle ; Main Action n'est pas Action.",
+      "source": "G5 l.29–35",
+      "related": [
+        "GR17",
+        "GR13",
+        "GR90",
+        "GR91"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR105",
+      "term": "Appropriation active du métier",
+      "definition": "Acquérir une capacité par sa mise à l'épreuve, plutôt que reproduire une explication ou une autorité.",
+      "example": "Résoudre une tâche scénique simple, puis comparer les solutions.",
+      "distinction": "Le droit de recevoir une explication, de demander de l'aide et de refuser une tâche demeure.",
+      "source": "G7 pp.3–4",
+      "related": [
+        "GR20",
+        "GR86",
+        "GR93",
+        "GR64"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR106",
+      "term": "Découverte et compétence",
+      "definition": "Distinguer une expérience qui révèle une possibilité d'une capacité de la retravailler de manière autonome.",
+      "example": "Après une improvisation, identifier une ressource précise à développer.",
+      "distinction": "Une expérience forte ne garantit ni compétence ni changement durable.",
+      "source": "G7 pp.9–14",
+      "related": [
+        "GR68",
+        "GR75",
+        "GR96",
+        "GR105"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR107",
+      "term": "Double notation de l'improvisation",
+      "definition": "Reconstruction Atlas : distinguer la description de l'action et les associations qui accompagnent son accomplissement.",
+      "example": "Noter en privé un geste et, facultativement, une image fictive associée.",
+      "distinction": "Ne pas exiger de souvenir intime ni considérer les notes comme un enregistrement fidèle de l'expérience.",
+      "source": "G7 pp.11–12",
+      "related": [
+        "GR04",
+        "GR21",
+        "GR63",
+        "GR74"
+      ],
+      "level": "essentiel",
+      "register": "reconstruction Atlas"
+    },
+    {
+      "id": "GR108",
+      "term": "Précision de l'action plutôt que commande affective",
+      "definition": "L'enquête scénique porte sur les détails de l'action, son adresse et sa situation plutôt que sur l'obligation de produire un état émotionnel.",
+      "example": "Préciser ce que l'on remet à un destinataire fictif, à quelle distance et dans quel but.",
+      "distinction": "Ne pas garantir une émotion ni imposer d'évocation autobiographique ; précision et protection compatibles.",
+      "source": "G7 pp.12–13",
+      "related": [
+        "GR03",
+        "GR27",
+        "GR47",
+        "GR62"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR109",
+      "term": "Rigueur et sécurité relationnelle",
+      "definition": "Le témoignage sur Cieślak souligne une temporalité de travail ajustée et la précision d'une structure comme appui de confiance.",
+      "example": "Laisser le temps de répéter une courte séquence à un rythme choisi.",
+      "distinction": "Récit rétrospectif, non preuve de sécurité ; les interventions corporelles intrusives rapportées aux pp.10–11 ne sont pas reprises.",
+      "source": "G7 pp.10–11,15–16",
+      "related": [
+        "GR26",
+        "GR35",
+        "GR61",
+        "GR72"
+      ],
+      "level": "essentiel",
+      "register": "historique-critique"
+    }
+  ],
+  "maps": [
+    {
+      "id": "GR-M01",
+      "title": "Cinq périodes et chevauchements",
+      "terms": [
+        "GR01",
+        "GR05",
+        "GR11",
+        "GR16",
+        "GR06"
+      ],
+      "spec": "Frise à bandes chevauchantes ; ne pas présenter les périodes comme progrès nécessaire."
+    },
+    {
+      "id": "GR-M02",
+      "title": "Via negativa et métier",
+      "terms": [
+        "GR02",
+        "GR03",
+        "GR04",
+        "GR10"
+      ],
+      "spec": "Deux dimensions complémentaires : soustraction d'entraves et construction formelle."
+    },
+    {
+      "id": "GR-M03",
+      "title": "Deux sièges du montage",
+      "terms": [
+        "GR06",
+        "GR08",
+        "GR09",
+        "GR13"
+      ],
+      "spec": "Même exigence de composition ; deux orientations, spectateur et doers."
+    },
+    {
+      "id": "GR-M04",
+      "title": "Participation et transformation",
+      "terms": [
+        "GR05",
+        "GR11",
+        "GR12",
+        "GR16"
+      ],
+      "spec": "Comparer la finalité, les conditions et les limites, sans hiérarchie."
+    },
+    {
+      "id": "GR-M05",
+      "title": "Verticalité et organicité",
+      "terms": [
+        "GR06",
+        "GR14",
+        "GR15"
+      ],
+      "spec": "Vocabulaire propre à Grotowski, aller-retour du dense et du subtil, sans mesure."
+    },
+    {
+      "id": "GR-M06",
+      "title": "La répétition comme recherche",
+      "terms": [
+        "GR04",
+        "GR10",
+        "GR18"
+      ],
+      "spec": "Boucle composition, observation et révision ; non modèle causal."
+    },
+    {
+      "id": "GR-M07",
+      "title": "Un exercice, deux finalités",
+      "terms": [
+        "GR19",
+        "GR20",
+        "GR02",
+        "GR22"
+      ],
+      "spec": "Deux orientations historiques, acquisition de ressources et enquête sur les entraves/contact ; chevauchement des matériaux, non abolition du métier."
+    },
+    {
+      "id": "GR-M08",
+      "title": "Partition et réciprocité",
+      "terms": [
+        "GR04",
+        "GR22",
+        "GR27",
+        "GR09"
+      ],
+      "spec": "Partition stable, écoute du partenaire et réponse située ; boucle relationnelle, non réflexe mécanique."
+    },
+    {
+      "id": "GR-M09",
+      "title": "Laboratoire et collaboration",
+      "terms": [
+        "GR20",
+        "GR23",
+        "GR24",
+        "GR26"
+      ],
+      "spec": "Trois dimensions : mémoire collective, observation et création collaborative ; statut artistique distinct de la science."
+    },
+    {
+      "id": "GR-M10",
+      "title": "Le rôle : représentation et recherche",
+      "terms": [
+        "GR07",
+        "GR29",
+        "GR30",
+        "GR31"
+      ],
+      "spec": "Deux fonctions du rôle ; l'idéal de dévoilement n'est pas une norme Atlas."
+    },
+    {
+      "id": "GR-M11",
+      "title": "Le texte et la rencontre",
+      "terms": [
+        "GR33",
+        "GR34",
+        "GR36"
+      ],
+      "spec": "Texte hérité, situation actuelle et composition ; ni copie ni effacement."
+    },
+    {
+      "id": "GR-M12",
+      "title": "Confiance, autorité et responsabilité",
+      "terms": [
+        "GR24",
+        "GR26",
+        "GR35"
+      ],
+      "spec": "Séparer coopération et pouvoir ; la confiance ne neutralise pas l'asymétrie."
+    },
+    {
+      "id": "GR-M13",
+      "title": "Akropolis : contrepoint des registres",
+      "terms": [
+        "GR36",
+        "GR37",
+        "GR38",
+        "GR39"
+      ],
+      "spec": "Confrontation texte/situation, matière et fonction, corps/voix, proximité/distinction ; schéma de lecture, pas reconstitution du spectacle."
+    },
+    {
+      "id": "GR-M14",
+      "title": "Montage et temporalité de la scène",
+      "terms": [
+        "GR40",
+        "GR41",
+        "GR43"
+      ],
+      "spec": "Ordre du texte, fragments recomposés, adresse du public ; permutation illustrative sans reconstitution exacte."
+    },
+    {
+      "id": "GR-M15",
+      "title": "Deux lignes, une relation",
+      "terms": [
+        "GR44",
+        "GR45",
+        "GR13",
+        "GR07"
+      ],
+      "spec": "Associations et actions de l'acteur ; montage collectif ; figure perçue. Relation motivée, non identité des vécus."
+    },
+    {
+      "id": "GR-M16",
+      "title": "De la découverte à la reprise",
+      "terms": [
+        "GR42",
+        "GR04",
+        "GR18",
+        "GR27"
+      ],
+      "spec": "Découverte, articulation, essai de reprise, révision ; échec possible, aucune obligation de reproduire un état."
+    },
+    {
+      "id": "GR-M17",
+      "title": "Artaud : vision, méthode, précision",
+      "terms": [
+        "GR46",
+        "GR47",
+        "GR10",
+        "GR48"
+      ],
+      "spec": "Séparer invention poétique, connaissance historique, pratique précise ; contrepoint avec la cruauté spectaculaire."
+    },
+    {
+      "id": "GR-M18",
+      "title": "Contraste, association et forme",
+      "terms": [
+        "GR50",
+        "GR51",
+        "GR52",
+        "GR31"
+      ],
+      "spec": "Directions distinctes et association imaginative dans une forme composée ; aucune localisation d'émotions."
+    },
+    {
+      "id": "GR-M19",
+      "title": "Voix : image, adresse et retour",
+      "terms": [
+        "GR53",
+        "GR54",
+        "GR25",
+        "GR57"
+      ],
+      "spec": "Distinguer repère vécu, adresse, acoustique et explication physiologique ; aucun schéma anatomique."
+    },
+    {
+      "id": "GR-M20",
+      "title": "Répétition, accident et décision",
+      "terms": [
+        "GR56",
+        "GR18",
+        "GR42",
+        "GR35"
+      ],
+      "spec": "Écart, examen, intégration ou abandon/arrêt ; non obligation d'exploiter l'accident."
+    },
+    {
+      "id": "GR-M21",
+      "title": "Espace et positions du public",
+      "terms": [
+        "GR60",
+        "GR09",
+        "GR39",
+        "GR41"
+      ],
+      "spec": "Trois plans abstraits (frontal, central, distribué), attribuer les planches historiques à Gurawski ; pas de reproduction."
+    },
+    {
+      "id": "GR-M22",
+      "title": "Partition stable, événement variable",
+      "terms": [
+        "GR04",
+        "GR27",
+        "GR61",
+        "GR62",
+        "GR42"
+      ],
+      "spec": "Trois repères de contact ; deux reprises différenciées. Courbes qualitatives fictives, pas de mesure psychologique."
+    },
+    {
+      "id": "GR-M23",
+      "title": "Mémoire et actualisation",
+      "terms": [
+        "GR63",
+        "GR21",
+        "GR03",
+        "GR62"
+      ],
+      "spec": "Trois dimensions analytiques Atlas : technique, associative, actualisation ; ne pas en faire des étapes obligatoires ni une théorie neurobiologique."
+    },
+    {
+      "id": "GR-M24",
+      "title": "Conditions de la liberté de jeu",
+      "terms": [
+        "GR26",
+        "GR35",
+        "GR48",
+        "GR64",
+        "GR61",
+        "GR66"
+      ],
+      "spec": "Relation entre cadre, choix, correction située et liberté. Distinguer l'idéal déclaré et les protections concrètes, dont retrait sans sanction."
+    },
+    {
+      "id": "GR-M25",
+      "title": "Boucle relationnelle du sentir",
+      "terms": [
+        "GR67",
+        "GR22",
+        "GR25",
+        "GR27"
+      ],
+      "spec": "Contact, observation, sollicitation, réponse ; retour au milieu comme reconstruction Atlas. Ne pas présenter en loi causale."
+    },
+    {
+      "id": "GR-M26",
+      "title": "Exercice, transitions et œuvre",
+      "terms": [
+        "GR68",
+        "GR69",
+        "GR48",
+        "GR61"
+      ],
+      "spec": "Distinguer éléments appris, coordination et actualisation située. Une pause choisie peut constituer une transition."
+    },
+    {
+      "id": "GR-M27",
+      "title": "Association ou imitation",
+      "terms": [
+        "GR70",
+        "GR51",
+        "GR71",
+        "GR21"
+      ],
+      "spec": "Deux voies non hiérarchisées : forme d'abord et association d'abord ; ne pas assimiler imitation et fausseté."
+    },
+    {
+      "id": "GR-M28",
+      "title": "Autorité et autonomie",
+      "terms": [
+        "GR72",
+        "GR35",
+        "GR26",
+        "GR64"
+      ],
+      "spec": "Contraster idéal pédagogique déclaré et pratiques documentées ; choix, consentement, arrêt, absence de sanction. Aucun protocole historique dangereux."
+    },
+    {
+      "id": "GR-M29",
+      "title": "Signe sensible et intelligibilité",
+      "terms": [
+        "GR73",
+        "GR31",
+        "GR38",
+        "GR47"
+      ],
+      "spec": "Distinguer éprouver une qualité et élaborer une signification ; deux opérations non hiérarchisées."
+    },
+    {
+      "id": "GR-M30",
+      "title": "Matériau, composition et œuvre",
+      "terms": [
+        "GR74",
+        "GR75",
+        "GR63",
+        "GR68"
+      ],
+      "spec": "Exploration, structuration, évaluation : opérations réversibles, sans causalité obligatoire."
+    },
+    {
+      "id": "GR-M31",
+      "title": "Adresse et partenaire sûr",
+      "terms": [
+        "GR76",
+        "GR22",
+        "GR27",
+        "GR77"
+      ],
+      "spec": "Distinguer interlocuteur concret, biographique, scénique et adresse indéterminée ; aucune croyance prescrite."
+    },
+    {
+      "id": "GR-M32",
+      "title": "Acte analogue et contradiction",
+      "terms": [
+        "GR79",
+        "GR80",
+        "GR44",
+        "GR45"
+      ],
+      "spec": "Deux plans : situation fictive et acte artistique ; tensions composées sans reproduction littérale."
+    },
+    {
+      "id": "GR-M33",
+      "title": "Éthique et limites du collectif",
+      "terms": [
+        "GR78",
+        "GR81",
+        "GR82",
+        "GR35",
+        "GR72"
+      ],
+      "spec": "Discrétion et droit de signaler, exigence de métier et limites protectrices ; distinguer art et soin."
+    },
+    {
+      "id": "GR-M34",
+      "title": "Trois orientations de l'acte",
+      "terms": [
+        "GR83",
+        "GR05",
+        "GR06",
+        "GR13"
+      ],
+      "spec": "Représentation, rencontre, transformation ; dimensions analytiques, non hiérarchie."
+    },
+    {
+      "id": "GR-M35",
+      "title": "Je-Je et attention",
+      "terms": [
+        "GR84",
+        "GR94",
+        "GR77",
+        "GR86"
+      ],
+      "spec": "Deux dimensions d'une expérience ; aucune entité séparée ni état prescrit."
+    },
+    {
+      "id": "GR-M36",
+      "title": "Essence et devenir : confrontation",
+      "terms": [
+        "GR85",
+        "GR92",
+        "GR14",
+        "GR83"
+      ],
+      "spec": "Distinguer horizon de l'origine et production de singularités ; contraste Atlas à approfondir par Deleuze, pas assimilation."
+    },
+    {
+      "id": "GR-M37",
+      "title": "Contact sans fusion",
+      "terms": [
+        "GR87",
+        "GR22",
+        "GR67",
+        "GR72"
+      ],
+      "spec": "Trajectoires distinctes, zone de rencontre possible, droit au refus."
+    },
+    {
+      "id": "GR-M38",
+      "title": "Approfondir et monter",
+      "terms": [
+        "GR90",
+        "GR91",
+        "GR69",
+        "GR74"
+      ],
+      "spec": "Version, coupe, réorganisation et reprise ; distinction de la verticalité spirituelle."
+    },
+    {
+      "id": "GR-M39",
+      "title": "Traditions et transmission",
+      "terms": [
+        "GR88",
+        "GR89",
+        "GR92",
+        "GR86"
+      ],
+      "spec": "Contextes, transmission, transformation artistique ; aucune extraction de rite sans consentement et contexte."
+    },
+    {
+      "id": "GR-M40",
+      "title": "Du cadre de rencontre à la vie quotidienne",
+      "terms": [
+        "GR95",
+        "GR96",
+        "GR87",
+        "GR72"
+      ],
+      "spec": "Lieu temporaire, expérience choisie, retour ; transfert hypothétique et droit au retrait."
+    },
+    {
+      "id": "GR-M41",
+      "title": "Habitude et variation perceptive",
+      "terms": [
+        "GR97",
+        "GR98",
+        "GR67",
+        "GR88"
+      ],
+      "spec": "Milieu, habitudes, variation, retour d'expérience ; pas de perception pure postulée."
+    },
+    {
+      "id": "GR-M42",
+      "title": "Silence, mouvement et solitude",
+      "terms": [
+        "GR99",
+        "GR100",
+        "GR101",
+        "GR84"
+      ],
+      "spec": "Distinguer observable et vécu ; coexistence de l'activité, du repos subjectif et de l'autonomie."
+    },
+    {
+      "id": "GR-M43",
+      "title": "Du vécu à la question d'objectivité",
+      "terms": [
+        "GR102",
+        "GR103",
+        "GR89",
+        "GR16"
+      ],
+      "spec": "Témoignage, observation, hypothèse, validation indépendante ; pas de passage automatique."
+    },
+    {
+      "id": "GR-M44",
+      "title": "Irvine : de l'individuel au collectif",
+      "terms": [
+        "GR104",
+        "GR17",
+        "GR90",
+        "GR91"
+      ],
+      "spec": "Propositions individuelles, composition et coordination ; Main Action distincte de l'Action tardive."
+    },
+    {
+      "id": "GR-M45",
+      "title": "Apprendre et devenir autonome",
+      "terms": [
+        "GR105",
+        "GR106",
+        "GR86",
+        "GR64"
+      ],
+      "spec": "Tâche, essai, retour, nouvelle proposition ; aide disponible et droit à l'arrêt."
+    },
+    {
+      "id": "GR-M46",
+      "title": "Action et associations",
+      "terms": [
+        "GR107",
+        "GR108",
+        "GR63",
+        "GR04"
+      ],
+      "spec": "Deux colonnes facultatives ; distinguer repères concrets et associations sans dévoilement imposé."
+    },
+    {
+      "id": "GR-M47",
+      "title": "Rigueur sans coercition",
+      "terms": [
+        "GR109",
+        "GR26",
+        "GR35",
+        "GR72"
+      ],
+      "spec": "Conditions de confiance et limites protectrices ; distinguer témoignage favorable et sécurité attestée."
+    }
+  ],
+  "sources": [
+    {
+      "id": "G1",
+      "title": "Grotowski, Towards a Poor Theatre (article de 1965), trad. T. K. Wiewiorowski, recueil 1968",
+      "url": "https://api.pageplace.de/preview/DT0400.9781136745867_A23879595/preview-9781136745867_A23879595.pdf",
+      "status": "Aperçu éditorial : captures PDF indices 15–25, pp.15–25, 11 pages consécutives lues, p.26 blanche ; article complet dans cet aperçu, pas recueil complet. Préface Brook p.13 consultée isolément."
+    },
+    {
+      "id": "G2",
+      "title": "Institut Grotowski, Towards a Poor Theatre",
+      "url": "https://grotowski.net/en/encyclopedia/towards-poor-theatre",
+      "status": "l.14–25, architecture du recueil et attribution des contributions ; notice secondaire."
+    },
+    {
+      "id": "G3",
+      "title": "Institut Grotowski, Paratheatre",
+      "url": "https://grotowski.net/en/encyclopedia/paratheatre",
+      "status": "l.15–34 lues ; dates débattues et réévaluation tardive. V2b2 : l.18–26,28–34 recontrôlées."
+    },
+    {
+      "id": "G4",
+      "title": "Institut Grotowski, Theatre of Sources",
+      "url": "https://grotowski.net/en/encyclopedia/theatre-sources",
+      "status": "l.16–24,30,35–39 par fenêtres ; textes de Grotowski repérés, non lus. V2b2 : l.16–24 recontrôlées ; texte primaire G20 consulté par fenêtres."
+    },
+    {
+      "id": "G5",
+      "title": "Institut Grotowski, Objective Drama",
+      "url": "https://grotowski.net/en/encyclopedia/objective-drama",
+      "status": "l.16–47 lues ; programme, participants, Main Action, bibliographie Wolford ; rapport original non lu. V2b2 : l.16–31 et 35–47 recontrôlées ; rapport original toujours non lu."
+    },
+    {
+      "id": "G6",
+      "title": "Institut Grotowski, Art as vehicle",
+      "url": "https://grotowski.net/en/encyclopedia/art-vehicle",
+      "status": "l.15–23 ; repères Performer et texte tardif, Workcenter."
+    },
+    {
+      "id": "G7",
+      "title": "Richards, At Work with Grotowski on Physical Actions, Routledge 1995, e-library 2004 ; appendice de Grotowski",
+      "url": "https://kasimtiyatrosu.wordpress.com/wp-content/uploads/2019/02/at-work-with-grotowski-on-physical-actions.pdf",
+      "status": "Témoin numérique non authentifié, pas de redistribution. Sommaire, préface (capture 8), appendice : captures 130,132–135 (pp.120,122–125), extraction l.1190–1237,1238–1279,1293–1325 par fenêtres. Livre et appendice non intégralement lus. V2a3 : relecture ciblée l.4346–4426, capture 133 (p.123), distinction montage et mémoire, racine commune dans lecture de Jean de la Croix. Pas de nouvelle couverture continue. V2b3a : sommaire PDF indice 7, préface indices 8–10, pp.3–17 indices 13–27 parcourus par captures, indices 12 et 28 blancs. 21 captures réussies ; 15 pages du corps, 3 de préface (dont post-scriptum), deux blancs, un sommaire. Deux chapitres complets sur douze. Témoin non authentifié, pas de redistribution."
+    },
+    {
+      "id": "G8",
+      "title": "Routledge, Towards a Poor Theatre, sommaire officiel",
+      "url": "https://www.routledge.com/Towards-a-Poor-Theatre/Barba-Grotowski/p/book/9780203819814",
+      "status": "14 contributions identifiées, recoupées avec G1 capture indice 7 ; pas de texte intégral fourni."
+    },
+    {
+      "id": "G9",
+      "title": "Grotowski et Barba, Actor's Training (1959–1962), aperçu Perlego",
+      "url": "https://www.perlego.com/book/1609239/towards-a-poor-theatre-pdf",
+      "status": "l.104–118 introduction rétrospective complète, l.119–196 aperçu partiel des exercices physiques. Texte anglais public ; aucune souscription ni lecture complète du chapitre."
+    },
+    {
+      "id": "G10",
+      "title": "Hacia un teatro pobre, traduction espagnole Margo Glantz, Siglo XXI",
+      "url": "https://bibliodigitalonline.wordpress.com/wp-content/uploads/2020/06/jerzy-grotowski-hacia-un-teatro-pobre.pdf",
+      "status": "Témoin numérisé non authentifié ; captures indices 0,94,98,101,139,146,187 (couverture, pp.87,91,94,132,139, passage Bablet sur respiration). Extraction limitée à 2500 lignes, ordre des pages parfois perturbé ; fenêtres l.226–243,925–969,984–997,1724–1789,2369–2417,2423–2457. Pas de lecture continue du recueil ni des chapitres ; pas de redistribution. V2a2 : captures indices 22–58,60–68 (46 réussies, dont 44 pages imprimées 21–64 et deux planches ; indice 59 échoué deux fois, planche intercalée entre pp.56–57). Trois contributions textuelles complètes : Barba pp.21–48, Kattan pp.49–54, Flaszen pp.55–64. Pas de collation polonaise/française ni consultation de la représentation filmée. V2a3 : indices 69–101, 33 captures réussies, dont 29 pages textuelles pp.65–93 (70–77,80–100), trois planches 69,78,79, ouverture entraînement p.94 indice 101. Barba Dr Faustus pp.65–74, Flaszen Prince constant pp.75–77, Grotowski Artaud pp.78–87 et Exploration méthodique pp.88–93 complets en espagnol. V2a4a : indices 101–145, 44 captures réussies (35 pages de texte pp.94–120,131–138, neuf planches insérées aux positions 121–130), indice 134 échoué deux fois. Texte 1959–1962 complet. Marijnen 1966 : captures ciblées 146–148,155,160,165,167,170,175,180,182 (10 pages de texte pp.139–141,148,158,160,163,168,171,173, une planche indice 160) ; OCR l.2387–2394, 2432–2578,2593–2662,2678–2750,4247–4250 et passages de raccord. 1966 incomplet. V2a4b : captures Bablet indices 183–193 tous consultés, ordre matériel 174,176,175,178,177,180,179,182,181,183,184 réordonné ; texte complet pp.174–184, note de p.174 partiellement rognée mais extraction disponible. Marijnen fenêtres ciblées pp.140–146,150–152,158–165,168–173, p.173 contrôlée visuellement ; pas de collation de toutes les pages et planches ; p.161 bas de page tronqué dans extraction. Aucun original français/polonais collationné. V2a4c : toutes les 37 positions PDF 146–182 contrôlées visuellement, dont 31 pages textuelles (139–143,145–152,154–155,158–173), six positions illustrées sans texte courant (151,160,163,164,176,177). Les marges inférieures de pp.140,160,161 sont rognées, OCR de raccord lui aussi incomplet (l.3898–3924) ; figures photographiques 80–92 non intégralement visibles dans le témoin (indice 176 bas coupé, 177 fig.93). Chapitre parcouru en continu sur le témoin disponible, non collation intégrale. Pas de reproduction des figures. V2a5 : indices 194–244 demandés (51 positions), 49 captures réussies ; 201 (p.192) et 202 (planche fig.97) échouées deux fois. p.192 parcourue par extraction l.4716–4743 ; planche 202 non vue, légende OCR seulement. Planche 203 fig.98 vue. Skara pp.185–199 ; rencontre américaine pp.200–212 (indices 212–223, inversion 201/202, 207/208,209/210 ; ouverture indice 211) ; déclaration pp.213–222 (224–233) ; Glantz pp.223–233 (234–244, inversions 227/228). Marges de plusieurs pages rognées (notamment 190,208,209,224,228,232), non collation intégrale. Appendice publié initialement le 23/10/1968 selon note p.223. Sommaire G1 et éditeur contrôlés. Paratexte seulement repéré via extraction pp.1–4, préface non recontrôlée entièrement."
+    },
+    {
+      "id": "G11",
+      "title": "L'Arche, Écrits I (1954–1969), édition Mario Biagini avec Michelle Kokosowski, 2023",
+      "url": "https://www.arche-editeur.com/livre/ecrits-volume-i-1954-1969-728",
+      "status": "Notice éditeur l.75–93 ; 608 pages, ISBN 9782381980454, traduction Marie-Thérèse Vido-Rzewuska depuis le polonais. Nouvelle traduction des textes de Grotowski du recueil, pas garantie d'inclure toutes les contributions des collaborateurs. Aucun volume acheté ni lu."
+    },
+    {
+      "id": "G12",
+      "title": "Institut Grotowski — The Tragical History of Dr Faustus",
+      "url": "https://grotowski.net/en/encyclopedia/tragical-history-dr-faustus",
+      "status": "l.22–38 et 148–153 : dispositif, tentative partielle d'acte total avec Cynkutis, difficulté de répétabilité ; reconstruction secondaire, fragments filmés non visionnés."
+    },
+    {
+      "id": "G13",
+      "title": "Institut Grotowski — The Constant Prince",
+      "url": "https://grotowski.net/en/encyclopedia/constant-prince-ksiaze-niezlomny",
+      "status": "l.16–25,33–41,52–54 : création à deux voies, scénographie Gurawski, versions et archives ; film de 1967 associé au son de 1966, non visionné."
+    },
+    {
+      "id": "G14",
+      "title": "Embodied Memory: Body-Memory in the Performance Research of Jerzy Grotowski",
+      "url": "https://www.cambridge.org/core/journals/new-theatre-quarterly/article/abs/embodied-memory-bodymemory-in-the-performance-research-of-jerzy-grotowski/EFD94C040730A1F5AA9498B2847E7D9C",
+      "status": "Résumé universitaire seulement ; pas de lecture intégrale ni source primaire."
+    },
+    {
+      "id": "G15",
+      "title": "Grotowski, Performer, traduction Thomas Richards",
+      "url": "https://cld.pt/dl/download/281447b8-d32a-4818-b7b5-0c0eecbfee52/Performer.pdf?download=true",
+      "status": "Extraction l.0–98 parcourue, note finale incluse ; version non authentifiée ; trois captures demandées 0–2 échouées 502, pagination non confirmée. Pas de collation française."
+    },
+    {
+      "id": "G16",
+      "title": "Grotowski, Tu es le fils de quelqu'un, TDR 31(3), 1987, pp.30–41, trad. Jacques Chwat, rév. Ronald Packham",
+      "url": "https://www.scribd.com/document/843288589/Grotowski-Tuesle-1987",
+      "status": "Témoin OCR tiers : fenêtres l.63–686 parcourues, texte pp.30–40 et notice p.41 ; marges tronquées notamment pp.30,38 et défauts OCR. Pas de fac-similé contrôlé ni version Sourcebook collationnée."
+    },
+    {
+      "id": "G17",
+      "title": "Institut Grotowski — bibliographie des textes",
+      "url": "https://grotowski.net/en/toolkit/bibliographies/texts-jerzy-grotowski?page=3",
+      "status": "Repères d'édition Performer, Workcenter 1988 pp.36–41 (anglais Richards), conférence Florence 1985 et éditions ultérieures ; notice bibliographique seulement."
+    },
+    {
+      "id": "G18",
+      "title": "Teatro di Nessuno — extrait Tu es le fils de quelqu'un, via Richards",
+      "url": "https://www.teatrodinessuno.it/doc/grotowski-dilettantismo/",
+      "status": "Extrait italien ciblé l.223–263 sur approfondissement et montage, non collation intégrale."
+    },
+    {
+      "id": "G19",
+      "title": "L'Ethnographie — Retour aux sources par le détour en Occident",
+      "url": "https://revues.mshparisnord.fr/ethnographie/index.php?id=102",
+      "status": "Passages ciblés l.62–73 et notes 10–16 : citations françaises, contexte U-Theatre ; étude non lue intégralement."
+    },
+    {
+      "id": "G20",
+      "title": "The Grotowski Sourcebook, Schechner et Wolford, ch.23 Holiday et ch.27 Theatre of Sources",
+      "url": "https://pdfcoffee.com/grotowski-pdf-free.html",
+      "status": "Transcription HTML tierce, non authentifiée, sans pagination vérifiée. Holiday : fenêtres ciblées l.1453–1514 ; Theatre of Sources : fenêtres ciblées l.1699–1791 ; passages des sections I–VIII, sans prétention de lecture continue ni de collation des versions. Notice éditoriale l.212–213 et commentaire l.1924–1930. Pas de reproduction des textes."
+    },
+    {
+      "id": "G21",
+      "title": "Institut Grotowski — Holiday",
+      "url": "https://grotowski.net/en/encyclopedia/holiday",
+      "status": "l.15–25 : définition, contexte, repères bibliographiques, notice secondaire."
+    },
+    {
+      "id": "G22",
+      "title": "Lisa Wolford — Grotowski's Objective Drama Research (1996)",
+      "url": "https://books.google.com/books/about/Grotowski_s_Objective_Drama_Research.html?id=z9uHTXksF-8C",
+      "status": "Notice bibliographique seulement ; ouvrage non lu."
+    }
+  ],
+  "partitions": [
+    {
+      "id": "GR-P01",
+      "status": "reprise de la partition historique VI, non ajout applicatif",
+      "title": "L'objet qu'on ne veut pas laisser tomber",
+      "description": "Conserver situation et phrase ; retirer une consigne ou modifier une distance ; comparer l'adresse, la précision et la composition.",
+      "limits": "Aucune expérience intime requise, aucune épreuve imposée."
+    },
+    {
+      "id": "GR-P02",
+      "status": "reprise de l'enquête X",
+      "title": "Distinguer l'obstacle et l'appui",
+      "description": "Trois actions accessibles ; ajuster un paramètre de situation ; tester aussi une modification de la tâche plutôt que d'attribuer toute difficulté à l'acteur.",
+      "limits": "Retrait possible, pas de reproduction d'entraînement historique."
+    }
+  ],
+  "coverage": {
+    "article": "G1 pp.15–25 complètes dans aperçu ; recueil entier non lu",
+    "late": "G7 passages ciblés, pp.120,122–125 visuellement contrôlées ; livre Richards non lu intégralement ; V2b1 G15 extraction anglaise complète disponible, capture impossible ; G16 TDR pp.30–40 parcourues par OCR avec lacunes, p.41 notice ; deux textes étudiés sans collation complète. ; V2b2 : Holiday et Theatre of Sources consultés par fenêtres HTML ; Objective Drama notices secondaires, rapport et Wolford non lus. ; V2b3a Richards préface et pp.3–17 parcourues visuellement, 2/12 chapitres.",
+    "debt": [
+      "Richards : texte continu et appendice entier",
+      "Productions et archives, contrepoints historiques et éthiques",
+      "Marijnen : collation des marges pp.140,160,161 et photographies 80–92 dans autre édition ; planches anciennes indices 59 et 134.",
+      "G10 collation des marges et planches manquantes 59,134,202, série 80–92 ; p.192 capture inaccessible, OCR disponible ; paratexte à collationner ; dialogue américain intégral TDR 13(1) non consulté.",
+      "Performer : fac-similé, texte français et version définitive ; Tu es le fils : marges OCR et version Europe 1989 / Sourcebook ; Theatre of Sources et Holiday : primaires à obtenir.",
+      "Holiday et Theatre of Sources : obtenir édition paginée et collation intégrale des versions ; Wandering Towards a Theatre of Sources non lu ; Objective Drama Research and Development Report et Wolford 1996 non lus."
+    ],
+    "next": "V2b3b : Richards pp.19–48 (atelier Objective Drama, New York, Hunter College, Botinaccio), puis année Irvine et Workcenter ; appendice en continu. V3 suspendue.",
+    "recBook": {
+      "edition": "Routledge 2002, pagination du sommaire G1",
+      "sections": [
+        [
+          "Information",
+          9,
+          "repère"
+        ],
+        [
+          "Préface Brook",
+          11,
+          "p.13 V1 seulement"
+        ],
+        [
+          "Towards a Poor Theatre",
+          15,
+          "pp.15–25 V1 continu"
+        ],
+        [
+          "The Theatre's New Testament",
+          27,
+          "G10 pp.21–48, intégralité du texte espagnol"
+        ],
+        [
+          "Theatre is an Encounter",
+          55,
+          "G10 pp.49–54, intégralité du texte espagnol"
+        ],
+        [
+          "Akropolis",
+          61,
+          "G10 pp.55–64, intégralité du texte espagnol ; planche indice 59 inaccessible"
+        ],
+        [
+          "Dr Faustus",
+          79,
+          "G10 pp.65–74 texte complet espagnol"
+        ],
+        [
+          "The Constant Prince",
+          97,
+          "G10 pp.75–77 texte complet espagnol"
+        ],
+        [
+          "He Wasn't Entirely Himself",
+          117,
+          "G10 pp.78–87 texte complet espagnol"
+        ],
+        [
+          "Methodical Exploration",
+          127,
+          "G10 pp.88–93 texte complet espagnol"
+        ],
+        [
+          "Actor's Training 1959–1962",
+          133,
+          "G10 pp.94–120 et 131–138 (35 pages textuelles, chapitre complet ; 9/10 planches consultées, indice 134 manquant)"
+        ],
+        [
+          "Actor's Training 1966",
+          175,
+          "G10 indices 146–182 tous consultés ; 31 pages textuelles parcourues, 6 positions illustrées ; lacunes de marge pp.140,160,161, photos 80–92 non intégralement visibles"
+        ],
+        [
+          "The Actor's Technique",
+          205,
+          "G10 pp.174–184 texte continu contrôlé par 11 captures ; ordre des pages corrigé"
+        ],
+        [
+          "Skara Speech",
+          225,
+          "G10 pp.185–199 parcourues ; p.192 OCR seulement, planche fig.97 inaccessible, fig.98 vue"
+        ],
+        [
+          "American Encounter",
+          243,
+          "G10 pp.200–212 parcourues, inversions de scan corrigées ; extrait publié du dialogue complet TDR, non collation de l'entretien intégral"
+        ],
+        [
+          "Statement of Principles",
+          255,
+          "G10 pp.213–222, dix articles I–X parcourus visuellement"
+        ]
+      ],
+      "newContinuousEnglishPages": 0,
+      "note": "14/14 contributions du sommaire anglais parcourues sur témoins accessibles : 199 pages textuelles cumulées (11 G1 anglais + 188 G10 espagnol), dont pages aux marges rognées et p.192 OCR seulement. Pas de collation intégrale. Appendice Glantz 11 pages supplémentaires hors décompte, soit 210 pages avec appendice.",
+      "spanishContinuous": {
+        "edition": "Siglo XXI Margo Glantz, 1992",
+        "printedPages": "21–120,131–143,145–152,154–155,158–222",
+        "count": 188,
+        "pdfIndices": "22–57,60–67,70–77,80–127,138–145 ; planches 59 et 134 inaccessibles, autres consultées ; 183–193 ; 146–182 (37 positions, lacunes de marge et série photo) ; 194–233 (201 OCR, 202 planche non vue)",
+        "completeContributions": 13,
+        "note": "Couverture continue du témoin, pas intégralité matérielle ; 1966 comporte des lacunes de scan."
+      },
+      "appendix": {
+        "title": "Entretien Margo Glantz",
+        "pages": "223–233",
+        "count": 11,
+        "indices": "234–244",
+        "status": "parcouru, marges rognées ; hors 14 contributions"
+      }
+    },
+    "richards": {
+      "edition": "Routledge 1995, e-library 2004",
+      "sections": [
+        [
+          "Stanislavski and Grotowski",
+          3,
+          "pp.3–8 parcourues"
+        ],
+        [
+          "Ryszard Cieslak at Yale",
+          9,
+          "pp.9–17 parcourues, p.18 blanche"
+        ],
+        [
+          "Workshop at Objective Drama",
+          19,
+          "à lire"
+        ],
+        [
+          "In New York",
+          25,
+          "à lire"
+        ],
+        [
+          "Hunter College",
+          29,
+          "à lire"
+        ],
+        [
+          "Botinaccio",
+          33,
+          "à lire"
+        ],
+        [
+          "One Year in Objective Drama",
+          49,
+          "à lire"
+        ],
+        [
+          "Workcenter",
+          71,
+          "à lire"
+        ],
+        [
+          "Beginning Stages",
+          83,
+          "à lire"
+        ],
+        [
+          "Impulses",
+          93,
+          "à lire"
+        ],
+        [
+          "Realistic Actions",
+          101,
+          "à lire"
+        ],
+        [
+          "Conclusion",
+          105,
+          "à lire"
+        ]
+      ],
+      "continuousPages": 15,
+      "prefacePages": 3,
+      "appendix": "passages ciblés antérieurs ; texte continu à lire"
+    }
+  }
+}
