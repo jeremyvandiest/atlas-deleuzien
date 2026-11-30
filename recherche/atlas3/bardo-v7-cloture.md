@@ -1,0 +1,6 @@
+# T07 — Bardo V7 : clôture éditoriale et fusion
+30 novembre 2026. PR #12 fusionnée avec le commit 433f9695d062d94ed0b1240314d5100d70f5be06. Les deux fichiers atlas3-reader.js (blob 3d4c6131a8cb1586a880912ca33ac536e0db96cc) et service-worker.js (blob 024b21f5cef06c8747dd0c479cb35ab1c6e70c33) ont été vérifiés sur main ; ils correspondent à la branche auditée. Les deux commits documentaires intervenus sur main depuis la base commune sont préservés. Aucun changement Atlas 1/2, ni champ interne V1.9. Cache v10-75.
+
+Déploiement Pages run 46409546616 pour le commit de fusion : completed, conclusion success au moment du contrôle. Aucun test du site publié dans Safari/iPhone ni du cache réel. V6 : Chromium montage isolé, 15 SVG, 75 contrôles de largeur, 373 modales et navigation simulée. Les 53 autres cartes demeurent textuelles. Pas de validation humaine des partitions.
+
+Clôture éditoriale sur corpus accessible, non documentaire intégrale. Natural Liberation 83/194, lectures comparatives ciblées et collation tibétaine non définitive. V4 et V6 conservés. Prochaine unité T08 Grotowski : auditer le dossier existant avant ajout, distinguer les cinq périodes et la transmission ; aucune nouvelle recherche Grotowski réalisée dans cette unité.
