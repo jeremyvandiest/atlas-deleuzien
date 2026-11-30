@@ -1,0 +1,17 @@
+# T07 — Bardo V6 : audit graphique et régression
+30 novembre 2026. Branche atlas3-t07-bardo-v5, dernier commit applicatif cf9ea728125358bc2cba758809a4dbd27bb1d18e. Dossier V4 conservé ; aucune nouvelle lecture primaire.
+
+## Corrections
+- M01 distingue sélection textuelle et histoire éditoriale ; M08 relie les trois aspects sans causalité ; M37 ne présente plus les dimensions comme étapes obligatoires ; M59 distingue stabilité et clarté sur deux axes qualitatifs ; M60 maintient les deux registres ; M30 sépare phénomène, sens et validité ; M36 ajoute situation, voix et partenaire ; M50 rétablit les six dimensions du rôle ; M26 distingue les quatre puissances traditionnelles de la lecture éthique Atlas ; M65 sépare les deux ordres et la question de durée. M56 reste un schéma générique de correspondances situées, à lire avec les notices sourcées, non inventaire iconographique. X01–03 : opérations/dimensions reliées sans ordre obligatoire. Traits et légendes M37/M50/X01/X02 corrigés après inspection à 390 px. Commits dacd23a78d92b0ef9f27e1ede6570c9fb6127ef1 et cf9ea728125358bc2cba758809a4dbd27bb1d18e.
+- 31 occurrences de SVG ramenées à 15 figures uniques. 16 boutons pointent vers 12 figures historiques canoniques ; galerie conserve les notices et descriptions. Aucun identifiant HTML du corps Bardo en double.
+
+## Contrôle graphique
+Chromium 144.0.7559.96 : montage local des 15 SVG avec primitives et styles communs reproduits ; les 15 empreintes FNV-1a du contenu intérieur des SVG correspondent exactement au rendu généré par les scripts GitHub. Largeurs 320, 390, 540, 768, 1024 px, chacune 15 figures : zéro débordement horizontal du montage, zéro texte hors viewBox et zéro texte hors boîte SVG groupée selon getBBox. Texte minimal apparent : 12,43 / 14,57 / 14,57 / 18,43 / 18,43 px. Inspection visuelle de la planche complète 390 px avant et après corrections. Le montage est isolé, pas le shell complet de l'application ; DNS GitHub indisponible depuis le conteneur. Pas de contrôle Safari/iPhone, ni CacheStorage réel, ni Pages.
+Empreintes : M01 1b08e827 ; M02 2970e0ae ; M65 9479c858 ; M08 48a86b51 ; M37 bd0c84f ; M60 c00ecce5 ; M59 9b8499aa ; M30 d70975a9 ; M56 f8985c67 ; M36 bab75a4 ; M50 e9529509 ; M26 207a0d20 ; X01 5adcbd9d ; X02 1a50cad1 ; X03 f06e285d.
+
+## Régression fonctionnelle
+Scripts réels du dépôt avec shell, DOM, focus et navigation simulés ; syntaxe lecteur et service worker compilée. 373 modales ouvertes/fermées, retour de focus simulé : Bardo 135, Schmitz 32, Stern 46, Simondon 42, Von Franz 40, Hillman 40, Michaux 38. 115 occurrences SVG au total dans les sept pages (15+16+13+17+18+18+18). 8 chapitres Bardo, 23 identifiants uniques, 16 liens vers figures vérifiés par simulation de jumpToSection, 6 destinations et retours, portail et alias identiques. Ces tests ne prouvent pas l'absence de régression dans un vrai navigateur.
+Comparaison main/branche : seuls atlas3-reader.js et service-worker.js modifiés côté application. Atlas 1/2 et fondations inchangés.
+
+## Décision et limites
+V6 achevée pour le périmètre isolé vérifié. 15 SVG et 53 repères conceptuels textuels : pas de génération automatique de figures supplémentaires, qui risquerait de donner des relations arbitraires. V7 : fusion sur validation, puis confirmer Pages, navigation réelle mobile et cache ; conserver les dettes V2/V3/V4 (Natural Liberation 83/194 pages continues selon cahiers antérieurs). Aucune lecture intégrale nouvelle ni validation empirique des partitions. Ne pas présenter V6 comme audit complet du navigateur réel.
