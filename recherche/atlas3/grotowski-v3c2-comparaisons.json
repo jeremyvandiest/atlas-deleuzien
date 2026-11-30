@@ -1,0 +1,880 @@
+{
+  "version": "T08-V3c2",
+  "base": {
+    "registry": "df828e6be6934891a28a28200d4a980a09b69767",
+    "previous": "158749348f0f52adcb06dac21e31d695720c4922",
+    "architecture": "412d9e0310798fb30a5dc3cd2f71daeffcf57f96"
+  },
+  "status": "Sept confrontations nouvelles et audit de navigation ; aucune intégration",
+  "comparisons": [
+    {
+      "id": "GR-X01a",
+      "title": "Répétition et théâtre : la différence ne vient pas après",
+      "terms": [
+        "GR04",
+        "GR42",
+        "GR61",
+        "GR125"
+      ],
+      "sources": [
+        "D01",
+        "D02",
+        "D03",
+        "G7",
+        "G10"
+      ],
+      "grotowski": "La partition garde des repères tandis que l'adresse et l'engagement se renouvellent (G10 pp.181–182 ; G7 pp.85–91).",
+      "deleuze": "L'introduction oppose généralité et répétition singulière et distingue le théâtre de la répétition de l'apprentissage du rôle (D01 pp.8–11 ; D02 l.188–197). La répétition n'est pas une série de variantes d'un original identique.",
+      "tension": "La partition est un dispositif de métier ; la répétition deleuzienne est un problème ontologique. La variation visible ne suffit pas à définir la différence en elle-même.",
+      "atlas": "Comparer deux reprises sans compter les nouveautés : quels rapports ont rendu possible une autre action ?"
+    },
+    {
+      "id": "GR-X01b",
+      "title": "Impulsion, intensité et individuation : trois plans",
+      "terms": [
+        "GR03",
+        "GR129",
+        "GR120",
+        "GR122",
+        "GR119"
+      ],
+      "sources": [
+        "D02",
+        "D03",
+        "D07",
+        "G1",
+        "G7",
+        "G10"
+      ],
+      "grotowski": "Les textes oscillent entre non-séparation de l'impulsion et de l'acte et description d'une amorce du mouvement (G1 p.16 ; G7 pp.93–98).",
+      "deleuze": "Le problème de l'individuation excède l'individu constitué (D03 l.540–547). L'intensité est une détermination différentielle liée à la genèse du sensible, non le degré d'une émotion (chap. V, repère secondaire D07).",
+      "tension": "Une impulsion observable ou éprouvée ne constitue pas une intensité individuante au sens philosophique. Le virtuel n'est ni une intention cachée ni un répertoire d'actions possibles déjà formées.",
+      "atlas": "Distinguer ce que le corps fait, ce qui est éprouvé et l'hypothèse portant sur la genèse d'une forme. La collation des chapitres IV–V reste à effectuer."
+    },
+    {
+      "id": "GR-X01c",
+      "title": "Via negativa et puissance : soustraire pour composer",
+      "terms": [
+        "GR02",
+        "GR19",
+        "GR64",
+        "GR72",
+        "GR93"
+      ],
+      "sources": [
+        "D04",
+        "G1",
+        "G10"
+      ],
+      "grotowski": "L'enquête sur les entraves ne supprime pas le métier ; une difficulté peut demander un appui ou une modification de situation (G1 pp.16–18 ; G10 pp.162–163).",
+      "deleuze": "Dans le cours du 20 janvier 1981, la capacité se découvre et se construit dans l'expérimentation des rapports, notamment en se retirant de situations qui ne conviennent pas (D04 l.506–510).",
+      "tension": "Une via negativa interprétée comme dévoilement d'une capacité déjà complète diffère d'une genèse relationnelle. Une limite protectrice n'est pas un défaut à éliminer.",
+      "atlas": "Choisir entre modifier la tâche, acquérir un moyen, modifier le cadre ou ne pas poursuivre. Évaluer les ressources nouvelles, pas l'endurance."
+    },
+    {
+      "id": "GR-X01d",
+      "title": "Essence singulière et immanence : rectifier une opposition trop simple",
+      "terms": [
+        "GR85",
+        "GR88",
+        "GR14",
+        "GR83",
+        "GR92"
+      ],
+      "sources": [
+        "D06",
+        "G15",
+        "G16",
+        "G7"
+      ],
+      "grotowski": "Performer distingue l'essence de l'acquis social et ouvre une recherche de l'origine ; l'appendice décrit une verticalité spirituelle (G15 l.19–39,62–89 ; G7 pp.125–130).",
+      "deleuze": "Le texte de 1995 parle lui aussi d'essence singulière, mais à propos d'une vie impersonnelle, non de l'identité secrète d'un moi. L'immanence n'est pas rapportée à un terme extérieur (D06 l.45–85).",
+      "tension": "Ne pas opposer mécaniquement essence et devenir. La vraie divergence porte sur le statut de la singularité, de l'origine et du critère de transformation. Ne pas réduire non plus Grotowski à une transcendance explicitement systématisée.",
+      "atlas": "Demander ce qui devient possible dans des rapports nouveaux, sans présupposer un moi originel ni nier la portée spirituelle historique du projet."
+    },
+    {
+      "id": "GR-X01e",
+      "title": "Bloc de sensations et siège du montage",
+      "terms": [
+        "GR13",
+        "GR74",
+        "GR73",
+        "GR113",
+        "GR138"
+      ],
+      "sources": [
+        "D05",
+        "G7",
+        "G10"
+      ],
+      "grotowski": "Le siège du montage distingue des compositions orientées vers le public et celles principalement orientées vers les pratiquants. Leur coexistence demeure une question ouverte (G7 pp.119–125,132–133).",
+      "deleuze": "Avec Guattari, il attribue au composé artistique une consistance irréductible aux perceptions et affections vécues du créateur et du public (D05 pp.163–164).",
+      "tension": "L'indépendance du bloc de sensations ne signifie pas indépendance matérielle absolue ; l'oeuvre dure avec son support. La transformation des doers ne garantit pas la consistance d'une oeuvre.",
+      "atlas": "Deux axes d'évaluation indépendants : qualités composées et possibilités ouvertes par la pratique. Ne pas convertir l'art en outil de développement personnel."
+    },
+    {
+      "id": "GR-X01f",
+      "title": "Je-Je et synthèses passives : la présence ne fonde pas nécessairement le sujet",
+      "terms": [
+        "GR84",
+        "GR77",
+        "GR118",
+        "GR94"
+      ],
+      "sources": [
+        "D02",
+        "D06",
+        "G15"
+      ],
+      "grotowski": "Le Je-Je désigne une présence qui accompagne l'action sans se réduire à l'auto-évaluation (G15 l.40–61).",
+      "deleuze": "Les synthèses passives et la multiplicité des petites contemplations rendent possible l'action et son sujet ; elles ne sont pas un exercice volontaire d'observation de soi (D02 pp.75–76, l.944–955).",
+      "tension": "Une attention cultivée et une condition constitutive de la temporalité ne sont pas du même ordre. Ne pas identifier le Je-Je à un témoin métaphysique chez Deleuze.",
+      "atlas": "Distinguer attention pratique, vécu de présence et conditions philosophiques de constitution de l'expérience."
+    },
+    {
+      "id": "GR-X04a",
+      "title": "Simondon — relation et genèse",
+      "terms": [
+        "GR04",
+        "GR122",
+        "GR124",
+        "GR128"
+      ],
+      "sources": [
+        "X08",
+        "G7"
+      ],
+      "analysis": "Simondon refuse de reconstruire la genèse à partir du seul individu constitué ; la relation participe à la constitution des termes (pp.297–298,312). Richards distingue exploration et stabilisation ainsi que deux voies de composition (pp.68–70,80–82). L'analogie porte sur la priorité de l'opération, non sur l'identité du processus. Une partition est un artefact artistique intentionnel ; la transduction n'est ni un algorithme de répétition ni un synonyme de créativité.",
+      "atlas": "Pour chaque version, décrire la modification conjointe de la tâche, des rapports et de la forme ; conserver les variantes."
+    },
+    {
+      "id": "GR-X04b",
+      "title": "Simondon — le transindividuel n'est pas la fusion",
+      "terms": [
+        "GR104",
+        "GR123",
+        "GR87",
+        "GR118"
+      ],
+      "sources": [
+        "X08",
+        "G7"
+      ],
+      "analysis": "La relation au collectif appartient à l'individuation et ne suppose pas des individus achevés (p.309). La transduction décrit une structuration progressive où une région constituée contribue à la suivante (p.313). Main Action coordonne des lignes autonomes ; cette technique n'établit pas à elle seule une individuation transindividuelle. La métastabilité n'est pas une injonction à rendre les participants instables.",
+      "atlas": "Composer deux propositions et noter les rapports nouveaux qu'elles rendent possibles, sans exiger d'état commun."
+    },
+    {
+      "id": "GR-X05a",
+      "title": "Schmitz — espace de localisation et espace éprouvé",
+      "terms": [
+        "GR60",
+        "GR98",
+        "GR118",
+        "GR73"
+      ],
+      "sources": [
+        "X09",
+        "G10",
+        "G7"
+      ],
+      "analysis": "Schmitz distingue l'espace de localisation des espaces sans surfaces, notamment du son, du silence et du geste (§3). Grotowski et Gurawski composent des positions, et Richards examine l'attention au milieu. Une disposition scénique mesurable ne détermine pas automatiquement la spatialité éprouvée. Les espaces sans surfaces ne désignent pas une dimension physique supplémentaire.",
+      "atlas": "Dans une pièce familière, distinguer la disposition des objets et la manière dont un silence, un son ou une distance se font sentir."
+    },
+    {
+      "id": "GR-X05b",
+      "title": "Schmitz — atmosphère sans émotion obligatoire",
+      "terms": [
+        "GR99",
+        "GR119",
+        "GR135",
+        "GR97"
+      ],
+      "sources": [
+        "X09",
+        "G7"
+      ],
+      "analysis": "Schmitz distingue atmosphères corporelles, émotionnelles et non émotionnelles (§§6–8,10 ; résumé). Le vécu de fatigue peut coexister avec un milieu animé. La recherche grotowskienne de disponibilité ne doit donc pas se réduire à reconnaître des émotions. Ne pas assimiler l'atmosphère de Schmitz à l'atmosphère jouée de Chekhov, ni traiter une qualité éprouvée comme preuve du vécu d'autrui.",
+      "atlas": "Proposer trois champs facultatifs dans le retour de pratique : état corporel, qualité du lieu, émotion éventuellement identifiable ; aucun score."
+    },
+    {
+      "id": "GR-X06a",
+      "title": "Hillman — pluralité des images et autonomie des figures",
+      "terms": [
+        "GR51",
+        "GR63",
+        "GR74",
+        "GR130"
+      ],
+      "sources": [
+        "X10",
+        "G10",
+        "G7"
+      ],
+      "analysis": "Hillman distingue la personnification de la réduction allégorique et attribue à la pluralité des figures une fonction de décentrement du moi (pp.31–34). Dans son registre du comme-si, il refuse de convertir les fictions en explications ultimes (pp.151–152). Grotowski travaille l'association et sa structuration scénique ; les figures d'une oeuvre ne sont pas nécessairement des entités psychiques. L'Atlas conserve l'ambiguïté imaginale, sans diagnostic ni croyance imposée.",
+      "atlas": "Faire varier les actions possibles d'une figure fictive avant toute interprétation ; ne pas demander ce qu'elle révèle de la biographie."
+    },
+    {
+      "id": "GR-X07a",
+      "title": "Hadot — exercice ponctuel et choix de vie",
+      "terms": [
+        "GR06",
+        "GR96",
+        "GR133",
+        "GR138"
+      ],
+      "sources": [
+        "X11",
+        "G7"
+      ],
+      "analysis": "Hadot distingue une pratique circonscrite et une disposition qui relève d'un choix de vie philosophique (entretien p.28). Grotowski oriente le montage vers les pratiquants mais conserve la spécificité du métier et de l'opus. Une séance artistique ne garantit pas une transformation durable ; l'exercice philosophique n'est pas réductible à la performance ni à une technique spirituelle universelle.",
+      "atlas": "Distinguer ce que la pratique rend possible pendant la séance et ce qui, librement, se poursuit dans une autre situation."
+    },
+    {
+      "id": "GR-X07b",
+      "title": "Hadot — lire, argumenter et se transformer",
+      "terms": [
+        "GR59",
+        "GR75",
+        "GR103",
+        "GR139"
+      ],
+      "sources": [
+        "X11",
+        "X12",
+        "G7"
+      ],
+      "analysis": "Hadot présente aussi la lecture rigoureuse et le déplacement du point de vue du chercheur comme travail sur soi (p.29). Cela écarte une opposition entre théorie inerte et pratique vivante. L'objectivité recherchée à Irvine n'est pas équivalente à la vertu d'objectivité dont parle Hadot. Le Théâtre du sentir peut faire de la lecture, de la discussion et de la correction d'une erreur des pratiques, sans exiger l'adhésion à une doctrine.",
+      "atlas": "Comparer une première interprétation à un passage source, expliciter ce qui a changé et ce qui demeure incertain."
+    }
+  ],
+  "sources": [
+    {
+      "id": "D01",
+      "title": "Deleuze, Différence et répétition (1968), introduction, traduction Paul Patton (1994), pp.8–11",
+      "url": "https://topologicalmedialab.net/xinwei/classes/readings/Deleuze/Difference-and-Repetition/English/DifferenceRepetition01.pdf",
+      "status": "Captures 0,5,6 réussies, pp.8–11 contrôlées ; lecture ciblée."
+    },
+    {
+      "id": "D02",
+      "title": "Deleuze, Difference and Repetition, traduction Patton",
+      "url": "https://static1.squarespace.com/static/619c221f6addfe04124c8b97/t/66b1351393c2f87f002b8518/1722889504635/Deleuze_Difference%2Band%2BRepetition%2Bby%2BGilles%2BDeleuze.pdf",
+      "status": "Extraction l.188–197,285–295,944–955,566–574 ; capture impossible (taille). Ne couvre pas le chapitre V en texte continu."
+    },
+    {
+      "id": "D03",
+      "title": "Deleuze, Différence et répétition, témoin français",
+      "url": "https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf",
+      "status": "Passages ciblés l.120–148,179–191,273–280,540–547,1006–1011 ; capture impossible (taille). Pas de collation intégrale."
+    },
+    {
+      "id": "D04",
+      "title": "Deleuze, cours sur Spinoza, 20 janvier 1981",
+      "url": "https://deleuze.cla.purdue.edu/lecture/lecture-07-0/",
+      "status": "Transcription universitaire anglaise, l.506–515, expérimentation et construction des capacités, lecture ciblée."
+    },
+    {
+      "id": "D05",
+      "title": "Deleuze et Guattari, What Is Philosophy?, chapitre 7, traduction Tomlinson et Burchell",
+      "url": "https://doubleoperative.com/wp-content/uploads/2009/12/deleuze-excerpt-from-what-is-philosophy.pdf",
+      "status": "Captures 0–2 réussies, pp.162–165 ; pp.163–164 centrales. p.165 annotée. Pas chapitre complet."
+    },
+    {
+      "id": "D06",
+      "title": "Deleuze, Immanence: A Life, traduction anglaise",
+      "url": "https://www.after1968.org/app/webroot/uploads/deleuze-immanence.pdf",
+      "status": "Extraction l.42–96, captures 0–1 échouées (timeout) ; texte partiel, pas édition française collationnée."
+    },
+    {
+      "id": "D07",
+      "title": "Stanford Encyclopedia of Philosophy, Gilles Deleuze",
+      "url": "https://plato.stanford.edu/archives/fall2020/entries/deleuze/",
+      "status": "Repérage secondaire des chapitres III–V, double genèse ; ne pas présenter comme lecture primaire du chapitre V."
+    },
+    {
+      "id": "X08",
+      "title": "Simondon, The Genesis of the Individual, in Incorporations, 1992",
+      "url": "https://www.columbia.edu/cu/arts/vad/critical_issues_on_art/Simondon.PDF",
+      "status": "Extraction l.51,164–207 ; captures indices 0,1,10,13,14 réussies (pp.297,298,309,312,313). Lecture ciblée, traduction anglaise, non collation de la thèse."
+    },
+    {
+      "id": "X09",
+      "title": "Schmitz, Atmospheric Spaces, Ambiances, 2016, traduction Margret Vince",
+      "url": "https://journals.openedition.org/ambiances/pdf/711",
+      "status": "Extraction §§3,5–8,10,15 et résumé ; capture indice 5 réussie ; indice 7 bloqué par Anubis ; HTML bloqué. Lecture ciblée."
+    },
+    {
+      "id": "X10",
+      "title": "Hillman, Re-Visioning Psychology, 1975, ch.1 et passage sur as-if",
+      "url": "https://davidbaker.net/wp-content/uploads/2025/01/Hillman-Revisioning-Psychology.pdf",
+      "status": "Extraction l.1679–1745,1789–1802,6377–6407 ; pp.31–34 et 151–152. Capture indice 46 échouée (taille 20,95 Mo) ; pagination textuelle non vérifiée visuellement."
+    },
+    {
+      "id": "X11",
+      "title": "Hadot et Davidson, L'enseignement des antiques, l'enseignement des modernes, entretien",
+      "url": "https://presses.ens.psl.eu/media/upload/9782728835683.pdf",
+      "status": "Extraction l.312–368 ; captures indices 27,29,30 réussies (pp.26,28,29), définition de l'exercice et lecture scientifique ; étude ciblée."
+    },
+    {
+      "id": "X12",
+      "title": "Hadot, Exercices spirituels, Annuaire EPHE",
+      "url": "https://www.persee.fr/doc/ephe_0000-0002_1974_num_88_84_17023",
+      "status": "Page 25 consultée : ouverture et citation de Friedmann ; pas lecture intégrale."
+    }
+  ],
+  "overlapAudit": [
+    {
+      "family": "Impulsion et action",
+      "entry": "GR03",
+      "related": [
+        "GR108",
+        "GR110",
+        "GR120",
+        "GR129"
+      ],
+      "decision": "Conserver : distinguer amorce, choix d'action, organicité ordinaire et orientation.",
+      "entries": [
+        {
+          "id": "GR03",
+          "title": "Impulsion",
+          "distinction": "Ni réflexe mesuré ni preuve d'un état intérieur."
+        },
+        {
+          "id": "GR108",
+          "title": "Précision de l'action plutôt que commande affective",
+          "distinction": "Ne pas garantir une émotion ni imposer d'évocation autobiographique ; précision et protection compatibles."
+        },
+        {
+          "id": "GR110",
+          "title": "Activité et action physique",
+          "distinction": "Ni mouvement sans valeur artistique ni définition universelle de l'action humaine."
+        },
+        {
+          "id": "GR120",
+          "title": "Organicité de l'action ordinaire",
+          "distinction": "Notion artistique située ; aucune loi biologique ni supériorité du comportement animal ou enfantin."
+        },
+        {
+          "id": "GR129",
+          "title": "Intention incarnée",
+          "distinction": "Le jeu de mots in/tension est une formulation de travail, non une étymologie probante ou un modèle musculaire universel."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Contact et rapport",
+      "entry": "GR22",
+      "related": [
+        "GR27",
+        "GR67",
+        "GR76",
+        "GR87",
+        "GR118"
+      ],
+      "decision": "Regrouper sous une famille ; distinguer structure, boucle, destinataire, refus et distribution de l'attention.",
+      "entries": [
+        {
+          "id": "GR22",
+          "title": "Contact et réciprocité",
+          "distinction": "Ni contact physique obligatoire ni simple réflexe."
+        },
+        {
+          "id": "GR27",
+          "title": "Partition de contact",
+          "distinction": "La répétition vivante n'est ni variation forcée ni recherche de confession."
+        },
+        {
+          "id": "GR67",
+          "title": "Boucle de contact",
+          "distinction": "Schéma heuristique, non modèle causal exhaustif ; aucun contact physique requis."
+        },
+        {
+          "id": "GR76",
+          "title": "Partenaire sûr",
+          "distinction": "Ni présence surnaturelle établie, ni thérapeute, ni personne réelle tenue de fournir une sécurité absolue ; trois renaissances = récit historique, pas stades validés."
+        },
+        {
+          "id": "GR87",
+          "title": "Contact et déconnexion",
+          "distinction": "Ni isolement prescrit ni rejet du collectif ; refus et consentement constitutifs du cadre."
+        },
+        {
+          "id": "GR118",
+          "title": "Circulation de l'attention",
+          "distinction": "Ni attention totale mesurable ni reproduction de Motions ; aucune obligation de synchronisation ou de concentration continue."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Partition et reprise",
+      "entry": "GR04",
+      "related": [
+        "GR42",
+        "GR61",
+        "GR111",
+        "GR125",
+        "GR126"
+      ],
+      "decision": "Regrouper ; la structure est distincte de l'actualisation et de la granularité.",
+      "entries": [
+        {
+          "id": "GR04",
+          "title": "Partition physique",
+          "distinction": "Ni gestuelle mécanique ni improvisation obligatoire."
+        },
+        {
+          "id": "GR42",
+          "title": "Répétabilité de l'acte",
+          "distinction": "Reconstruction rétrospective de l'Institut sur Cynkutis, non verdict indépendant sur son jeu ; ne pas forcer l'état recherché."
+        },
+        {
+          "id": "GR61",
+          "title": "Discipline et spontanéité",
+          "distinction": "Ni obéissance absolue ni spontanéité sans composition. La lecture de Meyerhold et Stanislavski est située."
+        },
+        {
+          "id": "GR111",
+          "title": "Variables et invariants de l'improvisation",
+          "distinction": "Ne pas nier la valeur de l'improvisation libre ni reprendre des chants rituels hors contexte."
+        },
+        {
+          "id": "GR125",
+          "title": "Recherche du familier",
+          "distinction": "Ni nouveauté forcée ni obligation de retrouver une première expérience."
+        },
+        {
+          "id": "GR126",
+          "title": "Articulation des micro-actions",
+          "distinction": "Ni fragmentation infinie obligatoire ni surveillance permanente de soi."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Temporalité de la composition",
+      "entry": "GR75",
+      "related": [
+        "GR90",
+        "GR115",
+        "GR122",
+        "GR124",
+        "GR128"
+      ],
+      "decision": "Regrouper ; décision d'évaluer, révision, stabilisation, voies de genèse et correction.",
+      "entries": [
+        {
+          "id": "GR75",
+          "title": "Temporalité de l'évaluation",
+          "distinction": "Ni anti-intellectualisme ni garantie que tout processus produit une œuvre."
+        },
+        {
+          "id": "GR90",
+          "title": "Approfondissement vertical d'une forme",
+          "distinction": "Ni obligation de crise ni dévalorisation de l'exploration latérale."
+        },
+        {
+          "id": "GR115",
+          "title": "Sélection et conservation provisoire",
+          "distinction": "Règle révisable, aucun devoir de conserver un matériau douloureux ou dangereux."
+        },
+        {
+          "id": "GR122",
+          "title": "Moment de la structuration",
+          "distinction": "Aucun moment universel ni autorité infaillible du directeur ; l'artiste conserve la décision et le droit d'arrêter."
+        },
+        {
+          "id": "GR124",
+          "title": "Deux voies de composition",
+          "distinction": "Ni typologie fixe des personnes ni supériorité du corps sur la pensée."
+        },
+        {
+          "id": "GR128",
+          "title": "La forme comme indice de reprise",
+          "distinction": "Pas de posture douloureuse ni de correction intrusive ; ne pas prétendre restaurer un souvenir exact."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Mémoire et imagination",
+      "entry": "GR63",
+      "related": [
+        "GR21",
+        "GR51",
+        "GR70",
+        "GR92",
+        "GR107"
+      ],
+      "decision": "Regrouper ; mémoire, association, composition et notation ne sont pas synonymes.",
+      "entries": [
+        {
+          "id": "GR63",
+          "title": "Mémoire corporelle et actualisation",
+          "distinction": "Ni mémoire littérale stockée dans les tissus ni preuve de récupération fidèle d'un souvenir. Théorie tardive à lire dans les primaires."
+        },
+        {
+          "id": "GR21",
+          "title": "Associations et nomination",
+          "distinction": "L'imaginaire n'est pas une image prescrite ni preuve d'une mémoire cachée."
+        },
+        {
+          "id": "GR51",
+          "title": "Composition imaginative",
+          "distinction": "Ne pas reprendre les généralisations sur les traditions ni les hypothèses de réactions primitives comme faits."
+        },
+        {
+          "id": "GR70",
+          "title": "Association sans imitation",
+          "distinction": "Ni test d'authenticité personnelle ni identification symbolique obligatoire."
+        },
+        {
+          "id": "GR92",
+          "title": "Réminiscence et corporalité ancestrale",
+          "distinction": "Ni mémoire génétique de scènes ancestrales ni origine historique vérifiée ; aucune obligation de filiation biologique ou religieuse."
+        },
+        {
+          "id": "GR107",
+          "title": "Double notation de l'improvisation",
+          "distinction": "Ne pas exiger de souvenir intime ni considérer les notes comme un enregistrement fidèle de l'expérience."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Montage et réception",
+      "entry": "GR13",
+      "related": [
+        "GR44",
+        "GR45",
+        "GR104",
+        "GR113",
+        "GR123",
+        "GR130"
+      ],
+      "decision": "Regrouper ; distinguer siège du montage, pluralité des lignes, réception et personnage.",
+      "entries": [
+        {
+          "id": "GR13",
+          "title": "Siège du montage",
+          "distinction": "Pas exclusion absolue des témoins ni absence de forme."
+        },
+        {
+          "id": "GR44",
+          "title": "Deux lignes du jeu",
+          "distinction": "Témoignage rétrospectif, non accès au vécu de Cieślak. Pas de demande de souvenir intime ; la ligne privée ne signifie pas choix arbitraire."
+        },
+        {
+          "id": "GR45",
+          "title": "Racine commune des lignes",
+          "distinction": "Référence religieuse située ; l'Atlas propose une relation de composition sans présupposer une essence cachée."
+        },
+        {
+          "id": "GR104",
+          "title": "De la proposition individuelle au montage collectif",
+          "distinction": "Ni succession obligatoire ni disparition de l'autonomie individuelle ; Main Action n'est pas Action."
+        },
+        {
+          "id": "GR113",
+          "title": "Écart entre intention et réception",
+          "distinction": "Ne pas faire du consensus ou du réalisme un critère universel ; ne pas juger la personne."
+        },
+        {
+          "id": "GR123",
+          "title": "Montage de lignes autonomes",
+          "distinction": "La réception effective doit être vérifiée ; aucune divulgation biographique nécessaire."
+        },
+        {
+          "id": "GR130",
+          "title": "Personnage-écran",
+          "distinction": "La protection de la vie privée dépend aussi des conditions institutionnelles ; aucune obligation d'utiliser sa biographie."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Attention et présence",
+      "entry": "GR118",
+      "related": [
+        "GR84",
+        "GR94",
+        "GR97",
+        "GR119"
+      ],
+      "decision": "Maintenir : le Je-Je, la vigilance, la variation perceptive et l'intensité ne se confondent pas.",
+      "entries": [
+        {
+          "id": "GR118",
+          "title": "Circulation de l'attention",
+          "distinction": "Ni attention totale mesurable ni reproduction de Motions ; aucune obligation de synchronisation ou de concentration continue."
+        },
+        {
+          "id": "GR84",
+          "title": "Je-Je",
+          "distinction": "Ni dédoublement psychique, ni entité séparée démontrée ; ne pas assimiler au virtuel deleuzien."
+        },
+        {
+          "id": "GR94",
+          "title": "Vigilance et organicité",
+          "distinction": "Ne pas reprendre les hypothèses du cerveau reptilien, de l'énergie ou les épreuves de perte de contrôle comme sciences ou exercices."
+        },
+        {
+          "id": "GR97",
+          "title": "Déconditionnement perceptif",
+          "distinction": "Ni perception pure ou préculturelle démontrée ni effacement de la culture ; pas de privation sensorielle."
+        },
+        {
+          "id": "GR119",
+          "title": "Intensité et disponibilité distinctes",
+          "distinction": "Le regard extérieur ne donne pas accès directement au vécu ; aucune épreuve d'endurance ni surveillance intrusive."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Autorité et autonomie",
+      "entry": "GR72",
+      "related": [
+        "GR24",
+        "GR26",
+        "GR35",
+        "GR78",
+        "GR86",
+        "GR109",
+        "GR117"
+      ],
+      "decision": "Entrée commune, notices historiques et éthiques distinctes ; vérifier non-redondance des formulations.",
+      "entries": [
+        {
+          "id": "GR72",
+          "title": "Intervention et autonomie",
+          "distinction": "Aucune manipulation physique, intimidation, humiliation, diagnostic ou mise en danger. Un effet spectaculaire ne justifie pas un moyen nuisible."
+        },
+        {
+          "id": "GR24",
+          "title": "Collaborer plutôt que dresser",
+          "distinction": "L'idéal déclaré de collaboration ne garantit pas l'absence de rapports de pouvoir."
+        },
+        {
+          "id": "GR26",
+          "title": "Confiance et possibilité de proposition",
+          "distinction": "Un discours de confiance n'est pas preuve historique de sécurité effective ; refus et retrait préservés."
+        },
+        {
+          "id": "GR35",
+          "title": "Autorité et non-nuisance",
+          "distinction": "Le discours ne prouve pas la sécurité historique ; les affirmations thérapeutiques de 1964 ne sont pas des garanties. Refus et retrait inconditionnels."
+        },
+        {
+          "id": "GR78",
+          "title": "Discrétion professionnelle",
+          "distinction": "La confidentialité ne peut empêcher de demander de l'aide, signaler un abus ou contester une décision ; aucune confession obligatoire."
+        },
+        {
+          "id": "GR86",
+          "title": "Transmission et disparition du maître",
+          "distinction": "Ni initiation obligatoire ni autorisation de gestes coercitifs ; indépendance et possibilité de quitter."
+        },
+        {
+          "id": "GR109",
+          "title": "Rigueur et sécurité relationnelle",
+          "distinction": "Récit rétrospectif, non preuve de sécurité ; les interventions corporelles intrusives rapportées aux pp.10–11 ne sont pas reprises."
+        },
+        {
+          "id": "GR117",
+          "title": "Critique de la personne et critique du travail",
+          "distinction": "Le récit rétrospectif de Richards ne justifie ni humiliation ni dépendance envers le maître."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Art comme véhicule",
+      "entry": "GR06",
+      "related": [
+        "GR08",
+        "GR14",
+        "GR89",
+        "GR103",
+        "GR133",
+        "GR138"
+      ],
+      "decision": "Ne pas confondre finalité, opus, métaphysique, efficacité revendiquée et question ouverte.",
+      "entries": [
+        {
+          "id": "GR06",
+          "title": "Art comme véhicule",
+          "distinction": "Pas simple spectacle sans public ; dimension spirituelle située."
+        },
+        {
+          "id": "GR08",
+          "title": "Action",
+          "distinction": "Ne pas confondre Main Action à Irvine et Action à Pontedera."
+        },
+        {
+          "id": "GR14",
+          "title": "Verticalité",
+          "distinction": "Ni axe physiologique ni échelle universelle de valeur ; pas intensité deleuzienne."
+        },
+        {
+          "id": "GR89",
+          "title": "Organon ou yantra",
+          "distinction": "Ne pas assimiler au sens de yantra dans toutes les traditions ni garantir un effet objectif ou énergétique."
+        },
+        {
+          "id": "GR103",
+          "title": "Objectivité recherchée",
+          "distinction": "Ni efficacité scientifique établie ni extraction neutre d'un rituel ; rapport original non consulté."
+        },
+        {
+          "id": "GR133",
+          "title": "Opus ou Action structurée",
+          "distinction": "Aucun effet spirituel garanti ; ne pas reproduire de chants rituels ni les horaires et contraintes historiques."
+        },
+        {
+          "id": "GR138",
+          "title": "Double registre comme problème ouvert",
+          "distinction": "Le bénéfice personnel ne dispense pas de la qualité artistique et le succès public ne prouve pas une transformation du pratiquant."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Voix et sonorité",
+      "entry": "GR135",
+      "related": [
+        "GR25",
+        "GR53",
+        "GR54",
+        "GR55",
+        "GR136"
+      ],
+      "decision": "Regrouper ; distinguer acoustique, image, rythme, adresse et contexte rituel.",
+      "entries": [
+        {
+          "id": "GR135",
+          "title": "Mélodie, tempo-rythme et sonorité",
+          "distinction": "Distinguer propriétés acoustiques, expérience et attribution rituelle ; aucune fréquence curative alléguée."
+        },
+        {
+          "id": "GR25",
+          "title": "Voix adressée et milieu",
+          "distinction": "Les images de résonateurs ne constituent pas une anatomie démontrée ; aucun cri ni contrainte respiratoire proposé."
+        },
+        {
+          "id": "GR53",
+          "title": "Résonateur comme convention de travail",
+          "distinction": "Les affirmations sur la voix sont historiquement situées ; pas de prescription respiratoire ou vocale."
+        },
+        {
+          "id": "GR54",
+          "title": "Imagination et espace vocal",
+          "distinction": "Ne pas provoquer de cris ni forcer une tessiture. Distinguer association imaginative, effet acoustique et interprétation."
+        },
+        {
+          "id": "GR55",
+          "title": "Rythme, phrase et accent",
+          "distinction": "Pas d'apnée ni de prescription de durée respiratoire. La transgression formelle ne dispense pas de sécurité."
+        },
+        {
+          "id": "GR136",
+          "title": "Chant-corps et vigilance",
+          "distinction": "Ne pas reprendre les chants initiatiques sans autorisation et contexte ; pas de possession recherchée ni de prescription respiratoire."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Tradition et transmission",
+      "entry": "GR139",
+      "related": [
+        "GR86",
+        "GR88",
+        "GR92",
+        "GR102",
+        "GR137"
+      ],
+      "decision": "Regrouper ; conserver les distinctions entre filiation, autonomie, analogie et validation.",
+      "entries": [
+        {
+          "id": "GR139",
+          "title": "Transmission sans doctrine figée",
+          "distinction": "Ni fidélité obligatoire au maître, ni mission de conversion, ni reproduction de rites hors contexte."
+        },
+        {
+          "id": "GR86",
+          "title": "Transmission et disparition du maître",
+          "distinction": "Ni initiation obligatoire ni autorisation de gestes coercitifs ; indépendance et possibilité de quitter."
+        },
+        {
+          "id": "GR88",
+          "title": "Avant les différences",
+          "distinction": "Hypothèse de recherche située ; aucun invariant démontré, aucune universalisation des cultures."
+        },
+        {
+          "id": "GR92",
+          "title": "Réminiscence et corporalité ancestrale",
+          "distinction": "Ni mémoire génétique de scènes ancestrales ni origine historique vérifiée ; aucune obligation de filiation biologique ou religieuse."
+        },
+        {
+          "id": "GR102",
+          "title": "Vérification transculturelle située",
+          "distinction": "Le résultat au sein d'un groupe sélectionné ne prouve pas une universalité ; respect des traditions et refus de l'appropriation."
+        },
+        {
+          "id": "GR137",
+          "title": "Corroboration entre traditions",
+          "distinction": "Les filiations historiques et généralisations proposées par Grotowski ne sont pas démontrées ; comparaison ne vaut pas validation."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    },
+    {
+      "family": "Risque, intensité et forme",
+      "entry": "GR82",
+      "related": [
+        "GR35",
+        "GR62",
+        "GR119",
+        "GR127"
+      ],
+      "decision": "Maintenir : risque artistique réversible, sécurité de la personne, intensité et élan distincts.",
+      "entries": [
+        {
+          "id": "GR82",
+          "title": "Risque d'échec artistique",
+          "distinction": "Aucun risque corporel ou psychique imposé, aucune fatigue recherchée ; la sécurité n'est pas l'ennemie de l'art."
+        },
+        {
+          "id": "GR35",
+          "title": "Autorité et non-nuisance",
+          "distinction": "Le discours ne prouve pas la sécurité historique ; les affirmations thérapeutiques de 1964 ne sont pas des garanties. Refus et retrait inconditionnels."
+        },
+        {
+          "id": "GR62",
+          "title": "Préparation et événement non reproductible",
+          "distinction": "Ne pas prescrire de climax, ni juger une expérience par son intensité."
+        },
+        {
+          "id": "GR119",
+          "title": "Intensité et disponibilité distinctes",
+          "distinction": "Le regard extérieur ne donne pas accès directement au vécu ; aucune épreuve d'endurance ni surveillance intrusive."
+        },
+        {
+          "id": "GR127",
+          "title": "Élan",
+          "distinction": "Ni grandeur physique mesurée, ni énergie surnaturelle, ni injonction à l'effort."
+        }
+      ],
+      "decisionFinal": "Conserver les identifiants ; navigation groupée. Aucune fusion automatique ; chaque distinction a été récupérée du registre, non réécrite."
+    }
+  ],
+  "validation": {
+    "newComparisons": 7,
+    "totalComparisons": 13,
+    "families": 12,
+    "uniqueTermsInFamilies": 68,
+    "termsPreserved": 139
+  },
+  "next": "V3d : partitions, consolidation du dossier et galerie, test visuel et audit applicatif."
+}
