@@ -1,0 +1,464 @@
+{
+  "id": "grotowski",
+  "version": "T08-V1-audit",
+  "status": "candidat de reprise ; dossier forme/grotowski existant inchangé",
+  "legacy": {
+    "path": "atlas3-fondations.js",
+    "blob": "5e8b15489df591149d9013c2d2388fc11c6d8c2b",
+    "edition": "Dossier de lecture V2 · action physique, acte total et périodes · 24 novembre 2026",
+    "terms": [
+      "Théâtre pauvre",
+      "Via negativa",
+      "Impulsion",
+      "Partition physique",
+      "Parathéâtre",
+      "Art as vehicle",
+      "Acte total",
+      "Action"
+    ],
+    "sections": 10,
+    "practices": 2,
+    "correspondence": [
+      {
+        "legacy": "Théâtre pauvre",
+        "id": "GR01"
+      },
+      {
+        "legacy": "Via negativa",
+        "id": "GR02"
+      },
+      {
+        "legacy": "Impulsion",
+        "id": "GR03"
+      },
+      {
+        "legacy": "Partition physique",
+        "id": "GR04"
+      },
+      {
+        "legacy": "Parathéâtre",
+        "id": "GR05"
+      },
+      {
+        "legacy": "Art as vehicle",
+        "id": "GR06"
+      },
+      {
+        "legacy": "Acte total",
+        "id": "GR07"
+      },
+      {
+        "legacy": "Action",
+        "id": "GR08"
+      }
+    ]
+  },
+  "terms": [
+    {
+      "id": "GR01",
+      "term": "Théâtre pauvre",
+      "definition": "Recherche des conditions distinctives de l'art théâtral par soustraction.",
+      "example": "Changer la place du public pour examiner la relation.",
+      "distinction": "Ni esthétique de pénurie ni interdiction générale des autres arts.",
+      "source": "G1 pp.19–21",
+      "related": [
+        "GR01",
+        "GR02",
+        "GR09"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR02",
+      "term": "Via negativa",
+      "definition": "Orientation d'entraînement cherchant les entraves à l'action plutôt que l'accumulation d'effets.",
+      "example": "Retirer une consigne redondante.",
+      "distinction": "Ne nie pas le métier ; une limite protectrice n'est pas une entrave à supprimer.",
+      "source": "G1 pp.16–18",
+      "related": [
+        "GR03",
+        "GR04",
+        "GR10"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR03",
+      "term": "Impulsion",
+      "definition": "Engagement organique qui, dans l'idéal formulé en 1965, ne précède pas l'acte comme une instruction mentale séparée.",
+      "example": "Observer la continuité d'un geste adressé.",
+      "distinction": "Ni réflexe mesuré ni preuve d'un état intérieur.",
+      "source": "G1 p.16",
+      "related": [
+        "GR02",
+        "GR04"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR04",
+      "term": "Partition physique",
+      "definition": "Organisation précise et répétable de l'action, distincte du processus que celle-ci rend possible.",
+      "example": "Conserver trois actions mais adapter leur adresse.",
+      "distinction": "Ni gestuelle mécanique ni improvisation obligatoire.",
+      "source": "G1 p.17 ; G7 p.122",
+      "related": [
+        "GR02",
+        "GR03",
+        "GR10"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR05",
+      "term": "Parathéâtre",
+      "definition": "Recherche participative de la rencontre au-delà de la fabrication de spectacles.",
+      "example": "Distinguer un atelier de sa présentation publique.",
+      "distinction": "1969–1976 dates discutées ; pas simple théâtre interactif.",
+      "source": "G3 ; G7 p.120",
+      "related": [
+        "GR06",
+        "GR11",
+        "GR12"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR06",
+      "term": "Art comme véhicule",
+      "definition": "Pratique tardive dans laquelle la composition est orientée principalement vers les pratiquants.",
+      "example": "Comparer les finalités d'une répétition et d'une présentation.",
+      "distinction": "Pas simple spectacle sans public ; dimension spirituelle située.",
+      "source": "G6 ; G7 pp.122–125",
+      "related": [
+        "GR08",
+        "GR13",
+        "GR14",
+        "GR15"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR07",
+      "term": "Acte total",
+      "definition": "Ambition de mobilisation intégrale de la personne dans l'acte, historiquement associée à l'exposition de soi.",
+      "example": "Distinguer engagement scénique et récit intime.",
+      "distinction": "Ne pas imposer un don personnel ou assimiler au vrai self.",
+      "source": "G1 pp.16,21–25 ; G3",
+      "related": [
+        "GR02",
+        "GR05",
+        "GR06"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR08",
+      "term": "Action",
+      "definition": "Nom propre d'une composition performative tardive, méticuleusement construite.",
+      "example": "Distinguer le nom de l'œuvre du mot action courant.",
+      "distinction": "Ne pas confondre Main Action à Irvine et Action à Pontedera.",
+      "source": "G5 ; G7 p.122",
+      "related": [
+        "GR06",
+        "GR13",
+        "GR16"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR09",
+      "term": "Relation acteur-spectateur",
+      "definition": "Disposition concrète de l'adresse, de la distance et de la perception dans chaque production.",
+      "example": "Comparer une scène frontale et latérale.",
+      "distinction": "Proximité physique ne signifie pas intimité ni participation.",
+      "source": "G1 pp.19–20",
+      "related": [
+        "GR01",
+        "GR13"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR10",
+      "term": "Artifice et processus",
+      "definition": "L'articulation formelle peut soutenir le processus de l'acteur au lieu de l'étouffer.",
+      "example": "Une phrase fixée laisse varier l'adresse.",
+      "distinction": "Spontanéité n'est pas absence de composition.",
+      "source": "G1 pp.17–18",
+      "related": [
+        "GR02",
+        "GR04",
+        "GR13"
+      ],
+      "level": "essentiel",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR11",
+      "term": "Théâtre des sources",
+      "definition": "Recherche transculturelle sur les conditions de la perception et la source des techniques, hors finalité de spectacle.",
+      "example": "Étudier la variation d'attention dans un lieu ordinaire.",
+      "distinction": "Une source commune est une hypothèse de Grotowski, non universel démontré.",
+      "source": "G4 ; G7 pp.120–121",
+      "related": [
+        "GR05",
+        "GR12",
+        "GR16"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR12",
+      "term": "Culture active et limites du collectif",
+      "definition": "Ouverture participative du parathéâtre et révision de ses résultats par Grotowski.",
+      "example": "Distinguer ambiance enthousiaste et découverte effective.",
+      "distinction": "L'intensité collective ne prouve pas une transformation ; consentement distinct.",
+      "source": "G3 ; G7 p.120",
+      "related": [
+        "GR05",
+        "GR11"
+      ],
+      "level": "approfondissement",
+      "register": "historique-critique"
+    },
+    {
+      "id": "GR13",
+      "term": "Siège du montage",
+      "definition": "Distinction entre composition destinée à la perception du public et composition orientée vers les acteurs qui accomplissent l'Action.",
+      "example": "Comparer ce que joue l'acteur et ce que construit le spectateur.",
+      "distinction": "Pas exclusion absolue des témoins ni absence de forme.",
+      "source": "G7 pp.122–125",
+      "related": [
+        "GR06",
+        "GR08",
+        "GR09",
+        "GR14"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR14",
+      "term": "Verticalité",
+      "definition": "Orientation tardive vers une transformation spirituelle décrite avec le vocabulaire de l'organique, du subtil et de la présence.",
+      "example": "Repérer la différence entre projet spirituel et effet scénique.",
+      "distinction": "Ni axe physiologique ni échelle universelle de valeur ; pas intensité deleuzienne.",
+      "source": "G7 p.125",
+      "related": [
+        "GR06",
+        "GR13",
+        "GR15"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR15",
+      "term": "Organique et awareness",
+      "definition": "Tension formulée dans l'art comme véhicule entre vitalité corporelle et conscience non discursive.",
+      "example": "Distinguer l'attention vécue de l'organisation corporelle.",
+      "distinction": "Pas équivalence avec rigpa, felt sense ni concept médical.",
+      "source": "G7 p.125",
+      "related": [
+        "GR03",
+        "GR06",
+        "GR14"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR16",
+      "term": "Objective Drama",
+      "definition": "Programme de recherche à Irvine sur des effets attribués aux arts rituels, 1983–1992 avec changement de direction effective en 1986.",
+      "example": "Comparer but déclaré et résultat documenté.",
+      "distinction": "Objectivité revendiquée, non validation expérimentale acquise.",
+      "source": "G5 l.16–36",
+      "related": [
+        "GR08",
+        "GR11",
+        "GR17"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR17",
+      "term": "Main Action et transmission",
+      "definition": "Structure collective d'Irvine à laquelle Richards participe, ouvrant une collaboration prolongée à Pontedera.",
+      "example": "Distinguer auteur, assistant et collaborateur.",
+      "distinction": "Le récit de Richards est situé ; pas transmission par lecture seule.",
+      "source": "G5 l.31–36 ; G7 préface",
+      "related": [
+        "GR08",
+        "GR16"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    },
+    {
+      "id": "GR18",
+      "term": "Répétition comme recherche",
+      "definition": "La répétition peut produire une découverte non prévue dans le projet initial.",
+      "example": "Conserver une variation intéressante plutôt que la forcer dans un plan.",
+      "distinction": "Ni improvisation permanente ni justification de tout accident.",
+      "source": "G7 pp.118–119",
+      "related": [
+        "GR04",
+        "GR10",
+        "GR13"
+      ],
+      "level": "approfondissement",
+      "register": "lecture située"
+    }
+  ],
+  "maps": [
+    {
+      "id": "GR-M01",
+      "title": "Cinq périodes et chevauchements",
+      "terms": [
+        "GR01",
+        "GR05",
+        "GR11",
+        "GR16",
+        "GR06"
+      ],
+      "spec": "Frise à bandes chevauchantes ; ne pas présenter les périodes comme progrès nécessaire."
+    },
+    {
+      "id": "GR-M02",
+      "title": "Via negativa et métier",
+      "terms": [
+        "GR02",
+        "GR03",
+        "GR04",
+        "GR10"
+      ],
+      "spec": "Deux dimensions complémentaires : soustraction d'entraves et construction formelle."
+    },
+    {
+      "id": "GR-M03",
+      "title": "Deux sièges du montage",
+      "terms": [
+        "GR06",
+        "GR08",
+        "GR09",
+        "GR13"
+      ],
+      "spec": "Même exigence de composition ; deux orientations, spectateur et doers."
+    },
+    {
+      "id": "GR-M04",
+      "title": "Participation et transformation",
+      "terms": [
+        "GR05",
+        "GR11",
+        "GR12",
+        "GR16"
+      ],
+      "spec": "Comparer la finalité, les conditions et les limites, sans hiérarchie."
+    },
+    {
+      "id": "GR-M05",
+      "title": "Verticalité et organicité",
+      "terms": [
+        "GR06",
+        "GR14",
+        "GR15"
+      ],
+      "spec": "Vocabulaire propre à Grotowski, aller-retour du dense et du subtil, sans mesure."
+    },
+    {
+      "id": "GR-M06",
+      "title": "La répétition comme recherche",
+      "terms": [
+        "GR04",
+        "GR10",
+        "GR18"
+      ],
+      "spec": "Boucle composition, observation et révision ; non modèle causal."
+    }
+  ],
+  "sources": [
+    {
+      "id": "G1",
+      "title": "Grotowski, Towards a Poor Theatre (article de 1965), trad. T. K. Wiewiorowski, recueil 1968",
+      "url": "https://api.pageplace.de/preview/DT0400.9781136745867_A23879595/preview-9781136745867_A23879595.pdf",
+      "status": "Aperçu éditorial : captures PDF indices 15–25, pp.15–25, 11 pages consécutives lues, p.26 blanche ; article complet dans cet aperçu, pas recueil complet. Préface Brook p.13 consultée isolément."
+    },
+    {
+      "id": "G2",
+      "title": "Institut Grotowski, Towards a Poor Theatre",
+      "url": "https://grotowski.net/en/encyclopedia/towards-poor-theatre",
+      "status": "l.14–25, architecture du recueil et attribution des contributions ; notice secondaire."
+    },
+    {
+      "id": "G3",
+      "title": "Institut Grotowski, Paratheatre",
+      "url": "https://grotowski.net/en/encyclopedia/paratheatre",
+      "status": "l.15–34 lues ; dates débattues et réévaluation tardive."
+    },
+    {
+      "id": "G4",
+      "title": "Institut Grotowski, Theatre of Sources",
+      "url": "https://grotowski.net/en/encyclopedia/theatre-sources",
+      "status": "l.16–24,30,35–39 par fenêtres ; textes de Grotowski repérés, non lus."
+    },
+    {
+      "id": "G5",
+      "title": "Institut Grotowski, Objective Drama",
+      "url": "https://grotowski.net/en/encyclopedia/objective-drama",
+      "status": "l.16–47 lues ; programme, participants, Main Action, bibliographie Wolford ; rapport original non lu."
+    },
+    {
+      "id": "G6",
+      "title": "Institut Grotowski, Art as vehicle",
+      "url": "https://grotowski.net/en/encyclopedia/art-vehicle",
+      "status": "l.15–23 ; repères Performer et texte tardif, Workcenter."
+    },
+    {
+      "id": "G7",
+      "title": "Richards, At Work with Grotowski on Physical Actions, Routledge 1995, e-library 2004 ; appendice de Grotowski",
+      "url": "https://kasimtiyatrosu.wordpress.com/wp-content/uploads/2019/02/at-work-with-grotowski-on-physical-actions.pdf",
+      "status": "Témoin numérique non authentifié, pas de redistribution. Sommaire, préface (capture 8), appendice : captures 130,132–135 (pp.120,122–125), extraction l.1190–1237,1238–1279,1293–1325 par fenêtres. Livre et appendice non intégralement lus."
+    }
+  ],
+  "partitions": [
+    {
+      "id": "GR-P01",
+      "status": "reprise de la partition historique VI, non ajout applicatif",
+      "title": "L'objet qu'on ne veut pas laisser tomber",
+      "description": "Conserver situation et phrase ; retirer une consigne ou modifier une distance ; comparer l'adresse, la précision et la composition.",
+      "limits": "Aucune expérience intime requise, aucune épreuve imposée."
+    },
+    {
+      "id": "GR-P02",
+      "status": "reprise de l'enquête X",
+      "title": "Distinguer l'obstacle et l'appui",
+      "description": "Trois actions accessibles ; ajuster un paramètre de situation ; tester aussi une modification de la tâche plutôt que d'attribuer toute difficulté à l'acteur.",
+      "limits": "Retrait possible, pas de reproduction d'entraînement historique."
+    }
+  ],
+  "coverage": {
+    "article": "G1 pp.15–25 complètes dans aperçu ; recueil entier non lu",
+    "late": "G7 passages ciblés, pp.120,122–125 visuellement contrôlées ; livre Richards non lu intégralement",
+    "debt": [
+      "Vers un théâtre pauvre : autres contributions et entraînements, éditions françaises à vérifier",
+      "Richards : texte continu et appendice entier",
+      "Theatre of Sources, Performer, Tu es le fils de quelqu'un : primaires à obtenir",
+      "Productions et archives, contrepoints historiques et éthiques"
+    ],
+    "next": "V2a : recueil de 1968, sommaire et lectures continues, textes de Barba/Flaszen et évolutions entraînement ; V2b textes tardifs et Richards ; V3 confrontation seulement après audit."
+  }
+}
