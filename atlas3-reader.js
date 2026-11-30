@@ -1102,42 +1102,43 @@
     const m=btByMap[id];let h=220,b='';
     const box=(x,y,w,hh,lines,a=false)=>stBox(x,y,w,hh,lines,a);
     const line=(x,y,X,Y,d=false)=>stLine(x,y,X,Y,d);
+    const txt=(x,y,t,size=13,bold=false)=>stText(x,y,t,size,bold);
     switch(id){
       case 'BT-M01':
-        h=210;b='<rect x="6" y="6" width="268" height="198" rx="8" fill="#e2ece7" stroke="'+stStroke+'"/>'+stText(140,35,'Cycle Karling Zhitro',13,true)+'<rect x="21" y="61" width="238" height="133" rx="8" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(140,94,'Anthologie traduite',13,true)+box(37,131,206,52,['Éditions et commentaires']);break;
+        h=234;b='<rect x="6" y="6" width="268" height="138" rx="8" fill="#e2ece7" stroke="'+stStroke+'"/>'+txt(140,29,'Cycle Karling Zhitro',13,true)+box(24,59,232,65,['Anthologie','Sélection de textes'])+line(140,144,140,168,true)+box(24,168,232,54,['Éditions et commentaires']);break;
       case 'BT-M02':
         h=219;b=line(140,51,140,76)+line(70,76,210,76)+line(70,76,70,90)+line(210,76,210,90)+box(72,7,136,44,['Six bardos'],true)+box(4,90,132,116,['Vie','Rêve','Samādhi'])+box(144,90,132,116,['Mourir','Dharmatā','Devenir']);break;
       case 'BT-M08':
-        h=220;b=line(140,58,140,88)+line(43,88,237,88)+line(43,88,43,110)+line(140,88,140,110)+line(237,88,237,110)+box(40,5,200,53,['Nature de l’esprit'],true)+box(4,110,78,55,['Vacuité'])+box(101,110,78,55,['Clarté'])+box(194,110,82,55,['Compassion'])+stText(140,202,'Dimensions inséparables',12);break;
+        h=206;b=line(140,53,70,96)+line(140,53,210,96)+line(70,96,210,96)+line(70,120,140,162)+line(210,120,140,162)+box(59,7,162,46,['Nature de l’esprit'],true)+box(4,87,116,43,['Vacuité'])+box(160,87,116,43,['Clarté'])+box(78,151,124,44,['Compassion']);break;
       case 'BT-M37':
-        h=214;b=line(140,54,140,80)+line(140,128,140,154)+box(30,6,220,48,['Compréhension'])+box(30,80,220,48,['Reconnaissance'],true)+box(30,154,220,48,['Familiarisation']);break;
+        h=203;b=line(140,48,66,142)+line(140,48,214,142)+line(66,142,214,142)+box(58,8,164,52,['Compréhension'],true)+box(4,131,132,52,['Reconnaissance'])+box(144,131,132,52,['Familiarisation'])+txt(140,102,'Trois dimensions',12);break;
       case 'BT-M60':
-        h=178;b=box(4,8,132,111,['Fondement','Non produit'],true)+box(144,8,132,111,['Voie','Reconnaissance','Maturation'])+line(136,65,144,65,true)+stText(140,150,'Deux registres, non deux substances',12);break;
+        h=186;b=box(4,8,132,111,['Fondement','Non produit'],true)+box(144,8,132,111,['Voie','Reconnaissance','Maturation'])+line(136,65,144,65,true)+txt(140,147,'Deux registres,',12)+txt(140,164,'non deux substances',12);break;
       case 'BT-M59':
-        h=182;b=line(140,50,140,79)+line(64,79,216,79)+line(64,79,64,95)+line(216,79,216,95)+box(48,7,184,43,['Deux dimensions'],true)+box(4,95,120,64,['Stabilité'])+box(156,95,120,64,['Clarté']);break;
+        h=237;b=txt(144,17,'Clarté',13,true)+line(18,35,18,201)+line(18,201,266,201)+txt(144,224,'Stabilité',13,true)+box(25,35,118,75,['Lucidité','instable'])+box(147,35,118,75,['Stable et','lucide'],true)+box(25,116,118,75,['Attention','dispersée'])+box(147,116,118,75,['Stabilité','sans clarté'])+txt(18,27,'+',12)+txt(264,217,'+',12);break;
       case 'BT-M30':
-        h=195;b=line(140,50,140,75)+line(140,118,140,143)+box(24,6,232,44,['Phénomène'])+box(24,75,232,43,['Sens attribué'])+box(24,143,232,44,['Validité à examiner'],true);break;
+        h=195;b=box(24,6,232,44,['Phénomène'])+box(24,75,232,43,['Sens attribué'])+box(24,143,232,44,['Validité à examiner'],true);break;
       case 'BT-M56':
-        h=180;b=line(140,51,140,72)+line(70,72,210,72)+line(70,72,70,94)+line(210,72,210,94)+box(74,7,132,44,['Une figure'],true)+box(4,94,132,62,['Configuration A'])+box(144,94,132,62,['Configuration B']);break;
+        h=219;b=line(140,51,140,72)+line(70,72,210,72)+line(70,72,70,94)+line(210,72,210,94)+box(74,7,132,44,['Une figure'],true)+box(4,94,132,72,['Configuration A','Position / agrégat'])+box(144,94,132,72,['Configuration B','Position / agrégat'])+txt(140,188,'Correspondances situées',12)+txt(140,204,'voir les notices sourcées',12);break;
       case 'BT-M36':
-        h=200;b=line(140,48,140,75)+line(140,119,140,145,true)+box(29,6,222,42,['Parole'])+box(29,75,222,44,['Adresse située'],true)+box(29,145,222,44,['Réponse non garantie']);break;
+        h=225;b=line(70,47,140,94)+line(210,47,140,94)+line(140,138,140,168,true)+box(4,5,132,42,['Texte et voix'])+box(144,5,132,42,['Situation'])+box(42,94,196,44,['Adresse au partenaire'],true)+box(29,168,222,44,['Réponse non garantie']);break;
       case 'BT-M50':
-        h=180;b=line(70,67,140,106)+line(210,67,140,106)+box(4,7,132,60,['Masque','et costume'])+box(144,7,132,60,['Geste','et position'])+box(64,106,152,58,['Rôle composé'],true);break;
+        h=238;b=[[66,30],[214,30],[66,103],[214,103],[66,194],[214,194]].map(p=>line(140,151,p[0],p[1])).join('')+box(4,6,124,48,['Masque'])+box(152,6,124,48,['Corps'])+box(4,79,124,48,['Voix'])+box(152,79,124,48,['Espace'])+box(4,170,124,48,['Objet'])+box(152,170,124,48,['Relation'])+box(77,133,126,36,['Rôle composé'],true);break;
       case 'BT-M26':
-        h=195;b=line(140,49,140,74,true)+line(140,118,140,142)+box(18,6,244,43,['Reconnaissance'])+box(18,74,244,44,['Conduite'],true)+box(18,142,244,44,['Effets et responsabilité']);break;
+        h=285;b=box(7,6,266,39,['Quatre puissances (texte)'],true)+box(4,54,132,45,['Appui religieux'])+box(144,54,132,45,['Antidote rituel'])+box(4,106,132,45,['Regret'])+box(144,106,132,45,['Résolution'])+line(10,163,270,163,true)+txt(140,184,'Lecture Atlas',13,true)+box(4,196,132,73,['Modification','de conduite'])+box(144,196,132,73,['Réparation','et responsabilité']);break;
       case 'BT-M65':
-        h=256;b=box(6,6,268,43,['Ordre des figures'],true)+line(140,49,140,64)+line(70,64,210,64)+line(70,64,70,80)+line(210,64,210,80)+box(4,80,132,79,['Karma Lingpa','Paisibles puis','courroucées'])+box(144,80,132,79,['Tsele','Courroucées','puis paisibles'])+box(6,177,268,65,['Autre distinction : durée','Jour contemplatif / jour humain']);break;
+        h=270;b=box(6,6,268,43,['Ordre des figures'],true)+line(140,49,140,64)+line(70,64,210,64)+line(70,64,70,80)+line(210,64,210,80)+box(4,80,132,79,['Karma Lingpa','Paisibles puis','courroucées'])+box(144,80,132,79,['Tsele','Courroucées','puis paisibles'])+box(6,177,268,80,['Autre distinction : durée','Jour contemplatif','Jour humain']);break;
       case 'BT-X01':
       case 'BT-X02':
-        h=202;b=line(140,48,66,142)+line(140,48,214,142)+line(66,142,214,142)+box(74,8,132,52,nodes[0],true)+box(4,131,124,52,nodes[1])+box(152,131,124,52,nodes[2])+stText(140,101,id==='BT-X01'?'Expérience':'Sentir',13,true);break;
+        h=202;b=line(140,48,66,142)+line(140,48,214,142)+line(66,142,214,142)+box(74,8,132,52,nodes[0],true)+box(4,131,132,52,nodes[1])+box(144,131,132,52,nodes[2])+txt(140,101,id==='BT-X01'?'Expérience':'Sentir',13,true);break;
       case 'BT-X03':
-        h=253;b=line(140,123,140,51)+line(140,123,66,86)+line(140,123,214,86)+line(140,123,66,201)+line(140,123,214,201)+box(74,7,132,44,['Situation'])+box(4,63,124,46,['Différences'])+box(152,63,124,46,['Dynamismes'])+box(4,178,124,46,['Émergence'])+box(152,178,124,46,['Interprétation'])+box(75,111,130,49,['Genèse du sensible'],true);break;
+        h=253;b=line(140,123,140,51)+line(140,123,66,86)+line(140,123,214,86)+line(140,123,66,201)+line(140,123,214,201)+box(74,7,132,44,['Situation'])+box(4,63,124,46,['Différences'])+box(152,63,124,46,['Dynamismes'])+box(4,178,124,46,['Émergence'])+box(152,178,124,46,['Interprétation'])+box(75,111,130,49,['Genèse','du sensible'],true);break;
     }
     return stSvg(h,b,m.title+' — '+m.spec);
   }
   function bardoMap(id,visual=true){
     const m=btByMap[id];if(!m)return '';
-    return '<figure class="a3r-sch-map a3r-st-map a3r-bt-map"><h3>'+e(m.title)+'</h3>'+(visual?bardoGraphic(id):'')+'<figcaption>'+e(m.spec)+'</figcaption>'+(m.terms?researchTermLinks('bardo',m.terms):'')+'</figure>';
+    return '<figure class="a3r-sch-map a3r-st-map a3r-bt-map"'+(visual&&bardoGraphicSpecs[id]?' id="'+e(id)+'"':'')+'><h3>'+e(m.title)+'</h3>'+(visual?bardoGraphic(id):'')+'<figcaption>'+e(m.spec)+'</figcaption>'+(m.terms?researchTermLinks('bardo',m.terms):'')+'</figure>';
   }
   function bardoComparison(id){
     const f=btByComparison[id];if(!f)return '';
@@ -1146,11 +1147,13 @@
   }
   function bardoPage(){
     const d=bardo;
+    const shown=new Set();
+    const chapterFigure=id=>{if(shown.has(id))return '<button class="a3r-link" type="button" onclick="Atlas3Reader.jumpToSection(\''+id+'\')">Voir la carte : '+e(btByMap[id].title)+'</button>';shown.add(id);return bardoMap(id);};
     const cross=[[],['recherche/stern'],['recherche/simondon'],['recherche/simondon','recherche/stern'],['recherche/vonfranz','recherche/hillman','recherche/michaux'],['recherche/michaux'],['recherche/schmitz'],['recherche/simondon','recherche/stern','recherche/schmitz']];
-    const chapters=d.chapters.map((c,i)=>'<details class="a3r-section" id="'+e(c.id)+'"'+(i===0?' open':'')+'><summary><span class="a3r-section-count">'+String(i+1).padStart(2,'0')+'</span>'+e(c.title)+'</summary><div class="a3r-prose"><h3>Découvrir</h3><p>'+e(c.example)+'</p><h3>Comprendre</h3><p>'+e(c.development)+'</p>'+researchTermLinks('bardo',c.terms)+c.maps.filter(id=>d.featuredMaps.includes(id)).map(id=>bardoMap(id)).join('')+'<details class="a3r-v15-depth"><summary>Approfondir</summary><p>'+e(c.depth)+'</p></details>'+(c.comparisons.length?'<h3>Confronter les pensées</h3>'+c.comparisons.map(bardoComparison).join(''):'')+(cross[i].length?'<h3>Prolonger la question</h3><div class="a3r-mini-links">'+cross[i].map(p=>btn('atlas3/'+p,researchLabel(p))).join('')+'</div>':'')+'<p class="a3r-quiet">Repères : '+e(c.sources)+'</p></div></details>').join('');
+    const chapters=d.chapters.map((c,i)=>'<details class="a3r-section" id="'+e(c.id)+'"'+(i===0?' open':'')+'><summary><span class="a3r-section-count">'+String(i+1).padStart(2,'0')+'</span>'+e(c.title)+'</summary><div class="a3r-prose"><h3>Découvrir</h3><p>'+e(c.example)+'</p><h3>Comprendre</h3><p>'+e(c.development)+'</p>'+researchTermLinks('bardo',c.terms)+c.maps.filter(id=>d.featuredMaps.includes(id)).map(chapterFigure).join('')+'<details class="a3r-v15-depth"><summary>Approfondir</summary><p>'+e(c.depth)+'</p></details>'+(c.comparisons.length?'<h3>Confronter les pensées</h3>'+c.comparisons.map(bardoComparison).join(''):'')+(cross[i].length?'<h3>Prolonger la question</h3><div class="a3r-mini-links">'+cross[i].map(p=>btn('atlas3/'+p,researchLabel(p))).join('')+'</div>':'')+'<p class="a3r-quiet">Repères : '+e(c.sources)+'</p></div></details>').join('');
     const paths=d.pathway.map(p=>'<details class="a3r-v15-depth"><summary>'+e(p.title)+' · '+p.ids.length+'</summary>'+researchTermLinks('bardo',p.ids)+'</details>').join('');
     const groups=d.groups.map(g=>'<details class="a3r-v15-depth"><summary>'+e(g.title)+' · '+g.terms.length+'</summary>'+researchTermLinks('bardo',g.terms)+'</details>').join('');
-    const maps=d.maps.map(m=>'<details class="a3r-v15-depth"><summary>'+e(m.title)+'</summary>'+bardoMap(m.id)+'</details>').join('');
+    const maps=d.maps.map(m=>'<details class="a3r-v15-depth"><summary>'+e(m.title)+'</summary>'+(shown.has(m.id)?'<button class="a3r-link" type="button" onclick="Atlas3Reader.jumpToSection(\''+m.id+'\')">Voir la figure dans le chapitre</button>'+bardoMap(m.id,false):bardoMap(m.id))+'</details>').join('');
     const practices=d.practiceCatalog.map(p=>researchPartition(btByPractice[p.id])+p.variants.map(id=>'<details class="a3r-section"><summary>Variante · '+e(btByPractice[id].title)+'</summary>'+researchPartition(btByPractice[id])+'</details>').join('')).join('');
     const sourceList=list=>'<ul>'+list.map(s=>'<li><strong>'+e(s.id)+'</strong> · '+(/^https?:\/\//i.test(s.url||'')?'<a href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">'+e(s.title)+'</a>':e(s.title))+'<details><summary>État de la consultation</summary><p>'+e(s.status)+'</p></details></li>').join('')+'</ul>';
     const body='<div class="a3r-wrap a3r-bardo">'+crumb('Bardo Thödol')+'<header class="a3r-hero"><h1>Bardo Thödol — '+e(d.introduction.title)+'</h1><p>'+e(d.introduction.problem)+'</p><p>'+e(d.introduction.example)+'</p></header>'+section('Situer la recherche','<p>'+e(d.introduction.depth)+'</p><p>'+e(d.introduction.operation)+'</p>')+section('Explorer les problèmes','<div class="a3r-reader-controls"><button type="button" onclick="Atlas3Reader.toggleSections(true)">Tout ouvrir</button><button type="button" onclick="Atlas3Reader.toggleSections(false)">Tout refermer</button></div><div class="a3r-sections">'+chapters+'</div>')+section('Trois architectures du sentir',d.synthesisMaps.map(m=>bardoMap(m.id)).join(''))+section('Laboratoire artistique','<p>Propositions originales, non pratiques religieuses ni exercices thérapeutiques. Le retrait et le refus restent possibles.</p>'+practices)+'<details class="a3r-section"><summary>Parcours introductif · 36 notions</summary><div class="a3r-prose">'+paths+'</div></details><details class="a3r-section"><summary>Lexique · '+d.terms.length+' notions</summary><div class="a3r-prose">'+groups+'</div></details><details class="a3r-section"><summary>Cartes et repères conceptuels · '+d.maps.length+'</summary><div class="a3r-prose">'+maps+'</div></details><details class="a3r-section"><summary>Textes et état documentaire</summary><div class="a3r-prose"><p>Anthologie de Dorje étudiée selon le registre de lecture. Natural Liberation : 83 pages sur 194 des six manuels couvertes en continu ; lectures comparatives ciblées, collation tibétaine non définitive. Les repères ne sont pas autant d’ouvrages lus intégralement.</p><h3>Corpus Bardo</h3>'+sourceList(d.sources)+'<h3>Comparaisons philosophiques</h3>'+sourceList(d.comparativeSources)+'</div></details>'+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
