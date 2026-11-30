@@ -1,0 +1,382 @@
+{
+  "version": "T09-V1",
+  "status": "audit et amorce documentaire, aucun code",
+  "legacy": {
+    "atlas1": {
+      "path": "index.html",
+      "sha": "c6aed518f2acfca2378d61d1aea9f4f071cc354e",
+      "routes": [
+        "author-artaud",
+        "work-artaud-theatre"
+      ],
+      "sections": 17,
+      "lexicon": 13,
+      "provenance": "Guide V3 LOCK, édition anglaise de travail ; source intégrale antérieure non revalidée ici."
+    },
+    "atlas3": {
+      "path": "atlas3-fondations.js",
+      "sha": "01ae2d7216ee5d99054b8090652f34e205671464",
+      "dedicatedDoc": false
+    },
+    "atlas2": {
+      "files": [
+        "atlas2-content.js",
+        "atlas2-data.js"
+      ],
+      "exactNameMatches": 0,
+      "note": "Recherche textuelle limitée à ces fichiers, ne prouve pas l'absence de tout lien."
+    }
+  },
+  "terms": [
+    {
+      "id": "AR01",
+      "term": "Culture en action",
+      "definition": "La préface oppose une culture séparée des actes à une culture qui transforme les façons de vivre et d'agir.",
+      "example": "Lire un passage et examiner ce qu'il change dans une décision artistique.",
+      "distinction": "Ne pas exiger d'appliquer toute philosophie directement ; le savoir critique conserve sa valeur.",
+      "source": "A2 l.120–150",
+      "related": [
+        "AR02",
+        "AR03",
+        "AR04"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR02",
+      "term": "Scission des signes et des choses",
+      "definition": "Artaud situe une crise de la culture dans l'écart entre les représentations et les situations auxquelles elles renvoient.",
+      "example": "Comparer l'idée d'une scène et sa réalisation concrète.",
+      "distinction": "Ce n'est pas une condamnation universelle du signe ou du concept.",
+      "source": "A2 l.127–139",
+      "related": [
+        "AR01",
+        "AR04"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR03",
+      "term": "Force et forme",
+      "definition": "La préface distingue les formes fixées de ce qui les anime et peut rendre possible leur renouvellement.",
+      "example": "Reprendre une phrase avec une autre adresse et décrire la différence.",
+      "distinction": "Le mot force ne désigne ici ni grandeur physique mesurée ni preuve d'énergie surnaturelle.",
+      "source": "A2 l.149–172",
+      "related": [
+        "AR01",
+        "AR04",
+        "AR05"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR04",
+      "term": "Pluralité des langages scéniques",
+      "definition": "Le théâtre mobilise des registres expressifs hétérogènes sans être réductible à l'un d'eux.",
+      "example": "Composer une courte scène écrite avec parole, silence et geste.",
+      "distinction": "Ni suppression du texte ni hiérarchie universelle des arts.",
+      "source": "A2 l.168–173 ; A6",
+      "related": [
+        "AR02",
+        "AR03",
+        "AR05"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR05",
+      "term": "Défixation des formes",
+      "definition": "La reprise d'un geste peut faire apparaître ce qu'une forme figée ne suffit pas à contenir.",
+      "example": "Comparer deux réalisations d'un même mouvement confortable.",
+      "distinction": "Distinguer ce problème de la différence ontologique deleuzienne ; aucune destruction nécessaire.",
+      "source": "A2 l.164–177",
+      "related": [
+        "AR03",
+        "AR04",
+        "AR06"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR06",
+      "term": "Cruauté comme rigueur",
+      "definition": "Les lettres de 1932 associent la cruauté à une détermination consciente et à la nécessité de l'acte.",
+      "example": "Définir un critère de composition et examiner si chaque élément y contribue.",
+      "distinction": "Artaud ne l'exclut pas absolument du sang ou de la souffrance ; l'Atlas n'en fait pas une justification de la violence.",
+      "source": "A3 l.131–138",
+      "related": [
+        "AR05",
+        "AR07",
+        "AR08"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR07",
+      "term": "Nécessité cosmique",
+      "definition": "La cruauté reçoit aussi une portée métaphysique, liée à la création, à la douleur et au rapport du bien et du mal.",
+      "example": "Distinguer l'affirmation métaphysique de ses implications possibles pour une œuvre.",
+      "distinction": "Ne pas réduire Artaud à une simple méthode de discipline ; ne pas adopter sa métaphysique comme norme.",
+      "source": "A3 l.145–161",
+      "related": [
+        "AR06",
+        "AR08"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR08",
+      "term": "Précision sans mise en danger",
+      "definition": "Distinction éditoriale Atlas : l'exigence de composition ne donne aucun droit de contraindre ou d'épuiser un participant.",
+      "example": "Modifier ou retirer une consigne excessive et comparer la forme obtenue.",
+      "distinction": "Principe Atlas, pas définition historique intégrale de la cruauté.",
+      "source": "A3 ; rapprochement Grotowski GR35/GR72",
+      "related": [
+        "AR06",
+        "AR07",
+        "AR11"
+      ],
+      "register": "reconstruction Atlas"
+    },
+    {
+      "id": "AR09",
+      "term": "Athlétisme affectif",
+      "definition": "Artaud propose une analogie entre préparation physique et travail des passions de l'acteur.",
+      "example": "Comparer une phrase dite à voix confortable et la même phrase avec une pause différente.",
+      "distinction": "Analogie historique, pas système anatomique vérifié ni exercice de souffle à reproduire.",
+      "source": "A4 l.122–155",
+      "related": [
+        "AR10",
+        "AR11",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR10",
+      "term": "Double affectif",
+      "definition": "Dans ce chapitre, le double est une dimension plastique de l'affectivité qu'Artaud suppose accessible à l'action corporelle.",
+      "example": "Explorer une qualité imaginaire dans un dessin ou un texte fictif.",
+      "distinction": "Distinguer du Double principiel du recueil et du CsO tardif ; pas une entité démontrée.",
+      "source": "A4 l.150–164 ; A6",
+      "related": [
+        "AR09",
+        "AR11",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR11",
+      "term": "Souffle et hypothèse d'efficacité",
+      "definition": "Artaud attribue au souffle un rôle dans la formation des qualités affectives et revendique une connaissance vérifiable.",
+      "example": "Décrire la différence audible de deux phrases sans contrôler la respiration.",
+      "distinction": "Ses correspondances corporelles, ésotériques et sexuées ne sont pas validées ; aucune technique historique prescrite.",
+      "source": "A4 l.136–161,166–242",
+      "related": [
+        "AR08",
+        "AR09",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR12",
+      "term": "Affect du spectateur et forme",
+      "definition": "Artaud envisage la composition corporelle et sonore comme capable d'agir sur le spectateur.",
+      "example": "Comparer une lecture et une réception volontaire, sans exiger d'effet déterminé.",
+      "distinction": "Une intention d'efficacité ne prouve ni l'effet sur autrui ni la légitimité de le provoquer.",
+      "source": "A4 l.231–242",
+      "related": [
+        "AR09",
+        "AR10",
+        "AR11",
+        "AR04"
+      ],
+      "register": "lecture située"
+    }
+  ],
+  "maps": [
+    {
+      "id": "AR-M01",
+      "title": "Culture, formes et actes",
+      "terms": [
+        "AR01",
+        "AR02",
+        "AR03",
+        "AR04"
+      ],
+      "spec": "Distinguer représentations, actes, transformations possibles ; aucune application automatique."
+    },
+    {
+      "id": "AR-M02",
+      "title": "Les registres de la scène",
+      "terms": [
+        "AR03",
+        "AR04",
+        "AR05"
+      ],
+      "spec": "Parole, geste, espace, son : coexistence et montage, pas d'échelle hiérarchique."
+    },
+    {
+      "id": "AR-M03",
+      "title": "Cruauté : trois plans distincts",
+      "terms": [
+        "AR06",
+        "AR07",
+        "AR08"
+      ],
+      "spec": "Rigueur de l'acte, nécessité métaphysique, limite de transposition Atlas."
+    },
+    {
+      "id": "AR-M04",
+      "title": "Athlétisme affectif : hypothèse et métier",
+      "terms": [
+        "AR09",
+        "AR10",
+        "AR11",
+        "AR12"
+      ],
+      "spec": "Analogie, double, composition, réception ; séparer revendication, observation et preuve."
+    }
+  ],
+  "sources": [
+    {
+      "id": "A1",
+      "title": "Artaud, Le théâtre et son double, Gallimard 1938, table",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double",
+      "status": "Table vérifiée : préface et 13 ensembles ; transcription française reliée au fac-similé, indiquée validée par Wikisource."
+    },
+    {
+      "id": "A2",
+      "title": "Préface (Le théâtre et la culture), pp.7–14",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/Pr%C3%A9face",
+      "status": "Texte continu l.120–177 parcouru en deux fenêtres ; pas de collation des images du fac-similé."
+    },
+    {
+      "id": "A3",
+      "title": "Lettres sur la cruauté, pp.108–111",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/IX",
+      "status": "Trois lettres, texte continu l.123–161 parcouru."
+    },
+    {
+      "id": "A4",
+      "title": "Un athlétisme affectif, pp.139–148",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/XII",
+      "status": "Texte continu l.122–242 parcouru en deux fenêtres ; aucun exercice repris."
+    },
+    {
+      "id": "A5",
+      "title": "BnF, notice de titre : Le théâtre et son double",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb181207850",
+      "status": "Repère bibliographique 1938."
+    },
+    {
+      "id": "A6",
+      "title": "Atlas 1 — author-artaud et work-artaud-theatre",
+      "url": "https://github.com/jeremyvandiest/atlas-deleuzien/blob/main/index.html",
+      "status": "Code relu par blob c6aed518f2acfca2378d61d1aea9f4f071cc354e ; 17 sections du dossier œuvre et 13 entrées de lexique ; antécédent interne, non nouvelle lecture primaire."
+    }
+  ],
+  "partitions": [],
+  "coverage": {
+    "edition": "Gallimard 1938, transcription française Wikisource",
+    "sections": [
+      [
+        "Préface",
+        7,
+        14,
+        "parcourue en continu A2"
+      ],
+      [
+        "I. Le Théâtre et la Peste",
+        15,
+        33,
+        "à lire"
+      ],
+      [
+        "II. La Mise en scène et la Métaphysique",
+        34,
+        49,
+        "à lire"
+      ],
+      [
+        "III. Le Théâtre alchimique",
+        50,
+        55,
+        "à lire"
+      ],
+      [
+        "IV. Sur le Théâtre balinais",
+        56,
+        72,
+        "à lire"
+      ],
+      [
+        "V. Théâtre oriental et Théâtre occidental",
+        73,
+        78,
+        "à lire"
+      ],
+      [
+        "VI. En finir avec les chefs-d'œuvre",
+        79,
+        89,
+        "à lire"
+      ],
+      [
+        "VII. Le Théâtre et la Cruauté",
+        90,
+        94,
+        "à lire"
+      ],
+      [
+        "VIII. Premier manifeste",
+        95,
+        107,
+        "à lire"
+      ],
+      [
+        "IX. Lettres sur la Cruauté",
+        108,
+        111,
+        "parcouru en continu A3"
+      ],
+      [
+        "X. Lettres sur le Langage",
+        112,
+        130,
+        "à lire"
+      ],
+      [
+        "XI. Second manifeste",
+        131,
+        138,
+        "à lire"
+      ],
+      [
+        "XII. Un Athlétisme affectif",
+        139,
+        148,
+        "parcouru en continu A4"
+      ],
+      [
+        "XIII. Deux Notes",
+        149,
+        null,
+        "à lire, fin à vérifier"
+      ]
+    ],
+    "covered": 3,
+    "total": 14,
+    "scope": "Préface, IX, XII en texte continu ; aucune collation visuelle du fac-similé. 22 pages de plage éditoriale, pas décompte de pages effectivement imprimées.",
+    "debts": [
+      "Lire les 11 ensembles restants de 1938.",
+      "Distinguer Correspondance avec Jacques Rivière 1923–1924, théâtre 1938 et écrits radiophoniques 1947–1948 ; repérer éditions.",
+      "Van Gogh le suicidé de la société, textes sur le corps et la voix ; contextualiser Bali et autres traditions.",
+      "Confrontation Deleuze/Guattari sur textes précis, non rétroprojection du CsO.",
+      "Rechercher les guides de référence antérieurs si disponibles ; aucun dossier concurrent Atlas 1."
+    ]
+  },
+  "next": "V2a : I–III du recueil français de 1938, puis IV–VI, VII–VIII, X–XI et XIII ; enrichir les mêmes ID. V2b autres textes. V3 après couverture ; aucune intégration."
+}
