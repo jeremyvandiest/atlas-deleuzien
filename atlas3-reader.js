@@ -1099,11 +1099,41 @@
   const btByPractice=Object.fromEntries(bardo.partitions.map(f=>[f.id,f]));
   function bardoGraphic(id){
     const nodes=bardoGraphicSpecs[id];if(!nodes)return '';
-    const m=btByMap[id],w=280,h=nodes.length*68+12;
-    let body='';
-    // Layout vertical sans flèches : juxtaposition, non chronologie universelle.
-    nodes.forEach((lines,i)=>{body+=stBox(9,8+i*68,262,56,lines,i===0);});
-    return stSvg(h,body,m.title+' — '+m.spec);
+    const m=btByMap[id];let h=220,b='';
+    const box=(x,y,w,hh,lines,a=false)=>stBox(x,y,w,hh,lines,a);
+    const line=(x,y,X,Y,d=false)=>stLine(x,y,X,Y,d);
+    switch(id){
+      case 'BT-M01':
+        h=210;b='<rect x="6" y="6" width="268" height="198" rx="8" fill="#e2ece7" stroke="'+stStroke+'"/>'+stText(140,35,'Cycle Karling Zhitro',13,true)+'<rect x="21" y="61" width="238" height="133" rx="8" fill="#f8f3ea" stroke="#b5a48c"/>'+stText(140,94,'Anthologie traduite',13,true)+box(37,131,206,52,['Éditions et commentaires']);break;
+      case 'BT-M02':
+        h=219;b=line(140,51,140,76)+line(70,76,210,76)+line(70,76,70,90)+line(210,76,210,90)+box(72,7,136,44,['Six bardos'],true)+box(4,90,132,116,['Vie','Rêve','Samādhi'])+box(144,90,132,116,['Mourir','Dharmatā','Devenir']);break;
+      case 'BT-M08':
+        h=220;b=line(140,58,140,88)+line(43,88,237,88)+line(43,88,43,110)+line(140,88,140,110)+line(237,88,237,110)+box(40,5,200,53,['Nature de l’esprit'],true)+box(4,110,78,55,['Vacuité'])+box(101,110,78,55,['Clarté'])+box(198,110,78,55,['Compassion'])+stText(140,202,'Dimensions inséparables',12);break;
+      case 'BT-M37':
+        h=214;b=line(140,54,140,80)+line(140,128,140,154)+box(30,6,220,48,['Compréhension'])+box(30,80,220,48,['Reconnaissance'],true)+box(30,154,220,48,['Familiarisation']);break;
+      case 'BT-M60':
+        h=178;b=box(4,8,132,111,['Fondement','Non produit'],true)+box(144,8,132,111,['Voie','Reconnaissance','Maturation'])+line(136,65,144,65,true)+stText(140,150,'Deux registres, non deux substances',12);break;
+      case 'BT-M59':
+        h=182;b=line(140,50,140,79)+line(64,79,216,79)+line(64,79,64,95)+line(216,79,216,95)+box(48,7,184,43,['Deux dimensions'],true)+box(4,95,120,64,['Stabilité'])+box(156,95,120,64,['Clarté']);break;
+      case 'BT-M30':
+        h=195;b=line(140,50,140,75)+line(140,118,140,143)+box(24,6,232,44,['Phénomène'])+box(24,75,232,43,['Sens attribué'])+box(24,143,232,44,['Validité à examiner'],true);break;
+      case 'BT-M56':
+        h=180;b=line(140,51,140,72)+line(70,72,210,72)+line(70,72,70,94)+line(210,72,210,94)+box(74,7,132,44,['Une figure'],true)+box(4,94,132,62,['Configuration A'])+box(144,94,132,62,['Configuration B']);break;
+      case 'BT-M36':
+        h=200;b=line(140,48,140,75)+line(140,119,140,145,true)+box(29,6,222,42,['Parole'])+box(29,75,222,44,['Adresse située'],true)+box(29,145,222,44,['Réponse non garantie']);break;
+      case 'BT-M50':
+        h=180;b=line(70,67,140,106)+line(210,67,140,106)+box(4,7,132,60,['Masque','et costume'])+box(144,7,132,60,['Geste','et position'])+box(64,106,152,58,['Rôle composé'],true);break;
+      case 'BT-M26':
+        h=195;b=line(140,49,140,74,true)+line(140,118,140,142)+box(18,6,244,43,['Reconnaissance'])+box(18,74,244,44,['Conduite'],true)+box(18,142,244,44,['Effets et responsabilité']);break;
+      case 'BT-M65':
+        h=256;b=box(6,6,268,43,['Ordre des figures'],true)+line(140,49,140,64)+line(70,64,210,64)+line(70,64,70,80)+line(210,64,210,80)+box(4,80,132,79,['Karma Lingpa','Paisibles puis','courroucées'])+box(144,80,132,79,['Tsele','Courroucées','puis paisibles'])+box(6,177,268,65,['Autre distinction : durée','Jour contemplatif / jour humain']);break;
+      case 'BT-X01':
+      case 'BT-X02':
+        h=202;b=line(140,48,66,142)+line(140,48,214,142)+line(66,142,214,142)+box(74,8,132,52,nodes[0],true)+box(4,131,124,52,nodes[1])+box(152,131,124,52,nodes[2])+stText(140,101,id==='BT-X01'?'Expérience':'Sentir',13,true);break;
+      case 'BT-X03':
+        h=253;b=line(140,123,140,51)+line(140,123,66,86)+line(140,123,214,86)+line(140,123,66,201)+line(140,123,214,201)+box(74,7,132,44,['Situation'])+box(4,63,124,46,['Différences'])+box(152,63,124,46,['Dynamismes'])+box(4,178,124,46,['Émergence'])+box(152,178,124,46,['Interprétation'])+box(75,111,130,49,['Genèse du sensible'],true);break;
+    }
+    return stSvg(h,b,m.title+' — '+m.spec);
   }
   function bardoMap(id,visual=true){
     const m=btByMap[id];if(!m)return '';
