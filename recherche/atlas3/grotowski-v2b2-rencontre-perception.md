@@ -1,0 +1,14 @@
+# T08 — V2b2 : rencontre, perception, structures
+30 novembre 2026. Base V2b1 préservée, aucun code.
+## Corpus
+G20 https://pdfcoffee.com/grotowski-pdf-free.html : transcription HTML tierce du Sourcebook, notice éditoriale l.212–213, Holiday ch.23 fenêtres l.1453–1514, Theatre of Sources ch.27 fenêtres l.1699–1791, commentaire l.1924–1930. Pas de pagination vérifiée, pas de lecture continue certifiée, pas de redistribution. G21 https://grotowski.net/en/encyclopedia/holiday l.15–25. G3, G4, G5 notices institutionnelles recontrôlées ; G22 Wolford 1996 notice bibliographique seulement. Rapport Irvine cité indirectement par G5, non consulté.
+## Problèmes
+GR95–96 : Holiday cherche une rencontre extra-quotidienne et un possible transfert au quotidien ; distinguer convention sociale, protection et dissimulation. Le refus de rémunération ou d'intimité ne saurait être un critère d'art. Comparaison Winnicott située ; ne pas reproduire l'isolement, les dispositifs nocturnes ou la fatigue.
+GR97–98 : Theatre of Sources l.1727–1744 et 1757–1768. Mauss, techniques du corps ; hypothèse de modification des habitudes perceptives. Confrontation Atlas avec Bergson (perception et action), Gendlin (interaction corps-situation), Schmitz (spatialité), Deleuze (rencontre et reconnaissance). Le commun préculturel de Grotowski n'est ni établi ni identique à l'immanence deleuzienne.
+GR99–101 : l.1745–1756,1757–1769. Distinguer silence observable et vécu, activité et repos subjectif, solitude et isolement. Comparaison avec Winnicott : capacité d'être seul, sans assimilation des contextes.
+GR102 : l.1721–1722,1771–1784. Ancrage culturel et autonomie revendiqués, durée limitée. Le test entre participants de traditions différentes ne garantit pas une universalité. Respect des droits et contextes des communautés, pas de reprise des rites ni de privation sensorielle.
+GR103–104 : G5 l.16–35. Programme Irvine 1983–1992, Grotowski installé en Italie dès 1986 ; projet d'étude d'effets performatifs, spécialistes techniques, modifications du programme, structures individuelles puis Main Action, collaboration Richards. Objectivité recherchée, non validation scientifique. Distinguer forme, vécu rapporté, hypothèse, preuve. Ne pas confondre Main Action et Action.
+## Bilan
+104 notices (10 nouvelles, 7 enrichies), 44 cartes spécifiées, 22 repères, 375+176 liens dont les cibles existent, 2 partitions inchangées. Aucun nouveau décompte de pages intégrales : lectures ciblées HTML. Aucun spectacle ni rite visionné ou reproduit ; Atlas 1/2 inchangés.
+## Suite et dettes
+V2b3 Richards et De la compagnie théâtrale à l'art comme véhicule. Holiday, Theatre of Sources à collationner intégralement sur édition paginée ; Wandering Towards a Theatre of Sources, rapport Irvine et Wolford 1996 non lus. V3 suspendue.
