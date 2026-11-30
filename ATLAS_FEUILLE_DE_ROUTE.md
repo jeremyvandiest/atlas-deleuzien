@@ -322,4 +322,6 @@ Une source indisponible peut faire réordonner deux unités, à condition de doc
 
 | 30/11/2026 | T09 Artaud V1 | Registre 4b88260, cahier 59b30d4 : audit Atlas 1 (17 sections/13 opérateurs, guide anglais V3 LOCK indiqué), absence de dossier autonome Atlas 3 ; table 1938 française, préface, IX et XII parcourus en texte continu (3/14 unités), 12 notices, 4 cartes spécifiées, 6 repères, 49 liens contrôlés, aucune partition. Pas de collation des fac-similés ni de reprise de l'ancien dossier. | V2a I–III, puis IV–VI, VII–VIII, X–XI et XIII ; V2b autres textes. |
 
+| 30/11/2026 | T09 Artaud V2a1 | Registre e643e84, cahier 655b125 : I–III, pp.15–55 (41 pages de plage éditoriale), texte continu A7–9 ; 6/14 unités cumulées, 63 pages de plage. 26 notices, 9 cartes spécifiées, 9 repères, 111 liens contrôlés, aucune partition. Théâtre-peste, révolte virtuelle, poésie des moyens et de leur combinaison, hiéroglyphe, imprévu, Double principiel, anarchie organisée. Aucun fac-similé collationné, aucun code. | V2a2 IV–VI, puis VII–VIII, X–XI et XIII ; V2b autres textes. |
+
 T08 Grotowski est clôturé éditorialement en version candidate et intégré à main ; T09 Antonin Artaud est l’unité active, T10–T45 en attente. Ne pas recréer de dossier concurrent. Ce tableau est la mémoire opérationnelle, non un calendrier promis.
