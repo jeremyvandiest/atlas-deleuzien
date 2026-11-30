@@ -1,0 +1,2219 @@
+{
+  "version": "T09-V2b3",
+  "status": "Étude ciblée du texte radiophonique et de la lettre finale ; couverture non intégrale ; aucune intégration",
+  "legacy": {
+    "atlas1": {
+      "path": "index.html",
+      "sha": "c6aed518f2acfca2378d61d1aea9f4f071cc354e",
+      "routes": [
+        "author-artaud",
+        "work-artaud-theatre"
+      ],
+      "sections": 17,
+      "lexicon": 13,
+      "provenance": "Guide V3 LOCK, édition anglaise de travail ; source intégrale antérieure non revalidée ici."
+    },
+    "atlas3": {
+      "path": "atlas3-fondations.js",
+      "sha": "01ae2d7216ee5d99054b8090652f34e205671464",
+      "dedicatedDoc": false
+    },
+    "atlas2": {
+      "files": [
+        "atlas2-content.js",
+        "atlas2-data.js"
+      ],
+      "exactNameMatches": 0,
+      "note": "Recherche textuelle limitée à ces fichiers, ne prouve pas l'absence de tout lien."
+    }
+  },
+  "terms": [
+    {
+      "id": "AR01",
+      "term": "Culture en action",
+      "definition": "La préface oppose une culture séparée des actes à une culture qui transforme les façons de vivre et d'agir.",
+      "example": "Lire un passage et examiner ce qu'il change dans une décision artistique.",
+      "distinction": "Ne pas exiger d'appliquer toute philosophie directement ; le savoir critique conserve sa valeur.",
+      "source": "A2 l.120–150",
+      "related": [
+        "AR02",
+        "AR03",
+        "AR04"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR02",
+      "term": "Scission des signes et des choses",
+      "definition": "Artaud situe une crise de la culture dans l'écart entre les représentations et les situations auxquelles elles renvoient.",
+      "example": "Comparer l'idée d'une scène et sa réalisation concrète.",
+      "distinction": "Ce n'est pas une condamnation universelle du signe ou du concept.",
+      "source": "A2 l.127–139",
+      "related": [
+        "AR01",
+        "AR04"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR03",
+      "term": "Force et forme",
+      "definition": "La préface distingue les formes fixées de ce qui les anime et peut rendre possible leur renouvellement. Le chapitre II rattache les forces de la peinture à son organisation matérielle et à ses contrastes.",
+      "example": "Reprendre une phrase avec une autre adresse et décrire la différence.",
+      "distinction": "Le mot force ne désigne ici ni grandeur physique mesurée ni preuve d'énergie surnaturelle.",
+      "source": "A2 l.149–172 ; A8 l.121–149",
+      "related": [
+        "AR01",
+        "AR04",
+        "AR05"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR04",
+      "term": "Pluralité des langages scéniques",
+      "definition": "Le théâtre mobilise des registres expressifs hétérogènes sans être réductible à l'un d'eux. Distinguer la poésie de chaque moyen et celle de sa combinaison (AR18).",
+      "example": "Composer une courte scène écrite avec parole, silence et geste.",
+      "distinction": "Ni suppression du texte ni hiérarchie universelle des arts.",
+      "source": "A2 l.168–173 ; A6 ; A8 l.168–170",
+      "related": [
+        "AR02",
+        "AR03",
+        "AR05"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR05",
+      "term": "Défixation des formes",
+      "definition": "La reprise d'un geste peut faire apparaître ce qu'une forme figée ne suffit pas à contenir.",
+      "example": "Comparer deux réalisations d'un même mouvement confortable.",
+      "distinction": "Distinguer ce problème de la différence ontologique deleuzienne ; aucune destruction nécessaire.",
+      "source": "A2 l.164–177",
+      "related": [
+        "AR03",
+        "AR04",
+        "AR06"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR06",
+      "term": "Cruauté comme rigueur",
+      "definition": "Les lettres de 1932 associent la cruauté à une détermination consciente et à la nécessité de l'acte.",
+      "example": "Définir un critère de composition et examiner si chaque élément y contribue.",
+      "distinction": "Artaud ne l'exclut pas absolument du sang ou de la souffrance ; l'Atlas n'en fait pas une justification de la violence.",
+      "source": "A3 l.131–138",
+      "related": [
+        "AR05",
+        "AR07",
+        "AR08"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR07",
+      "term": "Nécessité cosmique",
+      "definition": "La cruauté reçoit aussi une portée métaphysique, liée à la création, à la douleur et au rapport du bien et du mal.",
+      "example": "Distinguer l'affirmation métaphysique de ses implications possibles pour une œuvre.",
+      "distinction": "Ne pas réduire Artaud à une simple méthode de discipline ; ne pas adopter sa métaphysique comme norme.",
+      "source": "A3 l.145–161",
+      "related": [
+        "AR06",
+        "AR08"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR08",
+      "term": "Précision sans mise en danger",
+      "definition": "Distinction éditoriale Atlas : l'exigence de composition ne donne aucun droit de contraindre ou d'épuiser un participant.",
+      "example": "Modifier ou retirer une consigne excessive et comparer la forme obtenue.",
+      "distinction": "Principe Atlas, pas définition historique intégrale de la cruauté.",
+      "source": "A3 ; rapprochement Grotowski GR35/GR72",
+      "related": [
+        "AR06",
+        "AR07",
+        "AR11"
+      ],
+      "register": "reconstruction Atlas"
+    },
+    {
+      "id": "AR09",
+      "term": "Athlétisme affectif",
+      "definition": "Artaud propose une analogie entre préparation physique et travail des passions de l'acteur.",
+      "example": "Comparer une phrase dite à voix confortable et la même phrase avec une pause différente.",
+      "distinction": "Analogie historique, pas système anatomique vérifié ni exercice de souffle à reproduire.",
+      "source": "A4 l.122–155",
+      "related": [
+        "AR10",
+        "AR11",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR10",
+      "term": "Double affectif",
+      "definition": "Dans ce chapitre, le double est une dimension plastique de l'affectivité qu'Artaud suppose accessible à l'action corporelle. Le Double principiel du chapitre III ne se confond pas avec le double affectif du chapitre XII.",
+      "example": "Explorer une qualité imaginaire dans un dessin ou un texte fictif.",
+      "distinction": "Distinguer du Double principiel du recueil et du CsO tardif ; pas une entité démontrée.",
+      "source": "A4 l.150–164 ; A6 ; A9 l.121–134",
+      "related": [
+        "AR09",
+        "AR11",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR11",
+      "term": "Souffle et hypothèse d'efficacité",
+      "definition": "Artaud attribue au souffle un rôle dans la formation des qualités affectives et revendique une connaissance vérifiable.",
+      "example": "Décrire la différence audible de deux phrases sans contrôler la respiration.",
+      "distinction": "Ses correspondances corporelles, ésotériques et sexuées ne sont pas validées ; aucune technique historique prescrite.",
+      "source": "A4 l.136–161,166–242",
+      "related": [
+        "AR08",
+        "AR09",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR12",
+      "term": "Affect du spectateur et forme",
+      "definition": "Artaud envisage la composition corporelle et sonore comme capable d'agir sur le spectateur. La fascination collective est une revendication esthétique, pas une mesure de réception.",
+      "example": "Comparer une lecture et une réception volontaire, sans exiger d'effet déterminé.",
+      "distinction": "Une intention d'efficacité ne prouve ni l'effet sur autrui ni la légitimité de le provoquer.",
+      "source": "A4 l.231–242 ; A7 l.191–204",
+      "related": [
+        "AR09",
+        "AR10",
+        "AR11",
+        "AR04"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR13",
+      "term": "Théâtre-peste",
+      "definition": "L'épidémie sert de modèle polémique d'une crise collective qui rend manifestes des conflits et défait des rôles établis.",
+      "example": "Analyser comment une fiction redistribue les positions d'un groupe.",
+      "distinction": "Ni théorie infectieuse ni prescription de crise ; la peste est une infection bactérienne.",
+      "source": "A7 l.174–190,200–238",
+      "related": [
+        "AR01",
+        "AR06",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR14",
+      "term": "Gratuité de l'acte théâtral",
+      "definition": "L'acte de théâtre peut avoir une portée sensible sans accomplir matériellement l'action représentée ni répondre à une utilité immédiate.",
+      "example": "Composer une rupture fictive à partir de mots et d'objets.",
+      "distinction": "Ne pas confondre absence d'utilité immédiate et absence d'effets ou de responsabilité.",
+      "source": "A7 l.181–189",
+      "related": [
+        "AR03",
+        "AR12",
+        "AR13"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR15",
+      "term": "Révolte maintenue virtuelle",
+      "definition": "Artaud valorise la possibilité scénique du conflit sans son accomplissement matériel.",
+      "example": "Mettre en scène un désaccord imaginaire par deux lignes de texte.",
+      "distinction": "Virtuel au sens de ce passage, non définition du virtuel deleuzien ; aucune violence à réaliser.",
+      "source": "A7 l.203–206",
+      "related": [
+        "AR08",
+        "AR13",
+        "AR14"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR16",
+      "term": "Fascination et efficacité collective",
+      "definition": "Le texte revendique une action sensible du spectacle sur une collectivité et mobilise Augustin à l'appui de cette idée.",
+      "example": "Recueillir plusieurs descriptions volontaires d'une même scène.",
+      "distinction": "Une réception collective homogène n'est pas démontrée ; la source augustinienne reste indirecte.",
+      "source": "A7 l.191–204,233–238",
+      "related": [
+        "AR12",
+        "AR13",
+        "AR15"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR17",
+      "term": "Poésie dans l'espace",
+      "definition": "Les moyens matériels de la scène produisent des qualités sensibles et des effets intellectuels irréductibles au dialogue.",
+      "example": "Composer un tableau scénique avec deux objets, une phrase et une pause.",
+      "distinction": "Ne pas opposer mécaniquement sens et pensée ; les mots ont aussi une présence sonore.",
+      "source": "A8 l.151–171",
+      "related": [
+        "AR04",
+        "AR03",
+        "AR12"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR18",
+      "term": "Poésie intrinsèque et poésie de combinaison",
+      "definition": "Chaque registre expressif possède des possibilités propres et acquiert de nouvelles fonctions par ses rapports avec les autres.",
+      "example": "Associer à une même image deux ambiances sonores différentes.",
+      "distinction": "Le sens de la combinaison ne se réduit ni à l'intention ni à une addition mécanique des effets.",
+      "source": "A8 l.168–170",
+      "related": [
+        "AR04",
+        "AR17",
+        "AR03"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR19",
+      "term": "Hiéroglyphe scénique",
+      "definition": "Un geste, une attitude ou une configuration matérielle peut former un signe complexe qui ne se borne pas à traduire un mot.",
+      "example": "Inventer une figure scénique qui évoque l'attente sans prononcer ce terme.",
+      "distinction": "Ni signe universel ni accès immédiat à une essence ; contextualiser les références à l'Orient.",
+      "source": "A8 l.171–178",
+      "related": [
+        "AR02",
+        "AR17",
+        "AR18"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR20",
+      "term": "Mise en scène comme genèse",
+      "definition": "Artaud envisage la composition à partir des problèmes matériels rencontrés sur le plateau, plutôt que l'exécution d'un texte souverain.",
+      "example": "Écrire une scène après avoir essayé deux dispositions d'objets.",
+      "distinction": "Une dramaturgie textuelle reste possible ; les obstacles ne sont pas à imposer à la personne.",
+      "source": "A8 l.177–181,217–221",
+      "related": [
+        "AR04",
+        "AR05",
+        "AR17"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR21",
+      "term": "Humour et déplacement des rapports",
+      "definition": "La poésie peut désolidariser une forme de son usage ou de sa signification habituels, notamment par une combinaison humoristique.",
+      "example": "Utiliser une enveloppe fictivement comme carte géographique.",
+      "distinction": "Ne pas faire du désordre un critère universel de création.",
+      "source": "A8 l.187–201",
+      "related": [
+        "AR02",
+        "AR05",
+        "AR18"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR22",
+      "term": "Imprévu objectif",
+      "definition": "Une apparition ou une transformation matérielle peut déplacer le sens d'une scène sans se réduire à une péripétie de l'intrigue.",
+      "example": "Faire apparaître un objet inattendu dans un storyboard et développer ses conséquences.",
+      "distinction": "Ne pas confondre surprise esthétique et mise en danger ou intrusion réelle.",
+      "source": "A8 l.202–205",
+      "related": [
+        "AR08",
+        "AR19",
+        "AR21"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR23",
+      "term": "Métaphysique en activité",
+      "definition": "La mise en scène engage des questions philosophiques par la composition matérielle de qualités, de durées et de mouvements.",
+      "example": "Comparer deux compositions exprimant la même idée de changement sans l'énoncer.",
+      "distinction": "Le programme métaphysique d'Artaud est situé ; ni preuve de principes transcendents ni équivalence avec l'immanence.",
+      "source": "A8 l.139–149,207–225",
+      "related": [
+        "AR01",
+        "AR17",
+        "AR20"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR24",
+      "term": "Double principiel",
+      "definition": "Le théâtre alchimique rapporte l'art à une réalité de principes et non à la copie de la vie quotidienne.",
+      "example": "Comparer une scène réaliste et une composition abstraite du même conflit.",
+      "distinction": "Distinguer ce Double de celui de l'athlétisme affectif, du virtuel deleuzien et d'une entité vérifiée.",
+      "source": "A9 l.121–134",
+      "related": [
+        "AR10",
+        "AR15",
+        "AR23"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR25",
+      "term": "Symbole et opération",
+      "definition": "L'analogie alchimique distingue les symboles et l'opération à laquelle Artaud les rapporte.",
+      "example": "Distinguer la représentation d'une transformation et les changements réellement observables dans une œuvre.",
+      "distinction": "Pas de validation de l'alchimie ni de promesse de transformation spirituelle.",
+      "source": "A9 l.121–132",
+      "related": [
+        "AR19",
+        "AR24",
+        "AR01"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR26",
+      "term": "Anarchie qui s'organise",
+      "definition": "Artaud fait naître le drame de la différenciation et du conflit dans sa cosmologie, plutôt que d'un ordre sans tension.",
+      "example": "Composer une forme en ordonnant deux lignes contrastées.",
+      "distinction": "Le rapprochement avec l'individuation est à construire ; la cosmologie de la Volonté une n'est pas deleuzienne.",
+      "source": "A9 l.133–144",
+      "related": [
+        "AR03",
+        "AR07",
+        "AR20",
+        "AR24"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR27",
+      "term": "Convention agissante",
+      "definition": "Une contrainte répétable peut devenir le support d'une richesse expressive plutôt qu'un obstacle à celle-ci.",
+      "example": "Répéter trois gestes en variant leurs rapports au silence.",
+      "distinction": "Ne pas assimiler convention et faux self ; ne pas prétendre reproduire une tradition balinaise.",
+      "source": "A10 l.130–135",
+      "related": [
+        "AR08",
+        "AR19",
+        "AR20"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR28",
+      "term": "Précision et impersonnalité",
+      "definition": "Artaud valorise une organisation du jeu qui ne dépend pas exclusivement de l'initiative individuelle.",
+      "example": "Suivre une partition commune en conservant la possibilité de l'interrompre.",
+      "distinction": "L'impersonnalité esthétique n'autorise ni soumission ni effacement de la personne.",
+      "source": "A10 l.144–150",
+      "related": [
+        "AR27",
+        "AR08",
+        "AR06"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR29",
+      "term": "Correspondances intersensorielles",
+      "definition": "La composition invite à percevoir les qualités d'un mouvement à travers celles d'un son et inversement.",
+      "example": "Associer une rotation lente à un son bref, puis modifier le son.",
+      "distinction": "Une relation artistique n'est pas une loi perceptive universelle.",
+      "source": "A10 l.134–135, 151–152",
+      "related": [
+        "AR18",
+        "AR17",
+        "AR19"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR30",
+      "term": "Spatialité du signe",
+      "definition": "Le signe théâtral reçoit une partie de sa puissance de la situation spatiale dans laquelle il apparaît.",
+      "example": "Effectuer le même mouvement près puis loin d'un autre acteur.",
+      "distinction": "Ne pas attribuer une signification fixe à chaque position.",
+      "source": "A10 l.174–179, 192",
+      "related": [
+        "AR17",
+        "AR19",
+        "AR20"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR31",
+      "term": "État d'avant le langage",
+      "definition": "Artaud imagine une puissance expressive susceptible d'emprunter plusieurs registres avant de se fixer en mots.",
+      "example": "Essayer un mouvement, un son ou une phrase à partir d'une impression.",
+      "distinction": "Hypothèse poétique ; ni stade développemental ni felt sense de Gendlin par équivalence.",
+      "source": "A10 l.159, 186",
+      "related": [
+        "AR04",
+        "AR17",
+        "AR29"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR32",
+      "term": "Pensée par les formes",
+      "definition": "Le théâtre peut solliciter une pensée que le discours ne constitue pas à l'avance.",
+      "example": "Comparer les idées surgissant de deux compositions d'un même objet.",
+      "distinction": "Ce n'est pas une démonstration de la supériorité du non-verbal.",
+      "source": "A11 l.124–131, 139–140",
+      "related": [
+        "AR20",
+        "AR18",
+        "AR23"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR33",
+      "term": "Expression et retrait",
+      "definition": "Une figure peut rendre sensible un aspect de l'expérience tout en maintenant un reste indéterminé.",
+      "example": "Décrire une image sans lui attribuer immédiatement une explication.",
+      "distinction": "Ne pas transformer l'obscurité en signe automatique de profondeur.",
+      "source": "A11 l.141–146",
+      "related": [
+        "AR19",
+        "AR31",
+        "AR32"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR34",
+      "term": "Parole matérialisée",
+      "definition": "Le mot peut agir comme élément sonore et spatial de la composition.",
+      "example": "Prononcer une même phrase avec trois rythmes confortables.",
+      "distinction": "Ne pas supprimer le langage discursif ni imposer d'effets.",
+      "source": "A11 l.147–153",
+      "related": [
+        "AR04",
+        "AR17",
+        "AR29"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR35",
+      "term": "Historicité de l'efficacité formelle",
+      "definition": "Une forme consacrée peut perdre sa prise sensible sur un public situé historiquement.",
+      "example": "Recomposer une scène ancienne dans un contexte contemporain.",
+      "distinction": "La conservation des œuvres et leur réactivation sont compatibles dans Atlas.",
+      "source": "A12 l.122–133",
+      "related": [
+        "AR05",
+        "AR03",
+        "AR20"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR36",
+      "term": "Événement et répétition",
+      "definition": "La reprise d'un geste ne restitue pas à l'identique l'événement de sa première occurrence.",
+      "example": "Rejouer une partition et consigner ce qui varie.",
+      "distinction": "Ne pas opposer absolument répétition et création ; tension avec AR27.",
+      "source": "A12 l.130, 152–153",
+      "related": [
+        "AR27",
+        "AR35",
+        "AR05"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR37",
+      "term": "Critique de la réduction psychologique",
+      "definition": "Artaud refuse que la scène se borne à ramener l'inconnu aux motivations familières.",
+      "example": "Décrire les rapports de forces d'une scène sans biographie de personnage.",
+      "distinction": "Ne pas rejeter les savoirs psychologiques de Winnicott ou Gendlin.",
+      "source": "A12 l.137–142",
+      "related": [
+        "AR23",
+        "AR32",
+        "AR03"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR38",
+      "term": "Spectateur situé dans la composition",
+      "definition": "L'organisation du lieu, de la lumière et du son transforme les conditions de réception.",
+      "example": "Comparer deux placements volontaires à distance confortable.",
+      "distinction": "Aucun enfermement, aucune saturation sensorielle ; pas de bénéfice garanti.",
+      "source": "A12 l.176–181",
+      "related": [
+        "AR12",
+        "AR16",
+        "AR30"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR39",
+      "term": "Cruauté et risque de l'efficacité",
+      "definition": "Artaud reconnaît un risque dans son projet d'action sensible sur le public.",
+      "example": "Examiner les limites d'une proposition scénique avant de la tester.",
+      "distinction": "Ne pas reprendre les promesses de guérison, de transe ou de prévention de violence ; consentement et arrêt.",
+      "source": "A12 l.163–190",
+      "related": [
+        "AR06",
+        "AR08",
+        "AR15",
+        "AR38"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR40",
+      "term": "Réveil de la sensibilité",
+      "definition": "Projet de rompre avec l'usure perceptive par une action artistique sur les sens et l'attention.",
+      "example": "Comparer deux compositions familières dont une relation a changé.",
+      "distinction": "Diagnostic polémique, non diagnostic clinique ; aucun réveil garanti.",
+      "source": "A14 l.122–129",
+      "related": [
+        "AR12",
+        "AR32",
+        "AR39"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR41",
+      "term": "Rêve efficace et fiction assumée",
+      "definition": "L'image théâtrale peut avoir des effets éprouvés tout en restant reconnue comme fiction.",
+      "example": "Observer une image fictive et décrire son effet sans la confondre avec un fait.",
+      "distinction": "Ne pas assimiler rêve, hallucination et imagination ; ne pas prétendre que l'image purge la violence.",
+      "source": "A14 l.135–138 ; A15 l.143–149",
+      "related": [
+        "AR14",
+        "AR15",
+        "AR25"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR42",
+      "term": "Spectacle intégral",
+      "definition": "Organisation conjointe de moyens scéniques hétérogènes autour d'une proposition artistique.",
+      "example": "Composer une scène avec lumière fixe, objet et silence.",
+      "distinction": "L'intégralité est un projet esthétique, pas une obligation de saturation ou d'accumulation.",
+      "source": "A14 l.140–147 ; A15 l.134–135, 189",
+      "related": [
+        "AR04",
+        "AR18",
+        "AR38"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR43",
+      "term": "Silence et immobilité actifs",
+      "definition": "Le retrait de certains stimuli participe à l'articulation de l'événement sensible.",
+      "example": "Insérer une pause choisie dans une séquence de mouvements.",
+      "distinction": "L'intensité vécue ne se déduit pas de l'amplitude des stimuli ; aucun effet imposé.",
+      "source": "A14 l.145–147",
+      "related": [
+        "AR17",
+        "AR29",
+        "AR42"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR44",
+      "term": "Forces collectives et externes",
+      "definition": "Le projet théâtral déborde les motivations individuelles et donne forme à des conflits collectifs ou naturels.",
+      "example": "Composer une situation autour de la distance entre deux groupes fictifs.",
+      "distinction": "Ne pas hypostasier les forces ni convertir une foule en sujet homogène.",
+      "source": "A14 l.129–133, 140–141, 153",
+      "related": [
+        "AR03",
+        "AR16",
+        "AR37"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR45",
+      "term": "Appel métaphysique indirect",
+      "definition": "Les formes scéniques évoquent des problèmes que le discours ne représente pas nécessairement de façon exhaustive.",
+      "example": "Faire varier la relation d'un objet à son environnement sans annoncer la notion philosophique à illustrer.",
+      "distinction": "Le devenir cosmologique d'Artaud ne se confond pas avec le devenir chez Deleuze.",
+      "source": "A15 l.130–132, 152",
+      "related": [
+        "AR23",
+        "AR32",
+        "AR33"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR46",
+      "term": "Droits de l'imagination",
+      "definition": "La création théâtrale remet en jeu les représentations du monde et de soi.",
+      "example": "Inventer plusieurs prolongements possibles d'une figure fictive.",
+      "distinction": "La liberté imaginative n'autorise ni atteinte aux personnes ni interprétation psychologique imposée.",
+      "source": "A15 l.144–149",
+      "related": [
+        "AR05",
+        "AR21",
+        "AR41"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR47",
+      "term": "Attention et emprise",
+      "definition": "Le manifeste lie la précision de l'action scénique à une ambition de maîtrise de l'attention ; cette ambition entre en tension avec l'autonomie.",
+      "example": "Prévoir plusieurs façons de regarder une composition et la possibilité de quitter l'activité.",
+      "distinction": "Atlas rejette la mise en servage de l'attention, les stimulations insupportables et la participation forcée.",
+      "source": "A15 l.137–143, 173, 177–184",
+      "related": [
+        "AR08",
+        "AR39",
+        "AR40"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR48",
+      "term": "Notation scénique plurielle",
+      "definition": "Artaud envisage des systèmes de notation pour reproduire des gestes, intonations et rapports entre moyens.",
+      "example": "Écrire une partition descriptive de trois événements simples.",
+      "distinction": "La notation conserve des instructions, non l'identité de l'expérience ; aucun alphabet affectif universel.",
+      "source": "A15 l.158–165, 192",
+      "related": [
+        "AR19",
+        "AR27",
+        "AR36"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR49",
+      "term": "Geste manqué comme matériau",
+      "definition": "Les interruptions et maladresses peuvent devenir des ressources formelles de la composition.",
+      "example": "Reprendre volontairement une hésitation sans interpréter sa cause.",
+      "distinction": "Ne pas diagnostiquer l'inconscient à partir d'un mouvement ; respecter le choix de l'acteur.",
+      "source": "A15 l.166",
+      "related": [
+        "AR22",
+        "AR31",
+        "AR46"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR50",
+      "term": "Objet et son comme actants scéniques",
+      "definition": "Un son ou un objet peut prendre une fonction dramaturgique qui ne se réduit pas à l'accompagnement d'un personnage.",
+      "example": "Faire varier le moment où un bruit doux intervient dans une scène.",
+      "distinction": "Actant est un terme de reconstruction Atlas ; ne pas attribuer une agentivité littérale à tout objet.",
+      "source": "A15 l.167–171, 185–186",
+      "related": [
+        "AR18",
+        "AR19",
+        "AR30"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR51",
+      "term": "Paradoxe de l'acteur-instrument",
+      "definition": "Le manifeste valorise la contribution décisive de l'acteur tout en envisageant la restriction de son initiative.",
+      "example": "Comparer un jeu prescrit et une variante co-construite.",
+      "distinction": "Atlas ne retient pas la neutralisation de l'acteur ; confrontation à Grotowski et Winnicott à conduire.",
+      "source": "A15 l.190–192",
+      "related": [
+        "AR08",
+        "AR28",
+        "AR47"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR52",
+      "term": "Pluralité des régimes médiatiques",
+      "definition": "Artaud oppose la présence scénique aux limites qu'il attribue au cinéma ; distinction historique à reconsidérer.",
+      "example": "Comparer un montage filmique et une composition en présence sans établir de hiérarchie universelle.",
+      "distinction": "La critique du cinéma de 1933 ne suffit pas à définir le potentiel du cinéma contemporain.",
+      "source": "A14 l.124, 144 ; A15 l.193",
+      "related": [
+        "AR04",
+        "AR35",
+        "AR42"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR53",
+      "term": "Nécessité expressive",
+      "definition": "Le langage scénique peut être créé à partir d'une exigence d'expression plutôt que d'un énoncé préalable.",
+      "example": "Chercher une forme pour une impression sans imposer de mot initial.",
+      "distinction": "Hypothèse esthétique distincte du felt sense et de la théorie du langage de Gendlin.",
+      "source": "A16 l.173–184",
+      "related": [
+        "AR31",
+        "AR32",
+        "AR34"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR54",
+      "term": "Tâtonnement matériel",
+      "definition": "La recherche de composition s'effectue dans les relations entre les éléments présents sur la scène.",
+      "example": "Déplacer un objet et observer les possibilités nouvelles de la composition.",
+      "distinction": "Ni spontanéisme absolu ni empirisme transcendantal par équivalence.",
+      "source": "A16 l.182–186",
+      "related": [
+        "AR20",
+        "AR27",
+        "AR48"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR55",
+      "term": "Concret et abstrait",
+      "definition": "Artaud envisage la scène comme lieu de transformation réciproque des idées et des formes concrètes.",
+      "example": "Faire varier une figure spatiale et décrire la question qu'elle suscite.",
+      "distinction": "Ne pas assimiler cette identité métaphysique à l'actualisation du virtuel chez Deleuze.",
+      "source": "A16 l.154–163",
+      "related": [
+        "AR23",
+        "AR32",
+        "AR45"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR56",
+      "term": "Dissonance intersensorielle",
+      "definition": "Les rapports entre registres sensibles peuvent reposer sur le contraste plutôt que sur la concordance.",
+      "example": "Associer un geste rapide à une lumière stable, sans stimulation excessive.",
+      "distinction": "Ce n'est pas une loi physiologique ni une technique de désorientation.",
+      "source": "A16 l.191–192 ; A17 l.158–159",
+      "related": [
+        "AR29",
+        "AR43",
+        "AR50"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR57",
+      "term": "Auteur de la matière scénique",
+      "definition": "Artaud redistribue la fonction d'auteur vers la réalisation concrète de la scène.",
+      "example": "Attribuer une part de la composition aux choix d'espace et de mouvement.",
+      "distinction": "Ne pas remplacer la souveraineté de l'écrivain par une autorité absolue du metteur en scène.",
+      "source": "A16 l.185–186, 249–265",
+      "related": [
+        "AR20",
+        "AR51",
+        "AR54"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR58",
+      "term": "Autocritique du manifeste",
+      "definition": "Artaud reconnaît les insuffisances argumentatives du premier manifeste.",
+      "example": "Distinguer une proposition féconde de sa justification insuffisante.",
+      "distinction": "Ne pas lire la suite comme une doctrine parfaitement cohérente.",
+      "source": "A16 l.211–215",
+      "related": [
+        "AR06",
+        "AR39",
+        "AR47"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR59",
+      "term": "Action artistique indirecte",
+      "definition": "Artaud distingue l'action propre à la scène de l'intervention directe dans la vie sociale.",
+      "example": "Décrire la différence entre une scène fictive et une décision réelle.",
+      "distinction": "Aucune absence réelle de conséquences n'est garantie ; ne pas effacer la tension entre les lettres III et IV.",
+      "source": "A16 l.219–243",
+      "related": [
+        "AR15",
+        "AR41",
+        "AR39"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR60",
+      "term": "Temporalité stratifiée",
+      "definition": "Les différents plans de mouvement et d'image peuvent coexister dans une durée scénique.",
+      "example": "Superposer un geste lent et une suite de sons espacés.",
+      "distinction": "Ne pas confondre densité de composition et saturation du public.",
+      "source": "A17 l.145–152",
+      "related": [
+        "AR18",
+        "AR42",
+        "AR48"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR61",
+      "term": "Mythe comme actualisation scénique",
+      "definition": "Artaud propose de remanier des conflits mythiques à travers des formes sensibles.",
+      "example": "Transposer une tension narrative dans une composition fictive non ritualisée.",
+      "distinction": "Ne pas universaliser les mythes ni reprendre les hiérarchies raciales et stéréotypes présents dans le projet mexicain.",
+      "source": "A17 l.132–144, 169–191",
+      "related": [
+        "AR44",
+        "AR45",
+        "AR46"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR62",
+      "term": "Humour et inquiétude",
+      "definition": "Dans sa lecture des Marx Brothers, Artaud associe la rupture comique des conventions à une tonalité inquiétante.",
+      "example": "Associer une action absurde à un silence inattendu.",
+      "distinction": "Ne pas attribuer automatiquement un effet libérateur au comique ; ne pas reproduire la violence du matériau.",
+      "source": "A18 l.121–129",
+      "related": [
+        "AR21",
+        "AR22",
+        "AR52"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR63",
+      "term": "Événement atmosphérique",
+      "definition": "Artaud évalue la représentation de Barrault aussi par le changement d'atmosphère éprouvé.",
+      "example": "Décrire les qualités d'un espace avant et après une variation de composition.",
+      "distinction": "Témoignage esthétique situé, pas mesure universelle ; comparaison Schmitz à documenter.",
+      "source": "A18 l.134–139",
+      "related": [
+        "AR12",
+        "AR38",
+        "AR43"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR64",
+      "term": "Métamorphose gestuelle",
+      "definition": "Le mouvement de Barrault est perçu par Artaud comme transformation figurale plutôt que simple copie.",
+      "example": "Explorer une qualité de déplacement non mimétique dans une fiction choisie.",
+      "distinction": "Aucune transformation ontologique littérale ; ne pas assimiler au devenir-animal de Deleuze et Guattari.",
+      "source": "A18 l.139–146",
+      "related": [
+        "AR19",
+        "AR32",
+        "AR54"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR65",
+      "term": "Geste comme chemin",
+      "definition": "Artaud distingue la maîtrise des moyens corporels de la profondeur dramaturgique qu'ils pourraient ouvrir.",
+      "example": "Comparer une description gestuelle et une composition où le geste pose une question.",
+      "distinction": "Le mystère métaphysique d'Artaud n'est pas une preuve de l'existence d'un contenu caché.",
+      "source": "A18 l.149–153",
+      "related": [
+        "AR23",
+        "AR33",
+        "AR45"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR66",
+      "term": "Érosion de la pensée",
+      "definition": "Artaud décrit des ruptures qui affectent la constitution de la pensée et sa formulation.",
+      "example": "Distinguer une difficulté à trouver une idée d'une difficulté à la communiquer.",
+      "distinction": "Témoignage singulier, non modèle clinique ou neurologique.",
+      "source": "A19 l.138–152, 182–189",
+      "related": [
+        "AR31",
+        "AR53",
+        "AR33"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR67",
+      "term": "Existence du fragment",
+      "definition": "Une expression incomplète peut être reconnue sans que son inachèvement soit nié.",
+      "example": "Conserver un fragment de création avant de décider s'il faut le développer.",
+      "distinction": "Ne pas valoriser systématiquement l'inachevé ni confondre valeur de l'œuvre et dignité de son auteur.",
+      "source": "A19 l.144–152, 329–335",
+      "related": [
+        "AR35",
+        "AR49",
+        "AR54"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR68",
+      "term": "Dissociation du jugement",
+      "definition": "Le jugement sur une production ne suffit pas à rendre compte de l'expérience de son auteur.",
+      "example": "Donner un retour sur une composition sans juger la personne.",
+      "distinction": "Ne pas transformer le jugement littéraire en diagnostic.",
+      "source": "A19 l.137–152, 177–193",
+      "related": [
+        "AR37",
+        "AR47",
+        "AR67"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR69",
+      "term": "Crédit accordé au témoignage",
+      "definition": "La demande de reconnaissance de l'expérience précède ici la recherche d'une explication.",
+      "example": "Reformuler ce qu'une personne dit sans imposer de cause.",
+      "distinction": "Reconnaître le vécu ne revient pas à confirmer une attribution causale ou surnaturelle.",
+      "source": "A19 l.185–188, 265–268, 360–363",
+      "related": [
+        "AR08",
+        "AR68",
+        "AR66"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR70",
+      "term": "Disponibilité et réalisation",
+      "definition": "Artaud distingue les possibilités qu'il revendique de ce qu'il parvient effectivement à produire.",
+      "example": "Distinguer une intention d'une réalisation sans faire de l'intention une garantie.",
+      "distinction": "Ne pas assimiler cette disponibilité au virtuel deleuzien.",
+      "source": "A19 l.301–304",
+      "related": [
+        "AR03",
+        "AR53",
+        "AR67"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR71",
+      "term": "Obstacle et rencontre (Rivière)",
+      "definition": "Rivière propose que la pensée se précise en rencontrant une résistance concrète et une part d'inconnu.",
+      "example": "Observer un objet choisi et noter les questions qu'il suscite.",
+      "distinction": "Thèse de Rivière, non d'Artaud ; ni remède médical ni équivalence avec l'empirisme transcendantal.",
+      "source": "A19 l.275–285",
+      "related": [
+        "AR32",
+        "AR54",
+        "AR66"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR72",
+      "term": "Intermittences de l'être (Rivière)",
+      "definition": "Rivière décrit une variation éprouvée de l'accès à ses propres ressources.",
+      "example": "Noter une différence d'expérience entre deux moments sans établir d'échelle de valeur.",
+      "distinction": "Ne pas romantiser la souffrance ni assimiler les expériences des deux correspondants.",
+      "source": "A19 l.363–381",
+      "related": [
+        "AR66",
+        "AR69",
+        "AR70"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR73",
+      "term": "Écart entre vécu et interprétation",
+      "definition": "Une expérience rapportée et les explications que lui donnent ses interlocuteurs ne relèvent pas du même niveau.",
+      "example": "Séparer dans un carnet observation, interprétation et question ouverte.",
+      "distinction": "Ne pas valider une cause surnaturelle ou une hypothèse médicale historique.",
+      "source": "A19 l.351–354, 360–372",
+      "related": [
+        "AR69",
+        "AR23",
+        "AR72"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR74",
+      "term": "Fidélité documentaire et transposition",
+      "definition": "Le dialogue sur sa publication distingue la mise en forme d'un échange de sa falsification.",
+      "example": "Signaler qu'une scène est inspirée d'un témoignage plutôt que le présenter comme intact.",
+      "distinction": "Le consentement à la publication ne vaut pas pour tous les usages ; garder la provenance.",
+      "source": "A19 l.315–330",
+      "related": [
+        "AR41",
+        "AR59",
+        "AR68"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR75",
+      "term": "L'œuvre née du dialogue",
+      "definition": "Le refus éditorial et la discussion qui le suit deviennent eux-mêmes la matière d'une publication.",
+      "example": "Conserver les versions successives et le dialogue critique d'un projet consenti.",
+      "distinction": "Ne pas faire du refus ni de la souffrance une méthode nécessaire de création.",
+      "source": "A19 l.124–128, 315–330",
+      "related": [
+        "AR20",
+        "AR67",
+        "AR74"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR76",
+      "term": "Force immobilisée",
+      "definition": "Une image fixe peut donner à percevoir une dynamique sans mouvement matériel de la toile.",
+      "example": "Comparer deux représentations statiques d'un arbre, en décrivant lignes et tensions.",
+      "distinction": "Lecture esthétique, non force physique mesurée ; approfondit AR03 sans s'y substituer.",
+      "source": "A21 l.177–190, 357–363, 498–514",
+      "related": [
+        "AR03",
+        "AR18",
+        "AR64"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR77",
+      "term": "Autonomie du médium",
+      "definition": "La peinture peut produire un effet dramatique à partir de ses moyens matériels spécifiques.",
+      "example": "Composer une nature morte sans récit préalable.",
+      "distinction": "Ne pas exclure récit et symbolisme des autres pratiques.",
+      "source": "A21 l.233–246, 537–552, 594–608",
+      "related": [
+        "AR04",
+        "AR17",
+        "AR50"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR78",
+      "term": "Mythe issu du quotidien",
+      "definition": "Artaud privilégie chez Van Gogh l'émergence d'une dimension mythique depuis le motif ordinaire.",
+      "example": "Explorer plusieurs compositions d'un même objet familier.",
+      "distinction": "Contraste Van Gogh/Gauguin selon Artaud, non histoire exhaustive des peintres.",
+      "source": "A21 l.247–277",
+      "related": [
+        "AR61",
+        "AR25",
+        "AR45"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR79",
+      "term": "Perception réouverte par l'œuvre",
+      "definition": "La rencontre d'une peinture peut modifier la perception ultérieure du motif dans la vie quotidienne.",
+      "example": "Regarder une œuvre puis un objet du même type et noter les différences éventuelles.",
+      "distinction": "Effet contingent ; pas de supériorité perceptive garantie.",
+      "source": "A21 l.515–528",
+      "related": [
+        "AR40",
+        "AR35",
+        "AR32"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR80",
+      "term": "Persistance sensible",
+      "definition": "L'expérience esthétique peut se poursuivre après la fin de la perception directe.",
+      "example": "Décrire le souvenir d'une composition après une pause.",
+      "distinction": "Ne pas confondre souvenir, perception actuelle et hallucination.",
+      "source": "A21 l.515–516",
+      "related": [
+        "AR12",
+        "AR63",
+        "AR36"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR81",
+      "term": "Touche et trace matérielle",
+      "definition": "La texture et les marques d'exécution participent à la singularité d'une image.",
+      "example": "Comparer les effets de touches espacées ou continues sur un motif simple.",
+      "distinction": "Ne pas déduire une personnalité ou un diagnostic de la trace.",
+      "source": "A21 l.594–608",
+      "related": [
+        "AR54",
+        "AR77",
+        "AR19"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR82",
+      "term": "Transposition intersensorielle",
+      "definition": "Artaud décrit des qualités visuelles à l'aide d'analogies sonores et tactiles.",
+      "example": "Décrire une composition avec un vocabulaire rythmique puis visuel.",
+      "distinction": "Analogie poétique, non synesthésie neurologique attestée.",
+      "source": "A21 l.199–211, 273–281, 506–514, 729–763",
+      "related": [
+        "AR29",
+        "AR56",
+        "AR63"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR83",
+      "term": "Portrait et renversement du regard",
+      "definition": "L'observateur peut éprouver le portrait comme une figure qui le regarde en retour.",
+      "example": "Distinguer le regard peint et le sentiment éprouvé en le contemplant.",
+      "distinction": "Ne pas attribuer une conscience littérale à une image ni diagnostiquer son auteur.",
+      "source": "A21 l.769–785",
+      "related": [
+        "AR38",
+        "AR68",
+        "AR73"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR84",
+      "term": "Norme et jugement institutionnel",
+      "definition": "Artaud conteste le pouvoir de disqualification de catégories psychiatriques appliquées à la création.",
+      "example": "Distinguer appréciation esthétique, norme sociale et évaluation clinique.",
+      "distinction": "La critique des institutions ne valide pas ses accusations, ni le rejet des soins.",
+      "source": "A21 l.34–59, 288–298, 395–398 ; A22",
+      "related": [
+        "AR68",
+        "AR69",
+        "AR37"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR85",
+      "term": "Vivre et exister",
+      "definition": "Artaud oppose polémiquement la vitalité créatrice à une existence réduite à la conformité.",
+      "example": "Examiner ce qui rend une activité signifiante sans comparer la valeur des personnes.",
+      "distinction": "Aucune hiérarchie de dignité, aucune nécessité de souffrance ou de risque.",
+      "source": "A21 l.634–645",
+      "related": [
+        "AR01",
+        "AR70",
+        "AR72"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR86",
+      "term": "Santé comme problème philosophique",
+      "definition": "Artaud conteste une conception de la santé définie seulement par la tranquillité et la conformité.",
+      "example": "Comparer les usages esthétiques et médicaux du mot santé.",
+      "distinction": "Les métaphores de fièvre et de blessure ne sont pas des prescriptions ; Canguilhem à lire séparément.",
+      "source": "A21 l.664–724",
+      "related": [
+        "AR08",
+        "AR84",
+        "AR85"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR87",
+      "term": "Témoignage et attribution causale",
+      "definition": "Le texte conjugue expérience personnelle de l'internement et imputations historiques ou magiques.",
+      "example": "Séparer un témoignage, une accusation et les preuves disponibles.",
+      "distinction": "Ne pas entériner les imputations à Gachet, Theo ou à une conspiration ; suicide multifactoriel.",
+      "source": "A21 l.288–298, 366–398, 804–838 ; A22",
+      "related": [
+        "AR69",
+        "AR73",
+        "AR84"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR88",
+      "term": "Corps sans organes (Artaud)",
+      "definition": "Dans la conclusion radiophonique, une refonte radicale de l'anatomie est associée à la libération des automatismes et à la danse.",
+      "example": "Étudier le texte comme proposition poétique ; en atelier, explorer seulement une variation gestuelle confortable et choisie.",
+      "distinction": "Ni suppression anatomique ni définition déjà deleuzo-guattarienne ; refuser toute atteinte au corps.",
+      "source": "A26 p.39–40 (indices 47–48)",
+      "related": [
+        "AR03",
+        "AR05",
+        "AR85"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR89",
+      "term": "Automatisme et liberté",
+      "definition": "La conclusion associe les automatismes corporels à ce dont la refonte du corps devrait libérer l'homme.",
+      "example": "Changer facultativement la direction d'un geste familier.",
+      "distinction": "Distinguer automatismes vitaux, habitudes acquises et conventions scéniques ; les premiers ne sont pas un obstacle à supprimer.",
+      "source": "A26 p.40",
+      "related": [
+        "AR27",
+        "AR36",
+        "AR88"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR90",
+      "term": "Envers et endroit",
+      "definition": "La danse à l'envers termine le texte sur une inversion paradoxale de l'ordre établi.",
+      "example": "Déplacer le point de vue sur une composition, sans inversion corporelle risquée.",
+      "distinction": "Image poétique ; ni méthode motrice d'Artaud ni prescription universelle.",
+      "source": "A26 p.40",
+      "related": [
+        "AR21",
+        "AR64",
+        "AR89"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR91",
+      "term": "Irréductibilité corporelle",
+      "definition": "Le corps douloureux est affirmé comme une présence malgré la contestation de catégories abstraites.",
+      "example": "Distinguer une description de sensation d'une interprétation générale du corps.",
+      "distinction": "La douleur n'est ni nécessaire à l'existence ni un moyen d'apprentissage à provoquer.",
+      "source": "A26 pp.31–32,34",
+      "related": [
+        "AR66",
+        "AR69",
+        "AR88"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR92",
+      "term": "Refus de l'emprise corporelle",
+      "definition": "La fin de La question se pose de… oppose un refus explicite à ce qui est vécu comme une intrusion.",
+      "example": "Préserver la faculté d'interrompre une exploration artistique.",
+      "distinction": "Lecture éthique Atlas, non validation des explications persécutoires du texte.",
+      "source": "A26 pp.32,34",
+      "related": [
+        "AR08",
+        "AR47",
+        "AR91"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR93",
+      "term": "Catégories et expérience",
+      "definition": "Le texte interroge les mots qui désignent l'infini, la conscience et le possible, puis leur portée face à une urgence corporelle.",
+      "example": "Distinguer terme employé et phénomène éprouvé.",
+      "distinction": "Ne pas confondre le possible artaudien avec le virtuel deleuzien ni le néant avec la vacuité bouddhique.",
+      "source": "A26 pp.25–27,29,31–32",
+      "related": [
+        "AR53",
+        "AR66",
+        "AR73"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR94",
+      "term": "Matérialité et abjection",
+      "definition": "La recherche de la fécalité associe provocatoirement existence et fonctions corporelles habituellement exclues du langage noble.",
+      "example": "Étudier le contraste de registres littéraires dans le poème.",
+      "distinction": "Ne pas convertir l'abjection en exercice imposé, ni les assertions poétiques en physiologie.",
+      "source": "A26 p.19",
+      "related": [
+        "AR01",
+        "AR34",
+        "AR91"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR95",
+      "term": "Rite poétique recomposé",
+      "definition": "Tutuguri compose une figure rituelle du soleil noir dans un imaginaire poétique singulier.",
+      "example": "Lire la distribution spatiale des motifs comme composition littéraire.",
+      "distinction": "Aucune reconstruction ethnographique des pratiques rarámuri ni imitation de rite ; provenance à étudier.",
+      "source": "A26 p.15",
+      "related": [
+        "AR19",
+        "AR61",
+        "AR78"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR96",
+      "term": "Jugement et réfection",
+      "definition": "La conclusion articule contestation du jugement divin, de l'homme institué et de son organisation corporelle.",
+      "example": "Distinguer une norme assignée d'une capacité de création possible.",
+      "distinction": "Ne pas assimiler critique religieuse, anthropologie et concept deleuzien de jugement ; aucun acte destructeur.",
+      "source": "A26 pp.39–40",
+      "related": [
+        "AR84",
+        "AR88",
+        "AR89"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR97",
+      "term": "Médiation technique",
+      "definition": "Dans sa lettre à Paule Thévenin, Artaud attribue sa déception radiophonique à une interposition technique.",
+      "example": "Comparer une parole en présence et un enregistrement consenti.",
+      "distinction": "Témoignage de l'auteur ; ne pas en déduire une infériorité universelle des médias.",
+      "source": "A27 p.107 (indice 115)",
+      "related": [
+        "AR52",
+        "AR77",
+        "AR38"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR98",
+      "term": "Genèse de la création théâtrale",
+      "definition": "La lettre finale présente le théâtre comme action et genèse créatrice bénéficiant idéalement aux participants.",
+      "example": "Examiner ce qu'un processus de composition a rendu possible, sans bénéfice présupposé.",
+      "distinction": "Ne pas adopter le projet de violence corporelle ni une promesse thérapeutique.",
+      "source": "A27 p.108 (indice 116)",
+      "related": [
+        "AR20",
+        "AR59",
+        "AR92"
+      ],
+      "register": "lecture située"
+    },
+    {
+      "id": "AR99",
+      "term": "Pluralité des états documentaires",
+      "definition": "Le texte imprimé, les variantes, les lettres et la réalisation radiophonique constituent des objets distincts.",
+      "example": "Identifier la provenance de chaque citation et distinguer partition et interprétation.",
+      "distinction": "Ne pas attribuer une qualité sonore à l'enregistrement sans l'écouter.",
+      "source": "A26 table ; A28–29",
+      "related": [
+        "AR48",
+        "AR74",
+        "AR97"
+      ],
+      "register": "lecture située"
+    }
+  ],
+  "maps": [
+    {
+      "id": "AR-M01",
+      "title": "Culture, formes et actes",
+      "terms": [
+        "AR01",
+        "AR02",
+        "AR03",
+        "AR04"
+      ],
+      "spec": "Distinguer représentations, actes, transformations possibles ; aucune application automatique."
+    },
+    {
+      "id": "AR-M02",
+      "title": "Les registres de la scène",
+      "terms": [
+        "AR03",
+        "AR04",
+        "AR05"
+      ],
+      "spec": "Parole, geste, espace, son : coexistence et montage, pas d'échelle hiérarchique."
+    },
+    {
+      "id": "AR-M03",
+      "title": "Cruauté : trois plans distincts",
+      "terms": [
+        "AR06",
+        "AR07",
+        "AR08"
+      ],
+      "spec": "Rigueur de l'acte, nécessité métaphysique, limite de transposition Atlas."
+    },
+    {
+      "id": "AR-M04",
+      "title": "Athlétisme affectif : hypothèse et métier",
+      "terms": [
+        "AR09",
+        "AR10",
+        "AR11",
+        "AR12"
+      ],
+      "spec": "Analogie, double, composition, réception ; séparer revendication, observation et preuve."
+    },
+    {
+      "id": "AR-M05",
+      "title": "Conflit et acte virtuel",
+      "terms": [
+        "AR13",
+        "AR14",
+        "AR15",
+        "AR16"
+      ],
+      "spec": "Distinguer conflit fictif, acte de composition, effet reçu et action matérielle ; aucune crise provoquée."
+    },
+    {
+      "id": "AR-M06",
+      "title": "Poésie des moyens et de leur combinaison",
+      "terms": [
+        "AR04",
+        "AR17",
+        "AR18",
+        "AR20"
+      ],
+      "spec": "Son, espace, parole, geste ; relations et contrepoints ; pas de hiérarchie universelle."
+    },
+    {
+      "id": "AR-M07",
+      "title": "Signe, déplacement, imprévu",
+      "terms": [
+        "AR19",
+        "AR21",
+        "AR22"
+      ],
+      "spec": "Exemple fictif d'objet déplacé ; surprise et danger réel distincts."
+    },
+    {
+      "id": "AR-M08",
+      "title": "Deux usages du Double",
+      "terms": [
+        "AR10",
+        "AR24",
+        "AR25",
+        "AR23"
+      ],
+      "spec": "Double principiel, double affectif ; ne pas assimiler au CsO."
+    },
+    {
+      "id": "AR-M09",
+      "title": "Genèse et conflit",
+      "terms": [
+        "AR03",
+        "AR20",
+        "AR26",
+        "AR07"
+      ],
+      "spec": "Cosmologie historique distinguée du modèle Atlas de genèse des formes."
+    },
+    {
+      "id": "AR-M10",
+      "title": "Convention et liberté",
+      "terms": [
+        "AR27",
+        "AR28",
+        "AR36",
+        "AR08"
+      ],
+      "spec": "Deux axes : répétabilité de la partition et variation de l'événement ; distinguer contrainte choisie et imposée."
+    },
+    {
+      "id": "AR-M11",
+      "title": "Hiéroglyphe composé",
+      "terms": [
+        "AR19",
+        "AR29",
+        "AR30",
+        "AR18"
+      ],
+      "spec": "Corps, costume, espace, son : relations et figure émergente ; aucun code balinais inventé."
+    },
+    {
+      "id": "AR-M12",
+      "title": "Pensée et expression",
+      "terms": [
+        "AR31",
+        "AR32",
+        "AR33",
+        "AR34"
+      ],
+      "spec": "Multiplicité des voies expressives, retour de la composition vers la pensée ; aucun modèle causal."
+    },
+    {
+      "id": "AR-M13",
+      "title": "Œuvre, reprise, événement",
+      "terms": [
+        "AR35",
+        "AR36",
+        "AR05",
+        "AR27"
+      ],
+      "spec": "Distinguer archive, partition, occurrence et réception ; tension entre durée et renouvellement."
+    },
+    {
+      "id": "AR-M14",
+      "title": "Éthique de la réception",
+      "terms": [
+        "AR38",
+        "AR39",
+        "AR08",
+        "AR15"
+      ],
+      "spec": "Séparer hypothèse historique, expérience sensible et limites pédagogiques ; consentement et réversibilité."
+    },
+    {
+      "id": "AR-M15",
+      "title": "Intensité et contraste",
+      "terms": [
+        "AR40",
+        "AR42",
+        "AR43",
+        "AR39"
+      ],
+      "spec": "Courbes qualitatives de composition ; silence et contraste ; distinguer stimulation produite et intensité éprouvée."
+    },
+    {
+      "id": "AR-M16",
+      "title": "De la figure au problème",
+      "terms": [
+        "AR45",
+        "AR32",
+        "AR46",
+        "AR23"
+      ],
+      "spec": "Comparer illustration d'une notion et émergence d'un problème par composition ; pas de modèle causal."
+    },
+    {
+      "id": "AR-M17",
+      "title": "Fiction, rêve, efficacité",
+      "terms": [
+        "AR41",
+        "AR15",
+        "AR46",
+        "AR08"
+      ],
+      "spec": "Séparer plan fictif, effets vécus et acte matériel ; ne pas promettre catharsis."
+    },
+    {
+      "id": "AR-M18",
+      "title": "Attention, espace, autonomie",
+      "terms": [
+        "AR47",
+        "AR38",
+        "AR39",
+        "AR08"
+      ],
+      "spec": "Opposer captation imposée et attention libre ; choix du placement et possibilité de retrait."
+    },
+    {
+      "id": "AR-M19",
+      "title": "Partition et événement",
+      "terms": [
+        "AR48",
+        "AR49",
+        "AR36",
+        "AR51"
+      ],
+      "spec": "Notation, reprise, variations et initiative ; distinguer document et occurrence."
+    },
+    {
+      "id": "AR-M20",
+      "title": "Dramaturgie distribuée",
+      "terms": [
+        "AR50",
+        "AR44",
+        "AR42",
+        "AR18"
+      ],
+      "spec": "Relier corps, objets, voix et espace sans hiérarchie fixe ; fonctions dramaturgiques possibles."
+    },
+    {
+      "id": "AR-M21",
+      "title": "Genèse expressive",
+      "terms": [
+        "AR53",
+        "AR31",
+        "AR34",
+        "AR32"
+      ],
+      "spec": "Nécessité, exploration plurielle, parole éventuelle ; comparaison Gendlin non équivalence."
+    },
+    {
+      "id": "AR-M22",
+      "title": "Tâtonnement et fixation",
+      "terms": [
+        "AR54",
+        "AR48",
+        "AR27",
+        "AR57"
+      ],
+      "spec": "Distinguer exploration située, composition, notation et reprise."
+    },
+    {
+      "id": "AR-M23",
+      "title": "Dissonance entre registres",
+      "terms": [
+        "AR56",
+        "AR29",
+        "AR60",
+        "AR43"
+      ],
+      "spec": "Deux plans temporels décalés ; aucune prescription de saturation."
+    },
+    {
+      "id": "AR-M24",
+      "title": "Action et médiations",
+      "terms": [
+        "AR59",
+        "AR15",
+        "AR41",
+        "AR39"
+      ],
+      "spec": "Fiction, expérience, effets sociaux indirects et limites éthiques."
+    },
+    {
+      "id": "AR-M25",
+      "title": "Mythe et histoire",
+      "terms": [
+        "AR61",
+        "AR44",
+        "AR45",
+        "AR58"
+      ],
+      "spec": "Sources situées, transposition et critique des présupposés historiques."
+    },
+    {
+      "id": "AR-M26",
+      "title": "Humour, atmosphère, métamorphose",
+      "terms": [
+        "AR62",
+        "AR63",
+        "AR64",
+        "AR65"
+      ],
+      "spec": "Distinguer qualités sensibles, événement rapporté et interprétation métaphysique."
+    },
+    {
+      "id": "AR-M27",
+      "title": "Moyens et profondeur dramaturgique",
+      "terms": [
+        "AR65",
+        "AR55",
+        "AR32",
+        "AR20"
+      ],
+      "spec": "Geste descriptif, composition, ouverture d'un problème ; aucun classement universel des œuvres."
+    },
+    {
+      "id": "AR-M28",
+      "title": "Genèse et fragilité de la pensée",
+      "terms": [
+        "AR66",
+        "AR53",
+        "AR31",
+        "AR70"
+      ],
+      "spec": "Schéma pédagogique de ruptures possibles ; non modèle cérébral."
+    },
+    {
+      "id": "AR-M29",
+      "title": "Fragment, œuvre, personne",
+      "terms": [
+        "AR67",
+        "AR68",
+        "AR69",
+        "AR75"
+      ],
+      "spec": "Distinguer valeur locale, cohérence globale, reconnaissance du vécu et dignité."
+    },
+    {
+      "id": "AR-M30",
+      "title": "Deux positions sur la pensée",
+      "terms": [
+        "AR66",
+        "AR71",
+        "AR69",
+        "AR73"
+      ],
+      "spec": "Artaud et Rivière en colonnes distinctes ; hypothèses et désaccords non résolus."
+    },
+    {
+      "id": "AR-M31",
+      "title": "Intermittence et disponibilité",
+      "terms": [
+        "AR70",
+        "AR72",
+        "AR66",
+        "AR73"
+      ],
+      "spec": "Variations qualitatives, sans score d'être ni valorisation de la souffrance."
+    },
+    {
+      "id": "AR-M32",
+      "title": "Témoignage et œuvre",
+      "terms": [
+        "AR74",
+        "AR75",
+        "AR41",
+        "AR59"
+      ],
+      "spec": "Provenance, accord de publication, transposition et réception."
+    },
+    {
+      "id": "AR-M33",
+      "title": "Forme fixe et dynamique sensible",
+      "terms": [
+        "AR76",
+        "AR81",
+        "AR03",
+        "AR77"
+      ],
+      "spec": "Distinguer support immobile, propriétés visibles et mouvement perçu."
+    },
+    {
+      "id": "AR-M34",
+      "title": "Du motif ordinaire à la figure mythique",
+      "terms": [
+        "AR78",
+        "AR77",
+        "AR61",
+        "AR25"
+      ],
+      "spec": "Objet, choix matériels, relations et interprétations ouvertes."
+    },
+    {
+      "id": "AR-M35",
+      "title": "L'œuvre et le retour au monde",
+      "terms": [
+        "AR79",
+        "AR80",
+        "AR40",
+        "AR36"
+      ],
+      "spec": "Rencontre esthétique et perception ultérieure, sans causalité garantie."
+    },
+    {
+      "id": "AR-M36",
+      "title": "Traces et correspondances",
+      "terms": [
+        "AR81",
+        "AR82",
+        "AR29",
+        "AR56"
+      ],
+      "spec": "Texture, rythmes et analogies entre registres ; pas de diagnostic."
+    },
+    {
+      "id": "AR-M37",
+      "title": "Norme, santé, singularité",
+      "terms": [
+        "AR84",
+        "AR85",
+        "AR86",
+        "AR68"
+      ],
+      "spec": "Trois plans : norme sociale, valeur artistique, santé clinique ; confrontation Canguilhem à venir."
+    },
+    {
+      "id": "AR-M38",
+      "title": "Témoignage, hypothèse, preuve",
+      "terms": [
+        "AR87",
+        "AR73",
+        "AR69",
+        "AR84"
+      ],
+      "spec": "Séparer vécu, lecture politique et attribution causale ; pas de validation des accusations."
+    },
+    {
+      "id": "AR-M39",
+      "title": "CsO : texte et reconstruction",
+      "terms": [
+        "AR88",
+        "AR89",
+        "AR90",
+        "AR96"
+      ],
+      "spec": "Distinguer formulation poétique originale, question philosophique et reconstruction Atlas ; exclure toute modification anatomique."
+    },
+    {
+      "id": "AR-M40",
+      "title": "Contestation et irréductibilité",
+      "terms": [
+        "AR88",
+        "AR91",
+        "AR92",
+        "AR93"
+      ],
+      "spec": "Deux pôles en tension : contestation de l'organisation et défense de la présence corporelle."
+    },
+    {
+      "id": "AR-M41",
+      "title": "Catégorie et vécu",
+      "terms": [
+        "AR93",
+        "AR66",
+        "AR69",
+        "AR91"
+      ],
+      "spec": "Différencier nomination, expérience rapportée et hypothèse causale."
+    },
+    {
+      "id": "AR-M42",
+      "title": "Rite, matière, langage",
+      "terms": [
+        "AR94",
+        "AR95",
+        "AR34",
+        "AR61"
+      ],
+      "spec": "Comparer les registres poétiques sans ethnographie fictive ni exercice rituel."
+    },
+    {
+      "id": "AR-M43",
+      "title": "Texte, voix, transmission",
+      "terms": [
+        "AR97",
+        "AR99",
+        "AR48",
+        "AR52"
+      ],
+      "spec": "Distinguer manuscrit, texte édité, interprétation, dispositif technique et réception ; écoute à faire."
+    },
+    {
+      "id": "AR-M44",
+      "title": "Agir et préserver",
+      "terms": [
+        "AR98",
+        "AR92",
+        "AR47",
+        "AR59"
+      ],
+      "spec": "Tension entre ambition d'efficacité et autonomie ; réversibilité et absence de promesse."
+    }
+  ],
+  "sources": [
+    {
+      "id": "A1",
+      "title": "Artaud, Le théâtre et son double, Gallimard 1938, table",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double",
+      "status": "Table vérifiée : préface et 13 ensembles ; transcription française reliée au fac-similé, indiquée validée par Wikisource."
+    },
+    {
+      "id": "A2",
+      "title": "Préface (Le théâtre et la culture), pp.7–14",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/Pr%C3%A9face",
+      "status": "Texte continu l.120–177 parcouru en deux fenêtres ; pas de collation des images du fac-similé."
+    },
+    {
+      "id": "A3",
+      "title": "Lettres sur la cruauté, pp.108–111",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/IX",
+      "status": "Trois lettres, texte continu l.123–161 parcouru."
+    },
+    {
+      "id": "A4",
+      "title": "Un athlétisme affectif, pp.139–148",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/XII",
+      "status": "Texte continu l.122–242 parcouru en deux fenêtres ; aucun exercice repris."
+    },
+    {
+      "id": "A5",
+      "title": "BnF, notice de titre : Le théâtre et son double",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb181207850",
+      "status": "Repère bibliographique 1938."
+    },
+    {
+      "id": "A6",
+      "title": "Atlas 1 — author-artaud et work-artaud-theatre",
+      "url": "https://github.com/jeremyvandiest/atlas-deleuzien/blob/main/index.html",
+      "status": "Code relu par blob c6aed518f2acfca2378d61d1aea9f4f071cc354e ; 17 sections du dossier œuvre et 13 entrées de lexique ; antécédent interne, non nouvelle lecture primaire."
+    },
+    {
+      "id": "A7",
+      "title": "Le Théâtre et la Peste, pp.15–33",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/I",
+      "status": "Transcription française validée : l.120–238 et note 242, fenêtres recouvrantes. Pas de collation des scans. Affirmations médicales historiques non reprises."
+    },
+    {
+      "id": "A8",
+      "title": "La Mise en scène et la Métaphysique, pp.34–49",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/II",
+      "status": "Transcription française validée : l.120–229, note 232, fenêtres recouvrantes. Tableau cité non examiné ; attribution et histoire à vérifier."
+    },
+    {
+      "id": "A9",
+      "title": "Le Théâtre alchimique, pp.50–55",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/III",
+      "status": "Transcription française validée : l.120–144, fenêtres recouvrantes. Pas de collation des scans ni des sources alchimiques."
+    },
+    {
+      "id": "A10",
+      "title": "Sur le Théâtre balinais, pp.56–72",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/IV",
+      "status": "Transcription validée ; l.120–267 recouvertes par fenêtres lors de l'audit V2b1, sans collation des scans."
+    },
+    {
+      "id": "A11",
+      "title": "Théâtre oriental et Théâtre occidental, pp.73–78",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/V",
+      "status": "Transcription validée ; l.120–154 recouvertes par fenêtres lors de l'audit V2b1, sans collation des scans."
+    },
+    {
+      "id": "A12",
+      "title": "En finir avec les chefs-d'œuvre, pp.79–89",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/VI",
+      "status": "Transcription validée ; l.120–190 recouvertes par fenêtres lors de l'audit V2b1, sans collation des scans."
+    },
+    {
+      "id": "A13",
+      "title": "Cobina Gillitt, A Legacy of Theatricality: Antonin Artaud’s Encounter with Balinese Gamelan",
+      "url": "https://asia-archive.si.edu/essays/article-gillitt/",
+      "status": "Contextualisation secondaire : exposition coloniale, limites de l'interprétation, débat Bharucha/Gillitt ; pas de monographie ethnographique."
+    },
+    {
+      "id": "A14",
+      "title": "Le Théâtre et la Cruauté, pp.90–94",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/VII",
+      "status": "Transcription validée, texte continu l.120–156 (daté mai 1933) ; pas de collation des scans."
+    },
+    {
+      "id": "A15",
+      "title": "Le Théâtre de la Cruauté (Premier manifeste), pp.95–107",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/VIII",
+      "status": "Transcription validée, texte continu l.120–211 en deux fenêtres recouvrantes ; programme des neuf projets inclus ; pas de collation des scans."
+    },
+    {
+      "id": "A16",
+      "title": "Lettres sur le Langage, pp.112–130",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/X",
+      "status": "Quatre lettres, transcription validée, l.120–270 consultées en fenêtres recouvrantes ; pas de collation des scans."
+    },
+    {
+      "id": "A17",
+      "title": "Second manifeste, pp.131–138",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/XI",
+      "status": "Transcription validée, l.120–191 consultées, projet La Conquête du Mexique compris ; pas de collation des scans."
+    },
+    {
+      "id": "A18",
+      "title": "Deux Notes, pp.149–154",
+      "url": "https://fr.wikisource.org/wiki/Le_th%C3%A9%C3%A2tre_et_son_double/XIII",
+      "status": "Transcription validée, l.118–153 consultées, Les Frères Marx et Autour d'une mère ; pas de collation des scans."
+    },
+    {
+      "id": "A19",
+      "title": "Correspondance avec Jacques Rivière (1923–1924), L'Ombilic des limbes et autres textes, Gallimard, pp.17–47",
+      "url": "https://fr.wikisource.org/wiki/Correspondance_avec_Jacques_Rivi%C3%A8re_(Artaud)",
+      "status": "Transcription à valider (un contributeur) ; métadonnées Gallimard 1968, fichier DjVu nommé 1989. Onze lettres datées du 1/5/1923 au 8/6/1924, post-scriptum et Cri, l.117–386 parcourues par fenêtres ; omission signalée dans lettre du 6 juin. Non assimilable aux archives complètes."
+    },
+    {
+      "id": "A20",
+      "title": "CCFr/BnF, dossier de correspondance avec Antonin Artaud, MS. AR f.4 JR_8",
+      "url": "https://ccfr.bnf.fr/portailccfr/ark:/16871/004b80360789",
+      "status": "Notice archivistique, non consultation des lettres originales."
+    },
+    {
+      "id": "A21",
+      "title": "Van Gogh, le suicidé de la société (1947), BNR, 2019",
+      "url": "https://ebooks-bnr.com/ebooks/html/artaud_van_gogh_suicide_societe.htm",
+      "status": "HTML établi principalement sur OC XIII Gallimard 1974, avec consultation K 1947 ; cinq ensembles repérés et passages étendus consultés, couverture continue non certifiée ; pas de collation des imprimés."
+    },
+    {
+      "id": "A22",
+      "title": "Musée d'Orsay, Van Gogh / Artaud. Le suicidé de la société",
+      "url": "https://www.musee-orsay.fr/fr/programme/agenda/expositions/presentation/van-gogh-artaud-le-suicide-de-la-societe",
+      "status": "Contexte exposition 1947, Beer, dictée à Paule Thévenin et publication K."
+    },
+    {
+      "id": "A23",
+      "title": "Van Gogh Museum, Wheatfield with Crows",
+      "url": "https://www.vangoghmuseum.nl/en/collection/s0149v1962",
+      "status": "Notice de collection : juillet 1890 ; rectification du mythe de la dernière toile, via extrait indexé."
+    },
+    {
+      "id": "A24",
+      "title": "Van Gogh Museum, Gauguin's Chair",
+      "url": "https://www.vangoghmuseum.nl/en/collection/s0048V1962",
+      "status": "Notice de collection : Arles, novembre 1888 ; objet et portrait indirect."
+    },
+    {
+      "id": "A25",
+      "title": "National Gallery, Van Gogh's Chair",
+      "url": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-van-gogh-s-chair",
+      "status": "Notice de collection : chaise, pipe, tabac, contraste avec fauteuil de Gauguin."
+    },
+    {
+      "id": "A26",
+      "title": "Pour en finir avec le jugement de Dieu, K éditeur, Paris 1948",
+      "url": "https://fr.wikisource.org/wiki/Livre:Antonin_Artaud_-_Pour_en_finir_avec_le_jugement_de_Dieu.pdf",
+      "status": "Table p.9–40 (indices +8) : cinq ensembles ; étude ciblée sur pages 9,15,19,25–27,29,31–32,34,39–40 ; autres pages ouvertes sans attestation du corps du texte. Index indiqué à corriger. Aucune collation visuelle."
+    },
+    {
+      "id": "A27",
+      "title": "Lettre à Paule Thévenin, 25 février 1948, K, pp.107–108",
+      "url": "https://fr.wikisource.org/wiki/Page:Antonin_Artaud_-_Pour_en_finir_avec_le_jugement_de_Dieu.pdf/115",
+      "status": "Deux pages textuelles consultées, indices 115 et 116 ; autres sept lettres et variantes non étudiées."
+    },
+    {
+      "id": "A28",
+      "title": "BnF : notice de titre, texte radiophonique",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb179585690",
+      "status": "Enregistrement 1947, censure, publication K 1948 et OC XIII 1974."
+    },
+    {
+      "id": "A29",
+      "title": "BnF : émission radiophonique et enregistrement",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb18135074t",
+      "status": "Notice avec accès INA et France Culture ; audio non écouté."
+    },
+    {
+      "id": "A30",
+      "title": "BnF : édition sonore, René Guignard et les quatre voix",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb38219874z",
+      "status": "Notice de CD, enregistrement 22–29 novembre 1947, 40 min ; audio non écouté."
+    }
+  ],
+  "partitions": [],
+  "coverage": {
+    "edition": "Gallimard 1938, transcription française Wikisource",
+    "sections": [
+      [
+        "Préface",
+        7,
+        14,
+        "parcourue en continu A2"
+      ],
+      [
+        "I. Le Théâtre et la Peste",
+        15,
+        33,
+        "parcouru en continu A7"
+      ],
+      [
+        "II. La Mise en scène et la Métaphysique",
+        34,
+        49,
+        "parcouru en continu A8"
+      ],
+      [
+        "III. Le Théâtre alchimique",
+        50,
+        55,
+        "parcouru en continu A9"
+      ],
+      [
+        "IV. Sur le Théâtre balinais",
+        56,
+        72,
+        "parcouru en continu A10 ; audit V2b1"
+      ],
+      [
+        "V. Théâtre oriental et Théâtre occidental",
+        73,
+        78,
+        "parcouru en continu A11 ; audit V2b1"
+      ],
+      [
+        "VI. En finir avec les chefs-d'œuvre",
+        79,
+        89,
+        "parcouru en continu A12 ; audit V2b1"
+      ],
+      [
+        "VII. Le Théâtre et la Cruauté",
+        90,
+        94,
+        "parcouru en continu A14"
+      ],
+      [
+        "VIII. Premier manifeste",
+        95,
+        107,
+        "parcouru en continu A15"
+      ],
+      [
+        "IX. Lettres sur la Cruauté",
+        108,
+        111,
+        "parcouru en continu A3"
+      ],
+      [
+        "X. Lettres sur le Langage",
+        112,
+        130,
+        "parcouru en continu A16"
+      ],
+      [
+        "XI. Second manifeste",
+        131,
+        138,
+        "parcouru en continu A17"
+      ],
+      [
+        "XII. Un Athlétisme affectif",
+        139,
+        148,
+        "parcouru en continu A4"
+      ],
+      [
+        "XIII. Deux Notes",
+        149,
+        154,
+        "parcouru en continu A18"
+      ]
+    ],
+    "covered": 14,
+    "total": 14,
+    "scope": "1938 : 14/14 ensembles, pp.7–154, 148 pages de plages éditoriales ; couverture textuelle IV–VI vérifiée par fenêtres jointives ; aucun fac-similé collationné ; autres références héritées non réauditées.",
+    "debts": [
+      "Contrôler les références héritées hors IV–VI (notamment VII–VIII) et collationner les fac-similés si nécessaire.",
+      "Distinguer Correspondance avec Jacques Rivière 1923–1924, théâtre 1938 et écrits radiophoniques 1947–1948 ; repérer éditions.",
+      "Achever couverture continue Van Gogh, contrôler éditions et lettres originales de Vincent ; étudier textes sur corps et voix, contextualiser Bali et autres traditions.",
+      "Confrontation Deleuze/Guattari sur textes précis, non rétroprojection du CsO.",
+      "Rechercher les guides de référence antérieurs si disponibles ; aucun dossier concurrent Atlas 1.",
+      "Vérifier attribution et tableau Les filles de Loth ; sources de l'analogie alchimique et citation d'Augustin ; contextualiser les généralisations d'Artaud sur l'Orient.",
+      "Compléter les 20 pages de la plage 9–40 non attestées de Pour en finir, variantes, lettres et dossier de presse ; écouter l'émission INA et comparer le texte."
+    ],
+    "otherWorks": [
+      {
+        "title": "Correspondance avec Jacques Rivière",
+        "source": "A19",
+        "sections": 11,
+        "pages": [
+          17,
+          47
+        ],
+        "status": "11 lettres + post-scriptum + poème Cri, texte édité parcouru en fenêtres recouvrantes l.117–386 ; transcription à valider, omission éditoriale visible, archives originales non consultées"
+      },
+      {
+        "title": "Van Gogh, le suicidé de la société",
+        "source": "A21",
+        "sections": 5,
+        "pages": [
+          3,
+          50
+        ],
+        "status": "Pagination numérique BNR, non pagination 1947 ; introduction, trois post-scriptum et texte central consultés par extraits étendus, lacunes possibles entre fenêtres. Pas de lecture intégrale certifiée."
+      },
+      {
+        "title": "Pour en finir avec le jugement de Dieu",
+        "source": "A26",
+        "sections": 5,
+        "pages": [
+          9,
+          40
+        ],
+        "status": "Cinq ensembles repérés et passages ciblés de chacun ; 12 pages de texte attestées : 9,15,19,25,26,27,29,31,32,34,39,40 ; autres pages ouvertes mais non attestées. Variantes et 7 lettres à étudier ; lettre finale pp.107–108 consultée (A27). Audio non écouté."
+      }
+    ]
+  },
+  "next": "V2b4 audit Van Gogh et Pour en finir, variantes et correspondance radiophonique ; puis V3a confrontations Deleuze/Guattari sur textes précis. Aucun nouveau dossier concurrent."
+}
