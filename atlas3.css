@@ -346,3 +346,5 @@
 .a3n-chapters{padding-left:1rem;line-height:1.7}.a3n-chapters li{margin:.5rem 0}.a3n-chapters .a3r-link{text-align:left;white-space:normal}
 .a3n-page :focus-visible,.a3n-nav :focus-visible{outline:2px solid #876d37;outline-offset:3px}
 @media(max-width:500px){.a3n-territories{grid-template-columns:1fr;gap:.65rem}.a3n-heading{padding:.9rem 0}.a3n-tile{padding:.85rem}.a3n-nav{gap:.3rem}.a3n-tab{font-size:.77rem;padding:.35rem .45rem}.a3n-search button{font-size:.85rem}}
+
+.a3n-resume{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid #a48b56;background:#f8f4eb}.a3n-resume .a3r-link{max-width:100%;overflow-wrap:anywhere}
