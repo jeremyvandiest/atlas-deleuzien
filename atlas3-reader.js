@@ -1300,6 +1300,21 @@
   const a3NavItems=[['atlas3/carte','Cartographie'],['atlas3/bibliotheque','Bibliothèque'],['atlas3/routes','Routes'],['atlas3/laboratoire','Laboratoire']];
   const a3Norm=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr');
   let a3SearchQuery='';
+  function a3Remember(path){
+    if(!/^atlas3\/(?:approche|recherche|forme|parcours|enquete|salon|eidogonie|passerelle)\/[^/]+$|^atlas3\/chapitre-\d\d$/.test(path))return;
+    try{localStorage.setItem('atlas3-last-reading-v1',path);}catch(_){}
+  }
+  function a3Resume(){
+    let path='';try{path=localStorage.getItem('atlas3-last-reading-v1')||'';}catch(_){}
+    const known=a3Catalogue().find(r=>r.route===path);
+    const chapter=data.chapters.find(c=>chapterPath(c.id)===path);
+    const scene=data.salon.doors.find(d=>doorPath(d.id)===path);
+    const route=guide.routes.find(r=>parcoursPath(r.id)===path);
+    const enquiry=edition15()?.enquiries?.find(r=>'atlas3/enquete/'+r.id===path);
+    const pass=data.passerelles.find(p=>'atlas3/passerelle/'+p.id===path);
+    const title=known?.title||chapter?.title||scene?.title||route?.title||enquiry?.title||pass?.title;
+    return title?'<section class="a3n-resume"><span class="a3n-kicker">Reprendre ma lecture</span>'+btn(path,title)+'</section>':'';
+  }
   function a3Catalogue(){
     const ed=edition15();
     const rows=[];
@@ -1382,7 +1397,7 @@
   }
   function index(){
     const doors=[['01','Cartographie','Comprendre l’ensemble et les six territoires','atlas3/carte'],['02','Bibliothèque','Retrouver les auteurs, œuvres et notions','atlas3/bibliotheque'],['03','Routes','Suivre une question entre plusieurs pensées','atlas3/routes'],['04','Laboratoire','Jouer, éprouver et créer','atlas3/laboratoire']];
-    return shell('<div class="a3r-wrap a3n-page a3n-home"><header class="a3n-heading"><div class="a3n-kicker">A T L A S  I I I</div><h1>Le Théâtre du sentir</h1><p>Une recherche philosophique, existentielle et artistique sur le sentir.</p></header><form class="a3n-search" onsubmit="event.preventDefault();Atlas3Reader.searchLibrary(this.elements.q.value)"><label for="a3n-home-q">Un auteur, une notion, une question…</label><input type="search" id="a3n-home-q" name="q" placeholder="Rechercher dans Atlas 3"><button type="submit">Rechercher</button></form><div class="a3n-territories">'+doors.map(d=>'<button type="button" class="a3n-tile" onclick="go(\''+d[3]+'\')"><span class="a3n-kicker">'+d[0]+'</span><strong>'+e(d[1])+'</strong><span>'+e(d[2])+'</span></button>').join('')+'</div><div class="a3n-home-links">'+btn('atlas3/initiation','Découvrir le Théâtre du sentir · 15 chapitres')+btn('atlas3/orientation','Nos fondations philosophiques')+btn('atlas3/bibliotheque','Index des auteurs et des notions')+'</div></div>',{title:'Atlas 3 · Théâtre du sentir',sub:'Sentir · Exister · Jouer · Créer'});
+    return shell('<div class="a3r-wrap a3n-page a3n-home"><header class="a3n-heading"><div class="a3n-kicker">A T L A S  I I I</div><h1>Le Théâtre du sentir</h1><p>Une recherche philosophique, existentielle et artistique sur le sentir.</p></header><form class="a3n-search" onsubmit="event.preventDefault();Atlas3Reader.searchLibrary(this.elements.q.value)"><label for="a3n-home-q">Un auteur, une notion, une question…</label><input type="search" id="a3n-home-q" name="q" placeholder="Rechercher dans Atlas 3"><button type="submit">Rechercher</button></form>'+a3Resume()+'<div class="a3n-territories">'+doors.map(d=>'<button type="button" class="a3n-tile" onclick="go(\''+d[3]+'\')"><span class="a3n-kicker">'+d[0]+'</span><strong>'+e(d[1])+'</strong><span>'+e(d[2])+'</span></button>').join('')+'</div><div class="a3n-home-links">'+btn('atlas3/initiation','Découvrir le Théâtre du sentir · 15 chapitres')+btn('atlas3/orientation','Nos fondations philosophiques')+btn('atlas3/bibliotheque','Index des auteurs et des notions')+'</div></div>',{title:'Atlas 3 · Théâtre du sentir',sub:'Sentir · Exister · Jouer · Créer'});
   }
 
   // V1.6.2 : notions dans le texte, pas seulement dans la boussole.
@@ -1506,6 +1521,7 @@
   function renderAtlas3(){
     const path=typeof current==='function'?current(): 'atlas3';
     const tail=String(path).replace(/^atlas3\/?/,'');
+    a3Remember(String(path));
     if(!tail)return index();
     if(tail==='carte')return a3MapPage();
     if(tail==='bibliotheque')return a3Library();
@@ -1653,7 +1669,7 @@
     const artaudScript=document.createElement('script');
     artaudScript.src='./atlas3-artaud.js';artaudScript.async=true;
     artaudScript.onload=()=>{
-      if(typeof current==='function'&&String(current()).split('/').slice(0,3).join('/')==='atlas3/forme/artaud'&&typeof render==='function')render();
+      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/forme/artaud'||/^atlas3\/(?:bibliotheque|carte|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
     };
     artaudScript.onerror=()=>console.warn('Atlas 3 : dossier intégral Artaud indisponible ; fiche courte conservée.');
     document.head.appendChild(artaudScript);
@@ -1664,7 +1680,7 @@
     const batailleScript=document.createElement('script');
     batailleScript.src='./atlas3-bataille.js';batailleScript.async=true;
     batailleScript.onload=()=>{
-      if(typeof current==='function'&&String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'&&typeof render==='function')render();
+      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'||/^atlas3\/(?:bibliotheque|carte|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
     };
     batailleScript.onerror=()=>console.warn('Atlas 3 : dossier Bataille indisponible.');
     document.head.appendChild(batailleScript);
