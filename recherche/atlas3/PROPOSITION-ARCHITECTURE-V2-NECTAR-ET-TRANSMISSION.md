@@ -1,0 +1,37 @@
+# Atlas 3 — Proposition V2 : navigation, nectar et transmission
+1 décembre 2026. Complément à PROPOSITION-ARCHITECTURE-ACCUEIL-2026-12-01.md. Proposition à valider, aucun changement de code ni de feuille de route active. Préserver T37 Bataille ouvert et la V10.78 existante.
+
+## Architecture
+Quatre portes : cartographie, bibliothèque, routes, laboratoire. Recherche transversale et reprise locale de la dernière lecture (fonctionnalité à construire, sans suivi externe), parcours d'initiation 15 chapitres directement accessible. Les six territoires deviennent des opérations du sentir : éprouver (corps), élucider (conscience), rencontrer (relation), imaginer (images), se transformer (existence), créer (théâtre). Ce sont des entrées en réseau, pas six disciplines ni une progression obligatoire. Deleuze : sol ontologique de la recherche Atlas, pas grille réductrice des auteurs. Ansa, Gendlin, Winnicott pivots ; Jung et Jodorowsky/Costa fondations complémentaires. Un auteur, une URL canonique, plusieurs entrées. L'utilisateur garde en permanence un fil d'Ariane court, un retour à l'index, des liens situés, une navigation cohérente. Visuel réel Atlas 1 à auditer avant implémentation.
+
+## Trois profondeurs
+I — Essence : situation concrète, problème original, intuition directrice (non slogan), 3 à 7 distinctions clés selon besoin et carte centrale. II — Architecture : genèse de la pensée et nécessité de ses concepts, relations, arguments, tensions, contre-exemples, évolution entre œuvres ; ordre spécifique à l'auteur. III — Corpus étudié : œuvres, chapitres, lexique consolidé complet de ce qui a été réellement étudié, cartes, citations courtes et références vérifiables, lectures concurrentes, limites documentaires. Les trois niveaux doivent pointer vers les mêmes notices canoniques et non créer trois textes concurrents. Aucun prétendu corpus intégral en cas d'accès partiel. Les concepts uniques importants ne doivent pas être relégués dans un archive inaccessible au lecteur ; conserver aussi les variantes et identifiants historiques dans un registre de provenance. Aucun quota de notions, cartes ou chapitres imposé.
+
+## Méthode de transmission : situation, problème, invention, conséquence
+1. Situation familière permettant de percevoir un problème, sans prétendre qu'elle constitue une preuve.
+2. Problème de l'auteur : à quoi sa pensée répond-elle, que ne permettent pas les catégories ordinaires ?
+3. Invention : terme original, traduction de travail, définition claire puis rigoureuse, relations aux notions voisines, conditions de validité.
+4. Conséquence : ce que le concept permet de distinguer, de penser, de voir ou de faire autrement ; exemple et contre-exemple.
+5. Confrontation : ce que l'auteur partage ou non avec les autres, divergence précisément formulée ; revenir aux textes. Une confrontation située avec Deleuze, pas assimilation.
+6. Passage éventuel à l'expérience : pratique historique documentée ou proposition Atlas explicitement distinguée, pas de conversion forcée d'une ontologie en technique.
+7. Retour aux sources : œuvre, édition, page/section, nature de la lecture (primaire continue, ciblée, secondaire), incertitude et dette.
+Le dossier doit rester un parcours argumenté, pas un collage d'encadrés ni de définitions. Schémas spécifiques à la logique décrite : boucle, réseau, bifurcation, opposition, genèse, conditions ; flèche causale seulement lorsque justifiée. Chaque carte indique ce qu'elle montre et ses limites ; chaque nœud peut donner accès à une notice.
+
+## Quatre registres à distinguer dans la lecture
+- Pensée de l'auteur : restitution située et fidèle, références proches.
+- Explication Atlas : traduction pédagogique et exemple inventé, sans faire passer l'exemple pour un texte de l'auteur.
+- Confrontation : différence entre deux problématiques, désaccord et conditions d'un rapprochement.
+- Recherche du Théâtre du sentir : hypothèse ou partition originale, amendable et non validée expérimentalement si non testée.
+Distinction discrète et lisible dans le texte ; détails documentaires dans un panneau source et espace recherche séparé, sans masquer les limites significatives au lecteur. Ni notes techniques ni identifiants BA visibles dans le parcours principal.
+
+## Prototype conceptuel : Gendlin
+Situation : une monteuse sent qu'un raccord ne convient pas, sans savoir pourquoi ; elle essaie une nouvelle durée, ce qui peut transformer la manière dont elle comprend le passage. Problème : comment une expérience située peut-elle engendrer du nouveau sans que ce nouveau soit déjà formé ? Carte en boucle : processus en cours / implying / occurring / continuation transformatrice (si elle a lieu) / nouvel implying ; les occurrences peuvent interrompre. Felt sense : sens corporel global d'une situation, pas émotion locale ni message caché. Carrying forward : continuation qui transforme ce que le processus implique ; pas n'importe quel changement. Corps-environnement et interaction première : dimension philosophique nécessaire, pas simple technique du Focusing. Confrontation : implicite et virtuel ne sont pas synonymes ; une transformation vécue ne garantit pas la consistance d'une œuvre. Références de dossier : atlas3-v15.js, approche Gendlin V6 ; The New Phenomenology of Carrying Forward pp.133–137, The Client's Client I, ECM et A Process Model (couverture partielle déclarée). Exemple Atlas, non récit de Gendlin.
+
+## Prototype conceptuel : Bataille
+Situation : un acteur répète en vue d'un résultat ; le jeu peut aussi avoir une valeur présente sans que le travail devienne inutile. Problème : l'existence peut-elle échapper à la subordination permanente à une fin ? Conserver contestation, non-savoir, communication, dépense, économie générale, souveraineté, limite et contradictions politiques. Ne pas résumer à lâcher-prise ou apologie du gaspillage. Ne pas identifier souveraineté à puissance spinoziste, ni transgression à déterritorialisation. Corpus incomplet malgré les 15 chapitres de La Souveraineté couverts : L'Érotisme et autres dettes restent ouverts. Source : GB05-E pp.197–204 et 299–303 ; GB04 préface pp.9–14 ; cahiers V2c1 à V2c4. Aucun nouveau résultat de lecture déclaré.
+
+## Règles d'audit qualitatif
+Un lecteur novice peut reformuler le problème et distinguer le concept d'une idée banale ; un lecteur avancé peut retrouver la définition, les relations, les textes et les tensions ; une personne peut expliquer ce que l'auteur ne dit pas et pourquoi il ne se confond pas avec le voisin. Tout concept significatif étudié possède un emplacement canonique ; les entrées historiques ou doublons restent traçables. Pas de citations inventées, pas de références paginées sans témoin, pas de diagrammes arbitraires. Pas de fausse uniformité des systèmes, modèles scientifiques, traditions spirituelles et écoles théâtrales. Niveaux pédagogiques non assimilés à niveaux de vérité. Les pratiques restent facultatives, les désaccords visibles. Tester compréhension, navigation et fidélité, pas seulement le nombre de fiches ou réussite CI.
+
+## Plan proposé
+Prototype d'un auteur pivot (Gendlin) et d'un auteur de contraste (Bataille), à partir de leurs contenus déjà enregistrés, plus accueil/territoire et bibliothèque. Vérifier la lisibilité et la profondeur avant généralisation. Préserver les URL et sources d'origine, comparer avant/après, aucune suppression de corpus. Les adaptations de l'architecture ne valent pas clôture des recherches. Refonte à valider avec l'utilisateur, pas de changement applicatif effectué ici.
