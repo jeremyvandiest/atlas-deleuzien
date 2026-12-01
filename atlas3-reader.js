@@ -229,7 +229,7 @@
       (['ansa','gendlin','winnicott','jung','jodorowsky'].includes(id)?'<section class="a3r-v15-related"><h2>De l’image à l’œuvre</h2>'+btn(eidPath,'Explorer l’eidogonie')+'</section>':'')+
       '<section class="a3r-v15-related"><h2>Revenir à des situations, pas à des étiquettes</h2><div class="a3r-mini-links">'+passages+scenes+(['gendlin','winnicott','ansa','feldenkrais'].includes(id)?btn('atlas3/enquete/e01','Enquête E01 · Sentir, jouer, créer'):'')+'</div></section>'+
       btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
-    return shell(content,{title:'Atlas 3 · '+x.title,sub:'Dossier critique'});
+    return shell(a3Nectar(content,id),{title:'Atlas 3 · '+x.title,sub:'Dossier critique'});
   }
 
   const theatreCore=["stanislavski","mchekhov","meisner","lecoq"];
@@ -605,7 +605,7 @@
       (theatreCore.includes(id)?'<section class="a3r-v15-related"><h2>Choisir un moyen de jeu</h2>'+btn('atlas3/ecoles','Comparer les quatre écoles')+'</section>':'')+
       '<section class="a3r-v15-related"><h2>Revenir à l’expérience</h2><p>La situation présentée est une création pédagogique d’Atlas 3. Les textes de chaque école permettent d’en approfondir les méthodes historiques.</p><div class="a3r-mini-links">'+related+scenes+'</div></section>'+
       btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
-    return shell(body,{title:'Atlas 3 · '+x.title,sub:'Bibliothèque des formes'});
+    return shell(a3Nectar(body,id),{title:'Atlas 3 · '+x.title,sub:'Bibliothèque des formes'});
   }
 
   function enquiry(id){
@@ -1157,7 +1157,7 @@
     const practices=d.practiceCatalog.map(p=>researchPartition(btByPractice[p.id])+p.variants.map(id=>'<details class="a3r-section"><summary>Variante · '+e(btByPractice[id].title)+'</summary>'+researchPartition(btByPractice[id])+'</details>').join('')).join('');
     const sourceList=list=>'<ul>'+list.map(s=>'<li><strong>'+e(s.id)+'</strong> · '+(/^https?:\/\//i.test(s.url||'')?'<a href="'+e(s.url)+'" target="_blank" rel="noopener noreferrer">'+e(s.title)+'</a>':e(s.title))+'<details><summary>État de la consultation</summary><p>'+e(s.status)+'</p></details></li>').join('')+'</ul>';
     const body='<div class="a3r-wrap a3r-bardo">'+crumb('Bardo Thödol')+'<header class="a3r-hero"><h1>Bardo Thödol — '+e(d.introduction.title)+'</h1><p>'+e(d.introduction.problem)+'</p><p>'+e(d.introduction.example)+'</p></header>'+section('Situer la recherche','<p>'+e(d.introduction.depth)+'</p><p>'+e(d.introduction.operation)+'</p>')+section('Explorer les problèmes','<div class="a3r-reader-controls"><button type="button" onclick="Atlas3Reader.toggleSections(true)">Tout ouvrir</button><button type="button" onclick="Atlas3Reader.toggleSections(false)">Tout refermer</button></div><div class="a3r-sections">'+chapters+'</div>')+section('Trois architectures du sentir',d.synthesisMaps.map(m=>bardoMap(m.id)).join(''))+section('Laboratoire artistique','<p>Propositions originales, non pratiques religieuses ni exercices thérapeutiques. Le retrait et le refus restent possibles.</p>'+practices)+'<details class="a3r-section"><summary>Parcours introductif · 36 notions</summary><div class="a3r-prose">'+paths+'</div></details><details class="a3r-section"><summary>Lexique · '+d.terms.length+' notions</summary><div class="a3r-prose">'+groups+'</div></details><details class="a3r-section"><summary>Cartes et repères conceptuels · '+d.maps.length+'</summary><div class="a3r-prose">'+maps+'</div></details><details class="a3r-section"><summary>Textes et état documentaire</summary><div class="a3r-prose"><p>Anthologie de Dorje étudiée selon le registre de lecture. Natural Liberation : 83 pages sur 194 des six manuels couvertes en continu ; lectures comparatives ciblées, collation tibétaine non définitive. Les repères ne sont pas autant d’ouvrages lus intégralement.</p><h3>Corpus Bardo</h3>'+sourceList(d.sources)+'<h3>Comparaisons philosophiques</h3>'+sourceList(d.comparativeSources)+'</div></details>'+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
-    return shell(body,{title:'Atlas 3 · Bardo Thödol',sub:'Apparition et transformation'});
+    return shell(a3Nectar(body,'bardo'),{title:'Atlas 3 · Bardo Thödol',sub:'Apparition et transformation'});
   }
 
   const researchDossiers={schmitz,stern,simondon,vonfranz,hillman,michaux,bardo};
@@ -1263,13 +1263,13 @@
     const body='<div class="a3r-wrap">'+crumb(cfg.sub)+'<header class="a3r-hero"><h1>'+e(cfg.title)+'</h1><p>'+e(cfg.intro)+'</p></header>'+section('Explorer les problèmes','<div class="a3r-reader-controls"><button type="button" onclick="Atlas3Reader.toggleSections(true)">Tout ouvrir</button><button type="button" onclick="Atlas3Reader.toggleSections(false)">Tout refermer</button></div><div class="a3r-sections">'+chapters+'</div>')+cfg.partitions.map(researchPartition).join('')+researchPartitionLinks(d)+
       '<details class="a3r-section"><summary>Lexique · '+d.terms.length+' notions</summary><div class="a3r-prose">'+lex+'</div></details>'+
       '<details class="a3r-section"><summary>Textes et état documentaire</summary><div class="a3r-prose"><p>Reconstruction sur le corpus accessible ; monographies principales non obtenues intégralement. Formulations françaises de travail.</p><ul>'+sources+'</ul></div></details>'+section('Autre territoire de recherche','<p>Apparition, reconnaissance et composition : une confrontation distincte avec les textes du Bardo.</p>'+bardoLink())+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
-    return shell(body,{title:'Atlas 3 · '+d.author,sub:cfg.sub});
+    return shell(a3Nectar(body,author),{title:'Atlas 3 · '+d.author,sub:cfg.sub});
   }
   function bataillePage(){
     const d=window.ATLAS3_BATAILLE;
     const fallback='<p class="a3r-quiet">Dossier en cours de chargement ou indisponible.</p>';
     const body='<div class="a3r-wrap">'+crumb('Expérience et souveraineté')+'<header class="a3r-hero"><h1>'+e(d?.title||'Georges Bataille')+'</h1><p>Comment développer nos possibilités d’existence sans subordonner chaque expérience à un résultat ?</p></header>'+(d?editorialExpansion('bataille'):fallback)+section('Prolonger la recherche','<div class="a3r-mini-links">'+btn('atlas3/approche/gendlin','Gendlin')+btn('atlas3/approche/winnicott','Winnicott')+btn('atlas3/recherche/simondon','Simondon')+btn('atlas3/forme/grotowski','Grotowski')+btn('atlas3/forme/artaud','Artaud')+btn('atlas3/recherche/bardo','Bardo Thödol')+'</div>')+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
-    return shell(body,{title:'Atlas 3 · Georges Bataille',sub:'Expérience et souveraineté'});
+    return shell(a3Nectar(body,'bataille'),{title:'Atlas 3 · Georges Bataille',sub:'Expérience et souveraineté'});
   }
   function schResearchPortal(){
     return '<section class="a3r-transversal-after"><h2>Approfondir une question</h2><div class="a3r-research-grid"><div><p>Corps, espace et relation : pourquoi un même lieu n’est-il pas éprouvé de la même manière ?</p>'+schLink()+'</div><div><p>Temps, relation et création : comment un événement prend-il forme et comment les partenaires s’y répondent-ils ?</p>'+sternLink()+'</div><div><p>Genèse et relation : comment une forme et ses conditions prennent-elles consistance ensemble ?</p>'+simondonLink()+'</div><div><p>Images et récits : comment interpréter une figure sans fixer son sens ni réduire l’œuvre à son interprétation ?</p>'+vonfranzLink()+'</div><div><p>Images et monde sensible : comment approfondir une expérience sans la réduire à un message du moi ?</p>'+hillmanLink()+'</div><div><p>Geste, trace et rythme : comment une forme émerge-t-elle au cours de la création ?</p>'+michauxLink()+'</div><div><p>Apparition et transformation : comment reconnaître ce qui apparaît et composer de nouveaux rapports sensibles ?</p>'+bardoLink()+'</div><div><p>Expérience, dépense et liberté : comment vivre et créer sans réduire le présent à une fin future ?</p>'+btn('atlas3/recherche/bataille','Georges Bataille · Expérience et souveraineté')+'</div></div></section>';
@@ -1314,6 +1314,28 @@
     const pass=data.passerelles.find(p=>'atlas3/passerelle/'+p.id===path);
     const title=known?.title||chapter?.title||scene?.title||route?.title||enquiry?.title||pass?.title;
     return title?'<section class="a3n-resume"><span class="a3n-kicker">Reprendre ma lecture</span>'+btn(path,title)+'</section>':'';
+  }
+  function a3Nectar(html,id){
+    const n=window.ATLAS3_NECTAR?.[id];if(!n)return html;
+    const insert='<section class="a3n-nectar" aria-label="L’essentiel du dossier"><span class="a3n-kicker">I · L’ESSENTIEL</span><h2>Le déplacement décisif</h2><p class="a3n-situation"><strong>Une situation</strong> · '+e(n[0])+'</p><p class="a3n-thought">'+e(n[1])+'</p><p class="a3n-distinction"><strong>À distinguer</strong> · '+e(n[2])+'</p><p class="a3n-caption">Une entrée de lecture proposée par Atlas ; la situation est un exemple pédagogique.</p><div class="a3n-reading-links"><button type="button" class="a3r-link" onclick="Atlas3Reader.jumpToSection(\'a3n-reading\')">II · Comprendre la pensée</button><button type="button" class="a3r-link" onclick="Atlas3Reader.openReadingIndex()">III · Accéder aux sections et sources</button></div><div id="a3n-reading-index" hidden></div></section><div id="a3n-reading" tabindex="-1" class="a3n-reading-anchor"><span class="a3n-kicker">II · DÉVELOPPEMENTS DU DOSSIER</span></div>';
+    return html.replace('</header>','</header>'+insert);
+  }
+  function a3ReadingIndex(){
+    const panel=document.getElementById('a3n-reading-index');if(!panel)return;
+    if(!panel.hidden){panel.hidden=true;return;}
+    const anchor=document.getElementById('a3n-reading');if(!anchor)return;
+    const root=anchor.closest('.a3r-wrap');
+    const candidates=[...root.querySelectorAll('h2,h3,details > summary')].filter(el=>!!(anchor.compareDocumentPosition(el)&4)&&!el.closest('.a3r-modal,svg,.a3n-nectar,.a3r-mini-links'));
+    // Existing headings and summaries, not a second or shortened corpus.
+    const chosen=candidates.filter(el=>el.tagName==='H2'||(el.tagName==='SUMMARY'&&!el.parentElement.parentElement.closest('details'))||el.tagName==='H3'&&!el.closest('details')).filter(el=>el.textContent.trim()).slice(0,100);
+    panel.replaceChildren();
+    const list=document.createElement('ol');list.className='a3n-reading-index';
+    for(const [i,el] of chosen.entries()){
+      const target=el.tagName==='SUMMARY'?el.parentElement:el;
+      if(!target.id)target.id='a3n-toc-'+i;
+      const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.className='a3r-link';b.textContent=el.textContent.trim();b.onclick=()=>jumpToSection(target.id);li.append(b);list.append(li);
+    }
+    const p=document.createElement('p');p.textContent='III · Accès direct aux sections existantes, aux notions et aux repères documentaires.';panel.append(p,list);panel.hidden=false;
   }
   function a3Catalogue(){
     const ed=edition15();
@@ -1643,7 +1665,7 @@
     x.scrollIntoView({behavior:'auto',block:'start'});
   }
   window.Atlas3Reader={
-    searchLibrary:a3Search,filterLibrary:a3FilterLibrary,catalogue:a3Catalogue,
+    searchLibrary:a3Search,filterLibrary:a3FilterLibrary,catalogue:a3Catalogue,openReadingIndex:a3ReadingIndex,
     closeNotion,openNotion,openEditorialTerm,openSchmitzTerm,openResearchTerm,openResearchEid,goToNotionSource,jumpToSection,jungJump,jcJump,jcOpenTerm,ansaJump,ansaOpenTerm,gendlinJump,gendlinOpenTerm,
     toggleSections(open){
       if(!document || !document.querySelectorAll)return;
@@ -1652,6 +1674,13 @@
     render:renderAtlas3
   };
   PAGE_HANDLERS.atlas3=renderAtlas3;
+
+  // Transmission commune, indépendante des contenus originaux.
+  if(typeof document!=='undefined'&&document.head&&!window.ATLAS3_NECTAR){
+    const script=document.createElement('script');script.src='./atlas3-nectar.js';script.async=true;
+    script.onload=()=>{if(typeof current==='function'&&/^atlas3\/(?:approche|recherche|forme)\//.test(String(current()))&&typeof render==='function')render();};
+    script.onerror=()=>console.warn('Atlas 3 : entrée pédagogique indisponible ; dossier original conservé.');document.head.appendChild(script);
+  }
 
   // Lecture complète : les fiches existantes restent utilisables hors connexion.
   if(typeof document!=='undefined'&&!window.ATLAS3_FONDATIONS){
