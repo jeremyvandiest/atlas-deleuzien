@@ -529,7 +529,7 @@
   }
 
   function editorialExpansion(id){
-    const d=id==='artaud'?window.ATLAS3_ARTAUD:window.ATLAS3_FONDATIONS?.docs?.[id];if(!d)return id==='artaud'?'<p class="a3r-quiet">Dossier intégral Artaud en cours de chargement ou indisponible. La fiche courte reste accessible.</p>':'';
+    const d=id==='bataille'?window.ATLAS3_BATAILLE:id==='artaud'?window.ATLAS3_ARTAUD:window.ATLAS3_FONDATIONS?.docs?.[id];if(!d)return id==='artaud'?'<p class="a3r-quiet">Dossier intégral Artaud en cours de chargement ou indisponible. La fiche courte reste accessible.</p>':'';
     if(id==='ansa'&&ansaApproach()?.modules?.length)return ansaExpansion(d,ansaApproach());
     if(id==='gendlin'&&gendlinApproach()?.modules?.length)return gendlinExpansion(d,gendlinApproach());
     const entries=(d.terms||[]).map((t,i)=>({t,i})).filter(({t})=>id!=='winnicott'||!t.alias);
@@ -539,7 +539,7 @@
     return (id==='jung'?jungReadingPath(d)+jungContents(d.html):id==='jodorowsky'?jcContents():'')+'<section class="a3r-editorial-full" aria-label="Dossier complet"><details class="a3r-section a3r-editorial-details"><summary>'+(d.edition.startsWith('Dossier de lecture')||id==='ansa'?'Lire le dossier de lecture approfondi':'Lire le dossier fondateur')+'</summary>'+
       '<div class="a3r-prose a3r-editorial-prose">'+editorialNotions(id==='jung'?jungTextAnchors(d.html):d.html,id)+'</div></details>'+
       (id==='jung'?jungVisualCards(d):id==='jodorowsky'?jcCards()+jcPartitions():'')+
-      '<div class="a3r-editorial-terms"><h2>Notions à explorer'+(categories.length?' · '+entries.length+' concepts':'')+'</h2>'+(['grotowski','artaud'].includes(id)?'<details class="a3r-v15-depth"><summary>Index complet des notions</summary>'+terms+'</details>':(categories.length?terms:'<div class="a3r-mini-links">'+terms+'</div>'))+'</div>'+
+      '<div class="a3r-editorial-terms"><h2>Notions à explorer'+(categories.length?' · '+entries.length+' concepts':'')+'</h2>'+(['grotowski','artaud','bataille'].includes(id)?'<details class="a3r-v15-depth"><summary>Index complet des notions</summary>'+terms+'</details>':(categories.length?terms:'<div class="a3r-mini-links">'+terms+'</div>'))+'</div>'+
       '<p class="a3r-quiet">'+e(d.edition)+' · '+e(d.source)+'</p>'+
       '<div id="a3r-notion-modal" class="a3r-modal" hidden onclick="if(event.target===this)Atlas3Reader.closeNotion()"></div></section>';
   }
@@ -563,14 +563,14 @@
     return out;
   }
   function editorialNotions(html,id){
-    const d=id==='artaud'?window.ATLAS3_ARTAUD:window.ATLAS3_FONDATIONS?.docs?.[id],doc=typeof document==='object'?document:null;
+    const d=id==='bataille'?window.ATLAS3_BATAILLE:id==='artaud'?window.ATLAS3_ARTAUD:window.ATLAS3_FONDATIONS?.docs?.[id],doc=typeof document==='object'?document:null;
     if(!doc?.createTreeWalker||!d?.terms?.length||typeof NodeFilter==='undefined')return html;
     const tpl=doc.createElement('template');tpl.innerHTML=String(html||'');
-    const terms=d.terms.flatMap((t,i)=>['grotowski','artaud'].includes(id)&&!t.firstReading?[]:[t.term,...(['gendlin','grotowski'].includes(id)?(t.aliases||[]):[])].map(word=>({i,word:word.toLocaleLowerCase('fr')}))).sort((a,b)=>b.word.length-a.word.length);
+    const terms=d.terms.flatMap((t,i)=>['grotowski','artaud','bataille'].includes(id)&&!t.firstReading?[]:[t.term,...(['gendlin','grotowski'].includes(id)?(t.aliases||[]):[])].map(word=>({i,word:word.toLocaleLowerCase('fr')}))).sort((a,b)=>b.word.length-a.word.length);
     const counts={},nodes=[],walk=doc.createTreeWalker(tpl.content,NodeFilter.SHOW_TEXT);
     while(walk.nextNode()){
       const node=walk.currentNode,parent=node.parentElement;
-      if(parent&&node.nodeValue.trim()&&!parent.closest('button,a,h1,h2,h3,h4,summary,code,pre,script,style,table')&&!(['grotowski','artaud'].includes(id)&&parent.closest('svg,figure,.gr-explicit,.ar-explicit,.a3r-quiet')))nodes.push(node);
+      if(parent&&node.nodeValue.trim()&&!parent.closest('button,a,h1,h2,h3,h4,summary,code,pre,script,style,table')&&!(['grotowski','artaud','bataille'].includes(id)&&parent.closest('svg,figure,.gr-explicit,.ar-explicit,.a3r-quiet')))nodes.push(node);
     }
     for(const node of nodes){
       const parts=editorialSegments(node.nodeValue,terms,counts);
@@ -1265,8 +1265,14 @@
       '<details class="a3r-section"><summary>Textes et état documentaire</summary><div class="a3r-prose"><p>Reconstruction sur le corpus accessible ; monographies principales non obtenues intégralement. Formulations françaises de travail.</p><ul>'+sources+'</ul></div></details>'+section('Autre territoire de recherche','<p>Apparition, reconnaissance et composition : une confrontation distincte avec les textes du Bardo.</p>'+bardoLink())+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
     return shell(body,{title:'Atlas 3 · '+d.author,sub:cfg.sub});
   }
+  function bataillePage(){
+    const d=window.ATLAS3_BATAILLE;
+    const fallback='<p class="a3r-quiet">Dossier en cours de chargement ou indisponible.</p>';
+    const body='<div class="a3r-wrap">'+crumb('Expérience et souveraineté')+'<header class="a3r-hero"><h1>'+e(d?.title||'Georges Bataille')+'</h1><p>Comment développer nos possibilités d’existence sans subordonner chaque expérience à un résultat ?</p></header>'+(d?editorialExpansion('bataille'):fallback)+section('Prolonger la recherche','<div class="a3r-mini-links">'+btn('atlas3/approche/gendlin','Gendlin')+btn('atlas3/approche/winnicott','Winnicott')+btn('atlas3/recherche/simondon','Simondon')+btn('atlas3/forme/grotowski','Grotowski')+btn('atlas3/forme/artaud','Artaud')+btn('atlas3/recherche/bardo','Bardo Thödol')+'</div>')+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
+    return shell(body,{title:'Atlas 3 · Georges Bataille',sub:'Expérience et souveraineté'});
+  }
   function schResearchPortal(){
-    return '<section class="a3r-transversal-after"><h2>Approfondir une question</h2><div class="a3r-research-grid"><div><p>Corps, espace et relation : pourquoi un même lieu n’est-il pas éprouvé de la même manière ?</p>'+schLink()+'</div><div><p>Temps, relation et création : comment un événement prend-il forme et comment les partenaires s’y répondent-ils ?</p>'+sternLink()+'</div><div><p>Genèse et relation : comment une forme et ses conditions prennent-elles consistance ensemble ?</p>'+simondonLink()+'</div><div><p>Images et récits : comment interpréter une figure sans fixer son sens ni réduire l’œuvre à son interprétation ?</p>'+vonfranzLink()+'</div><div><p>Images et monde sensible : comment approfondir une expérience sans la réduire à un message du moi ?</p>'+hillmanLink()+'</div><div><p>Geste, trace et rythme : comment une forme émerge-t-elle au cours de la création ?</p>'+michauxLink()+'</div><div><p>Apparition et transformation : comment reconnaître ce qui apparaît et composer de nouveaux rapports sensibles ?</p>'+bardoLink()+'</div></div></section>';
+    return '<section class="a3r-transversal-after"><h2>Approfondir une question</h2><div class="a3r-research-grid"><div><p>Corps, espace et relation : pourquoi un même lieu n’est-il pas éprouvé de la même manière ?</p>'+schLink()+'</div><div><p>Temps, relation et création : comment un événement prend-il forme et comment les partenaires s’y répondent-ils ?</p>'+sternLink()+'</div><div><p>Genèse et relation : comment une forme et ses conditions prennent-elles consistance ensemble ?</p>'+simondonLink()+'</div><div><p>Images et récits : comment interpréter une figure sans fixer son sens ni réduire l’œuvre à son interprétation ?</p>'+vonfranzLink()+'</div><div><p>Images et monde sensible : comment approfondir une expérience sans la réduire à un message du moi ?</p>'+hillmanLink()+'</div><div><p>Geste, trace et rythme : comment une forme émerge-t-elle au cours de la création ?</p>'+michauxLink()+'</div><div><p>Apparition et transformation : comment reconnaître ce qui apparaît et composer de nouveaux rapports sensibles ?</p>'+bardoLink()+'</div><div><p>Expérience, dépense et liberté : comment vivre et créer sans réduire le présent à une fin future ?</p>'+btn('atlas3/recherche/bataille','Georges Bataille · Expérience et souveraineté')+'</div></div></section>';
   }
   function schPage(){return researchPage('schmitz');}
 
@@ -1411,6 +1417,7 @@
     const path=typeof current==='function'?current(): 'atlas3';
     const tail=String(path).replace(/^atlas3\/?/,'');
     if(!tail)return index();
+    if(tail==='recherche/bataille')return bataillePage();
     if(tail==='recherche/schmitz')return schPage();
     if(tail==='recherche/stern')return researchPage('stern');
     if(tail==='recherche/simondon')return researchPage('simondon');
@@ -1442,16 +1449,16 @@
   }
 
   function openEditorialTerm(id,index,back=false){
-    const d=id==='artaud'?window.ATLAS3_ARTAUD:window.ATLAS3_FONDATIONS?.docs?.[id],t=d?.terms?.[index],modal=document.getElementById('a3r-notion-modal');
+    const d=id==='bataille'?window.ATLAS3_BATAILLE:id==='artaud'?window.ATLAS3_ARTAUD:window.ATLAS3_FONDATIONS?.docs?.[id],t=d?.terms?.[index],modal=document.getElementById('a3r-notion-modal');
     if(!modal||!t)return;
-    if(['grotowski','artaud'].includes(id)){
+    if(['grotowski','artaud','bataille'].includes(id)){
       termSource=null;
       if(modal.hidden||!modal.contains(document.activeElement))termFocus=document.activeElement;
       const related=(t.related||[]).filter(i=>Number.isInteger(i)&&i!==index&&d.terms[i]).map(i=>'<button type="button" class="a3r-link" onclick="Atlas3Reader.openEditorialTerm(\''+id+'\','+i+')">'+e(d.terms[i].term)+'</button>').join('');
       const part=(title,value)=>value?'<h3>'+e(title)+'</h3><p>'+e(value)+'</p>':'';
       modal.innerHTML='<div class="a3r-notion-dialog" role="dialog" aria-modal="true" aria-labelledby="a3r-notion-title">'+
         '<button class="a3r-notion-close" type="button" onclick="Atlas3Reader.closeNotion()" aria-label="Fermer la notion">✕</button>'+
-        '<div class="a3r-eyebrow">'+(id==='artaud'?'ARTAUD':'GROTOWSKI')+' · '+e(t.id)+'</div><h2 id="a3r-notion-title">'+e(t.term)+'</h2>'+
+        '<div class="a3r-eyebrow">'+(id==='bataille'?'BATAILLE':id==='artaud'?'ARTAUD':'GROTOWSKI')+' · '+e(t.id)+'</div><h2 id="a3r-notion-title">'+e(t.term)+'</h2>'+
         part('Comprendre',t.definition)+part('Éprouver / transposer',t.example)+part('Distinguer',t.distinction)+
         (related?'<h3>Notions liées</h3><div class="a3r-mini-links">'+related+'</div>':'')+
         (t.source?'<p class="a3r-quiet">Repères : '+e(t.source)+'</p>':'')+
@@ -1552,6 +1559,17 @@
     };
     artaudScript.onerror=()=>console.warn('Atlas 3 : dossier intégral Artaud indisponible ; fiche courte conservée.');
     document.head.appendChild(artaudScript);
+  }
+
+  // T37 : dossier autonome, sans modifier les données des territoires existants.
+  if(typeof document!=='undefined'&&document.head&&!window.ATLAS3_BATAILLE){
+    const batailleScript=document.createElement('script');
+    batailleScript.src='./atlas3-bataille.js';batailleScript.async=true;
+    batailleScript.onload=()=>{
+      if(typeof current==='function'&&String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'&&typeof render==='function')render();
+    };
+    batailleScript.onerror=()=>console.warn('Atlas 3 : dossier Bataille indisponible.');
+    document.head.appendChild(batailleScript);
   }
 
   // Charger la nouvelle édition indépendamment du grand index historique.
