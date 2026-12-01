@@ -14,13 +14,13 @@ const route='atlas3/recherche/bataille';
   const link=page.locator('button[onclick*="atlas3/recherche/bataille"],a[href*="atlas3/recherche/bataille"]');
   await link.first().waitFor({state:'attached'});
   await page.evaluate(r=>go(r),route);
-  await page.waitForFunction(()=>window.ATLAS3_BATAILLE?.terms?.length===16&&document.querySelectorAll('svg[id^="BA-C"]').length===8);
+  await page.waitForFunction(()=>window.ATLAS3_BATAILLE?.terms?.length===28&&document.querySelectorAll('svg[id^="BA-C"]').length===8);
   const audit=await page.evaluate(()=>{
     const ids=[...document.querySelectorAll('[id]')].map(e=>e.id);
     const d=window.ATLAS3_BATAILLE;
     return {svg:document.querySelectorAll('svg[id^="BA-C"]').length,duplicateIds:ids.filter((x,i)=>ids.indexOf(x)!==i),terms:d.terms.length,partitions:document.querySelectorAll('[id^="BA-P"]').length,chapters:document.querySelectorAll('[id^="BA-CH"]').length,related:d.terms.every((t,i)=>t.related.every(j=>Number.isInteger(j)&&j>=0&&j<d.terms.length&&j!==i))};
   });
-  assert.equal(audit.terms,16);assert.equal(audit.svg,8);assert.equal(audit.partitions,4);assert.equal(audit.chapters,8);assert.deepEqual(audit.duplicateIds,[]);assert.ok(audit.related);
+  assert.equal(audit.terms,28);assert.equal(audit.svg,8);assert.equal(audit.partitions,4);assert.equal(audit.chapters,8);assert.deepEqual(audit.duplicateIds,[]);assert.ok(audit.related);
   const modal=page.locator('#a3r-notion-modal');
   const trigger=page.locator('button[onclick*="openEditorialTerm"][onclick*="bataille"]').first();
   await trigger.evaluate(el=>{for(let p=el.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
@@ -29,7 +29,7 @@ const route='atlas3/recherche/bataille';
   assert.ok(await page.locator('.a3r-notion-close').evaluate(e=>e===document.activeElement));
   await page.locator('.a3r-notion-close').click();
   assert.ok(await trigger.evaluate(e=>e===document.activeElement));
-  for(let i=0;i<16;i++){
+  for(let i=0;i<28;i++){
    await page.evaluate(i=>window.Atlas3Reader.openEditorialTerm('bataille',i),i);
    assert.ok(await modal.isVisible());
    assert.equal(await page.locator('#a3r-notion-title').textContent(),await page.evaluate(i=>window.ATLAS3_BATAILLE.terms[i].term,i));
@@ -54,9 +54,9 @@ const route='atlas3/recherche/bataille';
   assert.ok(await page.evaluate(async()=>!!(await caches.match(new URL('./atlas3-bataille.js',location.href)))));
   await context.setOffline(true);
   await page.reload();
-  await page.waitForFunction(()=>window.ATLAS3_BATAILLE?.terms?.length===16&&document.querySelectorAll('svg[id^="BA-C"]').length===8);
+  await page.waitForFunction(()=>window.ATLAS3_BATAILLE?.terms?.length===28&&document.querySelectorAll('svg[id^="BA-C"]').length===8);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
-  console.log(JSON.stringify({status:'passed',audit,modalCount:16,offline:true,viewportWidths:[1280,768,390,320],smokeRoutes:6}));
+  console.log(JSON.stringify({status:'passed',audit,modalCount:28,offline:true,viewportWidths:[1280,768,390,320],smokeRoutes:6}));
  } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
