@@ -10,7 +10,7 @@ const route='atlas3/recherche/bataille';
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto(BASE);
   await page.waitForFunction(()=>typeof go==='function'&&!!window.Atlas3Reader);
-  await page.evaluate(()=>go('atlas3'));
+  await page.evaluate(()=>go('atlas3/bibliotheque'));
   const link=page.locator('button[onclick*="atlas3/recherche/bataille"],a[href*="atlas3/recherche/bataille"]');
   await link.first().waitFor({state:'attached'});
   await page.evaluate(r=>go(r),route);

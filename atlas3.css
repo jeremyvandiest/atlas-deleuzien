@@ -317,3 +317,34 @@
 
 /* T04 — cartes du travail des images, sans modifier les lecteurs précédents. */
 .a3r-vf-map figcaption{overflow-wrap:break-word}
+
+/* Atlas 3 — cartographie et navigation commune, V10.79 */
+.a3n-nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:.5rem 0 1.25rem;padding:.65rem 0;border-bottom:1px solid #c9bba5}
+.a3n-tab,.a3n-tags button{font:inherit;color:#3c4e46;background:transparent;border:1px solid #c9bba5;border-radius:4px;padding:.4rem .65rem;cursor:pointer;font-size:.86rem}
+.a3n-tab[aria-current="page"]{background:#e8e2d4;color:#263f36;border-color:#998762;font-weight:600}
+.a3n-page{max-width:980px;margin:0 auto}
+.a3n-heading{padding:1.6rem 0 1.4rem;border-bottom:1px solid #c9bba5;margin-bottom:1.3rem}
+.a3n-heading h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(1.9rem,5vw,3rem);line-height:1.12;margin:.5rem 0;color:#253c36}
+.a3n-heading p{max-width:64ch;line-height:1.55;margin:.6rem 0;color:#49584f}
+.a3n-home .a3n-heading{text-align:center}.a3n-home .a3n-heading p{margin:.8rem auto}
+.a3n-kicker{display:block;color:#71613f;font-size:.76rem;letter-spacing:.07em}
+.a3n-territories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.25rem 0}
+.a3n-tile{min-width:0;display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:.5rem;padding:1.1rem;background:#f8f4eb;color:#263f36;border:1px solid #c9bba5;border-radius:6px;cursor:pointer;font:inherit;line-height:1.45;overflow-wrap:anywhere}
+.a3n-tile strong{font-family:Georgia,serif;font-size:1.32rem;font-weight:500}.a3n-tile small{color:#665b46;font-size:.78rem}
+.a3n-tile:hover,.a3n-tile:focus-visible{border-color:#8c774c;background:#f1eadc}
+.a3n-search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.5rem;margin:1rem 0;align-items:center}
+.a3n-search label{grid-column:1/-1;color:#49584f;font-size:.86rem}.a3n-search input{width:100%;min-width:0;padding:.8rem;font:inherit;background:#fffdf8;color:#263f36;border:1px solid #b5a48c;border-radius:4px}
+.a3n-search button{padding:.8rem .65rem;border:1px solid #8a7959;background:#eee7d9;color:#263f36;font:inherit;border-radius:4px;cursor:pointer}
+.a3n-home-links,.a3n-scenes{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.a3n-group{margin:1.8rem 0}.a3n-group h2{font-family:Georgia,serif;font-size:1.4rem;font-weight:500;color:#263f36;padding-bottom:.5rem;border-bottom:1px solid #c9bba5}
+.a3n-entry{padding:1rem 0;border-bottom:1px solid #d5ccba}.a3n-entry[hidden],.a3n-group[hidden]{display:none!important}
+.a3n-entry-link{display:block;text-align:left;font:inherit;background:none;border:0;color:#263f36;width:100%;cursor:pointer;padding:0;line-height:1.5;overflow-wrap:anywhere}
+.a3n-entry-link strong{font-family:Georgia,serif;font-size:1.16rem;font-weight:600;display:block;margin-bottom:.3rem}.a3n-entry-link span{display:block;color:#49584f;font-size:.92rem}
+.a3n-entry-link:hover strong{text-decoration:underline;text-underline-offset:.18em}
+.a3n-tags{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.6rem}.a3n-tags button{padding:.22rem .45rem;font-size:.75rem}
+.a3n-term-preview{margin:.5rem 0;color:#49584f;font-size:.85rem;line-height:1.6}.a3n-term-preview summary{cursor:pointer;color:#665b46}.a3n-term-preview p{overflow-wrap:anywhere}
+.a3n-chapters{padding-left:1rem;line-height:1.7}.a3n-chapters li{margin:.5rem 0}.a3n-chapters .a3r-link{text-align:left;white-space:normal}
+.a3n-page :focus-visible,.a3n-nav :focus-visible{outline:2px solid #876d37;outline-offset:3px}
+@media(max-width:500px){.a3n-territories{grid-template-columns:1fr;gap:.65rem}.a3n-heading{padding:.9rem 0}.a3n-tile{padding:.85rem}.a3n-nav{gap:.3rem}.a3n-tab{font-size:.77rem;padding:.35rem .45rem}.a3n-search button{font-size:.85rem}}
+
+.a3n-resume{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;margin:1.2rem 0;padding:.85rem 1rem;border-left:3px solid #a48b56;background:#f8f4eb}.a3n-resume .a3r-link{max-width:100%;overflow-wrap:anywhere}
