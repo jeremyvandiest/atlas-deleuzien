@@ -11,9 +11,31 @@
 - Total historique 408 pages selon registres précédents ; aucun supplément quantifié ici. Ne pas confondre corpus consulté et œuvres intégrales.
 
 ## Dossier retenu
-Huit chapitres, 16 notions de première lecture avec ID historiques, 8 SVG, quatre partitions (BA-P01,07,09,12), huit comparaisons de chapitre. Les 153 entrées, 52 spécifications de cartes et 12 propositions de partitions historiques sont conservées dans les cahiers V1–V2 et le registre unique recherche/atlas3/bataille-v3-registre.json (sur main avant fusion). La comparaison exacte des 153 lignes originales entre les deux registres a donné zéro différence ; copie redondante de branche retirée. Les 137 entrées non affichées ne sont pas supprimées du patrimoine de recherche. Les 44 autres spécifications ne sont pas des SVG terminés. Les huit partitions non sélectionnées ne sont pas effacées.
+Huit chapitres, 28 notions avec ID historiques (16 de première lecture et 12 complémentaires), 8 SVG, quatre partitions (BA-P01,07,09,12), huit comparaisons de chapitre. Les 153 entrées, 52 spécifications de cartes et 12 propositions de partitions historiques sont conservées dans les cahiers V1–V2 et le registre unique recherche/atlas3/bataille-v3-registre.json (sur main avant fusion). La comparaison exacte des 153 lignes originales entre les deux registres a donné zéro différence ; copie redondante de branche retirée. Les 125 entrées non affichées ne sont pas supprimées du patrimoine de recherche. Les 44 autres spécifications ne sont pas des SVG terminés. Les huit partitions non sélectionnées ne sont pas effacées.
 
 Le dossier n'est pas une monographie exhaustive : huit questions (expérience, projet, communication, dramatisation, dépense, économie, limite/altérité, art) servent d'entrée. La section érotisme reste provisoire. Ne pas assimiler non-savoir et virtuel, souveraineté et puissance spinoziste, dépense et énergie physiologique. Aucune pratique de mise en danger ou d'humiliation ; partitions originales non expérimentées.
 
 ## Intégration candidate
-Route atlas3/recherche/bataille, entrée « Approfondir une question », atlas3-bataille.js autonome, lecteur et cache V10.78 adaptés. Pas de modification volontaire des données Atlas 1/2, Artaud et Grotowski. Tests Chromium en préparation : 16 modales, 8 SVG, quatre partitions et huit chapitres, focus, 4 largeurs, six routes de contrôle élémentaire, hors connexion. Aucun résultat de test navigateur ni déploiement n'est encore affirmé. Ne fusionner qu'après contrôle, puis ouvrir Damasio comme unité suivante de la feuille de route révisée.
+Route atlas3/recherche/bataille, entrée « Approfondir une question », atlas3-bataille.js autonome, lecteur et cache V10.78 adaptés. Pas de modification volontaire des données Atlas 1/2, Artaud et Grotowski. Tests Chromium en préparation : 28 modales, 8 SVG, quatre partitions et huit chapitres, focus, 4 largeurs, six routes de contrôle élémentaire, hors connexion. Aucun résultat de test navigateur ni déploiement n'est encore affirmé. Ne fusionner qu'après contrôle, puis ouvrir Damasio comme unité suivante de la feuille de route révisée.
+
+## Audit de consolidation
+Le contrôle du registre canonique et de l'asset réellement récupérés confirme les résultats ci-dessous. Les huit cartes ont été redessinées avec des bifurcations et des convergences adaptées aux relations décrites ; pas de contrôle visuel exhaustif. Les douze notions complémentaires comblent les lacunes du noyau sans transformer les entrées historiques en notices canoniques.
+
+```json
+{
+  "terms": 28,
+  "archive": 153,
+  "uniqueArchive": 153,
+  "uniqueTerms": 28,
+  "missingInArchive": [],
+  "duplicateIds": [],
+  "explicitLinks": 28,
+  "invalidLinks": [],
+  "allTermsLinked": true,
+  "relatedLinks": 74,
+  "invalidRelated": [],
+  "svg": 8,
+  "chapters": 8,
+  "partitions": 4
+}
+```
