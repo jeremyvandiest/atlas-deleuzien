@@ -1,0 +1,1450 @@
+{
+  "status": "registre historique préservé; non lexique canonique intégral",
+  "sourceFiles": [
+    {
+      "name": "bataille-v1-registre.md",
+      "blob": "c565a8a9d7716ee5116d1701bdf9175c613c41d9"
+    },
+    {
+      "name": "bataille-v2a1-critique-projet.md",
+      "blob": "9f535d0ef4dbf1326853100420323a5c85e8d15f"
+    },
+    {
+      "name": "bataille-v2a2-non-savoir.md",
+      "blob": "b71d325bae45f73462725a15bdd6ad0b84b2fca5"
+    },
+    {
+      "name": "bataille-v2a3-labyrinthe-communication.md",
+      "blob": "858651d2352cafcc5b4e3d7704751852cbf56145"
+    },
+    {
+      "name": "bataille-v2a4-v2a5-poesie-experience.md",
+      "blob": "0efdf8f117ba2454a6af4d0e5e1024725d0a115f"
+    },
+    {
+      "name": "bataille-v2a6-notes-operation-souveraine.md",
+      "blob": "a8f37d58d86f2d4d590017bf80580d5ec677b9c5"
+    },
+    {
+      "name": "bataille-v2b1-depense-art.md",
+      "blob": "846808cc723685897b883bfecbde54d3913c96ac"
+    },
+    {
+      "name": "bataille-v2b2-economie-generale.md",
+      "blob": "f83be0a84f453376a81cb57598721ca9cc71fcf8"
+    },
+    {
+      "name": "bataille-v2b3-intimite-don.md",
+      "blob": "b598e6c5c1ab77c5e34e0bcefdd628e642e1b0e9"
+    },
+    {
+      "name": "bataille-v2b4-institutions-contemplation.md",
+      "blob": "b12f076bfa0e239f554a076d9ac0b5ed8faee137"
+    },
+    {
+      "name": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "blob": "2985259283b9434f5f97b957615221b8c80e3484"
+    },
+    {
+      "name": "bataille-v2c1-souverainete-instant.md",
+      "blob": "f1ad9668e74fe1234d3d977434322b9f7fb718f6"
+    }
+  ],
+  "firstReading": [
+    "BA01",
+    "BA03",
+    "BA04",
+    "BA09",
+    "BA44",
+    "BA05",
+    "BA14",
+    "BA49",
+    "BA93",
+    "BA122",
+    "BA08",
+    "BA140",
+    "BA10",
+    "BA68",
+    "BA72",
+    "BA153"
+  ],
+  "terms": [
+    {
+      "id": "BA01",
+      "label": "Expérience intérieure",
+      "originalEntry": "| BA01 | Expérience intérieure | Interroger l'expérience sans finalité confessionnelle ni savoir ultime | GB01, GB09 ; extraits |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA02",
+      "label": "Contestation",
+      "originalEntry": "| BA02 | Contestation | Mettre en question les garanties de l'expérience, y compris ses propres énoncés | GB01, position 11 ; extrait |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA03",
+      "label": "Non-savoir",
+      "originalEntry": "| BA03 | Non-savoir | Limite de la maîtrise cognitive, non apologie de l'ignorance | GB01, position 33 ; extrait |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA04",
+      "label": "Projet",
+      "originalEntry": "| BA04 | Projet | Paradoxe de vouloir organiser ce qui déborde l'intention et la finalité | GB01, position 28 ; extrait |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA05",
+      "label": "Communication",
+      "originalEntry": "| BA05 | Communication | Examiner la mise en jeu de la séparation des êtres ; ne pas confondre transmission d'information | GB01, position 33 ; extrait |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA06",
+      "label": "Autorité de l'expérience",
+      "originalEntry": "| BA06 | Autorité de l'expérience | Examiner l'autorité contestable, non infaillibilité du ressenti | GB01, position 8 ; extrait |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA07",
+      "label": "Dépense",
+      "originalEntry": "| BA07 | Dépense | Critique du primat de l'utile et recherche sur les usages non productifs | GB03 début ; développement à lire |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA08",
+      "label": "Économie générale",
+      "originalEntry": "| BA08 | Économie générale | Échelle de l'excès et de l'usage des richesses | GB04 notice seulement |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA09",
+      "label": "Souveraineté",
+      "originalEntry": "| BA09 | Souveraineté | Rapport de l'instant à la subordination utilitaire | GB05 notice, GB08 résumé ; provisoire |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA10",
+      "label": "Continuité/discontinuité",
+      "originalEntry": "| BA10 | Continuité/discontinuité | Question de l'érotisme, à reconstruire sans l'assimiler à une fusion relationnelle souhaitable | GB06 à lire |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA11",
+      "label": "Impossible",
+      "originalEntry": "| BA11 | Impossible | Limite de l'expérience et du discours ; à distinguer du virtuel deleuzien | GB01/02 à lire |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA12",
+      "label": "Rire et poésie",
+      "originalEntry": "| BA12 | Rire et poésie | Formes susceptibles de mettre en crise les fins et la maîtrise du langage | GB01/03 à lire |",
+      "sourceFile": "bataille-v1-registre.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA13",
+      "label": "Inconnu",
+      "originalEntry": "| BA13 | Inconnu | Ce que les garanties du savoir ne peuvent clore | I, ch.I |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 20,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA14",
+      "label": "Dramatisation",
+      "originalEntry": "| BA14 | Dramatisation | Passage de l'énoncé à la mise en jeu sensible ; limites de la procédure | I, ch.III, l.575–650 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA15",
+      "label": "Décision",
+      "originalEntry": "| BA15 | Décision | Réponse présente à distinguer d'une finalité anticipée | OC V pp.18,39 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA16",
+      "label": "Communauté",
+      "originalEntry": "| BA16 | Communauté | Condition relationnelle de l'expérience et de sa transmission | OC V p.37 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA17",
+      "label": "Silence",
+      "originalEntry": "| BA17 | Silence | Interruption de la prépondérance discursive, pas mutisme obligatoire | I, ch.III, l.607–800 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA18",
+      "label": "Mot glissant",
+      "originalEntry": "| BA18 | Mot glissant | Usage poétique qui déplace la fonction usuelle du signe | I, ch.III, l.735–747 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA19",
+      "label": "Critique de l'ascèse",
+      "originalEntry": "| BA19 | Critique de l'ascèse | Interroger la conversion de l'expérience en objet acquis | OC V pp.34–36 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA20",
+      "label": "Refus de la totalité",
+      "originalEntry": "| BA20 | Refus de la totalité | Contestation de la prétention à l'achèvement de soi | OC V pp.35,38 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA21",
+      "label": "Angoisse et extase",
+      "originalEntry": "| BA21 | Angoisse et extase | Tension existentielle chez Bataille, non condition pédagogique à provoquer | Avant-propos, I–II |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA22",
+      "label": "Fusion sujet-objet",
+      "originalEntry": "| BA22 | Fusion sujet-objet | Figure limite de l'expérience ; non modèle relationnel normatif | OC V p.21 |",
+      "sourceFile": "bataille-v2a1-critique-projet.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA23",
+      "label": "Ipse",
+      "originalEntry": "| BA23 | Ipse | Prétention du moi à se maintenir en totalité | 67–68 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 19,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA24",
+      "label": "Appropriation du vécu",
+      "originalEntry": "| BA24 | Appropriation du vécu | Transformation de l'événement en propriété du moi | 68 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 20,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA25",
+      "label": "Miroir de l'expérience",
+      "originalEntry": "| BA25 | Miroir de l'expérience | Intensité confirmant le présupposé | 68–69 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA26",
+      "label": "Maladie du projet",
+      "originalEntry": "| BA26 | Maladie du projet | Contradiction de la recherche délibérée d'une expérience | 69 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA27",
+      "label": "Raison discursive",
+      "originalEntry": "| BA27 | Raison discursive | Instrument indispensable de sa propre contestation | 60,69 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA28",
+      "label": "Extrême du possible",
+      "originalEntry": "| BA28 | Extrême du possible | Limite existentielle, non performance | 45,52 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA29",
+      "label": "Défaillance",
+      "originalEntry": "| BA29 | Défaillance | Limite du contrôle, non objectif pratique | 56,68,70 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA30",
+      "label": "Harmonie",
+      "originalEntry": "| BA30 | Harmonie | Organisation qui anticipe et stabilise | 70 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA31",
+      "label": "Dissonance",
+      "originalEntry": "| BA31 | Dissonance | Rupture interne de l'organisation artistique | 70–71 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA32",
+      "label": "Répétition",
+      "originalEntry": "| BA32 | Répétition | Temporalité et stabilisation du motif | 56,70 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA33",
+      "label": "Lecteur / tiers",
+      "originalEntry": "| BA33 | Lecteur / tiers | Autrui impliqué dans l'acte d'écriture | 75–76 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA34",
+      "label": "Ambiance évocatrice",
+      "originalEntry": "| BA34 | Ambiance évocatrice | Force de la situation et des traces sensibles | 72–75 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA35",
+      "label": "Ignorance volontaire",
+      "originalEntry": "| BA35 | Ignorance volontaire | Détournement du non-savoir en technique | 73 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA36",
+      "label": "Témoignage",
+      "originalEntry": "| BA36 | Témoignage | Écart entre événement et expression | 64 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA37",
+      "label": "Enfantillage",
+      "originalEntry": "| BA37 | Enfantillage | Auto-ironie du sérieux, dans le lexique propre de Bataille | 54–58 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 33,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA38",
+      "label": "Satisfaction",
+      "originalEntry": "| BA38 | Satisfaction | Tentative de stabiliser l'expérience en acquis | 56–57,68 |",
+      "sourceFile": "bataille-v2a2-non-savoir.md",
+      "line": 34,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA39",
+      "label": "Pinacle",
+      "originalEntry": "| BA39 | Pinacle | Prétention à se poser comme mesure ou sommet | 79–82 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 17,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA40",
+      "label": "Improbabilité du moi",
+      "originalEntry": "| BA40 | Improbabilité du moi | Contingence de la singularité vécue | 83–85 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 18,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA41",
+      "label": "Fiction extatique",
+      "originalEntry": "| BA41 | Fiction extatique | Écart entre force du vécu et valeur révélatrice | 88 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 19,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA42",
+      "label": "Catastrophe et temps",
+      "originalEntry": "| BA42 | Catastrophe et temps | Rupture de l'ordre des changements prévisibles | 88–89 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 20,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA43",
+      "label": "Insuffisance",
+      "originalEntry": "| BA43 | Insuffisance | Dépendance constitutive et impossibilité de clôture | 97–98 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA44",
+      "label": "Composition des êtres",
+      "originalEntry": "| BA44 | Composition des êtres | Organisation plurielle d'éléments relativement autonomes | 98–101 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA45",
+      "label": "Autonomie relative",
+      "originalEntry": "| BA45 | Autonomie relative | Maintien partiel des composantes dans l'ensemble | 101 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA46",
+      "label": "Labyrinthe",
+      "originalEntry": "| BA46 | Labyrinthe | Multiplicité des compositions et désir de totalité | 98–103 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA47",
+      "label": "Centre et périphérie",
+      "originalEntry": "| BA47 | Centre et périphérie | Organisation hiérarchique d'une composition sociale | 103–107 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA48",
+      "label": "Dénivellation comique",
+      "originalEntry": "| BA48 | Dénivellation comique | Rupture de prétention qui rend visible une insuffisance | 106 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA49",
+      "label": "Réversibilité du rire",
+      "originalEntry": "| BA49 | Réversibilité du rire | Contestation qui remonte de la périphérie au centre | 106–107 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA50",
+      "label": "Contagion",
+      "originalEntry": "| BA50 | Contagion | Propagation sensible entre existences | 111–113 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA51",
+      "label": "Glissement",
+      "originalEntry": "| BA51 | Glissement | Passage médiatisé par une autre existence ou figure | 113–115 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA52",
+      "label": "Sacrifice",
+      "originalEntry": "| BA52 | Sacrifice | Concept historique et anthropologique de mise en jeu de biens et êtres ; non pratique | 114–115 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA53",
+      "label": "Communication et durée",
+      "originalEntry": "| BA53 | Communication et durée | Rapport entre fragilité et maintien des formes individuelles | 112–114 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA54",
+      "label": "Comédie et tragédie",
+      "originalEntry": "| BA54 | Comédie et tragédie | Deux registres de la mise en cause de la suffisance | 115 |",
+      "sourceFile": "bataille-v2a3-labyrinthe-communication.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA55",
+      "label": "Athéologie",
+      "originalEntry": "| BA55 | Athéologie | Contester la finalité et la clôture théologiques | 119–123 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA56",
+      "label": "Tache aveugle",
+      "originalEntry": "| BA56 | Tache aveugle | Limite interne de l'entendement | 129–130 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA57",
+      "label": "Circularité du savoir",
+      "originalEntry": "| BA57 | Circularité du savoir | Problème de l'achèvement systématique | 127–130 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA58",
+      "label": "Félicité ordinaire",
+      "originalEntry": "| BA58 | Félicité ordinaire | Événement sensible sans préparation intentionnelle | 130–133 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA59",
+      "label": "Attention et capture",
+      "originalEntry": "| BA59 | Attention et capture | Tension entre accueil et appropriation du vécu | 132–133,161–162 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 33,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA60",
+      "label": "Mouvement intérieur",
+      "originalEntry": "| BA60 | Mouvement intérieur | Qualités dynamiques d'un vécu raconté | 132–137 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 34,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA61",
+      "label": "Point-objet",
+      "originalEntry": "| BA61 | Point-objet | Figure focale dans le récit d'expérience, non procédure Atlas | 137–145 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 35,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA62",
+      "label": "Communication diffuse",
+      "originalEntry": "| BA62 | Communication diffuse | Rapport non focalisé au dehors | 136,140 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 36,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA63",
+      "label": "Plasticité imaginaire",
+      "originalEntry": "| BA63 | Plasticité imaginaire | Articulation d'images et de mouvements | 147–148 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 37,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA64",
+      "label": "Fortune",
+      "originalEntry": "| BA64 | Fortune | Part de contingence dans l'expérience | 149–151 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 38,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA65",
+      "label": "Adresse",
+      "originalEntry": "| BA65 | Adresse | Relation au destinataire, même absent | 149–151 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 39,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA66",
+      "label": "Instrumentalité du langage",
+      "originalEntry": "| BA66 | Instrumentalité du langage | Fonction pratique du mot | 156–157 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 40,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA67",
+      "label": "Sacrifice poétique",
+      "originalEntry": "| BA67 | Sacrifice poétique | Déplacement imaginaire de cette fonction | 156–158 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 41,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA68",
+      "label": "Altérité inaccessible",
+      "originalEntry": "| BA68 | Altérité inaccessible | Impossibilité de posséder entièrement autrui | 159–161 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 42,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA69",
+      "label": "Réminiscence",
+      "originalEntry": "| BA69 | Réminiscence | Rapport du présent à un vécu antérieur | 161–165 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 43,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA70",
+      "label": "Reconnaissance",
+      "originalEntry": "| BA70 | Reconnaissance | Retour sensible non réductible au discours | 162–164 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 44,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA71",
+      "label": "Ambivalence de l'image",
+      "originalEntry": "| BA71 | Ambivalence de l'image | Ouverture à l'inconnu et maintien d'une prise | 165–170 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 45,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA72",
+      "label": "Œuvre et intention",
+      "originalEntry": "| BA72 | Œuvre et intention | Tension entre composition, projet et portée de l'œuvre | 168–169 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 46,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA73",
+      "label": "Génie et propriété",
+      "originalEntry": "| BA73 | Génie et propriété | Contradiction du poète et de son œuvre comme acquis | 172–174 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 47,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA74",
+      "label": "Non-reconnaissance",
+      "originalEntry": "| BA74 | Non-reconnaissance | Limite de la quête d'approbation | 178–179 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 48,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA75",
+      "label": "Autonomie de la pensée",
+      "originalEntry": "| BA75 | Autonomie de la pensée | Distinction de ses fins et des exigences pratiques | 179–180 |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 49,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA76",
+      "label": "Éclat et nuit",
+      "originalEntry": "| BA76 | Éclat et nuit | Motifs paradoxaux du visible et du non-savoir | 180–181 et V |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 50,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA77",
+      "label": "Voix poétique",
+      "originalEntry": "| BA77 | Voix poétique | Déplacement énonciatif, rythme et silence de la page | V, cinq poèmes |",
+      "sourceFile": "bataille-v2a4-v2a5-poesie-experience.md",
+      "line": 51,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA78",
+      "label": "Expérience et objet de science",
+      "originalEntry": "BA78 Expérience et objet de science — différence de visée (note biffée p.430).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA79",
+      "label": "Autorité commune",
+      "originalEntry": "BA79 Autorité commune — partage de valeur, non vérité par consensus (variante p.432).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA80",
+      "label": "Virtuosité",
+      "originalEntry": "BA80 Virtuosité — risque de convertir la pratique en compétition (variante p.434).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA81",
+      "label": "Communauté de lecture",
+      "originalEntry": "BA81 Communauté de lecture — relation par une œuvre (variante p.436).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA82",
+      "label": "Expression inachevable",
+      "originalEntry": "BA82 Expression inachevable — pluralité des perspectives (variante pp.437–438).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA83",
+      "label": "Différence historique",
+      "originalEntry": "BA83 Différence historique — singularité non substituable (variante C p.440).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA84",
+      "label": "Opération souveraine",
+      "originalEntry": "BA84 Opération souveraine — expérience non subordonnée à un résultat (GB02-E extraits).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 33,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA85",
+      "label": "Savoir neutre",
+      "originalEntry": "BA85 Savoir neutre — fonction de connaissance détachée de son but ordinaire (GB02-E II).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 34,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA86",
+      "label": "Trace rétrospective",
+      "originalEntry": "BA86 Trace rétrospective — écart entre événement et connaissance de l'événement (GB02-E §13).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 35,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA87",
+      "label": "Conduites effusives",
+      "originalEntry": "BA87 Conduites effusives — catégorie de Bataille, à distinguer des dépenses énergétiques mesurées (GB02-E §16,18).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 36,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA88",
+      "label": "Modification des objets / du sujet",
+      "originalEntry": "BA88 Modification des objets / du sujet — deux axes à examiner, pas typologie expérimentale (GB02-E §20).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 37,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA89",
+      "label": "Temps souverain",
+      "originalEntry": "BA89 Temps souverain — présent non subordonné à l'attente (GB02-E début).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 38,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA90",
+      "label": "Arbitraire des normes",
+      "originalEntry": "BA90 Arbitraire des normes — question généalogique, non négation des obligations éthiques (GB02-P fragment).",
+      "sourceFile": "bataille-v2a6-notes-operation-souveraine.md",
+      "line": 39,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA91",
+      "label": "Utilité relative",
+      "originalEntry": "BA91 Utilité relative (I, VII).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 19,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA92",
+      "label": "Conservation et production",
+      "originalEntry": "BA92 Conservation et production (II).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 20,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA93",
+      "label": "Principe de perte",
+      "originalEntry": "BA93 Principe de perte (II).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA94",
+      "label": "Dépense matérielle",
+      "originalEntry": "BA94 Dépense matérielle (II, arts).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA95",
+      "label": "Dépense symbolique",
+      "originalEntry": "BA95 Dépense symbolique (II, arts).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA96",
+      "label": "Création par la perte",
+      "originalEntry": "BA96 Création par la perte (II, poésie).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA97",
+      "label": "Potlatch",
+      "originalEntry": "BA97 Potlatch (III, à contextualiser historiquement).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA98",
+      "label": "Don agonistique",
+      "originalEntry": "BA98 Don agonistique (III–IV).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA99",
+      "label": "Pouvoir de perdre",
+      "originalEntry": "BA99 Pouvoir de perdre (III).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA100",
+      "label": "Rang et prestige",
+      "originalEntry": "BA100 Rang et prestige (III–IV).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA101",
+      "label": "Dépense ostentatoire",
+      "originalEntry": "BA101 Dépense ostentatoire (IV).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA102",
+      "label": "Distribution asymétrique des coûts",
+      "originalEntry": "BA102 Distribution asymétrique des coûts (V, catégorie de reconstruction Atlas).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA103",
+      "label": "Insubordination matérielle",
+      "originalEntry": "BA103 Insubordination matérielle (VII).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA104",
+      "label": "Différence non logique",
+      "originalEntry": "BA104 Différence non logique (VII).",
+      "sourceFile": "bataille-v2b1-depense-art.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA105",
+      "label": "Économie restreinte",
+      "originalEntry": "BA105 Économie restreinte — périmètre et finalité locale.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 18,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA106",
+      "label": "Changement d'échelle",
+      "originalEntry": "BA106 Changement d'échelle — passage de l'opération isolable à l'ensemble (catégorie Atlas).",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 19,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA107",
+      "label": "Excédent",
+      "originalEntry": "BA107 Excédent — ressources disponibles au-delà du maintien selon le modèle.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 20,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA108",
+      "label": "Croissance",
+      "originalEntry": "BA108 Croissance — emploi d'une partie de l'excédent.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA109",
+      "label": "Limite de croissance",
+      "originalEntry": "BA109 Limite de croissance — contrainte spatiale et matérielle.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA110",
+      "label": "Pression",
+      "originalEntry": "BA110 Pression — image et catégorie du mouvement de vie chez Bataille.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA111",
+      "label": "Extension technique",
+      "originalEntry": "BA111 Extension technique — déplacement de limites et production de nouveaux surplus.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA112",
+      "label": "Don solaire",
+      "originalEntry": "BA112 Don solaire — figure de la générosité, distincte du flux physique.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA113",
+      "label": "Luxe",
+      "originalEntry": "BA113 Luxe — sens élargi chez Bataille, non synonyme du luxe marchand.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA114",
+      "label": "Part maudite",
+      "originalEntry": "BA114 Part maudite — excédent dont l'emploi pose problème.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA115",
+      "label": "Dépense mixte",
+      "originalEntry": "BA115 Dépense mixte — coexistence de fonctions, préface 1949.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA116",
+      "label": "Appropriation du prestige",
+      "originalEntry": "BA116 Appropriation du prestige — conversion de perte en acquisition, Hurley 72–73.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA117",
+      "label": "Consumation",
+      "originalEntry": "BA117 Consumation — terme à distinguer de consommation courante et de conservation.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA118",
+      "label": "Conscience de l'économie générale",
+      "originalEntry": "BA118 Conscience de l'économie générale — visée historique et politique, fin I.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA119",
+      "label": "Société de consumation / d'entreprise",
+      "originalEntry": "BA119 Société de consumation / d'entreprise — types comparatifs de l'auteur, non taxonomie anthropologique actuelle.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA120",
+      "label": "Retrait de l'usage productif",
+      "originalEntry": "BA120 Retrait de l'usage productif — fonction prêtée aux objets de luxe/don, Hurley 76.",
+      "sourceFile": "bataille-v2b2-economie-generale.md",
+      "line": 33,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA121",
+      "label": "Acceptabilité de la perte (GB04-E p.31)",
+      "originalEntry": "BA121 Acceptabilité de la perte (GB04-E p.31) — comparaison des conséquences, non célébration du gaspillage.",
+      "sourceFile": "bataille-v2b3-intimite-don.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA122",
+      "label": "Intimité (pp.55–58)",
+      "originalEntry": "BA122 Intimité (pp.55–58) — relation non épuisée par la fonction de l'objet.",
+      "sourceFile": "bataille-v2b3-intimite-don.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA123",
+      "label": "Ordre des choses (pp.56–57)",
+      "originalEntry": "BA123 Ordre des choses (pp.56–57) — constitution d'êtres comme objets utilisables.",
+      "sourceFile": "bataille-v2b3-intimite-don.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA124",
+      "label": "Reconnaissance publique (pp.69–71)",
+      "originalEntry": "BA124 Reconnaissance publique (pp.69–71) — médiation du statut par les autres.",
+      "sourceFile": "bataille-v2b3-intimite-don.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA125",
+      "label": "Appropriation du dépassement (pp.69,73–74)",
+      "originalEntry": "BA125 Appropriation du dépassement (pp.69,73–74) — récupération du geste de renoncement comme propriété.",
+      "sourceFile": "bataille-v2b3-intimite-don.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA126",
+      "label": "Transfert sans contrepartie (pp.25,39–40)",
+      "originalEntry": "BA126 Transfert sans contrepartie (pp.25,39–40) — proposition politique historique, distincte du don agonistique.",
+      "sourceFile": "bataille-v2b3-intimite-don.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA127",
+      "label": "Destination collective des ressources",
+      "originalEntry": "BA127 Destination collective des ressources — catégorie de reconstruction Atlas, pp.87–89,105–108.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA128",
+      "label": "Discipline et réserve",
+      "originalEntry": "BA128 Discipline et réserve — logique de mobilisation dans le modèle de Bataille, pp.86–89.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA129",
+      "label": "Stabilisation institutionnelle",
+      "originalEntry": "BA129 Stabilisation institutionnelle — retour à un équilibre relatif, pp.90–91,106–107.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA130",
+      "label": "Autorité religieuse et pouvoir politique",
+      "originalEntry": "BA130 Autorité religieuse et pouvoir politique — distinction historique à examiner, pp.96–103.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA131",
+      "label": "Coût d'opportunité institutionnel",
+      "originalEntry": "BA131 Coût d'opportunité institutionnel — reformulation Atlas des choix de ressources, pp.103–106.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA132",
+      "label": "Contemplation et dépense",
+      "originalEntry": "BA132 Contemplation et dépense — paradoxe de l'activité non subordonnée à l'accumulation, pp.109–110.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA133",
+      "label": "Renoncement à la dépense",
+      "originalEntry": "BA133 Renoncement à la dépense — paradoxe interne de la forme monastique, p.110.",
+      "sourceFile": "bataille-v2b4-institutions-contemplation.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA134",
+      "label": "Autonomie de la production",
+      "originalEntry": "BA134 Autonomie de la production — IV pp.124–127.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 19,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA135",
+      "label": "Conditions nécessaires / suffisance",
+      "originalEntry": "BA135 Conditions nécessaires / suffisance — IV pp.130–131, catégorie analytique Atlas.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 20,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA136",
+      "label": "Intimité non appropriable",
+      "originalEntry": "BA136 Intimité non appropriable — IV pp.129–132, V pp.189–190 ; rapprochement BA122/125.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 21,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA137",
+      "label": "Nostalgie de l'intimité",
+      "originalEntry": "BA137 Nostalgie de l'intimité — IV p.133.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 22,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA138",
+      "label": "Objectivation scientifique",
+      "originalEntry": "BA138 Objectivation scientifique — IV p.134 ; rapprocher BA78.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA139",
+      "label": "Croissance pour elle-même",
+      "originalEntry": "BA139 Croissance pour elle-même — IV p.137.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA140",
+      "label": "Temps libéré",
+      "originalEntry": "BA140 Temps libéré — IV pp.138–139, V pp.153–154.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    },
+    {
+      "id": "BA141",
+      "label": "Servitude différée",
+      "originalEntry": "BA141 Servitude différée — V pp.156–160, reconstruction Atlas.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA142",
+      "label": "Nécessité historique et justification",
+      "originalEntry": "BA142 Nécessité historique et justification — V pp.162–165, objection Atlas, non notion littérale.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA143",
+      "label": "Intérêt isolé / général",
+      "originalEntry": "BA143 Intérêt isolé / général — V pp.175–182.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA144",
+      "label": "Transfert et instrumentalisation",
+      "originalEntry": "BA144 Transfert et instrumentalisation — V p.183.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 29,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA145",
+      "label": "Paix dynamique",
+      "originalEntry": "BA145 Paix dynamique — V pp.187–188, hypothèse historique.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 30,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA146",
+      "label": "Conscience de soi souveraine",
+      "originalEntry": "BA146 Conscience de soi souveraine — V pp.189–190, note V.18/21.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 31,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA147",
+      "label": "Critique de la téléologie",
+      "originalEntry": "BA147 Critique de la téléologie — V p.190.",
+      "sourceFile": "bataille-v2b5-v2b6-travail-souverainete.md",
+      "line": 32,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA148",
+      "label": "Souveraineté diffuse",
+      "originalEntry": "BA148 Souveraineté diffuse — pluralité des occasions hors figure unique, pp.220–221,229–233.",
+      "sourceFile": "bataille-v2c1-souverainete-instant.md",
+      "line": 23,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA149",
+      "label": "Anticipation déjouée",
+      "originalEntry": "BA149 Anticipation déjouée — interruption d'un résultat attendu, pp.204–211.",
+      "sourceFile": "bataille-v2c1-souverainete-instant.md",
+      "line": 24,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA150",
+      "label": "Larmes paradoxales",
+      "originalEntry": "BA150 Larmes paradoxales — même expression apparente, situations affectives différentes, pp.204–210.",
+      "sourceFile": "bataille-v2c1-souverainete-instant.md",
+      "line": 25,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA151",
+      "label": "Conditions connaissables / événement vécu",
+      "originalEntry": "BA151 Conditions connaissables / événement vécu — distinction de niveaux, pp.203–204,232–234 (reconstruction Atlas).",
+      "sourceFile": "bataille-v2c1-souverainete-instant.md",
+      "line": 26,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA152",
+      "label": "Morphologie des effusions",
+      "originalEntry": "BA152 Morphologie des effusions — question laissée ouverte sur les différences et associations de manifestations affectives, pp.229–230.",
+      "sourceFile": "bataille-v2c1-souverainete-instant.md",
+      "line": 27,
+      "status": "registre historique provisoire",
+      "firstReading": false
+    },
+    {
+      "id": "BA153",
+      "label": "Composition imaginative des qualités",
+      "originalEntry": "BA153 Composition imaginative des qualités — coprésence de dimensions hétérogènes, pp.234–235.",
+      "sourceFile": "bataille-v2c1-souverainete-instant.md",
+      "line": 28,
+      "status": "registre historique provisoire",
+      "firstReading": true
+    }
+  ]
+}
