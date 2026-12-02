@@ -1502,8 +1502,8 @@
       const html=doc.html;
       if(['grotowski','artaud','bataille'].includes(id)){
         // IDs déjà présents dans les lecteurs fondateurs.
-        for(const m of html.matchAll(/<details\b[^>]*\bid="((?:GR|AR|BA)-P\d+)"[^>]*>\s*<summary\b[^>]*>([\s\S]*?)<\/summary>/gi)){
-          const label=a3PracticeLabel(m[2]);add(m[1],label,row.route,'atelier',row.title,'',m[1]);
+        for(const m of html.matchAll(/<details\b[^>]*\bid="((?:GR|AR|BA)-P\d+(?:-DRAFT)?)"[^>]*>\s*<summary\b[^>]*>([\s\S]*?)<\/summary>/gi)){
+          const label=a3PracticeLabel(m[2]);add(m[1],label,row.route,'atelier',row.title,m[1].endsWith('-DRAFT')?'Proposition de travail : version provisoire non expérimentée.':'',m[1]);
         }
       }else if(id==='winnicott'){
         const marker=html.indexOf('Huit partitions pratiques');
