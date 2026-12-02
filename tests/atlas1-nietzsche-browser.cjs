@@ -40,7 +40,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('.work-hero h2').filter({hasText:'Proust'}).waitFor();
   assert.equal(await page.locator('#a1-nietzsche-matrix').count(),0);
 
-  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]],['work-kant',[10]],['work-bergson',[5]],['work-dr',[9]],['work-masoch',[11]],['work-kafka',[10]],['work-lds',[8]]];
+  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]],['work-kant',[10]],['work-bergson',[5]],['work-dr',[9]],['work-masoch',[11]],['work-kafka',[10]],['work-lds',[8]],['work-es',[14,2]],['work-foucault',[6]],['work-artaud-theatre',[9]],['work-royaumont',[5]],['work-spinoza',[6,6]],['work-foucault-archeologie',[8]],['work-ao',[6]],['work-bacon',[9]],['work-baudrillard',[7]],['work-pli',[9]],['work-cc',[4]]];
   for(const [route,counts] of works){
     await page.evaluate(r=>go(r),route);
     const card=page.locator('#a1-lock-'+route);
@@ -68,6 +68,6 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
   assert.deepEqual(errors,[]);
-  console.log('Atlas 1 : Nietzsche et onze autres cartes-mères, lignes, liens, quatre largeurs et navigation Atlas 3 OK');
+  console.log('Atlas 1 : Nietzsche et les vingt-deux autres cartes-mères, lignes, liens, quatre largeurs et navigation Atlas 3 OK');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});
