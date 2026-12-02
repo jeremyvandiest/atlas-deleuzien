@@ -2662,7 +2662,9 @@
   function restoreLockedMap(page,html,headings,supplement){
     const map=lockedMaps[page];if(!map)return null;
     const id='a1-lock-'+page;
-    const at=prefix=>headings.find(h=>h.title===prefix||h.title.startsWith(prefix+' '));
+    // Les liens automatiques du glossaire peuvent insérer des espaces dans les titres.
+    const normalize=s=>String(s).normalize('NFC').replace(/[’‘ʼ]/g,"'").replace(/\s+/g,'').toLocaleLowerCase('fr');
+    const at=prefix=>headings.find(h=>h.title===prefix||h.title.startsWith(prefix+' '))||headings.find(h=>normalize(h.title)===normalize(prefix));
     if(page==='work-es'){
       const momentPattern=/<article class="moment"><div class="moment-head"><div class="moment-no">(\d+)<\/div>/g;
       const numbers=[...html.matchAll(momentPattern)].map(m=>Number(m[1]));
