@@ -1247,6 +1247,250 @@
     ]
   }
 });
+  Object.assign(lockedMaps,{
+  "work-kafka": {
+    "source": "Kafka. Pour une littérature mineure · Matrice intégrée V3 LOCK, §0",
+    "lead": "Ne pas demander ce que Kafka signifie, mais comment son écriture fonctionne.",
+    "tables": [
+      {
+        "caption": "Le livre en une machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            [
+              "Anti-interprétation",
+              "Kafka cache-t-il un sens ?",
+              "Non : ni symbole, ni allégorie, ni métaphore maîtresse. Suivre fonctionnements, intensités, connexions."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Contenu / expression",
+              "L’expression traduit-elle un contenu déjà fait ?",
+              "Non : elle déforme et entraîne le contenu, ouvre la ligne de fuite."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Œdipe",
+              "Le père explique-t-il Kafka ?",
+              "Œdipe est grossi jusqu’à se brancher sur les triangles sociaux, politiques et bureaucratiques."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Littérature mineure",
+              "Qu’est-ce qui est mineur ?",
+              "Usage minoritaire d’une langue majeure : déterritorialisation, politique immédiate, énonciation collective."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "Langue",
+              "Que fait Kafka à l’allemand ?",
+              "Sobriété, dessèchement, syntaxe intensive, neutralisation du sens, intensités sonores."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Écriture",
+              "Pourquoi lettres, nouvelles et romans diffèrent-ils ?",
+              "Lettres = pacte/flux ; nouvelles = devenir-animal ; romans = agencements machiniques sociaux."
+            ],
+            [
+              "6.",
+              "7."
+            ]
+          ],
+          [
+            [
+              "Loi / désir",
+              "La loi domine-t-elle le désir ?",
+              "La transcendance de la loi est une représentation ; l’agencement réel est immanent et désirant."
+            ],
+            [
+              "8."
+            ]
+          ],
+          [
+            [
+              "Pouvoir",
+              "Le pouvoir réprime-t-il un désir extérieur ?",
+              "Non : pouvoir et désir appartiennent au même agencement."
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "Topologie",
+              "Comment les machines se composent-elles ?",
+              "Segments, séries, connecteurs, blocs-arcs, blocs-segments, blocs-séries."
+            ],
+            [
+              "10.",
+              "11."
+            ]
+          ],
+          [
+            [
+              "Agencement",
+              "Quel est le concept final ?",
+              "Deux faces inséparables : agencement machinique de désir + agencement collectif d’énonciation."
+            ],
+            [
+              "13."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Déterritorialiser la langue → libérer des intensités → défaire la représentation → connecter des séries → produire des agencements → faire filer le désir."
+  },
+  "work-lds": {
+    "source": "Logique du sens · V5 Matrice différentielle, §0 (34 séries et cinq annexes)",
+    "lead": "Deux genèses se croisent : la genèse statique, du problème et de l’événement vers l’individu et la proposition ; la genèse dynamique, des profondeurs du corps vers la surface métaphysique et le langage. Les blocs sont un repère de notre guide, non des parties écrites par Deleuze.",
+    "tables": [
+      {
+        "caption": "Les huit blocs de la matrice — vue synoptique",
+        "cols": [
+          "Séries",
+          "Problème",
+          "Mouvement"
+        ],
+        "rows": [
+          [
+            [
+              "A · 1–6 : Fondations du sens et de la surface",
+              "Où se loge le sens ?",
+              "Pur devenir ; corps et effets incorporels ; proposition ; dualités ; neutralité du sens ; mise en séries."
+            ],
+            [
+              "1.",
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "B · 7–10 : Structure, problème, jeu",
+              "Comment les séries et singularités se distribuent-elles ?",
+              "Mots-valises, synthèses, structure, problématique, jeu idéal."
+            ],
+            [
+              "1.",
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "C · 11–14 : Non-sens, paradoxe, schizophrénie",
+              "Comment le non-sens produit-il le sens ?",
+              "Non-sens ; bon sens/sens commun ; Artaud/Carroll ; double causalité."
+            ],
+            [
+              "1.",
+              "4.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "D · 15–17 : Genèse statique et champ transcendantal",
+              "Comment l’individu et la proposition se constituent-ils ?",
+              "Singularités impersonnelles ; genèse ontologique ; genèse logique."
+            ],
+            [
+              "1.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "E · 18–21 : Éthique stoïcienne et événement",
+              "Comment vouloir l’événement ?",
+              "Trois images de philosophes ; humour ; problème moral ; effectuation et contre-effectuation."
+            ],
+            [
+              "1.",
+              "7."
+            ]
+          ],
+          [
+            [
+              "F · 22–25 : Temps, Aiôn, éternel retour, univocité",
+              "Comment communiquent les événements divergents ?",
+              "Fêlure ; Chronos/Aiôn ; synthèse disjonctive ; univocité."
+            ],
+            [
+              "1.",
+              "2.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "G · 26–34 : Langage et genèse dynamique du corps",
+              "Comment une surface métaphysique devient-elle possible ?",
+              "Langage, oralité, sexualité, castration, phantasme, pensée, séries, Alice, organisation secondaire."
+            ],
+            [
+              "1.",
+              "3.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "H · Les cinq annexes",
+              "Comment éprouver les opérations sur d’autres œuvres ?",
+              "Platon, Lucrèce, Klossowski, Tournier, Zola."
+            ],
+            [
+              "9."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Le sens est l’effet incorporel à la surface, là où des séries hétérogènes communiquent. La carte détaillée des 34 séries reste dans le guide, avec les cinq annexes.",
+    "extra": [
+      [
+        "1.",
+        "Accéder aux 34 séries"
+      ],
+      [
+        "3.",
+        "Les deux genèses"
+      ],
+      [
+        "9.",
+        "Accéder aux cinq annexes"
+      ]
+    ]
+  }
+});
   function restoreLockedMap(page,html,headings,supplement){
     const map=lockedMaps[page];if(!map)return null;
     const id='a1-lock-'+page;
