@@ -55,3 +55,18 @@
 .a1matrix-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:7px}
 .a1matrix-back{display:block;margin:4px 0 10px}
 @media(max-width:600px){.a1matrix-table{font-size:13px;min-width:840px}.a1matrix-table th,.a1matrix-table td{padding:9px 8px}.a1matrix-table .a1matrix-jump{min-height:44px}.a1matrix-links{grid-template-columns:1fr}}
+
+/* Matrices LOCK : colonnes adaptées à la structure de chaque œuvre, non à Nietzsche. */
+.a1matrix-standard{min-width:570px;table-layout:auto}
+.a1matrix-standard thead th{width:auto!important}
+.a1matrix-standard th:first-child{min-width:135px}
+.a1matrix-standard td{min-width:150px}
+.a1matrix-standard tbody tr:nth-child(odd){background:#f4f1e7}
+.a1matrix-standard tbody tr:nth-child(even){background:#fffdf7}
+.a1matrix-standard.a1matrix-cols-2{min-width:0}
+.a1matrix-standard.a1matrix-cols-2 td{min-width:0}
+.a1matrix-standard.a1matrix-cols-2 th:first-child{min-width:85px}
+.a1matrix-rowlinks{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
+.a1matrix-rowlinks .a1matrix-jump{margin:0;min-height:44px}
+.a1matrix-chain{border-left:3px solid #6d8d80;padding:10px 12px;background:#f3f5ec;color:#29474c;font:600 14px/1.7 system-ui,sans-serif}
+@media(max-width:600px){.a1matrix-standard{min-width:570px}.a1matrix-standard.a1matrix-cols-2{min-width:0}.a1matrix-standard.a1matrix-cols-2 th:first-child{min-width:76px}}
