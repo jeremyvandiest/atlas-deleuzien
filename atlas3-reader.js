@@ -1466,8 +1466,92 @@
     const rows=a3Catalogue();
     return a3Frame(r[1],r[2],'<p>Cheminement proposé : lire les différences entre ces pensées, sans les confondre. Les confrontations détaillées restent dans les dossiers.</p>'+a3Rows(r[3].map(id=>rows.find(x=>x.id===id)).filter(Boolean))+(id==='liberte'?btn('atlas3/orientation','Confronter au sol philosophique'):'')+btn('atlas3/routes','Revenir aux routes'));
   }
+
+  // V10.83 : index de propositions existantes, sans réécriture ni duplication des protocoles.
+  function a3PracticeLabel(value){
+    return String(value||'').replace(/<[^>]*>/g,'').replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(Number(n))).replace(/&(?:amp|apos|quot|lt|gt|nbsp);/g,x=>({'&amp;':'&','&apos;':"'",'&quot;':'"','&lt;':'<','&gt;':'>','&nbsp;':' '})[x]).trim();
+  }
+  function a3PracticeCatalogue(){
+    const out=[],seen=new Set(),rows=a3Catalogue();
+    const add=(key,title,route,kind,origin,description='',target='',duration='',heading='')=>{
+      if(!title||!route||seen.has(key))return;
+      seen.add(key);out.push({key,title,route,kind,origin,description:typeof description==='string'?description:'',target,duration:typeof duration==='string'?duration:'',heading});
+    };
+    const source=(id)=>rows.find(x=>x.id===id);
+    for(const c of data.chapters){
+      const p=lifePractices[c.id];if(p)add('life-'+c.id,p.title,chapterPath(c.id),'quotidien','Théâtre du sentir · chapitre '+c.number,p.transposer,'','',p.title);
+    }
+    for(const d of data.salon.doors)add('scene-'+d.id,d.title,doorPath(d.id),'scene','Salon des possibles');
+    for(const c of eidogonie.chapters)if(c.practice)add('eid-'+c.id,c.practice.title,eidPath+'/'+c.id,'image','Eidogonie',c.question,'','','Éprouver · '+c.practice.title);
+    const prefixes={ansa:'a3ansa-part-',gendlin:'a3gendlin-part-',jodorowsky:'a3jc-part-'};
+    for(const a of edition15()?.approaches||[]){
+      const row=source(a.id);if(!row||!prefixes[a.id])continue;
+      for(const p of a.partitions||[])add(a.id+'-'+p.id,p.title,row.route,'atelier',row.title,p.goal,prefixes[a.id]+p.id,p.duration);
+    }
+    for(const [id,cfg] of Object.entries(researchConfig)){
+      const row=source(id);if(!row)continue;
+      for(const p of cfg.partitions||[])add(id+'-'+p.id,p.title,row.route,'atelier',row.title,p.setup,'','','Éprouver · '+p.title);
+    }
+    const bt=source('bardo');
+    if(bt)for(const item of bardo.practiceCatalog)for(const id of [item.id,...item.variants]){
+      const p=btByPractice[id];if(p)add(id,p.title,bt.route,'atelier',bt.title,p.setup,'','','Éprouver · '+p.title);
+    }
+    const docs=window.ATLAS3_FONDATIONS?.docs||{};
+    for(const [id,doc] of Object.entries({...docs,artaud:window.ATLAS3_ARTAUD,bataille:window.ATLAS3_BATAILLE})){
+      const row=source(id);if(!row||!doc?.html)continue;
+      const html=doc.html;
+      if(['grotowski','artaud','bataille'].includes(id)){
+        // IDs déjà présents dans les lecteurs fondateurs.
+        for(const m of html.matchAll(/<details\b[^>]*\bid="((?:GR|AR|BA)-P\d+(?:-DRAFT)?)"[^>]*>\s*<summary\b[^>]*>([\s\S]*?)<\/summary>/gi)){
+          const label=a3PracticeLabel(m[2]);add(m[1],label,row.route,'atelier',row.title,m[1].endsWith('-DRAFT')?'Proposition de travail : version provisoire non expérimentée.':'',m[1]);
+        }
+      }else if(id==='winnicott'){
+        const marker=html.indexOf('Huit partitions pratiques');
+        if(marker>=0){
+          const tail=html.slice(marker);const stop=tail.search(/<h[23]\b/i);const block=stop<0?tail:tail.slice(0,stop);
+          for(const [i,m] of [...block.matchAll(/<h4\b[^>]*>([\s\S]*?)<\/h4>/gi)].entries()){
+            const heading=a3PracticeLabel(m[1]);add(id+'-p'+(i+1),heading.replace(/^\d+\.\s*/,''),row.route,'atelier',row.title,'','','',heading);
+          }
+        }
+      }else{
+        // Seuls les titres explicitement nommés « Partition originale/complémentaire ».
+        for(const [i,m] of [...html.matchAll(/<h[234]\b[^>]*>([\s\S]*?)<\/h[234]>/gi)].entries()){
+          const heading=a3PracticeLabel(m[1]);if(!/partition (?:originale|complémentaire)/i.test(heading))continue;
+          add(id+'-html-'+i,heading.replace(/^.*?partition (?:originale|complémentaire)\s*[:—–-]\s*/i,''),row.route,'atelier',row.title,'','','',heading);
+        }
+      }
+    }
+    return out;
+  }
+  const a3PracticeKinds=[['quotidien','Dans la vie quotidienne'],['scene','Scènes du Salon'],['image','Images et invention'],['atelier','Partitions des dossiers']];
+  function a3PracticePage(){
+    const entries=a3PracticeCatalogue();
+    const cards=entries.map(p=>'<article class="a3n-practice-entry" data-a3-practice="'+e(a3Norm([p.title,p.origin,p.description].join(' ')))+'" data-a3-practice-kind="'+e(p.kind)+'"><span class="a3n-kicker">'+e(p.origin)+'</span><h3>'+e(p.title)+'</h3>'+(p.duration?'<p class="a3n-practice-duration">'+e(p.duration)+'</p>':'')+(p.description?'<p>'+e(p.description)+'</p>':'')+'<button type="button" class="a3r-link" data-a3-practice-key="'+e(p.key)+'" onclick="Atlas3Reader.openPractice(this.dataset.a3PracticeKey)">Ouvrir la proposition originale</button></article>').join('');
+    return a3Frame('Catalogue des pratiques','Choisir une expérience plutôt qu’un auteur. Les scènes, expériences et partitions restent dans leur contexte d’origine. Ce sont des propositions artistiques et pédagogiques facultatives, non des traitements ou des méthodes historiques certifiées.', '<form class="a3n-search" onsubmit="event.preventDefault();Atlas3Reader.filterPractices()"><label for="a3n-practice-query">Rechercher une pratique ou un auteur</label><input id="a3n-practice-query" type="search" placeholder="Geste, image, Winnicott…" oninput="Atlas3Reader.filterPractices()"><button type="submit">Rechercher</button></form><label class="a3n-practice-filter" for="a3n-practice-kind">Type de proposition <select id="a3n-practice-kind" onchange="Atlas3Reader.filterPractices()"><option value="">Tous les types</option>'+a3PracticeKinds.map(([id,label])=>'<option value="'+id+'">'+e(label)+'</option>').join('')+'</select></label><p id="a3n-practice-count" role="status">'+entries.length+' propositions</p><div class="a3n-practice-grid">'+cards+'</div><p>Ce catalogue recense les propositions explicitement identifiables dans les données et les dossiers. D’autres pratiques intégrées au texte restent accessibles dans leur contexte.</p>'+btn('atlas3/laboratoire','Revenir au laboratoire'));
+  }
+  function a3FilterPractices(){
+    const q=document.getElementById('a3n-practice-query'),kind=document.getElementById('a3n-practice-kind'),count=document.getElementById('a3n-practice-count');if(!q||!kind||!count)return;
+    const words=a3Norm(q.value).trim().split(/\s+/).filter(Boolean);let n=0;
+    for(const el of document.querySelectorAll('[data-a3-practice]')){el.hidden=!(words.every(w=>el.dataset.a3Practice.includes(w))&&(!kind.value||el.dataset.a3PracticeKind===kind.value));if(!el.hidden)n++;}
+    count.textContent=n+' proposition'+(n===1?'':'s');
+  }
+  function a3OpenPractice(key){
+    const p=a3PracticeCatalogue().find(x=>x.key===key);if(!p)return;
+    const focus=()=>{
+      if(String(current())!==p.route)return;
+      if(p.target&&document.getElementById(p.target)){jumpToSection(p.target);return;}
+      if(p.heading){
+        const root=document.querySelector('.a3r-wrap');
+        const el=[...(root?.querySelectorAll('h2,h3,h4,summary')||[])].find(el=>a3Norm(el.textContent.trim())===a3Norm(p.heading));
+        if(el){const target=el.tagName==='SUMMARY'?el.parentElement:el;if(!target.id){let id='a3n-practice-target';while(document.getElementById(id))id+='-x';target.id=id;}jumpToSection(target.id);return;}
+      }
+      const h=document.querySelector('.a3r-wrap h1');if(h){h.setAttribute('tabindex','-1');h.focus({preventScroll:true});}
+    };
+    if(String(current())===p.route){focus();return;}
+    window.addEventListener('hashchange',focus,{once:true});go(p.route);
+  }
   function a3Lab(){
-    return a3Frame('Laboratoire du sentir','Partir d’une situation, jouer, observer ou composer. Les propositions d’Atlas et les méthodes historiques restent distinctes.',section('Le Salon des possibles','<p>Sept scènes originales, à lire ou interpréter.</p>'+btn('atlas3/salon','Explorer les sept scènes','a3r-action')+'<div class="a3n-scenes">'+data.salon.doors.map(d=>btn(doorPath(d.id),d.title)).join('')+'</div>')+section('Les expériences du quotidien','<div class="a3n-scenes">'+data.chapters.map(c=>btn(chapterPath(c.id),lifePractices[c.id]?.title||c.title)).join('')+'</div>')+eidPortal()+section('Partitions dans les dossiers','<p>Ouvrir les pratiques et les variantes déjà rédigées dans leur contexte. Aucune pratique n’est imposée.</p>'+a3Catalogue().filter(r=>!['Dramaturgies'].includes(r.type)).map(r=>btn(r.route,r.title.split(' — ')[0])).join(''))+formsIndex());
+    return a3Frame('Laboratoire du sentir','Partir d’une situation, jouer, observer ou composer. Les propositions d’Atlas et les méthodes historiques restent distinctes.',btn('atlas3/pratiques','Explorer toutes les pratiques','a3r-action')+section('Le Salon des possibles','<p>Sept scènes originales, à lire ou interpréter.</p>'+btn('atlas3/salon','Explorer les sept scènes','a3r-action')+'<div class="a3n-scenes">'+data.salon.doors.map(d=>btn(doorPath(d.id),d.title)).join('')+'</div>')+section('Les expériences du quotidien','<div class="a3n-scenes">'+data.chapters.map(c=>btn(chapterPath(c.id),lifePractices[c.id]?.title||c.title)).join('')+'</div>')+eidPortal()+section('Partitions dans les dossiers','<p>Ouvrir les pratiques et les variantes déjà rédigées dans leur contexte. Aucune pratique n’est imposée.</p>'+a3Catalogue().filter(r=>!['Dramaturgies'].includes(r.type)).map(r=>btn(r.route,r.title.split(' — ')[0])).join(''))+formsIndex());
   }
   function index(){
     const doors=[['01','Cartographie','Comprendre l’ensemble et les six territoires','atlas3/carte'],['02','Bibliothèque','Retrouver les auteurs, œuvres et notions','atlas3/bibliotheque'],['03','Routes','Suivre une question entre plusieurs pensées','atlas3/routes'],['04','Laboratoire','Jouer, éprouver et créer','atlas3/laboratoire']];
@@ -1602,6 +1686,7 @@
     if(tail==='bibliotheque')return a3Library();
     if(tail==='routes')return a3Routes();
     if(tail==='laboratoire')return a3Lab();
+    if(tail==='pratiques')return a3PracticePage();
     if(tail==='initiation')return a3Initiation();
     if(tail.startsWith('territoire/'))return a3Territory(tail.slice(11));
     if(tail.startsWith('route/'))return a3Route(tail.slice(6));
@@ -1718,7 +1803,7 @@
     x.scrollIntoView({behavior:'auto',block:'start'});
   }
   window.Atlas3Reader={
-    searchLibrary:a3Search,filterLibrary:a3FilterLibrary,catalogue:a3Catalogue,conceptIndex:a3ConceptIndex,filterConcepts:a3FilterConcepts,openReadingIndex:a3ReadingIndex,
+    searchLibrary:a3Search,filterLibrary:a3FilterLibrary,catalogue:a3Catalogue,conceptIndex:a3ConceptIndex,filterConcepts:a3FilterConcepts,practiceCatalogue:a3PracticeCatalogue,filterPractices:a3FilterPractices,openPractice:a3OpenPractice,openReadingIndex:a3ReadingIndex,
     closeNotion,openNotion,openEditorialTerm,openSchmitzTerm,openResearchTerm,openResearchEid,goToNotionSource,jumpToSection,jungJump,jcJump,jcOpenTerm,ansaJump,ansaOpenTerm,gendlinJump,gendlinOpenTerm,
     toggleSections(open){
       if(!document || !document.querySelectorAll)return;
@@ -1751,7 +1836,7 @@
     const artaudScript=document.createElement('script');
     artaudScript.src='./atlas3-artaud.js';artaudScript.async=true;
     artaudScript.onload=()=>{
-      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/forme/artaud'||/^atlas3\/(?:bibliotheque|carte|notions|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
+      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/forme/artaud'||/^atlas3\/(?:bibliotheque|carte|notions|pratiques|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
     };
     artaudScript.onerror=()=>console.warn('Atlas 3 : dossier intégral Artaud indisponible ; fiche courte conservée.');
     document.head.appendChild(artaudScript);
@@ -1762,7 +1847,7 @@
     const batailleScript=document.createElement('script');
     batailleScript.src='./atlas3-bataille.js';batailleScript.async=true;
     batailleScript.onload=()=>{
-      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'||/^atlas3\/(?:bibliotheque|carte|notions|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
+      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'||/^atlas3\/(?:bibliotheque|carte|notions|pratiques|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
     };
     batailleScript.onerror=()=>console.warn('Atlas 3 : dossier Bataille indisponible.');
     document.head.appendChild(batailleScript);
