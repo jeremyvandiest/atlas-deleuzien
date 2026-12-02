@@ -1317,25 +1317,33 @@
   }
   function a3Nectar(html,id){
     const n=window.ATLAS3_NECTAR?.[id];if(!n)return html;
-    const insert='<section class="a3n-nectar" aria-label="L’essentiel du dossier"><span class="a3n-kicker">I · L’ESSENTIEL</span><h2>Le déplacement décisif</h2><p class="a3n-situation"><strong>Une situation</strong> · '+e(n[0])+'</p><p class="a3n-thought">'+e(n[1])+'</p><p class="a3n-distinction"><strong>À distinguer</strong> · '+e(n[2])+'</p><p class="a3n-caption">Une entrée de lecture proposée par Atlas ; la situation est un exemple pédagogique.</p><div class="a3n-reading-links"><button type="button" class="a3r-link" onclick="Atlas3Reader.jumpToSection(\'a3n-reading\')">II · Comprendre la pensée</button><button type="button" class="a3r-link" onclick="Atlas3Reader.openReadingIndex()">III · Accéder aux sections et sources</button></div><div id="a3n-reading-index" hidden></div></section><div id="a3n-reading" tabindex="-1" class="a3n-reading-anchor"><span class="a3n-kicker">II · DÉVELOPPEMENTS DU DOSSIER</span></div>';
-    return html.replace('</header>','</header>'+insert);
+    const insert='<section id="a3n-essentiel" class="a3n-nectar" aria-label="L’essentiel du dossier"><span class="a3n-kicker">I · L’ESSENTIEL</span><h2>Le déplacement décisif</h2><p class="a3n-situation"><strong>Une situation</strong> · '+e(n[0])+'</p><p class="a3n-thought">'+e(n[1])+'</p><p class="a3n-distinction"><strong>À distinguer</strong> · '+e(n[2])+'</p><p class="a3n-caption">Une entrée de lecture proposée par Atlas ; la situation est un exemple pédagogique.</p><div class="a3n-reading-links"><button type="button" class="a3r-link" onclick="Atlas3Reader.jumpToSection(\'a3n-reading\')">II · Comprendre la pensée</button><button type="button" class="a3r-link" id="a3n-index-toggle" aria-expanded="false" aria-controls="a3n-reading-index" onclick="Atlas3Reader.openReadingIndex()">Sommaire du dossier</button></div><div id="a3n-reading-index" hidden></div></section><div id="a3n-reading" tabindex="-1" class="a3n-reading-anchor"><span class="a3n-kicker">II · DÉVELOPPEMENTS DU DOSSIER</span><button type="button" class="a3r-link" onclick="Atlas3Reader.jumpToSection(\'a3n-essentiel\')">Revenir à l’essentiel</button></div>';
+    const row=a3Catalogue().find(x=>x.id===id);
+    const related=row?row.tags.map(tag=>{const territory=a3Territories.find(t=>t[0]===tag);return territory?btn('atlas3/territoire/'+tag,territory[1]):'';}).join(''):'';
+    const paths=related?'<aside class="a3n-related" aria-label="Explorer le territoire"><p>Explorer les questions voisines</p><div class="a3n-reading-links">'+related+'</div><small>Ces liens ouvrent des territoires de recherche, non des équivalences entre auteurs.</small></aside>':'';
+    return html.replace('</header>','</header>'+insert.replace('</section>',paths+'</section>'));
   }
   function a3ReadingIndex(){
-    const panel=document.getElementById('a3n-reading-index');if(!panel)return;
-    if(!panel.hidden){panel.hidden=true;return;}
+    const panel=document.getElementById('a3n-reading-index'),toggle=document.getElementById('a3n-index-toggle');if(!panel||!toggle)return;
+    if(!panel.hidden){panel.hidden=true;toggle.setAttribute('aria-expanded','false');return;}
     const anchor=document.getElementById('a3n-reading');if(!anchor)return;
     const root=anchor.closest('.a3r-wrap');
     const candidates=[...root.querySelectorAll('h2,h3,details > summary')].filter(el=>!!(anchor.compareDocumentPosition(el)&4)&&!el.closest('.a3r-modal,svg,.a3n-nectar,.a3r-mini-links'));
-    // Existing headings and summaries, not a second or shortened corpus.
-    const chosen=candidates.filter(el=>el.tagName==='H2'||(el.tagName==='SUMMARY'&&!el.parentElement.parentElement.closest('details'))||el.tagName==='H3'&&!el.closest('details')).filter(el=>el.textContent.trim()).slice(0,100);
+    const chosen=candidates.filter(el=>el.tagName==='H2'||(el.tagName==='SUMMARY'&&!el.parentElement.parentElement.closest('details'))||el.tagName==='H3'&&!el.closest('details')).filter(el=>el.textContent.trim());
     panel.replaceChildren();
-    const list=document.createElement('ol');list.className='a3n-reading-index';
+    const label=document.createElement('label'),input=document.createElement('input'),status=document.createElement('p'),list=document.createElement('ol');
+    label.htmlFor='a3n-index-filter';label.textContent='Trouver une section';
+    input.id='a3n-index-filter';input.type='search';input.placeholder='Titre, notion, source…';
+    status.className='a3n-index-status';status.setAttribute('role','status');
+    list.className='a3n-reading-index';
     for(const [i,el] of chosen.entries()){
       const target=el.tagName==='SUMMARY'?el.parentElement:el;
-      if(!target.id)target.id='a3n-toc-'+i;
+      if(!target.id){let id='a3n-toc-'+i;while(document.getElementById(id))id+='-x';target.id=id;}
       const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.className='a3r-link';b.textContent=el.textContent.trim();b.onclick=()=>jumpToSection(target.id);li.append(b);list.append(li);
     }
-    const p=document.createElement('p');p.textContent='III · Accès direct aux sections existantes, aux notions et aux repères documentaires.';panel.append(p,list);panel.hidden=false;
+    const filter=()=>{const q=a3Norm(input.value);let count=0;for(const li of list.children){li.hidden=!a3Norm(li.textContent).includes(q);if(!li.hidden)count++;}status.textContent=count+' / '+chosen.length+' sections';};
+    input.addEventListener('input',filter);filter();
+    panel.append(label,input,status,list);panel.hidden=false;toggle.setAttribute('aria-expanded','true');
   }
   function a3Catalogue(){
     const ed=edition15();
