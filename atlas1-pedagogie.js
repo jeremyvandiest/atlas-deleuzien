@@ -52,6 +52,747 @@
     return linked.slice(0,start)+moved+supplement+linked.slice(start);
   }
 
+
+  // Matrices historiques LOCK, sans modification du corpus détaillé.
+  const lockedMaps={
+  "work-proust": {
+    "source": "Proust et les signes · matrice intégrée LOCK, §0",
+    "lead": "L’apprentissage des signes et la production littéraire sont les deux versants de la recherche.",
+    "tables": [
+      {
+        "caption": "Le livre en une machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            [
+              "Apprentissage",
+              "Qu’est-ce que chercher la vérité ?",
+              "Être contraint par des signes ; la Recherche est une formation, non une célébration de la mémoire."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Typologie",
+              "Tous les signes se valent-ils ?",
+              "Non : mondains, amoureux, sensibles, artistiques. Chaque régime a matière, effet, sens, faculté, temps et degré d’essence propres."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Pensée",
+              "Pourquoi pense-t-on ?",
+              "Pas par bonne volonté : hasard de la rencontre + contrainte du signe."
+            ],
+            [
+              "3.",
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Essence",
+              "Qu’est-ce que l’art révèle ?",
+              "Une différence ultime / point de vue qui individualise le monde et le sujet qui l’exprime."
+            ],
+            [
+              "8."
+            ]
+          ],
+          [
+            [
+              "Temps",
+              "Que signifie « temps retrouvé » ?",
+              "Quatre lignes du temps interfèrent ; l’art les comprend et leur donne leur vérité."
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "Machine littéraire",
+              "Que fait l’œuvre ?",
+              "Elle produit objets partiels, résonances et mouvements forcés."
+            ],
+            [
+              "10.",
+              "11.",
+              "12.",
+              "13."
+            ]
+          ],
+          [
+            [
+              "Unité",
+              "Comment des fragments communiquent-ils ?",
+              "Par transversalité : unité produite sans totalité préalable."
+            ],
+            [
+              "14."
+            ]
+          ],
+          [
+            [
+              "Narrateur",
+              "Qui parle ?",
+              "Moins un sujet souverain qu’une Araignée-Corps sans organes sensible aux vibrations des signes."
+            ],
+            [
+              "15."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Rencontre → signe → affect / contrainte → faculté involontaire → interprétation / explication → loi ou essence → temps → production artistique."
+  },
+  "work-mp": {
+    "source": "Mille Plateaux · matrice intégrée V6 LOCK DR/LDS, §0",
+    "lead": "Deux cartes simultanées : les quinze plateaux et les machines transversales. Aucun ordre unique ni synthèse finale.",
+    "tables": [
+      {
+        "caption": "Les dix machines transversales",
+        "cols": [
+          "Nœud",
+          "Fonction",
+          "Passages"
+        ],
+        "rows": [
+          [
+            [
+              "Multiplicité / rhizome",
+              "Penser sans unité transcendante ni centre fixe.",
+              "Connexion, hétérogénéité, rupture, cartographie."
+            ],
+            [
+              "I."
+            ]
+          ],
+          [
+            [
+              "Strates",
+              "Capturer, organiser, coder, territorialiser.",
+              "Forme/substance ; contenu/expression ; organisme/signifiance/subjectivation."
+            ],
+            [
+              "II.",
+              "IV."
+            ]
+          ],
+          [
+            [
+              "Agencement",
+              "Faire fonctionner ensemble des éléments hétérogènes.",
+              "Machinique + énonciation ; territorialité + déterritorialisation."
+            ],
+            [
+              "III.",
+              "X."
+            ]
+          ],
+          [
+            [
+              "Lignes",
+              "Composer vies, groupes et sociétés.",
+              "Molaire / moléculaire / fuite."
+            ],
+            [
+              "V."
+            ]
+          ],
+          [
+            [
+              "CsO / plan de consistance",
+              "Champ d’immanence où circulent intensités, devenirs, heccéités.",
+              "Déstratification prudente ; sélection des compositions."
+            ],
+            [
+              "IV.",
+              "V."
+            ]
+          ],
+          [
+            [
+              "Ritournelle / territoire",
+              "Produire un chez-soi puis l’ouvrir.",
+              "Chaos → milieu → rythme → territoire → Cosmos."
+            ],
+            [
+              "VI."
+            ]
+          ],
+          [
+            [
+              "Machine abstraite",
+              "Diagramme Fonction-Matière qui construit du réel.",
+              "Consistance / stratification / surcodage-axiomatique."
+            ],
+            [
+              "X."
+            ]
+          ],
+          [
+            [
+              "État / capture",
+              "Surcoder, comparer, approprier, strier.",
+              "Rente / profit / impôt ; assujettissement / asservissement."
+            ],
+            [
+              "VIII."
+            ]
+          ],
+          [
+            [
+              "Nomadologie",
+              "Composer l’espace lisse et les lignes de mobilité.",
+              "Machine de guerre, science mineure, phylum machinique."
+            ],
+            [
+              "VII.",
+              "IX."
+            ]
+          ],
+          [
+            [
+              "Mécanosphère",
+              "Nom du réel comme réseau d’agencements et de machines.",
+              "Politique, art, science, économie, écologie, affects."
+            ],
+            [
+              "X."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Les quinze plateaux — entrées par groupes du guide",
+        "cols": [
+          "Plateaux",
+          "Problème"
+        ],
+        "rows": [
+          [
+            [
+              "1–2",
+              "Fabriquer le multiple"
+            ],
+            [
+              "I."
+            ]
+          ],
+          [
+            [
+              "3",
+              "Comment quelque chose se stratifie"
+            ],
+            [
+              "II."
+            ]
+          ],
+          [
+            [
+              "4–5",
+              "Langage et pragmatique"
+            ],
+            [
+              "III."
+            ]
+          ],
+          [
+            [
+              "6–7",
+              "Déstratifier sans se détruire"
+            ],
+            [
+              "IV."
+            ]
+          ],
+          [
+            [
+              "8–10",
+              "Trois lignes, micropolitique, devenirs"
+            ],
+            [
+              "V."
+            ]
+          ],
+          [
+            [
+              "11",
+              "Ritournelle, territoire, Cosmos"
+            ],
+            [
+              "VI."
+            ]
+          ],
+          [
+            [
+              "12",
+              "Machine de guerre"
+            ],
+            [
+              "VII."
+            ]
+          ],
+          [
+            [
+              "13",
+              "Capture"
+            ],
+            [
+              "VIII."
+            ]
+          ],
+          [
+            [
+              "14",
+              "Lisse et strié"
+            ],
+            [
+              "IX."
+            ]
+          ],
+          [
+            [
+              "15",
+              "Agencement et recomposition"
+            ],
+            [
+              "X."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Multiplicités → stratification → agencements → territoires → lignes de fuite / devenirs → machine abstraite → plan de consistance, avec partout des reterritorialisations, re-stratifications et fermetures possibles. Ce fil ne constitue pas un ordre de lecture."
+  },
+  "work-cinema": {
+    "source": "Cinéma · matrice unifiée V4 LOCK DR/LDS, I ; Cinéma 1 V4 et Cinéma 2 V6, §0",
+    "lead": "Une sémiotique en deux volumes. La coupure décisive n’est pas muet/parlant mais image-mouvement/image-temps.",
+    "tables": [
+      {
+        "caption": "Le grand basculement",
+        "cols": [
+          "Cinéma 1 — image-mouvement",
+          "Charnière",
+          "Cinéma 2 — image-temps"
+        ],
+        "rows": [
+          [
+            [
+              "Perception → affection → action",
+              "Crise du schème sensori-moteur",
+              "Situation optique et sonore pure"
+            ],
+            [
+              "1.",
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Personnage-agent",
+              "Hitchcock : spectateur inclus, impuissance motrice en germe",
+              "Personnage-voyant"
+            ],
+            [
+              "4.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Coupures rationnelles subordonnées à l’enchaînement",
+              "La coupure commence à valoir pour elle-même",
+              "Coupures irrationnelles ; interstices ; ré-enchaînements"
+            ],
+            [
+              "5.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Rapports commensurables entre images",
+              "Relations devenues autonomes",
+              "Rapports incommensurables"
+            ],
+            [
+              "4.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Mouvement organise les images",
+              "Mouvement aberrant",
+              "Temps organise / dérègle les mouvements"
+            ],
+            [
+              "7.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "Temps indirect produit par montage",
+              "Crise de la représentation organique",
+              "Temps direct présenté dans l’image"
+            ],
+            [
+              "3.",
+              "8.",
+              "9."
+            ]
+          ],
+          [
+            [
+              "Monde utilisable / action possible",
+              "Le lien homme-monde se défait",
+              "Croire de nouveau au monde"
+            ],
+            [
+              "13.",
+              "14."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Cinéma 1 — architecture du volume",
+        "cols": [
+          "Bloc",
+          "Chapitres",
+          "Question"
+        ],
+        "rows": [
+          [
+            [
+              "Ontologie et cinéma",
+              "1–4",
+              "Comment le mouvement, la durée, le cadre, le plan et le montage rendent possible l’image-mouvement ?"
+            ],
+            [
+              "1.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "Premières espèces d’images",
+              "5–8",
+              "Comment perception, affection et pulsion se différencient-elles et quels signes les caractérisent ?"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Cinéma d’action",
+              "9–11",
+              "Comment l’action s’organise-t-elle en grande forme, petite forme et figures de transformation ?"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Tiercéité et crise",
+              "12",
+              "Comment la relation devient-elle image mentale, puis comment le schème sensori-moteur entre-t-il en crise ?"
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Cinéma 2 — architecture du volume",
+        "cols": [
+          "Bloc",
+          "Chapitres",
+          "Question"
+        ],
+        "rows": [
+          [
+            [
+              "Rupture du sensori-moteur",
+              "1–2",
+              "Que devient l’image lorsque perception et action ne s’enchaînent plus ?"
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Virtuel et cristal",
+              "3–4",
+              "Comment l’actuel entre-t-il en circuit avec souvenir, rêve et virtuel jusqu’à l’image-cristal ?"
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Formes directes du temps",
+              "5–6",
+              "Comment le temps se présente-t-il comme nappes, pointes, séries et puissances du faux ?"
+            ],
+            [
+              "8.",
+              "9."
+            ]
+          ],
+          [
+            [
+              "Pensée, corps, cerveau",
+              "7–8",
+              "Comment l’image moderne force-t-elle à penser, à croire au monde, à faire passer le temps dans les corps et le cerveau ?"
+            ],
+            [
+              "10.",
+              "11.",
+              "14."
+            ]
+          ],
+          [
+            [
+              "Composantes de l’image",
+              "9",
+              "Comment le visuel, le sonore, la parole, la lecture et leurs rapports deviennent-ils autonomes ?"
+            ],
+            [
+              "12.",
+              "13."
+            ]
+          ],
+          [
+            [
+              "Conclusions",
+              "10",
+              "Comment la sémiotique se récapitule-t-elle jusqu’aux automates et aux images électroniques / informationnelles ?"
+            ],
+            [
+              "15."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Les espèces d’images de Cinéma 1 et les familles de signes de Cinéma 2 ne se correspondent pas terme à terme : classification des espèces et genèse du temps direct."
+  },
+  "work-qlp": {
+    "source": "Qu’est-ce que la philosophie ? · matrice intégrée V6 LOCK DR/LDS, §0",
+    "lead": "Trois créations affrontent le chaos sur des plans irréductibles ; le cerveau est leur jonction, non leur unité.",
+    "tables": [
+      {
+        "caption": "Architecture du livre",
+        "cols": [
+          "Partie",
+          "Chapitre",
+          "Noyau"
+        ],
+        "rows": [
+          [
+            [
+              "I. Philosophie",
+              "1. Qu’est-ce qu’un concept ?",
+              "Concept = multiplicité de composantes inséparables relative à un problème"
+            ],
+            [
+              "2.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "I. Philosophie",
+              "2. Le plan d’immanence",
+              "Image de la pensée, mouvements infinis, compréhension préphilosophique"
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "I. Philosophie",
+              "3. Les personnages conceptuels",
+              "Agents internes de pensée ; traits pathiques, relationnels, dynamiques, juridiques, existentiels"
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "I. Philosophie",
+              "4. Géophilosophie",
+              "Terre/territoire ; déterritorialisation relative/absolue ; Grèce ; capitalisme ; peuple à venir"
+            ],
+            [
+              "7.",
+              "16."
+            ]
+          ],
+          [
+            [
+              "II. Philosophie, science, logique et art",
+              "5. Fonctifs et concepts",
+              "Science : limites, variables, fonctions, référence, observateurs partiels"
+            ],
+            [
+              "8."
+            ]
+          ],
+          [
+            [
+              "II. Philosophie, science, logique et art",
+              "6. Prospects et concepts",
+              "Critique de la réduction logique/propositionnelle et de l’opinion"
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "II. Philosophie, science, logique et art",
+              "7. Percept, affect et concept",
+              "Art : percepts, affects, blocs de sensations, maison, cosmos, plan de composition"
+            ],
+            [
+              "10.",
+              "11.",
+              "12."
+            ]
+          ],
+          [
+            [
+              "Conclusion",
+              "Du chaos au cerveau",
+              "Chaïdes, cerveau-sujet, trois interférences, non-philosophie/non-science/non-art"
+            ],
+            [
+              "13.",
+              "14.",
+              "15."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Problème → chaos → plan → agent interne → création → rapport au virtuel/actuel → interférences → cerveau → non-X. Ce fil permet de comparer sans fabriquer de fausse symétrie."
+  },
+  "work-epuise": {
+    "source": "L’Épuisé · matrice intégrée V1 LOCK DR/LDS, §VI–VII",
+    "lead": "Il ne s’agit pas de manquer de force, mais d’épuiser le possible comme système de choix et de préférences.",
+    "tables": [
+      {
+        "caption": "Les quatre façons d’épuiser",
+        "cols": [
+          "Opération",
+          "Ce qui est épuisé",
+          "Forme"
+        ],
+        "rows": [
+          [
+            [
+              "Former des séries exhaustives",
+              "Les choses / termes du possible",
+              "Combinatoire"
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Tarir les flux de voix",
+              "La parole qui rouvre récits et mondes",
+              "Voix → silence"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Exténuer les potentialités de l’espace",
+              "Les parcours et actions possibles",
+              "Trajets / permutations"
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Dissiper la puissance de l’image",
+              "L’image comme nouvelle réserve de monde",
+              "Intensité → disparition"
+            ],
+            [
+              "4."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Choses → voix → espace → image → dissipation. Épuiser le possible ne revient pas à épuiser le virtuel.",
+    "extra": [
+      [
+        "0.",
+        "Fatigue ≠ épuisement"
+      ],
+      [
+        "6.",
+        "Possible ≠ virtuel"
+      ]
+    ]
+  }
+};
+
+  function restoreLockedMap(page,html,headings,supplement){
+    const map=lockedMaps[page];if(!map)return null;
+    const id='a1-lock-'+page;
+    const at=prefix=>headings.find(h=>h.title.startsWith(prefix+' '));
+    const jump=(h,label)=>'<button type="button" class="a1matrix-jump" data-a1-anchor="'+safe(h.id)+'" aria-label="'+safe(h.title)+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label||h.title)+'</button>';
+    const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
+    if(prefixes.some(x=>!at(x)))return null;
+    const targets=new Set(prefixes.map(x=>at(x).id));
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+refs.map(p=>jump(at(p),'§ '+p.replace(/\.$/,''))).join('')+'</div></th>'+cells.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. Sur petit écran, le tableau se parcourt horizontalement.</p>'+map.tables.map(table).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
+      const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
+      if(!h||!targets.has(h.id))return whole;
+      return whole+'<button type="button" class="a1matrix-back" data-a1-anchor="'+id+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>';
+    });
+    const main=linked.indexOf('<main class="main">'),start=linked.slice(main).search(/<section\b[^>]*class="section-card/);
+    if(start<0)return null;
+    return linked.slice(0,main+start)+card+supplement+linked.slice(main+start);
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
@@ -93,6 +834,7 @@
       '<p>'+safe(discovery)+'</p>'+
       '</section>');
     if(page==='work-nietzsche'){const restored=restoreNietzsche(edited,headings,supplement);if(restored)return restored;}
+    if(lockedMaps[page]){const restored=restoreLockedMap(page,edited,headings,supplement);if(restored)return restored;}
     if(!supplement)return edited;
     // Situer d'abord l'auteur ou l'œuvre : le titre et le contexte précèdent la question.
     const afterMain=edited.indexOf(mainMarker)+mainMarker.length;
