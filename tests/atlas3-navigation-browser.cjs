@@ -29,6 +29,30 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(width===390||width===1280)await page.screenshot({path:'navigation-'+r.replaceAll('/','-')+'-'+width+'.png'});
    }
   }
+  await visit('atlas3/notions');
+  const concepts=await page.evaluate(()=>Atlas3Reader.conceptIndex());
+  assert.ok(concepts.length>0);
+  assert.equal(new Set(concepts.map(x=>x.key)).size,concepts.length);
+  assert.ok(concepts.every(x=>x.rows.every(r=>rows.some(y=>y.id===r.id))));
+  assert.equal(await page.locator('.a3n-comparison').count(),6);
+  assert.equal(await page.locator('[data-a3-concept]').count(),concepts.length);
+  await page.locator('#a3n-concept-query').fill('zzzzzzzzzzzz');
+  assert.equal(await page.locator('[data-a3-concept]:not([hidden])').count(),0);
+  await page.locator('#a3n-concept-query').fill('');
+  await page.locator('#a3n-concept-shared').check();
+  assert.equal(await page.locator('[data-a3-concept]:not([hidden])').count(),concepts.filter(x=>x.rows.length>1).length);
+  await page.locator('#a3n-concept-shared').uncheck();
+  for(const width of [320,390,768,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,'concept overflow '+width);
+  }
+  await page.locator('.a3n-concept-entry summary').first().click();
+  const conceptTarget=page.locator('.a3n-concept-entry[open] button').first();
+   const targetRoute=(await conceptTarget.getAttribute('onclick')).match(/go\('([^']+)'\)/)[1];
+   await conceptTarget.click();
+   await page.waitForFunction(route=>current()===route, targetRoute);
+   await page.locator('.a3n-nectar').waitFor({state:'visible'});
+   assert.equal(await page.locator('.a3n-nectar').count(),1);
   for(const id of ['eprouver','elucider','rencontrer','imaginer','transformer','creer']){
    await visit('atlas3/territoire/'+id);assert.ok(await page.locator('.a3n-entry').count()>0);
   }

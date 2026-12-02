@@ -1320,7 +1320,7 @@
     const insert='<section id="a3n-essentiel" class="a3n-nectar" aria-label="L’essentiel du dossier"><span class="a3n-kicker">I · L’ESSENTIEL</span><h2>Le déplacement décisif</h2><p class="a3n-situation"><strong>Une situation</strong> · '+e(n[0])+'</p><p class="a3n-thought">'+e(n[1])+'</p><p class="a3n-distinction"><strong>À distinguer</strong> · '+e(n[2])+'</p><p class="a3n-caption">Une entrée de lecture proposée par Atlas ; la situation est un exemple pédagogique.</p><div class="a3n-reading-links"><button type="button" class="a3r-link" onclick="Atlas3Reader.jumpToSection(\'a3n-reading\')">II · Comprendre la pensée</button><button type="button" class="a3r-link" id="a3n-index-toggle" aria-expanded="false" aria-controls="a3n-reading-index" onclick="Atlas3Reader.openReadingIndex()">Sommaire du dossier</button></div><div id="a3n-reading-index" hidden></div></section><div id="a3n-reading" tabindex="-1" class="a3n-reading-anchor"><span class="a3n-kicker">II · DÉVELOPPEMENTS DU DOSSIER</span><button type="button" class="a3r-link" onclick="Atlas3Reader.jumpToSection(\'a3n-essentiel\')">Revenir à l’essentiel</button></div>';
     const row=a3Catalogue().find(x=>x.id===id);
     const related=row?row.tags.map(tag=>{const territory=a3Territories.find(t=>t[0]===tag);return territory?btn('atlas3/territoire/'+tag,territory[1]):'';}).join(''):'';
-    const paths=related?'<aside class="a3n-related" aria-label="Explorer le territoire"><p>Explorer les questions voisines</p><div class="a3n-reading-links">'+related+'</div><small>Ces liens ouvrent des territoires de recherche, non des équivalences entre auteurs.</small></aside>':'';
+    const paths=related?'<aside class="a3n-related" aria-label="Explorer le territoire"><p>Explorer les questions voisines</p><div class="a3n-reading-links">'+related+btn('atlas3/notions','Carte des notions')+'</div><small>Ces liens ouvrent des territoires de recherche, non des équivalences entre auteurs.</small></aside>':'';
     return html.replace('</header>','</header>'+insert.replace('</section>',paths+'</section>'));
   }
   function a3ReadingIndex(){
@@ -1394,9 +1394,53 @@
     if(result)result.textContent=count+' dossier'+(count===1?'':'s');if(empty)empty.hidden=count!==0;
   }
   function a3Search(value){a3SearchQuery=String(value||'');go('atlas3/bibliotheque');}
+
+  // V10.82 : index des libellés existants ; aucune synonymie doctrinale inférée.
+  function a3ConceptIndex(){
+    const map=new Map();
+    for(const row of a3Catalogue())for(const term of row.terms){
+      const label=String(term).trim();if(!label)continue;
+      const key=a3Norm(label).replace(/\s+/g,' '); 
+      if(!map.has(key))map.set(key,{key,label,rows:[]});
+      const entry=map.get(key);if(!entry.rows.some(x=>x.id===row.id))entry.rows.push(row);
+    }
+    return [...map.values()].sort((a,b)=>a.label.localeCompare(b.label,'fr'));
+  }
+  const a3Comparisons=[
+    ['Du corps éprouvé au sens','Comment une situation se donne-t-elle avant son explication ?',[
+      ['ansa','La qualité du sentir comme point de départ de l’expérience.'],['schmitz','Le corps vécu et les atmosphères excèdent la localisation d’un état intérieur.'],['gendlin','Le sens corporel implicite peut se préciser dans une formulation qui lui répond.'],['stern','Les formes de vitalité font apparaître la dynamique temporelle de l’expérience.']],
+      'Une atmosphère, un sens corporel implicite et une forme de vitalité ne désignent pas le même objet.'],
+    ['Du jeu à la création','Qu’est-ce qui rend possible un geste nouveau ?',[
+      ['winnicott','Le jeu se déploie dans une aire potentielle rendue possible par une relation suffisamment fiable.'],['mchekhov','L’imagination et le geste psychologique travaillent la composition de l’acteur.'],['lecoq','Le mouvement et l’observation nourrissent une transposition scénique.'],['grotowski','Le travail de l’acteur interroge les obstacles à l’action et l’engagement corporel.']],
+      'Les conditions développementales du jeu ne sont pas une technique de formation de l’acteur.'],
+    ['L’image et son devenir','Comment accueillir une image sans la réduire à une étiquette ?',[
+      ['jung','Différencier le moi des figures psychiques rencontrées.'],['vonfranz','Lire les configurations et transformations dans les récits.'],['hillman','Préserver la singularité imaginale plutôt que traduire aussitôt en concepts.'],['michaux','Explorer ce que le tracé et le mouvement font apparaître.'],['jodorowsky','Mobiliser l’imagination et la composition symbolique.'],['bardo','Situer apparition et reconnaissance dans un corpus bouddhique spécifique.']],
+      'Une figure psychique, une image poétique et une apparition dans le Bardo ne relèvent pas d’une ontologie unique.'],
+    ['Relation et individuation','Comment la rencontre transforme-t-elle les possibilités d’exister ?',[
+      ['buber','La relation Je-Tu ne se réduit pas au rapport instrumental à un objet.'],['rogers','Les conditions relationnelles de l’écoute et du changement.'],['winnicott','Le rôle de l’environnement dans le développement et la spontanéité.'],['simondon','L’individuation et le transindividuel déplacent le problème de l’individu déjà constitué.']],
+      'Une éthique de la rencontre, une relation thérapeutique et une théorie de l’individuation ont des statuts distincts.'],
+    ['Liberté et transformation','Peut-on vivre une expérience sans la subordonner à son résultat ?',[
+      ['bataille','L’expérience et la souveraineté mettent en question le primat de l’utilité.'],['yalom','Les enjeux existentiels de liberté, finitude et responsabilité.'],['boal','L’action théâtrale ouvre un espace de répétition et d’interrogation collective.'],['artaud','La scène revendique une efficacité sensible irréductible à la représentation.']],
+      'La souveraineté bataillienne ne se confond ni avec la liberté existentielle ni avec une méthode d’émancipation théâtrale.'],
+    ['Composer une situation scénique','Comment corps, parole et espace construisent-ils un événement ?',[
+      ['stanislavski','L’action située et les circonstances de la scène.'],['brecht','La mise à distance rend perceptibles les rapports sociaux.'],['meisner','L’attention au partenaire travaille la disponibilité de la réponse.'],['viewpoints','Les relations temporelles et spatiales structurent la composition.'],['beckett','La répétition, l’attente et les contraintes de la forme dramatique.']],
+      'Une méthode d’acteur, une dramaturgie et une esthétique de composition ne poursuivent pas les mêmes finalités.']
+  ];
+  function a3ConceptPage(){
+    const rows=a3Catalogue(),entries=a3ConceptIndex();
+    const comparisons=a3Comparisons.map(([title,question,items,limit])=>'<details class="a3r-section a3n-comparison"><summary>'+e(title)+'</summary><div class="a3r-prose"><p>'+e(question)+'</p><dl>'+items.map(([id,note])=>{const row=rows.find(x=>x.id===id);return row?'<dt>'+btn(row.route,row.title.split(' — ')[0])+'</dt><dd>'+e(note)+'</dd>':'';}).join('')+'</dl><p class="a3n-comparison-limit"><strong>Distinction décisive :</strong> '+e(limit)+'</p></div></details>').join('');
+    const list=entries.map(entry=>'<details class="a3n-concept-entry" data-a3-concept="'+e(entry.key)+'" data-a3-shared="'+(entry.rows.length>1?'yes':'no')+'"><summary><span>'+e(entry.label)+'</span><small>'+entry.rows.length+' dossier'+(entry.rows.length===1?'':'s')+'</small></summary><div class="a3n-concept-links">'+entry.rows.map(row=>btn(row.route,row.title.split(' — ')[0])).join('')+'</div></details>').join('');
+    return a3Frame('Les notions du sentir','Deux accès : confronter les problèmes, ou retrouver les libellés attestés dans les dossiers. Les rapprochements proposés par Atlas ne sont pas des équivalences doctrinales.',section('Six questions de confrontation',comparisons+btn('atlas3/orientation','Le sol ontologique : immanence et devenir'))+section('Index des notions existantes','<p>Les notions sont regroupées par libellé, non par identité de sens. Les liens ouvrent les dossiers où elles sont indexées. Les dossiers sans lexique indexé restent accessibles dans la bibliothèque.</p><form class="a3n-search" onsubmit="event.preventDefault();Atlas3Reader.filterConcepts()"><label for="a3n-concept-query">Rechercher une notion</label><input id="a3n-concept-query" type="search" placeholder="Jeu, corps, image…" oninput="Atlas3Reader.filterConcepts()"><button type="submit">Rechercher</button></form><label class="a3n-concept-shared"><input type="checkbox" id="a3n-concept-shared" onchange="Atlas3Reader.filterConcepts()"> Seulement les libellés présents dans plusieurs dossiers</label><p id="a3n-concept-count" role="status">'+entries.length+' libellés</p><div class="a3n-concept-list">'+list+'</div>')+btn('atlas3/bibliotheque','Tous les dossiers'));
+  }
+  function a3FilterConcepts(){
+    const query=document.getElementById('a3n-concept-query'),shared=document.getElementById('a3n-concept-shared'),status=document.getElementById('a3n-concept-count');if(!query||!shared||!status)return;
+    const words=a3Norm(query.value).trim().split(/\s+/).filter(Boolean);let n=0;
+    for(const el of document.querySelectorAll('[data-a3-concept]')){el.hidden=!words.every(w=>el.dataset.a3Concept.includes(w))||(shared.checked&&el.dataset.a3Shared!=='yes');if(!el.hidden)n++;}
+    status.textContent=n+' libellé'+(n===1?'':'s');
+  }
   function a3MapPage(){
     const rows=a3Catalogue();
-    return a3Frame('Cartographie du sentir','Six opérations qui se croisent. Aucun chemin n’est obligatoire. Les auteurs restent accessibles par une seule adresse.', '<div class="a3n-territories">'+a3Territories.map((t,i)=>'<button type="button" class="a3n-tile" onclick="go(\'atlas3/territoire/'+t[0]+'\')"><span class="a3n-kicker">0'+(i+1)+' · '+e(t[2])+'</span><strong>'+e(t[1])+'</strong><span>'+e(t[3])+'</span><small>'+rows.filter(x=>x.tags.includes(t[0])).length+' dossiers reliés</small></button>').join('')+'</div>'+section('Nos fondations','<p>Le sol philosophique est l’immanence et le devenir. Ansa, Gendlin et Winnicott éclairent trois problèmes distincts ; Jung et Jodorowsky/Costa prolongent les recherches sur les images et la création.</p>'+btn('atlas3/orientation','Le sol philosophique')+['ansa','gendlin','winnicott','jung','jodorowsky'].map(id=>btn('atlas3/approche/'+id,rows.find(r=>r.id===id)?.title.split(' — ')[0]||id)).join(''))+eidPortal());
+    return a3Frame('Cartographie du sentir','Six opérations qui se croisent. Aucun chemin n’est obligatoire. Les auteurs restent accessibles par une seule adresse.', btn('atlas3/notions','Explorer les notions et les confrontations','a3r-action')+'<div class="a3n-territories">'+a3Territories.map((t,i)=>'<button type="button" class="a3n-tile" onclick="go(\'atlas3/territoire/'+t[0]+'\')"><span class="a3n-kicker">0'+(i+1)+' · '+e(t[2])+'</span><strong>'+e(t[1])+'</strong><span>'+e(t[3])+'</span><small>'+rows.filter(x=>x.tags.includes(t[0])).length+' dossiers reliés</small></button>').join('')+'</div>'+section('Nos fondations','<p>Le sol philosophique est l’immanence et le devenir. Ansa, Gendlin et Winnicott éclairent trois problèmes distincts ; Jung et Jodorowsky/Costa prolongent les recherches sur les images et la création.</p>'+btn('atlas3/orientation','Le sol philosophique')+['ansa','gendlin','winnicott','jung','jodorowsky'].map(id=>btn('atlas3/approche/'+id,rows.find(r=>r.id===id)?.title.split(' — ')[0]||id)).join(''))+eidPortal());
   }
   function a3Territory(id){
     const t=a3Territories.find(x=>x[0]===id);if(!t)return missing();
@@ -1427,7 +1471,7 @@
   }
   function index(){
     const doors=[['01','Cartographie','Comprendre l’ensemble et les six territoires','atlas3/carte'],['02','Bibliothèque','Retrouver les auteurs, œuvres et notions','atlas3/bibliotheque'],['03','Routes','Suivre une question entre plusieurs pensées','atlas3/routes'],['04','Laboratoire','Jouer, éprouver et créer','atlas3/laboratoire']];
-    return shell('<div class="a3r-wrap a3n-page a3n-home"><header class="a3n-heading"><div class="a3n-kicker">A T L A S  I I I</div><h1>Le Théâtre du sentir</h1><p>Une recherche philosophique, existentielle et artistique sur le sentir.</p></header><form class="a3n-search" onsubmit="event.preventDefault();Atlas3Reader.searchLibrary(this.elements.q.value)"><label for="a3n-home-q">Un auteur, une notion, une question…</label><input type="search" id="a3n-home-q" name="q" placeholder="Rechercher dans Atlas 3"><button type="submit">Rechercher</button></form>'+a3Resume()+'<div class="a3n-territories">'+doors.map(d=>'<button type="button" class="a3n-tile" onclick="go(\''+d[3]+'\')"><span class="a3n-kicker">'+d[0]+'</span><strong>'+e(d[1])+'</strong><span>'+e(d[2])+'</span></button>').join('')+'</div><div class="a3n-home-links">'+btn('atlas3/initiation','Découvrir le Théâtre du sentir · 15 chapitres')+btn('atlas3/orientation','Nos fondations philosophiques')+btn('atlas3/bibliotheque','Index des auteurs et des notions')+'</div></div>',{title:'Atlas 3 · Théâtre du sentir',sub:'Sentir · Exister · Jouer · Créer'});
+    return shell('<div class="a3r-wrap a3n-page a3n-home"><header class="a3n-heading"><div class="a3n-kicker">A T L A S  I I I</div><h1>Le Théâtre du sentir</h1><p>Une recherche philosophique, existentielle et artistique sur le sentir.</p></header><form class="a3n-search" onsubmit="event.preventDefault();Atlas3Reader.searchLibrary(this.elements.q.value)"><label for="a3n-home-q">Un auteur, une notion, une question…</label><input type="search" id="a3n-home-q" name="q" placeholder="Rechercher dans Atlas 3"><button type="submit">Rechercher</button></form>'+a3Resume()+'<div class="a3n-territories">'+doors.map(d=>'<button type="button" class="a3n-tile" onclick="go(\''+d[3]+'\')"><span class="a3n-kicker">'+d[0]+'</span><strong>'+e(d[1])+'</strong><span>'+e(d[2])+'</span></button>').join('')+'</div><div class="a3n-home-links">'+btn('atlas3/initiation','Découvrir le Théâtre du sentir · 15 chapitres')+btn('atlas3/orientation','Nos fondations philosophiques')+btn('atlas3/bibliotheque','Index des auteurs')+btn('atlas3/notions','Carte des notions')+'</div></div>',{title:'Atlas 3 · Théâtre du sentir',sub:'Sentir · Exister · Jouer · Créer'});
   }
 
   // V1.6.2 : notions dans le texte, pas seulement dans la boussole.
@@ -1554,6 +1598,7 @@
     a3Remember(String(path));
     if(!tail)return index();
     if(tail==='carte')return a3MapPage();
+    if(tail==='notions')return a3ConceptPage();
     if(tail==='bibliotheque')return a3Library();
     if(tail==='routes')return a3Routes();
     if(tail==='laboratoire')return a3Lab();
@@ -1673,7 +1718,7 @@
     x.scrollIntoView({behavior:'auto',block:'start'});
   }
   window.Atlas3Reader={
-    searchLibrary:a3Search,filterLibrary:a3FilterLibrary,catalogue:a3Catalogue,openReadingIndex:a3ReadingIndex,
+    searchLibrary:a3Search,filterLibrary:a3FilterLibrary,catalogue:a3Catalogue,conceptIndex:a3ConceptIndex,filterConcepts:a3FilterConcepts,openReadingIndex:a3ReadingIndex,
     closeNotion,openNotion,openEditorialTerm,openSchmitzTerm,openResearchTerm,openResearchEid,goToNotionSource,jumpToSection,jungJump,jcJump,jcOpenTerm,ansaJump,ansaOpenTerm,gendlinJump,gendlinOpenTerm,
     toggleSections(open){
       if(!document || !document.querySelectorAll)return;
@@ -1706,7 +1751,7 @@
     const artaudScript=document.createElement('script');
     artaudScript.src='./atlas3-artaud.js';artaudScript.async=true;
     artaudScript.onload=()=>{
-      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/forme/artaud'||/^atlas3\/(?:bibliotheque|carte|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
+      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/forme/artaud'||/^atlas3\/(?:bibliotheque|carte|notions|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
     };
     artaudScript.onerror=()=>console.warn('Atlas 3 : dossier intégral Artaud indisponible ; fiche courte conservée.');
     document.head.appendChild(artaudScript);
@@ -1717,7 +1762,7 @@
     const batailleScript=document.createElement('script');
     batailleScript.src='./atlas3-bataille.js';batailleScript.async=true;
     batailleScript.onload=()=>{
-      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'||/^atlas3\/(?:bibliotheque|carte|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
+      if(typeof current==='function'&&(String(current()).split('/').slice(0,3).join('/')==='atlas3/recherche/bataille'||/^atlas3\/(?:bibliotheque|carte|notions|territoire\/|route\/|laboratoire)/.test(String(current())))&&typeof render==='function')render();
     };
     batailleScript.onerror=()=>console.warn('Atlas 3 : dossier Bataille indisponible.');
     document.head.appendChild(batailleScript);
