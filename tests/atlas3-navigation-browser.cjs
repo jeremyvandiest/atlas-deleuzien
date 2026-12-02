@@ -53,6 +53,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    await page.waitForFunction(route=>current()===route, targetRoute);
    await page.locator('.a3n-nectar').waitFor({state:'visible'});
    assert.equal(await page.locator('.a3n-nectar').count(),1);
+  await visit('atlas3/pratiques');
+  const practices=await page.evaluate(()=>Atlas3Reader.practiceCatalogue());
+  assert.equal(new Set(practices.map(p=>p.key)).size,practices.length);
+  assert.equal(practices.filter(p=>p.kind==='quotidien').length,15);
+  assert.equal(practices.filter(p=>p.kind==='scene').length,7);
+  assert.equal(practices.filter(p=>p.kind==='image').length,5);
+  assert.ok(practices.filter(p=>p.kind==='atelier').length>=40);
+  assert.equal(await page.locator('[data-a3-practice]').count(),practices.length);
+  await page.locator('#a3n-practice-query').fill('zzzzzzzzzzzz');
+  assert.equal(await page.locator('[data-a3-practice]:not([hidden])').count(),0);
+  await page.locator('#a3n-practice-query').fill('');
+  await page.locator('#a3n-practice-kind').selectOption('scene');
+  assert.equal(await page.locator('[data-a3-practice]:not([hidden])').count(),7);
+  await page.locator('#a3n-practice-kind').selectOption('');
+  for(const width of [320,390,768,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,'practice overflow '+width);
+  }
+  for(const p of practices){
+    await visit('atlas3/pratiques');
+    await page.locator('[data-a3-practice-key="'+p.key+'"]').click();
+    await page.waitForFunction(route=>current()===route,p.route);
+    await page.waitForFunction(()=>!!document.activeElement?.closest('.a3r-wrap'));
+    if(p.target)assert.ok(await page.locator('[id="'+p.target+'"]').count(),p.key);
+    if(p.heading)assert.ok(await page.evaluate(h=>[...document.querySelectorAll('.a3r-wrap h2,.a3r-wrap h3,.a3r-wrap h4,.a3r-wrap summary')].some(el=>el.textContent.trim()===h),p.heading),p.key);
+  }
   for(const id of ['eprouver','elucider','rencontrer','imaginer','transformer','creer']){
    await visit('atlas3/territoire/'+id);assert.ok(await page.locator('.a3n-entry').count()>0);
   }
