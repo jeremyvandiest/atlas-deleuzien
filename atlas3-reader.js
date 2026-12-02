@@ -610,13 +610,10 @@
 
   function enquiry(id){
     const ed=edition15(),route=ed&&ed.enquiries.find(x=>x.id===id);if(!route)return missing();
-    const rows=route.steps.map((step,i)=>
-      '<li class="a3r-course-step"><div class="a3r-course-step-index">'+String(i+1).padStart(2,'0')+'</div><div><h3>'+e(step[1])+'</h3><p>'+e(step[2])+'</p>'+btn(step[0],'Ouvrir cette étape','a3r-action')+'</div></li>'
-    ).join('');
     const kind=id==='e01'?'ENQUÊTE · SENTIR ET JOUER':'ENQUÊTE SUR LES FORMES';
     const body='<div class="a3r-wrap">'+crumb(id==='e01'?'Enquête transversale':'Enquête sur les formes')+'<header class="a3r-hero"><div class="a3r-eyebrow">'+kind+'</div>'+
       '<h1>'+e(route.title)+'</h1><p>'+e(route.question)+'</p></header><p class="a3r-v15-lead">'+e(route.intro)+'</p>'+
-      '<ol class="a3r-course-steps">'+rows+'</ol>'+editorialExpansion(id)+'<p class="a3r-v15-guard"><strong>Pour préciser :</strong> '+e(route.limit)+'</p>'+
+      editorialExpansion(id)+'<p class="a3r-v15-guard"><strong>Pour préciser :</strong> '+e(route.limit)+'</p>'+
       btn('atlas3','Revenir à Atlas 3')+'</div>';
     return shell(body,{title:'Atlas 3 · '+route.title,sub:'Enquête sur les formes'});
   }
@@ -642,10 +639,9 @@
       const body='<div class="a3r-wrap">'+crumb('Eidogonie')+'<header class="a3r-hero"><h1>'+e(c.title)+'</h1><p>'+e(c.question)+'</p></header>'+section('Découvrir','<p>'+e(c.example)+'</p>')+section('Comprendre',c.body.map(x=>'<p>'+e(x)+'</p>').join(''))+section('Éprouver · '+p.title,'<ol>'+p.steps.map(x=>'<li>'+e(x)+'</li>').join('')+'</ol><p><strong>Retour :</strong> '+e(p.review)+'</p>')+section('Notions à explorer','<div class="a3r-mini-links">'+eidTerms(c.terms)+'</div>')+section('Approfondir','<div class="a3r-mini-links">'+eidAuthors(c.authors)+(['invention','milieu','oeuvre'].includes(c.id)?simondonLink():'')+(['image','invention','oeuvre'].includes(c.id)?vonfranzLink()+hillmanLink():'')+(['image','invention','milieu','oeuvre'].includes(c.id)?michauxLink():'')+'</div>')+back+'</div>';
       return shell(body,{title:'Eidogonie · '+c.title});
     }
-    const cards=eidogonie.chapters.map(c=>'<section class="a3r-part"><h3>'+e(c.title)+'</h3><p>'+e(c.question)+'</p>'+btn(eidPath+'/'+c.id,'Explorer')+'</section>').join('');
     const groups=[['Image et invention','EID'],['Subjectivation et milieu','GUA'],['Imagination et poésie','BAC']].map(([title,prefix])=>'<h3>'+e(title)+'</h3><div class="a3r-mini-links">'+eidTerms(eidogonie.notices.filter(t=>t.id.startsWith(prefix)).map(t=>t.id))+'</div>').join('');
     const sources=eidogonie.sources.map(([a,t,url])=>'<li><a href="'+e(url)+'" target="_blank" rel="noopener noreferrer">'+e(a+' — '+t)+'</a></li>').join('');
-    const body='<div class="a3r-wrap">'+crumb('Eidogonie')+'<header class="a3r-hero"><h1>Eidogonie — de l’image à l’œuvre</h1><p>Une enquête sur la naissance, les transformations et la puissance des images et des formes. Les cinq problèmes se croisent : aucun ordre de lecture n’est imposé.</p></header>'+section('Explorer les cinq problèmes','<div class="a3r-part-grid">'+cards+'</div>')+section('Les 22 notions transversales',groups)+section('Genèse, dynamique et travail des images',sternLink()+simondonLink()+vonfranzLink()+hillmanLink()+michauxLink())+section('Les dossiers fondateurs','<div class="a3r-mini-links">'+eidAuthors(['ansa','gendlin','winnicott','jung','jodorowsky','mchekhov','lecoq'])+'</div>')+'<details class="a3r-section"><summary>Textes et chemins de lecture</summary><p>Les sources ont été travaillées par passages ciblés. Les introductions et ouvrages ne sont pas tous collationnés intégralement ; les partitions sont des créations pédagogiques d’Atlas.</p><ul>'+sources+'</ul></details>'+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
+    const body='<div class="a3r-wrap">'+crumb('Eidogonie')+'<header class="a3r-hero"><h1>Eidogonie — de l’image à l’œuvre</h1><p>Une enquête sur la naissance, les transformations et la puissance des images et des formes. Les cinq problèmes se croisent : aucun ordre de lecture n’est imposé.</p></header>'+section('Les 22 notions transversales',groups)+section('Genèse, dynamique et travail des images',sternLink()+simondonLink()+vonfranzLink()+hillmanLink()+michauxLink())+section('Les dossiers fondateurs','<div class="a3r-mini-links">'+eidAuthors(['ansa','gendlin','winnicott','jung','jodorowsky','mchekhov','lecoq'])+'</div>')+'<details class="a3r-section"><summary>Textes et chemins de lecture</summary><p>Les sources ont été travaillées par passages ciblés. Les introductions et ouvrages ne sont pas tous collationnés intégralement ; les partitions sont des créations pédagogiques d’Atlas.</p><ul>'+sources+'</ul></details>'+btn('atlas3','Revenir au Théâtre du sentir')+'</div>';
     return shell(body,{title:'Atlas 3 · Eidogonie'});
   }
 
@@ -1448,7 +1444,7 @@
     return a3Frame(t[1]+' — '+t[2],t[3],'<p>Chaque dossier conserve sa pensée propre. Les liens ne constituent ni une doctrine commune ni une succession obligatoire.</p>'+a3Rows(rows)+btn('atlas3/carte','Revenir à la cartographie'));
   }
   function a3Initiation(){
-    const parts=data.parts.map(part=>'<section class="a3n-group"><h2>'+e(part.title)+'</h2><p>'+e(part.introduction)+'</p><ol class="a3n-chapters">'+part.chapters.map(id=>'<li>'+btn(chapterPath(id),String(chapterMap[id].number).padStart(2,'0')+' · '+chapterMap[id].title)+'</li>').join('')+'</ol></section>').join('');
+    const parts=data.parts.map(part=>'<section class="a3n-group"><h2>'+e(part.title)+'</h2><p>'+e(part.introduction)+'</p></section>').join('');
     return a3Frame('Le parcours fondateur','Quinze chapitres, cinq parties. Découvrir l’expérience, les rôles, la mémoire, le jeu et la rencontre.',parts);
   }
   const a3CrossRoutes=[
@@ -1474,7 +1470,7 @@
     return out;
   }
   const a3JourneyKey='atlas3-journey-v1';
-  let a3JourneyMemory={active:'',plans:{}};
+  let a3JourneyMemory={active:'',last:'',plans:{}};
   function a3JourneyState(){
     try{const raw=localStorage.getItem(a3JourneyKey);if(raw){const parsed=JSON.parse(raw);if(parsed&&typeof parsed.active==='string'&&parsed.plans&&typeof parsed.plans==='object'&&!Array.isArray(parsed.plans))a3JourneyMemory=parsed;}}catch(_){}
     return a3JourneyMemory;
@@ -1492,7 +1488,7 @@
     const plan=a3JourneyCatalogue().find(p=>p.path===planPath);if(!plan)return;
     const state=a3JourneyState(),record=a3JourneyRecord(state,plan);
     const target=plan.steps.some(s=>s.path===stepPath)?stepPath:a3JourneyResumeTarget(plan,record);
-    record.cursor=target;state.active=plan.path;state.plans[plan.path]=record;a3JourneySave(state);
+    record.cursor=target;state.active=plan.path;state.last=plan.path;state.plans[plan.path]=record;a3JourneySave(state);
     if(String(current())===target){render();return;}go(target);
   }
   function a3JourneyPause(){const state=a3JourneyState();state.active='';a3JourneySave(state);render();}
@@ -1527,13 +1523,13 @@
     if(plan)return html.replace(header,(_,head)=>head+a3JourneyOverview(plan));
     const state=a3JourneyState(),active=plans.find(p=>p.path===state.active);if(!active||!active.steps.some(s=>s.path===path))return html;
     const record=a3JourneyRecord(state,active);record.cursor=path;state.plans[active.path]=record;a3JourneySave(state);
-    const panel='<aside class="a3n-journey-panel" data-a3-journey-step aria-label="Navigation du parcours">'+a3JourneyStepInner(active,path,record)+'</aside>';
+    const panel='<aside class="a3n-journey-panel" data-a3-journey-step data-a3-journey-path="'+e(path)+'" aria-label="Navigation du parcours">'+a3JourneyStepInner(active,path,record)+'</aside>';
     return html.replace(header,(_,head)=>head+panel).replace('</main>',panel+'</main>');
   }
   function a3JourneyHubResume(){
     const plans=a3JourneyCatalogue(),state=a3JourneyState();
     const active=plans.find(p=>p.path===state.active);
-    const recent=active||plans.find(p=>{const r=a3JourneyRecord(state,p);return r.cursor||r.done.length;});
+    const recent=active||plans.find(p=>p.path===state.last)||plans.find(p=>{const r=a3JourneyRecord(state,p);return r.cursor||r.done.length;});
     if(!recent)return '';
     const record=a3JourneyRecord(state,recent);
     return '<section class="a3n-journey-resume"><h2>Reprendre un parcours</h2><p>'+e(recent.title)+'</p>'+a3JourneyProgress(recent,record)+a3JourneyButton(recent,'','Continuer le parcours','a3r-action')+btn(recent.path,'Voir les étapes')+'</section>';
@@ -1547,7 +1543,7 @@
   function a3Route(id){
     const r=a3CrossRoutes.find(x=>x[0]===id);if(!r)return missing();
     const rows=a3Catalogue();
-    return a3Frame(r[1],r[2],'<p>Cheminement proposé : lire les différences entre ces pensées, sans les confondre. Les confrontations détaillées restent dans les dossiers.</p>'+a3Rows(r[3].map(id=>rows.find(x=>x.id===id)).filter(Boolean))+(id==='liberte'?btn('atlas3/orientation','Confronter au sol philosophique'):'')+btn('atlas3/routes','Revenir aux routes'));
+    return a3Frame(r[1],r[2],'<p>Cheminement proposé : lire les différences entre ces pensées, sans les confondre. Les confrontations détaillées restent dans les dossiers.</p>'+'<details class="a3r-v15-library"><summary>Consulter les dossiers et leurs notions</summary>'+a3Rows(r[3].map(id=>rows.find(x=>x.id===id)).filter(Boolean))+'</details>'+(id==='liberte'?btn('atlas3/orientation','Confronter au sol philosophique'):'')+btn('atlas3/routes','Revenir aux routes'));
   }
 
   // V10.83 : index de propositions existantes, sans réécriture ni duplication des protocoles.
@@ -1729,8 +1725,7 @@
   function parcours(id){
     const r=guide.routes.find(x=>x.id===id);
     if(!r)return missing();
-    const steps=r.stops.map((s,i)=>`<li class="a3r-course-step"><div class="a3r-course-step-index">${String(i+1).padStart(2,'0')}</div><div><h3>${e(s.label)}</h3><p>${e(s.note)}</p>${btn(s.path,'Entrer dans cette étape','a3r-action')}</div></li>`).join('');
-    const body=`<div class="a3r-wrap">${crumb('Parcours facultatif')}<header class="a3r-hero"><div class="a3r-eyebrow">PARCOURS D'EXPÉRIENCE · ${r.stops.length} ÉTAPES</div><h1>${e(r.title)}</h1><p>${e(r.question)}</p></header><div class="a3r-course-intro"><p>${e(r.introduction)}</p><p>Aucune étape n'est obligatoire. Il ne s'agit ni d'un test ni d'un programme de transformation.</p></div><ol class="a3r-course-steps">${steps}</ol>${btn('atlas3','Revenir au Théâtre du sentir')}</div>`;
+    const body=`<div class="a3r-wrap">${crumb('Parcours facultatif')}<header class="a3r-hero"><div class="a3r-eyebrow">PARCOURS D'EXPÉRIENCE · ${r.stops.length} ÉTAPES</div><h1>${e(r.title)}</h1><p>${e(r.question)}</p></header><div class="a3r-course-intro"><p>${e(r.introduction)}</p><p>Aucune étape n'est obligatoire. Il ne s'agit ni d'un test ni d'un programme de transformation.</p></div>${btn('atlas3','Revenir au Théâtre du sentir')}</div>`;
     return shell(body,{title:'Atlas 3 · '+r.title,sub:'Parcours libre'});
   }
   function salon(){
