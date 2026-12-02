@@ -1815,7 +1815,7 @@
     "chain": "Ligne du dehors → forces / singularités → diagramme / pouvoir → actualisation dans les strates (visible et énonçable) ; simultanément, le dehors peut se plier en rapport à soi (subjectivation)."
   },
   "work-artaud-theatre": {
-    "source": "Guide Atlas existant, §1–13 ; matrice LOCK indépendante non retrouvée",
+    "source": "Guide Atlas existant, §1–13",
     "lead": "La trajectoire du guide : rendre au théâtre une efficacité réelle sur la vie et la sensibilité.",
     "tables": [
       {
@@ -1916,7 +1916,7 @@
     "chain": "Culture séparée → crise → langage de scène → double → défixation → cruauté → programme technique → mythe → athlétisme affectif."
   },
   "work-royaumont": {
-    "source": "Guide Atlas existant, Architecture du volume ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, Architecture du volume",
     "lead": "Un champ de confrontations, non une doctrine commune. Les contradictions entre lectures font partie de la machine.",
     "tables": [
       {
@@ -1977,7 +1977,7 @@
     "chain": "Interventions, discussions, confrontations et sélection deleuzienne : garder les régimes locaux distincts. Les discussions non publiées ne sont pas reconstituées."
   },
   "work-spinoza": {
-    "source": "Guide Atlas existant, §3 Architecture — descente ontologique et remontée éthique ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, §3 Architecture — descente ontologique et remontée éthique",
     "lead": "Deux mouvements inverses et complémentaires sur un même plan d’immanence.",
     "tables": [
       {
@@ -2112,7 +2112,7 @@
     "chain": "L’ontologie descend jusqu’aux rencontres ; l’éthique remonte des rencontres vers l’adéquation. Deux directions d’un seul plan d’immanence."
   },
   "work-foucault-archeologie": {
-    "source": "Guide Atlas existant, §0–8 ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, §0–8",
     "lead": "Décrire les règles historiques des pratiques discursives sans présupposer une origine cachée.",
     "tables": [
       {
@@ -2200,7 +2200,7 @@
     "chain": "Suspendre les unités → décrire les dispersions → règles de formation → énoncé → archive et transformations → savoir et seuils de scientificité."
   },
   "work-ao": {
-    "source": "Guide Atlas existant, §0 La machine entière ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, §0 La machine entière",
     "lead": "Six problèmes articulés, non une simple chaîne de mots.",
     "tables": [
       {
@@ -2283,7 +2283,7 @@
     "chain": "Production sociale et désirante : une même production saisie sous deux régimes."
   },
   "work-bacon": {
-    "source": "Guide Atlas existant, §0 Une machine picturale ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, §0 Une machine picturale",
     "lead": "Sortir de la narration sans couper la peinture de la sensation.",
     "tables": [
       {
@@ -2391,7 +2391,7 @@
     "chain": "Figure → sensation → corps intensif → forces → rythme → diagramme → modulation → couleur → haptique. Le diagramme ne constitue pas le tableau entier."
   },
   "work-baudrillard": {
-    "source": "Guide Atlas existant, Les circuits formels et carte des 18 chapitres ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, Les circuits formels et carte des 18 chapitres",
     "lead": "Les essais communiquent par reprises, variations et passages à la limite, non par déduction linéaire.",
     "tables": [
       {
@@ -2491,7 +2491,7 @@
     ]
   },
   "work-pli": {
-    "source": "Guide Atlas existant, §2–3 ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, §2–3",
     "lead": "Une opération, le pli, change de régime dans la matière, l’âme, l’événement, la perception et l’harmonie.",
     "tables": [
       {
@@ -2592,7 +2592,7 @@
     "chain": "Pli → inflexion → variation → objectile → point de vue → superjet → monade → inclusion → monde → événement → perception → corps → harmonie → Néo-baroque."
   },
   "work-cc": {
-    "source": "Guide Atlas existant, Carte des 17 chapitres ; matrice indépendante non retrouvée",
+    "source": "Guide Atlas existant, Carte des 17 chapitres",
     "lead": "L’écriture travaille la vie, la langue et la pensée. Les ensembles fonctionnels ne sont pas des parties écrites par Deleuze.",
     "tables": [
       {
@@ -2663,11 +2663,20 @@
     const map=lockedMaps[page];if(!map)return null;
     const id='a1-lock-'+page;
     const at=prefix=>headings.find(h=>h.title===prefix||h.title.startsWith(prefix+' '));
+    if(page==='work-es'){
+      const momentPattern=/<article class="moment"><div class="moment-head"><div class="moment-no">(\d+)<\/div>/g;
+      const numbers=[...html.matchAll(momentPattern)].map(m=>Number(m[1]));
+      if(numbers.length===14&&new Set(numbers).size===14&&numbers.every(n=>n>=1&&n<=14)){
+        html=html.replace(momentPattern,(m,n)=>m.replace('<article class="moment">','<article class="moment" id="a1-es-moment-'+n+'">'));
+        for(const n of numbers)headings.push({title:'Moment '+n,id:'a1-es-moment-'+n});
+        html=html.replace(/(<article class="moment" id="a1-es-moment-\d+">)/g,'$1<button type="button" class="a1matrix-back" data-a1-anchor="'+id+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>');
+      }
+    }
     const jump=(h,label)=>'<button type="button" class="a1matrix-jump" data-a1-anchor="'+safe(h.id)+'" aria-label="'+safe(h.title)+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label||h.title)+'</button>';
     const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
     if(prefixes.some(x=>!at(x)))return null;
     const targets=new Set(prefixes.map(x=>at(x).id));
-    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. Sur petit écran, le tableau se parcourt horizontalement.</p>'+map.tables.map(table).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
