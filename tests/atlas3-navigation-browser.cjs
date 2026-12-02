@@ -47,8 +47,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,'concept overflow '+width);
   }
   await page.locator('.a3n-concept-entry summary').first().click();
-  await page.locator('.a3n-concept-entry[open] button').first().click();
-  assert.equal(await page.locator('.a3n-nectar').count(),1);
+  const conceptTarget=page.locator('.a3n-concept-entry[open] button').first();
+   const targetRoute=(await conceptTarget.getAttribute('onclick')).match(/go\('([^']+)'\)/)[1];
+   await conceptTarget.click();
+   await page.waitForFunction(route=>current()===route, targetRoute);
+   await page.locator('.a3n-nectar').waitFor({state:'visible'});
+   assert.equal(await page.locator('.a3n-nectar').count(),1);
   for(const id of ['eprouver','elucider','rencontrer','imaginer','transformer','creer']){
    await visit('atlas3/territoire/'+id);assert.ok(await page.locator('.a3n-entry').count()>0);
   }
