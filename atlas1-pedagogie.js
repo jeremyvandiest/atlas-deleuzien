@@ -773,6 +773,480 @@
   }
 };
 
+  Object.assign(lockedMaps,{
+  "work-kant": {
+    "source": "La philosophie critique de Kant · Tableaux et guide de lecture, §3",
+    "lead": "Comparer les trois Critiques selon une même série de questions : quelle faculté légifère, sur quel domaine, avec quel résultat ?",
+    "tables": [
+      {
+        "caption": "Tableau comparatif central des trois Critiques — formulations condensées du guide",
+        "cols": [
+          "Aspect",
+          "Critique de la Raison pure",
+          "Critique de la Raison pratique",
+          "Critique du Jugement"
+        ],
+        "rows": [
+          [
+            [
+              "Faculté (1er sens) rendue supérieure",
+              "Faculté de connaître.",
+              "Faculté de désirer.",
+              "Sentiment de plaisir et de peine."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Intérêt de la raison",
+              "Spéculatif : phénomènes, non choses en soi.",
+              "Pratique : la raison pratique est intéressée.",
+              "Aucun intérêt déterminant propre dans le jugement esthétique ; médiation entre spéculatif et pratique."
+            ],
+            [
+              "3.",
+              "4."
+            ]
+          ],
+          [
+            [
+              "Instance de détermination / législation",
+              "Entendement.",
+              "Raison pure pratique.",
+              "Jugement réfléchissant : héautonomie, législation sur sa propre manière de réfléchir."
+            ],
+            [
+              "3.",
+              "4."
+            ]
+          ],
+          [
+            [
+              "Domaine soumis",
+              "Phénomènes uniquement.",
+              "Êtres libres comme choses en soi, causalité nouménale.",
+              "Aucun objet propre dans le jugement esthétique : accord subjectif des facultés."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Imagination",
+              "Synthèse et schématisation sous l’entendement.",
+              "Pas de rôle direct : type de la loi naturelle utilisé par analogie.",
+              "Beau : libre réflexion de la forme ; sublime : rencontre de sa limite."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Entendement",
+              "Légifère par catégories a priori sur les phénomènes.",
+              "Juge par comparaison, symbolise la loi morale par un type.",
+              "Esthétique : libre accord avec l’imagination ; téléologie : concepts conformes aux Idées de la raison."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Raison",
+              "Idées régulatrices, maximum d’unité systématique.",
+              "Légifère : loi morale comme forme universelle.",
+              "Sublime : rapport discordant avec l’imagination ; téléologie : fin naturelle."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Produit / résultat",
+              "Connaissance, expérience possible.",
+              "Action morale, réalité objective pratique de la liberté.",
+              "Beau, sublime, jugement de fin naturelle."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Sens commun",
+              "Logique : accord présumé sous l’entendement.",
+              "Moral : accord présumé sous la raison.",
+              "Esthétique : genèse de l’accord libre dont les autres sont des déterminations."
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Illusion / usage illégitime",
+              "Prétendre connaître les choses en soi.",
+              "Confondre contentement intellectuel et plaisir sensible.",
+              "Soumettre le jugement esthétique à un concept déterminé."
+            ],
+            [
+              "6."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Les deux premières Critiques présupposent l’accord des facultés ; la troisième en pose le problème génétique. Les régimes ne se succèdent pas comme trois stades."
+  },
+  "work-bergson": {
+    "source": "Le Bergsonisme · Tableaux et guide de lecture, §2–3",
+    "lead": "Cinq chapitres par approfondissement : chaque acquis fait naître la difficulté qui rend le chapitre suivant nécessaire.",
+    "tables": [
+      {
+        "caption": "Tableau synoptique des cinq chapitres",
+        "cols": [
+          "Chapitre",
+          "Problème",
+          "Opération",
+          "Distinctions",
+          "Acquis",
+          "Pourquoi le suivant ?"
+        ],
+        "rows": [
+          [
+            [
+              "I — L’intuition comme méthode",
+              "Comment faire de l’intuition une méthode précise ?",
+              "Poser les vrais problèmes ; diviser les mixtes ; recouper les lignes ; penser en durée.",
+              "Vrai/faux problème ; nature/degré ; durée/espace.",
+              "Méthode problématisante, différenciante, temporalisante.",
+              "Déterminer positivement la durée que la méthode suppose."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "II — La durée comme donnée immédiate",
+              "Quel type de multiplicité est la durée ?",
+              "Distinguer multiplicité numérique et qualitative ; reprendre mouvement et division.",
+              "Actuel/virtuel ; quantitatif/qualitatif ; espace/durée.",
+              "Multiplicité virtuelle qui se divise en changeant de nature.",
+              "Montrer son extension ontologique : la mémoire."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "III — La mémoire comme coexistence virtuelle",
+              "Comment la durée devient-elle mémoire en fait ? Où est le passé ?",
+              "Distinguer passé et présent en nature ; installer le passé en soi ; décrire l’actualisation du souvenir.",
+              "Passé/présent ; souvenir pur/image-souvenir ; mémoire-souvenir/mémoire-contraction.",
+              "Le passé est ontologique et virtuel ; ses niveaux coexistent.",
+              "Plusieurs durées ou un seul Temps ?"
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "IV — Une ou plusieurs durées ?",
+              "Comment concilier pluralité des rythmes et unité du Temps ?",
+              "Étendre la coexistence virtuelle à l’univers ; distinguer flux réels et temps symboliques ; reconstruire le monisme.",
+              "Pluralisme/monisme ; actuel/virtuel ; simultanéité symbolique/des flux.",
+              "Degrés de détente-contraction coexistant virtuellement dans un Temps unique.",
+              "Expliquer les différences actuelles de nature à partir du monisme virtuel."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "V — L’élan vital comme mouvement de la différenciation",
+              "Comment le virtuel devient-il des formes actuelles hétérogènes ?",
+              "Retrouver le dualisme comme produit de l’actualisation ; penser l’évolution comme divergence créatrice.",
+              "Possible/virtuel ; réalisation/actualisation ; identité/divergence.",
+              "La vie = virtualité s’actualisant en se différenciant ; actualiser est créer.",
+              "L’homme peut, sous certaines conditions, devenir adéquat au mouvement créateur."
+            ],
+            [
+              "7."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Intuition → durée → mémoire → coexistence virtuelle → monisme du Temps → actualisation / différenciation → création."
+  },
+  "work-dr": {
+    "source": "Différence et répétition · V6.1 Matrice intégrale différentielle, §0",
+    "lead": "Neuf moments de la machine génétique. Distinguer renversement, genèse et généalogie ; une flèche n’est pas un faux duel.",
+    "tables": [
+      {
+        "caption": "La machine en une page",
+        "cols": [
+          "Moment",
+          "Question",
+          "Transformation"
+        ],
+        "rows": [
+          [
+            [
+              "Répétition",
+              "Qu’est-ce qui se répète si ce n’est pas le Même ?",
+              "Généralité → singularité → répétition comme différence en acte."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Différence",
+              "Comment penser la différence sans identité préalable ?",
+              "Représentation → univocité → affirmation → simulacre."
+            ],
+            [
+              "2.",
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Temps",
+              "Comment la répétition constitue-t-elle le temps et le sujet ?",
+              "Habitus → Mnémosyne → forme vide du temps / avenir."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Inconscient",
+              "Comment la répétition agit-elle psychiquement ?",
+              "Liaison → objet virtuel → Éros → déplacement/déguisement → Thanatos."
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Pensée",
+              "Pourquoi pense-t-on ?",
+              "Récognition → rencontre → signe → discordance des facultés → problème."
+            ],
+            [
+              "9.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Idée",
+              "Qu’est-ce qu’un problème réel ?",
+              "dx/dy → rapports → singularités → multiplicité virtuelle."
+            ],
+            [
+              "11."
+            ]
+          ],
+          [
+            [
+              "Actualisation",
+              "Comment le virtuel devient-il actuel ?",
+              "Différentiation → intensité → individuation → dramatisation → différenciation."
+            ],
+            [
+              "12.",
+              "14.",
+              "15."
+            ]
+          ],
+          [
+            [
+              "Sensible",
+              "Qu’est-ce qui produit qualités et étendues ?",
+              "Intensité impliquée → explication extensive → illusion d’annulation."
+            ],
+            [
+              "13."
+            ]
+          ],
+          [
+            [
+              "Ontologie",
+              "Qu’est-ce qui revient ?",
+              "Simulacre → troisième répétition → éternel retour → être univoque du devenir."
+            ],
+            [
+              "16."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "La différence produit les identités ; la répétition n’est pas retour de l’identique. Les flèches de ce repère condensé ne désignent pas toutes un même rapport causal."
+  },
+  "work-masoch": {
+    "source": "Présentation de Sacher-Masoch · Matrice intégrée V3 LOCK, §0",
+    "lead": "Deux structures irréductibles : des effets matériellement semblables ne prouvent pas une genèse commune.",
+    "tables": [
+      {
+        "caption": "Le livre en une machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            [
+              "Clinique / littérature",
+              "Pourquoi repartir de Sade et Masoch ?",
+              "La littérature isole des signes et construit des tableaux symptomatologiques avant toute étiologie."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Langage",
+              "Comment chaque monde parle-t-il ?",
+              "Sade : démonstration impersonnelle. Masoch : persuasion, dialectique, éducation du bourreau."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Négatif",
+              "Quelle opération porte le désir ?",
+              "Sade : négation. Masoch : dénégation et suspens."
+            ],
+            [
+              "4.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Temps / répétition",
+              "Comment répètent-ils ?",
+              "Sade : accélération quantitative. Masoch : attente et suspension qualitative."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Esthétique",
+              "Quel milieu sensible ?",
+              "Sade : apathie anti-sentimentale. Masoch : froid qui spiritualise la sentimentalité."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Juridique",
+              "Quel rapport à la loi ?",
+              "Sade : institution et ironie. Masoch : contrat et humour."
+            ],
+            [
+              "11.",
+              "12."
+            ]
+          ],
+          [
+            [
+              "Famille / symbolique",
+              "Quelle figure domine ?",
+              "Sade : inflation du père, négation de la mère. Masoch : mère orale, père symboliquement annulé."
+            ],
+            [
+              "8.",
+              "19."
+            ]
+          ],
+          [
+            [
+              "Mythe / rite",
+              "Que vise le masochisme ?",
+              "Seconde naissance parthénogénétique : abolir la ressemblance du père."
+            ],
+            [
+              "13.",
+              "14.",
+              "15."
+            ]
+          ],
+          [
+            [
+              "Freud",
+              "Pourquoi l’unité sado-masochiste échoue-t-elle ?",
+              "Les transformations supposées exigent des coupures, désexualisations et resexualisations différentes."
+            ],
+            [
+              "16."
+            ]
+          ],
+          [
+            [
+              "Pulsion de mort",
+              "Qu’est-ce qui fonde la répétition ?",
+              "Éros fonde le principe de plaisir par liaison ; Thanatos reste sans-fond, pensé chez Sade, imaginé chez Masoch."
+            ],
+            [
+              "17.",
+              "18.",
+              "20."
+            ]
+          ],
+          [
+            [
+              "Conclusion",
+              "Sont-ils convertibles ?",
+              "Non : structures incompossibles. Les ressemblances sont des syndromes grossiers, non des mécanismes communs."
+            ],
+            [
+              "21."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Symptômes / signes d’abord → mécanismes ensuite → étiologie seulement après. Le tableau différentiel des onze différences se retrouve dans la section 21.",
+    "extra": [
+      [
+        "21.",
+        "Matrice canonique — les onze différences"
+      ]
+    ]
+  }
+});
   function restoreLockedMap(page,html,headings,supplement){
     const map=lockedMaps[page];if(!map)return null;
     const id='a1-lock-'+page;
