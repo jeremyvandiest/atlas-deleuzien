@@ -70,3 +70,12 @@
 .a1matrix-rowlinks .a1matrix-jump{margin:0;min-height:44px}
 .a1matrix-chain{border-left:3px solid #6d8d80;padding:10px 12px;background:#f3f5ec;color:#29474c;font:600 14px/1.7 system-ui,sans-serif}
 @media(max-width:600px){.a1matrix-standard{min-width:570px}.a1matrix-standard.a1matrix-cols-2{min-width:0}.a1matrix-standard.a1matrix-cols-2 th:first-child{min-width:76px}}
+
+/* Large matrices: retain readable columns rather than compressing the relations. */
+.a1matrix-standard.a1matrix-cols-4{min-width:800px}
+.a1matrix-standard.a1matrix-cols-6{min-width:1180px}
+.a1matrix-standard.a1matrix-cols-6 th:first-child{min-width:170px}
+.a1matrix-standard.a1matrix-cols-6 td{min-width:165px}
+.a1matrix-standard th[scope="row"]{position:sticky;left:0;z-index:1;background:inherit;box-shadow:1px 0 0 #cfc9bd}
+.a1matrix-standard thead th:first-child{position:sticky;left:0;z-index:2}
+@media(max-width:600px){.a1matrix-standard.a1matrix-cols-4{min-width:800px}.a1matrix-standard.a1matrix-cols-6{min-width:1180px}}
