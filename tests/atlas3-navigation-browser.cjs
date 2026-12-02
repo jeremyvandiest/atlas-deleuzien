@@ -39,7 +39,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    await visit(r.route);
    assert.equal(await page.locator('.a3n-nectar').count(),1,r.id);
    assert.equal(await page.locator('.a3n-thought').textContent(),await page.evaluate(id=>window.ATLAS3_NECTAR[id][1],r.id));
-   await page.locator('.a3n-reading-links button').nth(1).click();
+   for(const width of [320,390,768,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.equal(await page.locator('.a3n-nectar').evaluate(el=>el.scrollWidth>el.clientWidth+2),false,'nectar overflow '+r.id+' '+width);
+    assert.ok(await page.locator('#a3n-index-toggle').evaluate(el=>el.getBoundingClientRect().height>=44),'small control '+r.id+' '+width);
+   }
+   assert.ok(await page.locator('.a3n-related button').count()>0,'territory links '+r.id);
+   await page.locator('#a3n-index-toggle').click();
+   assert.equal(await page.locator('#a3n-index-toggle').getAttribute('aria-expanded'),'true',r.id);
+   const filter=page.locator('#a3n-index-filter');
+   await filter.fill('zzzzzzzzzzzzzzzz');
+   assert.equal(await page.locator('#a3n-reading-index li:not([hidden])').count(),0,r.id);
+   await filter.fill('');
+   assert.ok(await page.locator('#a3n-reading-index li:not([hidden])').count()>0,r.id);
+   await page.setViewportSize({width:390,height:900});
+   await page.screenshot({path:'navigation-dossier-'+r.id+'-390.png'});
+   await page.setViewportSize({width:1280,height:900});
    assert.ok(await page.locator('#a3n-reading-index button').count()>0,'empty index '+r.id);
    await page.locator('#a3n-reading-index button').first().click();
    assert.ok(await page.evaluate(()=>document.activeElement?.closest('.a3r-wrap')!==null),'focus '+r.id);
