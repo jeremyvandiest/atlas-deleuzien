@@ -13,6 +13,1504 @@
     return '<button type="button" class="a1ped-link" onclick="go(\''+safe(p)+'\')">'+safe(title)+'</button>';
   }).join('');
   const intro=(label,txt)=>'<div class="a1ped-level"><div class="a1ped-level-title">'+label+'</div><p>'+safe(txt)+'</p></div>';
+
+  // Nietzsche : restaurer la matrice LOCK à la première place, sans réécrire le corpus.
+  // Les cellules proviennent de la carte historique ; le tableau HTML conserve leurs liens.
+  function restoreNietzsche(html, headings, supplement){
+    const sections=[...html.matchAll(/<section\b[^>]*>[\s\S]*?<\/section>/g)];
+    const section=sections.find(m=>/class="nietzsche-matrix"/.test(m[0]));
+    if(!section)return null;
+    const matrix=section[0].match(/<div class="nietzsche-matrix">[\s\S]*?(?=<div class="callout atlas-internal-note">)/);
+    if(!matrix)return null;
+    const cells=[...matrix[0].matchAll(/<div class="nm-row">([\s\S]*?<div class="nm-quality">[\s\S]*?<\/div>)<\/div>/g)].map(m=>[...m[1].matchAll(/<div(?: class="nm-quality")?><span class="nm-label">[\s\S]*?<\/span>([\s\S]*?)<\/div>/g)].map(x=>x[1]));
+    if(cells.length!==7||cells.some(row=>row.length!==6))return null;
+    const heads=[...matrix[0].matchAll(/<div class="nm-type-head">([\s\S]*?)<\/div>/g)].map(x=>x[1]);
+    if(heads.length!==2)return null;
+    const at=n=>headings.find(h=>h.title.startsWith(n+'. '))?.id;
+    const jump=(n,label)=>at(n)?'<button type="button" class="a1matrix-jump" data-a1-anchor="'+safe(at(n))+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label)+'</button>':'';
+    const rowTargets=[7,7,9,8,8,8,10];
+    const group=(start,end,k)=>{
+      const quality=cells[start][5];
+      return '<tbody class="a1matrix-'+k+'">'+cells.slice(start,end).map((row,i)=>{
+        const type=i===0?'<th scope="rowgroup" rowspan="'+(end-start)+'" class="a1matrix-type">'+heads[k==='active'?0:1].split(' · ')[0]+'</th>':'';
+        const q=i===0?'<td rowspan="'+(end-start)+'" class="a1matrix-quality">'+quality+'</td>':'';
+        return '<tr>'+type+'<th scope="row">'+row[1]+jump(rowTargets[start+i],'Lire')+'</th><td>'+row[2]+'</td><td>'+row[3]+'</td><td>'+row[4]+'</td>'+q+'</tr>';
+      }).join('')+'</tbody>';
+    };
+    const outline=[[4,'Sens, valeur et généalogie'],[5,'Corps et forces'],[6,'Volonté de puissance'],[7,'Type actif'],[8,'Ressentiment et retournement'],[9,'Culture et dette'],[10,'Nihilisme'],[11,'Mort de Dieu'],[12,'Critique de la dialectique'],[13,'Transmutation'],[14,'Les métamorphoses'],[15,'Tragique et hasard'],[16,'Éternel retour'],[17,'Surhomme'],[18,'Vérité et pensée']];
+    const table='<p class="a1matrix-help">Sur un écran étroit, fais défiler le tableau horizontalement ou tourne ton appareil. Les boutons Lire ouvrent les explications correspondantes.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Tableau comparatif actif et réactif"><table class="a1matrix-table"><caption>Carte-mère historique d’Atlas — adaptation de la typologie de Deleuze</caption><thead><tr>'+['Type','Variété du type','Mécanisme','Principe','Produit','Qualité de la volonté de puissance'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>'+group(0,3,'active')+group(3,7,'reactive')+'</table></div><div class="a1matrix-outline"><h4>Suivre la machine du livre</h4><p>Le tableau typologique est le point d’entrée ; les sections du guide reconstruisent aussi les conditions de la généalogie et la transmutation.</p><div class="a1matrix-links">'+outline.map(x=>jump(x[0],x[1])).join('')+'</div></div>';
+    const moved=section[0].replace(matrix[0],table).replace('3. Carte-mère','Carte-mère (section 3)').replace('<section class="section-card">','<section class="section-card a1matrix-card" id="a1-nietzsche-matrix">');
+    const rest=html.slice(0,section.index)+html.slice(section.index+section[0].length);
+    const start=rest.indexOf('<section',rest.indexOf('<main class="main">'));
+    if(start<0)return null;
+    // Un retour direct à la carte-mère dans les sections reliées, sans modifier leurs paragraphes.
+    const linked=rest.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
+      const match=headings.find(h=>attrs.includes('id="'+h.id+'"'));
+      if(!match||!outline.some(x=>match.title.startsWith(x[0]+'. ')))return whole;
+      return whole+'<button type="button" class="a1matrix-back" onclick="document.getElementById(\'a1-nietzsche-matrix\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>';
+    });
+    return linked.slice(0,start)+moved+supplement+linked.slice(start);
+  }
+
+
+  // Matrices historiques LOCK, sans modification du corpus détaillé.
+  const lockedMaps={
+  "work-proust": {
+    "source": "Proust et les signes · matrice intégrée LOCK, §0",
+    "lead": "L’apprentissage des signes et la production littéraire sont les deux versants de la recherche.",
+    "tables": [
+      {
+        "caption": "Le livre en une machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            [
+              "Apprentissage",
+              "Qu’est-ce que chercher la vérité ?",
+              "Être contraint par des signes ; la Recherche est une formation, non une célébration de la mémoire."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Typologie",
+              "Tous les signes se valent-ils ?",
+              "Non : mondains, amoureux, sensibles, artistiques. Chaque régime a matière, effet, sens, faculté, temps et degré d’essence propres."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Pensée",
+              "Pourquoi pense-t-on ?",
+              "Pas par bonne volonté : hasard de la rencontre + contrainte du signe."
+            ],
+            [
+              "3.",
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Essence",
+              "Qu’est-ce que l’art révèle ?",
+              "Une différence ultime / point de vue qui individualise le monde et le sujet qui l’exprime."
+            ],
+            [
+              "8."
+            ]
+          ],
+          [
+            [
+              "Temps",
+              "Que signifie « temps retrouvé » ?",
+              "Quatre lignes du temps interfèrent ; l’art les comprend et leur donne leur vérité."
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "Machine littéraire",
+              "Que fait l’œuvre ?",
+              "Elle produit objets partiels, résonances et mouvements forcés."
+            ],
+            [
+              "10.",
+              "11.",
+              "12.",
+              "13."
+            ]
+          ],
+          [
+            [
+              "Unité",
+              "Comment des fragments communiquent-ils ?",
+              "Par transversalité : unité produite sans totalité préalable."
+            ],
+            [
+              "14."
+            ]
+          ],
+          [
+            [
+              "Narrateur",
+              "Qui parle ?",
+              "Moins un sujet souverain qu’une Araignée-Corps sans organes sensible aux vibrations des signes."
+            ],
+            [
+              "15."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Rencontre → signe → affect / contrainte → faculté involontaire → interprétation / explication → loi ou essence → temps → production artistique."
+  },
+  "work-mp": {
+    "source": "Mille Plateaux · matrice intégrée V6 LOCK DR/LDS, §0",
+    "lead": "Deux cartes simultanées : les quinze plateaux et les machines transversales. Aucun ordre unique ni synthèse finale.",
+    "tables": [
+      {
+        "caption": "Les dix machines transversales",
+        "cols": [
+          "Nœud",
+          "Fonction",
+          "Passages"
+        ],
+        "rows": [
+          [
+            [
+              "Multiplicité / rhizome",
+              "Penser sans unité transcendante ni centre fixe.",
+              "Connexion, hétérogénéité, rupture, cartographie."
+            ],
+            [
+              "I."
+            ]
+          ],
+          [
+            [
+              "Strates",
+              "Capturer, organiser, coder, territorialiser.",
+              "Forme/substance ; contenu/expression ; organisme/signifiance/subjectivation."
+            ],
+            [
+              "II.",
+              "IV."
+            ]
+          ],
+          [
+            [
+              "Agencement",
+              "Faire fonctionner ensemble des éléments hétérogènes.",
+              "Machinique + énonciation ; territorialité + déterritorialisation."
+            ],
+            [
+              "III.",
+              "X."
+            ]
+          ],
+          [
+            [
+              "Lignes",
+              "Composer vies, groupes et sociétés.",
+              "Molaire / moléculaire / fuite."
+            ],
+            [
+              "V."
+            ]
+          ],
+          [
+            [
+              "CsO / plan de consistance",
+              "Champ d’immanence où circulent intensités, devenirs, heccéités.",
+              "Déstratification prudente ; sélection des compositions."
+            ],
+            [
+              "IV.",
+              "V."
+            ]
+          ],
+          [
+            [
+              "Ritournelle / territoire",
+              "Produire un chez-soi puis l’ouvrir.",
+              "Chaos → milieu → rythme → territoire → Cosmos."
+            ],
+            [
+              "VI."
+            ]
+          ],
+          [
+            [
+              "Machine abstraite",
+              "Diagramme Fonction-Matière qui construit du réel.",
+              "Consistance / stratification / surcodage-axiomatique."
+            ],
+            [
+              "X."
+            ]
+          ],
+          [
+            [
+              "État / capture",
+              "Surcoder, comparer, approprier, strier.",
+              "Rente / profit / impôt ; assujettissement / asservissement."
+            ],
+            [
+              "VIII."
+            ]
+          ],
+          [
+            [
+              "Nomadologie",
+              "Composer l’espace lisse et les lignes de mobilité.",
+              "Machine de guerre, science mineure, phylum machinique."
+            ],
+            [
+              "VII.",
+              "IX."
+            ]
+          ],
+          [
+            [
+              "Mécanosphère",
+              "Nom du réel comme réseau d’agencements et de machines.",
+              "Politique, art, science, économie, écologie, affects."
+            ],
+            [
+              "X."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Les quinze plateaux — entrées par groupes du guide",
+        "cols": [
+          "Plateaux",
+          "Problème"
+        ],
+        "rows": [
+          [
+            [
+              "1–2",
+              "Fabriquer le multiple"
+            ],
+            [
+              "I."
+            ]
+          ],
+          [
+            [
+              "3",
+              "Comment quelque chose se stratifie"
+            ],
+            [
+              "II."
+            ]
+          ],
+          [
+            [
+              "4–5",
+              "Langage et pragmatique"
+            ],
+            [
+              "III."
+            ]
+          ],
+          [
+            [
+              "6–7",
+              "Déstratifier sans se détruire"
+            ],
+            [
+              "IV."
+            ]
+          ],
+          [
+            [
+              "8–10",
+              "Trois lignes, micropolitique, devenirs"
+            ],
+            [
+              "V."
+            ]
+          ],
+          [
+            [
+              "11",
+              "Ritournelle, territoire, Cosmos"
+            ],
+            [
+              "VI."
+            ]
+          ],
+          [
+            [
+              "12",
+              "Machine de guerre"
+            ],
+            [
+              "VII."
+            ]
+          ],
+          [
+            [
+              "13",
+              "Capture"
+            ],
+            [
+              "VIII."
+            ]
+          ],
+          [
+            [
+              "14",
+              "Lisse et strié"
+            ],
+            [
+              "IX."
+            ]
+          ],
+          [
+            [
+              "15",
+              "Agencement et recomposition"
+            ],
+            [
+              "X."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Multiplicités → stratification → agencements → territoires → lignes de fuite / devenirs → machine abstraite → plan de consistance, avec partout des reterritorialisations, re-stratifications et fermetures possibles. Ce fil ne constitue pas un ordre de lecture."
+  },
+  "work-cinema": {
+    "source": "Cinéma · matrice unifiée V4 LOCK DR/LDS, I ; Cinéma 1 V4 et Cinéma 2 V6, §0",
+    "lead": "Une sémiotique en deux volumes. La coupure décisive n’est pas muet/parlant mais image-mouvement/image-temps.",
+    "tables": [
+      {
+        "caption": "Le grand basculement",
+        "cols": [
+          "Cinéma 1 — image-mouvement",
+          "Charnière",
+          "Cinéma 2 — image-temps"
+        ],
+        "rows": [
+          [
+            [
+              "Perception → affection → action",
+              "Crise du schème sensori-moteur",
+              "Situation optique et sonore pure"
+            ],
+            [
+              "1.",
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Personnage-agent",
+              "Hitchcock : spectateur inclus, impuissance motrice en germe",
+              "Personnage-voyant"
+            ],
+            [
+              "4.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Coupures rationnelles subordonnées à l’enchaînement",
+              "La coupure commence à valoir pour elle-même",
+              "Coupures irrationnelles ; interstices ; ré-enchaînements"
+            ],
+            [
+              "5.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Rapports commensurables entre images",
+              "Relations devenues autonomes",
+              "Rapports incommensurables"
+            ],
+            [
+              "4.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Mouvement organise les images",
+              "Mouvement aberrant",
+              "Temps organise / dérègle les mouvements"
+            ],
+            [
+              "7.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "Temps indirect produit par montage",
+              "Crise de la représentation organique",
+              "Temps direct présenté dans l’image"
+            ],
+            [
+              "3.",
+              "8.",
+              "9."
+            ]
+          ],
+          [
+            [
+              "Monde utilisable / action possible",
+              "Le lien homme-monde se défait",
+              "Croire de nouveau au monde"
+            ],
+            [
+              "13.",
+              "14."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Cinéma 1 — architecture du volume",
+        "cols": [
+          "Bloc",
+          "Chapitres",
+          "Question"
+        ],
+        "rows": [
+          [
+            [
+              "Ontologie et cinéma",
+              "1–4",
+              "Comment le mouvement, la durée, le cadre, le plan et le montage rendent possible l’image-mouvement ?"
+            ],
+            [
+              "1.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "Premières espèces d’images",
+              "5–8",
+              "Comment perception, affection et pulsion se différencient-elles et quels signes les caractérisent ?"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Cinéma d’action",
+              "9–11",
+              "Comment l’action s’organise-t-elle en grande forme, petite forme et figures de transformation ?"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Tiercéité et crise",
+              "12",
+              "Comment la relation devient-elle image mentale, puis comment le schème sensori-moteur entre-t-il en crise ?"
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Cinéma 2 — architecture du volume",
+        "cols": [
+          "Bloc",
+          "Chapitres",
+          "Question"
+        ],
+        "rows": [
+          [
+            [
+              "Rupture du sensori-moteur",
+              "1–2",
+              "Que devient l’image lorsque perception et action ne s’enchaînent plus ?"
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Virtuel et cristal",
+              "3–4",
+              "Comment l’actuel entre-t-il en circuit avec souvenir, rêve et virtuel jusqu’à l’image-cristal ?"
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Formes directes du temps",
+              "5–6",
+              "Comment le temps se présente-t-il comme nappes, pointes, séries et puissances du faux ?"
+            ],
+            [
+              "8.",
+              "9."
+            ]
+          ],
+          [
+            [
+              "Pensée, corps, cerveau",
+              "7–8",
+              "Comment l’image moderne force-t-elle à penser, à croire au monde, à faire passer le temps dans les corps et le cerveau ?"
+            ],
+            [
+              "10.",
+              "11.",
+              "14."
+            ]
+          ],
+          [
+            [
+              "Composantes de l’image",
+              "9",
+              "Comment le visuel, le sonore, la parole, la lecture et leurs rapports deviennent-ils autonomes ?"
+            ],
+            [
+              "12.",
+              "13."
+            ]
+          ],
+          [
+            [
+              "Conclusions",
+              "10",
+              "Comment la sémiotique se récapitule-t-elle jusqu’aux automates et aux images électroniques / informationnelles ?"
+            ],
+            [
+              "15."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Les espèces d’images de Cinéma 1 et les familles de signes de Cinéma 2 ne se correspondent pas terme à terme : classification des espèces et genèse du temps direct."
+  },
+  "work-qlp": {
+    "source": "Qu’est-ce que la philosophie ? · matrice intégrée V6 LOCK DR/LDS, §0",
+    "lead": "Trois créations affrontent le chaos sur des plans irréductibles ; le cerveau est leur jonction, non leur unité.",
+    "tables": [
+      {
+        "caption": "Architecture du livre",
+        "cols": [
+          "Partie",
+          "Chapitre",
+          "Noyau"
+        ],
+        "rows": [
+          [
+            [
+              "I. Philosophie",
+              "1. Qu’est-ce qu’un concept ?",
+              "Concept = multiplicité de composantes inséparables relative à un problème"
+            ],
+            [
+              "2.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "I. Philosophie",
+              "2. Le plan d’immanence",
+              "Image de la pensée, mouvements infinis, compréhension préphilosophique"
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "I. Philosophie",
+              "3. Les personnages conceptuels",
+              "Agents internes de pensée ; traits pathiques, relationnels, dynamiques, juridiques, existentiels"
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "I. Philosophie",
+              "4. Géophilosophie",
+              "Terre/territoire ; déterritorialisation relative/absolue ; Grèce ; capitalisme ; peuple à venir"
+            ],
+            [
+              "7.",
+              "16."
+            ]
+          ],
+          [
+            [
+              "II. Philosophie, science, logique et art",
+              "5. Fonctifs et concepts",
+              "Science : limites, variables, fonctions, référence, observateurs partiels"
+            ],
+            [
+              "8."
+            ]
+          ],
+          [
+            [
+              "II. Philosophie, science, logique et art",
+              "6. Prospects et concepts",
+              "Critique de la réduction logique/propositionnelle et de l’opinion"
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "II. Philosophie, science, logique et art",
+              "7. Percept, affect et concept",
+              "Art : percepts, affects, blocs de sensations, maison, cosmos, plan de composition"
+            ],
+            [
+              "10.",
+              "11.",
+              "12."
+            ]
+          ],
+          [
+            [
+              "Conclusion",
+              "Du chaos au cerveau",
+              "Chaïdes, cerveau-sujet, trois interférences, non-philosophie/non-science/non-art"
+            ],
+            [
+              "13.",
+              "14.",
+              "15."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Problème → chaos → plan → agent interne → création → rapport au virtuel/actuel → interférences → cerveau → non-X. Ce fil permet de comparer sans fabriquer de fausse symétrie."
+  },
+  "work-epuise": {
+    "source": "L’Épuisé · matrice intégrée V1 LOCK DR/LDS, §VI–VII",
+    "lead": "Il ne s’agit pas de manquer de force, mais d’épuiser le possible comme système de choix et de préférences.",
+    "tables": [
+      {
+        "caption": "Les quatre façons d’épuiser",
+        "cols": [
+          "Opération",
+          "Ce qui est épuisé",
+          "Forme"
+        ],
+        "rows": [
+          [
+            [
+              "Former des séries exhaustives",
+              "Les choses / termes du possible",
+              "Combinatoire"
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Tarir les flux de voix",
+              "La parole qui rouvre récits et mondes",
+              "Voix → silence"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Exténuer les potentialités de l’espace",
+              "Les parcours et actions possibles",
+              "Trajets / permutations"
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Dissiper la puissance de l’image",
+              "L’image comme nouvelle réserve de monde",
+              "Intensité → disparition"
+            ],
+            [
+              "4."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Choses → voix → espace → image → dissipation. Épuiser le possible ne revient pas à épuiser le virtuel.",
+    "extra": [
+      [
+        "0.",
+        "Fatigue ≠ épuisement"
+      ],
+      [
+        "6.",
+        "Possible ≠ virtuel"
+      ]
+    ]
+  }
+};
+
+  Object.assign(lockedMaps,{
+  "work-kant": {
+    "source": "La philosophie critique de Kant · Tableaux et guide de lecture, §3",
+    "lead": "Comparer les trois Critiques selon une même série de questions : quelle faculté légifère, sur quel domaine, avec quel résultat ?",
+    "tables": [
+      {
+        "caption": "Tableau comparatif central des trois Critiques — formulations condensées du guide",
+        "cols": [
+          "Aspect",
+          "Critique de la Raison pure",
+          "Critique de la Raison pratique",
+          "Critique du Jugement"
+        ],
+        "rows": [
+          [
+            [
+              "Faculté (1er sens) rendue supérieure",
+              "Faculté de connaître.",
+              "Faculté de désirer.",
+              "Sentiment de plaisir et de peine."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Intérêt de la raison",
+              "Spéculatif : phénomènes, non choses en soi.",
+              "Pratique : la raison pratique est intéressée.",
+              "Aucun intérêt déterminant propre dans le jugement esthétique ; médiation entre spéculatif et pratique."
+            ],
+            [
+              "3.",
+              "4."
+            ]
+          ],
+          [
+            [
+              "Instance de détermination / législation",
+              "Entendement.",
+              "Raison pure pratique.",
+              "Jugement réfléchissant : héautonomie, législation sur sa propre manière de réfléchir."
+            ],
+            [
+              "3.",
+              "4."
+            ]
+          ],
+          [
+            [
+              "Domaine soumis",
+              "Phénomènes uniquement.",
+              "Êtres libres comme choses en soi, causalité nouménale.",
+              "Aucun objet propre dans le jugement esthétique : accord subjectif des facultés."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Imagination",
+              "Synthèse et schématisation sous l’entendement.",
+              "Pas de rôle direct : type de la loi naturelle utilisé par analogie.",
+              "Beau : libre réflexion de la forme ; sublime : rencontre de sa limite."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Entendement",
+              "Légifère par catégories a priori sur les phénomènes.",
+              "Juge par comparaison, symbolise la loi morale par un type.",
+              "Esthétique : libre accord avec l’imagination ; téléologie : concepts conformes aux Idées de la raison."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Raison",
+              "Idées régulatrices, maximum d’unité systématique.",
+              "Légifère : loi morale comme forme universelle.",
+              "Sublime : rapport discordant avec l’imagination ; téléologie : fin naturelle."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Produit / résultat",
+              "Connaissance, expérience possible.",
+              "Action morale, réalité objective pratique de la liberté.",
+              "Beau, sublime, jugement de fin naturelle."
+            ],
+            [
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Sens commun",
+              "Logique : accord présumé sous l’entendement.",
+              "Moral : accord présumé sous la raison.",
+              "Esthétique : genèse de l’accord libre dont les autres sont des déterminations."
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Illusion / usage illégitime",
+              "Prétendre connaître les choses en soi.",
+              "Confondre contentement intellectuel et plaisir sensible.",
+              "Soumettre le jugement esthétique à un concept déterminé."
+            ],
+            [
+              "6."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Les deux premières Critiques présupposent l’accord des facultés ; la troisième en pose le problème génétique. Les régimes ne se succèdent pas comme trois stades."
+  },
+  "work-bergson": {
+    "source": "Le Bergsonisme · Tableaux et guide de lecture, §2–3",
+    "lead": "Cinq chapitres par approfondissement : chaque acquis fait naître la difficulté qui rend le chapitre suivant nécessaire.",
+    "tables": [
+      {
+        "caption": "Tableau synoptique des cinq chapitres",
+        "cols": [
+          "Chapitre",
+          "Problème",
+          "Opération",
+          "Distinctions",
+          "Acquis",
+          "Pourquoi le suivant ?"
+        ],
+        "rows": [
+          [
+            [
+              "I — L’intuition comme méthode",
+              "Comment faire de l’intuition une méthode précise ?",
+              "Poser les vrais problèmes ; diviser les mixtes ; recouper les lignes ; penser en durée.",
+              "Vrai/faux problème ; nature/degré ; durée/espace.",
+              "Méthode problématisante, différenciante, temporalisante.",
+              "Déterminer positivement la durée que la méthode suppose."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "II — La durée comme donnée immédiate",
+              "Quel type de multiplicité est la durée ?",
+              "Distinguer multiplicité numérique et qualitative ; reprendre mouvement et division.",
+              "Actuel/virtuel ; quantitatif/qualitatif ; espace/durée.",
+              "Multiplicité virtuelle qui se divise en changeant de nature.",
+              "Montrer son extension ontologique : la mémoire."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "III — La mémoire comme coexistence virtuelle",
+              "Comment la durée devient-elle mémoire en fait ? Où est le passé ?",
+              "Distinguer passé et présent en nature ; installer le passé en soi ; décrire l’actualisation du souvenir.",
+              "Passé/présent ; souvenir pur/image-souvenir ; mémoire-souvenir/mémoire-contraction.",
+              "Le passé est ontologique et virtuel ; ses niveaux coexistent.",
+              "Plusieurs durées ou un seul Temps ?"
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "IV — Une ou plusieurs durées ?",
+              "Comment concilier pluralité des rythmes et unité du Temps ?",
+              "Étendre la coexistence virtuelle à l’univers ; distinguer flux réels et temps symboliques ; reconstruire le monisme.",
+              "Pluralisme/monisme ; actuel/virtuel ; simultanéité symbolique/des flux.",
+              "Degrés de détente-contraction coexistant virtuellement dans un Temps unique.",
+              "Expliquer les différences actuelles de nature à partir du monisme virtuel."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "V — L’élan vital comme mouvement de la différenciation",
+              "Comment le virtuel devient-il des formes actuelles hétérogènes ?",
+              "Retrouver le dualisme comme produit de l’actualisation ; penser l’évolution comme divergence créatrice.",
+              "Possible/virtuel ; réalisation/actualisation ; identité/divergence.",
+              "La vie = virtualité s’actualisant en se différenciant ; actualiser est créer.",
+              "L’homme peut, sous certaines conditions, devenir adéquat au mouvement créateur."
+            ],
+            [
+              "7."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Intuition → durée → mémoire → coexistence virtuelle → monisme du Temps → actualisation / différenciation → création."
+  },
+  "work-dr": {
+    "source": "Différence et répétition · V6.1 Matrice intégrale différentielle, §0",
+    "lead": "Neuf moments de la machine génétique. Distinguer renversement, genèse et généalogie ; une flèche n’est pas un faux duel.",
+    "tables": [
+      {
+        "caption": "La machine en une page",
+        "cols": [
+          "Moment",
+          "Question",
+          "Transformation"
+        ],
+        "rows": [
+          [
+            [
+              "Répétition",
+              "Qu’est-ce qui se répète si ce n’est pas le Même ?",
+              "Généralité → singularité → répétition comme différence en acte."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Différence",
+              "Comment penser la différence sans identité préalable ?",
+              "Représentation → univocité → affirmation → simulacre."
+            ],
+            [
+              "2.",
+              "3.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Temps",
+              "Comment la répétition constitue-t-elle le temps et le sujet ?",
+              "Habitus → Mnémosyne → forme vide du temps / avenir."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Inconscient",
+              "Comment la répétition agit-elle psychiquement ?",
+              "Liaison → objet virtuel → Éros → déplacement/déguisement → Thanatos."
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Pensée",
+              "Pourquoi pense-t-on ?",
+              "Récognition → rencontre → signe → discordance des facultés → problème."
+            ],
+            [
+              "9.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Idée",
+              "Qu’est-ce qu’un problème réel ?",
+              "dx/dy → rapports → singularités → multiplicité virtuelle."
+            ],
+            [
+              "11."
+            ]
+          ],
+          [
+            [
+              "Actualisation",
+              "Comment le virtuel devient-il actuel ?",
+              "Différentiation → intensité → individuation → dramatisation → différenciation."
+            ],
+            [
+              "12.",
+              "14.",
+              "15."
+            ]
+          ],
+          [
+            [
+              "Sensible",
+              "Qu’est-ce qui produit qualités et étendues ?",
+              "Intensité impliquée → explication extensive → illusion d’annulation."
+            ],
+            [
+              "13."
+            ]
+          ],
+          [
+            [
+              "Ontologie",
+              "Qu’est-ce qui revient ?",
+              "Simulacre → troisième répétition → éternel retour → être univoque du devenir."
+            ],
+            [
+              "16."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "La différence produit les identités ; la répétition n’est pas retour de l’identique. Les flèches de ce repère condensé ne désignent pas toutes un même rapport causal."
+  },
+  "work-masoch": {
+    "source": "Présentation de Sacher-Masoch · Matrice intégrée V3 LOCK, §0",
+    "lead": "Deux structures irréductibles : des effets matériellement semblables ne prouvent pas une genèse commune.",
+    "tables": [
+      {
+        "caption": "Le livre en une machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            [
+              "Clinique / littérature",
+              "Pourquoi repartir de Sade et Masoch ?",
+              "La littérature isole des signes et construit des tableaux symptomatologiques avant toute étiologie."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Langage",
+              "Comment chaque monde parle-t-il ?",
+              "Sade : démonstration impersonnelle. Masoch : persuasion, dialectique, éducation du bourreau."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Négatif",
+              "Quelle opération porte le désir ?",
+              "Sade : négation. Masoch : dénégation et suspens."
+            ],
+            [
+              "4.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Temps / répétition",
+              "Comment répètent-ils ?",
+              "Sade : accélération quantitative. Masoch : attente et suspension qualitative."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Esthétique",
+              "Quel milieu sensible ?",
+              "Sade : apathie anti-sentimentale. Masoch : froid qui spiritualise la sentimentalité."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Juridique",
+              "Quel rapport à la loi ?",
+              "Sade : institution et ironie. Masoch : contrat et humour."
+            ],
+            [
+              "11.",
+              "12."
+            ]
+          ],
+          [
+            [
+              "Famille / symbolique",
+              "Quelle figure domine ?",
+              "Sade : inflation du père, négation de la mère. Masoch : mère orale, père symboliquement annulé."
+            ],
+            [
+              "8.",
+              "19."
+            ]
+          ],
+          [
+            [
+              "Mythe / rite",
+              "Que vise le masochisme ?",
+              "Seconde naissance parthénogénétique : abolir la ressemblance du père."
+            ],
+            [
+              "13.",
+              "14.",
+              "15."
+            ]
+          ],
+          [
+            [
+              "Freud",
+              "Pourquoi l’unité sado-masochiste échoue-t-elle ?",
+              "Les transformations supposées exigent des coupures, désexualisations et resexualisations différentes."
+            ],
+            [
+              "16."
+            ]
+          ],
+          [
+            [
+              "Pulsion de mort",
+              "Qu’est-ce qui fonde la répétition ?",
+              "Éros fonde le principe de plaisir par liaison ; Thanatos reste sans-fond, pensé chez Sade, imaginé chez Masoch."
+            ],
+            [
+              "17.",
+              "18.",
+              "20."
+            ]
+          ],
+          [
+            [
+              "Conclusion",
+              "Sont-ils convertibles ?",
+              "Non : structures incompossibles. Les ressemblances sont des syndromes grossiers, non des mécanismes communs."
+            ],
+            [
+              "21."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Symptômes / signes d’abord → mécanismes ensuite → étiologie seulement après. Le tableau différentiel des onze différences se retrouve dans la section 21.",
+    "extra": [
+      [
+        "21.",
+        "Matrice canonique — les onze différences"
+      ]
+    ]
+  }
+});
+  Object.assign(lockedMaps,{
+  "work-kafka": {
+    "source": "Kafka. Pour une littérature mineure · Matrice intégrée V3 LOCK, §0",
+    "lead": "Ne pas demander ce que Kafka signifie, mais comment son écriture fonctionne.",
+    "tables": [
+      {
+        "caption": "Le livre en une machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Réponse"
+        ],
+        "rows": [
+          [
+            [
+              "Anti-interprétation",
+              "Kafka cache-t-il un sens ?",
+              "Non : ni symbole, ni allégorie, ni métaphore maîtresse. Suivre fonctionnements, intensités, connexions."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Contenu / expression",
+              "L’expression traduit-elle un contenu déjà fait ?",
+              "Non : elle déforme et entraîne le contenu, ouvre la ligne de fuite."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Œdipe",
+              "Le père explique-t-il Kafka ?",
+              "Œdipe est grossi jusqu’à se brancher sur les triangles sociaux, politiques et bureaucratiques."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Littérature mineure",
+              "Qu’est-ce qui est mineur ?",
+              "Usage minoritaire d’une langue majeure : déterritorialisation, politique immédiate, énonciation collective."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "Langue",
+              "Que fait Kafka à l’allemand ?",
+              "Sobriété, dessèchement, syntaxe intensive, neutralisation du sens, intensités sonores."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Écriture",
+              "Pourquoi lettres, nouvelles et romans diffèrent-ils ?",
+              "Lettres = pacte/flux ; nouvelles = devenir-animal ; romans = agencements machiniques sociaux."
+            ],
+            [
+              "6.",
+              "7."
+            ]
+          ],
+          [
+            [
+              "Loi / désir",
+              "La loi domine-t-elle le désir ?",
+              "La transcendance de la loi est une représentation ; l’agencement réel est immanent et désirant."
+            ],
+            [
+              "8."
+            ]
+          ],
+          [
+            [
+              "Pouvoir",
+              "Le pouvoir réprime-t-il un désir extérieur ?",
+              "Non : pouvoir et désir appartiennent au même agencement."
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "Topologie",
+              "Comment les machines se composent-elles ?",
+              "Segments, séries, connecteurs, blocs-arcs, blocs-segments, blocs-séries."
+            ],
+            [
+              "10.",
+              "11."
+            ]
+          ],
+          [
+            [
+              "Agencement",
+              "Quel est le concept final ?",
+              "Deux faces inséparables : agencement machinique de désir + agencement collectif d’énonciation."
+            ],
+            [
+              "13."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Déterritorialiser la langue → libérer des intensités → défaire la représentation → connecter des séries → produire des agencements → faire filer le désir."
+  },
+  "work-lds": {
+    "source": "Logique du sens · V5 Matrice différentielle, §0 (34 séries et cinq annexes)",
+    "lead": "Deux genèses se croisent : la genèse statique, du problème et de l’événement vers l’individu et la proposition ; la genèse dynamique, des profondeurs du corps vers la surface métaphysique et le langage. Les blocs sont un repère de notre guide, non des parties écrites par Deleuze.",
+    "tables": [
+      {
+        "caption": "Les huit blocs de la matrice — vue synoptique",
+        "cols": [
+          "Séries",
+          "Problème",
+          "Mouvement"
+        ],
+        "rows": [
+          [
+            [
+              "A · 1–6 : Fondations du sens et de la surface",
+              "Où se loge le sens ?",
+              "Pur devenir ; corps et effets incorporels ; proposition ; dualités ; neutralité du sens ; mise en séries."
+            ],
+            [
+              "1.",
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "B · 7–10 : Structure, problème, jeu",
+              "Comment les séries et singularités se distribuent-elles ?",
+              "Mots-valises, synthèses, structure, problématique, jeu idéal."
+            ],
+            [
+              "1.",
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "C · 11–14 : Non-sens, paradoxe, schizophrénie",
+              "Comment le non-sens produit-il le sens ?",
+              "Non-sens ; bon sens/sens commun ; Artaud/Carroll ; double causalité."
+            ],
+            [
+              "1.",
+              "4.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "D · 15–17 : Genèse statique et champ transcendantal",
+              "Comment l’individu et la proposition se constituent-ils ?",
+              "Singularités impersonnelles ; genèse ontologique ; genèse logique."
+            ],
+            [
+              "1.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "E · 18–21 : Éthique stoïcienne et événement",
+              "Comment vouloir l’événement ?",
+              "Trois images de philosophes ; humour ; problème moral ; effectuation et contre-effectuation."
+            ],
+            [
+              "1.",
+              "7."
+            ]
+          ],
+          [
+            [
+              "F · 22–25 : Temps, Aiôn, éternel retour, univocité",
+              "Comment communiquent les événements divergents ?",
+              "Fêlure ; Chronos/Aiôn ; synthèse disjonctive ; univocité."
+            ],
+            [
+              "1.",
+              "2.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "G · 26–34 : Langage et genèse dynamique du corps",
+              "Comment une surface métaphysique devient-elle possible ?",
+              "Langage, oralité, sexualité, castration, phantasme, pensée, séries, Alice, organisation secondaire."
+            ],
+            [
+              "1.",
+              "3.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "H · Les cinq annexes",
+              "Comment éprouver les opérations sur d’autres œuvres ?",
+              "Platon, Lucrèce, Klossowski, Tournier, Zola."
+            ],
+            [
+              "9."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Le sens est l’effet incorporel à la surface, là où des séries hétérogènes communiquent. La carte détaillée des 34 séries reste dans le guide, avec les cinq annexes.",
+    "extra": [
+      [
+        "1.",
+        "Accéder aux 34 séries"
+      ],
+      [
+        "3.",
+        "Les deux genèses"
+      ],
+      [
+        "9.",
+        "Accéder aux cinq annexes"
+      ]
+    ]
+  }
+});
+  function restoreLockedMap(page,html,headings,supplement){
+    const map=lockedMaps[page];if(!map)return null;
+    const id='a1-lock-'+page;
+    const at=prefix=>headings.find(h=>h.title.startsWith(prefix+' '));
+    const jump=(h,label)=>'<button type="button" class="a1matrix-jump" data-a1-anchor="'+safe(h.id)+'" aria-label="'+safe(h.title)+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label||h.title)+'</button>';
+    const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
+    if(prefixes.some(x=>!at(x)))return null;
+    const targets=new Set(prefixes.map(x=>at(x).id));
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+refs.map(p=>jump(at(p),'§ '+p.replace(/\.$/,''))).join('')+'</div></th>'+cells.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. Sur petit écran, le tableau se parcourt horizontalement.</p>'+map.tables.map(table).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
+      const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
+      if(!h||!targets.has(h.id))return whole;
+      return whole+'<button type="button" class="a1matrix-back" data-a1-anchor="'+id+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>';
+    });
+    const main=linked.indexOf('<main class="main">'),start=linked.slice(main).search(/<section\b[^>]*class="section-card/);
+    if(start<0)return null;
+    return linked.slice(0,main+start)+card+supplement+linked.slice(main+start);
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
@@ -53,6 +1551,8 @@
       '<h2>Découvrir · '+safe(question)+'</h2>'+
       '<p>'+safe(discovery)+'</p>'+
       '</section>');
+    if(page==='work-nietzsche'){const restored=restoreNietzsche(edited,headings,supplement);if(restored)return restored;}
+    if(lockedMaps[page]){const restored=restoreLockedMap(page,edited,headings,supplement);if(restored)return restored;}
     if(!supplement)return edited;
     // Situer d'abord l'auteur ou l'œuvre : le titre et le contexte précèdent la question.
     const afterMain=edited.indexOf(mainMarker)+mainMarker.length;
