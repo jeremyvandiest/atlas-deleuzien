@@ -30,3 +30,28 @@
 .a1ped-compact p{font:15px/1.72 Georgia,serif;color:#4a5658;max-width:790px;margin:0}
 .dark-page .a1ped-compact h2{color:#f5ead6}
 .dark-page .a1ped-compact p{color:#d6d1c6}
+
+/* Atlas 1 — carte-mère Nietzsche : maintenir les relations entre les six colonnes. */
+.a1matrix-card{min-width:0;max-width:100%;box-sizing:border-box}
+.a1matrix-help,.a1matrix-outline p{font:14px/1.6 system-ui,sans-serif;color:#46575b}
+.a1matrix-scroll{display:block;width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;border:1px solid #bcb7aa;border-radius:8px;background:#fffdf7;margin:12px 0 16px}
+.a1matrix-scroll:focus-visible{outline:2px solid #346875;outline-offset:3px}
+.a1matrix-table{width:100%;min-width:840px;border-collapse:collapse;table-layout:fixed;color:#293d40;font:14px/1.55 system-ui,sans-serif;text-align:left}
+.a1matrix-table caption{caption-side:top;padding:10px 12px;color:#40565b;background:#faf6eb;text-align:left;font:600 13px/1.5 system-ui,sans-serif}
+.a1matrix-table th,.a1matrix-table td{vertical-align:top;padding:11px 10px;border:1px solid #cfc9bd;overflow-wrap:break-word}
+.a1matrix-table thead th{background:#263f46;color:#fff7e6;font-weight:700;font-size:12px}
+.a1matrix-table thead th:nth-child(1){width:18%}.a1matrix-table thead th:nth-child(2){width:15%}.a1matrix-table thead th:nth-child(3){width:23%}.a1matrix-table thead th:nth-child(4){width:16%}.a1matrix-table thead th:nth-child(5){width:17%}.a1matrix-table thead th:nth-child(6){width:11%}
+.a1matrix-table tbody th{font-weight:650}
+.a1matrix-active{background:#f1f5ec}.a1matrix-reactive{background:#f8efeb}
+.a1matrix-active .a1matrix-type,.a1matrix-active .a1matrix-quality{background:#dce9d8;color:#244c32}
+.a1matrix-reactive .a1matrix-type,.a1matrix-reactive .a1matrix-quality{background:#efdcd6;color:#713d33}
+.a1matrix-quality{font-weight:750}
+.a1matrix-table .term-link{color:#254d56;white-space:normal;overflow-wrap:anywhere}
+.a1matrix-jump,.a1matrix-back{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px;text-align:left;white-space:normal}
+.a1matrix-jump:focus-visible,.a1matrix-back:focus-visible{outline:2px solid #346875;outline-offset:2px}
+.a1matrix-table .a1matrix-jump{display:block;margin-top:8px;min-height:36px}
+.a1matrix-outline{margin:18px 0;padding-top:12px;border-top:1px solid #cfc9bd}
+.a1matrix-outline h4{font:600 17px/1.35 Georgia,serif;color:#29474c;margin:0 0 8px}
+.a1matrix-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:7px}
+.a1matrix-back{display:block;margin:4px 0 10px}
+@media(max-width:600px){.a1matrix-table{font-size:13px;min-width:840px}.a1matrix-table th,.a1matrix-table td{padding:9px 8px}.a1matrix-table .a1matrix-jump{min-height:44px}.a1matrix-links{grid-template-columns:1fr}}
