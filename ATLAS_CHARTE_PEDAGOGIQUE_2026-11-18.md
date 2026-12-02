@@ -72,3 +72,22 @@ Pour chaque entrée considérée **éditorialement validée** :
 - Aucun dossier ne doit ajouter une comparaison pour faire joli ; la transversalité doit déplacer une question et revenir à l'objet étudié.
 
 **Conclusion :** cette édition apporte une pédagogie progressive à toute la navigation Atlas 1 et complète l'architecture critique d'Atlas 3. La parité éditoriale individuelle sur toutes les entrées Atlas 1 et la validation sensible des exercices d'Atlas 3 ne doivent pas être annoncées comme achevées sur la seule base des tests techniques.
+
+## Directive Atlas 1 — 3 décembre 2026 : lisibilité du texte entier
+
+Demande utilisateur : « Aussi s'assurer que le texte en général est bien compréhensible pour un non initié à la philosophie ? »
+Intégrer la relecture pédagogique au même chantier que la vérification philosophique des 23 œuvres, 107 auteurs, 10 routes et 7 interludes. Ne pas limiter le travail aux cartes-mères, aux introductions, aux bulles ou à un résumé novice séparé. Le corps du texte doit transmettre la pensée sans présupposer une formation philosophique.
+
+### Protocole éditorial proposé
+- Commencer par le problème dans des mots ordinaires ; faire comprendre pourquoi il se pose avant de nommer le concept.
+- Expliquer le terme technique lors de sa première apparition significative dans chaque parcours autonome : ce qu'il désigne, ce qu'il fait et pourquoi l'auteur en a besoin. Garder la terminologie précise.
+- Déplier les mécanismes en phrases et exemples concrets ; ne pas remplacer une explication par une chaîne de termes abstraits. Qualifier les rapports (genèse, opposition, condition, transformation, généalogie).
+- Expliquer la nécessité de chaque transition : quel acquis, quelle difficulté encore ouverte, pourquoi le mouvement suivant ?
+- Relire les paragraphes eux-mêmes, réduire la densité syntaxique et les présupposés, sans supprimer une distinction ni remplacer un argument par une analogie. Expliquer les limites de l'exemple dans le texte quand elles sont utiles ; notes de contrôle internes hors du lecteur.
+- Les cartes-mères doivent avoir une légende et un mode de lecture accessibles ; les liens de glossaire prolongent la lecture mais ne doivent pas être nécessaires pour comprendre la phrase.
+- Conserver les sources, les versions historiques et la différence entre le texte de l'auteur, la lecture de Deleuze et une reconstruction pédagogique d'Atlas. Ne pas ajouter de comparaison décorative.
+
+### Critère de validation
+Pour chaque entrée : vérification distincte (a) fidélité philosophique et documentaire, (b) intelligibilité du texte courant pour un novice, (c) fonctionnement de la carte et des liens et lisibilité mobile. Une simulation ou un score de lisibilité n'est pas un test de compréhension humaine. Faire une lecture à blanc sans glossaire : le lecteur doit pouvoir reformuler le problème, le mécanisme, le résultat et la nécessité de la transition. Noter les passages encore difficiles et préserver les acquis ; ne pas annoncer une validation effective par un lecteur humain sans retour réel.
+
+Exemple de passage à reprendre : Différence et répétition, §13–14, intensité/individuation. Introduire par une disparité concrète (eau plus chaude d'un côté, plus froide de l'autre ; la différence rend possible un transfert qui tend à réduire cette différence). Introduire ensuite l'intensité comme condition génétique chez Deleuze, distinguer la portée ontologique de l'exemple physique, puis expliquer le passage du champ de potentiels à l'individuation. Ne pas assimiler l'intensité à la simple quantité d'émotion ni toute individuation à un transfert de chaleur. Exemple éditorial proposé, pas une citation ni une réécriture déjà intégrée.
