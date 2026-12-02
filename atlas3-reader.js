@@ -1463,7 +1463,7 @@
     const rows=a3Catalogue(),out=[];
     const add=(path,title,kind,steps)=>{if(steps.length)out.push({path,title,kind,steps});};
     add('atlas3/initiation','Le parcours fondateur','initiation',data.parts.flatMap(part=>part.chapters.map(id=>({path:chapterPath(id),label:chapterMap[id].title,note:lifePractices[id]?.title||'',group:part.title}))));
-    for(const r of a3CrossRoutes)add('atlas3/route/'+r[0],r[1],'thematique',r[3].map(id=>rows.find(x=>x.id===id)).filter(Boolean).map(row=>({path:row.route,label:row.title,note:a3JourneyNotes[row.id]||row.question})));
+    if(edition15())for(const r of a3CrossRoutes)add('atlas3/route/'+r[0],r[1],'thematique',r[3].map(id=>rows.find(x=>x.id===id)).filter(Boolean).map(row=>({path:row.route,label:row.title,note:a3JourneyNotes[row.id]||row.question})));
     for(const r of guide.routes)add(parcoursPath(r.id),r.title,'situation',r.stops.map(s=>({path:s.path,label:s.label,note:s.note})));
     for(const r of edition15()?.enquiries||[])add('atlas3/enquete/'+r.id,r.title,'enquete',r.steps.map(s=>({path:s[0],label:s[1],note:s[2]})));
     add(eidPath,'Eidogonie — de l’image à l’œuvre','enquete',eidogonie.chapters.map(c=>({path:eidPath+'/'+c.id,label:c.title,note:c.question})));
