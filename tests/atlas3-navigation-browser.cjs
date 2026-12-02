@@ -80,6 +80,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(p.target)assert.ok(await page.locator('[id="'+p.target+'"]').count(),p.key);
     if(p.heading)assert.ok(await page.evaluate(h=>[...document.querySelectorAll('.a3r-wrap h2,.a3r-wrap h3,.a3r-wrap h4,.a3r-wrap summary')].some(el=>el.textContent.trim()===h),p.heading),p.key);
   }
+  const plans=await page.evaluate(()=>Atlas3Reader.journeyCatalogue());
+  assert.equal(plans.length,18);
+  assert.equal(plans.filter(p=>p.kind==='thematique').length,7);
+  assert.equal(new Set(plans.map(p=>p.path)).size,18);
+  const thematic=new Set(plans.filter(p=>p.kind==='thematique').flatMap(p=>p.steps.map(s=>s.path)));
+  assert.ok(rows.every(r=>thematic.has(r.route)),'all 37 dossiers in a thematic route');
+  assert.ok(plans.every(p=>new Set(p.steps.map(s=>s.path)).size===p.steps.length));
+  await visit('atlas3/routes');
+  assert.equal(await page.locator('[data-a3-plan]').count(),18);
+  for(const plan of plans){
+    await visit(plan.path);
+    await page.locator('.a3n-journey-overview').waitFor();
+    assert.equal(await page.locator('.a3n-journey-steps li').count(),plan.steps.length,plan.path);
+  }
+  await visit('atlas3/initiation');
+  await page.locator('.a3n-journey-overview button[data-journey-path=""]').click();
+  await page.waitForFunction(()=>current()==='atlas3/chapitre-01');
+  await page.locator('[data-a3-journey-step]').first().waitFor();
+  await page.locator('[data-a3-journey-mark]').first().click();
+  assert.equal(await page.locator('[data-a3-journey-mark]').first().getAttribute('aria-pressed'),'true');
+  await page.reload();await page.locator('[data-a3-journey-step]').first().waitFor();
+  assert.equal(await page.locator('[data-a3-journey-mark]').first().getAttribute('aria-pressed'),'true');
+  await page.locator('[data-a3-journey-step] button[data-journey-path="atlas3/chapitre-02"]').first().click();
+  await page.waitForFunction(()=>current()==='atlas3/chapitre-02');
+  await page.locator('[data-a3-journey-step]').first().waitFor();
+  assert.equal(await page.locator('[data-a3-journey-mark]').first().getAttribute('aria-pressed'),'false');
+  await page.locator('[data-a3-journey-step] button[onclick*="pauseJourney"]').first().click();
+  await page.locator('[data-a3-journey-step]').first().waitFor({state:'detached'});
+  await visit('atlas3/routes');await page.locator('.a3n-journey-resume button[data-journey-path=""]').click();
+  await page.waitForFunction(()=>current()==='atlas3/chapitre-02');
+  await page.locator('[data-a3-journey-step]').first().waitFor();
+  await page.locator('[data-a3-journey-step] button[data-journey-path="atlas3/chapitre-01"]').first().click();
+  await page.waitForFunction(()=>current()==='atlas3/chapitre-01');
+  await page.locator('[data-a3-journey-mark][aria-pressed="true"]').first().waitFor();
+  await page.locator('[data-a3-journey-mark]').first().click();
+  assert.equal(await page.locator('[data-a3-journey-mark]').first().getAttribute('aria-pressed'),'false');
+  await page.locator('[data-a3-journey-step] button[onclick*="pauseJourney"]').first().click();
   for(const id of ['eprouver','elucider','rencontrer','imaginer','transformer','creer']){
    await visit('atlas3/territoire/'+id);assert.ok(await page.locator('.a3n-entry').count()>0);
   }
@@ -121,6 +158,6 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await visit('atlas3/bibliotheque');assert.equal(await page.locator('[data-a3-entry]').count(),37);
   await visit('atlas3/recherche/bataille');await page.locator('.a3n-nectar').waitFor();
   await context.setOffline(false);assert.deepEqual(errors,[]);
-  console.log(JSON.stringify({status:'passed',dossiers:37,nectarPanels:37,readingIndexes:37,chapters:15,territories:6,routes:5,viewportWidths:[320,390,768,1280],offline:true}));
+  console.log(JSON.stringify({status:'passed',dossiers:37,nectarPanels:37,readingIndexes:37,chapters:15,territories:6,routes:7,journeys:18,viewportWidths:[320,390,768,1280],offline:true}));
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
