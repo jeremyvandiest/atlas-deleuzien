@@ -8,7 +8,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const page=await context.newPage(),errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.Atlas3Reader?.catalogue&&window.ATLAS3_FONDATIONS&&window.ATLAS3_BATAILLE&&window.ATLAS3_ARTAUD&&window.ATLAS3_V15);
+  await page.waitForFunction(()=>window.Atlas3Reader?.catalogue&&window.ATLAS3_FONDATIONS&&window.ATLAS3_BATAILLE&&window.ATLAS3_ARTAUD&&window.ATLAS3_V15&&window.ATLAS3_NECTAR);
   const visit=async r=>{await page.evaluate(r=>go(r),r);await page.locator('.a3r-wrap h1').first().waitFor({state:'attached'});assert.notEqual(await page.locator('.a3r-wrap h1').first().textContent(),'Page introuvable',r);};
   const rows=await page.evaluate(()=>window.Atlas3Reader.catalogue());
   assert.equal(rows.length,37);assert.equal(new Set(rows.map(r=>r.id)).size,37);assert.equal(new Set(rows.map(r=>r.route)).size,37);
@@ -35,7 +35,17 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const id of ['sensation','jeu','image','liberte','rencontre']){
    await visit('atlas3/route/'+id);assert.ok(await page.locator('.a3n-entry').count()>=4);
   }
-  for(const r of rows)await visit(r.route);
+  for(const r of rows){
+   await visit(r.route);
+   assert.equal(await page.locator('.a3n-nectar').count(),1,r.id);
+   assert.equal(await page.locator('.a3n-thought').textContent(),await page.evaluate(id=>window.ATLAS3_NECTAR[id][1],r.id));
+   await page.locator('.a3n-reading-links button').nth(1).click();
+   assert.ok(await page.locator('#a3n-reading-index button').count()>0,'empty index '+r.id);
+   await page.locator('#a3n-reading-index button').first().click();
+   assert.ok(await page.evaluate(()=>document.activeElement?.closest('.a3r-wrap')!==null),'focus '+r.id);
+   const ids=await page.evaluate(()=>[...document.querySelectorAll('[id]')].map(e=>e.id));
+   assert.deepEqual(ids.filter((id,i)=>ids.indexOf(id)!==i),[],'duplicate IDs '+r.id);
+  }
   for(let i=1;i<=15;i++)await visit('atlas3/chapitre-'+String(i).padStart(2,'0'));
   await visit('atlas3/recherche/bataille');await visit('atlas3');assert.ok(await page.locator('.a3n-resume button[onclick*="bataille"]').count());
   await page.evaluate(async()=>{await navigator.serviceWorker.ready});await page.reload();
@@ -43,7 +53,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await context.setOffline(true);
   await page.reload();await page.waitForFunction(()=>window.Atlas3Reader?.catalogue()?.length===37);
   await visit('atlas3/bibliotheque');assert.equal(await page.locator('[data-a3-entry]').count(),37);
+  await visit('atlas3/recherche/bataille');await page.locator('.a3n-nectar').waitFor();
   await context.setOffline(false);assert.deepEqual(errors,[]);
-  console.log(JSON.stringify({status:'passed',dossiers:37,chapters:15,territories:6,routes:5,viewportWidths:[320,390,768,1280],offline:true}));
+  console.log(JSON.stringify({status:'passed',dossiers:37,nectarPanels:37,readingIndexes:37,chapters:15,territories:6,routes:5,viewportWidths:[320,390,768,1280],offline:true}));
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
