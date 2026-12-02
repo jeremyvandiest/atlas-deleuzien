@@ -56,11 +56,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(dims.outer<=dims.inner+2,'Débordement '+route+' '+width+' '+JSON.stringify(dims));
       if(width===390||width===1280){await card.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-'+route+'-'+width+'.png'});}
     }
+    if(route==='work-es'){
+      assert.equal(await card.locator('[data-a1-anchor^="a1-es-moment-"]').count(),14);
+      assert.equal(await page.locator('article.moment[id^="a1-es-moment-"]').count(),14);
+    }
     const jump=card.locator('.a1matrix-jump').first();
     const target=await jump.getAttribute('data-a1-anchor');
     await jump.click();
     await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},target);
-    await page.locator('#'+target+' + .a1matrix-back').click();
+    await page.locator('#'+target+' + .a1matrix-back, #'+target+' > .a1matrix-back').click();
     await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},'a1-lock-'+route);
   }
 
