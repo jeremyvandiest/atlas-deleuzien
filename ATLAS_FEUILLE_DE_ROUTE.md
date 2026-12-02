@@ -2,6 +2,9 @@
 **28 novembre 2026 — V1.0 de la feuille de route. Document de continuité, à lire en premier lors de toute reprise du projet.**
 Statut : réévaluation proposée en réponse à la demande de l'utilisateur de définir et consigner le cheminement. Les priorités explicites (Von Franz, Bardo Thödol, auteurs récemment nommés) sont impératives dans l'inventaire ; l'ordre détaillé et la profondeur des dossiers sont des choix éditoriaux proposés, révisables avec l'utilisateur. Ce fichier ne signifie pas que les nouveaux auteurs sont étudiés ou intégrés. Aucune donnée personnelle ni aucun extrait du document personnel Herméneutique de la singularité n'est publié.
 
+
+**POINT DE REPRISE ATLAS 3 — 2 décembre 2026 :** chantier mis en pause à la demande de l'utilisateur (retour à Atlas 1). Lire en priorité le [MÉMO DE REPRISE ATLAS 3](recherche/atlas3/MEMO-REPRISE-ATLAS-3.md), puis la directive §0b et le registre de l'unité active Bataille. La création, sa théorie et sa pratique, sont centrales ; le théâtre est un terrain parmi d'autres.
+
 ## 0b. Rectification directrice du 2 décembre 2026 — clarification explicite de l'utilisateur
 La création, sa théorie et sa pratique, sont au cœur du Théâtre du sentir ; le théâtre ne l'est pas. Le nom du projet ne doit pas déterminer une primauté disciplinaire du théâtre. Les pratiques scéniques restent un terrain de recherche parmi d'autres, aux côtés des autres formes de création et de l'expérience vécue. Cette correction prime sur toute formulation antérieure faisant du théâtre le cœur expérimental du projet. Conserver les dossiers et parcours existants ; ne pas déduire de cette correction une nouvelle hiérarchie des auteurs ni un changement d'ordre de lecture sans arbitrage.
 
