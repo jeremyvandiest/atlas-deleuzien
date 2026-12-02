@@ -45,3 +45,25 @@ Transformation additive de la couche atlas1-pedagogie.js : extraction des sept l
 4. Relire le guide en suivant les branches de la carte, vérifier clarté, précision, transitions, concepts, source, relations et exemples ; conserver les contenus solides.
 5. Contrôler toutes les tailles d'écran, clics et cache, sans toucher Atlas 2/3 ; vérifier version publiée séparément.
 Ordre proposé : terminer Nietzsche, puis les autres œuvres selon l'ordre du catalogue ou choix utilisateur ; ensuite auteurs (107), routes (10), interludes (7) et cohérence globale. Aucun dossier pilote supplémentaire ni réorganisation générale avant les vérifications. 
+
+
+## Étape 2 — récupération des matrices et restauration de onze autres cartes
+Le premier test Chromium Nietzsche run 46936150033 a atteint les quatre largeurs (320/390/844/1280), contrôlé les sept lignes, six colonnes, liens et retour, et produit quatre captures (artifact 15637660235). Échec final : Proust a un titre .work-hero, non .page-intro. Correctif du sélecteur. Atlas 3 Navigation run 46936149504 réussi sur la première tête. Ne pas annoncer une CI Atlas 1 entièrement réussie.
+Archives relues par plages : Nietzsche LOCK FINAL pp.1–2 et début p.3 ; document maître V1 pp.1–2 ; Proust LOCK §0 et §I ; Mille Plateaux V6 LOCK DR/LDS §0 ; Cinéma matrice unifiée V4 §I–II, Cinéma 1 V4 §0, Cinéma 2 V6 §0 (et non la V1 obsolète) ; QLP V6 §0 ; L'Épuisé V1 §VI–VII ; Bergsonisme guide §2–3 ; Kant guide §3 ; Différence et répétition V6.1 §0 ; Masoch V3 LOCK §0 ; Kafka V3 LOCK §0 ; Logique du sens V5 §0. Consultation d'archives éditoriales et non nouvelle lecture primaire. Le document maître V1 exige la séparation des cartes et du rhizome. La forme est spécifique à chaque livre.
+| Œuvre | Carte restaurée en ouverture | État |
+|---|---|---|
+| Nietzsche | 7 lignes / 6 colonnes, groupes actif/réactif | Codé, premier test réel partiel |
+| Proust | 8 mouvements / 3 colonnes, chaîne | Codé, simulation OK |
+| Mille Plateaux | 10 machines transversales + 10 groupes couvrant 15 plateaux | Codé, simulation OK |
+| Cinéma | 7 bascules + 4 blocs Cinéma 1 + 6 blocs Cinéma 2 | Codé, simulation OK |
+| Qu'est-ce que la philosophie ? | 8 lignes : 7 chapitres + conclusion | Codé, simulation OK |
+| L'Épuisé | 4 opérations et lien possible/virtuel | Codé, simulation OK |
+| Kant | 10 aspects comparatifs, 4 colonnes ; condensation des références de pagination | Codé, simulation OK |
+| Bergsonisme | 5 chapitres, 6 colonnes ; problème, opération, distinction, acquis, transition | Codé, simulation OK |
+| Différence et répétition | 9 moments / 3 colonnes, distinguer renversement, genèse, généalogie | Codé, simulation OK |
+| Sacher-Masoch | 11 mouvements, renvoi à la matrice canonique §21 | Codé, simulation OK |
+| Kafka | 10 mouvements | Codé, simulation OK |
+| Logique du sens | 8 blocs (34 séries et 5 annexes) ; renvois aux cartes détaillées | Codé, simulation OK |
+11 autres œuvres restent à restaurer après récupération de leurs matrices ou identification des lacunes : Artaud, Empirisme et subjectivité, Royaumont, Spinoza selon Deleuze, Archéologie du savoir, Anti-Œdipe, Bacon, Baudrillard, Foucault, Le Pli, Critique et clinique. Ne pas créer de matrices concurrentes si archives disponibles. 
+Les 11 cartes ajoutées comportent 110 lignes de données (8+20+17+8+4+10+5+9+11+10+8 ; hors 7 Nietzsche). 14 tableaux ajoutés (1+2+3+1+1+1+1+1+1+1+1 = 14), 15 avec Nietzsche. Les références § mènent aux sections du guide et les sections proposent un retour. Les 11 fonctions historiques réellement exécutées avec helpers de rendu simulés : toutes les ancres existent, tous les paragraphes originaux conservés, carte en tête des sections. Ce contrôle ne prouve ni lecture intégrale ni rendu réel ni qualité de toutes les distinctions. Les tableaux détaillés originaux restent dans les guides. Les autres œuvres et Atlas 2/3 ne sont pas modifiés au niveau corpus ; service worker partagé actualisé. Le test Chromium est étendu aux 12 œuvres et 4 largeurs. Résultats finaux et fusion à vérifier avant de déclarer livraison.
+Point de reprise suivant : vérifier CI PR #22, corriger les défauts de rendu/navigation, comparer le tableau imprimé Nietzsche complet à la matrice Atlas, relire chaque guide suivant sa carte-mère, puis poursuivre les 11 œuvres non restaurées et l'audit des 107 auteurs, 10 routes, 7 interludes. Ne pas traiter les 12 cartes codées comme 12 guides philosophiquement validés.
