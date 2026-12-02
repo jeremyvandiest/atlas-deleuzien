@@ -39,6 +39,31 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-proust'));
   await page.locator('.work-hero h2').filter({hasText:'Proust'}).waitFor();
   assert.equal(await page.locator('#a1-nietzsche-matrix').count(),0);
+
+  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]]];
+  for(const [route,counts] of works){
+    await page.evaluate(r=>go(r),route);
+    const card=page.locator('#a1-lock-'+route);
+    await card.waitFor();
+    assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-lock-'+route);
+    const tables=card.locator('table');
+    assert.equal(await tables.count(),counts.length);
+    for(let i=0;i<counts.length;i++)assert.equal(await tables.nth(i).locator('tbody tr').count(),counts[i]);
+    assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-anchor]')].every(b=>document.getElementById(b.dataset.a1Anchor))));
+    for(const width of [320,390,844,1280]){
+      await page.setViewportSize({width,height:900});
+      const dims=await page.evaluate(()=>({outer:document.documentElement.scrollWidth,inner:innerWidth}));
+      assert.ok(dims.outer<=dims.inner+2,'Débordement '+route+' '+width+' '+JSON.stringify(dims));
+      if(width===390||width===1280){await card.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-'+route+'-'+width+'.png'});}
+    }
+    const jump=card.locator('.a1matrix-jump').first();
+    const target=await jump.getAttribute('data-a1-anchor');
+    await jump.click();
+    await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},target);
+    await page.locator('#'+target+' + .a1matrix-back').click();
+    await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},'a1-lock-'+route);
+  }
+
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
