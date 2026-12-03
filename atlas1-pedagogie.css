@@ -92,3 +92,21 @@
 #a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody th{background:#263f46;color:#fff7e6}
 #a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td::before{content:attr(data-hume-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
 #a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td:last-child{border-bottom:0}
+
+/* Kant : même contenu en comparaison et en lecture verticale. */
+#a1-lock-work-kant .a1kant-view{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#a1-lock-work-kant .a1kant-view-btn{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px}
+#a1-lock-work-kant .a1kant-view-btn[aria-pressed="true"]{background:#263f46;color:#fff7e6}
+#a1-lock-work-kant .a1kant-view-btn:focus-visible,#a1-lock-work-kant summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
+#a1-lock-work-kant .a1kant-extra{margin:10px 0;border:1px solid #cfc9bd;border-radius:8px;max-width:100%;min-width:0}
+#a1-lock-work-kant .a1kant-extra summary{padding:12px;cursor:pointer;min-height:44px;font:600 14px/1.5 system-ui,sans-serif;color:inherit;overflow-wrap:anywhere}
+#a1-lock-work-kant .a1kant-extra .a1matrix-scroll{margin:0;max-width:100%;min-width:0}
+#a1-lock-work-kant[data-a1-kant-view="rows"] .a1matrix-standard{display:block;width:100%;min-width:0;table-layout:auto}
+#a1-lock-work-kant[data-a1-kant-view="rows"] caption{display:block;width:100%}
+#a1-lock-work-kant[data-a1-kant-view="rows"] thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tbody{display:block;padding:8px}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tr{display:block;border:1px solid #cfc9bd;border-radius:8px;margin:0 0 12px;overflow:hidden}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tbody th,#a1-lock-work-kant[data-a1-kant-view="rows"] td{display:block;width:100%;min-width:0;position:static;box-shadow:none;border:0;border-bottom:1px solid #cfc9bd;overflow-wrap:anywhere}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tbody th{background:#263f46;color:#fff7e6}
+#a1-lock-work-kant[data-a1-kant-view="rows"] td::before{content:attr(data-kant-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
+#a1-lock-work-kant[data-a1-kant-view="rows"] td:last-child{border-bottom:0}
