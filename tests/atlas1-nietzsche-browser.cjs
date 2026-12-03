@@ -626,7 +626,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.equal(await ret.locator('button').count(),2);
   }
   for(const name of ["Entendement","Imagination","Raison","Liberté","Schème","Type","Sens commun","Loi morale","Respect","Souverain Bien","Héautonomie","Sublime","Symbolisme","Génie","Jugement déterminant","Jugement réfléchissant","Fin naturelle","Entendement archétype","Fin dernière","But final","Ruse de la Nature","Intérêt du beau","Méta-esthétique matérielle"]){
-    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['La philosophie critique de Kant']?.definition,n),name);
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['La philosophie critique de Kant']?.definition,name),name);
   }
 
   await page.evaluate(()=>go('atlas3'));
