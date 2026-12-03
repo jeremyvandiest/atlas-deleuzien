@@ -94,7 +94,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const route of ['author-kant','author-bergson','author-leibniz','author-hegel','author-schopenhauer','author-klossowski','author-spinoza','author-foucault']){
     await page.evaluate(r=>go(r),route);
-    await page.locator('.main h3').filter({hasText:/^Nietzsche — /}).waitFor();
+    const reciprocal=page.locator('[data-a1-nietzsche-reciprocal="'+route+'"]');
+    await reciprocal.waitFor();
+    assert.equal(await reciprocal.locator('button[onclick="go(\'work-nietzsche\')"]').count(),1);
   }
   for(const route of ['interlude-french-theory','interlude-psy','interlude-struct']){
     await page.evaluate(r=>go(r),route);
@@ -159,6 +161,46 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(primaryRegimes.genealogy.includes('Nietzsche — La Généalogie de la morale'));
   assert.ok(primaryRegimes.health.includes('Nietzsche — Le Gai savoir'));
   assert.ok(primaryRegimes.resentment.includes('Nietzsche — La Généalogie de la morale'));
+
+
+  // Collation avec le document LOCK original : contrôle textuel des 28 cellules.
+  await page.evaluate(()=>go('work-nietzsche'));
+  await page.locator('[data-a1-lock-cell="0-0"]').waitFor();
+  const expected=[
+    ["ART","Rêve et ivresse","Apollon / Dionysos","L'artiste : création, métamorphose, affirmation"],
+    ["CONSCIENCE","Excitation présente non envahie par les traces","Faculté d'oubli","Le noble : peut en finir, agir de nouveau"],
+    ["CULTURE","Dressage / sélection → responsabilité","Mémoire de la parole donnée","L'individu souverain : capable de promettre"],
+    ["RESSENTIMENT","Les traces envahissent la conscience ; la réaction vise l'ancien","Déplacement des forces réactives","L'homme qui n'en finit avec rien"],
+    ["RENVERSEMENT","Une force est fictivement séparée de ce qu'elle peut","Fiction morale / accusation","L'accusateur : « tu es méchant, donc je suis bon »"],
+    ["MAUVAISE CONSCIENCE","La force empêchée se retourne contre elle-même","Intériorisation / culpabilité","L'homme qui multiplie sa douleur"],
+    ["IDÉAL ASCÉTIQUE","La souffrance reçoit un sens contre la vie","Volonté de néant","Le nihilisme comme organisation de la négation"]
+  ];
+  assert.equal(await page.locator('[data-a1-lock-cell]').count(),28);
+  for(let i=0;i<7;i++)for(let j=0;j<4;j++)assert.equal(await page.locator('[data-a1-lock-cell="'+i+'-'+j+'"]').innerText(),expected[i][j]);
+  assert.equal(await page.locator('[data-a1-nietzsche-chapters] .a1matrix-jump').count(),5);
+  assert.equal(await page.locator('[data-a1-nietzsche-book]').count(),10);
+  for(const n of [5,6,7,8,10,11,12,15,16,18]){
+    assert.ok(await page.locator('[data-a1-nietzsche-book="'+n+'"] .source-note').isVisible());
+  }
+  assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-nietzsche-matrix');
+  assert.equal(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-anchor]')].every(b=>document.getElementById(b.dataset.a1Anchor))),true);
+
+
+  // Les relations latérales recensées dans le LOCK ne doivent plus être unilatérales.
+  for(const route of ['author-hume','author-proust','author-masoch','author-heidegger','author-lucrece','author-artaud','author-heraclite','author-mallarme']){
+    await page.evaluate(r=>go(r),route);
+    const reciprocal=page.locator('[data-a1-nietzsche-reciprocal="'+route+'"]');
+    await reciprocal.waitFor();
+    assert.equal(await reciprocal.locator('button[onclick="go(\'work-nietzsche\')"]').count(),1);
+    assert.ok(await page.locator('.main button[onclick="go(\'work-nietzsche\')"]').count()>=1,route);
+  }
+  for(const route of ['author-nietzsche','work-nietzsche']){
+    await page.evaluate(r=>go(r),route);
+    const panel=page.locator('[data-a1-nietzsche-lock-peers]');
+    await panel.waitFor();
+    assert.equal(await panel.locator('.a1matrix-links button').count(),8);
+  }
+
 
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
