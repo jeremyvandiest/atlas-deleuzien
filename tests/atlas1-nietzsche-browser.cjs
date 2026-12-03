@@ -183,6 +183,20 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-nietzsche-matrix');
   assert.equal(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-anchor]')].every(b=>document.getElementById(b.dataset.a1Anchor))),true);
 
+
+  // Les relations latérales recensées dans le LOCK ne doivent plus être unilatérales.
+  for(const route of ['author-hume','author-proust','author-masoch','author-heidegger','author-lucrece','author-artaud','author-heraclite','author-mallarme']){
+    await page.evaluate(r=>go(r),route);
+    await page.locator('.main h3').filter({hasText:/^Nietzsche — /}).waitFor();
+    assert.ok(await page.locator('.main button[onclick="go(\'work-nietzsche\')"]').count()>=1,route);
+  }
+  for(const route of ['author-nietzsche','work-nietzsche']){
+    await page.evaluate(r=>go(r),route);
+    const panel=page.locator('[data-a1-nietzsche-lock-peers]');
+    await panel.waitFor();
+    assert.equal(await panel.locator('.a1matrix-links button').count(),8);
+  }
+
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
