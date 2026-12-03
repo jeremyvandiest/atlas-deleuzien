@@ -3060,7 +3060,7 @@
   "author": [
     [
       "Une scène pour comprendre le problème",
-      "Au réveil, une lumière, un bruit, une sensation de froid et le souvenir d’un rendez-vous se présentent. Nous sommes habitués à dire que c’est le même moi qui reçoit tout cela. Le déplacement consiste à chercher comment ces perceptions acquièrent une continuité et orientent une conduite, plutôt qu’à supposer cette continuité dès le départ. Ce scénario illustre la reconstruction de Deleuze ; il ne décrit pas une étape réelle de la vie d’un nourrisson.",
+      "Au réveil, une lumière, un bruit, une sensation de froid et le souvenir d’un rendez-vous se présentent. Nous sommes habitués à dire que c’est le même moi qui reçoit tout cela. Le déplacement consiste à chercher comment ces perceptions acquièrent une continuité et orientent une conduite, plutôt qu’à supposer cette continuité dès le départ. Ce scénario illustre la reconstruction de Deleuze ; il ne décrit pas une étape réelle de la vie d’un nourrisson. Les situations concrètes de ce dossier sont des illustrations éditoriales et non des citations du philosophe.",
       "T 1.4.6",
       "https://davidhume.org/texts/t/1/4/6"
     ],
@@ -3079,7 +3079,7 @@
     [
       "Pourquoi le passé devient une attente",
       "Après plusieurs expériences de la chaleur d’une flamme, sa vue fait anticiper la chaleur avant qu’elle ne soit ressentie. Le passé fournit des conjonctions observées ; l’habitude rend la transition vers l’absent spontanée ; la croyance est la manière plus vive dont cette idée est éprouvée. Il ne faut ni réduire la croyance à un calcul statistique ni conclure que les causes physiques n’existent pas.",
-      "T 1.3.6 ; Enquête sur l’entendement humain, V",
+      "T 1.3.6",
       "https://davidhume.org/texts/t/1/3/6"
     ],
     [
@@ -3227,7 +3227,7 @@
     ]
   ],
   "workSections": {
-    "1": "Lis le livre comme une enquête sur la production de capacités. Une perception actuelle ne contient pas l’événement futur ; une affection pour un proche ne contient pas une règle de coexistence avec tous. La croyance et l’institution sont deux réponses distinctes à ces deux insuffisances.",
+    "1": "Lis le livre comme une enquête sur la production de capacités. Une perception actuelle ne contient pas l’événement futur ; une affection pour un proche ne contient pas une règle de coexistence avec tous. La croyance et l’institution sont deux réponses distinctes à ces deux insuffisances. Les scènes proposées dans les quatorze moments sont des illustrations Atlas distinctes des exemples du texte indiqués dans la carte-mère.",
     "2": "La question centrale n’est pas « qui suis-je ? » au sens biographique. Elle porte sur les opérations qui permettent de dire et de faire quelque chose au-delà des perceptions présentes. Chaque question secondaire désigne une difficulté produite par une réponse précédente.",
     "3": "Les trois axiomes ont des fonctions différentes : le sujet produit pose le problème ; l’extériorité des relations interdit de présupposer sa solution ; l’imagination désigne le milieu dans lequel les principes opèrent. Ne les lis pas comme trois doctrines indépendantes.",
     "4": "Les deux branches ne sont ni deux facultés déjà formées ni deux étapes chronologiques. L’entendement explique les passages et anticipations ; la passion et les circonstances expliquent leur orientation pratique. Le chapitre III revient sur leur mécanisme commun.",
@@ -3435,6 +3435,76 @@
       "Ce qui fait qu’un rapport possible devient effectif ici.",
       "Les principes rendent des rapports disponibles ; les circonstances et passions sélectionnent ceux qui déterminent une conduite singulière. D’où l’importance d’une science du particulier.",
       "V–VI"
+    ],
+    "Vivacité": [
+      "L’intensité vécue d’une idée, pas un contenu supplémentaire.",
+      "La même idée peut être librement imaginée ou crue. Dans l’inférence causale, une impression présente communique une force particulière à l’idée absente via une relation stabilisée par l’habitude. Une forte vivacité n’est pas à elle seule une preuve de vérité.",
+      "I, III"
+    ],
+    "Justice": [
+      "Une composition artificielle de sympathies partielles.",
+      "La justice stabilise des rapports de possession, de transfert et de promesse. Son caractère artificiel ne signifie pas qu’elle est mensongère ou inutile : elle répond à des problèmes auxquels la sympathie naturelle ne suffit pas.",
+      "II"
+    ],
+    "Utilité": [
+      "Ce qui motive l’invention d’un moyen, sans en déterminer toute la forme.",
+      "Un besoin commun peut être satisfait par plusieurs arrangements. Les circonstances, la coutume et l’imagination expliquent pourquoi une règle particulière s’institue. Ne pas réduire l’utilité à l’intérêt immédiat d’un individu.",
+      "II, conclusion"
+    ],
+    "Droit": [
+      "Des règles instituées et des cas à déterminer.",
+      "L’application d’une règle de propriété, de transfert ou de prescription exige de déterminer les rapports qui comptent dans le cas. La règle peut être révisée ; le droit n’est pas déduit d’une loi naturelle première. Le raccord à la jurisprudence deleuzienne est une transformation.",
+      "II–III"
+    ],
+    "Réflexion": [
+      "Le retour d’une tendance ou d’une règle sur ses conditions.",
+      "Une passion réfléchie dans l’imagination peut dépasser sa situation immédiate ; une règle corrective examine à quelles circonstances une généralisation peut valablement s’appliquer. Cette opération n’exige pas un Moi souverain situé hors de l’imagination.",
+      "III"
+    ],
+    "Raison": [
+      "Une activité réglée, non une source autonome des fins.",
+      "Raisonner peut établir des rapports, orienter les moyens et corriger une croyance ; cela ne suffit pas à produire le désir d’agir. Ce statut humien ne se confond pas avec la législation des facultés de Kant.",
+      "I, III, conclusion"
+    ],
+    "Probabilité philosophique": [
+      "Correction des inférences à partir des cas effectivement observés.",
+      "Une répétition verbale peut produire une conviction sans expérience correspondante. La probabilité philosophique examine la diversité et la constance des observations et rectifie les extensions abusives ; elle présuppose déjà le fonctionnement de l’habitude.",
+      "III"
+    ],
+    "Religion": [
+      "Un lieu où les deux branches de l’imagination se croisent.",
+      "La lecture de Deleuze distingue l’extension des passions et celle de l’inférence causale dans les représentations religieuses. Il s’agit d’une analyse philosophique située des mécanismes de croyance, non d’une description exhaustive des traditions ou des croyants.",
+      "IV"
+    ],
+    "Monde": [
+      "Le problème de l’existence continue et distincte des objets.",
+      "Même lorsqu’un objet n’est plus perçu, nous supposons qu’il continue d’exister. Hume recherche les causes de cette croyance ; Deleuze analyse le statut singulier d’une fiction devenue principe. Il ne faut pas transformer cette enquête en affirmation que les objets n’existent pas.",
+      "IV"
+    ],
+    "Scepticisme": [
+      "La reconnaissance des limites de la justification théorique.",
+      "L’examen des croyances peut dévoiler une difficulté que la raison ne résout pas intégralement. La vie ordinaire et les dispositions naturelles continuent cependant à orienter les conduites. Le scepticisme humien n’est donc pas une suspension définitive de toute action.",
+      "IV"
+    ],
+    "Démence": [
+      "Un terme philosophique pour la contradiction de principes.",
+      "Dans la lecture de Deleuze, la croyance au Monde soutient la continuité des objets alors que l’analyse de la perception ne donne pas cette continuité comme impression. Le conflit ne se résout pas comme une erreur ordinaire. Ne jamais utiliser ce concept comme diagnostic clinique.",
+      "IV"
+    ],
+    "Atomisme": [
+      "La séparabilité des perceptions et la structure du donné.",
+      "L’analyse distingue des perceptions et des minima sensibles, sans présupposer une substance qui les porterait. Il ne s’agit pas d’une théorie physique de particules ni d’une négation de toute structure : les perceptions ont aussi des distributions spatio-temporelles.",
+      "I, V"
+    ],
+    "Relation naturelle": [
+      "Un passage spontané d’une idée à une autre.",
+      "La vue d’un portrait peut évoquer le modèle. Ressemblance, contiguïté et causalité expliquent la facilité de certains passages ; la relation ne se réduit pas à une comparaison volontaire de deux idées.",
+      "I, V"
+    ],
+    "Relation philosophique": [
+      "Un rapport dans lequel des termes sont comparés.",
+      "Comparer deux longueurs, deux dates ou deux qualités ne revient pas nécessairement à suivre un passage spontané de l’imagination. Certaines relations, notamment la ressemblance et la causalité, peuvent être envisagées dans les deux sens : naturel et philosophique.",
+      "V"
     ]
   },
   "timeGloss": [
@@ -3475,7 +3545,7 @@
     if(page==='work-es'){
       html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
         const n=Number(strip(h).match(/^(\d+)\./)?.[1]);const txt=humeEditorial.workSections[n];
-        return txt?m+humeParagraph('section',n,'Fil de lecture',txt):m;
+        return txt?m+humeParagraph('section',n,'Fil de lecture',txt)+(n===8?'<p class="bodytext"><button type="button" class="term-link" onclick="openTerm(\'Temps / mémoire / attente\')">Temps / mémoire / attente</button> — le moment 12 radicalise le moment 3.</p>':''):m;
       });
       // Ajouter le mode d'emploi dans les articles, sans modifier l'amorce reconnue par la carte-mère.
       html=html.replace(/(<article class="moment"><div class="moment-head"><div class="moment-no">(\d+)<\/div>[\s\S]*?<\/div><\/div><\/div>)(<div class="explain">)/g,(m,a,n,b)=>{
@@ -3510,7 +3580,7 @@
     for(const [name,[hook,lead,chapter]] of Object.entries(humeEditorial.gloss)){
       const g=GLOSS[name];if(!g)continue;
       const previous=GLOSS_CONTEXTS[name]?.[humeWork];
-      const definition=lead+' '+(previous?.definition||g.definition||'');
+      const definition=lead+(previous?.definition?' '+previous.definition:'');
       addGlossContext(name,humeWork,{...previous,hook,definition,sources:'Empirisme et subjectivité, '+chapter+' (guide Atlas ; pagination non recollationnée).'});
     }
     // Le guide réunit temps, mémoire et attente dans une même entrée ; conserver ce rapport sans écraser d'autres régimes.
