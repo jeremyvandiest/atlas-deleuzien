@@ -225,6 +225,165 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
 
 
+
+  // Hume : vérifier la collation complète, la lisibilité des développements et les liens réciproques.
+  await page.evaluate(()=>go('work-es'));
+  await page.locator('#a1-lock-work-es').waitFor();
+  assert.equal(await page.locator('[data-a1-hume-moment]').count(),14);
+  assert.equal(await page.locator('[data-a1-hume-chapter]').count(),7);
+  assert.equal(await page.locator('[data-a1-hume-section]').count(),8);
+  assert.equal(await page.locator('[data-a1-hume-sources] a').count(),9);
+  const humeExpected=[
+  [
+    "1 · L'esprit avant toute nature (ch. I)",
+    "Flux libre des perceptions, sans lien nécessaire",
+    "Atomisme — « tout ce qui est séparable est discernable, tout ce qui est discernable est différent »",
+    "« Collection sans album, pièce sans théâtre » (p. 3)",
+    "Collection d'idées séparées",
+    "Indifférence, fantaisie"
+  ],
+  [
+    "2 · L'entendement (association) (ch. I)",
+    "Certaines idées en entraînent régulièrement d'autres",
+    "Contiguïté, ressemblance, causalité — extérieures aux idées qu'elles lient",
+    "La transition facile de l'esprit d'une idée à une autre (p. 6)",
+    "Idées générales, substance/mode, relations",
+    "Régularité"
+  ],
+  [
+    "3 · La croyance causale (ch. I)",
+    "Transfert de vivacité de l'impression à l'idée par habitude",
+    "L'habitude, « autre principe » que l'expérience",
+    "Je crois : César est mort, Rome a existé (p. 10)",
+    "Attente, inférence",
+    "Dépassement du donné — mais passivement subi"
+  ],
+  [
+    "4 · La sympathie et sa partialité (ch. II) †",
+    "Communication d'affections, limitée aux circonstances vives",
+    "Sympathie naturelle et partiale",
+    "« L'homme est beaucoup moins égoïste qu'il n'est partial » (p. 24)",
+    "Générosité limitée aux proches",
+    "Partialité — la société est impossible en l'état"
+  ],
+  [
+    "5 · La justice comme schème (ch. II) †",
+    "Intégration artificielle des intérêts qui s'excluent",
+    "Utilité, invention (non contrat)",
+    "Suffit-il de planter son javelot sur la porte d'une cité abandonnée ? (p. 38)",
+    "Propriété, convention",
+    "Invention — « la justice est un schème » (p. 22)"
+  ],
+  [
+    "6 · Les règles générales (ch. II) †",
+    "Extension, puis réflexion correctrice",
+    "Utilité (contenu) + imagination (circonstances)",
+    "Le tableau de Deleuze lui-même : justice / gouvernement / commerce (p. 46)",
+    "Stabilité de la possession, loyalisme, prospérité",
+    "Généralité corrigée pour ne pas devenir excès"
+  ],
+  [
+    "7 · Le pouvoir de l'imagination (ch. III)",
+    "La passion s'imagine, l'imagination se passionne",
+    "« La règle est possible »",
+    "Un bel homme en prison perpétuelle reste objet de jugement esthétique (p. 50)",
+    "Goût, jugement esthétique et moral",
+    "Plaisir du jeu infini de l'imagination — mais aussi préjugé"
+  ],
+  [
+    "8 · Les limites de la croyance (ch. III)",
+    "Probabilité philosophique vs non-philosophique",
+    "Conformité maintenue à l'expérience",
+    "« Un Irlandais ne peut avoir d'esprit, un Français ne peut avoir de solidité » (p. 7, 67)",
+    "Dissipation des préjugés — fiction corrigible",
+    "Prudence ; ou autodestruction si l'entendement agit seul"
+  ],
+  [
+    "9 · Dieu et le monde (ch. IV)",
+    "Réflexion des passions et de la causalité dans la fantaisie pure",
+    "Superstition (polythéisme) / finalité pensée, non connue (théisme)",
+    "L'idolâtre cherche « un service immédiat de l'Être Suprême » (p. 73)",
+    "L'idole / Dieu comme cause pensée",
+    "Débordement — connaissance et passion s'y rejoignent"
+  ],
+  [
+    "10 · Le Monde comme fiction devenue principe (ch. IV)",
+    "La fiction s'oppose elle-même comme principe aux principes d'association",
+    "Existence continue et distincte des corps",
+    "Un fantôme d'objet uni comble les intervalles de perception (p. 82)",
+    "Le Monde comme Idée — fiction non corrigible, devenue principe",
+    "Démence — « le fruit monstrueux de deux principes contraires que l'esprit embrasse tous les deux à la fois » (p. 86)"
+  ],
+  [
+    "11 · Le sujet comme synthèse (ch. V)",
+    "Double opération : croire (inférer) et inventer (artifice)",
+    "Principes d'association + principes de la passion, conjugués",
+    "« Croire et inventer, voilà ce que fait le sujet comme sujet » (p. 91)",
+    "Sujet empirique / nature humaine",
+    "Synthèse passive et pratique"
+  ],
+  [
+    "12 · Le sujet temporel (ch. V) ‡",
+    "L'habitude synthétise le passé dans le présent et ouvre une attente vers l'avenir",
+    "Accoutumance",
+    "« L'accoutumance est le grand guide de la vie humaine » (p. 103)",
+    "Synthèse pratique du temps",
+    "Attente — le sujet comme durée, non comme instant"
+  ],
+  [
+    "13 · Les principes eux-mêmes et la circonstance (ch. V–VI)",
+    "Passions directes et indirectes ; rôle sélectif et constituant des principes",
+    "Impressions de réflexion procédant de sensations choisies",
+    "Agrippine est la mère de Néron : tout était connu d'avance, mais la vengeance l'emporte (p. 147)",
+    "Une science du particulier, non du général",
+    "Individuation du sujet par la circonstance"
+  ],
+  [
+    "14 · La finalité (conclusion)",
+    "Concordance contingente entre les principes qui constituent le sujet et les pouvoirs du donné",
+    "Accord pensé, jamais connu, de la nature humaine avec la Nature",
+    "La philosophie comme théorie de ce que nous faisons, non de ce qui est (p. 152)",
+    "Possibilité de croire et d'agir dans une Nature",
+    "Accord sans nécessité"
+  ]
+];
+  const humeRows=page.locator('#a1-lock-work-es table').first().locator('tbody tr');
+  assert.equal(await humeRows.count(),14);
+  for(let i=0;i<14;i++){
+    const cells=humeRows.nth(i).locator('th,td');
+    assert.equal(await cells.count(),6);
+    assert.equal(await cells.first().evaluate(e=>e.firstChild.textContent.trim()),humeExpected[i][0]);
+    for(let j=1;j<6;j++)assert.equal(await cells.nth(j).innerText(),humeExpected[i][j]);
+  }
+  for(const n of [1,3,7,10,12,14]){
+    assert.ok(await page.locator('#a1-es-moment-'+n+' [data-a1-hume-moment="'+n+'"]').isVisible());
+  }
+  assert.equal(await page.locator('[data-a1-hume-rhizome="work-es"] button').count(),20);
+  assert.equal(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-anchor]')].every(b=>document.getElementById(b.dataset.a1Anchor))),true);
+  await page.evaluate(()=>go('author-hume'));
+  await page.locator('[data-a1-hume-author="1"]').waitFor();
+  assert.equal(await page.locator('[data-a1-hume-author]').count(),12);
+  assert.equal(await page.locator('[data-a1-hume-author] a[href^="https://davidhume.org/"]').count(),8);
+  assert.equal(await page.locator('[data-a1-hume-rhizome="author-hume"] button').count(),20);
+  for(const [kind,routes] of Object.entries({"route":["route-subject","route-time","route-law","route-transc-genesis","route-image-thought"],"interlude":["interlude-emp-rat","interlude-prag","interlude-french-theory","interlude-phenom","interlude-analytic"],"work":["work-dr","work-kant","work-cc","work-mp","work-qlp","work-lds"],"peer":["author-kant","author-bergson","author-whitman","author-nietzsche"]})){
+    for(const route of routes){
+      await page.evaluate(r=>go(r),route);
+      const marker=page.locator('[data-a1-hume-'+kind+'="'+route+'"]');
+      await marker.waitFor();
+      assert.equal(await marker.count(),1,route);
+      assert.ok(await page.locator('.main button[onclick="go(\\\'work-es\\\')"]').count()>=1,route);
+      if(kind==='work')assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-lock-'+route);
+    }
+  }
+  const humeTerms=["Esprit","Sujet","Principe","Relations extérieures","Association","Passion","Croyance","Habitude","Sympathie","Artifice","Institution","Règle générale","Fiction","Nature humaine","Finalité","Schématisme","Imagination","Causalité","Partialité","Circonstance","Vivacité","Justice","Utilité","Droit","Réflexion","Raison","Probabilité philosophique","Religion","Monde","Scepticisme","Démence","Atomisme","Relation naturelle","Relation philosophique","Temps / mémoire / attente"];
+  const humeGloss=await page.evaluate(names=>names.map(name=>[name,!!GLOSS[name],GLOSS_CONTEXTS[name]?.['Empirisme et subjectivité']?.definition||'']),humeTerms);
+  assert.equal(humeGloss.length,35);
+  for(const [name,base,def] of humeGloss)assert.ok(base&&def.length>40,'Notice Hume '+name);
+  assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS.Habitude?.['Différence et répétition']));
+  assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS.Finalité?.['La philosophie critique de Kant']));
+  assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS.Finalité?.['Spinoza selon Deleuze']));
+  assert.equal(await page.evaluate(()=>window.ATLAS1_PEDAGOGY_STATUS.wrapped),147);
+
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
