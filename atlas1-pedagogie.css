@@ -92,3 +92,63 @@
 #a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody th{background:#263f46;color:#fff7e6}
 #a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td::before{content:attr(data-hume-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
 #a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td:last-child{border-bottom:0}
+
+/* Kant : même contenu en comparaison et en lecture verticale. */
+#a1-lock-work-kant .a1kant-view{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#a1-lock-work-kant .a1kant-view-btn{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px}
+#a1-lock-work-kant .a1kant-view-btn[aria-pressed="true"]{background:#263f46;color:#fff7e6}
+#a1-lock-work-kant .a1kant-view-btn:focus-visible,#a1-lock-work-kant summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
+#a1-lock-work-kant .a1kant-extra{margin:10px 0;border:1px solid #cfc9bd;border-radius:8px;max-width:100%;min-width:0}
+#a1-lock-work-kant .a1kant-extra summary{padding:12px;cursor:pointer;min-height:44px;font:600 14px/1.5 system-ui,sans-serif;color:inherit;overflow-wrap:anywhere}
+#a1-lock-work-kant .a1kant-extra .a1matrix-scroll{margin:0;max-width:100%;min-width:0}
+#a1-lock-work-kant[data-a1-kant-view="rows"] .a1matrix-standard{display:block;width:100%;min-width:0;table-layout:auto}
+#a1-lock-work-kant[data-a1-kant-view="rows"] caption{display:block;width:100%}
+#a1-lock-work-kant[data-a1-kant-view="rows"] thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tbody{display:block;padding:8px}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tr{display:block;border:1px solid #cfc9bd;border-radius:8px;margin:0 0 12px;overflow:hidden}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tbody th,#a1-lock-work-kant[data-a1-kant-view="rows"] td{display:block;width:100%;min-width:0;position:static;box-shadow:none;border:0;border-bottom:1px solid #cfc9bd;overflow-wrap:anywhere}
+#a1-lock-work-kant[data-a1-kant-view="rows"] tbody th{background:#263f46;color:#fff7e6}
+#a1-lock-work-kant[data-a1-kant-view="rows"] td::before{content:attr(data-kant-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
+#a1-lock-work-kant[data-a1-kant-view="rows"] td:last-child{border-bottom:0}
+
+#a1-lock-work-kant .a1kant-primer{margin:12px 0 16px}
+#a1-lock-work-kant .a1kant-primer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
+#a1-lock-work-kant .a1kant-primer-grid>div{border:1px solid #cfc9bd;border-radius:8px;padding:12px;background:#f4f1e7;color:#29474c}
+#a1-lock-work-kant .a1kant-primer-grid p{margin:6px 0 0;font:14px/1.6 system-ui,sans-serif}
+#a1-lock-work-kant .a1kant-primer>p{font:14px/1.7 system-ui,sans-serif}
+
+/* Navigation détaillée : garder l'essentiel visible, les intertitres et les réponses à la demande. */
+.a1kant-chapter-index,.a1kant-question{margin:10px 0;border:1px solid #cfc9bd;border-radius:8px;max-width:100%;min-width:0}
+.a1kant-chapter-index summary,.a1kant-question summary{padding:12px;cursor:pointer;min-height:44px;font:600 14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+.a1kant-chapter-index summary:focus-visible,.a1kant-question summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
+.a1kant-chapter-index ol{padding:0 12px 0 30px}
+.a1kant-chapter-index li{margin:0 0 14px;padding:4px 0;border-bottom:1px solid #cfc9bd}
+.a1kant-chapter-index h5{font:600 15px/1.4 system-ui,sans-serif;margin:8px 0}
+.a1kant-chapter-index li p,.a1kant-question p{font:14px/1.65 system-ui,sans-serif;margin:8px 12px 12px}
+#a1-lock-work-es .a1kant-primer{margin:12px 0 16px}
+#a1-lock-work-es .a1kant-primer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
+#a1-lock-work-es .a1kant-primer-grid>div{border:1px solid #cfc9bd;border-radius:8px;padding:12px;background:#f4f1e7;color:#29474c}
+#a1-lock-work-es .a1kant-primer-grid p{margin:6px 0 0;font:14px/1.6 system-ui,sans-serif}
+/* Nietzsche : mode vertical qui conserve les cellules historiques et les deux groupes. */
+#a1-nietzsche-matrix .a1nietzsche-view{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#a1-nietzsche-matrix .a1nietzsche-view-btn{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px}
+#a1-nietzsche-matrix .a1nietzsche-view-btn[aria-pressed="true"]{background:#263f46;color:#fff7e6}
+#a1-nietzsche-matrix .a1nietzsche-view-btn:focus-visible{outline:2px solid #346875;outline-offset:2px}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] .a1matrix-table{display:block;width:100%;min-width:0;table-layout:auto}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] caption{display:block;width:100%}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] tbody{display:block;padding:8px;border-top:4px solid #6d8d80}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] tbody.a1matrix-reactive{border-top-color:#a66a60}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] tr{display:block;border:1px solid #cfc9bd;border-radius:8px;margin:0 0 12px;overflow:hidden}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] tbody th,#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] tbody td{display:block;width:100%!important;min-width:0;position:static;box-shadow:none;border:0;border-bottom:1px solid #cfc9bd;overflow-wrap:anywhere}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] th[scope="row"]{background:#263f46;color:#fff7e6}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] td[data-nietzsche-label]::before{content:attr(data-nietzsche-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
+#a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] .a1matrix-quality::before{content:"Qualité de la volonté de puissance (pour le groupe)";display:block;font-size:12px;margin-bottom:4px}
+
+/* Accès direct : mêmes dossiers, différents rythmes de lecture. */
+.a1-reading-stops{margin:12px 0;padding:12px;border:1px solid #cfc9bd;border-radius:8px;max-width:100%;min-width:0}
+.a1-reading-stops p{margin:0 0 8px;font:14px/1.6 system-ui,sans-serif}
+.a1-reading-stops>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:7px}
+.a1-reading-stop,.a1-reading-back{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.4 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px;text-align:left;overflow-wrap:anywhere}
+.a1-reading-stop:focus-visible,.a1-reading-back:focus-visible{outline:2px solid #346875;outline-offset:2px}
+.a1-reading-back{display:block;margin:4px 0 10px}

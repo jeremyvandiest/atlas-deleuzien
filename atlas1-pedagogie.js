@@ -37,12 +37,12 @@
         const type=i===0?'<th scope="rowgroup" rowspan="'+(end-start)+'" class="a1matrix-type">'+heads[k==='active'?0:1].split(' · ')[0]+'</th>':'';
         const q=i===0?'<td rowspan="'+(end-start)+'" class="a1matrix-quality">'+quality+'</td>':'';
         const exact=lockRows[start+i];
-        return '<tr>'+type+'<th scope="row"><span data-a1-lock-cell="'+(start+i)+'-0">'+safe(exact[0])+'</span>'+jump(rowTargets[start+i],'Lire')+'</th>'+exact.slice(1).map((v,j)=>'<td data-a1-lock-cell="'+(start+i)+'-'+(j+1)+'">'+safe(v)+'</td>').join('')+q+'</tr>';
+        return '<tr>'+type+'<th scope="row"><span data-a1-lock-cell="'+(start+i)+'-0">'+safe(exact[0])+'</span>'+jump(rowTargets[start+i],'Lire')+'</th>'+exact.slice(1).map((v,j)=>'<td data-nietzsche-label="'+['Mécanisme','Opérateur','Type / produit'][j]+'" data-a1-lock-cell="'+(start+i)+'-'+(j+1)+'">'+safe(v)+'</td>').join('')+q+'</tr>';
       }).join('')+'</tbody>';
     };
     const outline=[[4,'Sens, valeur et généalogie'],[5,'Corps et forces'],[6,'Volonté de puissance'],[7,'Type actif'],[8,'Ressentiment et retournement'],[9,'Culture et dette'],[10,'Nihilisme'],[11,'Mort de Dieu'],[12,'Critique de la dialectique'],[13,'Transmutation'],[14,'Les métamorphoses'],[15,'Tragique et hasard'],[16,'Éternel retour'],[17,'Surhomme'],[18,'Vérité et pensée']];
     const chapterOrder=[[4,"I · Le tragique","D’où viennent nos valeurs ? Interpréter les forces, évaluer leur mode d’existence et affirmer le devenir."],[5,"II · Actif et réactif","Comment les forces se déterminent-elles ? Comprendre leurs rapports et la volonté de puissance."],[18,"III · La critique","Pourquoi pensons-nous ainsi ? Examiner les forces qui déterminent une pensée et la valeur du vrai."],[8,"IV · Ressentiment et mauvaise conscience","Comment la réaction, la dette et la douleur deviennent-elles des mécanismes de culpabilité ?"],[13,"V · Le surhomme","Comment l’alliance du réactif et de la négation peut-elle se défaire ? Penser la transmutation et l’affirmation."]];
-    const table='<p class="a1matrix-help">Sur un écran étroit, fais défiler le tableau horizontalement ou tourne ton appareil. Les boutons Lire ouvrent les explications correspondantes.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Tableau comparatif actif et réactif"><table class="a1matrix-table"><caption>Carte-mère LOCK FINAL — quatre colonnes centrales originales, deux colonnes de lecture ajoutées</caption><thead><tr>'+['Type','Zone','Mécanisme','Opérateur','Type / produit','Qualité de la volonté de puissance'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>'+group(0,3,'active')+group(3,7,'reactive')+'</table></div><div class="a1matrix-outline"><h4>La machine du livre en cinq mouvements</h4><p>Le tableau présente les types ; le livre explique leur genèse, leurs transformations et la sortie du nihilisme. Voici son ordre réel, distinct de l’ordre pédagogique du guide.</p><div data-a1-nietzsche-chapters="true">'+chapterOrder.map(x=>'<p class="bodytext">'+jump(x[0],x[1])+' '+safe(x[2])+'</p>').join('')+'</div><h4>Déplier les mécanismes du tableau</h4><p>Comprendre d’abord sens, valeur et forces ; suivre ensuite les deux types, puis la transformation du négatif en affirmation créatrice.</p><div class="a1matrix-links">'+outline.map(x=>jump(x[0],x[1])).join('')+'</div></div>';
+    const table='<p class="a1matrix-help">Choisis le tableau comparatif ou la lecture verticale. Les boutons Lire ouvrent les explications correspondantes.</p><div class="a1nietzsche-view" role="group" aria-label="Affichage du tableau de Nietzsche"><button type="button" class="a1nietzsche-view-btn" data-nietzsche-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1NietzscheView=this.dataset.nietzscheView;for(const b of c.querySelectorAll(\'[data-nietzsche-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1nietzsche-view-btn" data-nietzsche-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1NietzscheView=this.dataset.nietzscheView;for(const b of c.querySelectorAll(\'[data-nietzsche-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Tableau comparatif actif et réactif"><table class="a1matrix-table"><caption>Carte-mère LOCK FINAL — quatre colonnes centrales originales, deux colonnes de lecture ajoutées</caption><thead><tr>'+['Type','Zone','Mécanisme','Opérateur','Type / produit','Qualité de la volonté de puissance'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>'+group(0,3,'active')+group(3,7,'reactive')+'</table></div><div class="a1matrix-outline"><h4>La machine du livre en cinq mouvements</h4><p>Le tableau présente les types ; le livre explique leur genèse, leurs transformations et la sortie du nihilisme. Voici son ordre réel, distinct de l’ordre pédagogique du guide.</p><div data-a1-nietzsche-chapters="true">'+chapterOrder.map(x=>'<p class="bodytext">'+jump(x[0],x[1])+' '+safe(x[2])+'</p>').join('')+'</div><h4>Déplier les mécanismes du tableau</h4><p>Comprendre d’abord sens, valeur et forces ; suivre ensuite les deux types, puis la transformation du négatif en affirmation créatrice.</p><div class="a1matrix-links">'+outline.map(x=>jump(x[0],x[1])).join('')+'</div></div>';
     const moved=section[0].replace(matrix[0],table).replace('3. Carte-mère','Carte-mère (section 3)').replace('<section class="section-card">','<section class="section-card a1matrix-card" id="a1-nietzsche-matrix">');
     const rest=html.slice(0,section.index)+html.slice(section.index+section[0].length);
     const start=rest.indexOf('<section',rest.indexOf('<main class="main">'));
@@ -779,140 +779,415 @@
 
   Object.assign(lockedMaps,{
   "work-kant": {
-    "source": "La philosophie critique de Kant · Tableaux et guide de lecture, §3",
-    "lead": "Comparer les trois Critiques selon une même série de questions : quelle faculté légifère, sur quel domaine, avec quel résultat ?",
-    "tables": [
-      {
-        "caption": "Tableau comparatif central des trois Critiques — formulations condensées du guide",
-        "cols": [
-          "Aspect",
-          "Critique de la Raison pure",
-          "Critique de la Raison pratique",
-          "Critique du Jugement"
+  "source": "Deleuze - Kant Guide · §§2–7, p. 3–8 du guide ; repères internes à l’édition PUF.",
+  "lead": "Une même série de dix questions permet de comparer les trois Critiques. Commencer par les lignes « faculté », « législation » et « produit », puis revenir aux rôles de chaque faculté.",
+  "tables": [
+    {
+      "caption": "Tableau central original — comparaison des trois Critiques",
+      "cols": [
+        "Aspect",
+        "Critique de la Raison pure",
+        "Critique de la Raison pratique",
+        "Critique du Jugement"
+      ],
+      "rows": [
+        [
+          [
+            "Faculté (1er sens) rendue supérieure",
+            "Faculté de connaître (p. 9).",
+            "Faculté de désirer (p. 11).",
+            "Sentiment de plaisir et de peine — dont Kant s'était longtemps demandé s'il avait une forme supérieure (p. 8, 67)."
+          ],
+          [
+            "3.",
+            "5."
+          ]
         ],
-        "rows": [
+        [
           [
-            [
-              "Faculté (1er sens) rendue supérieure",
-              "Faculté de connaître.",
-              "Faculté de désirer.",
-              "Sentiment de plaisir et de peine."
-            ],
-            [
-              "3."
-            ]
+            "Intérêt de la raison",
+            "Intérêt spéculatif : porte sur les phénomènes, jamais sur les choses en soi (p. 11).",
+            "Intérêt pratique : « la Raison pratique est profondément intéressée » (p. 12).",
+            "Aucun intérêt déterminant propre : le jugement esthétique est désintéressé (p. 68-69). Mais tout le chapitre III prépare et médiatise le passage entre intérêt spéculatif et intérêt pratique, via l'esthétique puis la téléologie (p. 94-96)."
           ],
           [
-            [
-              "Intérêt de la raison",
-              "Spéculatif : phénomènes, non choses en soi.",
-              "Pratique : la raison pratique est intéressée.",
-              "Aucun intérêt déterminant propre dans le jugement esthétique ; médiation entre spéculatif et pratique."
-            ],
-            [
-              "3.",
-              "4."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Instance de détermination / législation",
+            "L'entendement. « La raison pure abandonne tout à l'entendement » (p. 16, 27).",
+            "La raison elle-même — « raison pure pratique » (p. 43).",
+            "Jugement réfléchissant : héautonomie — aucune législation sur l'objet, seulement sur sa propre manière de réfléchir (p. 70)."
           ],
           [
-            [
-              "Instance de détermination / législation",
-              "Entendement.",
-              "Raison pure pratique.",
-              "Jugement réfléchissant : héautonomie, législation sur sa propre manière de réfléchir."
-            ],
-            [
-              "3.",
-              "4."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Domaine soumis (objet)",
+            "Les phénomènes uniquement — jamais les choses en soi, sous peine d'usage transcendant (p. 11, 37).",
+            "Les êtres libres comme choses en soi (causalité nouménale, « monde suprasensible ») (p. 45-47).",
+            "Aucun objet propre : un accord purement subjectif des facultés (p. 71)."
           ],
           [
-            [
-              "Domaine soumis",
-              "Phénomènes uniquement.",
-              "Êtres libres comme choses en soi, causalité nouménale.",
-              "Aucun objet propre dans le jugement esthétique : accord subjectif des facultés."
-            ],
-            [
-              "3."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rôle de l'imagination",
+            "Synthétise (appréhension, reproduction) et schématise, sous la présidence de l'entendement : le schème est une détermination spatio-temporelle de la catégorie (p. 24-29).",
+            "Aucun rôle direct : remplacée par le « type », forme de la loi naturelle utilisée par analogie, sans matière sensible (p. 49-50).",
+            "Rôle central. Beau : réfléchit librement la forme d'un objet, sans concept déterminé. Sublime : se heurte à sa propre limite devant l'immense/le puissant (p. 68-74)."
           ],
           [
-            [
-              "Imagination",
-              "Synthèse et schématisation sous l’entendement.",
-              "Pas de rôle direct : type de la loi naturelle utilisé par analogie.",
-              "Beau : libre réflexion de la forme ; sublime : rencontre de sa limite."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rôle de l'entendement",
+            "Légifère : il juge, dispose des catégories a priori ; usage légitime = « expérimental », exclusivement sur les phénomènes (p. 26-27, 37).",
+            "Ne légifère plus, mais « reçoit en retour » un rôle : il juge/raisonne par comparaison, symbolise la loi morale à l'aide d'un type tiré de la nature sensible (p. 49-51).",
+            "Esthétique : s'accorde librement, sans concept déterminé, avec l'imagination libre (goût, p. 70-71). Téléologique : « acquiert » des concepts conformes aux Idées de la raison, sans légiférer sur la matière (p. 90)."
           ],
           [
-            [
-              "Entendement",
-              "Légifère par catégories a priori sur les phénomènes.",
-              "Juge par comparaison, symbolise la loi morale par un type.",
-              "Esthétique : libre accord avec l’imagination ; téléologie : concepts conformes aux Idées de la raison."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rôle de la raison",
+            "Raisonne : forme des Idées régulatrices (Âme, Monde, Dieu) par analogie/symbolisation, pour donner à l'entendement un maximum d'unité systématique (p. 29-32).",
+            "Légifère par elle-même : la loi morale est la simple forme d'une législation universelle (p. 42-43).",
+            "Sublime : met l'imagination en présence de sa propre limite — rapport direct, d'abord discordant (p. 73-74). Téléologique : fournit le concept de fin naturelle (p. 90-91)."
           ],
           [
-            [
-              "Raison",
-              "Idées régulatrices, maximum d’unité systématique.",
-              "Légifère : loi morale comme forme universelle.",
-              "Sublime : rapport discordant avec l’imagination ; téléologie : fin naturelle."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Produit / résultat",
+            "La connaissance : une « Nature sensible en général », c'est-à-dire l'expérience possible (p. 27).",
+            "L'action morale ; réalité objective (pratique) de la liberté ; le Bien moral (p. 59).",
+            "Esthétique : le jugement « c'est beau », le sentiment du sublime. Téléologique : le jugement « fin naturelle » (p. 68, 73, 91)."
           ],
           [
-            [
-              "Produit / résultat",
-              "Connaissance, expérience possible.",
-              "Action morale, réalité objective pratique de la liberté.",
-              "Beau, sublime, jugement de fin naturelle."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Sens commun engendré",
+            "Sens commun logique : accord entendement/imagination/raison sous la présidence de l'entendement — seulement présumé (p. 33-34).",
+            "Sens commun moral : accord entendement/raison sous la présidence de la raison — également présumé (p. 52).",
+            "Sens commun esthétique (le goût) : le seul dont la genèse soit expliquée. Il révèle et engendre, à un niveau originaire, la possibilité de l'accord libre dont les sens communs logique et moral sont des déterminations (p. 71-75)."
           ],
           [
-            [
-              "Sens commun",
-              "Logique : accord présumé sous l’entendement.",
-              "Moral : accord présumé sous la raison.",
-              "Esthétique : genèse de l’accord libre dont les autres sont des déterminations."
-            ],
-            [
-              "4.",
-              "5."
-            ]
+            "4.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Illusion / usage illégitime dénoncé",
+            "Usage transcendantal de l'entendement (connaître un « objet en général ») + usage transcendant de la raison (prétendre connaître les choses en soi) → faux problèmes de l'Âme, du Monde, de Dieu (p. 38-40).",
+            "Confondre le contentement intellectuel négatif avec un plaisir sensible positif (vitium subreptionis) → antinomie du bonheur et de la vertu (p. 54-55).",
+            "Faire dépendre le jugement esthétique d'un concept déterminé : il cesse alors d'être pur et libre (p. 70)."
           ],
           [
-            [
-              "Illusion / usage illégitime",
-              "Prétendre connaître les choses en soi.",
-              "Confondre contentement intellectuel et plaisir sensible.",
-              "Soumettre le jugement esthétique à un concept déterminé."
-            ],
-            [
-              "6."
-            ]
+            "6."
           ]
         ]
-      }
-    ],
-    "chain": "Les deux premières Critiques présupposent l’accord des facultés ; la troisième en pose le problème génétique. Les régimes ne se succèdent pas comme trois stades."
-  },
+      ]
+    },
+    {
+      "caption": "§2 — Les deux sens du mot faculté",
+      "cols": [
+        "Sens",
+        "Définition",
+        "Ce qu'il distingue",
+        "Fonction dans la méthode"
+      ],
+      "rows": [
+        [
+          [
+            "1er sens (rapport de la représentation)",
+            "Rapport de la représentation à quelque chose d'autre : à l'objet (accord/conformité), à l'objet par causalité, ou au sujet (effet sur sa force vitale).",
+            "Faculté de connaître · Faculté de désirer · Sentiment de plaisir et de peine (p. 8-9).",
+            "Chaque faculté a une forme inférieure (empirique, a posteriori) et une forme supérieure (a priori, autonome). C'est à la forme supérieure que correspond un intérêt de la raison."
+          ],
+          [
+            "2."
+          ]
+        ],
+        [
+          [
+            "2e sens (source de représentations)",
+            "Instance qui produit elle-même des représentations, réceptive ou active.",
+            "Sensibilité (réceptive) · Imagination, Entendement, Raison (actives) (p. 13-15).",
+            "Pour chaque intérêt découvert au 1er sens, il faut chercher laquelle de ces sources légifère réellement — « rien ne nous garantit que la raison se charge elle-même de réaliser son propre intérêt » (p. 16)."
+          ],
+          [
+            "2."
+          ]
+        ],
+        [
+          [
+            "Rapport entre les deux sens",
+            "Le rapport varie selon l'intérêt considéré : ce n'est jamais automatiquement la même faculté qui légifère.",
+            "CRP : l'entendement légifère · CRPr : la raison légifère elle-même · CJ : le jugement légifère sur soi (héautonome).",
+            "« Suivant chaque Critique, l'entendement, la raison, l'imagination entreront dans des rapports divers, sous la présidence d'une de ces facultés » — d'où la doctrine des facultés comme un réseau (p. 17)."
+          ],
+          [
+            "2."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§4 — Le beau et le sublime",
+      "cols": [
+        "Aspect",
+        "Le Beau (p. 68-72, 78-83)",
+        "Le Sublime (p. 72-76)"
+      ],
+      "rows": [
+        [
+          [
+            "Finalité en jeu",
+            "Finalité subjective, formelle, sans fin — liée à une forme objective de l'objet (dessin, composition) (p. 69, 92).",
+            "Présentation directe mais négative de l'infini, par projection sur la nature (p. 74, 83)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rapport des facultés",
+            "Accord LIBRE entre imagination et entendement : l'imagination réfléchit librement la forme, sans concept déterminé (p. 70-71).",
+            "Rapport DIRECT et d'abord DISCORDANT entre imagination et raison : l'imagination est mise en présence de sa propre limite (p. 73-74)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Occasion dans la nature",
+            "Une forme (le dessin, la composition — la couleur et le son ne sont que des « adjuvants ») (p. 69).",
+            "L'informe ou le difforme ; l'immense (sublime mathématique) ou le puissant (sublime dynamique) (p. 73, 75)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Mouvement affectif",
+            "Plaisir, contentement immédiat (p. 68).",
+            "D'abord une peine (l'imagination perd sa liberté), puis un plaisir par le fond d'accord retrouvé : le sentiment « élargit l'âme » (p. 74)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Genèse du sens commun",
+            "Plus difficile : réclame un principe objectif — l'intérêt (rationnel) du beau et le symbolisme dans la Nature (p. 76-79).",
+            "Engendrée directement DANS le désaccord lui-même, par une « culture » (p. 75)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Ce que cela révèle",
+            "Le beau est « symbole du bien » : disposition (non perception confuse) à la moralité (p. 80).",
+            "La destination suprasensible de nos facultés = la pré-destinée d'un être moral (p. 75)."
+          ],
+          [
+            "5."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§5 — Les quatre modes de présentation de l’Idée",
+      "cols": [
+        "Mode de présentation",
+        "Rapport de facultés en jeu",
+        "Où dans le livre",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          [
+            "1. Directe mais négative (par projection)",
+            "Imagination / Raison, rapport d'abord discordant.",
+            "Le Sublime (p. 73-75).",
+            "L'immensité de l'océan « présente » négativement l'infini rationnel."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "2. Positive mais indirecte (par réflexion / analogie)",
+            "Entendement élargi / Imagination libérée.",
+            "Le symbolisme naturel, l'intérêt du beau (p. 78-79).",
+            "Le lis blanc n'est pas simplement « blanc » et « fleur » : il éveille par analogie l'Idée de pure innocence."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "3. Positive mais seconde (par création d'une autre nature)",
+            "Génie : disposition innée qui donne à l'art une matière (Idées esthétiques).",
+            "Le symbolisme dans l'art (p. 81-83).",
+            "Une œuvre d'art invente des « événements spirituels » qui expriment l'inexprimable d'une Idée rationnelle."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "4. La plus parfaite : par système de fins",
+            "Jugement téléologique + théorie pratique des fins.",
+            "Annoncé p. 83, développé en Conclusion (p. 97-107).",
+            "L'homme comme « but final » de la création ; l'Histoire comme réalisation."
+          ],
+          [
+            "5."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§6 — Usage légitime et usage illégitime",
+      "cols": [
+        "Faculté",
+        "Usage légitime (immanent)",
+        "Usage illégitime (transcendant / transcendantal)"
+      ],
+      "rows": [
+        [
+          [
+            "Entendement (CRP)",
+            "Usage « expérimental » : s'applique exclusivement aux phénomènes soumis (p. 37).",
+            "Usage « transcendantal » : prétend connaître un « objet en général » indépendamment de la sensibilité → illusion d'une connaissance des noumènes (p. 38-39)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Raison (CRP)",
+            "Usage « immanent ou régulateur » : les Idées organisent les concepts de l'entendement sans prétendre les connaître (p. 30, 38).",
+            "Usage « transcendant ou constitutif » : prétend connaître un objet déterminé correspondant à l'Idée (p. 38-39)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Entendement (CRPr)",
+            "« Symbolise » : extrait de la loi naturelle un type pour la loi morale, par simple analogie (p. 49-50).",
+            "« Schématiser » la loi morale : lui chercher un schème qui la rapporte à une intuition, comme si elle était une loi de la nature (p. 53)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Raison (CRPr)",
+            "Légifère par elle-même, dans son propre intérêt (p. 53).",
+            "Accommoder le devoir à nos désirs empiriques au lieu de commander sans condition → « dialectique naturelle » (p. 53)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Jugement (CJ)",
+            "Reste réfléchissant, sans concept déterminé : pur et libre (p. 70-71).",
+            "Se laisser déterminer par un concept (espèce biologique, figure géométrique) : le jugement esthétique cesse alors d'être pur (p. 70)."
+          ],
+          [
+            "6."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§7 — Les trois Idées et le Souverain Bien",
+      "cols": [
+        "Idée",
+        "Statut spéculatif (CRP)",
+        "Détermination pratique (CRPr)",
+        "Rôle dans le Souverain Bien"
+      ],
+      "rows": [
+        [
+          [
+            "Liberté",
+            "Idée cosmologique : un aspect de l'antinomie du Monde (causalité). Purement problématique (p. 44-45).",
+            "Immédiatement déterminée par la loi morale : ce n'est pas un postulat mais une « matière de fait » — la seule Idée dont on soit sûr (p. 62).",
+            "Condition de possibilité du Souverain Bien lui-même ; réalité objective donnée directement."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Âme (immortalité)",
+            "Idée psychologique : le sujet absolu, purement problématique (p. 30).",
+            "Postulat : condition nécessaire pour qu'un progrès à l'infini vers la sainteté soit possible (p. 61).",
+            "Assure, dans la durée, la connexion possible entre vertu et bonheur."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Dieu",
+            "Idée théologique : ens realissimum, connu seulement par analogie — une opinion, non une croyance (p. 102).",
+            "Postulat : cause morale du monde, garantissant l'accord entre bonheur et vertu (p. 61).",
+            "Garantit la réalisation du Souverain Bien dans la nature sensible."
+          ],
+          [
+            "5."
+          ]
+        ]
+      ]
+    }
+  ],
+  "chain": "Connaître, agir et juger ne sont pas trois étapes chronologiques : les deux premières Critiques présupposent un accord dont la troisième interroge la genèse."
+},
   "work-bergson": {
     "source": "Le Bergsonisme · Tableaux et guide de lecture, §2–3",
     "lead": "Cinq chapitres par approfondissement : chaque acquis fait naître la difficulté qui rend le chapitre suivant nécessaire.",
@@ -2682,9 +2957,9 @@
     const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
     if(prefixes.some(x=>!at(x)))return null;
     const targets=new Set(prefixes.map(x=>at(x).id));
-    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':page==='work-kant'?' data-kant-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const viewSwitch=page==='work-es'?'<div class="a1hume-view" role="group" aria-label="Affichage du tableau génétique">'+['table','moments'].map((view,i)=>'<button type="button" class="a1hume-view-btn" data-hume-view-choice="'+view+'" aria-pressed="'+(i===0?'true':'false')+'" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1HumeView=this.dataset.humeViewChoice;for(const b of c.querySelectorAll(\'[data-hume-view-choice]\'))b.setAttribute(\'aria-pressed\',String(b===this));">'+(i===0?'Tableau comparatif':'Lecture par moment')+'</button>').join('')+'</div>':'';
-    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+viewSwitch+map.tables.map(table).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+(page==='work-es'?'<div class="a1kant-primer" data-a1-hume-primer><h4>Les deux puissances du sujet</h4><div class="a1kant-primer-grid">'+a1HumePrimer.map(([h,p])=>'<div><b>'+safe(h)+'</b><p>'+safe(p)+'</p></div>').join('')+'</div></div>':'')+viewSwitch+(page==='work-kant'?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de Kant"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>page==='work-kant'&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le goût pur est désintéressé, mais il existe bien un troisième intérêt de la raison, portant sur l’accord contingent des productions de la nature avec le libre jeu de nos facultés (p. 78). Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
       if(!h||!targets.has(h.id))return whole;
@@ -3590,19 +3865,822 @@
     addGlossContext(name,humeWork,{hook:GLOSS[name].hook,definition,sources:'Empirisme et subjectivité, '+chapter});
   }
 
+
+  // Kant V10.95 — passages de lecture, raccords qualifiés et régimes locaux.
+  const kantEditorial={
+  "author": [
+    [
+      "Changer de question",
+      "Au lieu de demander directement si le monde est tel que nous le pensons, Kant demande à quelles conditions quelque chose peut être connu comme objet. La critique examine les droits de nos prétentions, et non seulement leurs résultats."
+    ],
+    [
+      "Un tribunal sans juge extérieur",
+      "Une théorie peut produire elle-même les raisons de ses erreurs. La raison doit donc examiner ses propres intérêts, ses pouvoirs et ses limites ; ni l’expérience seule ni une autorité transcendante ne décide à sa place."
+    ],
+    [
+      "La finitude comme condition",
+      "Nous ne créons pas ce que nous percevons : il nous faut recevoir un donné. L’espace et le temps sont les formes de cette réception. C’est parce que notre connaissance est finie que le problème de la liaison entre ce qui est reçu et ce qui est pensé se pose."
+    ],
+    [
+      "Deux sens de faculté",
+      "Connaître, désirer et sentir désignent trois relations de la représentation. Sensibilité, imagination, entendement et raison désignent des sources ou pouvoirs distincts. Deleuze croise ces deux listes plutôt que de les superposer."
+    ],
+    [
+      "Relier puis unifier",
+      "En regardant une maison, tu parcours successivement ses parties et les retiens ensemble. L’imagination opère cette liaison ; l’entendement donne les règles selon lesquelles le divers appartient à un objet. L’unité de la synthèse n’est pas sa simple exécution."
+    ],
+    [
+      "Penser sans connaître",
+      "Chercher l’ensemble des causes est légitime comme orientation de la recherche. Prétendre connaître la totalité du monde comme un objet donné dépasse ce qui peut être rencontré dans l’expérience. Une Idée régulatrice n’est pas une invention arbitraire."
+    ],
+    [
+      "La liberté n’est pas un trou dans la causalité",
+      "Un acte peut être considéré comme événement soumis aux lois naturelles et comme action dont un agent rationnel répond. La loi morale donne à la liberté une réalité pratique, non une connaissance théorique de la chose en soi."
+    ],
+    [
+      "L’accord caché",
+      "Connaître suppose que des facultés différentes coopèrent. Mais comment leur coopération est-elle possible ? La troisième Critique fait du libre accord, plutôt que de la domination d’une faculté, le problème à expliquer."
+    ],
+    [
+      "Un échec qui révèle une puissance",
+      "Devant l’immensité, l’imagination peut poursuivre son appréhension mais échoue à tout rassembler simultanément. La raison fait surgir l’exigence d’une totalité que l’imagination ne peut présenter adéquatement. Le sublime n’est pas un synonyme de grandiose."
+    ],
+    [
+      "La forme donne à penser",
+      "Une œuvre peut susciter plus de pensée que ce qu’une formule conceptuelle arrive à épuiser. Kant distingue le jugement de goût, le symbole et les Idées esthétiques du génie : l’art ne se réduit ni à la transmission d’un message ni à une agréable stimulation."
+    ],
+    [
+      "Penser un organisme sans inventer un créateur",
+      "Dans un organisme, les parties se rendent mutuellement possibles. Nous le réfléchissons comme une fin naturelle, mais cela ne démontre ni l’existence d’un dessein divin ni un mécanisme causal supplémentaire."
+    ],
+    [
+      "La nature et les conditions de la liberté",
+      "Des rivalités peuvent conduire les êtres humains à former des institutions. Cette histoire des conditions de la liberté ne signifie pas que les conflits sont moralement bons ni que la nature garantit la vertu."
+    ],
+    [
+      "Distinguer reprise et renversement",
+      "Deleuze reprend la question des conditions, mais veut expliquer la production de l’expérience réelle plutôt que seulement les conditions de sa possibilité. Le sublime annonce une discordance que Différence et répétition déplace ; Kant n’est pas déjà deleuzien."
+    ]
+  ],
+  "work": [
+    [
+      "Lire une seule machine",
+      "Imagine l’océan : tu peux en étudier les vagues, réfléchir à ton devoir envers une personne en difficulté, ou éprouver son immensité. Le même monde donne lieu à des régimes distincts ; ce ne sont pas trois étapes de développement."
+    ],
+    [
+      "La question qui commande tout",
+      "Pour chaque Critique, distinguer la faculté au premier sens, l’intérêt de la raison, la faculté qui légifère et les rôles des autres. Une faculté supérieure trouve sa loi en elle-même : cela ne la rend pas infinie."
+    ],
+    [
+      "Comparer, pas mémoriser",
+      "Dans la connaissance, l’entendement domine ; dans la pratique, la raison domine ; dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet. La comparaison révèle pourquoi il ne suffit pas d’apprendre une définition isolée de l’imagination."
+    ],
+    [
+      "Deux passages, pas deux fusions",
+      "L’accord déterminé suppose un libre accord ; la réalisation de la liberté exige de penser une nature qui puisse en recevoir les effets. Ces deux problèmes expliquent pourquoi la troisième Critique est à la fois génétique et médiatrice."
+    ],
+    [
+      "Une lecture en cinq mouvements",
+      "Lis l’introduction, puis les trois chapitres parallèles et la conclusion. À chaque étape, retrouve le problème qui reste ouvert et rend la suivante nécessaire ; le tableau central sert de boussole."
+    ],
+    [
+      "Les distinctions à ne pas perdre",
+      "Phénomène n’est pas illusion ; liberté pratique n’est pas connaissance nouménale ; désintéressement n’est pas indifférence ; finalité réfléchie n’est pas preuve d’une intention divine. Le langage technique permet ici de séparer des problèmes différents."
+    ],
+    [
+      "Assimiler les notions en situation",
+      "Pour chaque concept, invente un exemple et un contre-exemple. Si tu peux expliquer pourquoi une image d’un triangle n’est pas le schème du triangle, ou pourquoi la beauté n’est pas l’utilité, tu comprends une opération plutôt qu’un mot."
+    ],
+    [
+      "Deux philosophies, plusieurs transformations",
+      "Hume explique la constitution du sujet dans le donné ; Kant demande les conditions nécessaires de l’expérience ; Deleuze cherche ensuite des conditions génétiques de l’expérience réelle. Ne pas transformer ces différences en une simple succession de progrès."
+    ],
+    [
+      "Lire les textes à deux voix",
+      "Les repères paginés concernent le livre de Deleuze. Ses thèses interprétatives ne doivent pas être attribuées indistinctement à Kant. Les citations des trois Critiques dans le livre permettent de revenir aux textes kantiens."
+    ]
+  ],
+  "chapters": [
+    [
+      "La méthode transcendantale",
+      "Pourquoi la raison doit-elle juger elle-même de ses fins ?",
+      "Deux sens de faculté → autonomie → problème de la législation. Repères : p. 5–17."
+    ],
+    [
+      "Rapport des facultés dans la Critique de la raison pure",
+      "Comment une expérience peut-elle valoir comme connaissance d’un objet ?",
+      "A priori → droit → synthèse → schème → Idées → sens commun → illusion. Repères : p. 19–41."
+    ],
+    [
+      "Rapport des facultés dans la Critique de la raison pratique",
+      "Comment une action peut-elle être déterminée par une loi sans intérêt empirique ?",
+      "Loi morale → liberté → type → sens commun moral → réalisation → postulats. Repères : p. 42–66."
+    ],
+    [
+      "Rapport des facultés dans la Critique du Jugement",
+      "Comment un sentiment singulier peut-il prétendre être communicable sans concept ?",
+      "Beau → sublime → genèse → symbole → génie → jugement réfléchissant → téléologie. Repères : p. 67–96."
+    ],
+    [
+      "Les fins de la raison",
+      "Comment une liberté non soumise au mécanisme peut-elle se réaliser dans la nature ?",
+      "Doctrine des facultés → trois fins → histoire et conditions institutionnelles. Repères : p. 97–108."
+    ]
+  ],
+  "links": {
+    "author-hume": [
+      "Hume et Kant",
+      "La répétition des cas explique la croyance causale chez Hume ; chez Kant, la catégorie de causalité conditionne l’expérience objective d’une succession. Le problème de droit n’est pas une régularité psychologique."
+    ],
+    "author-maimon": [
+      "Maïmon et la genèse",
+      "Maïmon interroge le rapport entre le donné sensible et les règles qui le déterminent. Cette exigence génétique transforme le problème kantien sans simplement l’annuler."
+    ],
+    "author-nietzsche": [
+      "Nietzsche et la critique",
+      "La critique kantienne examine les droits de la raison ; dans Nietzsche et la philosophie, III, §§8–10, Deleuze reconnaît l’invention kantienne de la critique immanente et de la philosophie législatrice, mais lui reproche de présupposer les facultés et les valeurs qu’elle devrait engendrer. La généalogie interroge la valeur des évaluations et les forces qui les produisent ; elle ne se réduit pas à une critique extérieure par les passions."
+    ],
+    "author-bergson": [
+      "Bergson et le temps",
+      "La forme a priori du temps chez Kant n’est pas la durée qualitative de Bergson. Leur confrontation oblige à distinguer condition de l’expérience et nature du temps vécu."
+    ],
+    "work-nietzsche": ["Critique immanente et genèse interne","Dans le chapitre III, §§8–10, Deleuze reconnaît deux inventions de Kant : la critique intérieure à la raison et la philosophie législatrice. Il reproche toutefois au kantisme de limiter les prétentions sans mettre en question la valeur de la connaissance, de la morale et de la religion elles-mêmes. La volonté de puissance devient, dans sa lecture de Nietzsche, un principe génétique interne plutôt qu’une condition transcendantale. Cela ne signifie ni que toute connaissance soit arbitraire, ni que penser exige de renoncer à la pensée rationnelle. Repère : Nietzsche et la philosophie, III, §§8–10."],
+    "work-es": [
+      "Du fait au droit",
+      "Hume explique comment le sujet dépasse le donné ; Kant demande pourquoi le donné de l’expérience doit être soumis à des formes a priori."
+    ],
+    "work-dr": [
+      "De l’accord à la discordance",
+      "Le sublime kantien donne à voir un accord dans le désaccord. Deleuze radicalise ce motif : une rencontre force les facultés à un exercice propre, sans sens commun directeur."
+    ],
+    "work-lds": [
+      "Disjonction et pensée",
+      "Le syllogisme disjonctif kantien totalise des déterminations possibles ; Deleuze déplace le problème vers une synthèse disjonctive affirmative qui ne se réduit pas à l’exclusion logique."
+    ],
+    "work-ao": [
+      "Critique des synthèses",
+      "Deleuze et Guattari transposent l’examen critique des usages légitimes et illégitimes aux synthèses de l’inconscient. Ce n’est pas une application de la morale kantienne."
+    ],
+    "work-cc": [
+      "Kant et les quatre formules",
+      "Le temps, le moi, la loi et le dérèglement des facultés sont repris comme lignes de transformation littéraire et philosophique, non comme résumé des trois Critiques."
+    ],
+    "work-foucault": [
+      "Conditions et histoire",
+      "Les conditions historiques de visibilité et d’énonciation chez Foucault ne sont pas des formes a priori universelles du sujet kantien."
+    ],
+    "route-transc-genesis": [
+      "Condition ou genèse ?",
+      "Kant fonde le droit d’appliquer les formes a priori à l’expérience ; Maïmon et Deleuze interrogent la genèse de ce qui est donné et pensé."
+    ],
+    "route-subject": [
+      "Le sujet et le Je pense",
+      "L’unité transcendantale de l’aperception n’est ni le moi empirique ni une âme connue comme substance. Elle ne coïncide pas avec le sujet produit chez Hume."
+    ],
+    "route-image-thought": [
+      "Accord ou rencontre",
+      "Kant maintient le sens commun comme condition de communicabilité ; le sublime rend possible une autre relation des facultés que Deleuze radicalise dans sa critique de la récognition."
+    ],
+    "route-time": [
+      "Temps et finitude",
+      "Le temps est forme du sens interne chez Kant, non une propriété des choses en soi. Deleuze exploite ensuite la forme pure du temps pour penser la fêlure du Je."
+    ],
+    "route-law": [
+      "Loi morale et institution",
+      "La loi morale kantienne tire son autorité de la raison pratique ; l’institution humienne organise les tendances et la critique nietzschéenne interroge la valeur de la loi."
+    ],
+    "route-history-becoming": [
+      "Histoire et finalité",
+      "La ruse de la nature rend pensables les conditions historiques de la liberté ; le devenir deleuzien ne se réduit pas à une histoire orientée vers un but final."
+    ],
+    "route-difference": [
+      "Différence et conditionnement",
+      "La critique des formes de la représentation ne revient pas à nier la révolution kantienne. Deleuze demande des conditions qui produisent la différence réelle."
+    ],
+    "interlude-emp-rat": [
+      "La double rupture",
+      "Kant refuse de réduire la raison à un instrument des fins naturelles et refuse de lui imposer un Bien extérieur comme tribunal. Les intérêts de la raison doivent être déterminés par la critique."
+    ],
+    "interlude-phenom": [
+      "Deux usages du transcendantal",
+      "La recherche phénoménologique des conditions de manifestation n’est pas identique à la doctrine kantienne des facultés ; distinguer les méthodes plutôt que ranger les auteurs sous un seul mot."
+    ],
+    "interlude-struct": [
+      "Conditions non psychologiques",
+      "Comparer les conditions transcendantales et les structures impersonnelles peut éclairer le déplacement du sujet, sans réduire la structure à une catégorie kantienne."
+    ],
+    "interlude-psy": [
+      "Critique de l’usage des synthèses",
+      "L’Anti-Œdipe réemploie le geste critique contre les usages illégitimes des synthèses de désir ; la psychanalyse et la morale kantienne ne sont pas un même régime."
+    ],
+    "interlude-french-theory": [
+      "Héritage transformé",
+      "La question kantienne des conditions traverse des lectures françaises hétérogènes. Chez Deleuze, le problème de la genèse et de l’exercice discordant déplace la simple reconnaissance."
+    ],
+    "interlude-analytic": [
+      "Comparaison délimitée",
+      "Le statut de l’a priori et de l’objectivité ouvre une confrontation avec certaines philosophies analytiques, sans supposer un héritage unique ni confondre analyse logique et critique transcendantale."
+    ]
+  },
+  "gloss": {
+    "Entendement": [
+      "Donner la règle de l’unité.",
+      "Il légifère sur les phénomènes par les catégories dans le régime spéculatif ; il juge par analogie dans la pratique et s’accorde librement avec l’imagination dans le beau.",
+      "I–III"
+    ],
+    "Imagination": [
+      "Relier ce qui est donné.",
+      "Elle synthétise et schématise sous l’entendement ; dans le beau elle réfléchit librement, dans le sublime elle rencontre sa limite. Ne pas la réduire à la fantaisie.",
+      "I, III"
+    ],
+    "Raison": [
+      "Penser l’inconditionné et déterminer des fins.",
+      "Elle régule la connaissance par ses Idées et légifère elle-même dans l’intérêt pratique. Le sublime engage un rapport direct avec l’imagination.",
+      "I–III"
+    ],
+    "Liberté": [
+      "Agir sous une loi que la raison se donne.",
+      "La loi morale détermine pratiquement la liberté comme causalité nouménale ; il ne s’agit pas de connaître théoriquement cette causalité.",
+      "II"
+    ],
+    "Schème": [
+      "Une règle, pas une image.",
+      "L’imagination donne une détermination spatio-temporelle correspondant à une catégorie ; une image particulière ne saurait valoir comme règle universelle.",
+      "I"
+    ],
+    "Type": [
+      "Une analogie pour éprouver une maxime.",
+      "La forme de la légalité naturelle sert de type à la loi morale, sans intuition sensible de la liberté. La comparaison n’est pas le principe qui détermine la volonté.",
+      "II"
+    ],
+    "Sens commun": [
+      "Une coopération des facultés.",
+      "Accord a priori qui rend possible la communicabilité, déterminé dans la connaissance et la pratique, libre dans le jugement esthétique. Ce n’est ni opinion majoritaire ni bon sens empirique.",
+      "I–III"
+    ],
+    "Loi morale": [
+      "Une loi indépendante d’un plaisir recherché.",
+      "La raison pratique détermine la volonté par la forme universelle de la loi, non par un bien ou un intérêt préalable.",
+      "II"
+    ],
+    "Respect": [
+      "L’effet de la loi sur la sensibilité.",
+      "Le respect ne fonde pas la loi morale ; il exprime notamment la limitation des inclinations et de la présomption par la loi.",
+      "II"
+    ],
+    "Souverain Bien": [
+      "Penser la réunion de la vertu et du bonheur.",
+      "L’accord du bonheur avec la dignité d’être heureux engage les postulats pratiques ; il n’est ni le principe de la moralité ni une promesse de bonheur immédiat.",
+      "II"
+    ],
+    "Héautonomie": [
+      "Le jugement se donne une règle à lui-même.",
+      "Le jugement réfléchissant légifère sur sa manière de réfléchir, non sur un domaine d’objets.",
+      "III"
+    ],
+    "Sublime": [
+      "Une limite de l’imagination éprouvée.",
+      "L’immensité ou la puissance occasionne un rapport discordant avec la raison ; la peine et le plaisir ne se réduisent pas à une sensation intense.",
+      "III"
+    ],
+    "Symbolisme": [
+      "Présenter indirectement une Idée.",
+      "Une analogie de réflexion fait penser au-delà du concept de l’objet sensible ; elle ne livre pas une intuition adéquate de l’Idée rationnelle.",
+      "III"
+    ],
+    "Génie": [
+      "Créer une matière qui donne à penser.",
+      "Le génie donne à l’art des Idées esthétiques, des représentations de l’imagination auxquelles aucun concept déterminé n’est adéquat.",
+      "III"
+    ],
+    "Jugement déterminant": [
+      "Le concept est donné.",
+      "Il rapporte un particulier à un universel disponible ; la question de l’application reste néanmoins un problème.",
+      "III"
+    ],
+    "Jugement réfléchissant": [
+      "Le particulier est donné, la règle est à chercher.",
+      "Il cherche l’universel à partir du particulier. Dans le goût, la réflexion demeure libre de concept déterminé ; en téléologie elle recourt à la fin naturelle.",
+      "III"
+    ],
+    "Fin naturelle": [
+      "Réfléchir une organisation réciproque.",
+      "Dans un organisme les parties sont pensées comme se produisant les unes les autres sous l’idée du tout. C’est un principe de réflexion, non une preuve théologique.",
+      "III"
+    ],
+    "Entendement archétype": [
+      "Penser la limite de notre entendement discursif.",
+      "L’idée d’un entendement intuitif permet de réfléchir le rapport du tout aux parties sans affirmer que nous possédons une telle connaissance.",
+      "III"
+    ],
+    "Fin dernière": [
+      "La raison d’existence d’une chose.",
+      "Elle n’établit pas à elle seule la valeur absolue de cette existence ; la distinguer du but final.",
+      "Conclusion"
+    ],
+    "But final": [
+      "Une fin qui ne dépend pas d’une autre fin.",
+      "Kant rapporte ce statut à l’être humain en tant qu’être moral, non à sa seule existence biologique ou à son bonheur.",
+      "Conclusion"
+    ],
+    "Ruse de la Nature": [
+      "Des mécanismes rendent possible une fin qui les dépasse.",
+      "Le conflit des tendances et la formation d’institutions peuvent préparer les conditions de réalisation de la liberté sans constituer eux-mêmes une action morale.",
+      "Conclusion"
+    ],
+    "Intérêt du beau": [
+      "Un intérêt qui s’ajoute au plaisir pur.",
+      "Le goût reste désintéressé ; l’intérêt rationnel concerne l’accord contingent de la nature avec notre libre réflexion et sa portée morale.",
+      "III"
+    ],
+    "Méta-esthétique matérielle": [
+      "Le problème de la matière qui anime le goût.",
+      "Le symbolisme naturel et le génie font intervenir une matière qui donne à penser. Distinguer ce problème de la simple forme du jugement pur.",
+      "III"
+    ]
+  }
+};
+  const kantTitle='La philosophie critique de Kant';
+  const kantLinks=()=>humeLink('author-kant','Kant')+' · '+humeLink('work-kant',kantTitle);
+  const kantNote=(kind,key,row)=>'<div class="bodytext" data-a1-kant-'+kind+'="'+safe(key)+'"><p><b>'+safe(row[0])+'.</b> '+safe(row[1])+'</p></div>';
+
+  // Intertitres et pages vérifiés sur la table des matières du texte primaire.
+  const kantPrimarySections=[
+  [
+    [
+      5,
+      "La Raison selon Kant",
+      "La critique porte sur les fins propres de la raison, et non seulement sur l’efficacité de ses moyens. Une fin imposée de l’extérieur ne permettrait pas à la raison de juger elle-même de sa valeur.",
+      "Pourquoi distinguer les rapports que peut prendre une représentation ?"
+    ],
+    [
+      8,
+      "Premier sens du mot faculté",
+      "Une même représentation peut servir à connaître un objet, à le produire par une action ou à éprouver un plaisir ou une peine. Ces rapports peuvent se mêler dans les faits, mais doivent être distingués en droit.",
+      "Chacun peut-il trouver sa loi en lui-même ?"
+    ],
+    [
+      9,
+      "Faculté de connaître supérieure",
+      "Dire que cette ligne est blanche dépend d’une observation ; affirmer, dans la géométrie kantienne, que la droite est le plus court chemin engage une règle a priori. La connaissance supérieure implique une synthèse nécessaire, non une simple répétition de cas.",
+      "Le désir peut-il devenir autonome de la même façon ?"
+    ],
+    [
+      11,
+      "Faculté de désirer supérieure",
+      "Même l’idée a priori d’un objet ne suffit pas : si je le veux pour le plaisir attendu, ma volonté reste déterminée empiriquement. L’autonomie exige que la forme de la loi, non la matière désirée, détermine la volonté.",
+      "Quels pouvoirs réalisent ces intérêts différents ?"
+    ],
+    [
+      13,
+      "Deuxième sens du mot faculté",
+      "L’intuition sensible présente immédiatement un divers ; le concept le rapporte médiatement à un objet ; l’Idée dépasse l’expérience possible. Deleuze affine ensuite cette première classification : la sensibilité reçoit des présentations, tandis que les trois facultés actives sont les sources de représentations au sens strict. La synthèse relève de l’imagination, son unité de l’entendement, sa totalité de la raison (p. 14–15).",
+      "Quelle source prend la fonction législatrice ?"
+    ],
+    [
+      15,
+      "Rapport entre les deux sens du mot faculté",
+      "L’intérêt de la raison n’implique pas que la raison soit toujours législatrice. Il faut établir pour chaque Critique la distribution des fonctions : qui commande, qui coopère et sur quel domaine ?",
+      "Éprouver d’abord cette méthode dans la connaissance."
+    ]
+  ],
+  [
+    [
+      19,
+      "A priori et transcendantal",
+      "A priori désigne ce qui ne dérive pas de l’expérience. Le transcendantal concerne le droit de l’appliquer nécessairement à l’expérience. Hume avait vu le dépassement du donné ; Kant veut expliquer la nécessité de sa validité objective.",
+      "Comment remplacer la simple harmonie sujet-objet ?"
+    ],
+    [
+      22,
+      "La révolution copernicienne",
+      "Les phénomènes sont soumis aux conditions de notre connaissance ; ils ne sont pas fabriqués par notre volonté. La sensibilité demeure réceptive. Le problème se déplace vers le rapport entre cette réceptivité et les pouvoirs actifs.",
+      "Quel pouvoir assure la synthèse et lequel lui donne son unité ?"
+    ],
+    [
+      24,
+      "La synthèse et l’entendement législateur",
+      "L’imagination appréhende et reproduit le divers. La connaissance exige en outre l’unité du Je pense et le rapport à l’objet quelconque. Les catégories expriment cette unité, et non une collection d’images mentales.",
+      "Comment appliquer ces catégories au donné spatio-temporel ?"
+    ],
+    [
+      28,
+      "Rôle de l’imagination",
+      "Le schème est la règle de détermination spatio-temporelle correspondant au concept, non un dessin particulier. Il indique comment une catégorie peut s’exercer ; il ne constitue pas à lui seul le fondement de la législation.",
+      "Que fait la raison si elle ne légifère pas sur les phénomènes ?"
+    ],
+    [
+      29,
+      "Rôle de la raison",
+      "La raison cherche l’unité systématique de la connaissance par ses Idées. L’accord de la matière des phénomènes avec ces Idées est supposé comme horizon de recherche, non légiféré comme une propriété connue du tout.",
+      "Comment des facultés différentes en nature peuvent-elles s’accorder ?"
+    ],
+    [
+      33,
+      "Problème du rapport entre les facultés : le sens commun",
+      "Le sens commun logique exprime l’accord des facultés sous des concepts déterminés de l’entendement. Cet accord renvoie à un libre accord plus profond dont la première Critique ne donne pas encore la genèse.",
+      "Comment cette bonne nature des facultés peut-elle produire des illusions ?"
+    ],
+    [
+      37,
+      "Usage légitime, usage illégitime",
+      "L’entendement prétend parfois connaître hors de toute intuition ; la raison veut déterminer comme objets les Idées qu’elle doit seulement employer pour réguler. La critique limite leurs effets sans faire disparaître les illusions. Leur persistance annonce un autre intérêt pour le suprasensible.",
+      "La pratique donnera à la liberté un statut que la spéculation ne peut lui donner."
+    ]
+  ],
+  [
+    [
+      42,
+      "La raison législatrice",
+      "L’obligation ne dérive ni du plaisir ni d’une fin extérieure. La conscience de la loi morale est un fait de la raison pure, non un constat psychologique. L’universalisation de la maxime est une épreuve de conformité à la loi.",
+      "Quel être peut se donner ainsi une loi ?"
+    ],
+    [
+      44,
+      "Problème de la liberté",
+      "La causalité naturelle détermine les événements dans le temps. La liberté est déterminée pratiquement par la loi comme causalité de l’être intelligible. Elle ne s’identifie pas purement à la raison pratique : Deleuze distingue la possibilité de choisir contre la loi.",
+      "Comment juger une maxime dans le monde sensible ?"
+    ],
+    [
+      48,
+      "Rôle de l’entendement",
+      "Le type emprunte seulement la forme de la légalité naturelle pour éprouver une maxime. Il n’est ni le schème d’une intuition de la liberté ni le mobile moral. L’entendement sert ici la raison législatrice.",
+      "Cet accord pratique est-il indemne d’illusion ?"
+    ],
+    [
+      52,
+      "Le sens commun moral et les usages illégitimes",
+      "Deux dialectiques se distinguent : ajuster son devoir à ses désirs est une impureté ; confondre le contentement intellectuel et le bonheur sensible est une illusion plus interne. Le bonheur ne fonde pas la vertu et la vertu ne garantit pas mécaniquement le bonheur.",
+      "La raison exige néanmoins que la liberté ait des effets dans la nature."
+    ],
+    [
+      56,
+      "Problème de la réalisation",
+      "L’acte sensible est soumis au mécanisme de la nature et peut exprimer une causalité intelligible. La loi morale précède la représentation de son objet ; le Bien en est déterminé, non l’inverse. Il y a deux domaines législatifs mais un seul terrain de réalisation : l’expérience.",
+      "Quelles conditions rendent pensable le Souverain Bien ?"
+    ],
+    [
+      60,
+      "Conditions de la réalisation",
+      "L’immortalité et Dieu sont des postulats pratiques ; la liberté possède un statut différent, déterminée directement par la loi. Les conditions terrestres de réalisation requièrent aussi la finalité naturelle, le beau et le sublime. L’imagination libre ou portée à sa limite rejoint ainsi le sens commun moral, qui ne se réduit plus au seul accord de l’entendement et de la raison (p. 62–63).",
+      "Pourquoi les fins pratiques commandent-elles finalement les fins spéculatives ?"
+    ],
+    [
+      63,
+      "Intérêt pratique et intérêt spéculatif",
+      "La primauté pratique concerne les fins de la raison, non l’autorisation d’ignorer les règles de la connaissance. La nature sensible doit pouvoir être pensée comme terrain de réalisation de la liberté ; l’usage spéculatif conserve sa légalité propre.",
+      "Le jugement doit penser le passage entre les deux domaines."
+    ]
+  ],
+  [
+    [
+      67,
+      "Y a-t-il une forme supérieure du sentiment ?",
+      "Le plaisir d’un goût pur ne dépend ni de la consommation de l’objet ni d’un bien moral à réaliser. Le plaisir porte sur l’effet de sa représentation réfléchie. Cette indépendance fonde la singularité du régime esthétique.",
+      "Comment ce plaisir singulier prétend-il valoir pour tous ?"
+    ],
+    [
+      70,
+      "Sens commun esthétique",
+      "Le goût exprime un accord libre de l’imagination avec l’entendement dans sa légalité non spécifiée. Il ne prouve pas sa validité par un concept. Sa communicabilité est une exigence en droit, non un sondage d’opinion.",
+      "Le libre accord lui-même doit-il être engendré ?"
+    ],
+    [
+      73,
+      "Rapport des facultés dans le Sublime",
+      "L’imagination peut appréhender les parties successivement sans toutes les tenir ensemble. L’exigence rationnelle de totalité la confronte à sa limite : peine, puis présentation négative de l’inaccessible. Le sublime dynamique engage aussi la destination pratique de l’être moral.",
+      "Peut-on trouver une genèse analogue du goût ?"
+    ],
+    [
+      75,
+      "Point de vue de la genèse",
+      "Le sublime se rapporte à la nature par projection ; le beau se produit à l’occasion de formes objectives. Il faut donc chercher un principe de genèse dans l’aptitude contingente de la nature à produire des formes qui conviennent à la réflexion.",
+      "Quel rôle jouent les matières libres de la nature ?"
+    ],
+    [
+      78,
+      "Le symbolisme dans la Nature",
+      "Une matière sensible peut évoquer une Idée sans en offrir une intuition adéquate : le lis blanc donne à penser l’innocence par analogie de réflexion. L’imagination se libère et les concepts de l’entendement s’élargissent. Le plaisir pur demeure désintéressé.",
+      "Comment une œuvre d’art peut-elle produire à son tour cette matière ?"
+    ],
+    [
+      81,
+      "Le symbolisme dans l’art, ou le génie",
+      "Le génie produit des Idées esthétiques : des présentations de l’imagination qui débordent tout concept déterminé. Le goût règle la forme ; le génie donne matière et animation. Le génie ne signifie donc pas une créativité dispensée de toute forme.",
+      "Que signifie exactement juger ?"
+    ],
+    [
+      84,
+      "Le jugement est-il une faculté ?",
+      "Deleuze prend le diagnostic comme exemple de réflexion : le cas est donné mais le concept pertinent reste à trouver. Une décision sous un concept déjà déterminé requiert aussi de l’art. Le réfléchissant libère ainsi un fond inventif déjà présent dans le déterminant.",
+      "Ce libre accord concerne-t-il aussi les lois particulières de la nature ?"
+    ],
+    [
+      87,
+      "De l’esthétique à la téléologie",
+      "Les catégories légifèrent sur la forme générale de l’expérience, pas sur le détail des lois empiriques. Le jugement téléologique réfléchit une unité de ces lois et des organismes par le concept de fin naturelle, sans déterminer dogmatiquement la cause de la nature.",
+      "La conclusion doit ordonner les fins sans restaurer une théologie dogmatique."
+    ]
+  ],
+  [
+    [
+      97,
+      "Doctrine des facultés",
+      "Le libre accord est plus profond parce qu’il rend possible les accords déterminés ; l’intérêt pratique est plus haut parce qu’il commande les fins. Supériorité ne veut jamais dire infinité des facultés humaines.",
+      "Comment distinguer les sens de la finalité ?"
+    ],
+    [
+      99,
+      "Théorie des fins",
+      "La fin naturelle est un fondement de possibilité pour la réflexion ; la fin dernière est une raison d’existence ; le but final possède sa raison d’exister en lui-même. Seul l’être raisonnable comme être moral reçoit ce statut chez Kant. L’organisation naturelle ne suffit pas à prouver une théologie.",
+      "Comment ce but peut-il avoir une réalité historique ?"
+    ],
+    [
+      104,
+      "L’histoire ou la réalisation",
+      "La nature sensible ne suffit pas à effectuer la fin morale, qui doit être instituée par les êtres humains. Première ruse : la nature renvoie à une fin qu’elle ne peut réaliser seule. Seconde ruse : le conflit des forces et tendances rend possible une société et une constitution civile, sans devenir lui-même moral.",
+      "Revenir à la question initiale : pourquoi la critique est-elle une doctrine des facultés et des fins ?"
+    ]
+  ]
+];
+  const kantExtraGloss={
+  "A priori": [
+    "Indépendant de l’expérience, non antérieur dans le temps.",
+    "Une représentation a priori ne dérive pas de l’expérience ; elle peut pourtant ne s’appliquer qu’à celle-ci. Nécessité et universalité sont ses caractères. Distinguer sa présence de son droit d’application.",
+    "I, p. 19–22"
+  ],
+  "Transcendantal": [
+    "Le droit d’appliquer les formes a priori.",
+    "Dans la lecture de Deleuze, le transcendantal qualifie la soumission nécessaire de l’expérience aux représentations a priori. Il faut le distinguer de l’usage transcendantal illégitime de l’entendement quand il prétend connaître hors de la sensibilité.",
+    "I, p. 19–22, 37–40"
+  ],
+  "Transcendant": [
+    "Dépasser le domaine d’exercice légitime.",
+    "La raison devient transcendante en prétendant connaître un objet correspondant à une Idée. Dans la pratique, l’usage transcendant consiste inversement à laisser les intérêts empiriques conditionner la raison législatrice.",
+    "I, II"
+  ],
+  "Faculté": [
+    "Un rapport ou une source de représentation.",
+    "Premier sens : connaître, désirer, sentir. Second sens : sensibilité réceptive et trois facultés actives — imagination, entendement, raison. Deleuze précise que seules les trois dernières sont sources de représentations au sens strict (p. 14–15). Le problème est de croiser les deux distributions.",
+    "Introduction, p. 8–17"
+  ],
+  "Faculté supérieure": [
+    "Une faculté qui trouve sa loi en elle-même.",
+    "La connaissance supérieure implique une synthèse a priori ; la volonté autonome est déterminée par la forme de la loi. Pour le jugement esthétique, l’absence de législation objective conduit à l’héautonomie.",
+    "Introduction, III"
+  ],
+  "Intérêt de la raison": [
+    "Ce dont la raison se fait une fin.",
+    "Les intérêts spéculatif et pratique correspondent à des facultés supérieures et des domaines distincts. L’intérêt rationnel du beau concerne leur accord contingent avec la nature et ne doit pas être confondu avec le plaisir pur.",
+    "Introduction, III"
+  ],
+  "Législation": [
+    "Déterminer les règles d’un domaine.",
+    "L’entendement légifère sur les phénomènes, la raison sur la causalité libre dans la pratique. Le jugement réfléchissant se règle lui-même et ne constitue pas un troisième domaine objectif.",
+    "I–III"
+  ],
+  "Sensibilité": [
+    "Recevoir ce qui se présente.",
+    "Elle fournit l’intuition empirique et les formes pures de l’espace et du temps. Elle n’est pas une version faible de l’entendement.",
+    "Introduction, I"
+  ],
+  "Synthèse": [
+    "Relier un divers dans une représentation.",
+    "L’imagination appréhende et reproduit les parties ; l’entendement donne l’unité de la synthèse qui rapporte le divers à un objet et permet au Je pense d’accompagner les représentations.",
+    "I, p. 24–28"
+  ],
+  "Idée de la raison": [
+    "Une exigence qui dépasse toute expérience possible.",
+    "L’Idée oriente la connaissance vers l’inconditionné et l’unité systématique ; son objet ne peut pas être donné adéquatement dans l’intuition. En pratique, la liberté acquiert un statut particulier.",
+    "I, II"
+  ],
+  "Illusion transcendantale": [
+    "Une illusion interne, pas une erreur accidentelle.",
+    "La raison tend à déterminer comme objets ce qui ne peut être donné dans l’expérience. La critique peut conjurer l’effet de ces prétentions sur la connaissance sans empêcher leur retour.",
+    "I, p. 37–41"
+  ],
+  "Beau": [
+    "Un plaisir du libre jeu des facultés.",
+    "Le jugement singulier prétend à la communicabilité de son plaisir sans concept déterminé. L’intérêt rationnel qui peut lui être uni ne constitue pas ce plaisir.",
+    "III, p. 68–79"
+  ],
+  "Idée esthétique": [
+    "Une présentation qui donne plus à penser qu’un concept.",
+    "Elle inverse le problème de l’Idée rationnelle : ici c’est une représentation de l’imagination qu’aucun concept déterminé ne peut épuiser. Le génie en donne la matière à l’art.",
+    "III, p. 81–83"
+  ],
+  "Finalité": [
+    "Réfléchir une convenance, non connaître une intention divine.",
+    "Finalité subjective du goût ; finalité objective réfléchie des organismes ; finalité pratique de la liberté. Elles ne sont pas trois noms d’une même cause.",
+    "III, Conclusion"
+  ],
+  "Sujet": [
+    "Le Je pense n’est pas le moi empirique.",
+    "L’unité de l’aperception est une condition du rapport objectif des représentations ; elle n’autorise pas à connaître une âme substantielle. À distinguer du sujet constitué chez Hume.",
+    "I, p. 24–28"
+  ],
+  "Croyance": [
+    "Tenir pour vrai sans connaissance spéculative adéquate.",
+    "Le statut de la foi pratique dans les postulats n’est ni une inférence causale humienne ni une preuve spéculative. La liberté, elle, est directement déterminée par la loi morale.",
+    "II, Conclusion"
+  ],
+  "Noumène / phénomène": [
+    "Ce qui est pensé en soi et ce qui apparaît.",
+    "Le phénomène est un donné sous les conditions de la sensibilité, non une illusion. Le noumène marque la limite de la connaissance spéculative ; la liberté reçoit une détermination pratique.",
+    "I, II"
+  ],
+  "Idée régulatrice / constitutive": [
+    "Orienter une recherche ou prétendre déterminer son objet.",
+    "Dans l’intérêt spéculatif, l’usage régulateur est légitime ; l’usage constitutif qui prétend connaître l’objet de l’Idée au-delà de l’expérience ne l’est pas.",
+    "I, p. 29–40"
+  ],
+  "Antinomie": [
+    "Une contradiction produite par une prétention de la raison.",
+    "Dans la pratique, le bonheur ne peut être le principe de la vertu et la vertu ne semble pas produire le bonheur par le mécanisme de la nature. Cette difficulté conduit au Souverain Bien et aux postulats.",
+    "II, p. 54–61"
+  ]
+};
+  const kantSelfCheck=[
+  [
+    "Le soleil s’est levé mille fois : pourquoi Hume et Kant ne posent-ils pas le même problème ?",
+    "Hume explique la formation de l’attente par l’habitude. Kant demande à quelles conditions une succession vaut objectivement comme expérience causale. Il ne déduit pas la catégorie de la répétition."
+  ],
+  [
+    "Pourquoi l’imagination ne suffit-elle pas à connaître un objet ?",
+    "Elle lie le divers ; l’entendement donne l’unité objective de cette synthèse. Le Je pense n’est pas une image supplémentaire."
+  ],
+  [
+    "Une action accomplie pour être récompensé manifeste-t-elle nécessairement l’autonomie ?",
+    "Non. Sa conformité extérieure au devoir ne suffit pas : le principe déterminant de la volonté doit être distingué de l’avantage attendu."
+  ],
+  [
+    "Pourquoi le sublime n’est-il pas simplement une beauté plus intense ?",
+    "Le beau met en jeu un libre accord imagination-entendement ; le sublime engage imagination et raison dans un désaccord qui rend possible un autre accord."
+  ],
+  [
+    "Pourquoi Deleuze dit-il que le libre accord est le plus profond, mais non le plus haut ?",
+    "Il est la condition des accords déterminés ; la raison pratique conserve la primauté du point de vue des fins."
+  ],
+  [
+    "Pourquoi un organisme ne démontre-t-il pas l’existence d’un créateur ?",
+    "Le jugement réfléchit ses parties comme se produisant réciproquement sous l’idée du tout. Cette règle de réflexion n’est pas une connaissance constitutive de sa cause suprasensible."
+  ]
+];
+  const kantSectionIndex=i=>'<details class="a1kant-chapter-index"><summary>Suivre les '+kantPrimarySections[i].length+' intertitres du livre</summary><ol>'+kantPrimarySections[i].map(([p,title,body,next])=>'<li data-a1-kant-primary="'+p+'"><h5>'+safe(title)+' <span class="source-note">p. '+p+'</span></h5><p>'+safe(body)+'</p><p><b>Le pas suivant.</b> '+safe(next)+'</p></li>').join('')+'</ol></details>';
+  const kantCheckPanel=()=>'<section class="section-card" data-a1-kant-check><h3>Comprendre sans réciter</h3><p class="bodytext">Essaie de répondre avec tes propres mots. Déplie la proposition seulement ensuite ; les réponses sont des repères, pas des formules à mémoriser.</p>'+kantSelfCheck.map(([q,a])=>'<details class="a1kant-question"><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'</section>';
+  const kantConsolidatedGloss={
+  "A priori": "Une représentation a priori ne dérive pas de l’expérience ; elle peut pourtant ne s’appliquer qu’à celle-ci. Nécessité et universalité sont ses caractères. L’a priori n’est ni l’inné ni ce qui vient chronologiquement avant : il faut encore établir son droit d’application à l’expérience.",
+  "Faculté": "Premier sens : un rapport de la représentation — connaître, désirer, sentir plaisir et peine. Second sens : une source ou un pouvoir de représentation — sensibilité, imagination, entendement, raison. La méthode de Deleuze croise ces deux listes : pour chaque faculté du premier sens devenue supérieure, déterminer la source qui réalise l’intérêt correspondant et les rôles des autres.",
+  "Transcendantal": "Le transcendantal qualifie la soumission nécessaire de l’expérience aux représentations a priori et leur application corrélative au donné. D’où le passage du quid facti (constater que ces représentations existent) au quid juris (établir leur droit d’application). Distinguer ce principe de l’usage transcendantal illégitime de l’entendement lorsqu’il prétend connaître hors de la sensibilité.",
+  "Sens commun": "Accord a priori des facultés, condition subjective de la communicabilité, et non opinion majoritaire ou bon sens empirique. L’accord logique est déterminé par l’entendement ; l’accord moral par la raison. Tous deux sont présupposés. Le jugement esthétique découvre un libre accord indéterminé dont la genèse devient le problème.",
+  "Entendement": "Dans la connaissance, il légifère sur les phénomènes par les catégories : il rapporte le divers à la forme de l’objet quelconque, sans déterminer a priori sa matière singulière. Dans la pratique, il fournit un type pour juger les maximes par analogie. Dans le beau, il s’accorde librement avec l’imagination sans imposer de concept déterminé.",
+  "Liberté": "Comme Idée spéculative, la liberté reste problématique. La loi morale lui donne une réalité objective pratique : un être raisonnable se pense comme cause nouménale, sans connaître théoriquement cette causalité. Liberté et raison pratique ne sont pas strictement identiques, car Deleuze rappelle la possibilité de choisir contre la loi.",
+  "Héautonomie": "Le jugement réfléchissant se donne une règle pour sa propre réflexion, non une loi à un domaine d’objets. Dans le goût, cette héautonomie exprime les conditions subjectives du libre exercice des facultés et rend possible un plaisir supérieur désintéressé.",
+  "Sublime": "L’immensité ou la puissance occasionne un rapport direct entre imagination et raison. L’imagination ne parvient pas à totaliser le sensible ; la peine initiale rend possible un plaisir par la présentation négative de l’inaccessibilité de l’Idée. Le sens commun sublime est ainsi engendré dans le désaccord, par une culture. Ce n’est pas une simple intensification du beau.",
+  "Finalité": "Le beau révèle une finalité subjective et formelle sans fin déterminée. La téléologie réfléchit une finalité objective des organismes et des lois particulières. La conclusion distingue fin naturelle (possibilité), fin dernière (raison d’existence) et but final (fin morale). La finalité pratique concerne la réalisation de la liberté : aucun de ces régimes ne suffit à connaître une intention divine."
+};
+  function reviseKantTerritory(page,html){
+    const kind=page==='author-kant'?'author':page==='work-kant'?'work':'';
+    if(kind){
+      html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
+        const n=Number(strip(h).match(/^(\d+)\./)?.[1]);const row=kantEditorial[kind][n-1];
+        return row?m+kantNote(kind,n,row):m;
+      });
+      if(kind==='work')html=html.replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/g,(m,h)=>{
+        const row=kantEditorial.chapters.find(r=>r[0]===strip(h));
+        return row?m+kantNote('chapter',row[0],row.slice(1))+kantSectionIndex(kantEditorial.chapters.indexOf(row)):m;
+      });
+      if(kind==='work')html=html.replace('</main>',kantCheckPanel()+'</main>');
+      html=html.replace('</main>','<section class="section-card" data-a1-kant-rhizome><h3>Prolonger Kant dans l’Atlas</h3><p class="bodytext">Chaque destination précise en retour la nature du raccord : reprise, déplacement ou comparaison.</p>'+[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<h4>'+label+'</h4><div class="a1matrix-links">'+Object.keys(kantEditorial.links).filter(p=>p.startsWith(prefix)&&pageSet.has(p)).map(p=>humeLink(p,all.find(x=>x.page===p)?.name||all.find(x=>x.page===p)?.title||p)).join('')+'</div>').join('')+'</section></main>');
+    }
+    const row=kantEditorial.links[page];
+    if(row)html=html.replace('</main>','<section class="section-card" data-a1-kant-return><h3>Raccord avec Kant</h3>'+kantNote('raccord',page,row)+'<p class="bodytext">'+kantLinks()+'</p></section></main>');
+    return html;
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    for(const [name,[hook,lead,chapter]] of Object.entries({...kantEditorial.gloss,...kantExtraGloss})){
+      if(!GLOSS[name])GLOSS[name]={hook,definition:lead,steps:[],connections:[],guardrail:'Distinguer ce régime kantien des usages du même terme ailleurs.',sources:kantTitle+', '+chapter};
+      const previous=GLOSS_CONTEXTS[name]?.[kantTitle];
+      addGlossContext(name,kantTitle,{...previous,hook,definition:kantConsolidatedGloss[name]||(lead+(previous?.definition?' '+previous.definition:'')),sources:kantTitle+', '+chapter+' (repères du texte et du guide ; collation des citations à poursuivre).'});
+    }
+  }
+
+
+  const a1AssimilationChecks={
+  "work-es": [
+    [
+      "Pourquoi l’esprit n’est-il pas d’emblée un sujet ?",
+      "L’esprit est d’abord le donné, collection de perceptions. Les principes d’association et de passion produisent une régularité des passages et une orientation pratique ; le sujet est l’effet de cette constitution, non sa cause."
+    ],
+    [
+      "Que fait l’habitude de plus que l’expérience répétée ?",
+      "Les répétitions donnent des cas passés ; l’habitude contracte leur succession et produit une attente qui dépasse le donné actuel. La croyance n’est ni une démonstration ni une libre décision."
+    ],
+    [
+      "Pourquoi la justice est-elle un artifice plutôt qu’une extension immédiate de la sympathie ?",
+      "Les sympathies sont partielles. Les règles et conventions intègrent des intérêts qui autrement s’excluraient ; elles ne supposent ni un contrat fondateur unique ni la disparition des passions."
+    ],
+    [
+      "Pourquoi l’imagination est-elle à la fois indispensable et risquée ?",
+      "Elle rend possibles des transitions, des règles et des inventions ; elle peut aussi prolonger ses fictions au-delà des conditions qui les corrigent. Les principes l’orientent sans l’épuiser."
+    ],
+    [
+      "Quel lien relie la croyance au temps ?",
+      "L’habitude ne conserve pas seulement un ancien présent comme la mémoire : elle contracte le passé dans le présent et ouvre une attente. Le sujet est constitué temporellement."
+    ],
+    [
+      "Pourquoi l’accord entre nature humaine et Nature n’est-il pas une nécessité kantienne ?",
+      "Les principes subjectifs humiens rendent possible le dépassement du donné ; leur accord avec les pouvoirs du donné demeure pensé comme contingent. Kant demande au contraire le droit d’une soumission nécessaire de l’expérience aux formes a priori."
+    ]
+  ],
+  "work-nietzsche": [
+    [
+      "Pourquoi un même geste peut-il recevoir plusieurs sens ?",
+      "Un phénomène change de sens selon les forces qui se l’approprient. Donner peut soutenir une puissance d’agir, produire une dette ou imposer une dépendance ; le geste isolé ne suffit pas à déterminer sa fonction."
+    ],
+    [
+      "Pourquoi une force victorieuse n’est-elle pas nécessairement active ?",
+      "Actif et réactif qualifient la manière dont une force agit. Des forces réactives peuvent triompher en séparant une force active de ce qu’elle peut, sans devenir actives pour autant."
+    ],
+    [
+      "Quelle différence entre force et volonté de puissance ?",
+      "Les forces sont en rapport ; la volonté de puissance est l’élément différentiel et génétique qui détermine leur quantité relative et leur qualité. Elle n’est pas le désir individuel de commander."
+    ],
+    [
+      "Quel passage distingue ressentiment et mauvaise conscience ?",
+      "Le ressentiment déplace la réaction vers la trace et construit une accusation ; la mauvaise conscience retourne la force contre elle-même et intériorise la douleur. Ce ne sont pas des diagnostics psychologiques de personnes."
+    ],
+    [
+      "Pourquoi le dernier homme n’est-il pas déjà le surhomme ?",
+      "La fatigue du vouloir et l’effacement apparent des anciennes valeurs peuvent encore appartenir au nihilisme. La transmutation exige une affirmation créatrice et non le simple abandon des croyances."
+    ],
+    [
+      "Pourquoi l’éternel retour ne signifie-t-il pas le retour à l’identique ?",
+      "Dans la lecture de Deleuze, il éprouve le vouloir et sélectionne l’affirmation du devenir. Il ne faut pas présenter cette interprétation comme l’unique lecture possible de tous les textes de Nietzsche."
+    ]
+  ]
+};
+  const a1HumePrimer=[
+  [
+    "Croire · anticiper",
+    "Un ciel sombre te fait prendre un parapluie avant la pluie. Le passé agit dans le présent par l’habitude."
+  ],
+  [
+    "Inventer · composer",
+    "Des voisins conviennent de règles pour utiliser un espace partagé. Les conventions rendent des intérêts partiels compatibles."
+  ],
+  [
+    "Se constituer · devenir sujet",
+    "Ces deux puissances ne sont pas supposées toutes faites : Deleuze demande comment elles se forment dans le donné."
+  ]
+];
+  const a1CheckPanel=(page)=>'<section class="section-card" data-a1-assimilation="'+safe(page)+'"><h3>Comprendre sans réciter</h3><p class="bodytext">Essaie de reconstruire les mécanismes avec tes mots avant d’ouvrir les réponses. Les exemples sont des repères éditoriaux.</p>'+a1AssimilationChecks[page].map(([q,a])=>'<details class="a1kant-question"><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'</section>';
+
+  // Accès direct aux trois profondeurs sans dupliquer ni masquer le corpus.
+  const a1ReadingStops={
+    'work-nietzsche':[['Découvrir','1. Orientation'],['Comprendre les mécanismes','4. Sens, valeur'],['Approfondir les difficultés','23. Difficultés'],['Glossaire de l’œuvre','24. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','25. Corpus']],
+    'work-es':[['Découvrir','1. Orientation'],['Suivre les 14 moments','5. Quatorze moments'],['Lire chapitre par chapitre','6. La logique en spirale'],['Glossaire de l’œuvre','8. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','10. Repères']],
+    'work-kant':[['Découvrir','1. Orientation'],['Comparer les trois régimes','3. Architecture'],['Lire chapitre par chapitre','5. Progression détaillée'],['Glossaire de l’œuvre','7. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','9. Repères']]
+  };
+  function addReadingStops(page,html,headings){
+    if(!a1ReadingStops[page])return html;
+    const sectionNumber=title=>title.match(/^\s*(\d+)\s*\./)?.[1];
+    // Un lien automatique peut séparer un terme de sa ponctuation dans le titre.
+    // Les numéros de sections sont stables, indépendamment du balisage du glossaire.
+    const stops=a1ReadingStops[page].map(([label,prefix])=>{
+      const number=sectionNumber(prefix);
+      const target=headings.find(h=>number?sectionNumber(h.title)===number:h.title===prefix);
+      return [label,target?.id];
+    }).filter(x=>x[1]);
+    if(stops.length!==a1ReadingStops[page].length)return html;
+    const id=page==='work-nietzsche'?'a1-nietzsche-matrix':'a1-lock-'+page;
+    const nav='<nav class="a1-reading-stops" aria-label="Accès direct aux lectures"><p><b>Choisir sa lecture.</b> Explore d’abord la carte-mère, puis ouvre directement le niveau qui t’intéresse. Tu peux reprendre les autres passages à ton rythme.</p><div>'+stops.map(([label,target])=>'<button type="button" class="a1-reading-stop" data-a1-reading-target="'+safe(target)+'" onclick="document.getElementById(this.dataset.a1ReadingTarget)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label)+'</button>').join('')+'</div></nav>';
+    html=html.replace(new RegExp('(<section[^>]*id="'+id+'"[^>]*>[\\s\\S]*?<\\/h3>)'),'$1'+nav);
+    const targets=new Set(stops.map(x=>x[1]));
+    return html.replace(/<h3\b([^>]*)>[\s\S]*?<\/h3>/g,(m,attrs)=>{
+      const target=attrs.match(/\bid="([^"]+)"/)?.[1];
+      if(!targets.has(target))return m;
+      // Le retour existant reste unique ; la classe séparée évite de perturber les renvois des matrices.
+      const after=html.slice(html.indexOf(m)+m.length);
+      if(/^\s*<button[^>]*class="a1matrix-back"/.test(after))return m;
+      return m+'<button type="button" class="a1-reading-back" data-a1-reading-target="'+id+'" onclick="document.getElementById(this.dataset.a1ReadingTarget)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>';
+    });
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)));
+    const revised=reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
     const headings=[];
     let serial=0;
     const slug=page.replace(/[^a-zA-Z0-9_-]/g,'-');
-    const edited=original.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
+    const reading=a1AssimilationChecks[page]?original.replace('</main>',a1CheckPanel(page)+'</main>'):original;
+    const edited=reading.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
       const title=strip(inner);
       if(!title||headings.length>=35)return whole;
       const existing=attrs.match(/\bid\s*=\s*["']([^"']+)["']/i);
@@ -3631,8 +4709,8 @@
       '<h2>Découvrir · '+safe(question)+'</h2>'+
       '<p>'+safe(discovery)+'</p>'+
       '</section>');
-    if(page==='work-nietzsche'){const restored=restoreNietzsche(edited,headings,supplement);if(restored)return restored;}
-    if(lockedMaps[page]){const restored=restoreLockedMap(page,edited,headings,supplement);if(restored)return restored;}
+    if(page==='work-nietzsche'){const restored=restoreNietzsche(edited,headings,supplement);if(restored)return addReadingStops(page,restored,headings);}
+    if(lockedMaps[page]){const restored=restoreLockedMap(page,edited,headings,supplement);if(restored)return addReadingStops(page,restored,headings);}
     if(!supplement)return edited;
     // Situer d'abord l'auteur ou l'œuvre : le titre et le contexte précèdent la question.
     const afterMain=edited.indexOf(mainMarker)+mainMarker.length;
