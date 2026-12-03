@@ -2727,140 +2727,880 @@
     "chain": "Interventions, discussions, confrontations et sélection deleuzienne : garder les régimes locaux distincts. Les discussions non publiées ne sont pas reconstituées."
   },
   "work-spinoza": {
-    "source": "Guide Atlas existant, §3 Architecture — descente ontologique et remontée éthique",
-    "lead": "Deux mouvements inverses et complémentaires sur un même plan d’immanence.",
-    "tables": [
-      {
-        "caption": "Mouvement I · Expression",
-        "cols": [
-          "Niveau",
-          "Fonction"
+  "source": "Guide Atlas existant, §3 (deux tableaux de synthèse) ; Deleuze - Spinoza Philosophie Pratique Guide, pp. 1–4 (onze tableaux distincts).",
+  "lead": "Deux mouvements inverses et complémentaires sur un même plan d’immanence.",
+  "tables": [
+    {
+      "caption": "Mouvement I · Expression",
+      "cols": [
+        "Niveau",
+        "Fonction"
+      ],
+      "rows": [
+        [
+          [
+            "Nature",
+            "Une substance absolument infinie."
+          ],
+          [
+            "4."
+          ]
         ],
-        "rows": [
+        [
           [
-            [
-              "Nature",
-              "Une substance absolument infinie."
-            ],
-            [
-              "4."
-            ]
+            "Attributs",
+            "Différences qualitatives réellement distinctes."
           ],
           [
-            [
-              "Attributs",
-              "Différences qualitatives réellement distinctes."
-            ],
-            [
-              "4.",
-              "5."
-            ]
+            "4.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Modes",
+            "Production immanente des modifications."
           ],
           [
-            [
-              "Modes",
-              "Production immanente des modifications."
-            ],
-            [
-              "6."
-            ]
+            "6."
+          ]
+        ],
+        [
+          [
+            "Individus",
+            "Essence intensive + rapport + parties extensives."
           ],
           [
-            [
-              "Individus",
-              "Essence intensive + rapport + parties extensives."
-            ],
-            [
-              "6."
-            ]
+            "6."
+          ]
+        ],
+        [
+          [
+            "Rencontres",
+            "Effectuation variable du pouvoir d’être affecté."
           ],
           [
-            [
-              "Rencontres",
-              "Effectuation variable du pouvoir d’être affecté."
-            ],
-            [
-              "7.",
-              "8."
-            ]
+            "7.",
+            "8."
+          ]
+        ],
+        [
+          [
+            "Affects",
+            "Variation vécue de la puissance."
           ],
           [
-            [
-              "Affects",
-              "Variation vécue de la puissance."
-            ],
-            [
-              "8."
-            ]
+            "8."
           ]
         ]
-      },
-      {
-        "caption": "Mouvement II · Activation",
-        "cols": [
-          "Niveau",
-          "Fonction"
+      ]
+    },
+    {
+      "caption": "Mouvement II · Activation",
+      "cols": [
+        "Niveau",
+        "Fonction"
+      ],
+      "rows": [
+        [
+          [
+            "Joies passives",
+            "Sélectionner des rencontres qui composent."
+          ],
+          [
+            "10."
+          ]
         ],
-        "rows": [
+        [
           [
-            [
-              "Joies passives",
-              "Sélectionner des rencontres qui composent."
-            ],
-            [
-              "10."
-            ]
+            "Notions communes",
+            "Comprendre les lois réelles de composition."
           ],
           [
-            [
-              "Notions communes",
-              "Comprendre les lois réelles de composition."
-            ],
-            [
-              "10."
-            ]
+            "10."
+          ]
+        ],
+        [
+          [
+            "Affects actifs",
+            "Devenir davantage cause adéquate."
           ],
           [
-            [
-              "Affects actifs",
-              "Devenir davantage cause adéquate."
-            ],
-            [
-              "10."
-            ]
+            "10."
+          ]
+        ],
+        [
+          [
+            "Idée de Dieu",
+            "Porter la raison jusqu’à sa limite propre."
           ],
           [
-            [
-              "Idée de Dieu",
-              "Porter la raison jusqu’à sa limite propre."
-            ],
-            [
-              "11."
-            ]
+            "11."
+          ]
+        ],
+        [
+          [
+            "Essences singulières",
+            "Troisième genre et connaissance intuitive."
           ],
           [
-            [
-              "Essences singulières",
-              "Troisième genre et connaissance intuitive."
-            ],
-            [
-              "11."
-            ]
+            "11."
+          ]
+        ],
+        [
+          [
+            "Béatitude",
+            "La puissance devient expression active de l’essence."
           ],
           [
-            [
-              "Béatitude",
-              "La puissance devient expression active de l’essence."
-            ],
-            [
-              "11."
-            ]
+            "11."
           ]
         ]
-      }
-    ],
-    "chain": "L’ontologie descend jusqu’aux rencontres ; l’éthique remonte des rencontres vers l’adéquation. Deux directions d’un seul plan d’immanence."
-  },
+      ]
+    },
+    {
+      "caption": "Les six chapitres de Philosophie pratique",
+      "cols": [
+        "Chapitre",
+        "Fonction"
+      ],
+      "rows": [
+        [
+          [
+            "I — Vie de Spinoza",
+            "La vie philosophique comme manière d’être et puissance, non comme biographie décorative."
+          ],
+          [
+            "1."
+          ]
+        ],
+        [
+          [
+            "II — Différence de l’Éthique avec une morale",
+            "Remplacer valeurs transcendantes et jugement par puissance, affects et expérimentation."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "III — Les lettres du mal",
+            "Éprouver la théorie sur les cas de décomposition, crime, tristesse et mort."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "IV — Index des concepts",
+            "Boîte à outils de l’Éthique."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "V — L’évolution de Spinoza",
+            "Rôle décisif des notions communes et remaniement du projet de connaissance."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "VI — Spinoza et nous",
+            "Plan d’immanence, éthologie, vitesses/lenteurs, affects : actualité pratique de Spinoza."
+          ],
+          [
+            "13."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Morale / Éthique",
+      "cols": [
+        "Morale",
+        "Éthique"
+      ],
+      "rows": [
+        [
+          [
+            "Bien / Mal",
+            "Bon / mauvais"
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Jugement",
+            "Évaluation immanente"
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Devoir / commandement",
+            "Puissance / capacité"
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Faute / culpabilité",
+            "Cause / effet / rencontre"
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Essence définie par une norme",
+            "Essence comme degré de puissance"
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Corps défini par forme et fonction",
+            "Corps défini par rapports et affects"
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Question : « que dois-je faire ? »",
+            "Question : « de quoi suis-je capable dans cette rencontre ? »"
+          ],
+          [
+            "9."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Le modèle de l’empoisonnement",
+      "cols": [
+        "Situation",
+        "Lecture morale",
+        "Lecture éthique"
+      ],
+      "rows": [
+        [
+          [
+            "Aliment compatible",
+            "Bien",
+            "Composition avec mon rapport : augmentation ou maintien de puissance."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Poison",
+            "Mal",
+            "Décomposition de mon rapport caractéristique."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Mauvaise rencontre",
+            "Faute / malheur",
+            "Rapports qui ne se composent pas ; tristesse et diminution de puissance."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Action nuisible",
+            "Vice d’une volonté mauvaise",
+            "Acte positif en lui-même, mais associé à une décomposition de rapports."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Mort",
+            "Négation / châtiment",
+            "Parties extensives déterminées du dehors à entrer sous d’autres rapports."
+          ],
+          [
+            "9."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Joie, tristesse, puissance",
+      "cols": [
+        "État",
+        "Mouvement",
+        "Connaissance",
+        "Conséquence"
+      ],
+      "rows": [
+        [
+          [
+            "Tristesse",
+            "Diminution de puissance",
+            "Idées inadéquates, dépendance",
+            "Enchaînement à des causes extérieures."
+          ],
+          [
+            "8."
+          ]
+        ],
+        [
+          [
+            "Joie passive",
+            "Augmentation de puissance causée par une rencontre",
+            "Encore partiellement inadéquate",
+            "Occasion de former une notion commune."
+          ],
+          [
+            "8."
+          ]
+        ],
+        [
+          [
+            "Joie active",
+            "Puissance comprise par une idée adéquate",
+            "Second genre",
+            "Nous devenons cause adéquate de nos affects."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "Béatitude",
+            "Affection de l’essence elle-même",
+            "Troisième genre",
+            "Vie sous l’espèce de l’éternité."
+          ],
+          [
+            "11."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Qu’est-ce que peut un corps ?",
+      "cols": [
+        "Axe",
+        "Définition",
+        "Question"
+      ],
+      "rows": [
+        [
+          [
+            "Cinétique",
+            "Rapports de mouvement et de repos, vitesses et lenteurs entre parties.",
+            "Quels rythmes composent cet individu ?"
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Dynamique",
+            "Pouvoir d’affecter et d’être affecté, avec seuils et variations.",
+            "Quels affects peut-il recevoir et produire ?"
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Éthologique",
+            "Liste pratique des affects et des rapports possibles.",
+            "Dans quelles rencontres augmente-t-il ou diminue-t-il ?"
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Expérimental",
+            "On ne connaît pas d’avance les capacités d’un corps.",
+            "Quels agencements faut-il essayer, sélectionner, éviter ?"
+          ],
+          [
+            "7."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Notions communes : la machine pratique",
+      "cols": [
+        "Étape",
+        "Ce qui arrive"
+      ],
+      "rows": [
+        [
+          [
+            "1. Rencontre joyeuse",
+            "Un corps convient avec le nôtre et augmente notre puissance."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "2. Sélection des joies",
+            "Nous apprenons à multiplier les rencontres qui composent avec nous."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "3. Notion commune",
+            "Nous saisissons ce qu’il y a de commun entre les rapports des corps."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "4. Idée adéquate",
+            "Nous comprenons la loi de composition au lieu de subir seulement l’effet."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "5. Affect actif",
+            "La joie dépend davantage de notre puissance propre."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "6. Élargissement",
+            "Des notions moins universelles, liées aux rencontres, vers des notions plus universelles."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "7. Troisième genre",
+            "L’idée de Dieu et les notions communes ouvrent sur la connaissance des essences."
+          ],
+          [
+            "11."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Éthologie",
+      "cols": [
+        "Question éthologique",
+        "Ce qu’on cherche"
+      ],
+      "rows": [
+        [
+          [
+            "À quoi cet être est-il indifférent ?",
+            "Ce qui n’entre pas dans son monde effectif."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Qu’est-ce qui le nourrit ?",
+            "Les rapports qui se composent avec lui."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Quels sont ses poisons ?",
+            "Les rencontres qui décomposent son rapport."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Quels sont ses seuils ?",
+            "Minimum et maximum de son pouvoir d’être affecté."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Quels affects partage-t-il avec d’autres ?",
+            "Des communautés pratiques parfois plus pertinentes que les espèces."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Comment élargir son monde ?",
+            "Composer davantage de rapports et augmenter la puissance."
+          ],
+          [
+            "7."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Plan d’immanence / plan de transcendance",
+      "cols": [
+        "Plan d’immanence",
+        "Plan de transcendance"
+      ],
+      "rows": [
+        [
+          [
+            "Composition saisie à travers ce qu’elle donne",
+            "Organisation imposée d’en haut"
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Vitesses, lenteurs, affects",
+            "Formes, sujets, fonctions"
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Pas de dimension supplémentaire",
+            "Dimension cachée qui dirige"
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Nature comme processus de composition",
+            "Nature comme développement orienté"
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Individus et agencements",
+            "Sujets et formes"
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Expérimentation",
+            "Interprétation selon un modèle préalable"
+          ],
+          [
+            "13."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Longitude / latitude d’un corps",
+      "cols": [
+        "Coordonnée",
+        "Contenu"
+      ],
+      "rows": [
+        [
+          [
+            "Longitude",
+            "Rapports de vitesse et de lenteur, mouvement et repos entre particules non formées."
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Latitude",
+            "Ensemble des affects intensifs dont un corps est capable à chaque moment."
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Carte éthique",
+            "Longitude + latitude = cartographie d’un individu sur le plan d’immanence."
+          ],
+          [
+            "13."
+          ]
+        ],
+        [
+          [
+            "Conséquence",
+            "Un homme, un animal, un groupe ou même un corps social se définissent par cette carte plutôt que par une essence générique."
+          ],
+          [
+            "13."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Le livre comme trajectoire",
+      "cols": [
+        "Départ",
+        "Transformation",
+        "Arrivée"
+      ],
+      "rows": [
+        [
+          [
+            "Vie de Spinoza",
+            "Une philosophie devient une manière de vivre.",
+            "La pensée comme puissance vitale."
+          ],
+          [
+            "1."
+          ]
+        ],
+        [
+          [
+            "Morale",
+            "Critique du jugement et des valeurs transcendantes.",
+            "Éthique des puissances."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Mal",
+            "Analyse des décompositions de rapports.",
+            "Bon/mauvais comme critères immanents."
+          ],
+          [
+            "9."
+          ]
+        ],
+        [
+          [
+            "Affects",
+            "Joies et tristesses passives.",
+            "Sélection des joies et affects actifs."
+          ],
+          [
+            "8."
+          ]
+        ],
+        [
+          [
+            "Connaissance",
+            "Expérience des effets.",
+            "Notions communes puis connaissance des essences."
+          ],
+          [
+            "10."
+          ]
+        ],
+        [
+          [
+            "Individu",
+            "Forme / espèce / sujet.",
+            "Rapports, vitesses, lenteurs, affects."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Nature",
+            "Ordre extérieur ou finalisé.",
+            "Plan commun d’immanence et de composition."
+          ],
+          [
+            "13."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Glossaire pratique",
+      "cols": [
+        "Concept",
+        "Sens opératoire"
+      ],
+      "rows": [
+        [
+          [
+            "Conatus",
+            "Effort par lequel chaque chose persévère dans son être ; expression de sa puissance."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Affectio / affection",
+            "État d’un corps résultant d’une rencontre ; ce qui arrive à un mode."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Affect",
+            "Passage ou variation de puissance : augmentation ou diminution."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Joie",
+            "Passage à une plus grande puissance d’agir."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Tristesse",
+            "Passage à une moindre puissance d’agir."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Bon",
+            "Ce qui compose son rapport avec le mien et augmente ma puissance."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Mauvais",
+            "Ce qui décompose mon rapport ou diminue ma puissance."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Rapport",
+            "Proportion caractéristique de mouvement et de repos définissant un individu existant."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Notion commune",
+            "Idée adéquate de ce qui est commun à plusieurs corps dans leurs rapports."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Éthologie",
+            "Étude des capacités d’affecter et d’être affecté, des vitesses, lenteurs et compositions."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Plan d’immanence",
+            "Plan commun de la Nature où individus et affects se composent sans principe transcendant."
+          ],
+          [
+            "16."
+          ]
+        ],
+        [
+          [
+            "Longitude / latitude",
+            "Carte cinétique et dynamique d’un corps : rapports + affects."
+          ],
+          [
+            "16."
+          ]
+        ]
+      ]
+    }
+  ],
+  "chain": "L’ontologie descend jusqu’aux rencontres ; l’éthique remonte des rencontres vers l’adéquation. Deux directions d’un seul plan d’immanence."
+},
   "work-foucault-archeologie": {
     "source": "Guide Atlas existant, §0–8",
     "lead": "Décrire les règles historiques des pratiques discursives sans présupposer une origine cachée.",
@@ -3428,9 +4168,9 @@
     const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
     if(prefixes.some(x=>!at(x)))return null;
     const targets=new Set(prefixes.map(x=>at(x).id));
-    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':(page==='work-kant'||page==='work-bergson')?' data-kant-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':(page==='work-kant'||page==='work-bergson'||page==='work-spinoza')?' data-kant-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const viewSwitch=page==='work-es'?'<div class="a1hume-view" role="group" aria-label="Affichage du tableau génétique">'+['table','moments'].map((view,i)=>'<button type="button" class="a1hume-view-btn" data-hume-view-choice="'+view+'" aria-pressed="'+(i===0?'true':'false')+'" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1HumeView=this.dataset.humeViewChoice;for(const b of c.querySelectorAll(\'[data-hume-view-choice]\'))b.setAttribute(\'aria-pressed\',String(b===this));">'+(i===0?'Tableau comparatif':'Lecture par moment')+'</button>').join('')+'</div>':'';
-    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':page==='work-bergson'?'Le tableau des cinq chapitres guide le parcours. Les six tableaux spécialisés s’ouvrent à la demande ; le mode vertical conserve les mêmes cellules.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+(page==='work-es'?'<div class="a1kant-primer" data-a1-hume-primer><h4>Les deux puissances du sujet</h4><div class="a1kant-primer-grid">'+a1HumePrimer.map(([h,p])=>'<div><b>'+safe(h)+'</b><p>'+safe(p)+'</p></div>').join('')+'</div></div>':'')+viewSwitch+((page==='work-kant'||page==='work-bergson')?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de '+(page==='work-kant'?'Kant':'Bergson')+'"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>(page==='work-kant'||page==='work-bergson')&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le goût pur est désintéressé, mais il existe bien un troisième intérêt de la raison, portant sur l’accord contingent des productions de la nature avec le libre jeu de nos facultés (p. 78). Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':page==='work-bergson'?'Le tableau des cinq chapitres guide le parcours. Les six tableaux spécialisés s’ouvrent à la demande ; le mode vertical conserve les mêmes cellules.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+(page==='work-es'?'<div class="a1kant-primer" data-a1-hume-primer><h4>Les deux puissances du sujet</h4><div class="a1kant-primer-grid">'+a1HumePrimer.map(([h,p])=>'<div><b>'+safe(h)+'</b><p>'+safe(p)+'</p></div>').join('')+'</div></div>':'')+viewSwitch+((page==='work-kant'||page==='work-bergson'||page==='work-spinoza')?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de '+(page==='work-kant'?'Kant':'Bergson')+'"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>((page==='work-kant'||page==='work-bergson')&&i>0||page==='work-spinoza'&&i>2)?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':(page==='work-spinoza'&&i===2?'<div class="bodytext" data-a1-spinoza-practical><h4>Spinoza — Philosophie pratique : les six chapitres et leurs outils</h4><p>Les deux tableaux précédents synthétisent les deux ouvrages. Les onze tableaux qui suivent proviennent de notre guide de Philosophie pratique ; les liens § renvoient aux sections du dossier Atlas, et non aux numéros de chapitres du livre. Les dix tableaux spécialisés se déplient à la demande.</p></div>':'')+table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le goût pur est désintéressé, mais il existe bien un troisième intérêt de la raison, portant sur l’accord contingent des productions de la nature avec le libre jeu de nos facultés (p. 78). Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
       if(!h||!targets.has(h.id))return whole;
