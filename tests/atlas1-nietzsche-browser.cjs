@@ -94,7 +94,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const route of ['author-kant','author-bergson','author-leibniz','author-hegel','author-schopenhauer','author-klossowski','author-spinoza','author-foucault']){
     await page.evaluate(r=>go(r),route);
-    await page.locator('.main h3').filter({hasText:/^Nietzsche — /}).waitFor();
+    const reciprocal=page.locator('[data-a1-nietzsche-reciprocal="'+route+'"]');
+    await reciprocal.waitFor();
+    assert.equal(await reciprocal.locator('button[onclick="go(\'work-nietzsche\')"]').count(),1);
   }
   for(const route of ['interlude-french-theory','interlude-psy','interlude-struct']){
     await page.evaluate(r=>go(r),route);
@@ -187,7 +189,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   // Les relations latérales recensées dans le LOCK ne doivent plus être unilatérales.
   for(const route of ['author-hume','author-proust','author-masoch','author-heidegger','author-lucrece','author-artaud','author-heraclite','author-mallarme']){
     await page.evaluate(r=>go(r),route);
-    await page.locator('.main h3').filter({hasText:/^Nietzsche — /}).waitFor();
+    const reciprocal=page.locator('[data-a1-nietzsche-reciprocal="'+route+'"]');
+    await reciprocal.waitFor();
+    assert.equal(await reciprocal.locator('button[onclick="go(\'work-nietzsche\')"]').count(),1);
     assert.ok(await page.locator('.main button[onclick="go(\'work-nietzsche\')"]').count()>=1,route);
   }
   for(const route of ['author-nietzsche','work-nietzsche']){
