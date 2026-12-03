@@ -4634,6 +4634,31 @@
   ]
 ];
   const a1CheckPanel=(page)=>'<section class="section-card" data-a1-assimilation="'+safe(page)+'"><h3>Comprendre sans réciter</h3><p class="bodytext">Essaie de reconstruire les mécanismes avec tes mots avant d’ouvrir les réponses. Les exemples sont des repères éditoriaux.</p>'+a1AssimilationChecks[page].map(([q,a])=>'<details class="a1kant-question"><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'</section>';
+
+  // Accès direct aux trois profondeurs sans dupliquer ni masquer le corpus.
+  const a1ReadingStops={
+    'work-nietzsche':[['Découvrir','1. Orientation'],['Comprendre les mécanismes','4. Sens, valeur'],['Approfondir les difficultés','23. Difficultés'],['Glossaire de l’œuvre','24. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','25. Corpus']],
+    'work-es':[['Découvrir','1. Orientation'],['Suivre les 14 moments','5. Quatorze moments'],['Lire chapitre par chapitre','6. La logique en spirale'],['Glossaire de l’œuvre','8. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','10. Repères']],
+    'work-kant':[['Découvrir','1. Orientation'],['Comparer les trois régimes','3. Architecture'],['Lire chapitre par chapitre','5. Progression détaillée'],['Glossaire de l’œuvre','7. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','9. Repères']]
+  };
+  function addReadingStops(page,html,headings){
+    if(!a1ReadingStops[page])return html;
+    const stops=a1ReadingStops[page].map(([label,prefix])=>[label,headings.find(h=>h.title.startsWith(prefix))?.id]).filter(x=>x[1]);
+    if(stops.length!==a1ReadingStops[page].length)return html;
+    const id=page==='work-nietzsche'?'a1-nietzsche-matrix':'a1-lock-'+page;
+    const nav='<nav class="a1-reading-stops" aria-label="Accès direct aux lectures"><p><b>Choisir sa lecture.</b> Explore d’abord la carte-mère, puis ouvre directement le niveau qui t’intéresse. Tu peux reprendre les autres passages à ton rythme.</p><div>'+stops.map(([label,target])=>'<button type="button" class="a1-reading-stop" data-a1-reading-target="'+safe(target)+'" onclick="document.getElementById(this.dataset.a1ReadingTarget)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label)+'</button>').join('')+'</div></nav>';
+    html=html.replace(new RegExp('(<section[^>]*id="'+id+'"[^>]*>[\\s\\S]*?<\\/h3>)'),'$1'+nav);
+    const targets=new Set(stops.map(x=>x[1]));
+    return html.replace(/<h3\b([^>]*)>[\s\S]*?<\/h3>/g,(m,attrs)=>{
+      const target=attrs.match(/\bid="([^"]+)"/)?.[1];
+      if(!targets.has(target))return m;
+      // Le retour existant reste unique ; la classe séparée évite de perturber les renvois des matrices.
+      const after=html.slice(html.indexOf(m)+m.length);
+      if(/^\s*<button[^>]*class="a1matrix-back"/.test(after))return m;
+      return m+'<button type="button" class="a1-reading-back" data-a1-reading-target="'+id+'" onclick="document.getElementById(this.dataset.a1ReadingTarget)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>';
+    });
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
@@ -4676,8 +4701,8 @@
       '<h2>Découvrir · '+safe(question)+'</h2>'+
       '<p>'+safe(discovery)+'</p>'+
       '</section>');
-    if(page==='work-nietzsche'){const restored=restoreNietzsche(edited,headings,supplement);if(restored)return restored;}
-    if(lockedMaps[page]){const restored=restoreLockedMap(page,edited,headings,supplement);if(restored)return restored;}
+    if(page==='work-nietzsche'){const restored=restoreNietzsche(edited,headings,supplement);if(restored)return addReadingStops(page,restored,headings);}
+    if(lockedMaps[page]){const restored=restoreLockedMap(page,edited,headings,supplement);if(restored)return addReadingStops(page,restored,headings);}
     if(!supplement)return edited;
     // Situer d'abord l'auteur ou l'œuvre : le titre et le contexte précèdent la question.
     const afterMain=edited.indexOf(mainMarker)+mainMarker.length;
