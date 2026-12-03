@@ -3,6 +3,8 @@
 Statut : réévaluation proposée en réponse à la demande de l'utilisateur de définir et consigner le cheminement. Les priorités explicites (Von Franz, Bardo Thödol, auteurs récemment nommés) sont impératives dans l'inventaire ; l'ordre détaillé et la profondeur des dossiers sont des choix éditoriaux proposés, révisables avec l'utilisateur. Ce fichier ne signifie pas que les nouveaux auteurs sont étudiés ou intégrés. Aucune donnée personnelle ni aucun extrait du document personnel Herméneutique de la singularité n'est publié.
 
 
+**CHANTIER ACTIF ATLAS 1 — 3 décembre 2026 :** reprise intégrale des 147 entrées, fidélité philosophique, intelligibilité du texte entier pour les non-initiés, cartes-mères et navigation. Lire le [registre de relecture intégrale](recherche/atlas1/RELECTURE-INTEGRALE-147-ENTREES.md) et la charte pédagogique. V10.86 fusionnée ; Nietzsche §§4–10 réécrits dans la candidate V10.87 ; reprendre le dossier entier avant de poursuivre. Ne pas traiter les tests techniques comme une validation philosophique ou humaine.
+
 **POINT DE REPRISE ATLAS 3 — 2 décembre 2026 :** chantier mis en pause à la demande de l'utilisateur (retour à Atlas 1). Lire en priorité le [MÉMO DE REPRISE ATLAS 3](recherche/atlas3/MEMO-REPRISE-ATLAS-3.md), puis la directive §0b et le registre de l'unité active Bataille. La création, sa théorie et sa pratique, sont centrales ; le théâtre est un terrain parmi d'autres.
 
 ## 0b. Rectification directrice du 2 décembre 2026 — clarification explicite de l'utilisateur

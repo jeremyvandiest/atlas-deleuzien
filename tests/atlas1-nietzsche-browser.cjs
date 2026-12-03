@@ -11,6 +11,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>window.ATLAS1_PEDAGOGY_STATUS?.wrapped>0);
   await page.evaluate(()=>go('work-nietzsche'));
   await page.locator('.a1matrix-table').waitFor();
+  assert.equal(await page.locator('[data-a1-revision^="nietzsche-"]').count(),7);
+  for(const n of [4,5,6,7,8,9,10]){
+    const body=page.locator('[data-a1-revision="nietzsche-'+n+'"]');
+    assert.ok(await body.isVisible());
+    assert.equal(await body.locator('p').count(),3);
+  }
+  assert.ok((await page.locator('[data-a1-revision="nietzsche-6"]').innerText()).includes('génétique'));
   assert.equal(await page.locator('.a1matrix-table thead th').count(),6);
   assert.equal(await page.locator('.a1matrix-active tr').count(),3);
   assert.equal(await page.locator('.a1matrix-reactive tr').count(),4);
