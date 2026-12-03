@@ -1,0 +1,183 @@
+# Atlas 1 — Relecture intégrale des 147 entrées
+3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
+
+## État de départ et périmètre
+V10.86, PR #23 fusionnée sur main, commit e57b18b22836303035a556e09b7954e58fa5b12d. CI sur 7155ea29610574f139af186b4723fd4151a02f2e : Atlas 1 navigateur 46992940589 ; Atlas 3 Artaud 46992940118, Bataille 46992940133, Navigation 46992940128 : quatre réussites. 23 œuvres avec carte d'ouverture, 14 archives indépendantes consultées par plages, 9 cartes condensées des guides existants ; retrouver les archives indépendantes restantes. Pages et Safari réel non vérifiés. Aucune validation humaine de la compréhension. Répertoire exact issu des quatre listes du catalogue d'index.html ; 147 entrées. Le compteur concerne la nouvelle relecture, pas l'existence des dossiers.
+
+## Protocole de validation par entrée
+1. Retrouver la version canonique et les sources ; comparer la carte et les développements ; consigner les lacunes au lieu de déclarer une lecture intégrale fictive.
+2. Relire le texte courant, y compris les transitions et les raccords. Poser les questions dans des mots ordinaires, faire comprendre les opérations, introduire et expliquer le vocabulaire technique en situation. Les exemples éclairent sans se substituer à la pensée. Un glossaire n'est pas un préalable. Ne pas ajouter des introductions génériques à la place du travail sur le texte.
+3. Vérifier la distinction entre la doctrine de l'auteur, la lecture deleuzienne, et les rapprochements d'Atlas. Préserver la singularité des cartes, garder les rapports dans le rhizome, expliciter les flèches. Conserver les sources, les distinctions fines et les compléments utiles. Garder les notes de contrôle internes hors du lecteur.
+4. Vérifier mobile, liens, carte, retours, lisibilité, contrastes et navigation. Test automatique + inspection éditoriale ; une validation novice réelle exige un retour de lecteur.
+5. Mettre à jour ce registre avec les sections modifiées, les sources effectivement consultées, les questions ouvertes et les résultats CI. Ne déclarer aucun dossier intégralement validé tant que ces critères ne sont pas remplis.
+Ordre de travail : achever Nietzsche, puis les autres œuvres ; reprendre les auteurs, les routes et les interludes avec les mêmes exigences. L'ordre est un choix de travail, pas une nouvelle hiérarchie philosophique.
+
+## V10.87 — Première unité effective
+Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1–25 inspecté ; comparaison ciblée avec Deleuze - Nietzsche Guide.docx, LOCK FINAL, pp.1–3, carte et développements II–V. Sept sections centrales §4–10 réécrites dans le texte courant (sens/valeur/généalogie, forces, volonté de puissance, type actif, ressentiment/renversement/mauvaise conscience, culture, idéal ascétique/nihilisme). Situations du don, mouvement du corps, trace et promesse introduites comme exemples éditoriaux ; ne pas les attribuer à Nietzsche. Distinction des trois couples, rôle régulateur du réactif, pathos, régimes de culture, mémoire et oubli préservés ou explicités. Couche additive ciblée, le texte historique reste dans index.html ; transitions, sources, matrice et compléments non remplacés. Simulation sur la fonction historique : sept remplacements, sources et transitions préservées, tableau maintenu. Aucun nouveau contrôle de lecture primaire intégrale. Ne pas considérer Nietzsche terminé : §§1–3, 11–25, raccords et comparaison exhaustive du tableau imprimé restent à revoir ; validation navigateur de la candidate à confirmer.
+
+## Œuvres (23)
+
+| Entrée | Route | État de la nouvelle relecture |
+|---|---|---|
+| Le Théâtre et son Double | `work-artaud-theatre` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Empirisme et subjectivité | `work-es` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Nietzsche et la philosophie | `work-nietzsche` | En cours : §§4–10 réécrits, CI V10.87 à confirmer |
+| La philosophie critique de Kant | `work-kant` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Proust et les signes | `work-proust` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Le Bergsonisme | `work-bergson` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Présentation de Sacher-Masoch | `work-masoch` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Spinoza selon Deleuze | `work-spinoza` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Différence et répétition | `work-dr` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Logique du sens | `work-lds` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| L’Archéologie du savoir | `work-foucault-archeologie` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| L’Anti-Œdipe | `work-ao` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Kafka. Pour une littérature mineure | `work-kafka` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Mille Plateaux | `work-mp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Francis Bacon. Logique de la sensation | `work-bacon` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Cinéma | `work-cinema` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+
+## Auteurs (107)
+
+| Entrée | Route | État de la nouvelle relecture |
+|---|---|---|
+| David Hume | `author-hume` | À relire ; acquis historiques conservés |
+| Immanuel Kant | `author-kant` | À relire ; acquis historiques conservés |
+| Friedrich Nietzsche | `author-nietzsche` | À relire ; acquis historiques conservés |
+| Henri Bergson | `author-bergson` | À relire ; acquis historiques conservés |
+| Marcel Proust | `author-proust` | À relire ; acquis historiques conservés |
+| Franz Kafka | `author-kafka` | À relire ; acquis historiques conservés |
+| Francis Bacon | `author-bacon` | À relire ; acquis historiques conservés |
+| Alfred Hitchcock | `author-hitchcock` | À relire ; acquis historiques conservés |
+| Sergueï Eisenstein | `author-eisenstein` | À relire ; acquis historiques conservés |
+| Orson Welles | `author-welles` | À relire ; acquis historiques conservés |
+| Alain Resnais | `author-resnais` | À relire ; acquis historiques conservés |
+| Jean-Luc Godard | `author-godard` | À relire ; acquis historiques conservés |
+| Dziga Vertov | `author-vertov` | À relire ; acquis historiques conservés |
+| Michel Foucault | `author-foucault` | À relire ; acquis historiques conservés |
+| Jean Baudrillard | `author-baudrillard` | À relire ; acquis historiques conservés |
+| G. W. Leibniz | `author-leibniz` | À relire ; acquis historiques conservés |
+| G. W. F. Hegel | `author-hegel` | À relire ; acquis historiques conservés |
+| Arthur Schopenhauer | `author-schopenhauer` | À relire ; acquis historiques conservés |
+| Martin Heidegger | `author-heidegger` | À relire ; acquis historiques conservés |
+| Stéphane Mallarmé | `author-mallarme` | À relire ; acquis historiques conservés |
+| Leopold von Sacher-Masoch | `author-masoch` | À relire ; acquis historiques conservés |
+| Marquis de Sade | `author-sade` | À relire ; acquis historiques conservés |
+| Sigmund Freud | `author-freud` | À relire ; acquis historiques conservés |
+| Les Stoïciens | `author-stoiciens` | À relire ; acquis historiques conservés |
+| Lewis Carroll | `author-carroll` | À relire ; acquis historiques conservés |
+| Lucrèce | `author-lucrece` | À relire ; acquis historiques conservés |
+| Edmund Husserl | `author-husserl` | À relire ; acquis historiques conservés |
+| Jean-Paul Sartre | `author-sartre` | À relire ; acquis historiques conservés |
+| Michel Tournier | `author-tournier` | À relire ; acquis historiques conservés |
+| Émile Zola | `author-zola` | À relire ; acquis historiques conservés |
+| Platon | `author-platon` | À relire ; acquis historiques conservés |
+| Aristote | `author-aristote` | À relire ; acquis historiques conservés |
+| Duns Scot | `author-scot` | À relire ; acquis historiques conservés |
+| René Descartes | `author-descartes` | À relire ; acquis historiques conservés |
+| Gabriel Tarde | `author-tarde` | À relire ; acquis historiques conservés |
+| Salomon Maïmon | `author-maimon` | À relire ; acquis historiques conservés |
+| Albert Lautman | `author-lautman` | À relire ; acquis historiques conservés |
+| Karl Marx | `author-marx` | À relire ; acquis historiques conservés |
+| Baruch Spinoza | `author-spinoza` | À relire ; acquis historiques conservés |
+| Pierre Clastres | `author-clastres` | À relire ; acquis historiques conservés |
+| Louis Hjelmslev | `author-hjelmslev` | À relire ; acquis historiques conservés |
+| Félix Guattari | `author-guattari` | À relire ; acquis historiques conservés |
+| Antonin Artaud | `author-artaud` | À relire ; acquis historiques conservés |
+| Gilbert Simondon | `author-simondon` | À relire ; acquis historiques conservés |
+| Alfred North Whitehead | `author-whitehead` | À relire ; acquis historiques conservés |
+| Charles S. Peirce | `author-peirce` | À relire ; acquis historiques conservés |
+| Pierre Klossowski | `author-klossowski` | À relire ; acquis historiques conservés |
+| Jacques Lacan | `author-lacan` | À relire ; acquis historiques conservés |
+| Noam Chomsky | `author-chomsky` | À relire ; acquis historiques conservés |
+| Ferdinand de Saussure | `author-saussure` | À relire ; acquis historiques conservés |
+| Émile Benveniste | `author-benveniste` | À relire ; acquis historiques conservés |
+| William Labov | `author-labov` | À relire ; acquis historiques conservés |
+| Bernhard Riemann | `author-riemann` | À relire ; acquis historiques conservés |
+| Pierre Boulez | `author-boulez` | À relire ; acquis historiques conservés |
+| Jakob von Uexküll | `author-uexkull` | À relire ; acquis historiques conservés |
+| Étienne Geoffroy Saint-Hilaire | `author-geoffroy` | À relire ; acquis historiques conservés |
+| Maurice Blanchot | `author-blanchot` | À relire ; acquis historiques conservés |
+| Herman Melville | `author-melville` | À relire ; acquis historiques conservés |
+| Walt Whitman | `author-whitman` | À relire ; acquis historiques conservés |
+| Samuel Beckett | `author-beckett` | À relire ; acquis historiques conservés |
+| Johann Jakob Bachofen | `author-bachofen` | À relire ; acquis historiques conservés |
+| Gregory Bateson | `author-bateson` | À relire ; acquis historiques conservés |
+| André Bazin | `author-bazin` | À relire ; acquis historiques conservés |
+| Joë Bousquet | `author-bousquet` | À relire ; acquis historiques conservés |
+| Jean-Pierre Brisset | `author-brisset` | À relire ; acquis historiques conservés |
+| Max Brod | `author-brod` | À relire ; acquis historiques conservés |
+| John Cassavetes | `author-cassavetes` | À relire ; acquis historiques conservés |
+| Paul Cézanne | `author-cezanne` | À relire ; acquis historiques conservés |
+| D. H. Lawrence | `author-dhlawrence` | À relire ; acquis historiques conservés |
+| Georges Dumézil | `author-dumezil` | À relire ; acquis historiques conservés |
+| Épicure | `author-epicure` | À relire ; acquis historiques conservés |
+| Frantz Fanon | `author-fanon` | À relire ; acquis historiques conservés |
+| F. Scott Fitzgerald | `author-fitzgerald` | À relire ; acquis historiques conservés |
+| Johann Wolfgang von Goethe | `author-goethe` | À relire ; acquis historiques conservés |
+| Héraclite | `author-heraclite` | À relire ; acquis historiques conservés |
+| Friedrich Hölderlin | `author-holderlin` | À relire ; acquis historiques conservés |
+| James Joyce | `author-joyce` | À relire ; acquis historiques conservés |
+| Wassily Kandinsky | `author-kandinsky` | À relire ; acquis historiques conservés |
+| Søren Kierkegaard | `author-kierkegaard` | À relire ; acquis historiques conservés |
+| Melanie Klein | `author-klein` | À relire ; acquis historiques conservés |
+| Ronald D. Laing | `author-laing` | À relire ; acquis historiques conservés |
+| André Leroi-Gourhan | `author-leroi` | À relire ; acquis historiques conservés |
+| Claude Lévi-Strauss | `author-levi-strauss` | À relire ; acquis historiques conservés |
+| Malcolm Lowry | `author-lowry` | À relire ; acquis historiques conservés |
+| Henri Maldiney | `author-maldiney` | À relire ; acquis historiques conservés |
+| Marcel Mauss | `author-mauss` | À relire ; acquis historiques conservés |
+| Alexius Meinong | `author-meinong` | À relire ; acquis historiques conservés |
+| Olivier Messiaen | `author-messiaen` | À relire ; acquis historiques conservés |
+| Michel-Ange | `author-michelangelo` | À relire ; acquis historiques conservés |
+| Isaac Newton | `author-newton` | À relire ; acquis historiques conservés |
+| Yasujirō Ozu | `author-ozu` | À relire ; acquis historiques conservés |
+| Pier Paolo Pasolini | `author-pasolini` | À relire ; acquis historiques conservés |
+| Charles Péguy | `author-peguy` | À relire ; acquis historiques conservés |
+| Jackson Pollock | `author-pollock` | À relire ; acquis historiques conservés |
+| Présocratiques | `author-presocratiques` | À relire ; acquis historiques conservés |
+| Wilhelm Reich | `author-reich` | À relire ; acquis historiques conservés |
+| Theodor Reik | `author-reik` | À relire ; acquis historiques conservés |
+| Aloïs Riegl | `author-riegl` | À relire ; acquis historiques conservés |
+| Roberto Rossellini | `author-rossellini` | À relire ; acquis historiques conservés |
+| Raymond Roussel | `author-roussel` | À relire ; acquis historiques conservés |
+| Bertrand Russell | `author-russell` | À relire ; acquis historiques conservés |
+| Max Stirner | `author-stirner` | À relire ; acquis historiques conservés |
+| Andreï Tarkovski | `author-tarkovski` | À relire ; acquis historiques conservés |
+| T. E. Lawrence | `author-telawrence` | À relire ; acquis historiques conservés |
+| Paul Virilio | `author-virilio` | À relire ; acquis historiques conservés |
+| Louis Wolfson | `author-wolfson` | À relire ; acquis historiques conservés |
+| Wilhelm Worringer | `author-worringer` | À relire ; acquis historiques conservés |
+
+## Routes (10)
+
+| Entrée | Route | État de la nouvelle relecture |
+|---|---|---|
+| Condition transcendantale → genèse | `route-transc-genesis` | À relire ; acquis historiques conservés |
+| Sujet → impersonnel / préindividuel | `route-subject` | À relire ; acquis historiques conservés |
+| Représentation → différence | `route-difference` | À relire ; acquis historiques conservés |
+| Être → univocité → immanence | `route-being-immanence` | À relire ; acquis historiques conservés |
+| Sens / proposition → événement | `route-sense-event` | À relire ; acquis historiques conservés |
+| Image de la pensée | `route-image-thought` | À relire ; acquis historiques conservés |
+| Temps | `route-time` | À relire ; acquis historiques conservés |
+| Histoire → devenir / intempestif / actualité | `route-history-becoming` | À relire ; acquis historiques conservés |
+| Loi → institution → jurisprudence / dispositif | `route-law` | À relire ; acquis historiques conservés |
+| Capital → axiomatique → contrôle | `route-capital-control` | À relire ; acquis historiques conservés |
+
+## Interludes (7)
+
+| Entrée | Route | État de la nouvelle relecture |
+|---|---|---|
+| Empirisme ↔ rationalisme | `interlude-emp-rat` | À relire ; acquis historiques conservés |
+| Phénoménologie | `interlude-phenom` | À relire ; acquis historiques conservés |
+| Structuralisme | `interlude-struct` | À relire ; acquis historiques conservés |
+| Psychanalyse | `interlude-psy` | À relire ; acquis historiques conservés |
+| Pragmatisme américain | `interlude-prag` | À relire ; acquis historiques conservés |
+| French Theory | `interlude-french-theory` | À relire ; acquis historiques conservés |
+| Philosophie analytique | `interlude-analytic` | À relire ; acquis historiques conservés |
