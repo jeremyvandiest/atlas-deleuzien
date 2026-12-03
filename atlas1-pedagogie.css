@@ -110,3 +110,9 @@
 #a1-lock-work-kant[data-a1-kant-view="rows"] tbody th{background:#263f46;color:#fff7e6}
 #a1-lock-work-kant[data-a1-kant-view="rows"] td::before{content:attr(data-kant-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
 #a1-lock-work-kant[data-a1-kant-view="rows"] td:last-child{border-bottom:0}
+
+#a1-lock-work-kant .a1kant-primer{margin:12px 0 16px}
+#a1-lock-work-kant .a1kant-primer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}
+#a1-lock-work-kant .a1kant-primer-grid>div{border:1px solid #cfc9bd;border-radius:8px;padding:12px;background:#f4f1e7;color:#29474c}
+#a1-lock-work-kant .a1kant-primer-grid p{margin:6px 0 0;font:14px/1.6 system-ui,sans-serif}
+#a1-lock-work-kant .a1kant-primer>p{font:14px/1.7 system-ui,sans-serif}
