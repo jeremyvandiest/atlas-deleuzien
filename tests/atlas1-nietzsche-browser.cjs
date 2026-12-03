@@ -52,7 +52,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('.work-hero h2').filter({hasText:'Proust'}).waitFor();
   assert.equal(await page.locator('#a1-nietzsche-matrix').count(),0);
 
-  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]],['work-kant',[10,3,6,4,5,3]],['work-bergson',[5,5,8,9,4,7,7]],['work-dr',[9]],['work-masoch',[11]],['work-kafka',[10]],['work-lds',[8]],['work-es',[14,2]],['work-foucault',[6]],['work-artaud-theatre',[9]],['work-royaumont',[5]],['work-spinoza',[6,6]],['work-foucault-archeologie',[8]],['work-ao',[6]],['work-bacon',[9]],['work-baudrillard',[7]],['work-pli',[9]],['work-cc',[4]]];
+  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]],['work-kant',[10,3,6,4,5,3]],['work-bergson',[5,5,8,9,4,7,7]],['work-dr',[9]],['work-masoch',[11]],['work-kafka',[10]],['work-lds',[8]],['work-es',[14,2]],['work-foucault',[6]],['work-artaud-theatre',[9]],['work-royaumont',[5]],['work-spinoza',[6,6,6,7,5,4,4,7,6,6,4,7,12]],['work-foucault-archeologie',[8]],['work-ao',[6]],['work-bacon',[9]],['work-baudrillard',[7]],['work-pli',[9]],['work-cc',[4]]];
   for(const [route,counts] of works){
     await page.evaluate(r=>go(r),route);
     const card=page.locator('#a1-lock-'+route);
@@ -83,6 +83,24 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
         await panel.locator('summary').click();
       }
       assert.equal(await card.locator('tbody th, tbody td').count(),159);
+      await card.locator('[data-kant-view="table"]').click();
+      await page.setViewportSize({width:1280,height:900});
+    }
+    if(route==='work-spinoza'){
+      assert.equal(await card.locator('tbody th, tbody td').count(),184);
+      assert.equal(await card.locator('details.a1kant-extra').count(),10);
+      assert.equal(await card.locator('details.a1kant-extra[open]').count(),0);
+      assert.equal(await card.locator('[data-a1-spinoza-practical]').count(),1);
+      await page.setViewportSize({width:390,height:900});
+      await card.locator('[data-kant-view="rows"]').click();
+      assert.equal(await card.getAttribute('data-a1-kant-view'),'rows');
+      for(const panel of await card.locator('details.a1kant-extra').all()){
+        await panel.locator('summary').click();
+        const d=await panel.locator('.a1matrix-scroll').evaluate(e=>({scroll:e.scrollWidth,client:e.clientWidth}));
+        assert.ok(d.scroll<=d.client+2,JSON.stringify(d));
+        await panel.locator('summary').click();
+      }
+      assert.equal(await card.locator('tbody th, tbody td').count(),184);
       await card.locator('[data-kant-view="table"]').click();
       await page.setViewportSize({width:1280,height:900});
     }
