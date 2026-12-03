@@ -21,7 +21,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 |---|---|---|
 | Le Théâtre et son Double | `work-artaud-theatre` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Empirisme et subjectivité | `work-es` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Nietzsche et la philosophie | `work-nietzsche` | En cours : §§4–10 réécrits, CI V10.87 à confirmer |
+| Nietzsche et la philosophie | `work-nietzsche` | Première passe éditoriale §§1–25 ; 17 développements réécrits, 24 raccords ; réserves documentaires et CI V10.88 |
 | La philosophie critique de Kant | `work-kant` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Proust et les signes | `work-proust` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Bergsonisme | `work-bergson` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
@@ -181,3 +181,13 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Pragmatisme américain | `interlude-prag` | À relire ; acquis historiques conservés |
 | French Theory | `interlude-french-theory` | À relire ; acquis historiques conservés |
 | Philosophie analytique | `interlude-analytic` | À relire ; acquis historiques conservés |
+
+
+## V10.88 — Nietzsche : révision éditoriale de l’ensemble du guide
+V10.87 PR #24 fusionnée ac1ef156928abe79bc1279772636279af56a70f4 ; quatre CI réussies sur 4217184c6d34df749c60b6bba3c2e7bd1f898843 (Atlas 1 47003263992, Atlas 3 Artaud 47003264090, Bataille 47003263995, Navigation 47003264022).
+Archive indépendante : Deleuze - Nietzsche Guide.docx, 12 pages, LOCK FINAL, relue p.1–12 en trois plages ; ce guide atteste son audit historique, non un nouvel audit des éditions primaires. Confrontation avec workNietzsche() historique, §1–25. Nouveau travail :
+- §§11–20 : dix développements réécrits, avec distinction mort de Dieu/nihilisme/transmutation, rôle de la pitié, dialectique et Stirner, ratio cognoscendi/essendi expliquées, trois métamorphoses, tragique et hasard, deux sélections et double affirmation, homme supérieur/Surhomme, vérité/pensée/arts/sciences, aphorisme/poème et Klossowski. §4–10 de V10.87 maintenus.
+- §§1–3 : problème accessible, ordre pédagogique distinct du sommaire du livre, mode de lecture des six colonnes, actif/réactif distinct d’affirmation/négation. Carte et sept lignes conservées, non présentées comme transcription de l’édition imprimée complète.
+- §§21–22 : 15+9 raccords rédigés en phrases, types de relation et liens historiques conservés. §23 : quatre distinctions supplémentaires du LOCK (nihilisme/pessimisme, perspectivisme/arbitraire, simulacre/copie, grande santé/normalité). §24 index de concepts conservé. §25 : repères Nietzsche et Klossowski explicités, statut des fragments posthumes.
+- Simulation sur la fonction historique : 17 blocs réécrits, toutes sources et transitions d’origine conservées, matrice et nombre de raccords maintenus. Les exemples nouveaux sont des reconstructions pédagogiques ; pas de diagnostic, de morale ou de thèse universelle attribués aux auteurs. La nouvelle version ne remplace pas le fichier historique.
+Statut : première passe éditoriale substantielle de Nietzsche, pas une validation finale. Restent à vérifier : transitions historiques en lecture continue, liens réciproques du registre, exactitude intégrale de la comparaison avec le tableau imprimé (photo partielle), sources primaires, définition de chaque entrée de glossaire et lecture par un novice réel. Nouveau CI navigateur non confirmé à la rédaction ; aucune mise en production Safari vérifiée. Après validation technique, poursuivre Empirisme et subjectivité en reprenant les quatorze moments et le guide originel, sans attendre la collation de toutes les sources indisponibles.

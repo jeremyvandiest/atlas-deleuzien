@@ -2730,6 +2730,56 @@
   ]
 };
 
+  Object.assign(nietzscheRevisions,{
+  "11": [
+    "Dire que Dieu est mort ne revient pas simplement à dire que Dieu n’existe pas. Pour Deleuze, la formule annonce la perte d’un garant des valeurs et du sens. Mais cette perte ne détermine pas encore ce qui viendra après elle. Si l’on place l’Homme, le progrès, la morale ou la vérité absolue à la place de Dieu, on peut conserver le même principe : juger la vie au nom d’une valeur qui lui serait supérieure.",
+    "La question devient donc : qui parle quand il annonce la mort de Dieu ? Quelles forces s’expriment dans cette annonce ? Elle peut relever du ressentiment, de la révolte contre Dieu, de l’humanisme qui lui substitue l’Homme, ou de la lassitude qui ne croit plus en rien. C’est une application de la méthode pluraliste exposée au début du livre : une même formule change de sens selon les forces qui s’en emparent.",
+    "Dans la lecture de Deleuze, la pitié joue un rôle particulier : l’homme réactif ne supporte plus le témoin divin qui le plaint. Il supprime ce témoin, puis peut perdre jusqu’aux valeurs humaines qui justifiaient cette substitution. Le nihilisme réactif devient alors nihilisme passif. Ce passage n’est pas encore la transmutation : changer de juge ou renoncer à juger par lassitude ne revient pas à créer un autre mode d’évaluation."
+  ],
+  "12": [
+    "Deleuze oppose à Nietzsche une certaine lecture de la dialectique hégélienne : une chose se détermine par son opposition à une autre, et la contradiction fait travailler le négatif jusqu’à son dépassement. Dans cette perspective, la négation possède une fonction productrice. Nietzsche, tel que Deleuze le lit, prend un autre point de départ : la différence affirmative des forces, non leur contradiction. La question « qui ? » ne réclame donc pas le nom d’un individu, mais le type de forces et la manière d’exister qui s’expriment dans un jugement.",
+    "Par exemple, deux personnes peuvent refuser la même règle. L’une refuse à partir d’un projet qu’elle veut réaliser ; l’autre n’a d’autre projet que de contester celui de son adversaire. Le refus observable est semblable, mais le rapport à ce que l’on nie est différent. Cet exemple ne résume pas Hegel : il aide à comprendre pourquoi Deleuze refuse de définir toute création par opposition à ce qu’elle détruit.",
+    "Stirner sert à pousser le problème jusqu’à son extrême. Après Dieu et l’Homme, le Moi unique récupère ce dont il s’estime dépossédé. Deleuze voit dans cette réappropriation la persistance d’un modèle fondé sur la propriété, l’aliénation (ce qui est devenu étranger à soi) et la récupération de ce qui a été perdu. Même une critique radicale des valeurs supérieures peut donc rester dépendante du négatif."
+  ],
+  "13": [
+    "Jusqu’ici, les forces réactives et la volonté de néant ont fait alliance : la négation donne une orientation à des forces qui séparent l’activité de ce qu’elle peut. C’est sous cette forme que l’homme devenu réactif rencontre d’abord la volonté de puissance. Deleuze appelle le nihilisme sa ratio cognoscendi, sa raison de connaître : la forme sous laquelle elle nous apparaît, non ce qui la constitue au plus profond.",
+    "Le point focal survient lorsque la volonté de néant se retourne contre les forces réactives elles-mêmes et rompt cette alliance. La destruction devient active : elle cesse d’entretenir ce dont elle se nourrissait. La transmutation désigne ce changement de principe évaluateur. Il ne suffit donc pas d’inverser une liste de valeurs bonnes et mauvaises.",
+    "L’affirmation devient alors visible comme ratio essendi, raison d’être de la volonté de puissance. Le négatif perd son autonomie : une destruction peut encore être nécessaire, mais elle devient un moyen au service d’une création affirmative. Dans la lecture de Deleuze, ce n’est pas une réconciliation dialectique de l’affirmation et de la négation. Le changement porte sur leur rapport et sur ce qui a désormais la priorité."
+  ],
+  "14": [
+    "Les trois métamorphoses de Zarathoustra donnent une figure à cette transformation. Le chameau est capable de porter le poids des valeurs reçues. Le lion s’oppose à leur autorité et conquiert la liberté de créer. Mais il ne peut pas encore produire les valeurs nouvelles : sa force s’exerce d’abord contre ce qui lui commandait.",
+    "L’enfant introduit un autre rapport à la création. Le jeu, l’oubli et l’innocence désignent la capacité de commencer sans devoir justifier chaque geste devant les anciennes valeurs. Il ne s’agit pas de redevenir littéralement enfant. Ces trois figures font comprendre pourquoi la liberté de dire non ne suffit pas : la création exige un oui qui ne soit pas une simple réponse à une interdiction."
+  ],
+  "15": [
+    "Une pensée est tragique, au sens que Deleuze donne à Nietzsche, lorsqu’elle affirme l’existence sans exiger qu’un tribunal extérieur vienne la justifier. L’existence n’a pas à être déclarée coupable pour recevoir ensuite le pardon. Le conflit Dionysos / le Crucifié désigne alors deux évaluations de la souffrance : dans la première, elle peut être un moment de l’affirmation du devenir ; dans la seconde, elle est interprétée comme accusation, dette et exigence de justification. Cette opposition appartient à la lecture philosophique de Deleuze et ne décrit pas toutes les expériences religieuses.",
+    "L’innocence du devenir signifie que les transformations de l’existence n’ont pas à être mesurées à un état idéal qui aurait dû se réaliser. La figure du coup de dés permet de préciser cette idée. Le joueur qui veut maîtriser le hasard par le calcul espère obtenir un résultat particulier. Le coup de dés nietzschéen, tel que le lit Deleuze, affirme le hasard dans son ensemble : la nécessité désigne ce qui résulte de ce hasard affirmé, plutôt qu’une loi qui l’aurait éliminé d’avance.",
+    "Il ne s’agit donc ni d’une théorie mathématique des probabilités ni d’une invitation à prendre des risques. Le coup de dés est une figure du rapport entre multiplicité, hasard et nécessité. Deleuze rapproche cette figure de Mallarmé tout en maintenant une divergence sur la manière dont le hasard est affirmé."
+  ],
+  "16": [
+    "Deleuze distingue deux opérations dans l’éternel retour. La première est une épreuve du vouloir : peux-tu vouloir ce que tu veux de telle sorte que tu veuilles aussi son retour ? Elle vise les volontés qui ne s’engagent qu’à moitié, qui ne veulent leur objet qu’à condition qu’il ne revienne jamais. Ce n’est pas une obligation de répéter tous les événements de sa vie.",
+    "La seconde opération est ontologique : elle porte sur l’être de ce qui revient, et non seulement sur une décision humaine. Dans l’interprétation de Deleuze, le retour est sélectif. Il n’est pas la reproduction d’identités fixes ni le retour du devenir-réactif : il est l’être du devenir, le retour de la différence et de l’affirmation. La seconde sélection suppose la conversion par laquelle la négation cesse de commander.",
+    "Enfin, il faut distinguer affirmer et porter. L’âne dit oui à ce qui est donné, même aux produits de la négation : il assume un poids. Dionysos désigne au contraire l’affirmation du devenir ; Ariane, l’affirmation de cette affirmation elle-même. La double affirmation ne signifie donc pas répéter deux fois un assentiment : elle donne au devenir affirmé son être dans l’éternel retour. C’est une interprétation spécifiquement deleuzienne, et non la seule lecture possible du retour chez Nietzsche."
+  ],
+  "17": [
+    "L’homme supérieur veut dépasser l’homme tel qu’il existe. Mais il peut continuer à mesurer ce dépassement à ses anciennes valeurs : davantage de maîtrise, de mérite, d’héroïsme ou de capacité à supporter le réel. Sa supériorité ne garantit donc pas que le principe de ses évaluations ait changé.",
+    "Le Surhomme, dans la lecture de Deleuze, désigne une différence de nature, non une augmentation des qualités de l’homme existant. Il nomme le type produit par la transmutation : une autre composition des forces et une autre manière de sentir, de penser et d’évaluer. Il ne s’agit ni d’une hiérarchie biologique entre humains ni d’un programme de performance individuelle."
+  ],
+  "18": [
+    "On suppose souvent que penser consiste naturellement à chercher le vrai. Deleuze lit chez Nietzsche une critique de cette supposition : avant même de demander si une proposition est vraie, il faut pouvoir demander ce que signifie la volonté de vérité qui la soutient, quel mode d’existence elle exprime et quelle valeur elle accorde à la vérité. Cela ne revient pas à abolir la différence entre le vrai et le faux ; c’est soumettre la volonté du vrai à l’évaluation.",
+    "Une vie active rend possible une pensée active. Mais penser n’est pas seulement reconnaître une chose à l’aide de connaissances déjà disponibles : une rencontre peut nous obliger à remettre en question ces connaissances et à produire une pensée nouvelle. Deleuze parle de forces qui contraignent la pensée à sortir de son exercice habituel. Dans l’art, une apparence créée n’est pas nécessairement un mensonge qui détourne du réel : elle peut manifester des possibilités que l’on n’apercevait pas. C’est en ce sens que l’art porte le faux à une puissance affirmative.",
+    "Deleuze attribue à Nietzsche une autre ambition pour les sciences de l’homme : au lieu de prendre les phénomènes pour de simples faits à classer, les traiter aussi comme symptômes des forces qui s’y expriment. La symptomatologie identifie les forces à partir de leurs effets ; la typologie distingue leur manière d’agir ; la généalogie interroge la volonté de puissance et les évaluations qui les orientent. La linguistique constitue pour lui une piste, parce qu’elle peut étudier les rapports qui produisent du sens. Il ne s’agit pas de remplacer toutes les sciences empiriques par cette méthode.",
+    "Le philosophe devient médecin lorsqu’il identifie les symptômes et les types de forces ; artiste lorsqu’il invente de nouvelles possibilités de vie ; législateur lorsqu’il crée des valeurs plutôt que de recevoir leurs lois. Il est intempestif lorsqu’il met en question les valeurs de son époque au lieu d’en être le fonctionnaire."
+  ],
+  "19": [
+    "Un aphorisme est une formulation brève qui ne livre pas à elle seule toutes les conditions de son interprétation. Il propose un sens, mais il faut encore demander quelles forces parlent à travers lui. Le poème, quant à lui, exprime des valeurs : il appelle à son tour une évaluation. Pour Deleuze, ces formes ne sont donc pas de simples ornements d’une doctrine déjà constituée.",
+    "La rumination désigne cette lecture qui revient sur une formulation, la confronte à d’autres passages et fait varier le point de vue. On ne cherche pas un message caché unique, ni un prétexte pour lui faire dire n’importe quoi. On suit le rapport entre le texte, les forces qui s’y expriment et les évaluations qu’il rend possibles. Les raccords avec les signes de Proust et le style dans Critique et clinique appartiennent à la couche relationnelle d’Atlas."
+  ],
+  "20": [
+    "Pierre Klossowski est ici un intercesseur : un penseur dont Deleuze reprend et transforme certains problèmes. Il déplace l’éternel retour vers la question de l’identité personnelle. Si ce que nous appelons « moi » dépend de fluctuations et d’intensités qui changent, que devient cette identité lorsque le retour remet en question toute permanence ?",
+    "Dans la reconstruction consignée par notre guide, une fluctuation intensive peut laisser une trace ; lorsqu’une intensité nouvelle réactive cette trace, celle-ci fonctionne comme signe et acquiert un sens. Le langage fixe provisoirement ces variations et permet de communiquer, mais cette stabilité ne doit pas être confondue avec une identité première et immuable. Les masques et les rôles mettent en évidence cette pluralité. Le simulacre ne désigne plus seulement une mauvaise copie : il peut produire des effets de pensée sans dépendre d’un modèle identitaire originaire.",
+    "Les Cahiers de Royaumont confrontent des lectures divergentes de Nietzsche. Deleuze y sélectionne certains problèmes, notamment autour des forces, de l’intensité, de l’identité et du retour ; il les transformera dans Différence et répétition et Logique du sens. Ces développements de Klossowski et ces transformations deleuziennes éclairent la machine de Nietzsche, mais ne doivent pas être attribués directement à Nietzsche."
+  ]
+});
   function reviseNietzscheBody(html){
     return html.replace(/<section\b[^>]*>[\s\S]*?<\/section>/g,section=>{
       const heading=section.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/);
@@ -2741,12 +2791,76 @@
       return section.replace(/<div class="bodytext">[\s\S]*?<\/div>/,enriched);
     });
   }
+
+  // Les raccords restent une couche distincte de la doctrine : expliquer leur opération en phrases.
+  const nietzscheRelations={
+    21:[
+      "Kant demande à quelles conditions une connaissance ou un jugement peut être légitime. Nietzsche, selon Deleuze, déplace cette critique : il demande quelle manière d’exister produit les valeurs qui servent à juger. La question des conditions devient celle de leur genèse et de leur valeur.",
+      "Hume et Nietzsche permettent tous deux de partir de relations plutôt que d’une essence fixe. Mais Hume explique la formation du sujet par les habitudes et les passions ; Nietzsche explique le sens et l’évaluation par des rapports de forces. Leur pluralisme n’est pas une doctrine identique.",
+      "Spinoza évalue les rencontres à partir de ce qu’elles font à la puissance d’un corps. Nietzsche demande quelles forces et quel type de volonté s’expriment dans une évaluation. Tous deux déplacent le jugement moral vers les modes d’existence, mais le conatus de Spinoza n’est pas la volonté de puissance.",
+      "Bergson pense une différenciation qui produit du nouveau au lieu de réaliser des possibilités déjà définies. Nietzsche permet de penser une différence affirmative qui n’a pas besoin de la négation pour exister. Ces deux voies seront transformées dans Différence et répétition.",
+      "Chez Nietzsche, interpréter demande quelles forces donnent un sens à un phénomène. Chez Proust, la rencontre d’un signe oblige la pensée à chercher son sens au-delà de la reconnaissance habituelle. Deleuze rapproche ces deux voies vers une pensée qui doit être suscitée, sans identifier forces et signes.",
+      "Dans Nietzsche, Deleuze distingue les phénomènes selon les forces qui les produisent. Dans Sacher-Masoch, il distingue les mécanismes du sadisme et du masochisme au lieu de supposer leur unité. Le raccord porte sur la méthode : une ressemblance observable ne prouve pas une genèse commune.",
+      "Leibniz pense un monde exprimé sous une multiplicité de points de vue qui appartiennent à un même monde compossible. Nietzsche permet de penser la pluralité des perspectives et des évaluations sans garant supérieur. Le rapprochement ne supprime pas cette divergence sur l’harmonie.",
+      "Dans la lecture de Hegel que Deleuze oppose à Nietzsche, la contradiction et le travail du négatif contribuent à produire la différence. Nietzsche lui permet de penser une différence qui s’affirme d’abord, et dont l’opposition n’est qu’une conséquence. C’est une confrontation de lectures, pas un résumé exhaustif de Hegel.",
+      "Schopenhauer pose le problème de la valeur de l’existence à partir du vouloir et de la souffrance. Deleuze lit chez Nietzsche un déplacement de cette question : ne plus chercher la délivrance dans la négation du vouloir, mais penser l’affirmation du devenir. La question est reprise, la réponse est transformée.",
+      "Heidegger et Deleuze proposent des lectures concurrentes de Nietzsche. Le premier l’inscrit dans l’histoire de la métaphysique et la question de l’être ; le second privilégie les forces, la valeur et l’intensité. Il faut conserver cette divergence plutôt que fabriquer un Nietzsche commun.",
+      "Klossowski interroge la stabilité du moi à partir des fluctuations d’intensité, des signes et des masques. Deleuze transforme ces problèmes dans sa pensée du retour et des identités produites. Il ne faut pas attribuer directement cette transformation à Nietzsche.",
+      "Nietzsche permet de penser les forces qui mettent la pensée en mouvement ; chez Proust, un signe impose une recherche ; chez Artaud, la pensée rencontre sa propre difficulté à penser. Deleuze transforme ces problèmes dans Différence et répétition en une question génétique : comment l’acte de penser devient-il possible ?",
+      "Nietzsche interroge ce qui arrive lorsqu’une force est séparée de ce qu’elle peut. Artaud conteste une organisation du corps qui fixe ses possibilités. Le rapprochement prépare une lecture des expérimentations du corps sans organes dans Mille Plateaux ; ce ne sont pas trois formulations d’une même notion.",
+      "Nietzsche montre comment la dette peut devenir culpabilité et jugement de l’existence. Artaud met en cause le jugement de Dieu et l’organisation corporelle. Deleuze les fait résonner dans sa critique tardive du jugement, mais leurs objets et leurs démarches restent distincts.",
+      "L’affirmation nietzschéenne n’exige pas un retour à une existence originairement pure. Certains gestes d’Artaud prennent au contraire la forme d’une lutte pour en finir avec ce qui double ou organise la vie. Ce contraste aide à comprendre pourquoi la transmutation ne se réduit pas à une purification."
+    ],
+    22:[
+      "La volonté de puissance permet à Deleuze de penser des différences qui produisent les qualités des forces. Dans Différence et répétition, le problème s’étend à la genèse des identités et des formes elles-mêmes. L’éternel retour devient une manière de penser la répétition du différent, non la simple répétition d’un contenu nietzschéen.",
+      "L’affirmation du devenir ouvre chez Deleuze une question nouvelle : comment des séries divergentes peuvent-elles communiquer sans être ramenées à une identité ? Logique du sens transforme ainsi le problème du retour et du simulacre dans une théorie de l’événement.",
+      "La dette, le retournement des forces et la critique du manque constituent des ressources pour L’Anti-Œdipe. Avec Guattari, Deleuze les transforme en problèmes d’inscription sociale et de production du désir. La généalogie morale n’est pas identique à cette analyse des machines sociales.",
+      "Mille Plateaux ne se contente pas de reconduire la typologie actif/réactif. Les rapports de forces sont redistribués dans une pensée des agencements, des affects, des lignes et des devenirs. L’alliance avec Spinoza devient alors particulièrement importante.",
+      "Nietzsche invite à interpréter un phénomène à partir des forces qui s’y expriment. Dans son livre sur Bacon, Deleuze demande comment la peinture peut rendre sensibles des forces qui ne sont pas directement visibles. Le passage est esthétique : interpréter et peindre ne sont pas la même opération.",
+      "Le raccord avec le cinéma est particulièrement fort dans L’Image-temps. La critique de la volonté de vérité y devient une interrogation sur les puissances du faux et la création cinématographique. La rupture du lien au monde appelle aussi une pensée de la croyance au monde. Ces transformations ne font pas de tout cinéma une illustration de Nietzsche.",
+      "Chez Foucault, Deleuze reprend la question des rapports de forces dans une lecture du pouvoir et de son diagramme. Les modes d’existence sont également déplacés vers les formes historiques du rapport à soi. La généalogie nietzschéenne nourrit ce déplacement, mais ne résume pas le travail de Foucault.",
+      "Critique et clinique reprend l’exigence d’évaluer des modes d’existence sans les condamner au nom d’un tribunal supérieur. Les œuvres littéraires permettent alors de discerner des processus, leurs blocages et les possibilités de vie qu’ils ouvrent.",
+      "La figure nietzschéenne du philosophe créateur nourrit la conception tardive de la philosophie comme création de concepts. Dans Qu’est-ce que la philosophie ?, les personnages conceptuels, tels que Zarathoustra ou Dionysos, mettent en mouvement des manières de penser. Le concept et la valeur ne sont pas pour autant synonymes."
+    ]
+  };
+  function finishNietzscheReading(html){
+    return html.replace(/<section\b[^>]*>[\s\S]*?<\/section>/g,section=>{
+      const h=section.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/),n=h&&Number(strip(h[1]).match(/^(\d+)\./)?.[1]);
+      const link=x=>typeof autoLinkPageTerms==='function'?autoLinkPageTerms(x,'work-nietzsche'):x;
+      const body=ps=>link('<div class="bodytext">'+ps.map(p=>'<p>'+safe(p)+'</p>').join('')+'</div>');
+      if(n===1){
+        const lead="Nous utilisons constamment des valeurs pour juger ce que nous faisons : juste, injuste, vrai, faux, admirable ou méprisable. Mais comment interroger ces valeurs elles-mêmes, sans les juger à partir d’une autre valeur supposée indiscutable ? C’est le problème qui commande la lecture deleuzienne de Nietzsche.";
+        return section.replace(/<div class="leadtext">[\s\S]*?<\/div>/,link('<div class="leadtext">'+safe(lead)+'</div>')).replace(/<div class="bodytext">[\s\S]*?<\/div>/,body(["Le premier chapitre met en rapport les phénomènes, les forces qui leur donnent sens et les valeurs. Le deuxième explique comment les forces se composent et ce que Deleuze appelle volonté de puissance. Le troisième applique cette critique à la vérité et à l’acte de penser. Le quatrième examine la formation du ressentiment, de la culpabilité et des procédés de culture. Le cinquième demande comment la dévalorisation de la vie, ou nihilisme, peut se convertir en affirmation créatrice.","Le guide suit ces problèmes dans un ordre pédagogique qui n’est pas toujours celui du livre. Les flèches ne signifient pas toutes une succession chronologique : certaines indiquent une condition, d’autres un mécanisme de production ou une transformation."]));
+      }
+      if(n===2)return section.replace(/<div class="callout">[\s\S]*?<\/div><\/div>/,link('<div class="callout"><b>Question centrale</b><div class="bodytext">Comment comprendre d’où viennent nos valeurs et ce qu’elles font à notre manière de vivre, au lieu de simplement décider quelles valeurs sont bonnes ?</div></div>'));
+      if(n===3)return section.replace(/<div class="bodytext">[\s\S]*?<\/div>/,body(["Ce tableau compare des manières dont les forces fonctionnent, non des catégories de personnes. Lis une ligne de gauche à droite : le type indique l’organisation d’ensemble des forces ; la variété désigne une situation ou une forme de cette organisation ; le mécanisme explique ce qui se passe ; le principe rend compte de cette opération ; le produit indique ce qu’elle fait apparaître.","Actif et réactif qualifient les forces. Affirmation et négation qualifient la volonté de puissance qui oriente leurs rapports. Une force réactive peut l’emporter sans devenir active. Commence par comparer les lignes, puis ouvre leurs développements : le tableau décrit principalement la typologie, tandis que le guide explique aussi ses conditions et la possibilité de la transmutation."]));
+      if(n===21||n===22){
+        let i=0;const result=section.replace(/(<div class="relation-card">[\s\S]*?<p>)[\s\S]*?(<\/p>)/g,(m,a,b)=>i<nietzscheRelations[n].length?a+link(safe(nietzscheRelations[n][i++]))+b:m);
+        return i===nietzscheRelations[n].length?result:section;
+      }
+      if(n===23){
+        const extra=[
+          ["Nihilisme et pessimisme","Le nihilisme désigne la dévalorisation de la vie et ses transformations. Il peut persister sous des valeurs humaines enthousiastes ; il ne se confond donc pas avec une humeur triste."],
+          ["Perspectivisme et arbitraire","La pluralité des sens dépend de rapports de forces à interpréter. Elle ne signifie pas que chacun pourrait décider librement du sens d’une chose."],
+          ["Simulacre et copie","Dans les prolongements de Klossowski et Deleuze, le simulacre produit des effets sans devoir ressembler à un modèle originaire. Il n’est pas seulement une copie ratée."],
+          ["Grande santé et normalité","Dans les textes de Nietzsche repris par le guide, la santé n’est pas une norme unique. La grande santé concerne la capacité de traverser des transformations et de retrouver de nouvelles forces ; ce n’est pas une prescription médicale."]
+        ];
+        return section.replace(/<\/section>$/,link(extra.map(([t,p])=>'<div class="confusion"><b>'+safe(t)+'</b><div>'+safe(p)+'</div></div>').join(''))+'</section>');
+      }
+      if(n===25){
+        const extra=body(["Pour les textes de Nietzsche lui-même, La Naissance de la tragédie éclaire Apollon, Dionysos et le tragique ; Ainsi parlait Zarathoustra éclaire les métamorphoses, le dernier homme, le Surhomme et le retour ; Le Gai savoir éclaire la mort de Dieu, la convalescence et la pluralité des santés. La lecture proposée par Deleuze sélectionne et transforme ces problèmes.","Les fragments posthumes doivent être identifiés comme tels : La Volonté de puissance n’est pas un livre achevé par Nietzsche. Les développements de Klossowski relèvent de Nietzsche et le cercle vicieux et des confrontations de Royaumont. Ces repères bibliographiques proviennent de notre guide historique ; ils ne constituent pas une nouvelle collation de ces éditions."]);
+        return section.replace(/<div class="source-note">/,extra+'<div class="source-note">');
+      }
+      return section;
+    });
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const original=page==='work-nietzsche'?reviseNietzscheBody(body):body;
+    const original=page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(body)):body;
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
     const headings=[];
