@@ -629,6 +629,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['La philosophie critique de Kant']?.definition,name),name);
   }
 
+
+  // Les intertitres suivent la table des matières imprimée et les cinq groupes sont repliés.
+  await page.evaluate(()=>go('work-kant'));
+  assert.equal(await page.locator('.a1kant-chapter-index').count(),5);
+  assert.equal(await page.locator('.a1kant-chapter-index[open]').count(),0);
+  assert.deepEqual(await page.locator('[data-a1-kant-primary]').evaluateAll(es=>es.map(e=>Number(e.dataset.a1KantPrimary))),[5,8,9,11,13,15,19,22,24,28,29,33,37,42,44,48,52,56,60,63,67,70,73,75,78,81,84,87,97,99,104]);
+  for(const name of ["A priori","Transcendantal","Transcendant","Faculté","Faculté supérieure","Intérêt de la raison","Législation","Sensibilité","Synthèse","Idée de la raison","Illusion transcendantale","Beau","Idée esthétique","Finalité","Sujet","Croyance","Noumène / phénomène","Idée régulatrice / constitutive","Antinomie"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS[n]&&!!GLOSS_CONTEXTS[n]?.['La philosophie critique de Kant']?.definition,name),name);
+  }
+  await page.locator('.a1kant-chapter-index summary').first().click();
+  assert.ok(await page.locator('[data-a1-kant-primary="5"]').isVisible());
+  for(const route of ['work-kant','work-es','work-nietzsche']){
+    await page.evaluate(r=>go(r),route);
+    const questions=page.locator('.a1kant-question');
+    assert.equal(await questions.count(),6);
+    assert.equal(await page.locator('.a1kant-question[open]').count(),0);
+    await questions.first().locator('summary').click();
+    assert.ok(await questions.first().locator('p').isVisible());
+    assert.equal(await page.locator('.a1kant-question[open]').count(),1);
+  }
+  await page.setViewportSize({width:390,height:900});
+  const nietzsche=page.locator('#a1-nietzsche-matrix');
+  await nietzsche.locator('[data-nietzsche-view="rows"]').click();
+  assert.equal(await nietzsche.getAttribute('data-a1-nietzsche-view'),'rows');
+  assert.equal(await nietzsche.locator('[data-a1-lock-cell]').count(),28);
+  assert.equal(await nietzsche.locator('[data-nietzsche-label]').count(),21);
+  const nDim=await nietzsche.locator('.a1matrix-scroll').evaluate(e=>({scroll:e.scrollWidth,client:e.clientWidth,outer:document.documentElement.scrollWidth,viewport:innerWidth}));
+  assert.ok(nDim.scroll<=nDim.client+2&&nDim.outer<=nDim.viewport+2,JSON.stringify(nDim));
+  await nietzsche.locator('[data-nietzsche-view="table"]').click();
+  assert.ok(await nietzsche.locator('.a1matrix-scroll').evaluate(e=>e.scrollWidth>e.clientWidth));
+  await page.evaluate(()=>go('work-es'));
+  assert.ok(await page.locator('[data-a1-hume-primer]').isVisible());
+  assert.equal(await page.locator('#a1-lock-work-es table').first().locator('tbody th,tbody td').count(),84);
+  await page.setViewportSize({width:1280,height:900});
+
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
