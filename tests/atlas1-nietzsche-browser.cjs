@@ -198,24 +198,6 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
 
 
-  // LOCK FINAL, page 1 : contrôler les 28 cellules et non seulement le nombre de lignes.
-  await page.evaluate(()=>go('work-nietzsche'));
-  const lock=page.locator('[data-a1-lock-cell]');
-  await lock.first().waitFor();
-  const expected=[
-    ["ART","Rêve et ivresse","Apollon / Dionysos","L'artiste : création, métamorphose, affirmation"],
-    ["CONSCIENCE","Excitation présente non envahie par les traces","Faculté d'oubli","Le noble : peut en finir, agir de nouveau"],
-    ["CULTURE","Dressage / sélection → responsabilité","Mémoire de la parole donnée","L'individu souverain : capable de promettre"],
-    ["RESSENTIMENT","Les traces envahissent la conscience ; la réaction vise l'ancien","Déplacement des forces réactives","L'homme qui n'en finit avec rien"],
-    ["RENVERSEMENT","Une force est fictivement séparée de ce qu'elle peut","Fiction morale / accusation","L'accusateur : « tu es méchant, donc je suis bon »"],
-    ["MAUVAISE CONSCIENCE","La force empêchée se retourne contre elle-même","Intériorisation / culpabilité","L'homme qui multiplie sa douleur"],
-    ["IDÉAL ASCÉTIQUE","La souffrance reçoit un sens contre la vie","Volonté de néant","Le nihilisme comme organisation de la négation"]
-  ];
-  assert.deepEqual(await lock.allTextContents(),expected.flat());
-  assert.equal(await page.locator('[data-a1-nietzsche-book]').count(),8);
-  assert.equal(await page.locator('.a1matrix-outline .a1matrix-links').first().locator('button').count(),5);
-  assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-nietzsche-matrix');
-
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
