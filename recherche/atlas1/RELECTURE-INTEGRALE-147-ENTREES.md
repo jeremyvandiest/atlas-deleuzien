@@ -60,6 +60,10 @@ Quatre CI réussies sur b9f1bf4e1cfca7b890a4e8cf9e8314a451462ba7 : Atlas 1 Nietz
 Branche `atlas1-nietzsche-lock-v10-92`. Documents originaux retrouvés dans la bibliothèque utilisateur : Deleuze - Nietzsche Guide.docx (12 pages, LOCK FINAL) et Deleuze - Nietzsche et la philosophie(1).pdf (283 pages). Les 28 cellules des quatre colonnes centrales du LOCK sont rétablies mot à mot, avec deux colonnes extérieures d'interface conservées et sept liens de mécanismes. Le tableau imprimé de Deleuze, p. 166 (page PDF 175), a été inspecté visuellement ; il est distinct du tableau LOCK, notamment pour les deux aspects de la mauvaise conscience et les trois fictions réactives. La carte présente également les cinq mouvements du livre et la navigation par sections. Dix compléments sourcés dans le texte courant (§§5,6,7,8,10,11,12,15,16,18) ; notamment distinction des deux aspects du retour et des deux sélections, quantité/qualité, oubli, critique de la volonté, fictions, pluralité des sens de la mort de Dieu, dramatisation, tragique et art. Les cinq chapitres et leurs 75 sous-sections ont été indexés contre le guide ; passages contrôlés de manière ciblée, pas de nouvelle lecture mot à mot de l'intégralité du livre. Huit raccords auteur supplémentaires (cinq du registre XI, trois connexes) ajoutés dans les deux sens ; mise à jour des régimes du glossaire Retour et Mauvaise conscience et du passage Temps. Hume n'est pas révisé intégralement. Voir [NIETZSCHE-COLLATION-LOCK.md](NIETZSCHE-COLLATION-LOCK.md) pour le détail, les numéros PDF et les limites. Tests étendus aux 28 cellules, cinq mouvements, dix compléments et huit raccords supplémentaires. CI candidate non confirmée. Corpus historique index.html, Atlas 2 et 3 non modifiés ; pas de publication des fichiers privés originaux.
 
 
+### Clôture éditoriale Nietzsche — 3 décembre 2026
+V10.92 fusionnée (PR #29, commit `8746c357053ac0e100e3cbb630e49d09f6ccaeff`). Les quatre contrôles sur `9aa57e426c288b301e2e9c6d763d75184f1f3de3` réussissent : Nietzsche 47107224740, Artaud 47107225382, Bataille 47107224782, navigation 47107224766. La passe éditoriale transversale est close : auteur, œuvre, dix routes et sept interludes examinés, glossaire contextualisé, relations réciproques, 28 cellules LOCK comparées. Réserves conservées : lecture intégrale phrase à phrase du livre non refaite, test réel novice et Safari/public non établis. Cette clôture n'est pas une validation complète des autres auteurs/œuvres touchés par les raccords. Prochaine unité : Hume / Empirisme et subjectivité, selon la même méthode et le guide original.
+
+
 ## V10.87 — Première unité effective
 Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1–25 inspecté ; comparaison ciblée avec Deleuze - Nietzsche Guide.docx, LOCK FINAL, pp.1–3, carte et développements II–V. Sept sections centrales §4–10 réécrites dans le texte courant (sens/valeur/généalogie, forces, volonté de puissance, type actif, ressentiment/renversement/mauvaise conscience, culture, idéal ascétique/nihilisme). Situations du don, mouvement du corps, trace et promesse introduites comme exemples éditoriaux ; ne pas les attribuer à Nietzsche. Distinction des trois couples, rôle régulateur du réactif, pathos, régimes de culture, mémoire et oubli préservés ou explicités. Couche additive ciblée, le texte historique reste dans index.html ; transitions, sources, matrice et compléments non remplacés. Simulation sur la fonction historique : sept remplacements, sources et transitions préservées, tableau maintenu. Aucun nouveau contrôle de lecture primaire intégrale. Ne pas considérer Nietzsche terminé : §§1–3, 11–25, raccords et comparaison exhaustive du tableau imprimé restent à revoir ; validation navigateur de la candidate à confirmer.
 
@@ -69,7 +73,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 |---|---|---|
 | Le Théâtre et son Double | `work-artaud-theatre` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Empirisme et subjectivité | `work-es` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Nietzsche et la philosophie | `work-nietzsche` | Première passe éditoriale §§1–25 intégrée V10.88 ; CI réussie ; réserves documentaires et contrôles transversaux ouverts |
+| Nietzsche et la philosophie | `work-nietzsche` | Passe éditoriale transversale close V10.92 ; 28 cellules LOCK et CI validées ; réserves documentaires/lecture novice conservées |
 | La philosophie critique de Kant | `work-kant` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Proust et les signes | `work-proust` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Bergsonisme | `work-bergson` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
@@ -97,7 +101,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 |---|---|---|
 | David Hume | `author-hume` | À relire ; acquis historiques conservés |
 | Immanuel Kant | `author-kant` | À relire ; acquis historiques conservés |
-| Friedrich Nietzsche | `author-nietzsche` | À relire ; acquis historiques conservés |
+| Friedrich Nietzsche | `author-nietzsche` | Passe éditoriale transversale close V10.92 ; réserves documentaires/lecture novice conservées |
 | Henri Bergson | `author-bergson` | À relire ; acquis historiques conservés |
 | Marcel Proust | `author-proust` | À relire ; acquis historiques conservés |
 | Franz Kafka | `author-kafka` | À relire ; acquis historiques conservés |
