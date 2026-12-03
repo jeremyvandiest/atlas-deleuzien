@@ -5305,7 +5305,7 @@
       if(kind==='author')html=html.replace('</main>','<section class="section-card" data-a1-bergson-primary><h3>Lire Bergson directement</h3><p class="bodytext">Ces textes de Bergson sont distincts du commentaire de Deleuze. Ils permettent de vérifier les thèmes du guide, non de prétendre à une collation intégrale du Bergsonisme.</p><p><a href="https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience" target="_blank" rel="noopener noreferrer">Essai sur les données immédiates de la conscience (1889), chap. II–III</a></p><p><a href="https://fr.wikisource.org/wiki/Mati%C3%A8re_et_m%C3%A9moire" target="_blank" rel="noopener noreferrer">Matière et mémoire (1896), chap. II–IV</a></p></section></main>');
     }
     const r=bergsonEditorial.links[page];
-    if(r)html=html.replace('</main>','<section class="section-card" data-a1-bergson-return><h3>Raccord avec Bergson</h3><p class="bodytext"><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="a1matrix-links">'+bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme')+'</div></section></main>');
+    if(r)html=html.replace('</main>','<section class="section-card" data-a1-bergson-return="'+safe(page)+'"><h3>Raccord avec Bergson</h3><p class="bodytext"><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="a1matrix-links">'+bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme')+'</div></section></main>');
     return html;
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
