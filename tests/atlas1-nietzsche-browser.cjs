@@ -131,6 +131,35 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const debt=await page.evaluate(()=>Object.keys(GLOSS_CONTEXTS.Dette||{}));
   for(const work of ['Nietzsche et la philosophie','L’Anti-Œdipe','Critique et clinique'])assert.ok(debt.includes(work));
 
+
+  // Vérifier la distinction des sources primaires et des lectures deleuziennes.
+  await page.evaluate(()=>go('work-nietzsche'));
+  await page.locator('[data-a1-nietzsche-source="16"]').waitFor();
+  assert.equal(await page.locator('[data-a1-nietzsche-source]').count(),9);
+  assert.ok((await page.locator('[data-a1-revision="nietzsche-16"]').innerText()).includes('même ordre'));
+  assert.ok(await page.locator('[data-a1-nietzsche-source] a[href^="https://fr.wikisource.org/"]').count()===9);
+  assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-nietzsche-matrix');
+  await page.evaluate(()=>go('author-nietzsche'));
+  await page.locator('[data-a1-nietzsche-primary="7"]').waitFor();
+  assert.equal(await page.locator('[data-a1-nietzsche-primary] a').count(),9);
+  for(const route of ['interlude-emp-rat','interlude-phenom','interlude-analytic']){
+    await page.evaluate(r=>go(r),route);
+    await page.locator('[data-a1-nietzsche-interlude="'+route+'"]').waitFor();
+  }
+  await page.evaluate(()=>go('route-transc-genesis'));
+  await page.locator('[data-a1-nietzsche-transc]').waitFor();
+  const primaryRegimes=await page.evaluate(()=>({
+    return:Object.keys(GLOSS_CONTEXTS['Éternel retour']||{}),
+    genealogy:Object.keys(GLOSS_CONTEXTS['Généalogie']||{}),
+    health:Object.keys(GLOSS_CONTEXTS['Grande santé']||{}),
+    resentment:Object.keys(GLOSS_CONTEXTS['Ressentiment']||{})
+  }));
+  assert.ok(primaryRegimes.return.includes('Nietzsche — Le Gai savoir'));
+  assert.ok(primaryRegimes.return.includes('Nietzsche et la philosophie'));
+  assert.ok(primaryRegimes.genealogy.includes('Nietzsche — La Généalogie de la morale'));
+  assert.ok(primaryRegimes.health.includes('Nietzsche — Le Gai savoir'));
+  assert.ok(primaryRegimes.resentment.includes('Nietzsche — La Généalogie de la morale'));
+
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
