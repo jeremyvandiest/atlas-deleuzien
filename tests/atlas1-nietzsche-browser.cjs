@@ -71,6 +71,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(route==='work-es'){
       assert.equal(await card.locator('[data-a1-anchor^="a1-es-moment-"]').count(),14);
       assert.equal(await page.locator('article.moment[id^="a1-es-moment-"]').count(),14);
+      const genetic=tables.first().locator('tbody tr');
+      assert.equal(await genetic.locator('th,td').count(),84);
+      const expectedHume=[
+        [0,2,"Atomisme — « tout ce qui est séparable est discernable, tout ce qui est discernable est différent »"],
+        [1,4,"Idées générales, substance/mode, relations"],
+        [4,5,"Invention — « la justice est un schème » (p. 22)"],
+        [5,2,"Utilité (contenu) + imagination (circonstances)"],
+        [5,5,"Généralité corrigée pour ne pas devenir excès"],
+        [6,5,"Plaisir du jeu infini de l'imagination — mais aussi préjugé"],
+        [8,2,"Superstition (polythéisme) / finalité pensée, non connue (théisme)"],
+        [9,5,"Démence — « le fruit monstrueux de deux principes contraires que l'esprit embrasse tous les deux à la fois » (p. 86)"],
+        [11,5,"Attente — le sujet comme durée, non comme instant"],
+        [12,4,"Une science du particulier, non du général"],
+        [13,4,"Possibilité de croire et d'agir dans une Nature"]
+      ];
+      for(const [row,col,expected] of expectedHume)assert.equal(await genetic.nth(row).locator('th,td').nth(col).innerText(),expected);
+      const humeNotes=await card.locator('.a1matrix-chain').innerText();
+      assert.ok(humeNotes.includes('† Moments 4–6')&&humeNotes.includes('‡ Moment 12'));
+      for(let n=1;n<=14;n++){
+        assert.equal(await card.locator('[data-a1-anchor="a1-es-moment-'+n+'"]').count(),1);
+        assert.equal(await page.locator('#a1-es-moment-'+n+' > .a1matrix-back').count(),1);
+      }
+
     }
     const jump=card.locator('.a1matrix-jump').first();
     const target=await jump.getAttribute('data-a1-anchor');

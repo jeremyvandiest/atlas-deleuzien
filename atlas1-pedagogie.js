@@ -1497,8 +1497,8 @@
 });
   Object.assign(lockedMaps,{
   "work-es": {
-    "source": "Empirisme et subjectivité · Tableau génétique et guide de lecture, version finale, §2–3, p. 2–4 (formulations condensées ; exemples et pages de l’édition de travail conservés)",
-    "lead": "Deux branches convergent dans une genèse du sujet : croire (entendement) et inventer (passions). L’imagination explique rétrospectivement les artifices du chapitre II ; l’habitude revient comme structure temporelle du sujet.",
+    "source": "Empirisme et subjectivité · Tableau génétique et guide de lecture, version finale, §2–3, p. 2–4 (84 cellules restituées ; numéro intégré à la cellule Moment, césures normalisées ; pages et citations de l’édition de travail du guide, non recollationnées au texte imprimé).",
+    "lead": "Comment un esprit sans sujet unifié devient-il capable d’anticiper et d’inventer ? Lire une ligne de gauche à droite : le moment situe le problème, le mécanisme explique l’opération, le principe indique ce qui la rend possible, l’exemple l’éclaire, le produit et la qualité distinguent le résultat de la transformation du sujet. Les quatorze moments suivent une argumentation en spirale, pas une chronologie psychologique. Les exemples de préjugés du moment 8 sont critiqués, non affirmés.",
     "tables": [
       {
         "caption": "Les quatorze moments de la constitution — tableau génétique",
@@ -1513,12 +1513,12 @@
         "rows": [
           [
             [
-              "1 · Esprit avant toute nature (I)",
-              "Flux libre des perceptions, sans lien nécessaire.",
-              "Atomisme : séparabilité et distinction.",
-              "Collection sans album, pièce sans théâtre (p. 3).",
-              "Collection d’idées séparées.",
-              "Indifférence, fantaisie."
+              "1 · L'esprit avant toute nature (ch. I)",
+              "Flux libre des perceptions, sans lien nécessaire",
+              "Atomisme — « tout ce qui est séparable est discernable, tout ce qui est discernable est différent »",
+              "« Collection sans album, pièce sans théâtre » (p. 3)",
+              "Collection d'idées séparées",
+              "Indifférence, fantaisie"
             ],
             [
               "5.",
@@ -1527,12 +1527,12 @@
           ],
           [
             [
-              "2 · Entendement (I)",
-              "Certaines idées en entraînent régulièrement d’autres.",
-              "Contiguïté, ressemblance, causalité ; relations extérieures.",
-              "Transition facile d’une idée à l’autre (p. 6).",
-              "Idées générales, substance/mode, relations.",
-              "Régularité."
+              "2 · L'entendement (association) (ch. I)",
+              "Certaines idées en entraînent régulièrement d'autres",
+              "Contiguïté, ressemblance, causalité — extérieures aux idées qu'elles lient",
+              "La transition facile de l'esprit d'une idée à une autre (p. 6)",
+              "Idées générales, substance/mode, relations",
+              "Régularité"
             ],
             [
               "5.",
@@ -1541,12 +1541,12 @@
           ],
           [
             [
-              "3 · Croyance causale (I)",
-              "Transfert de vivacité de l’impression à l’idée par habitude.",
-              "Habitude, autre principe que l’expérience.",
-              "César est mort, Rome a existé (p. 10).",
-              "Attente, inférence.",
-              "Dépassement du donné passivement subi."
+              "3 · La croyance causale (ch. I)",
+              "Transfert de vivacité de l'impression à l'idée par habitude",
+              "L'habitude, « autre principe » que l'expérience",
+              "Je crois : César est mort, Rome a existé (p. 10)",
+              "Attente, inférence",
+              "Dépassement du donné — mais passivement subi"
             ],
             [
               "5.",
@@ -1555,12 +1555,12 @@
           ],
           [
             [
-              "4 · Sympathie et partialité (II)",
-              "Communication des affections, limitée par les circonstances vives.",
-              "Sympathie naturelle et partiale.",
-              "L’homme est moins égoïste que partial (p. 24).",
-              "Générosité limitée aux proches.",
-              "Partialité : société impossible en l’état."
+              "4 · La sympathie et sa partialité (ch. II) †",
+              "Communication d'affections, limitée aux circonstances vives",
+              "Sympathie naturelle et partiale",
+              "« L'homme est beaucoup moins égoïste qu'il n'est partial » (p. 24)",
+              "Générosité limitée aux proches",
+              "Partialité — la société est impossible en l'état"
             ],
             [
               "5.",
@@ -1569,12 +1569,12 @@
           ],
           [
             [
-              "5 · Justice comme schème (II)",
-              "Intégration artificielle des intérêts qui s’excluent.",
-              "Utilité et invention, non contrat.",
-              "Javelot planté sur la porte d’une cité abandonnée (p. 38).",
-              "Propriété, convention.",
-              "Invention."
+              "5 · La justice comme schème (ch. II) †",
+              "Intégration artificielle des intérêts qui s'excluent",
+              "Utilité, invention (non contrat)",
+              "Suffit-il de planter son javelot sur la porte d'une cité abandonnée ? (p. 38)",
+              "Propriété, convention",
+              "Invention — « la justice est un schème » (p. 22)"
             ],
             [
               "5.",
@@ -1583,12 +1583,12 @@
           ],
           [
             [
-              "6 · Règles générales (II)",
-              "Extension puis réflexion correctrice.",
-              "Utilité et imagination.",
-              "Justice, gouvernement, commerce (p. 46).",
-              "Stabilité de la possession, loyalisme, prospérité.",
-              "Généralité corrigée."
+              "6 · Les règles générales (ch. II) †",
+              "Extension, puis réflexion correctrice",
+              "Utilité (contenu) + imagination (circonstances)",
+              "Le tableau de Deleuze lui-même : justice / gouvernement / commerce (p. 46)",
+              "Stabilité de la possession, loyalisme, prospérité",
+              "Généralité corrigée pour ne pas devenir excès"
             ],
             [
               "5.",
@@ -1597,12 +1597,12 @@
           ],
           [
             [
-              "7 · Pouvoir de l’imagination (III)",
-              "La passion s’imagine, l’imagination se passionne.",
-              "La règle est possible.",
-              "Jugement esthétique sur un homme en prison (p. 50).",
-              "Goût, jugement esthétique et moral.",
-              "Jeu de l’imagination ; préjugé possible."
+              "7 · Le pouvoir de l'imagination (ch. III)",
+              "La passion s'imagine, l'imagination se passionne",
+              "« La règle est possible »",
+              "Un bel homme en prison perpétuelle reste objet de jugement esthétique (p. 50)",
+              "Goût, jugement esthétique et moral",
+              "Plaisir du jeu infini de l'imagination — mais aussi préjugé"
             ],
             [
               "5.",
@@ -1611,12 +1611,12 @@
           ],
           [
             [
-              "8 · Limites de la croyance (III)",
-              "Probabilité philosophique / non philosophique.",
-              "Conformité maintenue à l’expérience.",
-              "Stéréotypes nationaux (p. 7, 67).",
-              "Dissipation des préjugés, fiction corrigible.",
-              "Prudence ou autodestruction de l’entendement isolé."
+              "8 · Les limites de la croyance (ch. III)",
+              "Probabilité philosophique vs non-philosophique",
+              "Conformité maintenue à l'expérience",
+              "« Un Irlandais ne peut avoir d'esprit, un Français ne peut avoir de solidité » (p. 7, 67)",
+              "Dissipation des préjugés — fiction corrigible",
+              "Prudence ; ou autodestruction si l'entendement agit seul"
             ],
             [
               "5.",
@@ -1625,12 +1625,12 @@
           ],
           [
             [
-              "9 · Dieu et Monde (IV)",
-              "Réflexion des passions et causalité dans la fantaisie.",
-              "Superstition / finalité pensée, non connue.",
-              "Service immédiat recherché par l’idolâtre (p. 73).",
-              "Idole / Dieu comme cause pensée.",
-              "Débordement : passion et connaissance se rejoignent."
+              "9 · Dieu et le monde (ch. IV)",
+              "Réflexion des passions et de la causalité dans la fantaisie pure",
+              "Superstition (polythéisme) / finalité pensée, non connue (théisme)",
+              "L'idolâtre cherche « un service immédiat de l'Être Suprême » (p. 73)",
+              "L'idole / Dieu comme cause pensée",
+              "Débordement — connaissance et passion s'y rejoignent"
             ],
             [
               "5.",
@@ -1639,12 +1639,12 @@
           ],
           [
             [
-              "10 · Monde comme fiction devenue principe (IV)",
-              "La fiction s’oppose comme principe aux principes d’association.",
-              "Existence continue et distincte des corps.",
-              "Objet uni fictif comblant les intervalles (p. 82).",
-              "Monde comme Idée, fiction non corrigible.",
-              "Démence : embrassement de principes contraires (p. 86)."
+              "10 · Le Monde comme fiction devenue principe (ch. IV)",
+              "La fiction s'oppose elle-même comme principe aux principes d'association",
+              "Existence continue et distincte des corps",
+              "Un fantôme d'objet uni comble les intervalles de perception (p. 82)",
+              "Le Monde comme Idée — fiction non corrigible, devenue principe",
+              "Démence — « le fruit monstrueux de deux principes contraires que l'esprit embrasse tous les deux à la fois » (p. 86)"
             ],
             [
               "5.",
@@ -1653,12 +1653,12 @@
           ],
           [
             [
-              "11 · Sujet comme synthèse (V)",
-              "Croire et inventer.",
-              "Association et passion conjuguées.",
-              "Croire et inventer : ce que fait le sujet (p. 91).",
-              "Sujet empirique / nature humaine.",
-              "Synthèse passive et pratique."
+              "11 · Le sujet comme synthèse (ch. V)",
+              "Double opération : croire (inférer) et inventer (artifice)",
+              "Principes d'association + principes de la passion, conjugués",
+              "« Croire et inventer, voilà ce que fait le sujet comme sujet » (p. 91)",
+              "Sujet empirique / nature humaine",
+              "Synthèse passive et pratique"
             ],
             [
               "4.",
@@ -1668,12 +1668,12 @@
           ],
           [
             [
-              "12 · Sujet temporel (V)",
-              "Habitude : synthèse du passé dans le présent, ouverture de l’avenir.",
-              "Accoutumance.",
-              "Guide de la vie humaine (p. 103).",
-              "Synthèse pratique du temps.",
-              "Attente, sujet comme durée."
+              "12 · Le sujet temporel (ch. V) ‡",
+              "L'habitude synthétise le passé dans le présent et ouvre une attente vers l'avenir",
+              "Accoutumance",
+              "« L'accoutumance est le grand guide de la vie humaine » (p. 103)",
+              "Synthèse pratique du temps",
+              "Attente — le sujet comme durée, non comme instant"
             ],
             [
               "5.",
@@ -1682,12 +1682,12 @@
           ],
           [
             [
-              "13 · Principes et circonstance (V–VI)",
-              "Passions directes et indirectes ; rôle sélectif et constituant des principes.",
-              "Impressions de réflexion issues de sensations choisies.",
-              "Agrippine, Néron et vengeance (p. 147).",
-              "Science du particulier.",
-              "Individuation par la circonstance."
+              "13 · Les principes eux-mêmes et la circonstance (ch. V–VI)",
+              "Passions directes et indirectes ; rôle sélectif et constituant des principes",
+              "Impressions de réflexion procédant de sensations choisies",
+              "Agrippine est la mère de Néron : tout était connu d'avance, mais la vengeance l'emporte (p. 147)",
+              "Une science du particulier, non du général",
+              "Individuation du sujet par la circonstance"
             ],
             [
               "5.",
@@ -1696,12 +1696,12 @@
           ],
           [
             [
-              "14 · Finalité (conclusion)",
-              "Concordance contingente des principes du sujet et des pouvoirs du donné.",
-              "Accord pensé, non connu, nature humaine/Nature.",
-              "Philosophie comme théorie de ce que nous faisons (p. 152).",
-              "Possibilité de croire et d’agir.",
-              "Accord sans nécessité."
+              "14 · La finalité (conclusion)",
+              "Concordance contingente entre les principes qui constituent le sujet et les pouvoirs du donné",
+              "Accord pensé, jamais connu, de la nature humaine avec la Nature",
+              "La philosophie comme théorie de ce que nous faisons, non de ce qui est (p. 152)",
+              "Possibilité de croire et d'agir dans une Nature",
+              "Accord sans nécessité"
             ],
             [
               "5.",
@@ -1738,7 +1738,7 @@
         ]
       }
     ],
-    "chain": "Croire + inventer = être sujet. La branche pratique présuppose déjà le pouvoir de l’imagination explicité au chapitre III ; le moment 12 radicalise le moment 3."
+    "chain": "Croire + inventer = être sujet. † Moments 4–6 : la justice, la propriété et les règles générales présupposent le pouvoir de l’imagination, explicité seulement au moment 7. ‡ Moment 12 : radicalisation du moment 3 ; l’habitude n’est plus seulement rapportée à la croyance en un objet particulier, mais à la constitution temporelle du sujet comme durée."
   },
   "work-foucault": {
     "source": "Foucault · Matrice intégrée V3 LOCK, §0",
