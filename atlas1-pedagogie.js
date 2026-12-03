@@ -6595,9 +6595,315 @@
     "Éthique II, propositions 21 et 43 : comparer la réflexivité de l'idée et le rapport de l'idée vraie à la certitude. La comparaison doit porter sur les démonstrations et le contexte, non sur une identité supposée entre deux formules. Éthique IV, préface et propositions 18, 35–37 : examiner le déplacement du modèle de perfection et de la communauté de connaissance. Ce sont des pistes de collation, non des résultats de lecture intégrale."
   ]
 ];
+  const spinozaTIESecond61=[
+  [
+    "Distinguer le vrai",
+    "Le rêve fournit une objection contre la confiance indistincte dans nos perceptions. La réponse ne consiste pas à douter indéfiniment, mais à apprendre à discerner les régimes de perception."
+  ],
+  [
+    "Délimiter la tâche",
+    "Spinoza réserve l’explication complète de la nature et de la cause de chaque perception à sa philosophie. La méthode traite ici les caractères discriminants et les moyens de sortir de la confusion ; ne pas lui attribuer une psychologie déjà démontrée."
+  ],
+  [
+    "Deux objets de fiction",
+    "On peut feindre l’existence d’une chose dont on connaît l’essence ou confondre des essences. La première enquête porte sur une existence contingente pour notre connaissance : Pierre pourrait être ailleurs sans que nous sachions ce qui détermine sa situation."
+  ],
+  [
+    "Les trois modalités",
+    "Impossible et nécessaire se distinguent par ce que leur nature implique ; le possible concerne ici l’ignorance des causes externes qui déterminent l’existence. Cette modalité épistémique ne doit pas être transformée en indétermination ontologique des événements."
+  ],
+  [
+    "Limite de la fiction",
+    "L’hypothèse d’un être omniscient met en évidence la dépendance de la fiction envers l’ignorance. Connaître une nécessité ou une impossibilité empêche de la traiter comme une existence simplement imaginable ; prononcer les mots contraires reste possible."
+  ],
+  [
+    "L’abstraction de l’existence",
+    "L’existence particulière ne s’éclaire pas par le seul concept indéterminé d’être. Plus elle est isolée de son ordre causal, plus elle se laisse attribuer arbitrairement à un objet. Il faut donc retrouver les déterminations singulières."
+  ],
+  [
+    "Dire ce que l’on sait faux",
+    "Énoncer une ancienne erreur n’implique pas que l’entendement la conçoive comme vraie. Le cas de l’interlocuteur susceptible de se tromper distingue rappel, communication et croyance."
+  ],
+  [
+    "Suppositions et hypothèses",
+    "La chandelle dont on isole certaines conditions permet une opération intellectuelle légitime. Le raisonnement conditionnel ne garantit toutefois pas que les conditions supposées soient réalisées ; la note sur les hypothèses astronomiques explicite ce risque."
+  ],
+  [
+    "Fiction des essences",
+    "L’accumulation de perceptions confuses accroît la capacité de combiner des images, alors que la connaissance des natures en limite l’arbitraire. Une expression grammaticalement possible ne garantit pas une combinaison intelligible."
+  ],
+  [
+    "L’objection volontariste",
+    "Les adversaires supposent que la fiction initiale limite les suivantes parce que la volonté aurait librement fixé un modèle. Spinoza examine au contraire si ce qui limite véritablement la fiction n’est pas l’intelligence."
+  ],
+  [
+    "Le cercle d’une volonté fictive",
+    "L’hypothèse d’une liberté capable de se contraindre à croire et de réorganiser toutes les perceptions selon une fiction initiale conduit à des conséquences paradoxales. Il faut distinguer l’autonomie réelle de l’entendement de cette indépendance imaginaire."
+  ],
+  [
+    "Éprouver les conséquences",
+    "Le développement ordonné d’une pensée aide à découvrir ce qu’elle contient et les incohérences d’une fiction confuse. Il ne suffit pas d’obtenir une suite formellement cohérente à partir de prémisses arbitraires pour établir une vérité de la Nature."
+  ],
+  [
+    "Sous-détermination des mots",
+    "Une proposition très générale peut rapprocher sujet et prédicat sans que leur rapport soit véritablement pensé. Pour comprendre une transformation, il faut en saisir les conditions et le mécanisme."
+  ],
+  [
+    "Du confus au simple",
+    "La confusion tient à une connaissance partielle ou à une attention indifférenciée. Le texte pose que l’idée d’une chose absolument simple ne se connaît pas par fragments ; elle est entière ou absente."
+  ],
+  [
+    "Analyser les composés",
+    "La distinction attentive des éléments rend possible l’examen de leur composition. La clarté d’un élément ne suffit pas à autoriser n’importe quelle union : la composition doit elle-même être intelligible."
+  ],
+  [
+    "Bilan des deux fictions",
+    "Pour les existences, rapporter l’objet à son essence et à l’ordre causal ; pour les essences, analyser la combinaison confuse. La version Saisset en ligne semble omettre une négation dans la récapitulation sur le simple : contrôler sur le latin et une autre édition avant citation."
+  ],
+  [
+    "Fausseté et assentiment",
+    "L’analyse de l’erreur reprend les deux objets de la fiction, mais interroge l’assentiment à la représentation. Le texte Saisset en ligne attribue ici littéralement l’assentiment à l’idée fictive, contrairement au contexte : variante ou coquille à vérifier, non correction silencieuse."
+  ],
+  [
+    "Corriger selon l’objet",
+    "La correction de l’erreur sur l’existence exige de retrouver les causes qui la déterminent ; celle de l’erreur sur l’essence exige l’analyse du contenu. La différence entre essence et existence demeure opératoire."
+  ],
+  [
+    "Composés confus et idées simples",
+    "Les exemples de croyances superstitieuses illustrent des combinaisons non comprises. Dans l’argument, la clarté d’une idée simple ou déduite d’idées simples exclut ce type de fausseté ; reste à définir la puissance qui produit ces idées."
+  ],
+  [
+    "Vérité et occurrence réelle",
+    "Le projet intelligible d’un artisan peut être vrai sans réalisation matérielle. Inversement, une affirmation fortuitement conforme au fait ne constitue pas pour celui qui l’énonce une connaissance vraie : distinguer résultat correct et mode de production de l’idée."
+  ],
+  [
+    "Chercher la forme du vrai",
+    "La seule relation extérieure à un objet ne rend pas compte de la vérité. Spinoza ajoute le cas d’un principe conçu par lui-même, qui ne se connaît pas par une cause supérieure ; la règle ne peut donc se réduire à une formule uniforme de causalité externe."
+  ],
+  [
+    "La puissance de l’entendement",
+    "Le cas hypothétique d’une intelligence qui déduirait des idées sans objet extérieur sert à isoler ce qui dépend de la nature de la pensée. Ce n’est ni une cosmogonie ni une preuve que l’esprit humain produit les choses."
+  ],
+  [
+    "La sphère construite",
+    "La rotation du demi-cercle est intelligible comme opération de construction de la sphère, non comme propriété attribuable sans raison au demi-cercle isolé. L’erreur apparaît quand l’affirmation dépasse ce que son concept permet de déduire."
+  ],
+  [
+    "La finitude de la pensée",
+    "Le défaut d’une idée indique que la pensée humaine n’épuise pas l’ordre dont elle participe. Le texte introduit la relation entre une intelligence partielle et l’Être pensant ; la doctrine complète de cette relation n’est pas encore établie ici."
+  ],
+  [
+    "Vrai et confus mêlés",
+    "Un élément réellement compris peut être combiné à une représentation confuse. L’exemple historique des stoïciens montre pourquoi la certitude d’une prémisse n’autorise pas à transférer cette certitude à tout le composé."
+  ],
+  [
+    "L’ordre contre l’abstraction",
+    "La méthode revient aux modes de perception initiaux et critique la substitution de généralités à la connaissance du réel. Même un axiome vrai peut être employé sans expliquer la chose particulière que l’on prétend connaître."
+  ],
+  [
+    "L’origine n’est pas un universel",
+    "L’être infini n’est pas conçu comme un genre abstrait plus large que ses exemplaires. Le passage annonce l’exigence d’une connaissance positive et singulière de la source de la Nature ; sa démonstration relève du développement à venir."
+  ],
+  [
+    "Délimitation du doute",
+    "Spinoza distingue l’hésitation effective et la déclaration verbale de doute. La méthode se concentre sur le premier phénomène, tandis que le second peut relever d’une autre enquête sur les attitudes de pensée."
+  ],
+  [
+    "Une relation entre perceptions",
+    "L’exemple du soleil oppose l’apparence immédiate, le doute introduit par la faillibilité des sens et la connaissance du mécanisme perceptif. Le doute est un rapport mal déterminé entre idées, et non une qualité intrinsèque de l’objet."
+  ],
+  [
+    "Le Dieu trompeur",
+    "L’objection cartésienne devient une question portant sur la clarté de l’idée de Dieu. Spinoza soutient que la connaissance vraie n’attend pas une garantie préalable de non-tromperie ; distinguer cet argument méthodologique de la démonstration de la nature divine."
+  ],
+  [
+    "L’ordre de recherche",
+    "Le doute signale un maillon explicatif manquant. Déterminer correctement la question puis restituer les dépendances causales est le remède proposé ; ne pas confondre cette thèse avec une interdiction de suspendre son jugement face à des preuves insuffisantes."
+  ],
+  [
+    "Mémoire et intelligibilité",
+    "Le récit ordonné est plus facile à retenir qu’une suite de mots sans lien. Ce gain montre l’effet de l’entendement sur la mémoire, sans les identifier."
+  ],
+  [
+    "Mémoire et impression",
+    "Une impression corporelle singulière peut être mémorable sans avoir été comprise. La double origine du renforcement de la mémoire permet de distinguer sa fonction de celle de l’entendement considéré en lui-même."
+  ],
+  [
+    "Mémoire et réminiscence",
+    "Le souvenir est rapporté à une impression accompagnée d’une détermination temporelle ; la réminiscence sert à isoler ce rapport. Il s’agit d’une hypothèse philosophique du XVIIe siècle, non d’une description neuroscientifique validée."
+  ],
+  [
+    "Imagination et passivité",
+    "La première partie de la méthode oppose la production intellectuelle à un enchaînement dépendant des rencontres. Spinoza reconnaît qu’il n’a pas encore établi la théorie du corps dont il emploie provisoirement le vocabulaire."
+  ],
+  [
+    "Automate spirituel",
+    "La connaissance causale se comprend par des lois propres à la pensée. L’automate spirituel ne désigne ni un esprit sans activité ni une machine matérielle : il écarte l’arbitraire d’une volonté souveraine au profit d’un ordre immanent."
+  ],
+  [
+    "Deux régimes de production",
+    "Une chose peut être intelligible sans être représentable en image ; certaines images peuvent être compatibles avec l’entendement, d’autres non. Le critère ne peut donc être la facilité de visualisation."
+  ],
+  [
+    "L’étendue comme exemple",
+    "Spinoza liste des erreurs que peut produire la confusion de l’image spatiale et de l’intellection de l’étendue. Leur réfutation complète est renvoyée à la philosophie : conserver leur statut d’annonce."
+  ],
+  [
+    "Les mots et les rencontres",
+    "Le langage appartient aussi à l’histoire corporelle des associations. Des mots associés dans la mémoire peuvent engendrer des rapprochements trompeurs sans fournir une connaissance de la relation réelle."
+  ],
+  [
+    "Négation verbale et affirmation conceptuelle",
+    "Un terme morphologiquement négatif peut désigner une idée positive. L’histoire des usages linguistiques ne doit pas servir de preuve sur la nature des choses ; la critique vise le passage illégitime du signe au concept."
+  ],
+  [
+    "L’ordre inversé",
+    "Prendre ce qui se représente facilement pour ce qui s’explique le mieux peut mettre l’effet avant la cause. L’imagination devient un obstacle quand son ordre est substitué à celui de l’entendement."
+  ],
+  [
+    "La deuxième partie de la méthode",
+    "Après avoir distingué les perceptions, il faut produire et enchaîner des idées de façon que leurs relations expriment celles de la Nature. La tâche est constructive, non seulement critique."
+  ],
+  [
+    "Deux régimes de définition",
+    "Une réalité qui se conçoit par elle-même et une réalité dépendante d’une cause extérieure n’appellent pas la même explication. La connaissance de l’effet approfondit celle de la cause ; elle n’est pas la simple constatation de sa succession temporelle."
+  ],
+  [
+    "Des axiomes aux singuliers",
+    "Un principe universel n’indique pas à lui seul quel objet déterminé connaître. L’argument ne rejette pas toute abstraction utile, mais refuse qu’elle tienne lieu de définition causale singulière."
+  ],
+  [
+    "La difficulté de trouver les définitions",
+    "Déduire depuis une bonne définition ne dit pas encore comment l’obtenir. Spinoza distingue les règles qui qualifient une définition et les moyens de la découvrir ; ce second problème conduira à l’interruption finale."
+  ],
+  [
+    "Propriété et essence",
+    "L’exemple du cercle oppose une caractérisation exacte et la connaissance de sa constitution. Pour les figures, la différence peut être peu conséquente ; elle est cruciale lorsqu’on cherche à expliquer un être réel."
+  ],
+  [
+    "Les choses produites",
+    "Deux conditions : inclure la cause prochaine et rendre déductibles les propriétés propres à l’objet considéré. L’affirmation concerne la détermination intellectuelle, non l’obligation d’employer une phrase affirmative."
+  ],
+  [
+    "Les choses incréées",
+    "Quatre exigences différentes : ne pas invoquer de cause extérieure, rendre l’existence intelligible par la définition, écarter les abstraits et permettre la déduction des propriétés. Ne pas traiter les êtres produits et incréés comme deux exemples interchangeables."
+  ],
+  [
+    "Le primat du particulier",
+    "Le projet privilégie la détermination singulière sur la généralité abstraite. Il reste à établir comment l’entendement fini peut effectivement parvenir à ces déterminations."
+  ],
+  [
+    "Ordonner les idées par les causes",
+    "Le principe recherché doit permettre de reconstruire les liens de la Nature en pensée. La méthode demande de suivre les êtres réels et leurs relations plutôt que d’intercaler une généralité indéterminée."
+  ],
+  [
+    "Deux séries à distinguer",
+    "L’enchaînement des existences changeantes et celui des choses fixes et éternelles ne sont pas identiques. Une connaissance exhaustive des circonstances temporelles de chaque individu dépasse la puissance humaine."
+  ],
+  [
+    "Le statut des choses fixes",
+    "Ces réalités et les lois qui leur sont liées rendent les essences changeantes intelligibles. Elles ont une portée analogue à celle des universaux sans être de simples genres abstraits ; leur identification précise exige une confrontation avec le système ultérieur."
+  ],
+  [
+    "L’ordre du singulier reste problématique",
+    "Ni la simultanéité des choses éternelles ni la succession contingente pour nous des événements ne fournit immédiatement un ordre de recherche des singuliers. Il faut donc des secours supplémentaires."
+  ],
+  [
+    "Le retour de l’expérience",
+    "Le traité annonce un usage réglé des sens et des expériences pour déterminer l’objet et les lois de sa production. Ce programme empêche d’opposer simplement rationalité et expérience ; son déploiement est expressément reporté."
+  ],
+  [
+    "Reprendre la règle de vérité",
+    "Le développement légitime d’une pensée doit rendre possible l’examen de ses conséquences et révéler une confusion éventuelle. Il ne s’agit pas de remplacer le contenu causal par un critère externe de cohérence formelle."
+  ],
+  [
+    "La réflexivité comme fondement",
+    "La connaissance de l’entendement, de ses propriétés et du vrai doit orienter la recherche de la première réalité. Le problème de méthode devient celui de la connaissance de l’instrument lui-même."
+  ],
+  [
+    "Une définition nécessaire",
+    "La deuxième partie exige que les propriétés de l’entendement se déduisent de sa définition. Le traité applique à son propre instrument l’exigence génétique formulée précédemment."
+  ],
+  [
+    "Une nouvelle difficulté réflexive",
+    "Trouver une définition requiert de connaître les capacités de l’entendement ; pourtant elles doivent être déduites de sa définition. Spinoza propose de partir des propriétés distinctement connues, sans prétendre avoir déjà dénoué la difficulté."
+  ],
+  [
+    "Huit propriétés à examiner",
+    "Certitude ; idées formées absolument ou dérivées ; infinité des premières et détermination des secondes ; priorité des idées positives ; perspective de l’éternité ; nécessité interne de l’idée claire ; pluralité de constructions ; perfection de l’idée selon l’objet. Voir l’atelier qui les distingue."
+  ],
+  [
+    "Ce que le traité laisse de côté",
+    "Amour et joie sont rapportés à la pensée, mais leur traitement est ajourné car ils présupposent la perception. Ne pas conclure de cette décision d’exposition qu’ils sont insignifiants dans le projet existentiel."
+  ],
+  [
+    "La définition non obtenue",
+    "Le défaut qui caractérise le faux et le fictif ne peut servir à définir positivement l’entendement. Le principe commun d’où les huit propriétés découleraient reste recherché : la suite manque. La carte ne doit pas donner une réponse que le texte n’a pas donnée."
+  ]
+];
+  const spinozaTIESecondLabs=[
+  [
+    "Une vérité sans réalisation (§§69–73)",
+    "Comparer le plan intelligible d’un instrument, une affirmation vraie par hasard et la construction géométrique de la sphère. Les deux premiers cas dissocient existence et connaissance ; le troisième montre le rôle des dépendances internes. L’enjeu n’est pas de dire que le réel dépend de notre pensée, mais de comprendre en quel sens une pensée s’explique par sa propre nature. Le passage à l’entendement fini au §73 ouvre un problème ontologique, et non une simple théorie de la vérification."
+  ],
+  [
+    "La méthode et l’expérience (§§99–105)",
+    "La connaissance des lois éternelles ne suffit pas à sélectionner l’individu dont il faut expliquer l’existence. L’expérience doit contribuer à cette détermination, et non remplacer l’explication par une répétition d’observations. Le texte annonce les règles de ce travail, sans les donner. La tension entre connaissance des essences, ordre causal et recherche des cas singuliers est donc à conserver."
+  ],
+  [
+    "Le problème final (§§106–110)",
+    "La règle de la définition génétique exige de déduire les propriétés de l’entendement de son essence. Or la méthode de recherche de cette essence présuppose déjà certaines de ces propriétés. Spinoza distingue la connaissance effective des propriétés de la connaissance de leur principe commun. C’est cette dernière que le manuscrit n’achève pas."
+  ]
+];
+  const spinozaTIEProperties=[
+  [
+    "I",
+    "Certitude",
+    "La pensée vraie comporte la connaissance de son accord avec ce qu’elle pense ; distinguer cette thèse de la confiance psychologique."
+  ],
+  [
+    "II",
+    "Origine des idées",
+    "Certaines idées sont formées absolument, d’autres en supposant une idée préalable (quantité et mouvement)."
+  ],
+  [
+    "III",
+    "Infinité et détermination",
+    "Les constructions dérivées déterminent la quantité ; elles ne constituent pas sa compréhension première."
+  ],
+  [
+    "IV",
+    "Priorité du positif",
+    "La détermination positive précède la négation intellectuelle ; ne pas confondre ce point avec la forme grammaticale."
+  ],
+  [
+    "V",
+    "Éternité",
+    "L’intellection ne se règle pas sur la durée, le nombre et la quantité déterminés de l’image."
+  ],
+  [
+    "VI",
+    "Nécessité interne",
+    "Les idées claires suivent de la nature de l’entendement ; les confuses peuvent s’imposer indépendamment de notre activité."
+  ],
+  [
+    "VII",
+    "Pluralité des constructions",
+    "L’ellipse peut recevoir plusieurs constructions intelligibles ; distinguer pluralité de procédés et arbitraire de l’affirmation."
+  ],
+  [
+    "VIII",
+    "Perfection",
+    "Le texte rapporte la perfection de l’idée à celle de ce qu’elle exprime, avec une comparaison architecturale à examiner."
+  ]
+];
+  function spinozaTIESecond61Panel(){
+    const ranges=[[50,51,'Délimitation'],[52,65,'Fiction'],[66,76,'Erreur et vérité'],[77,80,'Doute'],[81,90,'Mémoire et langage'],[91,98,'Définition'],[99,105,'Ordre et expérience'],[106,110,'Entendement et interruption']];
+    return '<div data-a1-spinoza-tie-second61><h4>Lecture suivie · §§50–110</h4><p>Annotations éditoriales fondées sur la traduction Saisset (1842) en ligne, numérotation Caillois affichée. Les titres sont reconstruits. Les divergences apparentes aux §§65–66 sont signalées ; ne pas citer la leçon française sans contrôle supplémentaire. La couverture de tous les numéros n’équivaut pas à une édition critique.</p>'+ranges.map(([a,b,label])=>'<details class="a1kant-extra" data-a1-spinoza-tie-follow-range="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(label)+'</summary><div class="bodytext">'+spinozaTIESecond61.slice(a-50,b-49).map(([t,d],i)=>'<div data-a1-spinoza-tie-paragraph="'+(a+i)+'"><p><b>§ '+(a+i)+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Huit propriétés de l’entendement (§108)</h4><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Huit propriétés de l’entendement"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Reconstruction du problème final</caption><thead><tr><th scope="col">Repère</th><th scope="col">Propriété</th><th scope="col">Enjeu</th></tr></thead><tbody>'+spinozaTIEProperties.map(([n,t,d])=>'<tr data-a1-spinoza-tie-property><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div><h4>Ateliers d’argumentation · suite</h4>'+spinozaTIESecondLabs.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-tie-lab><summary>'+safe(t)+'</summary><p class="bodytext">'+safe(d)+'</p></details>').join('')+'<p><b>Travail restant :</b> vérifier la concordance des numéros, les leçons ambiguës de la transcription et les notes, confronter les passages latins et les démonstrations de l’Éthique. Le traité reste inachevé et sa lecture ne doit pas effacer ce fait.</p></div>';
+  }
   function spinozaTIEFirst49Panel(){
     const ranges=[[1,17,'La fin'],[18,29,'Le moyen'],[30,38,'La certitude et la réflexion'],[39,48,'La méthode et ses objections'],[49,49,'Le programme']];
-    return '<div data-a1-spinoza-tie-first49><h4>Lecture suivie · §§1–49</h4><p>Annotations éditoriales distinctes du texte : un repère par paragraphe, regroupé par mouvement. Source : <a href="https://www.spinozaetnous.org/wiki/Trait%C3%A9_de_la_r%C3%A9forme_de_l%27entendement" target="_blank" rel="noopener noreferrer">Saisset (1842), numérotation Caillois affichée</a>, confrontée au <a href="https://hyperspinoza.caute.lautre.net/-Traite-de-la-reforme-de-l-entendement-et-plan-" target="_blank" rel="noopener noreferrer">plan Bruder / Appuhn 1929</a>. Les titres et commentaires sont des reconstructions Atlas, non des traductions. L’équivalence détaillée des deux systèmes de numérotation reste à contrôler.</p>'+ranges.map(([a,b,label])=>'<details class="a1kant-extra" data-a1-spinoza-tie-follow-range="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(label)+'</summary><div class="bodytext">'+spinozaTIEFirst49.slice(a-1,b).map(([t,d],i)=>'<div data-a1-spinoza-tie-paragraph="'+(a+i)+'"><p><b>§ '+(a+i)+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTIEArgumentLabs.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-tie-lab><summary>'+safe(t)+'</summary><p class="bodytext">'+safe(d)+'</p></details>').join('')+'<p>La suite (§§50–110) demeure à annoter individuellement ; la carte en douze mouvements reste disponible plus haut.</p></div>';
+    return '<div data-a1-spinoza-tie-first49><h4>Lecture suivie · §§1–49</h4><p>Annotations éditoriales distinctes du texte : un repère par paragraphe, regroupé par mouvement. Source : <a href="https://www.spinozaetnous.org/wiki/Trait%C3%A9_de_la_r%C3%A9forme_de_l%27entendement" target="_blank" rel="noopener noreferrer">Saisset (1842), numérotation Caillois affichée</a>, confrontée au <a href="https://hyperspinoza.caute.lautre.net/-Traite-de-la-reforme-de-l-entendement-et-plan-" target="_blank" rel="noopener noreferrer">plan Bruder / Appuhn 1929</a>. Les titres et commentaires sont des reconstructions Atlas, non des traductions. L’équivalence détaillée des deux systèmes de numérotation reste à contrôler.</p>'+ranges.map(([a,b,label])=>'<details class="a1kant-extra" data-a1-spinoza-tie-follow-range="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(label)+'</summary><div class="bodytext">'+spinozaTIEFirst49.slice(a-1,b).map(([t,d],i)=>'<div data-a1-spinoza-tie-paragraph="'+(a+i)+'"><p><b>§ '+(a+i)+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTIEArgumentLabs.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-tie-lab><summary>'+safe(t)+'</summary><p class="bodytext">'+safe(d)+'</p></details>').join('')+'<p>La lecture suivie se poursuit ci-dessous ; la carte en douze mouvements reste disponible plus haut.</p></div>';
   }
   function spinozaTIEDeepPanel(){
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte du traité par séquences"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte de l’argumentation (numérotation Bruder)</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Transition</th></tr></thead><tbody>'+spinozaTIEDeep.map(([a,b,title,q,p,d,g,next],i)=>'<tr><th scope="row">§§ '+a+'–'+b+'</th><td>'+safe(title)+'</td><td>'+safe(next)+'</td></tr>').join('')+'</tbody></table></div>';
@@ -6605,7 +6911,7 @@
   }
 
   function spinozaTIEPanel(){
-    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; la lecture continue et le repérage de tous les paragraphes restent à faire. Ne pas prendre ce premier parcours pour une collation intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+'</div>';
+    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; la lecture continue et le repérage de tous les paragraphes restent à faire. Ne pas prendre ce premier parcours pour une collation intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+spinozaTIESecond61Panel()+'</div>';
   }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
