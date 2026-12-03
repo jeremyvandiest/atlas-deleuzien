@@ -2690,12 +2690,63 @@
     return linked.slice(0,main+start)+card+supplement+linked.slice(main+start);
   }
 
+
+  // Relecture éditoriale du texte courant, Nietzsche, guide LOCK §§II–V.
+  const nietzscheRevisions={
+  "4": [
+    "Un même geste peut changer de sens. Donner de l’argent peut être une manière d’aider, d’acheter une obéissance ou de faire sentir une dette. Ce qui compte ici n’est pas le geste isolé, mais les forces qui lui donnent sa fonction. Deleuze appelle sens ce rapport du phénomène à la force qui s’en empare. L’histoire d’une chose devient alors l’histoire des appropriations successives ou simultanées dont elle fait l’objet. Interpréter, c’est déterminer ces forces, non découvrir une signification éternelle cachée derrière le geste.",
+    "Une autre question apparaît : pourquoi considérons-nous tel geste comme bon ou mauvais ? Une valeur est ce que nous tenons pour souhaitable, condamnable ou important ; une évaluation est l’activité qui produit cette distinction. Nietzsche demande quelle manière d’exister se manifeste dans cette évaluation. C’est la généalogie : remonter des valeurs à la manière de vivre qui les produit, puis aux rapports de forces qui composent cette manière de vivre. Elle examine à la fois l’origine des valeurs et la valeur de cette origine.",
+    "La critique ne consiste donc pas simplement à opposer une valeur à une autre. Elle cherche à atteindre les conditions qui produisent les évaluations, afin de rendre possible une création de valeurs. L’exemple du don illustre la diversité des sens ; il ne suffit pas à identifier à lui seul un type de force."
+  ],
+  "5": [
+    "Quand nous disons « je décide de bouger », nous ne connaissons pas pour autant l’ensemble des opérations qui rendent ce mouvement possible. Un corps, chez le Nietzsche de Deleuze, n’est pas d’abord une unité commandée par un moi : c’est une composition de forces qui agissent les unes sur les autres. La conscience n’en exprime qu’une partie, principalement certaines forces réactives qui dépendent d’activités qu’elles ne maîtrisent pas. Deleuze retrouve ici une question proche de celle de Spinoza : que peut un corps, indépendamment de ce que la conscience croit savoir de lui ?",
+    "Il faut distinguer trois questions. Le rapport dominant/dominé concerne la différence de quantité entre les forces. Le rapport actif/réactif concerne ce qu’elles font : une force active va jusqu’à ce qu’elle peut ; une force réactive limite, adapte ou règle une activité. Affirmation/négation désigne, en revanche, les qualités de la volonté de puissance qui orientent les rapports. Ces trois distinctions sont liées, mais ne se recouvrent pas.",
+    "Les forces réactives ont des fonctions indispensables de régulation et d’adaptation. Leur triomphe n’est pas la simple victoire d’une force plus grande : elles peuvent l’emporter en séparant une force active de ce qu’elle peut. C’est pourquoi actif ne signifie pas gagnant, et réactif ne signifie pas perdant."
+  ],
+  "6": [
+    "La volonté de puissance n’est pas la volonté d’obtenir du pouvoir. Cette expression ne désigne pas non plus une énergie cachée qu’une personne posséderait. Il faut partir du rapport : une force n’existe comme telle qu’en relation avec d’autres forces. Comment se déterminent alors leur différence quantitative et leur manière d’agir, active ou réactive ? La volonté de puissance est le nom que Deleuze donne à l’élément qui engendre ces différences et ces qualités. En ce sens, elle est différentielle (elle détermine des différences) et génétique (elle rend compte de leur production).",
+    "Cet élément ne commande pas les forces depuis l’extérieur. Deleuze le dit plastique : il se détermine avec le rapport qu’il détermine. La qualité des forces — actif ou réactif — se distingue ainsi de la qualité de la volonté de puissance — affirmation ou négation. Il ne faut ni séparer ces deux plans ni les identifier.",
+    "Comment cette volonté se manifeste-t-elle ? Par le pouvoir d’être affecté d’une force, c’est-à-dire la manière dont elle est sensible aux autres forces et se modifie dans ses rapports avec elles. C’est en ce sens que Deleuze parle d’un pathos : non une émotion personnelle, mais cette sensibilité différentielle. Le rapport de forces est donc déjà un rapport d’affection et de transformation."
+  ],
+  "7": [
+    "Rêve et ivresse. Dans La Naissance de la tragédie, Nietzsche pense la composition de deux puissances artistiques : Apollon, associé au rêve, à la forme et à l’individuation ; Dionysos, associé à l’ivresse et à la dissolution des limites individuelles. Deleuze ne reprend pas toute la métaphysique schopenhauerienne du jeune Nietzsche : il privilégie progressivement Dionysos comme affirmation de la multiplicité et du devenir. Cela ne transforme pas Apollon en force réactive ni Dionysos en chaos sans forme.",
+    "Conscience et oubli. Une expérience passée laisse une trace. Mais si chaque situation nouvelle était constamment envahie par les anciennes traces, la possibilité de répondre à ce qui arrive maintenant serait réduite. L’oubli n’est donc pas ici une incapacité de se souvenir : c’est une faculté positive qui maintient les traces à distance et laisse une réaction s’achever. Le type noble peut ainsi retrouver sa disponibilité pour agir.",
+    "Culture et promesse. Il faut cependant pouvoir conserver un engagement : tenir demain une parole donnée aujourd’hui. Nietzsche distingue cette mémoire de la volonté de la mémoire envahissante des traces. Deleuze reconstruit la culture comme activité générique de dressage et de sélection qui fabrique cette capacité à promettre. La responsabilité est un moyen, non la fin : le produit est l’individu souverain, capable de maintenir une promesse sans être éternellement soumis au moyen qui l’a formé."
+  ],
+  "8": [
+    "Le ressentiment n’est pas simplement la rancune. Imaginons une réaction à une offense passée qui continue d’occuper le présent alors même qu’aucune offense nouvelle ne survient. Ce qui importe ici est le déplacement de la réaction : elle vise la trace plutôt que l’excitation présente. Deleuze décrit ainsi un changement de place des forces dans l’appareil réactif, une topologie. La trace envahit la conscience ; la réaction ne parvient plus à s’achever. L’exemple aide à comprendre ce déplacement, mais ne permet pas de diagnostiquer une personne.",
+    "Un deuxième aspect concerne les valeurs. Le type noble commence par affirmer sa propre manière d’exister ; le vil est nommé ensuite, par contraste. Le renversement réactif commence au contraire par accuser l’autre : tu es méchant, donc je suis bon. Cette accusation repose sur une fiction : une force pourrait être détachée de ce qu’elle peut et choisir librement de ne pas exercer sa puissance. Elle peut alors être déclarée coupable de l’exercer. Le couple noble/vil est remplacé par Bien/Mal.",
+    "La mauvaise conscience introduit encore un autre mouvement. La force active empêchée de se déployer vers l’extérieur se retourne contre elle-même. La douleur se multiplie dans cette intériorisation. Le passage de « c’est ta faute » à « c’est ma faute » désigne le changement de direction de l’accusation. La dette devient culpabilité et tend à ne plus pouvoir être acquittée."
+  ],
+  "9": [
+    "Pourquoi une activité qui devait rendre capable de promettre peut-elle produire une culpabilité sans fin ? Deleuze distingue trois régimes de la culture. Le régime préhistorique ou générique désigne le dressage, la sélection et la formation d’une mémoire de la parole donnée ; la responsabilité y est un moyen. Le régime post-historique désigne le produit de cette activité : l’individu souverain, chez qui le moyen doit disparaître. Il ne s’agit pas de trois dates historiques à faire se succéder mécaniquement.",
+    "Le régime historique désigne au contraire le détournement de cette activité : les institutions, notamment l’État, l’Église et la morale, capturent les procédés de la culture au bénéfice des forces réactives. Le moyen subsiste, se renforce et cesse de viser son produit souverain.",
+    "Une dette peut être acquittée : elle a alors un terme. C’est le sens de la responsabilité-dette dans l’activité générique. Mais si l’existence elle-même est interprétée comme fautive, la dette devient responsabilité-culpabilité, intériorisée et indéfinie. Deleuze distingue également deux fonctions du prêtre : organiser le renversement des valeurs dans le ressentiment, puis changer la direction de l’accusation vers le péché et la culpabilité."
+  ],
+  "10": [
+    "Une souffrance ne dit pas, par elle-même, ce qu’elle signifie. L’idéal ascétique lui donne une interprétation qui dévalorise la vie : vivre, désirer ou devenir est traité comme ce qu’il faudrait dépasser ou justifier au nom de valeurs supérieures. La volonté conserve pourtant une orientation : elle préfère vouloir le néant plutôt que ne plus vouloir du tout. C’est pourquoi cette négation n’est pas une simple absence d’énergie ; elle organise des évaluations.",
+    "Cette opération peut survivre au changement de ses supports. La religion, puis la morale, puis une certaine volonté de vérité peuvent successivement reprendre la même fonction : juger la vie au nom d’une valeur supposée supérieure à elle. Deleuze ne dit pas que toute recherche de vérité est nihiliste ; il demande quelle volonté s’exprime dans la recherche du vrai.",
+    "On comprend alors les trois formes du nihilisme. Le nihilisme négatif dévalue la vie au nom de valeurs supérieures. Le nihilisme réactif remplace Dieu par l’Homme et les valeurs humaines sans changer nécessairement la structure du jugement. Le nihilisme passif est l’épuisement de ces valeurs et du vouloir lui-même, la grande lassitude. La disparition d’une croyance ne suffit donc pas à transformer la manière d’évaluer."
+  ]
+};
+
+  function reviseNietzscheBody(html){
+    return html.replace(/<section\b[^>]*>[\s\S]*?<\/section>/g,section=>{
+      const heading=section.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/);
+      const n=heading&&Number(strip(heading[1]).match(/^(\d+)\./)?.[1]);
+      if(!nietzscheRevisions[n])return section;
+      // Remplacer uniquement le premier développement ; préserver transitions, sources et compléments.
+      const body='<div class="bodytext" data-a1-revision="nietzsche-'+n+'">'+nietzscheRevisions[n].map(p=>'<p>'+safe(p)+'</p>').join('')+'</div>';
+      const enriched=typeof autoLinkPageTerms==='function'?autoLinkPageTerms(body,'work-nietzsche'):body;
+      return section.replace(/<div class="bodytext">[\s\S]*?<\/div>/,enriched);
+    });
+  }
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const original=body;
+    const original=page==='work-nietzsche'?reviseNietzscheBody(body):body;
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
     const headings=[];
