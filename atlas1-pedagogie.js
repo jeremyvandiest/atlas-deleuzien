@@ -2998,6 +2998,9 @@
         return m+'<div class="source-note" data-a1-nietzsche-primary="'+n+'"><b>Textes de Nietzsche</b> · '+hits.map(item=>'<a href="'+safe(item.url)+'" target="_blank" rel="noopener noreferrer">'+safe(item.label)+'</a>').join(' · ')+'</div>';
       });
     }
+    if(page==='route-transc-genesis'){
+      html=ntBeforePager(html,'<section class="section-card" data-a1-nietzsche-transc="true"><h3>Deux problèmes de genèse</h3><div class="bodytext"><p>Genèse des valeurs dans Nietzsche et la philosophie ; genèse des individus dans Différence et répétition.</p></div><p>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</p></section>');
+    }
     const p=ntInterPass[page];
     if(p){
       html=html.replace(/(<h3>Où il déplace le problème<\/h3>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<div class="bodytext" data-a1-nietzsche-interlude="'+safe(page)+'"><p><b>'+safe(p[0])+'.</b> '+ntBody([p[1]],page).replace(/^<p>|<\/p>$/g,'')+'</p><p>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</p></div>'+b);
@@ -3019,7 +3022,7 @@
       ['Grande santé','Nietzsche — Le Gai savoir','Une santé à reconquérir à travers les transformations.','Le §382 présente une santé permettant d’explorer des idéaux et de traverser des expériences nouvelles ; elle se gagne et se renouvelle.','Nietzsche, Le Gai savoir, §382.']
     ])if(!GLOSS_CONTEXTS[name]?.[work]){
       addGlossContext(name,work,{hook,definition,sources});
-      if(typeof GLOSS_CONTEXT_AUTHORS!=='undefined')GLOSS_CONTEXT_AUTHORS[work]='Friedrich Nietzsche';
+      if(typeof GLOSS_CONTEXT_AUTHORS!=='undefined')GLOSS_CONTEXT_AUTHORS[work]='Nietzsche';
     }
   }
 
