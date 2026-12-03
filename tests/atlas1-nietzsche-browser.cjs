@@ -664,6 +664,24 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('#a1-lock-work-es table').first().locator('tbody th,tbody td').count(),84);
   await page.setViewportSize({width:1280,height:900});
 
+  // Les six raccourcis donnent accès à des sections existantes et ne remplacent pas la carte-mère.
+  for(const route of ['work-nietzsche','work-es','work-kant']){
+    await page.evaluate(r=>go(r),route);
+    const nav=page.locator('.a1-reading-stops');
+    await nav.waitFor();
+    assert.equal(await nav.locator('button').count(),6);
+    assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-reading-target]')].every(b=>document.getElementById(b.dataset.a1ReadingTarget))));
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    const jump=nav.locator('button').filter({hasText:'Vérifier ma compréhension'});
+    const target=await jump.getAttribute('data-a1-reading-target');
+    await jump.click();
+    await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},target);
+    await page.locator('#'+target+' + .a1-reading-back').click();
+    const card=route==='work-nietzsche'?'a1-nietzsche-matrix':'a1-lock-'+route;
+    await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},card);
+  }
+  await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
