@@ -1,0 +1,10 @@
+# Atlas 1 — Spinoza V10.98
+
+## Restauration
+Le dossier unique `work-spinoza` réunit Spinoza et le problème de l’expression (1968) et Spinoza — Philosophie pratique (édition augmentée 1981). Les deux tableaux de synthèse ontologique et éthique préexistants sont conservés (24 cellules). Le guide de quatre pages `Deleuze - Spinoza Philosophie Pratique Guide.docx` est réintégré séparément : chapitre/fonction, morale/éthique, empoisonnement, joie/tristesse, corps, notions communes, éthologie, plan, longitude/latitude, trajectoire, glossaire. Onze tableaux, 160 cellules. Total de la carte : treize tableaux, 184 cellules. Les dix tableaux spécialisés sont repliables, le même DOM sert à la lecture horizontale et verticale. Les renvois § mènent aux sections Atlas, pas à une numérotation fictive des chapitres.
+
+## Contrôle
+Les 160 cellules ont été recherchées dans le guide et retrouvées après normalisation des espaces, ponctuation, apostrophes et tirets ; cela vérifie le contenu textuel, pas la typographie ni la disposition à l'identique. Simulation des 147 pages avec autoliens de titres simulés et autres autoliens neutralisés : une seule page modifiée (work-spinoza), 146 inchangées ; aucun ancrage orphelin ; définitions générales et régimes du glossaire inchangés. Tests Chromium étendus ; pas encore exécutés pour cette version.
+
+## Suite de la recherche
+Deux PDF de Philosophie pratique (88 pages chacun) retrouvés dans la bibliothèque ; extraction des premières pages illisible, probablement liée à l'orientation du scan. La lecture visuelle ou une édition exploitable est nécessaire avant une collation primaire. Le guide de l'ouvrage de 1968 n'a pas été retrouvé. Ne pas traiter les deux livres comme un seul plan original ; préparer une lecture spécifique de chacun et conserver la synthèse historique. Distinguer affect/affection, passivité/activité, joie/vertu, éternité/immortalité, notion commune/notion abstraite. Les tableaux du guide ont été conservés comme tels, sans prétendre qu'ils constituent des citations de Deleuze. Révision transversale des six dimensions, exercices d'assimilation et vérification sur Safari iOS encore ouverts.
