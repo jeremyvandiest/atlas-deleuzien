@@ -3053,12 +3053,478 @@
     });
   }
 
+
+  // Hume V10.94 : relecture transversale à partir du guide de lecture final (7 pages).
+  // Les exemples sont des illustrations Atlas ; les repères primaires sont distingués du commentaire de 1953.
+  const humeEditorial={
+  "author": [
+    [
+      "Une scène pour comprendre le problème",
+      "Au réveil, une lumière, un bruit, une sensation de froid et le souvenir d’un rendez-vous se présentent. Nous sommes habitués à dire que c’est le même moi qui reçoit tout cela. Le déplacement consiste à chercher comment ces perceptions acquièrent une continuité et orientent une conduite, plutôt qu’à supposer cette continuité dès le départ. Ce scénario illustre la reconstruction de Deleuze ; il ne décrit pas une étape réelle de la vie d’un nourrisson.",
+      "T 1.4.6",
+      "https://davidhume.org/texts/t/1/4/6"
+    ],
+    [
+      "Une collection n’est pas encore un sujet",
+      "Une impression est une perception vive (une douleur, une couleur perçue) ; une idée est une perception généralement moins vive (le souvenir ou l’image de cette douleur). On peut distinguer ces perceptions sans retrouver une impression supplémentaire qui serait le Moi permanent. Le problème n’est pas de nier l’existence des personnes, mais de refuser de faire d’une identité substantielle l’explication de leur unité.",
+      "T 1.4.6.1–4",
+      "https://davidhume.org/texts/t/1/4/6"
+    ],
+    [
+      "Le rapport n’est pas caché dans les choses",
+      "Un portrait peut évoquer un ami, une maison évoquer sa voisine, et de la fumée évoquer un feu. La ressemblance, la proximité et la causalité rendent ces passages familiers ; une image n’est pas pourtant une essence contenant à elle seule toutes les pensées qui pourront lui être associées. Il faut distinguer l’opération qui relie des termes et les termes qu’elle relie. L’extériorité est la formulation philosophique que Deleuze dégage de Hume.",
+      "T 1.1.4",
+      "https://davidhume.org/texts/t/1/1/4"
+    ],
+    [
+      "Pourquoi le passé devient une attente",
+      "Après plusieurs expériences de la chaleur d’une flamme, sa vue fait anticiper la chaleur avant qu’elle ne soit ressentie. Le passé fournit des conjonctions observées ; l’habitude rend la transition vers l’absent spontanée ; la croyance est la manière plus vive dont cette idée est éprouvée. Il ne faut ni réduire la croyance à un calcul statistique ni conclure que les causes physiques n’existent pas.",
+      "T 1.3.6 ; Enquête sur l’entendement humain, V",
+      "https://davidhume.org/texts/t/1/3/6"
+    ],
+    [
+      "Un moyen n’est pas une fin",
+      "Un calcul permet de choisir le trajet le moins long vers un lieu ; il ne fournit pas, à lui seul, le désir d’y aller. Une information peut changer notre action si elle révèle que le moyen ne mène pas à la fin désirée. L’opposition de Hume à une raison souveraine ne signifie donc pas que nous devrions suivre toutes nos impulsions : elle distingue ce qui informe une action et ce qui la motive.",
+      "T 2.3.3",
+      "https://davidhume.org/texts/t/2/3/3"
+    ],
+    [
+      "Pourquoi la générosité ne suffit pas",
+      "Deux familles peuvent chacune être très solidaires et pourtant vouloir réserver la même ressource à leurs membres. La sympathie explique que les affects circulent, mais aussi que leur circulation soit favorisée par proximité, ressemblance et familiarité. Le problème social est celui de la composition de solidarités partielles, et non celui d’un égoïsme absolu à supprimer.",
+      "T 2.1.11",
+      "https://davidhume.org/texts/t/2/1/11"
+    ],
+    [
+      "Une institution est une solution inventée",
+      "Deux voisins utilisent régulièrement un chemin commun. Une convention de passage peut stabiliser leurs attentes sans contrat fondateur ni transformation miraculeuse de leurs sentiments. L’utilité explique le besoin d’un arrangement ; elle ne détermine pas à elle seule lequel. Les règles peuvent aussi être injustes et demander correction : institution ne signifie ni loi naturelle ni approbation automatique.",
+      "T 3.2.2",
+      "https://davidhume.org/texts/t/3/2/2"
+    ],
+    [
+      "Deux manières de dépasser les cas observés",
+      "Une habitude permet d’attendre raisonnablement un bus ; un stéréotype peut également se former à partir de quelques rencontres et être entretenu par des récits. Le mécanisme de généralisation n’assure pas la vérité de ce qu’il produit. Il faut distinguer l’extension rectifiable de l’habitude et le problème beaucoup plus radical de l’existence continue des objets non perçus.",
+      "T 1.4.2 (second problème)",
+      "https://davidhume.org/texts/t/1/4/2"
+    ],
+    [
+      "Une activité dont nous ne sommes pas l’origine absolue",
+      "Attendre la chaleur du feu n’est pas décider de se créer une habitude ; inventer une manière de partager une ressource n’est pas abolir les tendances dont on hérite. Le sujet est constitué passivement quant aux principes et devient actif dans l’usage des relations et des moyens. Croire et inventer désignent ce double dépassement dans la lecture de Deleuze.",
+      "Empirisme et subjectivité, V",
+      ""
+    ],
+    [
+      "Le présent est plus qu’un instant",
+      "Entendre les premières notes d’une mélodie familière peut rendre présente l’attente de la suivante. Se rappeler un concert est autre chose : c’est retrouver un événement passé. Dans le premier cas, le passé modifie la manière de vivre le présent. Deleuze transformera cette distinction dans Différence et répétition ; elle n’équivaut pas encore à la théorie bergsonienne du passé pur.",
+      "Empirisme et subjectivité, V ; Différence et répétition, II",
+      ""
+    ],
+    [
+      "L’accord pratique ne devient pas une garantie",
+      "Nous réglons nos conduites sur les régularités que nous rencontrons, sans pouvoir déduire que toute expérience future sera conforme au passé. Deleuze appelle finalité le problème de la concordance entre les principes humains et la Nature. Ce n’est ni le projet conscient d’un individu, ni la preuve d’une Providence, ni déjà la réponse transcendantale de Kant.",
+      "Empirisme et subjectivité, VI et conclusion",
+      ""
+    ],
+    [
+      "Trois transformations à ne pas confondre",
+      "Dans Différence et répétition, l’habitude devient une synthèse passive du temps ; dans Critique et clinique, le patchwork permet de penser des relations qui ne présupposent pas un Tout organique ; dans Mille Plateaux, l’agencement articule des composantes hétérogènes. Ces rapprochements ont une fonction de lecture : ils ne font pas de Hume l’auteur anticipé de tous ces concepts.",
+      "Raccords éditoriaux : DR II ; Critique et clinique, Whitman ; Mille Plateaux, conclusion",
+      ""
+    ]
+  ],
+  "moments": [
+    [
+      "Ce qui reste si l’on ne présuppose pas de Moi",
+      "Une couleur, un son, une faim ou un souvenir sont distinguables. Leur simple présence ne démontre ni l’existence d’un centre permanent ni le principe de leur liaison. Le premier moment isole donc le problème à expliquer ; il ne prétend pas que nous vivons effectivement dans une confusion totale."
+    ],
+    [
+      "Passage régulier, non implication logique",
+      "Un portrait conduit à penser à son modèle ; deux lieux proches peuvent s’évoquer l’un l’autre. L’association fixe des passages privilégiés dans une imagination qui reste capable d’autres combinaisons. La possibilité d’un rapport ne dit pas encore pourquoi nous croyons à l’existence de ce que nous imaginons."
+    ],
+    [
+      "Le nouveau produit : une attente",
+      "Une flamme est présente ; la chaleur peut ne pas l’être encore. Après des expériences répétées, l’idée de chaleur est éprouvée avec une vivacité particulière. Le passage au futur n’est pas contenu dans les cas passés et ne résulte pas d’une démonstration ; c’est l’habitude qui explique la transition."
+    ],
+    [
+      "Les sentiments d’autrui nous affectent inégalement",
+      "Une inquiétude vue chez un proche peut nous toucher davantage que celle d’un inconnu. Même une forte bienveillance locale laisse ouverte la question de la coexistence des groupes. La sympathie n’est donc ni l’impartialité ni la justice ; le moment suivant traite précisément de cette insuffisance."
+    ],
+    [
+      "Inventer une médiation",
+      "Si deux groupes revendiquent la même ressource, on peut établir des conventions de partage, de propriété ou de priorité. La justice comme schème désigne la forme inventée qui rend possible la composition de ces intérêts. Elle ne s’obtient pas en augmentant simplement la sympathie ; elle ne présuppose pas non plus un contrat originaire."
+    ],
+    [
+      "Une règle doit pouvoir être corrigée",
+      "L’instauration d’une règle donne de la stabilité ; sa détermination précise à quels cas elle s’applique ; sa correction évite qu’une extension mécanique produise des effets contraires à son utilité. Cette triple dimension concerne les règles de justice, de gouvernement et de commerce. Le chapitre III explique ce qui rend possible cette généralisation."
+    ],
+    [
+      "La passion devient réfléchie",
+      "Un personnage de fiction peut nous émouvoir alors même que nous savons que sa situation n’est pas actuelle. L’imagination peut rendre une tendance présente hors de son exercice immédiat ; elle change ainsi la manière dont nous jugeons et sentons. Ce n’est pas simplement une faculté de produire des images : elle intervient dans le goût, la morale et la formation des règles."
+    ],
+    [
+      "L’habitude peut feindre une expérience",
+      "Entendre sans cesse une rumeur ne revient pas à observer plusieurs fois le fait qu’elle décrit. Le langage et l’éducation peuvent cependant donner une force à l’idée répétée. La probabilité philosophique corrige ce débordement en revenant aux conditions effectives de l’expérience. Le préjugé cité dans le tableau est un objet de critique."
+    ],
+    [
+      "La rencontre de la croyance et du désir",
+      "Le besoin d’être protégé et l’inférence à une cause peuvent se renforcer mutuellement dans des représentations religieuses. Deleuze y examine le croisement des passions et des opérations de l’entendement. Il ne s’agit pas d’une psychologie exhaustive de toutes les religions ni d’une preuve pour ou contre une croyance particulière."
+    ],
+    [
+      "Pourquoi la difficulté change de niveau",
+      "Nous quittons une pièce et supposons que les objets y continuent d’exister. Hume demande ce qui produit cette conviction, non si nous devrions cesser de croire aux objets. Pour Deleuze, la difficulté ne se résout pas comme une erreur factuelle ordinaire : l’imagination soutient une continuité qui excède les perceptions discontinues. Le terme démence appartient ici à l’argument philosophique, non à un diagnostic."
+    ],
+    [
+      "Le résultat de deux constructions",
+      "Croire permet d’anticiper ce qui n’est pas présent ; inventer permet de construire les moyens de rendre compatibles des tendances partielles. Le sujet est la puissance acquise de dépasser le donné dans ces deux sens. La formule synthétise des opérations déjà construites : elle n’ajoute pas un Moi qui serait leur cause."
+    ],
+    [
+      "Du cas particulier à la structure du temps",
+      "Les premières notes d’une mélodie connue portent l’attente des suivantes. La mémoire d’une audition antérieure peut intervenir, mais le mécanisme de l’habitude consiste à faire agir le passé dans le présent. Cette ligne approfondit le moment 3 : le sujet devient durée et attente plutôt qu’une suite d’instants isolés."
+    ],
+    [
+      "Une situation donne du poids à un rapport",
+      "Une personne peut connaître plusieurs voies vers une décision sans qu’aucune soit également désirable. L’association rend les rapports disponibles ; une passion et les circonstances font que l’un d’eux compte effectivement. Les principes sélectionnent certaines impressions et produisent aussi des impressions de réflexion. Il faut distinguer une relation possible et son effectivité singulière."
+    ],
+    [
+      "Pourquoi la pratique fonctionne-t-elle ?",
+      "La constitution des habitudes et des institutions n’explique pas encore pourquoi elles rencontrent une Nature dans laquelle nous pouvons agir. L’accord est une question terminale, non une nécessité prouvée : la philosophie peut rendre compte de nos opérations sans démontrer que l’univers a été fait pour elles."
+    ]
+  ],
+  "chapters": [
+    [
+      "I",
+      "À l’entrée : comment passe-t-on de perceptions distinctes à une attente ? Le chapitre construit la croyance, puis rencontre une limite : savoir ou prévoir ne donne pas encore un motif pour agir. Le problème moral impose la deuxième branche.",
+      "Moments 1–3"
+    ],
+    [
+      "II",
+      "À l’entrée : pourquoi des solidarités locales ne forment-elles pas spontanément une société ? Justice et règles constituent des artifices de composition. Reste à expliquer le pouvoir de l’imagination qu’ils présupposent.",
+      "Moments 4–6"
+    ],
+    [
+      "III",
+      "À l’entrée : comment une tendance devient-elle une règle applicable à des cas absents ? La réflexion dans l’imagination rend possibles jugement, généralisation et correction, mais aussi les préjugés. Cette ambivalence conduit au cas-limite du chapitre IV.",
+      "Moments 7–8"
+    ],
+    [
+      "IV",
+      "À l’entrée : existe-t-il un dépassement que la correction ordinaire ne suffit pas à résoudre ? Religion puis croyance à la continuité des objets mettent à l’épreuve les deux systèmes. La pratique continue malgré la difficulté sceptique.",
+      "Moments 9–10"
+    ],
+    [
+      "V",
+      "À l’entrée : qu’est-ce que les deux branches ont finalement produit ? Croire et inventer définissent le sujet ; l’habitude constitue aussi sa temporalité. Les circonstances préparent l’analyse des principes eux-mêmes.",
+      "Moments 11–13"
+    ],
+    [
+      "VI",
+      "À l’entrée : que font exactement les principes et pourquoi ne sont-ils pas les conditions a priori de Kant ? Sélection et constitution des impressions expliquent le caractère singulier du sujet. L’accord avec la Nature reste à penser.",
+      "Moment 13"
+    ],
+    [
+      "Conclusion",
+      "À l’entrée : pourquoi les rapports possibles deviennent-ils des conduites orientées ? La passion rend l’action dissymétrique, et le double schématisme conduit à la finalité. La concordance pratique n’est pas démontrée comme nécessité.",
+      "Moment 14"
+    ]
+  ],
+  "workSections": {
+    "1": "Lis le livre comme une enquête sur la production de capacités. Une perception actuelle ne contient pas l’événement futur ; une affection pour un proche ne contient pas une règle de coexistence avec tous. La croyance et l’institution sont deux réponses distinctes à ces deux insuffisances.",
+    "2": "La question centrale n’est pas « qui suis-je ? » au sens biographique. Elle porte sur les opérations qui permettent de dire et de faire quelque chose au-delà des perceptions présentes. Chaque question secondaire désigne une difficulté produite par une réponse précédente.",
+    "3": "Les trois axiomes ont des fonctions différentes : le sujet produit pose le problème ; l’extériorité des relations interdit de présupposer sa solution ; l’imagination désigne le milieu dans lequel les principes opèrent. Ne les lis pas comme trois doctrines indépendantes.",
+    "4": "Les deux branches ne sont ni deux facultés déjà formées ni deux étapes chronologiques. L’entendement explique les passages et anticipations ; la passion et les circonstances expliquent leur orientation pratique. Le chapitre III revient sur leur mécanisme commun.",
+    "7": "Les subtilités ne remplacent pas la lecture du tableau : elles distinguent une cause inconnue d’un effet étudiable, un sujet constitué de son activité, et une régularité pratique d’une harmonie nécessaire.",
+    "8": "Le glossaire doit conserver les usages propres au livre. Quand une notion réapparaît chez Kant, Bergson ou dans Différence et répétition, compare d’abord sa fonction plutôt que de présumer une définition identique.",
+    "9": "Les raccords sont qualifiés : une reprise explicite n’a pas le même statut qu’une comparaison construite par l’Atlas. La contraction dans Différence et répétition est une transformation ; le patchwork et l’agencement sont des rapprochements à examiner sans les rabattre sur la seule association.",
+    "10": "Les pages de Deleuze données dans ce dossier proviennent du guide historique. Les références à Hume qui suivent sont des repères primaires distincts ; elles ne certifient pas la pagination ni chaque citation du texte de Deleuze."
+  },
+  "routes": {
+    "route-subject": [
+      "Hume / Kant",
+      "Deux problèmes de constitution",
+      "Chez Hume, les principes d’association et de passion produisent les capacités du sujet dans le donné : l’habitude transforme une succession de cas en attente, les conventions rendent les tendances composables. Kant interroge plutôt les conditions a priori auxquelles les objets d’expérience doivent satisfaire. Deleuze reprendra l’exigence de genèse sans identifier l’empirisme humien, le transcendantal kantien et les singularités préindividuelles de ses œuvres ultérieures."
+    ],
+    "route-time": [
+      "Hume",
+      "Le passé agit dans le présent",
+      "La répétition de cas ne contient pas en elle-même le cas suivant. L’habitude produit une attente : le sujet est temporel parce que le passé modifie sa manière de vivre le présent. Dans Différence et répétition, Deleuze généralise la contraction en synthèse passive du présent vivant ; le passé pur de Bergson et la troisième synthèse ne sont pas d’autres noms de cette même opération."
+    ],
+    "route-law": [
+      "Hume",
+      "De la partialité à l’invention de moyens",
+      "La sympathie n’est pas naturellement impartiale. La justice institue des règles permettant à des intérêts partiels de coexister, sans contrat fondateur. L’utilité explique pourquoi des moyens sont nécessaires, pas à elle seule la forme qu’ils prennent. Cette conception éclaire le droit créateur et la jurisprudence chez Deleuze ; un dispositif de pouvoir chez Foucault relève toutefois d’une autre problématique."
+    ],
+    "route-transc-genesis": [
+      "Kant",
+      "Pourquoi commencer aussi par Hume ?",
+      "Hume demande comment se constitue un sujet qui dépasse l’expérience présente ; Kant demande ce qui légitime le rapport des connaissances aux objets possibles. La genèse réelle recherchée ensuite par Deleuze ne se confond avec aucune des deux solutions. Ce raccord comparatif complète l’étape Kant sans ajouter une fausse filiation Hume–Maïmon."
+    ],
+    "route-image-thought": [
+      "Kant",
+      "Un modèle distinct de la raison",
+      "Hume met en question la raison comme source autonome des motifs et explique certaines transitions de l’esprit par l’habitude. La critique ultérieure de l’image dogmatique de la pensée chez Deleuze ne se réduit pas à ce naturalisme : elle interroge aussi les rencontres qui forcent à penser. Le rapprochement porte sur le refus d’une pensée souveraine, non sur l’identité des méthodes."
+    ]
+  },
+  "interludes": {
+    "interlude-emp-rat": [
+      "L’empirisme ne s’oppose pas simplement à la raison",
+      "Hume ne renonce pas à raisonner : il explique pourquoi certaines inférences deviennent naturelles, sans les déduire de l’essence des choses. Kant transforme l’accord contingent en question de droit transcendantal. Leibniz pose un autre problème, celui de la raison suffisante et de la compossibilité. Chez Deleuze ces trois machines de pensée restent distinguées."
+    ],
+    "interlude-prag": [
+      "Une communauté à construire",
+      "L’artifice humien compose des tendances partielles au moyen d’institutions ; la ligne américaine chez Deleuze explore les rapports extérieurs, les fragments et les communautés à inventer. Le point commun est la production de relations plutôt que leur subordination à un Tout préalable. Hume n’est pas pour autant un pragmatiste historique, et James ou Whitman ne répètent pas sa théorie de la justice."
+    ],
+    "interlude-french-theory": [
+      "Ne pas confondre réception et genèse philosophique",
+      "La réception américaine des auteurs français ne doit pas masquer la lecture de Hume par Deleuze dès 1953. Les rapprochements ultérieurs avec le pluralisme américain passent par d’autres textes, notamment ceux sur Whitman et Melville. Une antériorité et une alliance philosophique ne constituent pas une chaîne causale unique."
+    ],
+    "interlude-phenom": [
+      "Deux manières de déplacer la question du sujet",
+      "La constitution humienne part de perceptions et de principes qui les affectent. La phénoménologie examine autrement les structures de l’apparaître et de l’intentionnalité. La comparaison éclaire la recherche ultérieure d’un champ transcendantal non personnel chez Deleuze, mais il ne faut pas transformer Hume en phénoménologue avant la lettre."
+    ],
+    "interlude-analytic": [
+      "Une proximité de problème, non d’école",
+      "L’analyse humienne de l’inférence causale distingue ce qui est observé de ce qui est attendu. Certains problèmes de l’analyse philosophique ultérieure concernent également les relations et la justification des inférences. Cela ne suffit pas à faire de Deleuze un philosophe analytique ni à réduire le sens et l’événement à cette seule question."
+    ]
+  },
+  "works": {
+    "work-dr": [
+      "6.",
+      "Habitude : une transformation précise",
+      "Chez Hume, des cas répétés modifient l’esprit qui les contemple, de sorte qu’il attend le cas suivant. Dans le chapitre II de Différence et répétition, cette contraction est généralisée : le présent vivant et les moi passifs se constituent par synthèse. Ne pas attribuer à Hume les trois synthèses deleuziennes ni confondre Habitus et le passé pur de Bergson."
+    ],
+    "work-kant": [
+      "1.",
+      "Hume et Kant : deux statuts de l’accord",
+      "Hume explique le dépassement du donné par des principes de la nature humaine, dont l’accord avec la Nature demeure contingent. Kant transforme cette difficulté : les objets d’expérience sont soumis aux conditions a priori de la connaissance. La différence ne tient pas à une préférence pour l’expérience ou la raison, mais au statut de l’accord et au problème de sa légitimité."
+    ],
+    "work-cc": [
+      "6.",
+      "Du rapport extérieur au patchwork",
+      "Dans le livre sur Hume, les relations ne sont pas déduites des termes ; des principes rendent certaines transitions effectives. Dans l’essai sur Whitman, les fragments se composent sans être les morceaux d’un Tout perdu. Ce rapprochement explicite la construction de rapports et la pluralité sans réduire l’écriture de Whitman à une psychologie associationniste."
+    ],
+    "work-mp": [
+      "X.",
+      "Relations et agencements : une comparaison qualifiée",
+      "L’extériorité humienne invite à penser la production d’une relation au lieu de la déduire de l’essence de ses termes. Un agencement, chez Deleuze et Guattari, articule des composantes matérielles, expressives, territoriales et des transformations. La comparaison éclaire la composition hétérogène ; elle ne constitue pas une origine historique démontrée de la théorie des agencements."
+    ],
+    "work-qlp": [
+      "10.",
+      "Contraction et sensation : deux niveaux",
+      "L’habitude humienne explique l’attente en contractant des cas dans le présent ; Différence et répétition étend le problème de la contraction. Dans Qu’est-ce que la philosophie ?, le percept et l’affect artistiques sont des êtres de sensation qui ne se réduisent pas aux perceptions et affections d’un sujet. La continuité du problème ne supprime pas la différence entre ces fonctions."
+    ],
+    "work-lds": [
+      "3.",
+      "Genèse humienne et genèses du sens",
+      "La genèse humienne vise la constitution du sujet à partir de perceptions et de principes. Les genèses statique et dynamique dans Logique du sens concernent notamment la production du sens, des individus et des personnes, ou le passage des profondeurs à la surface. La comparaison porte sur la priorité de processus constituants, pas sur l’équivalence de leurs mécanismes."
+    ]
+  },
+  "peers": {
+    "author-kant": [
+      "Contraste sur la constitution",
+      "Hume explique comment des principes affectent le donné et constituent un sujet empirique ; Kant détermine les conditions a priori de l’expérience possible. Les deux questions ne sont ni une opposition entre sensations et raison, ni deux formulations du même transcendantal."
+    ],
+    "author-bergson": [
+      "Deux problèmes temporels",
+      "Hume rapporte l’attente à l’habitude ; Bergson pense la durée et la conservation du passé en lui-même. Deleuze les transforme dans deux synthèses distinctes de Différence et répétition. La contraction du présent ne suffit pas à rendre compte du passé pur."
+    ],
+    "author-whitman": [
+      "Pluralité et production des rapports",
+      "La thèse humienne des relations extérieures à leurs termes éclaire la lecture deleuzienne des fragments et des connexions de Whitman. Ce dernier travaille une poétique et une politique de la camaraderie ; il ne reprend pas simplement les principes d’association de Hume."
+    ],
+    "author-nietzsche": [
+      "Deux genèses non superposables",
+      "Hume reconstruit la constitution des capacités du sujet par des principes ; Nietzsche examine les forces et les évaluations qui produisent des types et des valeurs. Le rapprochement est génétique et anti-substantialiste, mais la croyance causale n’est pas la volonté de puissance."
+    ]
+  },
+  "gloss": {
+    "Esprit": [
+      "Le donné considéré comme collection de perceptions.",
+      "Chez Hume lu par Deleuze, l’esprit n’est pas un récipient contenant des impressions : il est cette collection elle-même avant sa qualification par les principes.",
+      "I, V"
+    ],
+    "Sujet": [
+      "Le résultat de la constitution, non sa cause.",
+      "Le sujet est ce qui devient capable d’inférer et d’inventer. Sa passivité concerne l’action des principes ; son activité concerne le dépassement du donné. Ne pas confondre cette genèse avec le sujet transcendantal kantien.",
+      "V"
+    ],
+    "Principe": [
+      "Ce qui affecte le donné et rend certaines opérations possibles.",
+      "Un principe sélectionne des impressions et peut en constituer de nouvelles, dites de réflexion. L’empirisme étudie ses effets sans prétendre en connaître la cause ultime.",
+      "VI"
+    ],
+    "Relations extérieures": [
+      "Le rapport n’est pas déduit de l’essence des termes.",
+      "Deux perceptions distinctes peuvent être reliées sans contenir leur relation comme une nécessité interne. La lecture deleuzienne fait de la production des rapports un problème central ; relation extérieure ne signifie pas arbitraire.",
+      "V–VI"
+    ],
+    "Association": [
+      "Régularité des passages d’une idée à l’autre.",
+      "Ressemblance, contiguïté et causalité fixent des transitions de l’imagination. Les relations naturelles expliquent des passages spontanés ; les relations philosophiques rendent possibles des comparaisons. Ne pas confondre association, habitude et croyance.",
+      "I, V"
+    ],
+    "Passion": [
+      "Ce qui oriente effectivement une conduite.",
+      "Les passions directes (désir, aversion, joie, tristesse, par exemple) et indirectes (orgueil, humilité, amour, haine) ne relèvent pas des mêmes rapports. La raison peut informer la conduite, mais ne produit pas seule son motif.",
+      "II, VI"
+    ],
+    "Croyance": [
+      "Une idée absente acquiert une vivacité pratique.",
+      "Voir un feu après des expériences répétées peut faire attendre sa chaleur. La croyance causale n’est ni une démonstration nécessaire ni le simple acte volontaire d’accepter une proposition.",
+      "I, III"
+    ],
+    "Habitude": [
+      "Le passé modifie l’attente dans le présent.",
+      "Il ne s’agit pas seulement d’une conduite répétée ni d’un souvenir : les cas observés affectent le sujet qui les contracte. La croyance présuppose cette opération. Dans Différence et répétition, la contraction change de statut.",
+      "I, V"
+    ],
+    "Sympathie": [
+      "Transmission des affections, pas impartialité.",
+      "Les sentiments d’autrui peuvent devenir vifs pour nous ; proximité, ressemblance et circonstances modulent leur communication. Cette partialité rend nécessaire l’invention de moyens sociaux.",
+      "II"
+    ],
+    "Artifice": [
+      "Détour inventé pour composer les tendances.",
+      "L’artifice n’est pas un mensonge ni l’opposé absolu de la nature. Il transforme la manière dont des tendances trouvent satisfaction et peut stabiliser une convention.",
+      "II–III"
+    ],
+    "Institution": [
+      "Système social de moyens et d’attentes stabilisés.",
+      "Une règle de partage rend compatibles des intérêts sans présupposer que tous éprouvent les mêmes sentiments. L’utilité ne suffit pas à déduire sa forme particulière. Ne pas confondre cette genèse avec une analyse foucaldienne des dispositifs.",
+      "II"
+    ],
+    "Règle générale": [
+      "Extension et correction des rapports.",
+      "Une règle se stabilise, se détermine selon les cas et peut être corrigée. L’imagination étend des rapports au-delà du cas présent ; le risque est qu’une généralisation excède ses conditions effectives.",
+      "II–III"
+    ],
+    "Fiction": [
+      "Deux régimes de débordement à distinguer.",
+      "Un préjugé peut être rectifié en revenant à l’expérience ; la fiction du Monde comme existence continue et distincte des objets présente un problème plus radical, car elle devient elle-même principe chez Deleuze. Cette analyse ne nie pas l’existence des objets.",
+      "III–IV"
+    ],
+    "Nature humaine": [
+      "L’esprit qualifié par les principes.",
+      "Elle n’est pas une essence personnelle déjà donnée : association et passion rendent l’esprit relativement constant et capable de conduite. Sa concordance avec la Nature reste une question.",
+      "I, VI et conclusion"
+    ],
+    "Finalité": [
+      "La concordance pratique pensée, non démontrée.",
+      "Le problème est celui de l’accord contingent entre les principes de la nature humaine et les pouvoirs du donné. Il ne s’agit ni de la finalité spinoziste critiquée comme illusion ni du statut kantien du jugement réfléchissant.",
+      "Conclusion"
+    ],
+    "Schématisme": [
+      "La mise en œuvre de rapports selon deux régimes.",
+      "L’extension concerne les cas de connaissance ; l’intensité concerne la direction pratique dans une totalité de circonstances. Ce schématisme n’est pas l’application de catégories kantiennes a priori.",
+      "Conclusion"
+    ],
+    "Imagination": [
+      "Le milieu où les tendances se réfléchissent.",
+      "D’abord collection libre, l’imagination se fixe et produit des passages ; elle rend possible la généralisation et peut aussi déborder ses conditions. Le concept est ici distinct de l’imagination transcendantale kantienne.",
+      "I–IV"
+    ],
+    "Causalité": [
+      "L’inférence dépasse les conjonctions observées.",
+      "La répétition ne fait pas percevoir une nécessité logique dans les objets. Elle produit une attente par habitude ; cela n’implique pas que les relations physiques soient inexistantes.",
+      "I"
+    ],
+    "Partialité": [
+      "La sympathie varie avec les relations et les circonstances.",
+      "L’amour de ses proches n’entraîne pas naturellement une égale considération pour tous. L’institution compose ces orientations au lieu de supposer leur effacement.",
+      "II"
+    ],
+    "Circonstance": [
+      "Ce qui fait qu’un rapport possible devient effectif ici.",
+      "Les principes rendent des rapports disponibles ; les circonstances et passions sélectionnent ceux qui déterminent une conduite singulière. D’où l’importance d’une science du particulier.",
+      "V–VI"
+    ]
+  },
+  "timeGloss": [
+    "Temps / mémoire / attente",
+    "Le souvenir conserve un ancien présent ; l’habitude contracte le passé dans le présent vécu et ouvre une attente. L’exemple d’une mélodie familière distingue se souvenir de l’audition et attendre la note suivante. Dans Différence et répétition, cette opération devient première synthèse passive du temps ; le passé pur de Bergson relève d’un problème différent.",
+    "V ; moment 12"
+  ]
+};
+  const humeWork='Empirisme et subjectivité';
+  const humeLink=(p,label)=>'<button type="button" class="term-link" onclick="go(\''+safe(p)+'\')">'+safe(label)+'</button>';
+  const humeLinks=()=>humeLink('author-hume','David Hume')+' · '+humeLink('work-es',humeWork);
+  const humeParagraph=(type,key,title,body,ref='',url='')=>'<div class="bodytext" data-a1-hume-'+type+'="'+safe(key)+'"><p><b>'+safe(title)+'.</b> '+safe(body)+'</p>'+(ref?'<div class="source-note"><b>Repère</b> · '+(url?'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">Hume, '+safe(ref)+'</a>':safe(ref))+'</div>':'')+'</div>';
+  function humeAtHeading(html,matcher,make){
+    let changed=false;
+    return html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
+      if(changed||!matcher(strip(h)))return m;changed=true;return m+make();
+    });
+  }
+  function humeAtNumber(html,kind,items){
+    return html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
+      const n=Number(strip(h).match(/^(\d+)\./)?.[1]);const row=items[n-1];if(!row)return m;
+      return m+humeParagraph(kind,n,...row);
+    });
+  }
+  function humeReciprocals(page){
+    const pairs=[['work-dr','Différence et répétition'],['work-kant','La philosophie critique de Kant'],['work-cc','Critique et clinique'],['work-mp','Mille Plateaux'],['work-qlp','Qu’est-ce que la philosophie ?'],['work-lds','Logique du sens']];
+    const peers=[['author-kant','Kant'],['author-bergson','Bergson'],['author-whitman','Whitman'],['author-nietzsche','Nietzsche']];
+    const routes=[['route-subject','Sujet'],['route-time','Temps'],['route-law','Loi et institution'],['route-transc-genesis','Condition et genèse'],['route-image-thought','Image de la pensée']];
+    const interludes=[['interlude-emp-rat','Empirisme / rationalisme'],['interlude-prag','Pragmatisme américain'],['interlude-french-theory','French Theory'],['interlude-phenom','Phénoménologie'],['interlude-analytic','Philosophie analytique']];
+    const group=(title,rows)=>'<h4>'+title+'</h4><div class="a1matrix-links">'+rows.filter(([p])=>typeof PAGE_HANDLERS[p]==='function').map(([p,label])=>humeLink(p,label)).join('')+'</div>';
+    return '<section class="section-card" data-a1-hume-rhizome="'+safe(page)+'"><h3>Prolonger Hume dans l’Atlas</h3><div class="bodytext"><p>Les liens distinguent reprises explicites, transformations et comparaisons éditoriales. Ils ne constituent pas une chaîne d’influences. Les dossiers de destination expliquent le rapport en retour.</p></div>'+group('Œuvres et transformations',pairs)+group('Confrontations et alliances',peers)+group('Routes',routes)+group('Milieux intellectuels',interludes)+'</section>';
+  }
+  function reviseHumeTerritory(page,html){
+    if(page==='author-hume'){
+      html=humeAtNumber(html,'author',humeEditorial.author);
+      html=html.replace('</main>',humeReciprocals(page)+'</main>');
+    }
+    if(page==='work-es'){
+      html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
+        const n=Number(strip(h).match(/^(\d+)\./)?.[1]);const txt=humeEditorial.workSections[n];
+        return txt?m+humeParagraph('section',n,'Fil de lecture',txt):m;
+      });
+      // Ajouter le mode d'emploi dans les articles, sans modifier l'amorce reconnue par la carte-mère.
+      html=html.replace(/(<article class="moment"><div class="moment-head"><div class="moment-no">(\d+)<\/div>[\s\S]*?<\/div><\/div><\/div>)(<div class="explain">)/g,(m,a,n,b)=>{
+        const row=humeEditorial.moments[Number(n)-1];return row?a+humeParagraph('moment',n,...row)+b:m;
+      });
+      html=html.replace(/(<div class="chapter"><h4>)([\s\S]*?)(<\/h4>)/g,(m,a,h,b)=>{
+        const t=strip(h);const row=humeEditorial.chapters.find(r=>r[0]==='Conclusion'?t.startsWith('Conclusion'):t.startsWith('Chapitre '+r[0]+' '));
+        return row?m+humeParagraph('chapter',row[0],'Avant de lire · '+row[2],row[1]):m;
+      });
+      html=html.replace('</main>',humeReciprocals(page)+'</main>');
+      html=humeAtHeading(html,h=>h.startsWith('10.'),()=>'<div class="bodytext" data-a1-hume-sources><h4>Textes de Hume à confronter à la lecture de Deleuze</h4><p>Le Traité de la nature humaine (1739–1740) et l’Enquête sur l’entendement humain (1748) ne sont pas le livre de Deleuze (1953). Les liens ci-dessous sont des repères ciblés, non une concordance exhaustive des citations.</p><ul>'+humeEditorial.author.filter(r=>r[3]).map(r=>'<li><a href="'+safe(r[3])+'" target="_blank" rel="noopener noreferrer">'+safe(r[2])+'</a> — '+safe(r[0])+'</li>').join('')+'</ul><p><a href="https://davidhume.org/texts/e/5" target="_blank" rel="noopener noreferrer">Enquête, V — solution sceptique</a>.</p></div>');
+    }
+    const route=humeEditorial.routes[page];
+    if(route){
+      html=humeAtHeading(html,h=>h===route[0],()=>humeParagraph('route',page,route[1],route[2])+'<p class="stage-ref">'+humeLinks()+'</p>');
+    }
+    const inter=humeEditorial.interludes[page];
+    if(inter){
+      html=humeAtHeading(html,h=>h==='Où il déplace le problème',()=>humeParagraph('interlude',page,...inter)+'<p class="bodytext">'+humeLinks()+'</p>');
+    }
+    const work=humeEditorial.works[page];
+    if(work){
+      html=humeAtHeading(html,h=>h.startsWith(work[0]+' '),()=>humeParagraph('work',page,work[1],work[2])+'<p class="bodytext">'+humeLinks()+'</p>');
+    }
+    const peer=humeEditorial.peers[page];
+    if(peer){
+      html=html.replace('</main>','<section class="section-card"><h3>Hume — '+safe(peer[0])+'</h3>'+humeParagraph('peer',page,'Raccord qualifié',peer[1])+'<p class="bodytext">'+humeLinks()+'</p></section></main>');
+    }
+    return html;
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    for(const [name,[hook,lead,chapter]] of Object.entries(humeEditorial.gloss)){
+      const g=GLOSS[name];if(!g)continue;
+      const previous=GLOSS_CONTEXTS[name]?.[humeWork];
+      const definition=lead+' '+(previous?.definition||g.definition||'');
+      addGlossContext(name,humeWork,{...previous,hook,definition,sources:'Empirisme et subjectivité, '+chapter+' (guide Atlas ; pagination non recollationnée).'});
+    }
+    // Le guide réunit temps, mémoire et attente dans une même entrée ; conserver ce rapport sans écraser d'autres régimes.
+    const [name,definition,chapter]=humeEditorial.timeGloss;
+    if(!GLOSS[name])GLOSS[name]={hook:'Le passé peut être remémoré ou agir dans le présent comme attente.',definition,steps:[['Mémoire','Conserve un ancien présent.'],['Habitude','Contracte le passé dans le présent.'],['Attente','Ouvre le présent vers l’avenir.']],connections:[['Avec Habitude','La synthèse temporelle radicalise la croyance causale.']],guardrail:'Ne pas identifier cette contraction avec le passé pur bergsonien.',sources:'Empirisme et subjectivité, '+chapter};
+    addGlossContext(name,humeWork,{hook:GLOSS[name].hook,definition,sources:'Empirisme et subjectivité, '+chapter});
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body));
+    const revised=reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
