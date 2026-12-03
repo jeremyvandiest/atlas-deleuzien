@@ -1491,15 +1491,1194 @@
     ]
   }
 });
+  Object.assign(lockedMaps,{
+  "work-es": {
+    "source": "Empirisme et subjectivité · Tableau génétique et guide de lecture, version finale, §2–3, p. 2–4 (formulations condensées ; exemples et pages de l’édition de travail conservés)",
+    "lead": "Deux branches convergent dans une genèse du sujet : croire (entendement) et inventer (passions). L’imagination explique rétrospectivement les artifices du chapitre II ; l’habitude revient comme structure temporelle du sujet.",
+    "tables": [
+      {
+        "caption": "Les quatorze moments de la constitution — tableau génétique",
+        "cols": [
+          "Moment",
+          "Mécanisme",
+          "Principe",
+          "Exemple du texte",
+          "Produit",
+          "Qualité du sujet"
+        ],
+        "rows": [
+          [
+            [
+              "1 · Esprit avant toute nature (I)",
+              "Flux libre des perceptions, sans lien nécessaire.",
+              "Atomisme : séparabilité et distinction.",
+              "Collection sans album, pièce sans théâtre (p. 3).",
+              "Collection d’idées séparées.",
+              "Indifférence, fantaisie."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "2 · Entendement (I)",
+              "Certaines idées en entraînent régulièrement d’autres.",
+              "Contiguïté, ressemblance, causalité ; relations extérieures.",
+              "Transition facile d’une idée à l’autre (p. 6).",
+              "Idées générales, substance/mode, relations.",
+              "Régularité."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "3 · Croyance causale (I)",
+              "Transfert de vivacité de l’impression à l’idée par habitude.",
+              "Habitude, autre principe que l’expérience.",
+              "César est mort, Rome a existé (p. 10).",
+              "Attente, inférence.",
+              "Dépassement du donné passivement subi."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "4 · Sympathie et partialité (II)",
+              "Communication des affections, limitée par les circonstances vives.",
+              "Sympathie naturelle et partiale.",
+              "L’homme est moins égoïste que partial (p. 24).",
+              "Générosité limitée aux proches.",
+              "Partialité : société impossible en l’état."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "5 · Justice comme schème (II)",
+              "Intégration artificielle des intérêts qui s’excluent.",
+              "Utilité et invention, non contrat.",
+              "Javelot planté sur la porte d’une cité abandonnée (p. 38).",
+              "Propriété, convention.",
+              "Invention."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "6 · Règles générales (II)",
+              "Extension puis réflexion correctrice.",
+              "Utilité et imagination.",
+              "Justice, gouvernement, commerce (p. 46).",
+              "Stabilité de la possession, loyalisme, prospérité.",
+              "Généralité corrigée."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "7 · Pouvoir de l’imagination (III)",
+              "La passion s’imagine, l’imagination se passionne.",
+              "La règle est possible.",
+              "Jugement esthétique sur un homme en prison (p. 50).",
+              "Goût, jugement esthétique et moral.",
+              "Jeu de l’imagination ; préjugé possible."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "8 · Limites de la croyance (III)",
+              "Probabilité philosophique / non philosophique.",
+              "Conformité maintenue à l’expérience.",
+              "Stéréotypes nationaux (p. 7, 67).",
+              "Dissipation des préjugés, fiction corrigible.",
+              "Prudence ou autodestruction de l’entendement isolé."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "9 · Dieu et Monde (IV)",
+              "Réflexion des passions et causalité dans la fantaisie.",
+              "Superstition / finalité pensée, non connue.",
+              "Service immédiat recherché par l’idolâtre (p. 73).",
+              "Idole / Dieu comme cause pensée.",
+              "Débordement : passion et connaissance se rejoignent."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "10 · Monde comme fiction devenue principe (IV)",
+              "La fiction s’oppose comme principe aux principes d’association.",
+              "Existence continue et distincte des corps.",
+              "Objet uni fictif comblant les intervalles (p. 82).",
+              "Monde comme Idée, fiction non corrigible.",
+              "Démence : embrassement de principes contraires (p. 86)."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "11 · Sujet comme synthèse (V)",
+              "Croire et inventer.",
+              "Association et passion conjuguées.",
+              "Croire et inventer : ce que fait le sujet (p. 91).",
+              "Sujet empirique / nature humaine.",
+              "Synthèse passive et pratique."
+            ],
+            [
+              "4.",
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "12 · Sujet temporel (V)",
+              "Habitude : synthèse du passé dans le présent, ouverture de l’avenir.",
+              "Accoutumance.",
+              "Guide de la vie humaine (p. 103).",
+              "Synthèse pratique du temps.",
+              "Attente, sujet comme durée."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "13 · Principes et circonstance (V–VI)",
+              "Passions directes et indirectes ; rôle sélectif et constituant des principes.",
+              "Impressions de réflexion issues de sensations choisies.",
+              "Agrippine, Néron et vengeance (p. 147).",
+              "Science du particulier.",
+              "Individuation par la circonstance."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "14 · Finalité (conclusion)",
+              "Concordance contingente des principes du sujet et des pouvoirs du donné.",
+              "Accord pensé, non connu, nature humaine/Nature.",
+              "Philosophie comme théorie de ce que nous faisons (p. 152).",
+              "Possibilité de croire et d’agir.",
+              "Accord sans nécessité."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Les deux branches de la constitution du sujet",
+        "cols": [
+          "Branche",
+          "Opérations"
+        ],
+        "rows": [
+          [
+            [
+              "Entendement",
+              "Donné → association → habitude → croyance."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "Passions",
+              "Donné → passion → sympathie → partialité → artifice → institution."
+            ],
+            [
+              "4."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Croire + inventer = être sujet. La branche pratique présuppose déjà le pouvoir de l’imagination explicité au chapitre III ; le moment 12 radicalise le moment 3."
+  },
+  "work-foucault": {
+    "source": "Foucault · Matrice intégrée V3 LOCK, §0",
+    "lead": "Savoir, pouvoir et subjectivation sont trois axes irréductibles reliés par le dehors ; le sujet ne préexiste pas aux formes, forces et plis.",
+    "tables": [
+      {
+        "caption": "Architecture générale",
+        "cols": [
+          "Bloc",
+          "Concepts",
+          "Question"
+        ],
+        "rows": [
+          [
+            [
+              "I · Archiviste",
+              "Énoncé, rareté, régularité, archive, formation discursive.",
+              "Que peut-on dire dans une époque et selon quelles règles ?"
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "II · Strates / savoir",
+              "Visible, énonçable, lumière, langage.",
+              "Comment une formation historique distribue-t-elle voir et parler ?"
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "III · Cartographe / pouvoir",
+              "Forces, diagramme, stratégie, intégration.",
+              "Qu’est-ce qu’un pouvoir irréductible à l’État, à la loi et à la répression ?"
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "IV · Dehors / résistance",
+              "Ligne du dehors, singularités, vie.",
+              "Comment les forces excèdent-elles toujours les formes constituées ?"
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "V · Subjectivation",
+              "Pli, rapport à soi, quatre plis.",
+              "Comment un dedans peut-il se former sans sujet préalable ?"
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "VI · Coda historique",
+              "Forme-Dieu, forme-Homme, forme-Surhomme ?",
+              "Comment les compositions de forces produisent-elles des formes historiques ?"
+            ],
+            [
+              "7."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Ligne du dehors → forces / singularités → diagramme / pouvoir → actualisation dans les strates (visible et énonçable) ; simultanément, le dehors peut se plier en rapport à soi (subjectivation)."
+  },
+  "work-artaud-theatre": {
+    "source": "Guide Atlas existant, §1–13",
+    "lead": "La trajectoire du guide : rendre au théâtre une efficacité réelle sur la vie et la sensibilité.",
+    "tables": [
+      {
+        "caption": "Carte d’orientation — trajectoire déjà présente dans le guide",
+        "cols": [
+          "Moment",
+          "Opération"
+        ],
+        "rows": [
+          [
+            [
+              "Culture séparée",
+              "Retrouver la fonction vivante du théâtre."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Crise / peste",
+              "Révéler les forces latentes ; modèle poétique, non théorie médicale."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Langage de scène",
+              "Mise en scène, hiéroglyphe, vibration : les signes agissent."
+            ],
+            [
+              "3.",
+              "4.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Double",
+              "Dépasser la copie et la représentation."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Chefs-d’œuvre",
+              "Défixer les formes."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Cruauté",
+              "Rigueur consciente, non sadisme."
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Programme technique",
+              "Transformer le dispositif et matérialiser la pensée."
+            ],
+            [
+              "8.",
+              "9."
+            ]
+          ],
+          [
+            [
+              "Mythe / homme total",
+              "Composer forces et événements."
+            ],
+            [
+              "11."
+            ]
+          ],
+          [
+            [
+              "Athlétisme affectif",
+              "Travailler le souffle et l’affect ; retrouver les limites."
+            ],
+            [
+              "12.",
+              "13."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Culture séparée → crise → langage de scène → double → défixation → cruauté → programme technique → mythe → athlétisme affectif."
+  },
+  "work-royaumont": {
+    "source": "Guide Atlas existant, Architecture du volume",
+    "lead": "Un champ de confrontations, non une doctrine commune. Les contradictions entre lectures font partie de la machine.",
+    "tables": [
+      {
+        "caption": "Architecture agonistique du volume",
+        "cols": [
+          "Partie",
+          "Problèmes"
+        ],
+        "rows": [
+          [
+            [
+              "Ouverture",
+              "Trois métamorphoses : détruire les valeurs puis créer de nouvelles évaluations."
+            ],
+            [
+              "Ouverture — Martial Gueroult : les Trois Métamorphoses"
+            ]
+          ],
+          [
+            [
+              "I · L’homme et le monde",
+              "Béatitude, monde, ordre/désordre, nihilisme."
+            ],
+            [
+              "L’homme et le monde selon Nietzsche"
+            ]
+          ],
+          [
+            [
+              "II · Confrontations",
+              "Textes, littérature, Dostoïevski, art, interprétation."
+            ],
+            [
+              "Confrontations"
+            ]
+          ],
+          [
+            [
+              "III · Expériences et concepts",
+              "Vérité, valeur, intensité, éternel retour."
+            ],
+            [
+              "Expériences et concepts"
+            ]
+          ],
+          [
+            [
+              "Conclusion Deleuze",
+              "Sélection et redistribution des acquis du colloque."
+            ],
+            [
+              "Ce que Deleuze extrait du colloque"
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Interventions, discussions, confrontations et sélection deleuzienne : garder les régimes locaux distincts. Les discussions non publiées ne sont pas reconstituées."
+  },
+  "work-spinoza": {
+    "source": "Guide Atlas existant, §3 Architecture — descente ontologique et remontée éthique",
+    "lead": "Deux mouvements inverses et complémentaires sur un même plan d’immanence.",
+    "tables": [
+      {
+        "caption": "Mouvement I · Expression",
+        "cols": [
+          "Niveau",
+          "Fonction"
+        ],
+        "rows": [
+          [
+            [
+              "Nature",
+              "Une substance absolument infinie."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "Attributs",
+              "Différences qualitatives réellement distinctes."
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Modes",
+              "Production immanente des modifications."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Individus",
+              "Essence intensive + rapport + parties extensives."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Rencontres",
+              "Effectuation variable du pouvoir d’être affecté."
+            ],
+            [
+              "7.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "Affects",
+              "Variation vécue de la puissance."
+            ],
+            [
+              "8."
+            ]
+          ]
+        ]
+      },
+      {
+        "caption": "Mouvement II · Activation",
+        "cols": [
+          "Niveau",
+          "Fonction"
+        ],
+        "rows": [
+          [
+            [
+              "Joies passives",
+              "Sélectionner des rencontres qui composent."
+            ],
+            [
+              "10."
+            ]
+          ],
+          [
+            [
+              "Notions communes",
+              "Comprendre les lois réelles de composition."
+            ],
+            [
+              "10."
+            ]
+          ],
+          [
+            [
+              "Affects actifs",
+              "Devenir davantage cause adéquate."
+            ],
+            [
+              "10."
+            ]
+          ],
+          [
+            [
+              "Idée de Dieu",
+              "Porter la raison jusqu’à sa limite propre."
+            ],
+            [
+              "11."
+            ]
+          ],
+          [
+            [
+              "Essences singulières",
+              "Troisième genre et connaissance intuitive."
+            ],
+            [
+              "11."
+            ]
+          ],
+          [
+            [
+              "Béatitude",
+              "La puissance devient expression active de l’essence."
+            ],
+            [
+              "11."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "L’ontologie descend jusqu’aux rencontres ; l’éthique remonte des rencontres vers l’adéquation. Deux directions d’un seul plan d’immanence."
+  },
+  "work-foucault-archeologie": {
+    "source": "Guide Atlas existant, §0–8",
+    "lead": "Décrire les règles historiques des pratiques discursives sans présupposer une origine cachée.",
+    "tables": [
+      {
+        "caption": "Chaîne de nécessité — carte du guide",
+        "cols": [
+          "Moment",
+          "Opération"
+        ],
+        "rows": [
+          [
+            [
+              "Unités reçues",
+              "Suspendre les unités dont la formation doit être expliquée."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Formation discursive",
+              "Dégager une régularité de dispersion : objets, modalités énonciatives, concepts, stratégies."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "Énoncé",
+              "Décrire une fonction, non une phrase minimale."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Rareté, extériorité, cumul",
+              "Corriger le modèle de l’interprétation."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "Archive",
+              "Positivité, a priori historique, règles de distribution et transformation."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Description archéologique",
+              "Ne pas revenir à une origine supposée."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Changement",
+              "Décrire les transformations sans continuité totale ni rupture magique."
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Science et savoir",
+              "Situer les seuils de scientificité dans un champ plus vaste."
+            ],
+            [
+              "8."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Suspendre les unités → décrire les dispersions → règles de formation → énoncé → archive et transformations → savoir et seuils de scientificité."
+  },
+  "work-ao": {
+    "source": "Guide Atlas existant, §0 La machine entière",
+    "lead": "Six problèmes articulés, non une simple chaîne de mots.",
+    "tables": [
+      {
+        "caption": "Les six problèmes de la machine",
+        "cols": [
+          "Mouvement",
+          "Question",
+          "Opération"
+        ],
+        "rows": [
+          [
+            [
+              "Production désirante",
+              "Comment le désir produit-il ?",
+              "Flux, coupures, objets partiels ; le sujet apparaît comme résidu des intensités."
+            ],
+            [
+              "1.",
+              "2."
+            ]
+          ],
+          [
+            [
+              "Anti-production",
+              "Pourquoi la production semble-t-elle venir d’une surface improductive ?",
+              "CsO : répulsion, attraction, enregistrement ; appropriation."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Œdipe",
+              "Comment une production multiple devient-elle papa-maman-moi ?",
+              "Usages transcendants des synthèses ; rabattement sur la famille."
+            ],
+            [
+              "4.",
+              "5."
+            ]
+          ],
+          [
+            [
+              "Socius",
+              "Pourquoi cette déformation a-t-elle une histoire ?",
+              "Terre : codage ; Despote : surcodage ; Capital : décodage et axiomatique."
+            ],
+            [
+              "7.",
+              "8."
+            ]
+          ],
+          [
+            [
+              "Capitalisme",
+              "Pourquoi libérer les flux oblige-t-il à les retenir ?",
+              "Reterritorialisations, famille privée ; limite de la déterritorialisation."
+            ],
+            [
+              "9.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Schizoanalyse",
+              "Comment analyser sans nouvelle transcendance ?",
+              "Désœdipianiser, retrouver les machines, cartographier les investissements sociaux."
+            ],
+            [
+              "11.",
+              "12.",
+              "13."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Production sociale et désirante : une même production saisie sous deux régimes."
+  },
+  "work-bacon": {
+    "source": "Guide Atlas existant, §0 Une machine picturale",
+    "lead": "Sortir de la narration sans couper la peinture de la sensation.",
+    "tables": [
+      {
+        "caption": "Neuf opérations de la machine picturale",
+        "cols": [
+          "Moment",
+          "Question",
+          "Opération"
+        ],
+        "rows": [
+          [
+            [
+              "Figure",
+              "Comment rompre avec la narration ?",
+              "Isoler la Figure par le rond, la piste, le cube ou le rail."
+            ],
+            [
+              "1."
+            ]
+          ],
+          [
+            [
+              "Sensation",
+              "Que peint la Figure ?",
+              "Corps de sensation : sentant et senti, pluralité de niveaux."
+            ],
+            [
+              "2."
+            ]
+          ],
+          [
+            [
+              "CsO",
+              "Quel corps porte ces niveaux ?",
+              "Onde, seuils, gradients, organes transitoires."
+            ],
+            [
+              "3."
+            ]
+          ],
+          [
+            [
+              "Forces",
+              "Pourquoi la Figure se déforme-t-elle ?",
+              "Rendre visibles les forces invisibles qui agissent sur le corps."
+            ],
+            [
+              "4."
+            ]
+          ],
+          [
+            [
+              "Rythme",
+              "Qu’est-ce qui compose les niveaux ?",
+              "Vibration, résonance, amplitude dans le triptyque."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Diagramme",
+              "Comment peindre sur une toile déjà pleine de clichés ?",
+              "Hasard manipulé, marques asignifiantes, possibilités de fait."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Modulation",
+              "Comment la ressemblance revient-elle sans copie ?",
+              "Ressemblance produite par des moyens non ressemblants ; variation continue."
+            ],
+            [
+              "7."
+            ]
+          ],
+          [
+            [
+              "Couleur",
+              "Comment se compose l’espace ?",
+              "Aplat, Figure, contour ; rapports différentiels, chaud/froid."
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "Haptique",
+              "Que devient le rapport œil/main ?",
+              "La puissance manuelle est reprise dans une vision rapprochée."
+            ],
+            [
+              "8.",
+              "9."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Figure → sensation → corps intensif → forces → rythme → diagramme → modulation → couleur → haptique. Le diagramme ne constitue pas le tableau entier."
+  },
+  "work-baudrillard": {
+    "source": "Guide Atlas existant, Les circuits formels et carte des 18 chapitres",
+    "lead": "Les essais communiquent par reprises, variations et passages à la limite, non par déduction linéaire.",
+    "tables": [
+      {
+        "caption": "Sept circuits formels",
+        "cols": [
+          "Circuit",
+          "Opération",
+          "Réapparitions"
+        ],
+        "rows": [
+          [
+            [
+              "Mort du référent / résurrection simulée",
+              "Conserver ou surproduire le référent comme signe de réalité.",
+              "Tasaday/Ramsès, Disneyland, histoire rétro, Beaubourg."
+            ],
+            [
+              "La précession des simulacres",
+              "L’histoire : un scénario rétro"
+            ]
+          ],
+          [
+            [
+              "Surenchère / saturation / réversion",
+              "Au-delà d’un seuil, le plus détruit la différence qui le rend possible.",
+              "Hyperréel, information, publicité, hologramme, valeur."
+            ],
+            [
+              "L’implosion du sens dans les media",
+              "Publicité absolue, publicité zéro"
+            ]
+          ],
+          [
+            [
+              "Distance / transparence / implosion",
+              "Le code réduit l’écart jusqu’à l’absorption des pôles.",
+              "Médium/message, clone/double, hologramme, nihilisme."
+            ],
+            [
+              "Clone story",
+              "Hologrammes"
+            ]
+          ],
+          [
+            [
+              "Explosion / implosion / dissuasion",
+              "Sécurité, programmation et saturation neutralisent l’explosion.",
+              "Nucléaire, Beaubourg, media, hypermarché."
+            ],
+            [
+              "China Syndrome",
+              "L’effet Beaubourg. Implosion et dissuasion"
+            ]
+          ],
+          [
+            [
+              "Sens / information / opérationnalité",
+              "Circulation, réponse, test et fonctionnement prévalent.",
+              "Media, hypermarché, publicité, clonage."
+            ],
+            [
+              "L’implosion du sens dans les media",
+              "Hypermarché et hypermarchandise"
+            ]
+          ],
+          [
+            [
+              "Altérité / intégration / indifférence",
+              "Absorber et recycler les marges jusqu’à rendre le système résiduel.",
+              "Bêtes, reste, social, valeur, nihilisme."
+            ],
+            [
+              "Les bêtes. Territoire et métamorphoses",
+              "Le reste"
+            ]
+          ],
+          [
+            [
+              "Défi / réversion / séduction",
+              "Pousser le système à répondre à sa logique ; possibilité de neutralisation.",
+              "Bêtes, reste, cadavre, nihilisme."
+            ],
+            [
+              "Le cadavre en spirale",
+              "Sur le nihilisme"
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Les circuits se croisent et se renversent ; les dix-huit essais restent autonomes.",
+    "extra": [
+      [
+        "Carte intégrale des 18 chapitres",
+        "Accéder aux 18 chapitres"
+      ]
+    ]
+  },
+  "work-pli": {
+    "source": "Guide Atlas existant, §2–3",
+    "lead": "Une opération, le pli, change de régime dans la matière, l’âme, l’événement, la perception et l’harmonie.",
+    "tables": [
+      {
+        "caption": "Chaîne directrice — neuf opérations",
+        "cols": [
+          "Opération",
+          "Concepts"
+        ],
+        "rows": [
+          [
+            [
+              "Plier",
+              "Matière, ressort, organisme, texture."
+            ],
+            [
+              "3.",
+              "4."
+            ]
+          ],
+          [
+            [
+              "Infléchir",
+              "Singularité, variation, courbure."
+            ],
+            [
+              "5."
+            ]
+          ],
+          [
+            [
+              "Exprimer",
+              "Objectile, point de vue, superjet, monade."
+            ],
+            [
+              "5.",
+              "6."
+            ]
+          ],
+          [
+            [
+              "Inclure",
+              "Monde entier, département clair, fond obscur."
+            ],
+            [
+              "6."
+            ]
+          ],
+          [
+            [
+              "Événementialiser",
+              "Prédicat, raison suffisante, séries, compossibilité."
+            ],
+            [
+              "8.",
+              "10."
+            ]
+          ],
+          [
+            [
+              "Individuer",
+              "Singularités pré-individuelles, convergence, indiscernables."
+            ],
+            [
+              "9."
+            ]
+          ],
+          [
+            [
+              "Percevoir",
+              "Petites perceptions, rapports différentiels, clair."
+            ],
+            [
+              "11."
+            ]
+          ],
+          [
+            [
+              "Incarner",
+              "Corps, organes, appartenances, vinculum."
+            ],
+            [
+              "12."
+            ]
+          ],
+          [
+            [
+              "Harmoniser",
+              "Spontanéité, concertation, musique, Néo-baroque."
+            ],
+            [
+              "13.",
+              "14."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Pli → inflexion → variation → objectile → point de vue → superjet → monade → inclusion → monde → événement → perception → corps → harmonie → Néo-baroque."
+  },
+  "work-cc": {
+    "source": "Guide Atlas existant, Carte des 17 chapitres",
+    "lead": "L’écriture travaille la vie, la langue et la pensée. Les ensembles fonctionnels ne sont pas des parties écrites par Deleuze.",
+    "tables": [
+      {
+        "caption": "Quatre ensembles couvrant les dix-sept chapitres",
+        "cols": [
+          "Chapitres",
+          "Trajectoire",
+          "Opérations"
+        ],
+        "rows": [
+          [
+            [
+              "I–IV · Processus",
+              "Vie → procédé → langage → imperceptible",
+              "I Littérature et vie ; II Wolfson ; III Carroll ; IV Film."
+            ],
+            [
+              "1.",
+              "2.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "V–VIII · Évaluer",
+              "Kant → typologie → Masoch → Whitman",
+              "V Kant ; VI Nietzsche/Saint Paul/Lawrence ; VII Masoch ; VIII Whitman."
+            ],
+            [
+              "7.",
+              "6.",
+              "11."
+            ]
+          ],
+          [
+            [
+              "IX–XII · Cartographier / formuler",
+              "Trajets → Bartleby → langue → Nietzsche",
+              "IX Ce que les enfants disent ; X Bartleby ; XI Jarry/Heidegger ; XII Ariane."
+            ],
+            [
+              "4.",
+              "5.",
+              "3."
+            ]
+          ],
+          [
+            [
+              "XIII–XVII · Limites / éthique",
+              "Bégaiement → affects → anti-jugement → immanence",
+              "XIII Bégaya-t-il ; XIV Lawrence ; XV En finir avec le jugement ; XVI Platon ; XVII Spinoza."
+            ],
+            [
+              "3.",
+              "8.",
+              "9.",
+              "10.",
+              "11."
+            ]
+          ]
+        ]
+      }
+    ],
+    "chain": "Détecter les symptômes, faire passer dans des devenirs, mettre la langue en variation, atteindre son dehors, produire visions et auditions, fabuler."
+  }
+});
   function restoreLockedMap(page,html,headings,supplement){
     const map=lockedMaps[page];if(!map)return null;
     const id='a1-lock-'+page;
-    const at=prefix=>headings.find(h=>h.title.startsWith(prefix+' '));
+    // Les liens automatiques du glossaire peuvent insérer des espaces dans les titres.
+    const normalize=s=>String(s).normalize('NFC').replace(/[’‘ʼ]/g,"'").replace(/\s+/g,'').toLocaleLowerCase('fr');
+    const at=prefix=>headings.find(h=>h.title===prefix||h.title.startsWith(prefix+' '))||headings.find(h=>normalize(h.title)===normalize(prefix));
+    if(page==='work-es'){
+      const momentPattern=/<article class="moment"><div class="moment-head"><div class="moment-no">(\d+)<\/div>/g;
+      const numbers=[...html.matchAll(momentPattern)].map(m=>Number(m[1]));
+      if(numbers.length===14&&new Set(numbers).size===14&&numbers.every(n=>n>=1&&n<=14)){
+        html=html.replace(momentPattern,(m,n)=>m.replace('<article class="moment">','<article class="moment" id="a1-es-moment-'+n+'">'));
+        for(const n of numbers)headings.push({title:'Moment '+n,id:'a1-es-moment-'+n});
+        html=html.replace(/(<article class="moment" id="a1-es-moment-\d+">)/g,'$1<button type="button" class="a1matrix-back" data-a1-anchor="'+id+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Retour à la carte-mère</button>');
+      }
+    }
     const jump=(h,label)=>'<button type="button" class="a1matrix-jump" data-a1-anchor="'+safe(h.id)+'" aria-label="'+safe(h.title)+'" onclick="document.getElementById(this.dataset.a1Anchor)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label||h.title)+'</button>';
     const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
     if(prefixes.some(x=>!at(x)))return null;
     const targets=new Set(prefixes.map(x=>at(x).id));
-    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+refs.map(p=>jump(at(p),'§ '+p.replace(/\.$/,''))).join('')+'</div></th>'+cells.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. Sur petit écran, le tableau se parcourt horizontalement.</p>'+map.tables.map(table).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
