@@ -4644,7 +4644,14 @@
   };
   function addReadingStops(page,html,headings){
     if(!a1ReadingStops[page])return html;
-    const stops=a1ReadingStops[page].map(([label,prefix])=>[label,headings.find(h=>h.title.startsWith(prefix))?.id]).filter(x=>x[1]);
+    const sectionNumber=title=>title.match(/^\s*(\d+)\s*\./)?.[1];
+    // Un lien automatique peut séparer un terme de sa ponctuation dans le titre.
+    // Les numéros de sections sont stables, indépendamment du balisage du glossaire.
+    const stops=a1ReadingStops[page].map(([label,prefix])=>{
+      const number=sectionNumber(prefix);
+      const target=headings.find(h=>number?sectionNumber(h.title)===number:h.title===prefix);
+      return [label,target?.id];
+    }).filter(x=>x[1]);
     if(stops.length!==a1ReadingStops[page].length)return html;
     const id=page==='work-nietzsche'?'a1-nietzsche-matrix':'a1-lock-'+page;
     const nav='<nav class="a1-reading-stops" aria-label="Accès direct aux lectures"><p><b>Choisir sa lecture.</b> Explore d’abord la carte-mère, puis ouvre directement le niveau qui t’intéresse. Tu peux reprendre les autres passages à ton rythme.</p><div>'+stops.map(([label,target])=>'<button type="button" class="a1-reading-stop" data-a1-reading-target="'+safe(target)+'" onclick="document.getElementById(this.dataset.a1ReadingTarget)?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label)+'</button>').join('')+'</div></nav>';
