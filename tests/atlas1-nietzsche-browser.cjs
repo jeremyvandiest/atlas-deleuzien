@@ -11,13 +11,18 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>window.ATLAS1_PEDAGOGY_STATUS?.wrapped>0);
   await page.evaluate(()=>go('work-nietzsche'));
   await page.locator('.a1matrix-table').waitFor();
-  assert.equal(await page.locator('[data-a1-revision^="nietzsche-"]').count(),7);
-  for(const n of [4,5,6,7,8,9,10]){
+  assert.equal(await page.locator('[data-a1-revision^="nietzsche-"]').count(),17);
+  for(const n of Array.from({length:17},(_,i)=>i+4)){
     const body=page.locator('[data-a1-revision="nietzsche-'+n+'"]');
     assert.ok(await body.isVisible());
-    assert.equal(await body.locator('p').count(),3);
+    assert.ok(await body.locator('p').count()>=2);
   }
   assert.ok((await page.locator('[data-a1-revision="nietzsche-6"]').innerText()).includes('génétique'));
+  assert.ok((await page.locator('[data-a1-revision="nietzsche-13"]').innerText()).includes('raison de connaître'));
+  assert.ok((await page.locator('[data-a1-revision="nietzsche-16"]').innerText()).includes('ontologique'));
+  assert.ok((await page.locator('.a1matrix-card').innerText()).includes('Lis une ligne de gauche à droite'));
+  assert.ok((await page.locator('.main').innerText()).includes('Kant demande à quelles conditions'));
+  assert.ok((await page.locator('.main').innerText()).includes('Grande santé et normalité'));
   assert.equal(await page.locator('.a1matrix-table thead th').count(),6);
   assert.equal(await page.locator('.a1matrix-active tr').count(),3);
   assert.equal(await page.locator('.a1matrix-reactive tr').count(),4);
