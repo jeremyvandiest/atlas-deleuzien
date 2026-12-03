@@ -47,8 +47,8 @@
 .a1matrix-reactive .a1matrix-type,.a1matrix-reactive .a1matrix-quality{background:#efdcd6;color:#713d33}
 .a1matrix-quality{font-weight:750}
 .a1matrix-table .term-link{color:#254d56;white-space:normal;overflow-wrap:anywhere}
-.a1matrix-jump,.a1matrix-back{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px;text-align:left;white-space:normal}
-.a1matrix-jump:focus-visible,.a1matrix-back:focus-visible{outline:2px solid #346875;outline-offset:2px}
+.a1matrix-jump,.a1matrix-back,#a1-lock-work-es .a1hume-view-btn{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.3 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px;text-align:left;white-space:normal}
+.a1matrix-jump:focus-visible,.a1matrix-back:focus-visible,#a1-lock-work-es .a1hume-view-btn:focus-visible{outline:2px solid #346875;outline-offset:2px}
 .a1matrix-table .a1matrix-jump{display:block;margin-top:8px;min-height:36px}
 .a1matrix-outline{margin:18px 0;padding-top:12px;border-top:1px solid #cfc9bd}
 .a1matrix-outline h4{font:600 17px/1.35 Georgia,serif;color:#29474c;margin:0 0 8px}
@@ -79,3 +79,16 @@
 .a1matrix-standard th[scope="row"]{position:sticky;left:0;z-index:1;background:inherit;box-shadow:1px 0 0 #cfc9bd}
 .a1matrix-standard thead th:first-child{position:sticky;left:0;z-index:2}
 @media(max-width:600px){.a1matrix-standard.a1matrix-cols-4{min-width:800px}.a1matrix-standard.a1matrix-cols-6{min-width:1180px}}
+
+/* Hume uniquement : lire le même tableau ligne par ligne sans perdre les cellules ni les renvois. */
+#a1-lock-work-es .a1hume-view{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#a1-lock-work-es .a1hume-view [aria-pressed="true"]{background:#263f46;color:#fff7e6;border-color:#263f46}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6{display:block;width:100%;min-width:0;table-layout:auto}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 caption{display:block;width:100%}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody{display:block;padding:8px}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tr{display:block;border:1px solid #cfc9bd;border-radius:8px;margin:0 0 12px;overflow:hidden}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody th,#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td{display:block;width:100%;min-width:0;position:static;box-shadow:none;border:0;border-bottom:1px solid #cfc9bd}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody th{background:#263f46;color:#fff7e6}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td::before{content:attr(data-hume-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td:last-child{border-bottom:0}
