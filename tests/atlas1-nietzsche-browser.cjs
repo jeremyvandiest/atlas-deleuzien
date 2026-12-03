@@ -94,7 +94,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const route of ['author-kant','author-bergson','author-leibniz','author-hegel','author-schopenhauer','author-klossowski','author-spinoza','author-foucault']){
     await page.evaluate(r=>go(r),route);
-    await page.locator('.main h3').filter({hasText:'Nietzsche —'}).waitFor();
+    await page.locator('.main h3').filter({hasText:/^Nietzsche — /}).waitFor();
   }
   for(const route of ['interlude-french-theory','interlude-psy','interlude-struct']){
     await page.evaluate(r=>go(r),route);
