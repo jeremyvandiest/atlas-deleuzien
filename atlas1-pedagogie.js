@@ -5037,7 +5037,311 @@
   }
 
 
+  // Bergson V10.97 : repères de lecture issus du guide §§1, 10–12 ; exemples éditoriaux.
+  const bergsonEditorial={
+  "author": {
+    "2": [
+      "Avant de répondre, examiner la question",
+      "Si l’on demande pourquoi une situation n’est pas ordonnée, on suppose déjà qu’un ordre précis devait exister. Bergson invite à examiner cette présupposition : ce que nous nommons désordre peut être un autre ordre. L’intuition intervient dans la construction du problème, non comme un pressentiment.",
+      "I"
+    ],
+    "4": [
+      "Écouter une mélodie",
+      "Chaque note transforme le sens de celles qui précèdent. Les secondes mesurées restent homogènes, mais la succession vécue change de qualité. Cette expérience aide à saisir la durée sans la réduire à une impression privée : chez Deleuze, le problème s’étend au mouvement et aux choses.",
+      "II"
+    ],
+    "5": [
+      "Deux façons d’être multiple",
+      "Dix objets peuvent être comptés séparément ; les moments d’une mélodie se pénètrent et ne gardent pas le même sens lorsqu’on les isole. Une multiplicité qualitative est divisible, mais cette division change sa nature.",
+      "II"
+    ],
+    "6": [
+      "Exister n’est pas agir",
+      "Dans cette ontologie, le présent est ce qui agit et le passé ce qui ne commande plus immédiatement l’action. L’inactivité du passé ne signifie pas son inexistence. C’est une thèse philosophique de Bergson relue par Deleuze, non une description expérimentale du stockage neuronal.",
+      "III"
+    ],
+    "8": [
+      "Reconnaître n’est pas conserver une photographie",
+      "Bergson distingue les conditions corporelles de la reconnaissance de l’existence virtuelle du passé. Le cerveau intervient dans la sélection et l’insertion du souvenir dans l’action. Ne pas convertir cette distinction philosophique en négation des mécanismes cérébraux de la mémoire.",
+      "III"
+    ],
+    "9": [
+      "Pourquoi séparer puis réunir ?",
+      "La division distingue les tendances confondues dans une expérience. Le recoupement rend ensuite raison de leur coexistence. Le monisme du virtuel n’annule donc pas la division méthodique ; il prépare la compréhension des différences effectivement produites.",
+      "I, IV–V"
+    ],
+    "10": [
+      "Une distinction de plans",
+      "Le Temps unique est une thèse philosophique de coexistence virtuelle, non l’affirmation que toutes les horloges doivent indiquer la même durée ni une réfutation des résultats physiques de la relativité.",
+      "IV"
+    ],
+    "11": [
+      "Ne pas confondre deux modèles du nouveau",
+      "On peut imaginer après coup qu’une œuvre achevée aurait toujours été possible. Mais son invention a transformé le problème dont elle est issue. Le virtuel n’est pas cette image rétrospective du résultat : son actualisation est productrice de différences.",
+      "V"
+    ],
+    "12": [
+      "La divergence est une production",
+      "Une tendance ne se distribue pas nécessairement en exemplaires du même modèle. Elle peut donner lieu à des directions hétérogènes. Chez Bergson, instinct et intelligence illustrent cette divergence ; chez Deleuze, le schème devient un opérateur plus général de la genèse.",
+      "V"
+    ],
+    "16": [
+      "L’émotion peut engendrer une pensée",
+      "Une émotion créatrice n’est pas seulement une réaction à une représentation déjà constituée : elle peut faire naître une nouvelle manière de penser et d’agir. L’ouverture morale ne se réduit ni à une émotion intense ni à la simple extension quantitative d’un groupe.",
+      "V"
+    ],
+    "18": [
+      "Héritage et transformation",
+      "Deleuze ne se contente pas d’adopter la durée. Il reconstruit les conditions de l’expérience réelle, la multiplicité et l’actualisation, puis les transforme notamment dans Différence et répétition. Il faut distinguer ces réélaborations de l’exposé de Bergson.",
+      "I–V"
+    ]
+  },
+  "work": {
+    "1": [
+      "Le fil conducteur",
+      "Lis le livre comme une enquête : une méthode de distinction conduit à une ontologie du virtuel, qui doit ensuite expliquer la création du nouveau. Les cinq chapitres ne sont pas cinq définitions juxtaposées.",
+      "I–V"
+    ],
+    "3": [
+      "Quatre opérations, pas quatre doctrines",
+      "Diviser le mixte, prolonger ses tendances, les faire coexister virtuellement, puis expliquer leur différenciation actuelle. La difficulté est de comprendre comment la dernière opération engendre les différences que la première a distinguées.",
+      "I, IV–V"
+    ],
+    "4": [
+      "Deux sortes de mauvais problèmes",
+      "Un problème inexistant repose sur une fausse priorité du négatif ; un problème mal posé confond des tendances de nature différente. L’intuition ne choisit pas arbitrairement une question : elle éprouve son découpage du réel.",
+      "I"
+    ],
+    "5": [
+      "Expérience de lecture",
+      "Compare la durée d’une mélodie à son minutage. Le minutage est utile, mais il ne restitue pas la manière dont les notes se transforment mutuellement. Cette différence donne accès à la distinction entre multiplicité numérique et qualitative.",
+      "II"
+    ],
+    "6": [
+      "Deux chapitres à ne pas confondre",
+      "Le chapitre III porte sur le passé virtuel et l’actualisation du souvenir. Le chapitre IV étend la question à la coexistence des rythmes et à l’unité du Temps. Le cône ne représente pas des cases de souvenirs dans le cerveau ; les niveaux sont des degrés de contraction du passé.",
+      "III–IV"
+    ],
+    "7": [
+      "Le résultat ne préexiste pas comme modèle",
+      "La réalisation d’un possible est pensée sur le modèle de la ressemblance ; l’actualisation produit des directions différentes. Le dernier chapitre relie ainsi vie, divergence, intelligence et ouverture créatrice. L’élan vital ne doit pas être pris pour un mécanisme biologique mesurable.",
+      "V"
+    ],
+    "8": [
+      "Trois limites de lecture",
+      "Ne pas identifier virtuel et imaginaire, Temps unique et temps universel des horloges, ou émotion créatrice et simple intensité affective. Ces distinctions sont indispensables pour passer du vocabulaire à l’argument.",
+      "III–V"
+    ]
+  },
+  "links": {
+    "author-hume": [
+      "Comparaison",
+      "L’habitude humienne explique la formation d’attentes à partir des répétitions. La mémoire bergsonienne porte sur le mode d’être du passé. Deleuze articulera ces deux héritages sans confondre contraction de l’habitude et coexistence du passé pur."
+    ],
+    "author-kant": [
+      "Déplacement",
+      "Kant recherche les conditions de possibilité de l’expérience ; Bergson, dans la lecture de Deleuze, part du mixte concret et remonte aux tendances qui le composent. La genèse de l’expérience réelle n’est pas une simple suppression de la question transcendantale."
+    ],
+    "author-nietzsche": [
+      "Comparaison",
+      "La généalogie nietzschéenne et l’intuition bergsonienne contestent toutes deux la primauté du négatif, mais leurs opérations diffèrent : évaluer des rapports de forces d’un côté, distinguer et recouper les tendances du réel de l’autre."
+    ],
+    "author-hegel": [
+      "Contraste",
+      "Le contraste porte sur l’explication de la différence : Deleuze lit Bergson comme cherchant une différenciation positive, non une contradiction qui gouvernerait le devenir. Il ne s’ensuit pas que toute différence chez Hegel soit réductible à une opposition abstraite."
+    ],
+    "author-riemann": [
+      "Transformation",
+      "Le concept mathématique de multiplicité fournit un repère pour distinguer des types de diversité. Bergson en déplace la portée vers la durée qualitative. L’analogie n’autorise pas à identifier durée vécue et variété mathématique."
+    ],
+    "work-es": [
+      "Comparaison",
+      "Le sujet humien se constitue en contractant des répétitions et en dépassant le donné ; le passé pur bergsonien concerne une autre dimension du temps. Le lien devient décisif lorsqu’on étudie les deux premières synthèses dans Différence et répétition."
+    ],
+    "work-kant": [
+      "Déplacement",
+      "La critique demande à quelles conditions une expérience est possible. L’intuition bergsonienne cherche les conditions singulières d’une expérience réelle, en divisant ses mixtes. Le transcendantal deleuzien transformera cette différence en problème de genèse."
+    ],
+    "work-proust": [
+      "Transformation",
+      "La mémoire involontaire est une porte d’entrée vers le passé qui ne se réduit pas au rappel volontaire. Mais Proust et les signes ne ramène pas l’apprentissage des signes à une théorie de la mémoire : l’art et la pensée forcée y ont leur logique propre."
+    ],
+    "work-dr": [
+      "Transformation",
+      "Le passé pur bergsonien éclaire la deuxième synthèse du temps. Le virtuel et son actualisation sont réélaborés par Deleuze à travers l’Idée-problème, les rapports différentiels et l’intensité : il ne s’agit pas de répéter simplement Le Bergsonisme."
+    ],
+    "work-cinema": [
+      "Transformation",
+      "Les analyses de matière, mouvement et mémoire deviennent des ressources pour penser les images cinématographiques. Le cône du passé aide à comprendre les nappes de passé ; il ne suffit pas à définir tous les signes de l’image-temps."
+    ],
+    "work-foucault": [
+      "Transformation",
+      "Le couple virtuel/actuel peut éclairer le rapport entre diagramme de forces et formations historiques. Il ne faut toutefois pas assimiler le diagramme foucaldien au souvenir pur ni déduire une histoire concrète d’un Temps unique."
+    ],
+    "work-cc": [
+      "Transformation",
+      "La fabulation littéraire et le peuple qui manque déplacent le problème bergsonien de l’ouverture créatrice. Distinguer la fonction fabulatrice qui stabilise la société close de l’usage créateur et politique du terme chez Deleuze."
+    ],
+    "work-qlp": [
+      "Transformation",
+      "Poser un problème fait partie de la création philosophique. La méthode de l’intuition fournit un antécédent important, sans identifier le concept deleuzien à une intuition bergsonienne ni la philosophie à la seule expérience de la durée."
+    ],
+    "route-transc-genesis": [
+      "Déplacement",
+      "Après les conditions kantiennes de possibilité, Bergson ouvre le problème des conditions de l’expérience réelle. La division et le recoupement des tendances sont des opérations de genèse, non la recherche d’un sujet universel déjà constitué."
+    ],
+    "route-difference": [
+      "Transformation",
+      "La différence de nature devient une question de multiplicité et de durée ; l’actualisation produit ensuite de nouvelles différences. Cette différenciation est distincte de la généalogie nietzschéenne des valeurs et sera remaniée dans la théorie deleuzienne de l’intensité."
+    ],
+    "route-image-thought": [
+      "Déplacement",
+      "Le premier geste consiste à éprouver la position du problème, non à choisir une solution déjà disponible. Ce geste bergsonien prépare la critique deleuzienne de la reconnaissance ; il ne se confond pas avec la rencontre forcée de Différence et répétition."
+    ],
+    "route-time": [
+      "Transformation",
+      "Mettre en regard la contraction humienne de la répétition et la coexistence bergsonienne du passé. Deleuze construit deux synthèses distinctes dans Différence et répétition ; le passé pur ne doit pas être confondu avec la troisième synthèse ou le retour du même."
+    ],
+    "route-being-immanence": [
+      "Comparaison",
+      "Le monisme bergsonien pense les degrés virtuels d’une Nature commune et leurs lignes divergentes. C’est un voisinage fécond avec l’immanence deleuzienne, mais non une démonstration de la thèse scotiste de l’univocité."
+    ],
+    "interlude-emp-rat": [
+      "Déplacement",
+      "Le recours à l’expérience ne suffit pas à définir la méthode : Bergson cherche les tendances pures qui rendent compte du mixte concret. Le geste diffère de la constitution humienne du sujet comme de la législation kantienne."
+    ],
+    "interlude-phenom": [
+      "Comparaison",
+      "La description de la durée vécue permet un rapprochement avec les analyses phénoménologiques du temps, mais le passé en soi et le monisme virtuel de la lecture deleuzienne dépassent la seule description d’une conscience."
+    ],
+    "interlude-psy": [
+      "Comparaison",
+      "Le passé virtuel, qualifié d’inconscient au sens ontologique, ne désigne pas le refoulé freudien. L’inactivité ontologique et le conflit psychique sont des problèmes distincts."
+    ],
+    "interlude-french-theory": [
+      "Contexte",
+      "L’importance du commentaire de Bergson dès 1966 rappelle l’ancrage propre de Deleuze dans l’histoire de la philosophie. Le regroupement ultérieur sous le nom de French Theory ne rend pas compte à lui seul de cette filiation."
+    ],
+    "interlude-analytic": [
+      "Comparaison",
+      "Le contrôle de la position des problèmes et la critique du langage ordinaire constituent un terrain de comparaison, non une identité de méthode. Bergson éprouve les découpages par la durée et les différences de nature ; les philosophies analytiques ont des procédures et des objets variés."
+    ]
+  },
+  "gloss": {
+    "Intuition": [
+      "Poser la bonne question avant de chercher une réponse.",
+      "L’intuition est une méthode de construction des problèmes, de division des mixtes, de recoupement des tendances et de pensée en durée. Elle ne désigne pas une certitude spontanée."
+    ],
+    "Durée": [
+      "Comme une mélodie dont chaque note transforme l’ensemble.",
+      "Multiplicité qualitative et hétérogène qui change de nature en se divisant. Elle n’est pas le temps homogène mesuré par une horloge et ne se limite pas à l’intériorité psychologique."
+    ],
+    "Virtuel": [
+      "Réel, mais non encore sous la forme actuelle qui l’exprime.",
+      "Le virtuel n’est ni une possibilité imaginée ni un actuel diminué. Les tendances ou niveaux virtuels coexistent ; leurs actualisations produisent des différences, au lieu de copier un modèle."
+    ],
+    "Souvenir pur": [
+      "Le passé qui a cessé d’agir sans avoir cessé d’être.",
+      "Dans l’ontologie bergsonienne, le souvenir pur n’est pas une image affaiblie ou un objet localisé dans le cerveau. L’image-souvenir est son actualisation en fonction du présent."
+    ],
+    "Image-souvenir": [
+      "Le souvenir devenu présent pour une situation donnée.",
+      "Actualisation psychologique d’un souvenir virtuel, susceptible de s’insérer dans une perception ou une action. Ne pas confondre l’image actuelle et le passé pur."
+    ],
+    "Cône": [
+      "Une carte des tensions du passé, pas un entrepôt de souvenirs.",
+      "Chaque niveau figure tout le passé à un degré de contraction différent. Le schème ne représente ni des compartiments anatomiques ni des tranches chronologiques empilées."
+    ],
+    "Temps unique": [
+      "Une coexistence virtuelle des rythmes, non une horloge universelle.",
+      "L’unité bergsonienne concerne une multiplicité capable d’englober plusieurs flux. Elle n’annule pas leur diversité et ne constitue pas une réfutation empirique de la relativité."
+    ],
+    "Actualisation": [
+      "Produire une forme nouvelle plutôt que réaliser un modèle.",
+      "Différenciation du virtuel en lignes actuelles divergentes. Le résultat ne préexiste pas comme représentation ressemblante ; l’actualisation ne signifie pas création à partir de rien."
+    ],
+    "Élan vital": [
+      "Le mouvement de différenciation de la vie.",
+      "Dans la lecture de Deleuze, l’élan vital désigne une virtualité qui s’actualise par dissociation et divergence. Il ne s’agit pas d’une force biologique mesurable ajoutée aux organismes."
+    ],
+    "Émotion créatrice": [
+      "Une émotion qui fait naître des idées et des manières d’agir.",
+      "L’ouverture créatrice est pensée comme une rupture avec la clôture sociale. L’émotion n’est pas simplement une réaction à un objet déjà représenté, ni une émotion ordinaire devenue plus intense."
+    ],
+    "Fonction fabulatrice": [
+      "Des représentations qui contribuent à maintenir le groupe.",
+      "Chez Bergson, la fonction fabulatrice participe à la protection de la société close contre certains effets dissolvants de l’intelligence. Ne pas confondre ce régime avec la fabulation créatrice chez Deleuze."
+    ],
+    "Multiplicité": [
+      "Demander comment les éléments se distinguent, plutôt que combien ils sont.",
+      "La multiplicité numérique juxtapose des éléments ; la multiplicité qualitative change de nature lorsqu’elle se divise. La seconde n’est ni un Un homogène ni un multiple d’unités indépendantes."
+    ],
+    "Différence de nature": [
+      "Deux tendances ne diffèrent pas seulement par quantité.",
+      "Une différence qualitative ne se ramène pas à une variation de degré sur une même échelle. La division méthodique cherche les tendances réelles au sein d’un mixte."
+    ],
+    "Possible": [
+      "L’image du résultat projetée en arrière.",
+      "Le possible critiqué par Bergson est pensé à partir du réel déjà constitué. Il ne faut pas le confondre avec le virtuel réel, ni prendre cette critique pour un refus de toute prévision pratique."
+    ],
+    "Contraction / détente": [
+      "Des niveaux de tension différents, pas des morceaux de temps.",
+      "Les niveaux du passé coexistent virtuellement à des degrés de contraction différents. Ce schème soutient le monisme sans transformer la durée en quantité homogène."
+    ]
+  }
+};
+  const bergsonTitle='Le Bergsonisme';
+  const bergsonLink=(p,label)=>'<button type="button" class="a1matrix-jump" onclick="go(\''+safe(p)+'\')">'+safe(label)+'</button>';
+  function reviseBergsonTerritory(page,html){
+    const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
+    if(kind){
+      html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
+        const n=Number(strip(h).match(/^(\d+)\./)?.[1]),r=bergsonEditorial[kind][n];
+        return r?m+'<div class="bodytext" data-a1-bergson-'+kind+'="'+n+'"><p><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="source-note">Repère éditorial · Guide Bergsonisme, chap. '+safe(r[2])+'</div></div>':m;
+      });
+      const sections=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']];
+      const links=sections.map(([prefix,label])=>'<h4>'+label+'</h4><div class="a1matrix-links">'+Object.entries(bergsonEditorial.links).filter(([p])=>p.startsWith(prefix)&&pageSet.has(p)).map(([p,r])=>bergsonLink(p,(all.find(x=>x.page===p)?.name||all.find(x=>x.page===p)?.title||p)+' · '+r[0])).join('')+'</div>').join('');
+      html=html.replace('</main>','<section class="section-card" data-a1-bergson-rhizome><h3>Prolonger Bergson dans l’Atlas</h3><p class="bodytext">Chaque raccord est qualifié : comparaison, déplacement ou transformation. Les dossiers de destination précisent la relation en retour.</p>'+links+'</section></main>');
+      if(kind==='author')html=html.replace('</main>','<section class="section-card" data-a1-bergson-primary><h3>Lire Bergson directement</h3><p class="bodytext">Ces textes de Bergson sont distincts du commentaire de Deleuze. Ils permettent de vérifier les thèmes du guide, non de prétendre à une collation intégrale du Bergsonisme.</p><p><a href="https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience" target="_blank" rel="noopener noreferrer">Essai sur les données immédiates de la conscience (1889), chap. II–III</a></p><p><a href="https://fr.wikisource.org/wiki/Mati%C3%A8re_et_m%C3%A9moire" target="_blank" rel="noopener noreferrer">Matière et mémoire (1896), chap. II–IV</a></p></section></main>');
+    }
+    const r=bergsonEditorial.links[page];
+    if(r)html=html.replace('</main>','<section class="section-card" data-a1-bergson-return><h3>Raccord avec Bergson</h3><p class="bodytext"><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="a1matrix-links">'+bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme')+'</div></section></main>');
+    return html;
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    for(const [name,[hook,lead]] of Object.entries(bergsonEditorial.gloss)){
+      const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
+      if(previous)addGlossContext(name,bergsonTitle,{...previous,hook,definition:lead+' '+previous.definition});
+    }
+  }
+
   const a1AssimilationChecks={
+  "work-bergson": [
+  [
+    "Pourquoi l’intuition n’est-elle pas une impression spontanée ?",
+    "Elle éprouve la position des problèmes, divise les mixtes selon leurs différences de nature, recoupe les tendances et pense en durée."
+  ],
+  [
+    "Que perd-on si on réduit une mélodie à son minutage ?",
+    "Le minutage juxtapose des instants ; la mélodie se transforme à mesure qu’elle avance. La durée est une multiplicité qualitative, non une simple quantité de temps."
+  ],
+  [
+    "Quelle différence entre souvenir pur et image-souvenir ?",
+    "Le premier est le passé virtuel ; la seconde est son actualisation psychologique orientée par la situation présente. Le cône figure les niveaux du passé, non son stockage physique."
+  ],
+  [
+    "Pourquoi le monisme du Temps n’annule-t-il pas les différences ?",
+    "Des rythmes et des degrés de contraction coexistent virtuellement. Le chapitre V explique comment les différences de nature sont produites dans des lignes d’actualisation divergentes."
+  ],
+  [
+    "Pourquoi le virtuel ne se confond-il pas avec le possible ?",
+    "Le possible critiqué est une image du réel achevé projetée en arrière ; le virtuel possède une réalité propre et s’actualise en produisant des différences."
+  ],
+  [
+    "Pourquoi l’ouverture créatrice ne découle-t-elle pas simplement de l’intelligence ?",
+    "L’intelligence peut soutenir la société close et ses obligations. L’émotion créatrice ouvre une autre direction, capable d’engendrer des représentations et des actions nouvelles."
+  ]
+],
   "work-es": [
     [
       "Pourquoi l’esprit n’est-il pas d’emblée un sujet ?",
@@ -5109,6 +5413,7 @@
 
   // Accès direct aux trois profondeurs sans dupliquer ni masquer le corpus.
   const a1ReadingStops={
+    'work-bergson':[['Découvrir','1. Orientation'],['Comprendre la méthode','4. Méthode'],['Du passé à la création','6. Mémoire'],['Glossaire de l’œuvre','9. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','10. Raccords']],
     'work-nietzsche':[['Découvrir','1. Orientation'],['Comprendre les mécanismes','4. Sens, valeur'],['Approfondir les difficultés','23. Difficultés'],['Glossaire de l’œuvre','24. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','25. Corpus']],
     'work-es':[['Découvrir','1. Orientation'],['Suivre les 14 moments','5. Quatorze moments'],['Lire chapitre par chapitre','6. La logique en spirale'],['Glossaire de l’œuvre','8. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','10. Repères']],
     'work-kant':[['Découvrir','1. Orientation'],['Comparer les trois régimes','3. Architecture'],['Lire chapitre par chapitre','5. Progression détaillée'],['Glossaire de l’œuvre','7. Concepts'],['Vérifier ma compréhension','Comprendre sans réciter'],['Sources','9. Repères']]
@@ -5143,7 +5448,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))));
+    const revised=reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
