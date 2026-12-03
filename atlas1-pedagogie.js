@@ -2864,44 +2864,68 @@
   const ntBody=(ps,page)=>{const h=ps.map(p=>'<p>'+safe(p)+'</p>').join('');return typeof autoLinkPageTerms==='function'?autoLinkPageTerms(h,page==='author-nietzsche'?'work-nietzsche':page):h;};
   function ntBeforePager(html,section){const at=html.indexOf('<nav class="entity-pager"');return at<0?html.replace('</main>',section+'</main>'):html.slice(0,at)+section+html.slice(at);}
   function reviseNietzscheTerritory(page,html){
-    const linked=x=>typeof autoLinkPageTerms==='function'?autoLinkPageTerms(x,page):x;
-    const para=ps=>linked('<div class="bodytext">'+ps.map(p=>'<p>'+safe(p)+'</p>').join('')+'</div>');
-    const insert=(h,section)=>h.includes('<nav class="entity-pager"')?h.replace('<nav class="entity-pager"',section+'<nav class="entity-pager"'):h.replace('</main>',section+'</main>');
     if(page==='author-nietzsche'){
       let count=0;
-      const revised=html.replace(/(<h3\b[^>]*>[\s\S]*?<\/h3>)\s*<div class="bodytext">[\s\S]*?<\/div>/g,(m,h)=>{
-        const n=strip(h).match(/^(\d+\.)/)?.[1];
-        const item=nt.author.find(x=>x[0]===n);if(!item)return m;count++;return h+para(item.slice(1));
+      const revised=html.replace(/(<h3\b[^>]*>)(\d+)\.[\s\S]*?(<div class="bodytext">)([\s\S]*?)(<\/div>)/g,(m,h,n,b,old,end)=>{
+        const ps=nt.author[Number(n)-1];if(!ps)return m;
+        count++;return m.slice(0,m.indexOf(b)+b.length).replace(b,'<div class="bodytext" data-a1-nietzsche-author="'+n+'">')+ntBody(ps,page)+end;
       });
-      if(count===10)html=revised;else console.warn('Développements Nietzsche : '+count+'/10 ; texte historique conservé');
-      html=html.replace('<h4>Schopenhauer</h4>','<h4>'+nLink('author-schopenhauer','Schopenhauer')+'</h4>').replace('<h4>Klossowski</h4>','<h4>'+nLink('author-klossowski','Klossowski')+'</h4>');
-      html=html.replace('Les rapports de forces, la résistance et le surhomme deviennent chez Foucault les opérateurs d’une cartographie historique où les formes sont des compositions contingentes.','Dans sa lecture de Foucault, Deleuze transforme les motifs nietzschéens des forces et du dépassement de la forme-Homme en une cartographie des pouvoirs et des compositions historiques.');
-      html=insert(html,'<section class="section-card"><h3>Prolonger les problèmes</h3><div class="relation-grid">'+[
-        ['author-foucault','Foucault — la généalogie'],
-        ['route-difference','Différence — forces et genèse'],
-        ['route-being-immanence','Être et devenir — le retour'],
-        ['route-image-thought','Pensée — la volonté de vérité'],
-        ['route-time','Temps — le retour et l’avenir'],
-        ['route-history-becoming','Histoire — généalogie et intempestif'],
-        ['route-sense-event','Sens — des forces à l’événement'],
-        ['interlude-french-theory','French Theory — usages distincts de Nietzsche'],
-        ['interlude-psy','Psychanalyse — dette et culpabilité']
-      ].map(([p,label])=>'<div class="relation-card"><h4>'+nLink(p,label)+'</h4></div>').join('')+'</div></section>');
+      if(count!==10)return html;
+      html=revised.replace('<h4>Schopenhauer</h4>','<h4>'+ntLink('author-schopenhauer','Schopenhauer')+'</h4>').replace('<h4>Klossowski</h4>','<h4>'+ntLink('author-klossowski','Klossowski')+'</h4>');
+      html=html.replace('>Spinoza</button></h4>','>Spinoza</button> · '+ntLink('author-spinoza','Dossier auteur')+'</h4>').replace('>Dans <i>Foucault</i></button></h4>','>Dans <i>Foucault</i></button> · '+ntLink('author-foucault','Dossier auteur')+'</h4>');
+      html=html.replace('Cette carte ne cherche pas à résumer Nietzsche historiquement. Elle reconstruit ce que Nietzsche devient dans la lecture de Deleuze : une machine de critique généalogique, de typologie des forces, de transformation de l’image de la pensée et d’affirmation du devenir.','Nietzsche interroge la formation et la valeur de nos valeurs. Ce dossier présente sa pensée telle que Deleuze la reconstruit, puis les transformations qu’elle reçoit dans les autres œuvres de Deleuze. Ces trois niveaux ne sont pas identiques.');
     }
-    const routeShort={
-      'route-difference':['Nietzsche / Bergson','Deux différences déjà productrices : rapports de forces chez Nietzsche, différenciation qualitative chez Bergson.'],
-      'route-being-immanence':['Nietzsche','Dans la lecture de Deleuze, le retour affirme le devenir plutôt que la permanence des identités.'],
-      'route-image-thought':['Nietzsche / Proust / Artaud','Trois problèmes distincts : valeur de la vérité, contrainte du signe, difficulté de penser.'],
-      'route-time':['Nietzsche','De l’épreuve du retour chez Nietzsche à sa transformation en question de l’avenir chez Deleuze.'],
-      'route-history-becoming':['Nietzsche','La généalogie recherche les changements de sens et de valeur ; l’intempestif interroge les évidences du présent.']
-    }[page];
-    if(routeShort)html=html.replace(/(<h3\b[^>]*>[\s\S]*?<\/h3>)<div class="route-short">[\s\S]*?<\/div>/g,(m,h)=>strip(h)===routeShort[0]?h+'<div class="route-short"><p>'+safe(routeShort[1])+'</p></div>':m);
-    const peer=nt.peers.find(x=>x[0]===page);
-    const inter=nt.interludes[page];
-    const section=(title,body)=>'<section class="section-card"><h3>'+safe(title)+'</h3>'+para([body])+'<p>'+nLink('author-nietzsche','Friedrich Nietzsche')+' · '+nLink('work-nietzsche','Nietzsche et la philosophie')+'</p></section>';
-    if(peer)html=insert(html,section(peer[1],peer[2]));
-    if(inter)html=insert(html,section(inter[0],inter[1]));
+    if(page==='author-nietzsche'||page==='work-nietzsche'){
+      const section='<section class="section-card"><h3>Prolonger la lecture dans les routes</h3><div class="bodytext"><p>Les routes suivent les transformations des problèmes : elles ne constituent pas une chaîne d’influences.</p></div><div class="a1matrix-links">'+nt.routes.map(r=>ntLink(r[0],r[1])).join('')+'</div><h4>Milieux intellectuels</h4><div class="a1matrix-links">'+Object.keys(nt.interludes).map((p,i)=>ntLink(p,['French Theory','Psychanalyse','Structuralisme'][i])).join('')+'</div></section>';
+      html=ntBeforePager(html,section);
+    }
+    if(nt.reciprocal[page]){
+      const [h,p]=nt.reciprocal[page];
+      const section='<section class="section-card"><h3>Nietzsche — '+safe(h)+'</h3><div class="bodytext">'+ntBody([p],page)+'</div>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</section>';
+      html=ntBeforePager(html,section);
+    }
+    if(nt.interludes[page]){
+      const section='<div class="bodytext">'+ntBody([nt.interludes[page]],page)+'<p>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</p></div>';
+      html=html.replace(/(<h3>Où il déplace le problème<\/h3>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+section+b);
+    }
     return html;
+  }
+  for(const [page,title,stage,short,rich] of nt.routes){
+    if(typeof ROUTE_EXPANSIONS!=='undefined'&&ROUTE_EXPANSIONS[title]?.[stage])ROUTE_EXPANSIONS[title][stage]=rich;
+  }
+  function reviseNietzscheRouteShort(page,html){
+    const r=nt.routes.find(x=>x[0]===page);if(!r)return html;
+    return html.replace(/(<article class="route-stage">[\s\S]*?<h3>)([\s\S]*?)(<\/h3><div class="route-short">)([\s\S]*?)(<\/div>)/g,(m,a,h,b,old,c)=>strip(h)===r[2]&&r[3]?a+h+b+'<p>'+safe(r[3])+'</p>'+c:m)
+      .replace('</main>','<section class="section-card"><h3>Approfondir le raccord nietzschéen</h3>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</section></main>');
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    for(const [name,[hook,lead]] of Object.entries(nt.gloss)){
+      const ctx=GLOSS_CONTEXTS[name]?.[ntWork];if(!ctx)continue;
+      const old=ctx.definition||'', oldHook=ctx.hook;
+      ctx.hook=hook;ctx.definition=lead+' '+old;
+      const g=GLOSS[name];if(g&&Object.keys(GLOSS_CONTEXTS[name]).length===1){if(g.hook===oldHook)g.hook=hook;if(g.definition===old)g.definition=ctx.definition;}
+    }
+    if(GLOSS.Force){
+      GLOSS.Force.hook='Le mot force change de fonction selon le problème philosophique ou artistique.';
+      GLOSS.Force.definition='Dans Nietzsche et la philosophie, le rapport de forces rend compte du sens, de la valeur et des qualités actives ou réactives. Dans Foucault, il caractérise le pouvoir comme action sur des actions possibles. Dans le livre sur Bacon, la peinture rend sensibles des forces qui ne sont pas directement visibles. Ces trois opérations ne sont pas équivalentes.';
+      GLOSS.Force.connections=[...(GLOSS.Force.connections||[]),['Avec Bacon','Rendre une force sensible en peinture ne revient pas à interpréter une valeur ni à cartographier un pouvoir.']];
+    }
+    if(!GLOSS_CONTEXTS.Force?.['Francis Bacon. Logique de la sensation'])addGlossContext('Force','Francis Bacon. Logique de la sensation',{hook:'La peinture peut rendre sensibles des forces qui ne sont pas directement visibles.',definition:'Une déformation du corps, une tension de la figure ou un rythme de couleurs peuvent rendre sensibles des forces. Ce problème esthétique diffère de la typologie nietzschéenne et de la cartographie foucaldienne du pouvoir.',sources:'Francis Bacon. Logique de la sensation, chap. VIII, Peindre les forces.'});
+    if(!GLOSS_CONTEXTS['Affirmation / négation']?.[ntWork])addGlossContext('Affirmation / négation',ntWork,{hook:'Affirmation et négation qualifient la volonté de puissance ; actif et réactif qualifient les forces.',definition:'L’affirmation ne signifie pas consentir à tout. Dans la transmutation, la négation cesse d’être le principe de l’évaluation et devient une conséquence au service de l’affirmation. Ce changement ne se réduit ni à une inversion de valeurs ni à une synthèse dialectique.',sources:'Nietzsche et la philosophie, chap. II et V.'});
+  }
+
+
+  const ntGeneral={"Sens":["Le sens change de statut selon le problème étudié.","Dans Nietzsche et la philosophie, interpréter demande quelles forces donnent un sens à un phénomène. Dans Logique du sens, le sens désigne l’événement incorporel exprimé par la proposition. Au colloque de Royaumont, l’interprétation devient un terrain de confrontation.","Nietzsche et la philosophie"],"Valeur":["La valeur peut être une norme évaluée ou un rapport de valeur, selon l’œuvre.","Nietzsche interroge la manière de vivre qui produit une valeur. Le colloque de Royaumont confronte plusieurs lectures de cette question. Chez Baudrillard, la circulation des signes et la crise des équivalences constituent un problème différent : ne pas confondre critique des valeurs et loi de la valeur.","Nietzsche et la philosophie"],"Généalogie":["Enquête sur les conditions de formation et de transformation de ce qui paraît aller de soi.","Nietzsche interroge la production des valeurs et leur valeur. Foucault étudie la formation historique contingente de pratiques et de rapports de pouvoir. Les deux refusent l’origine pure, mais la typologie deleuzienne des forces n’est pas le programme entier de Foucault.","Nietzsche et la philosophie"],"Éternel retour":["Un problème de répétition et d’affirmation dont les interprétations divergent.","Le Gai savoir (§341) met en scène l’épreuve de revivre cette vie. Deleuze distingue une pensée et une sélection du devenir dans Nietzsche et la philosophie. Différence et répétition lie le retour à la différence et à la troisième synthèse du temps ; Logique du sens le rapproche de la communication des séries divergentes. Royaumont témoigne de lectures concurrentes.","Nietzsche et la philosophie"],"Pouvoir d’être affecté":["Capacité déterminée d’éprouver des effets dans une relation, qui ne se réduit pas à la passivité.","Dans la lecture de Nietzsche, cette capacité manifeste la volonté de puissance dans un rapport de forces. Dans la lecture de Spinoza, elle désigne les affections dont un mode est capable selon sa composition et sa puissance. Ce rapprochement ne rend pas les deux doctrines interchangeables.","Nietzsche et la philosophie"],"Pensée forcée":["Une pensée nouvelle n’est pas assurée par la seule décision de penser.","Nietzsche conduit Deleuze à interroger les forces qui donnent à penser ; Proust, la contrainte du signe rencontré ; Différence et répétition, la genèse de l’acte de penser à travers la rencontre et l’exercice discordant des facultés. Ces problèmes convergent sans se confondre.","Nietzsche et la philosophie"],"Affirmation / négation":["Affirmer n’est pas simplement accepter et nier n’est pas simplement refuser.","Dans Nietzsche et la philosophie, affirmation et négation qualifient la volonté de puissance ; actif et réactif qualifient les forces. Le colloque de Royaumont confronte plusieurs lectures du Oui et du Non. Dans la transmutation, la négation perd son autonomie au profit de l’affirmation créatrice.","Cahiers de Royaumont — Nietzsche"]};
+
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    if(!GLOSS_CONTEXTS['Généalogie']?.Foucault)addGlossContext('Généalogie','Foucault',{hook:'Enquête historique sur la formation contingente des pratiques et des rapports de pouvoir.',definition:'Foucault transforme l’héritage nietzschéen en méthode qui étudie les émergences, les luttes et les transformations historiques, plutôt que de rechercher une origine pure ou un sujet fondateur. Ce travail ne se réduit pas à la distinction actif/réactif.',sources:'Michel Foucault, Nietzsche, la généalogie, l’histoire (1971) ; Gilles Deleuze, Foucault (1986).'});
+    if(!GLOSS_CONTEXTS['Pensée forcée']?.['Différence et répétition'])addGlossContext('Pensée forcée','Différence et répétition',{hook:'La rencontre oblige les facultés à sortir de leur fonctionnement ordinaire.',definition:'La genèse de l’acte de penser passe par ce qui ne peut être reconnu et par un exercice discordant des facultés. Ce déplacement n’est ni une simple reprise du signe proustien ni une contrainte exercée par une autorité extérieure.',sources:'Différence et répétition, chap. III.'});
+    for(const [name,[hook,definition,local]] of Object.entries(ntGeneral)){
+      const g=GLOSS[name];if(!g)continue;
+      g.hook=hook;g.definition=definition;
+      if(Array.isArray(g.steps))g.steps=g.steps.map(st=>[local+' · '+st[0],st[1]]);
+    }
+    if(Array.isArray(GLOSS.Force?.steps))GLOSS.Force.steps=GLOSS.Force.steps.map(st=>['Nietzsche et la philosophie · '+st[0],st[1]]);
   }
 
   const block=(page,meta,body)=>{
