@@ -779,140 +779,142 @@
 
   Object.assign(lockedMaps,{
   "work-kant": {
-    "source": "La philosophie critique de Kant · Tableaux et guide de lecture, §3",
-    "lead": "Comparer les trois Critiques selon une même série de questions : quelle faculté légifère, sur quel domaine, avec quel résultat ?",
-    "tables": [
-      {
-        "caption": "Tableau comparatif central des trois Critiques — formulations condensées du guide",
-        "cols": [
-          "Aspect",
-          "Critique de la Raison pure",
-          "Critique de la Raison pratique",
-          "Critique du Jugement"
+  "source": "Deleuze - Kant Guide · §3, p. 4 du guide ; repères internes à l’édition PUF.",
+  "lead": "Une même série de dix questions permet de comparer les trois Critiques. Commencer par les lignes « faculté », « législation » et « produit », puis revenir aux rôles de chaque faculté.",
+  "tables": [
+    {
+      "caption": "Tableau central original — comparaison des trois Critiques",
+      "cols": [
+        "Aspect",
+        "Critique de la Raison pure",
+        "Critique de la Raison pratique",
+        "Critique du Jugement"
+      ],
+      "rows": [
+        [
+          [
+            "Faculté (1er sens) rendue supérieure",
+            "Faculté de connaître (p. 9).",
+            "Faculté de désirer (p. 11).",
+            "Sentiment de plaisir et de peine — dont Kant s'était longtemps demandé s'il avait une forme supérieure (p. 8, 67)."
+          ],
+          [
+            "3.",
+            "5."
+          ]
         ],
-        "rows": [
+        [
           [
-            [
-              "Faculté (1er sens) rendue supérieure",
-              "Faculté de connaître.",
-              "Faculté de désirer.",
-              "Sentiment de plaisir et de peine."
-            ],
-            [
-              "3."
-            ]
+            "Intérêt de la raison",
+            "Intérêt spéculatif : porte sur les phénomènes, jamais sur les choses en soi (p. 11).",
+            "Intérêt pratique : « la Raison pratique est profondément intéressée » (p. 12).",
+            "Aucun intérêt déterminant propre : le jugement esthétique est désintéressé (p. 68-69). Mais tout le chapitre III prépare et médiatise le passage entre intérêt spéculatif et intérêt pratique, via l'esthétique puis la téléologie (p. 94-96)."
           ],
           [
-            [
-              "Intérêt de la raison",
-              "Spéculatif : phénomènes, non choses en soi.",
-              "Pratique : la raison pratique est intéressée.",
-              "Aucun intérêt déterminant propre dans le jugement esthétique ; médiation entre spéculatif et pratique."
-            ],
-            [
-              "3.",
-              "4."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Instance de détermination / législation",
+            "L'entendement. « La raison pure abandonne tout à l'entendement » (p. 16, 27).",
+            "La raison elle-même — « raison pure pratique » (p. 43).",
+            "Jugement réfléchissant : héautonomie — aucune législation sur l'objet, seulement sur sa propre manière de réfléchir (p. 70)."
           ],
           [
-            [
-              "Instance de détermination / législation",
-              "Entendement.",
-              "Raison pure pratique.",
-              "Jugement réfléchissant : héautonomie, législation sur sa propre manière de réfléchir."
-            ],
-            [
-              "3.",
-              "4."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Domaine soumis (objet)",
+            "Les phénomènes uniquement — jamais les choses en soi, sous peine d'usage transcendant (p. 11, 37).",
+            "Les êtres libres comme choses en soi (causalité nouménale, « monde suprasensible ») (p. 45-47).",
+            "Aucun objet propre : un accord purement subjectif des facultés (p. 71)."
           ],
           [
-            [
-              "Domaine soumis",
-              "Phénomènes uniquement.",
-              "Êtres libres comme choses en soi, causalité nouménale.",
-              "Aucun objet propre dans le jugement esthétique : accord subjectif des facultés."
-            ],
-            [
-              "3."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rôle de l'imagination",
+            "Synthétise (appréhension, reproduction) et schématise, sous la présidence de l'entendement : le schème est une détermination spatio-temporelle de la catégorie (p. 24-29).",
+            "Aucun rôle direct : remplacée par le « type », forme de la loi naturelle utilisée par analogie, sans matière sensible (p. 49-50).",
+            "Rôle central. Beau : réfléchit librement la forme d'un objet, sans concept déterminé. Sublime : se heurte à sa propre limite devant l'immense/le puissant (p. 68-74)."
           ],
           [
-            [
-              "Imagination",
-              "Synthèse et schématisation sous l’entendement.",
-              "Pas de rôle direct : type de la loi naturelle utilisé par analogie.",
-              "Beau : libre réflexion de la forme ; sublime : rencontre de sa limite."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rôle de l'entendement",
+            "Légifère : il juge, dispose des catégories a priori ; usage légitime = « expérimental », exclusivement sur les phénomènes (p. 26-27, 37).",
+            "Ne légifère plus, mais « reçoit en retour » un rôle : il juge/raisonne par comparaison, symbolise la loi morale à l'aide d'un type tiré de la nature sensible (p. 49-51).",
+            "Esthétique : s'accorde librement, sans concept déterminé, avec l'imagination libre (goût, p. 70-71). Téléologique : « acquiert » des concepts conformes aux Idées de la raison, sans légiférer sur la matière (p. 90)."
           ],
           [
-            [
-              "Entendement",
-              "Légifère par catégories a priori sur les phénomènes.",
-              "Juge par comparaison, symbolise la loi morale par un type.",
-              "Esthétique : libre accord avec l’imagination ; téléologie : concepts conformes aux Idées de la raison."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rôle de la raison",
+            "Raisonne : forme des Idées régulatrices (Âme, Monde, Dieu) par analogie/symbolisation, pour donner à l'entendement un maximum d'unité systématique (p. 29-32).",
+            "Légifère par elle-même : la loi morale est la simple forme d'une législation universelle (p. 42-43).",
+            "Sublime : met l'imagination en présence de sa propre limite — rapport direct, d'abord discordant (p. 73-74). Téléologique : fournit le concept de fin naturelle (p. 90-91)."
           ],
           [
-            [
-              "Raison",
-              "Idées régulatrices, maximum d’unité systématique.",
-              "Légifère : loi morale comme forme universelle.",
-              "Sublime : rapport discordant avec l’imagination ; téléologie : fin naturelle."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Produit / résultat",
+            "La connaissance : une « Nature sensible en général », c'est-à-dire l'expérience possible (p. 27).",
+            "L'action morale ; réalité objective (pratique) de la liberté ; le Bien moral (p. 59).",
+            "Esthétique : le jugement « c'est beau », le sentiment du sublime. Téléologique : le jugement « fin naturelle » (p. 68, 73, 91)."
           ],
           [
-            [
-              "Produit / résultat",
-              "Connaissance, expérience possible.",
-              "Action morale, réalité objective pratique de la liberté.",
-              "Beau, sublime, jugement de fin naturelle."
-            ],
-            [
-              "3.",
-              "5."
-            ]
+            "3.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Sens commun engendré",
+            "Sens commun logique : accord entendement/imagination/raison sous la présidence de l'entendement — seulement présumé (p. 33-34).",
+            "Sens commun moral : accord entendement/raison sous la présidence de la raison — également présumé (p. 52).",
+            "Sens commun esthétique (le goût) : le seul dont la genèse soit expliquée. Il révèle et engendre, à un niveau originaire, la possibilité de l'accord libre dont les sens communs logique et moral sont des déterminations (p. 71-75)."
           ],
           [
-            [
-              "Sens commun",
-              "Logique : accord présumé sous l’entendement.",
-              "Moral : accord présumé sous la raison.",
-              "Esthétique : genèse de l’accord libre dont les autres sont des déterminations."
-            ],
-            [
-              "4.",
-              "5."
-            ]
+            "4.",
+            "5."
+          ]
+        ],
+        [
+          [
+            "Illusion / usage illégitime dénoncé",
+            "Usage transcendantal de l'entendement (connaître un « objet en général ») + usage transcendant de la raison (prétendre connaître les choses en soi) → faux problèmes de l'Âme, du Monde, de Dieu (p. 38-40).",
+            "Confondre le contentement intellectuel négatif avec un plaisir sensible positif (vitium subreptionis) → antinomie du bonheur et de la vertu (p. 54-55).",
+            "Faire dépendre le jugement esthétique d'un concept déterminé : il cesse alors d'être pur et libre (p. 70)."
           ],
           [
-            [
-              "Illusion / usage illégitime",
-              "Prétendre connaître les choses en soi.",
-              "Confondre contentement intellectuel et plaisir sensible.",
-              "Soumettre le jugement esthétique à un concept déterminé."
-            ],
-            [
-              "6."
-            ]
+            "6."
           ]
         ]
-      }
-    ],
-    "chain": "Les deux premières Critiques présupposent l’accord des facultés ; la troisième en pose le problème génétique. Les régimes ne se succèdent pas comme trois stades."
-  },
+      ]
+    }
+  ],
+  "chain": "Connaître, agir et juger ne sont pas trois étapes chronologiques : les deux premières Critiques présupposent un accord dont la troisième interroge la genèse."
+},
   "work-bergson": {
     "source": "Le Bergsonisme · Tableaux et guide de lecture, §2–3",
     "lead": "Cinq chapitres par approfondissement : chaque acquis fait naître la difficulté qui rend le chapitre suivant nécessaire.",
