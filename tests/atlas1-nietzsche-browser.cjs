@@ -699,6 +699,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const card=route==='work-nietzsche'?'a1-nietzsche-matrix':'a1-lock-'+route;
     await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},card);
   }
+  // Bergson V10.97 : raccords réciproques, glossaire contextualisé et appropriation.
+  await page.evaluate(()=>go('author-bergson'));
+  await page.locator('[data-a1-bergson-rhizome]').waitFor();
+  assert.equal(await page.locator('[data-a1-bergson-author]').count(),11);
+  assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),23);
+  await page.evaluate(()=>go('work-bergson'));
+  await page.locator('#a1-lock-work-bergson').waitFor();
+  assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
+  assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
+  assert.equal(await page.locator('.a1-reading-stops button').count(),6);
+  assert.equal(await page.locator('.a1kant-question').count(),6);
+  assert.equal(await page.locator('.a1kant-question[open]').count(),0);
+  assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-anchor],[data-a1-reading-target]')].every(b=>document.getElementById(b.dataset.a1Anchor||b.dataset.a1ReadingTarget))));
+  await page.setViewportSize({width:390,height:900});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await page.locator('.a1-reading-stops button').filter({hasText:'Vérifier ma compréhension'}).click();
+  await page.locator('.a1kant-question summary').first().click();
+  assert.ok(await page.locator('.a1kant-question p').first().isVisible());
+  for(const name of ["Intuition","Durée","Virtuel","Souvenir pur","Image-souvenir","Cône","Temps unique","Actualisation","Élan vital","Émotion créatrice","Fonction fabulatrice","Multiplicité","Différence de nature","Possible","Contraction / détente"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.definition,name),name);
+  }
+  for(const route of ["author-hume","author-kant","author-nietzsche","author-hegel","author-riemann","work-es","work-kant","work-proust","work-dr","work-cinema","work-foucault","work-cc","work-qlp","route-transc-genesis","route-difference","route-image-thought","route-time","route-being-immanence","interlude-emp-rat","interlude-phenom","interlude-psy","interlude-french-theory","interlude-analytic"]){
+    await page.evaluate(r=>go(r),route);
+    await page.locator('[data-a1-bergson-return]').waitFor();
+    assert.equal(await page.locator('[data-a1-bergson-return] button').count(),2,route);
+    assert.ok(await page.evaluate(r=>current().split('/')[0]===r,route));
+  }
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
