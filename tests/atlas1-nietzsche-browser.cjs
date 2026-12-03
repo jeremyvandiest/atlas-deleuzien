@@ -94,7 +94,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const route of ['author-kant','author-bergson','author-leibniz','author-hegel','author-schopenhauer','author-klossowski','author-spinoza','author-foucault']){
     await page.evaluate(r=>go(r),route);
-    await page.locator('.main h3').filter({hasText:'Nietzsche —'}).waitFor();
+    await page.locator('.main h3').filter({hasText:/^Nietzsche — /}).waitFor();
   }
   for(const route of ['interlude-french-theory','interlude-psy','interlude-struct']){
     await page.evaluate(r=>go(r),route);
@@ -111,6 +111,25 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(regimes.affirmation.includes('Nietzsche et la philosophie'));
   assert.ok(regimes.genealogy.includes('Foucault'));
   assert.ok(regimes.thought.includes('Différence et répétition'));
+
+
+  // Les onze passages doivent exister dans les sections effectives des dix œuvres.
+  for(const [route,n] of [['work-dr',2],['work-lds',1],['work-ao',1],['work-mp',1],['work-bacon',1],['work-cinema',1],['work-foucault',1],['work-cc',1],['work-qlp',1],['work-royaumont',1]]){
+    await page.evaluate(r=>go(r),route);
+    const blocks=page.locator('[data-a1-nietzsche-raccord="'+route+'"]');
+    await blocks.first().waitFor();
+    assert.equal(await blocks.count(),n,route);
+    assert.equal(await blocks.locator('button[onclick="go(\'work-nietzsche\')"]').count(),n,route);
+    assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-lock-'+route);
+  }
+  for(const route of ['author-nietzsche','work-nietzsche']){
+    await page.evaluate(r=>go(r),route);
+    const section=page.locator('.main section').filter({has:page.locator('h3').filter({hasText:/^Les transformations dans les œuvres$/})});
+    await section.waitFor();
+    assert.equal(await section.locator('.a1matrix-links button').count(),10);
+  }
+  const debt=await page.evaluate(()=>Object.keys(GLOSS_CONTEXTS.Dette||{}));
+  for(const work of ['Nietzsche et la philosophie','L’Anti-Œdipe','Critique et clinique'])assert.ok(debt.includes(work));
 
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
