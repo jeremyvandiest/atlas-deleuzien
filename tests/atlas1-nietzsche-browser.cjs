@@ -753,7 +753,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await corpus.locator('[data-a1-spinoza-text][open]').count(),0);
   await page.setViewportSize({width:390,height:900});
   await page.getByRole('button',{name:'Explorer les textes originaux de Spinoza'}).click();
-  await corpus.locator('[data-a1-spinoza-text="0"] summary').click();
+  await corpus.locator('[data-a1-spinoza-text="0"] > summary').click();
   assert.equal(await corpus.locator('[data-a1-spinoza-tie-movement]').count(),6);
   assert.equal(await corpus.locator('[data-a1-spinoza-tie-quiz]').count(),5);
   await corpus.locator('[data-a1-spinoza-tie-quiz] summary').first().click();
