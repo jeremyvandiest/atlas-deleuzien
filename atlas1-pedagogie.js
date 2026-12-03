@@ -5237,7 +5237,7 @@
       "Multiplicité qualitative et hétérogène qui change de nature en se divisant. Elle n’est pas le temps homogène mesuré par une horloge et ne se limite pas à l’intériorité psychologique."
     ],
     "Virtuel": [
-      "Réel, mais non encore sous la forme actuelle qui l’exprime.",
+      "Réel sans être actuel : distinct d’une possibilité imaginée.",
       "Le virtuel n’est ni une possibilité imaginée ni un actuel diminué. Les tendances ou niveaux virtuels coexistent ; leurs actualisations produisent des différences, au lieu de copier un modèle."
     ],
     "Souvenir pur": [
@@ -5311,7 +5311,20 @@
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     for(const [name,[hook,lead]] of Object.entries(bergsonEditorial.gloss)){
       const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
-      if(previous)addGlossContext(name,bergsonTitle,{...previous,hook,definition:lead+' '+previous.definition});
+      if(previous){
+        // Conserver la définition historique ; ajouter seulement un garde-fou qui apporte une distinction nouvelle.
+        const guard={
+          'Durée':'Exemple : le minutage d’une mélodie ne restitue pas la transformation mutuelle de ses notes.',
+          'Souvenir pur':'Cette thèse ontologique ne vaut pas démonstration expérimentale sur les mécanismes neuronaux de la mémoire.',
+          'Cône':'Il ne figure ni compartiments anatomiques ni tranches chronologiques empilées.',
+          'Temps unique':'Ne pas identifier cette thèse à l’existence d’une horloge universelle ni à une réfutation physique de la relativité.',
+          'Actualisation':'Produire une différence nouvelle ne signifie pas créer à partir de rien.',
+          'Élan vital':'Ce schème philosophique ne constitue pas un mécanisme biologique mesurable.',
+          'Fonction fabulatrice':'Distinguer ce régime de la fabulation créatrice chez Deleuze.',
+          'Possible':'Cette critique du possible rétrojeté ne condamne pas toute prévision pratique.'
+        }[name];
+        addGlossContext(name,bergsonTitle,{...previous,hook,definition:previous.definition+(guard?' '+guard:'')});
+      }
     }
   }
 
