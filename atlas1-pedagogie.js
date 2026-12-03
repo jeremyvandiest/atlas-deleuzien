@@ -1189,90 +1189,561 @@
   "chain": "Connaître, agir et juger ne sont pas trois étapes chronologiques : les deux premières Critiques présupposent un accord dont la troisième interroge la genèse."
 },
   "work-bergson": {
-    "source": "Le Bergsonisme · Tableaux et guide de lecture, §2–3",
-    "lead": "Cinq chapitres par approfondissement : chaque acquis fait naître la difficulté qui rend le chapitre suivant nécessaire.",
-    "tables": [
-      {
-        "caption": "Tableau synoptique des cinq chapitres",
-        "cols": [
-          "Chapitre",
-          "Problème",
-          "Opération",
-          "Distinctions",
-          "Acquis",
-          "Pourquoi le suivant ?"
+  "source": "Le Bergsonisme · Tableaux et guide de lecture, §§2–9",
+  "lead": "Cinq chapitres par approfondissement : chaque acquis fait naître la difficulté qui rend le chapitre suivant nécessaire.",
+  "tables": [
+    {
+      "caption": "Tableau synoptique des cinq chapitres",
+      "cols": [
+        "Chapitre",
+        "Problème",
+        "Opération",
+        "Distinctions",
+        "Acquis",
+        "Pourquoi le suivant ?"
+      ],
+      "rows": [
+        [
+          [
+            "I — L’intuition comme méthode",
+            "Comment faire de l’intuition une méthode précise ?",
+            "Poser les vrais problèmes ; diviser les mixtes ; recouper les lignes ; penser en durée.",
+            "Vrai/faux problème ; différences de nature/degré ; durée/espace.",
+            "Une méthode : problématisante, différenciante, temporalisante.",
+            "Il faut maintenant déterminer ce qu’est positivement la durée que la méthode suppose."
+          ],
+          [
+            "4."
+          ]
         ],
-        "rows": [
+        [
           [
-            [
-              "I — L’intuition comme méthode",
-              "Comment faire de l’intuition une méthode précise ?",
-              "Poser les vrais problèmes ; diviser les mixtes ; recouper les lignes ; penser en durée.",
-              "Vrai/faux problème ; nature/degré ; durée/espace.",
-              "Méthode problématisante, différenciante, temporalisante.",
-              "Déterminer positivement la durée que la méthode suppose."
-            ],
-            [
-              "4."
-            ]
+            "II — La durée comme donnée immédiate",
+            "Quel type de multiplicité est la durée ?",
+            "Distinguer multiplicité numérique et multiplicité qualitative ; reprendre mouvement et division.",
+            "Actuel/virtuel ; quantitatif/qualitatif ; espace/durée.",
+            "La durée = multiplicité virtuelle qui se divise en changeant de nature.",
+            "Si la durée n’est pas seulement psychologique, il faut montrer son extension ontologique : la mémoire."
           ],
           [
-            [
-              "II — La durée comme donnée immédiate",
-              "Quel type de multiplicité est la durée ?",
-              "Distinguer multiplicité numérique et qualitative ; reprendre mouvement et division.",
-              "Actuel/virtuel ; quantitatif/qualitatif ; espace/durée.",
-              "Multiplicité virtuelle qui se divise en changeant de nature.",
-              "Montrer son extension ontologique : la mémoire."
-            ],
-            [
-              "5."
-            ]
+            "5."
+          ]
+        ],
+        [
+          [
+            "III — La mémoire comme coexistence virtuelle",
+            "Comment la durée devient-elle mémoire en fait ? Où est le passé ?",
+            "Distinguer passé et présent en nature ; installer le passé en soi ; décrire l’actualisation du souvenir.",
+            "Passé-présent ; souvenir pur/image-souvenir ; mémoire-souvenir/mémoire-contraction.",
+            "Le passé est ontologique et virtuel ; tous ses niveaux coexistent.",
+            "Si les niveaux de contraction coexistent, faut-il plusieurs durées ou un seul Temps ?"
           ],
           [
-            [
-              "III — La mémoire comme coexistence virtuelle",
-              "Comment la durée devient-elle mémoire en fait ? Où est le passé ?",
-              "Distinguer passé et présent en nature ; installer le passé en soi ; décrire l’actualisation du souvenir.",
-              "Passé/présent ; souvenir pur/image-souvenir ; mémoire-souvenir/mémoire-contraction.",
-              "Le passé est ontologique et virtuel ; ses niveaux coexistent.",
-              "Plusieurs durées ou un seul Temps ?"
-            ],
-            [
-              "6."
-            ]
+            "6."
+          ]
+        ],
+        [
+          [
+            "IV — Une ou plusieurs durées ?",
+            "Comment concilier pluralité des rythmes et unité du Temps ?",
+            "Étendre la coexistence virtuelle à l’univers ; distinguer flux réels et temps symboliques ; reconstruire le monisme.",
+            "Pluralisme/monisme ; actuel/virtuel ; simultanéité symbolique/simultanéité des flux.",
+            "Tous les degrés de détente-contraction coexistent virtuellement dans un Temps unique.",
+            "Il faut encore expliquer comment, à partir de ce monisme virtuel, réapparaissent des différences actuelles de nature."
           ],
           [
-            [
-              "IV — Une ou plusieurs durées ?",
-              "Comment concilier pluralité des rythmes et unité du Temps ?",
-              "Étendre la coexistence virtuelle à l’univers ; distinguer flux réels et temps symboliques ; reconstruire le monisme.",
-              "Pluralisme/monisme ; actuel/virtuel ; simultanéité symbolique/des flux.",
-              "Degrés de détente-contraction coexistant virtuellement dans un Temps unique.",
-              "Expliquer les différences actuelles de nature à partir du monisme virtuel."
-            ],
-            [
-              "6."
-            ]
+            "6."
+          ]
+        ],
+        [
+          [
+            "V — L’élan vital comme mouvement de la différenciation",
+            "Comment le virtuel devient-il des formes actuelles hétérogènes ?",
+            "Retrouver le dualisme comme produit de l’actualisation ; penser l’évolution comme divergence créatrice.",
+            "Possible/virtuel ; réalisation/actualisation ; identité/divergence.",
+            "La vie = virtualité qui s’actualise en se différenciant ; l’actualisation est création.",
+            "Aboutissement : l’homme peut, dans certaines conditions, devenir adéquat au mouvement créateur lui-même."
           ],
           [
-            [
-              "V — L’élan vital comme mouvement de la différenciation",
-              "Comment le virtuel devient-il des formes actuelles hétérogènes ?",
-              "Retrouver le dualisme comme produit de l’actualisation ; penser l’évolution comme divergence créatrice.",
-              "Possible/virtuel ; réalisation/actualisation ; identité/divergence.",
-              "La vie = virtualité s’actualisant en se différenciant ; actualiser est créer.",
-              "L’homme peut, sous certaines conditions, devenir adéquat au mouvement créateur."
-            ],
-            [
-              "7."
-            ]
+            "7."
           ]
         ]
-      }
-    ],
-    "chain": "Intuition → durée → mémoire → coexistence virtuelle → monisme du Temps → actualisation / différenciation → création."
-  },
+      ]
+    },
+    {
+      "caption": "Les cinq règles de l’intuition",
+      "cols": [
+        "Moment",
+        "Formule",
+        "Geste",
+        "Résultat"
+      ],
+      "rows": [
+        [
+          [
+            "Règle 1",
+            "Porter l’épreuve du vrai et du faux dans les problèmes eux-mêmes.",
+            "Un problème mal posé impose déjà une fausse découpe du réel.",
+            "Création des vrais problèmes."
+          ],
+          [
+            "4."
+          ]
+        ],
+        [
+          [
+            "Complément 1",
+            "Distinguer problèmes inexistants et problèmes mal posés.",
+            "Non-être, désordre, possible : confusion du plus et du moins ; intensité/liberté : mixtes mal analysés.",
+            "Critique du négatif et du « mouvement rétrograde du vrai »."
+          ],
+          [
+            "4."
+          ]
+        ],
+        [
+          [
+            "Règle 2",
+            "Retrouver les vraies différences de nature, les articulations du réel.",
+            "Diviser le mixte en tendances pures, au-delà de l’expérience ordinaire.",
+            "Dualismes méthodiques : durée/espace, mémoire/matière, etc."
+          ],
+          [
+            "4."
+          ]
+        ],
+        [
+          [
+            "Complément 2",
+            "Après divergence, faire se recouper les lignes en un point virtuel.",
+            "Le dualisme n’est qu’un moment : les lignes séparées doivent rendre raison du mixte concret.",
+            "Tournant + retournement ; re-formation d’un monisme."
+          ],
+          [
+            "4."
+          ]
+        ],
+        [
+          [
+            "Règle 3",
+            "Poser et résoudre les problèmes en fonction du temps plutôt que de l’espace.",
+            "La durée est le milieu des différences de nature ; l’espace celui des différences de degré.",
+            "Sens fondamental de l’intuition : penser en termes de durée."
+          ],
+          [
+            "4."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Les deux multiplicités",
+      "cols": [
+        "Aspect",
+        "Côté espace / actuel",
+        "Côté durée / virtuel"
+      ],
+      "rows": [
+        [
+          [
+            "Structure",
+            "Extériorité, juxtaposition, simultanéité",
+            "Intériorité, succession, fusion, organisation"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Différence",
+            "Différences de degré",
+            "Différences de nature"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Division",
+            "Se divise sans changer de nature",
+            "Se divise en changeant de nature"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Statut des parties",
+            "Actuelles ou actuellement perceptibles",
+            "Virtuelles avant leur actualisation"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Régime",
+            "Quantitatif, discontinu",
+            "Qualitatif, continu, hétérogène"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Modèle",
+            "Nombre, espace, matière comme surface",
+            "Durée, subjectivité, mémoire"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Erreur typique",
+            "Prendre la durée pour un temps homogène",
+            "Réduire le virtuel à l’indivisible ou au possible"
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Formule",
+            "Tout est actuel",
+            "Le virtuel est réel et s’actualise par différenciation"
+          ],
+          [
+            "5."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "La mémoire : de l’ontologie du passé à l’image-souvenir",
+      "cols": [
+        "Moment",
+        "Ce qui se passe",
+        "Statut"
+      ],
+      "rows": [
+        [
+          [
+            "Présent",
+            "Agit, se consomme, devient ; registre de l’utile.",
+            "Ce n’est pas l’être stable mais le point d’action."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Passé en soi",
+            "A cessé d’agir mais n’a pas cessé d’être.",
+            "Être en soi du passé ; souvenir pur virtuel."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Saut dans le passé",
+            "On ne reconstruit pas le passé avec des présents.",
+            "On s’installe d’emblée dans le passé en général, puis dans une région."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Niveaux du cône",
+            "Chaque niveau contient tout le passé, plus ou moins contracté.",
+            "Coexistence virtuelle des niveaux ; contraction ontologique."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Translation / contraction",
+            "Un niveau du passé se porte vers la situation présente.",
+            "Premier mouvement psychique d’actualisation."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Rotation",
+            "Le souvenir présente sa « face utile » à la situation.",
+            "Orientation vers ce qui peut s’insérer dans la perception."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Schéma dynamique / expansion",
+            "La représentation indivise se développe en images distinctes.",
+            "Passage du souvenir virtuel à l’image-souvenir."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Mouvement corporel",
+            "Attitude dynamique puis schème moteur.",
+            "Achève l’actualisation en fonction de l’action présente."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Sens général",
+            "On va du passé au présent, non du présent au passé.",
+            "Le psychologique est l’actualisation d’un ontologique."
+          ],
+          [
+            "6."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Du dualisme au monisme — puis au dualisme engendré",
+      "cols": [
+        "Moment",
+        "Opération",
+        "Exemples",
+        "Fonction"
+      ],
+      "rows": [
+        [
+          [
+            "1. Dualisme méthodique",
+            "Séparer les tendances qui diffèrent en nature.",
+            "Durée / espace ; mémoire / matière ; passé / présent.",
+            "Retrouver les articulations réelles cachées dans les mixtes."
+          ],
+          [
+            "4."
+          ]
+        ],
+        [
+          [
+            "2. Élargissement ontologique",
+            "Pousser chaque ligne au-delà du tournant de l’expérience.",
+            "Perception pure = matière ; mémoire pure = totalité du passé.",
+            "Les conditions sont celles de l’expérience réelle, pas de toute expérience possible."
+          ],
+          [
+            "4."
+          ]
+        ],
+        [
+          [
+            "3. Monisme virtuel",
+            "Faire coexister les degrés de détente et de contraction.",
+            "Un Temps unique ; totalité virtuelle ; Nature naturante/naturée.",
+            "Les degrés coexistent sans supprimer les différences de nature."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "4. Dualisme retrouvé / engendré",
+            "Expliquer comment le virtuel se divise en lignes actuelles divergentes.",
+            "Vie/matière ; plante/animal ; instinct/intelligence.",
+            "Le dualisme n’est plus premier : il est produit par l’actualisation."
+          ],
+          [
+            "7."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "Virtuel / possible — actualisation / réalisation",
+      "cols": [
+        "Aspect",
+        "Possible / réalisation",
+        "Virtuel / actualisation"
+      ],
+      "rows": [
+        [
+          [
+            "Statut de départ",
+            "Le possible est pensé à l’image du réel déjà fait.",
+            "Le virtuel est réel sans être actuel."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Rapport au résultat",
+            "Le réel est censé ressembler au possible.",
+            "L’actuel ne ressemble pas au virtuel qu’il incarne."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Mouvement",
+            "Réalisation : limitation / sélection d’un modèle préformé.",
+            "Actualisation : différenciation, invention, divergence."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Temporalité",
+            "Le possible est rétrojeté après coup dans le passé.",
+            "Le virtuel comporte ses propres tendances et problèmes."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Différence",
+            "La nouveauté devient inexplicable.",
+            "La différence est produite positivement."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Évolution",
+            "Suite d’actuels ou réalisation de possibilités.",
+            "Du virtuel à des termes hétérogènes le long de séries ramifiées."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Formule",
+            "Possible → réel.",
+            "Virtuel → actualisation → différenciation → création."
+          ],
+          [
+            "7."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "L’élan vital : carte de la différenciation",
+      "cols": [
+        "Ligne / moment",
+        "Mouvement",
+        "Sens"
+      ],
+      "rows": [
+        [
+          [
+            "Durée → matière / vie",
+            "Premier grand partage d’actualisation.",
+            "Des degrés virtuels deviennent des directions actuelles."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Vie → plante / animal",
+            "Dissociation d’une tendance vitale.",
+            "Chaque ligne actualise le tout sous un aspect exclusif."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Animal → instinct / intelligence",
+            "Deux solutions divergentes, non deux degrés d’une même solution.",
+            "Chaque ligne récupère partiellement les avantages de l’autre."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Intelligence → technique / écart cérébral",
+            "La matière devient instrument d’action et d’indétermination.",
+            "Chez l’homme, l’écart permet une mémoire plus ample et une liberté effective."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Société close",
+            "Obligation + fonction fabulatrice comme équivalents d’instinct.",
+            "La sociabilité humaine est immanente à l’intelligence sans dériver de la raison."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Ouverture",
+            "L’émotion créatrice rompt le cercle de la société close.",
+            "La mémoire cosmique peut s’incarner et faire de l’homme un créateur."
+          ],
+          [
+            "7."
+          ]
+        ],
+        [
+          [
+            "Formule générale",
+            "La vie procède par dissociation, dédoublement, dichotomie.",
+            "La divergence est créatrice : pas de but préformé, mais des directions inventées."
+          ],
+          [
+            "7."
+          ]
+        ]
+      ]
+    }
+  ],
+  "chain": "Intuition → durée → mémoire → coexistence virtuelle → monisme du Temps → actualisation / différenciation → création."
+},
   "work-dr": {
     "source": "Différence et répétition · V6.1 Matrice intégrale différentielle, §0",
     "lead": "Neuf moments de la machine génétique. Distinguer renversement, genèse et généalogie ; une flèche n’est pas un faux duel.",
@@ -2957,9 +3428,9 @@
     const prefixes=map.tables.flatMap(t=>t.rows.flatMap(row=>row[1])).concat((map.extra||[]).map(x=>x[0]));
     if(prefixes.some(x=>!at(x)))return null;
     const targets=new Set(prefixes.map(x=>at(x).id));
-    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':page==='work-kant'?' data-kant-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':(page==='work-kant'||page==='work-bergson')?' data-kant-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const viewSwitch=page==='work-es'?'<div class="a1hume-view" role="group" aria-label="Affichage du tableau génétique">'+['table','moments'].map((view,i)=>'<button type="button" class="a1hume-view-btn" data-hume-view-choice="'+view+'" aria-pressed="'+(i===0?'true':'false')+'" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1HumeView=this.dataset.humeViewChoice;for(const b of c.querySelectorAll(\'[data-hume-view-choice]\'))b.setAttribute(\'aria-pressed\',String(b===this));">'+(i===0?'Tableau comparatif':'Lecture par moment')+'</button>').join('')+'</div>':'';
-    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+(page==='work-es'?'<div class="a1kant-primer" data-a1-hume-primer><h4>Les deux puissances du sujet</h4><div class="a1kant-primer-grid">'+a1HumePrimer.map(([h,p])=>'<div><b>'+safe(h)+'</b><p>'+safe(p)+'</p></div>').join('')+'</div></div>':'')+viewSwitch+(page==='work-kant'?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de Kant"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>page==='work-kant'&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le goût pur est désintéressé, mais il existe bien un troisième intérêt de la raison, portant sur l’accord contingent des productions de la nature avec le libre jeu de nos facultés (p. 78). Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':page==='work-bergson'?'Le tableau des cinq chapitres guide le parcours. Les six tableaux spécialisés s’ouvrent à la demande ; le mode vertical conserve les mêmes cellules.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+(page==='work-es'?'<div class="a1kant-primer" data-a1-hume-primer><h4>Les deux puissances du sujet</h4><div class="a1kant-primer-grid">'+a1HumePrimer.map(([h,p])=>'<div><b>'+safe(h)+'</b><p>'+safe(p)+'</p></div>').join('')+'</div></div>':'')+viewSwitch+((page==='work-kant'||page==='work-bergson')?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de lecture"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>(page==='work-kant'||page==='work-bergson')&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le goût pur est désintéressé, mais il existe bien un troisième intérêt de la raison, portant sur l’accord contingent des productions de la nature avec le libre jeu de nos facultés (p. 78). Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
       if(!h||!targets.has(h.id))return whole;
