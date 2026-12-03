@@ -4527,6 +4527,17 @@
 ];
   const kantSectionIndex=i=>'<details class="a1kant-chapter-index"><summary>Suivre les '+kantPrimarySections[i].length+' intertitres du livre</summary><ol>'+kantPrimarySections[i].map(([p,title,body,next])=>'<li data-a1-kant-primary="'+p+'"><h5>'+safe(title)+' <span class="source-note">p. '+p+'</span></h5><p>'+safe(body)+'</p><p><b>Le pas suivant.</b> '+safe(next)+'</p></li>').join('')+'</ol></details>';
   const kantCheckPanel=()=>'<section class="section-card" data-a1-kant-check><h3>Comprendre sans réciter</h3><p class="bodytext">Essaie de répondre avec tes propres mots. Déplie la proposition seulement ensuite ; les réponses sont des repères, pas des formules à mémoriser.</p>'+kantSelfCheck.map(([q,a])=>'<details class="a1kant-question"><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'</section>';
+  const kantConsolidatedGloss={
+  "A priori": "Une représentation a priori ne dérive pas de l’expérience ; elle peut pourtant ne s’appliquer qu’à celle-ci. Nécessité et universalité sont ses caractères. L’a priori n’est ni l’inné ni ce qui vient chronologiquement avant : il faut encore établir son droit d’application à l’expérience.",
+  "Faculté": "Premier sens : un rapport de la représentation — connaître, désirer, sentir plaisir et peine. Second sens : une source ou un pouvoir de représentation — sensibilité, imagination, entendement, raison. La méthode de Deleuze croise ces deux listes : pour chaque faculté du premier sens devenue supérieure, déterminer la source qui réalise l’intérêt correspondant et les rôles des autres.",
+  "Transcendantal": "Le transcendantal qualifie la soumission nécessaire de l’expérience aux représentations a priori et leur application corrélative au donné. D’où le passage du quid facti (constater que ces représentations existent) au quid juris (établir leur droit d’application). Distinguer ce principe de l’usage transcendantal illégitime de l’entendement lorsqu’il prétend connaître hors de la sensibilité.",
+  "Sens commun": "Accord a priori des facultés, condition subjective de la communicabilité, et non opinion majoritaire ou bon sens empirique. L’accord logique est déterminé par l’entendement ; l’accord moral par la raison. Tous deux sont présupposés. Le jugement esthétique découvre un libre accord indéterminé dont la genèse devient le problème.",
+  "Entendement": "Dans la connaissance, il légifère sur les phénomènes par les catégories : il rapporte le divers à la forme de l’objet quelconque, sans déterminer a priori sa matière singulière. Dans la pratique, il fournit un type pour juger les maximes par analogie. Dans le beau, il s’accorde librement avec l’imagination sans imposer de concept déterminé.",
+  "Liberté": "Comme Idée spéculative, la liberté reste problématique. La loi morale lui donne une réalité objective pratique : un être raisonnable se pense comme cause nouménale, sans connaître théoriquement cette causalité. Liberté et raison pratique ne sont pas strictement identiques, car Deleuze rappelle la possibilité de choisir contre la loi.",
+  "Héautonomie": "Le jugement réfléchissant se donne une règle pour sa propre réflexion, non une loi à un domaine d’objets. Dans le goût, cette héautonomie exprime les conditions subjectives du libre exercice des facultés et rend possible un plaisir supérieur désintéressé.",
+  "Sublime": "L’immensité ou la puissance occasionne un rapport direct entre imagination et raison. L’imagination ne parvient pas à totaliser le sensible ; la peine initiale rend possible un plaisir par la présentation négative de l’inaccessibilité de l’Idée. Le sens commun sublime est ainsi engendré dans le désaccord, par une culture. Ce n’est pas une simple intensification du beau.",
+  "Finalité": "Le beau révèle une finalité subjective et formelle sans fin déterminée. La téléologie réfléchit une finalité objective des organismes et des lois particulières. La conclusion distingue fin naturelle (possibilité), fin dernière (raison d’existence) et but final (fin morale). La finalité pratique concerne la réalisation de la liberté : aucun de ces régimes ne suffit à connaître une intention divine."
+};
   function reviseKantTerritory(page,html){
     const kind=page==='author-kant'?'author':page==='work-kant'?'work':'';
     if(kind){
@@ -4549,7 +4560,7 @@
     for(const [name,[hook,lead,chapter]] of Object.entries({...kantEditorial.gloss,...kantExtraGloss})){
       if(!GLOSS[name])GLOSS[name]={hook,definition:lead,steps:[],connections:[],guardrail:'Distinguer ce régime kantien des usages du même terme ailleurs.',sources:kantTitle+', '+chapter};
       const previous=GLOSS_CONTEXTS[name]?.[kantTitle];
-      addGlossContext(name,kantTitle,{...previous,hook,definition:lead+(previous?.definition?' '+previous.definition:''),sources:kantTitle+', '+chapter+' (repères du texte et du guide ; collation des citations à poursuivre).'});
+      addGlossContext(name,kantTitle,{...previous,hook,definition:kantConsolidatedGloss[name]||(lead+(previous?.definition?' '+previous.definition:'')),sources:kantTitle+', '+chapter+' (repères du texte et du guide ; collation des citations à poursuivre).'});
     }
   }
 
