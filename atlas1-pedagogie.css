@@ -188,3 +188,12 @@
 #a1-lock-work-spinoza[data-a1-kant-view="rows"] tbody th{background:#263f46;color:#fff7e6}
 #a1-lock-work-spinoza[data-a1-kant-view="rows"] td::before{content:attr(data-kant-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
 #a1-lock-work-spinoza[data-a1-kant-view="rows"] td:last-child{border-bottom:0}
+
+/* Spinoza: navigation du corpus primaire, indépendante des matrices des commentaires. */
+#a1-spinoza-corpus .a1kant-extra{margin:10px 0;border:1px solid #cfc9bd;border-radius:8px;max-width:100%;min-width:0}
+#a1-spinoza-corpus .a1kant-extra>summary{padding:12px;cursor:pointer;min-height:44px;font:600 14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+#a1-spinoza-corpus .a1kant-extra>summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
+#a1-spinoza-corpus .a1kant-extra>.bodytext{padding:0 12px 12px;overflow-wrap:anywhere}
+#a1-spinoza-corpus [data-a1-spinoza-tie] ol{padding-inline-start:24px}
+#a1-spinoza-corpus [data-a1-spinoza-tie-movement]{margin-bottom:14px}
+#a1-spinoza-corpus a{overflow-wrap:anywhere}
