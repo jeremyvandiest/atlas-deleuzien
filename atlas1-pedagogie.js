@@ -3865,12 +3865,374 @@
     addGlossContext(name,humeWork,{hook:GLOSS[name].hook,definition,sources:'Empirisme et subjectivité, '+chapter});
   }
 
+
+  // Kant V10.95 — passages de lecture, raccords qualifiés et régimes locaux.
+  const kantEditorial={
+  "author": [
+    [
+      "Changer de question",
+      "Au lieu de demander directement si le monde est tel que nous le pensons, Kant demande à quelles conditions quelque chose peut être connu comme objet. La critique examine les droits de nos prétentions, et non seulement leurs résultats."
+    ],
+    [
+      "Un tribunal sans juge extérieur",
+      "Une théorie peut produire elle-même les raisons de ses erreurs. La raison doit donc examiner ses propres intérêts, ses pouvoirs et ses limites ; ni l’expérience seule ni une autorité transcendante ne décide à sa place."
+    ],
+    [
+      "La finitude comme condition",
+      "Nous ne créons pas ce que nous percevons : il nous faut recevoir un donné. L’espace et le temps sont les formes de cette réception. C’est parce que notre connaissance est finie que le problème de la liaison entre ce qui est reçu et ce qui est pensé se pose."
+    ],
+    [
+      "Deux sens de faculté",
+      "Connaître, désirer et sentir désignent trois relations de la représentation. Sensibilité, imagination, entendement et raison désignent des sources ou pouvoirs distincts. Deleuze croise ces deux listes plutôt que de les superposer."
+    ],
+    [
+      "Relier puis unifier",
+      "En regardant une maison, tu parcours successivement ses parties et les retiens ensemble. L’imagination opère cette liaison ; l’entendement donne les règles selon lesquelles le divers appartient à un objet. L’unité de la synthèse n’est pas sa simple exécution."
+    ],
+    [
+      "Penser sans connaître",
+      "Chercher l’ensemble des causes est légitime comme orientation de la recherche. Prétendre connaître la totalité du monde comme un objet donné dépasse ce qui peut être rencontré dans l’expérience. Une Idée régulatrice n’est pas une invention arbitraire."
+    ],
+    [
+      "La liberté n’est pas un trou dans la causalité",
+      "Un acte peut être considéré comme événement soumis aux lois naturelles et comme action dont un agent rationnel répond. La loi morale donne à la liberté une réalité pratique, non une connaissance théorique de la chose en soi."
+    ],
+    [
+      "L’accord caché",
+      "Connaître suppose que des facultés différentes coopèrent. Mais comment leur coopération est-elle possible ? La troisième Critique fait du libre accord, plutôt que de la domination d’une faculté, le problème à expliquer."
+    ],
+    [
+      "Un échec qui révèle une puissance",
+      "Devant l’immensité, l’imagination peut poursuivre son appréhension mais échoue à tout rassembler simultanément. La raison fait surgir l’exigence d’une totalité que l’imagination ne peut présenter adéquatement. Le sublime n’est pas un synonyme de grandiose."
+    ],
+    [
+      "La forme donne à penser",
+      "Une œuvre peut susciter plus de pensée que ce qu’une formule conceptuelle arrive à épuiser. Kant distingue le jugement de goût, le symbole et les Idées esthétiques du génie : l’art ne se réduit ni à la transmission d’un message ni à une agréable stimulation."
+    ],
+    [
+      "Penser un organisme sans inventer un créateur",
+      "Dans un organisme, les parties se rendent mutuellement possibles. Nous le réfléchissons comme une fin naturelle, mais cela ne démontre ni l’existence d’un dessein divin ni un mécanisme causal supplémentaire."
+    ],
+    [
+      "La nature et les conditions de la liberté",
+      "Des rivalités peuvent conduire les êtres humains à former des institutions. Cette histoire des conditions de la liberté ne signifie pas que les conflits sont moralement bons ni que la nature garantit la vertu."
+    ],
+    [
+      "Distinguer reprise et renversement",
+      "Deleuze reprend la question des conditions, mais veut expliquer la production de l’expérience réelle plutôt que seulement les conditions de sa possibilité. Le sublime annonce une discordance que Différence et répétition déplace ; Kant n’est pas déjà deleuzien."
+    ]
+  ],
+  "work": [
+    [
+      "Lire une seule machine",
+      "Imagine l’océan : tu peux en étudier les vagues, réfléchir à ton devoir envers une personne en difficulté, ou éprouver son immensité. Le même monde donne lieu à des régimes distincts ; ce ne sont pas trois étapes de développement."
+    ],
+    [
+      "La question qui commande tout",
+      "Pour chaque Critique, distinguer la faculté au premier sens, l’intérêt de la raison, la faculté qui légifère et les rôles des autres. Une faculté supérieure trouve sa loi en elle-même : cela ne la rend pas infinie."
+    ],
+    [
+      "Comparer, pas mémoriser",
+      "Dans la connaissance, l’entendement domine ; dans la pratique, la raison domine ; dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet. La comparaison révèle pourquoi il ne suffit pas d’apprendre une définition isolée de l’imagination."
+    ],
+    [
+      "Deux passages, pas deux fusions",
+      "L’accord déterminé suppose un libre accord ; la réalisation de la liberté exige de penser une nature qui puisse en recevoir les effets. Ces deux problèmes expliquent pourquoi la troisième Critique est à la fois génétique et médiatrice."
+    ],
+    [
+      "Une lecture en cinq mouvements",
+      "Lis l’introduction, puis les trois chapitres parallèles et la conclusion. À chaque étape, retrouve le problème qui reste ouvert et rend la suivante nécessaire ; le tableau central sert de boussole."
+    ],
+    [
+      "Les distinctions à ne pas perdre",
+      "Phénomène n’est pas illusion ; liberté pratique n’est pas connaissance nouménale ; désintéressement n’est pas indifférence ; finalité réfléchie n’est pas preuve d’une intention divine. Le langage technique permet ici de séparer des problèmes différents."
+    ],
+    [
+      "Assimiler les notions en situation",
+      "Pour chaque concept, invente un exemple et un contre-exemple. Si tu peux expliquer pourquoi une image d’un triangle n’est pas le schème du triangle, ou pourquoi la beauté n’est pas l’utilité, tu comprends une opération plutôt qu’un mot."
+    ],
+    [
+      "Deux philosophies, plusieurs transformations",
+      "Hume explique la constitution du sujet dans le donné ; Kant demande les conditions nécessaires de l’expérience ; Deleuze cherche ensuite des conditions génétiques de l’expérience réelle. Ne pas transformer ces différences en une simple succession de progrès."
+    ],
+    [
+      "Lire les textes à deux voix",
+      "Les repères paginés concernent le livre de Deleuze. Ses thèses interprétatives ne doivent pas être attribuées indistinctement à Kant. Les citations des trois Critiques dans le livre permettent de revenir aux textes kantiens."
+    ]
+  ],
+  "chapters": [
+    [
+      "La méthode transcendantale",
+      "Pourquoi la raison doit-elle juger elle-même de ses fins ?",
+      "Deux sens de faculté → autonomie → problème de la législation. Repères : p. 5–17."
+    ],
+    [
+      "Rapport des facultés dans la Critique de la raison pure",
+      "Comment une expérience peut-elle valoir comme connaissance d’un objet ?",
+      "A priori → droit → synthèse → schème → Idées → sens commun → illusion. Repères : p. 19–41."
+    ],
+    [
+      "Rapport des facultés dans la Critique de la raison pratique",
+      "Comment une action peut-elle être déterminée par une loi sans intérêt empirique ?",
+      "Loi morale → liberté → type → sens commun moral → réalisation → postulats. Repères : p. 42–66."
+    ],
+    [
+      "Rapport des facultés dans la Critique du Jugement",
+      "Comment un sentiment singulier peut-il prétendre être communicable sans concept ?",
+      "Beau → sublime → genèse → symbole → génie → jugement réfléchissant → téléologie. Repères : p. 67–96."
+    ],
+    [
+      "Les fins de la raison",
+      "Comment une liberté non soumise au mécanisme peut-elle se réaliser dans la nature ?",
+      "Doctrine des facultés → trois fins → histoire et conditions institutionnelles. Repères : p. 97–108."
+    ]
+  ],
+  "links": {
+    "author-hume": [
+      "Hume et Kant",
+      "La répétition des cas explique la croyance causale chez Hume ; chez Kant, la catégorie de causalité conditionne l’expérience objective d’une succession. Le problème de droit n’est pas une régularité psychologique."
+    ],
+    "author-maimon": [
+      "Maïmon et la genèse",
+      "Maïmon interroge le rapport entre le donné sensible et les règles qui le déterminent. Cette exigence génétique transforme le problème kantien sans simplement l’annuler."
+    ],
+    "author-nietzsche": [
+      "Nietzsche et la critique",
+      "La critique kantienne examine les droits de la raison ; la généalogie nietzschéenne examine aussi la valeur des évaluations et les forces qui les produisent."
+    ],
+    "author-bergson": [
+      "Bergson et le temps",
+      "La forme a priori du temps chez Kant n’est pas la durée qualitative de Bergson. Leur confrontation oblige à distinguer condition de l’expérience et nature du temps vécu."
+    ],
+    "work-es": [
+      "Du fait au droit",
+      "Hume explique comment le sujet dépasse le donné ; Kant demande pourquoi le donné de l’expérience doit être soumis à des formes a priori."
+    ],
+    "work-dr": [
+      "De l’accord à la discordance",
+      "Le sublime kantien donne à voir un accord dans le désaccord. Deleuze radicalise ce motif : une rencontre force les facultés à un exercice propre, sans sens commun directeur."
+    ],
+    "work-lds": [
+      "Disjonction et pensée",
+      "Le syllogisme disjonctif kantien totalise des déterminations possibles ; Deleuze déplace le problème vers une synthèse disjonctive affirmative qui ne se réduit pas à l’exclusion logique."
+    ],
+    "work-ao": [
+      "Critique des synthèses",
+      "Deleuze et Guattari transposent l’examen critique des usages légitimes et illégitimes aux synthèses de l’inconscient. Ce n’est pas une application de la morale kantienne."
+    ],
+    "work-cc": [
+      "Kant et les quatre formules",
+      "Le temps, le moi, la loi et le dérèglement des facultés sont repris comme lignes de transformation littéraire et philosophique, non comme résumé des trois Critiques."
+    ],
+    "work-foucault": [
+      "Conditions et histoire",
+      "Les conditions historiques de visibilité et d’énonciation chez Foucault ne sont pas des formes a priori universelles du sujet kantien."
+    ],
+    "route-transc-genesis": [
+      "Condition ou genèse ?",
+      "Kant fonde le droit d’appliquer les formes a priori à l’expérience ; Maïmon et Deleuze interrogent la genèse de ce qui est donné et pensé."
+    ],
+    "route-subject": [
+      "Le sujet et le Je pense",
+      "L’unité transcendantale de l’aperception n’est ni le moi empirique ni une âme connue comme substance. Elle ne coïncide pas avec le sujet produit chez Hume."
+    ],
+    "route-image-thought": [
+      "Accord ou rencontre",
+      "Kant maintient le sens commun comme condition de communicabilité ; le sublime rend possible une autre relation des facultés que Deleuze radicalise dans sa critique de la récognition."
+    ],
+    "route-time": [
+      "Temps et finitude",
+      "Le temps est forme du sens interne chez Kant, non une propriété des choses en soi. Deleuze exploite ensuite la forme pure du temps pour penser la fêlure du Je."
+    ],
+    "route-law": [
+      "Loi morale et institution",
+      "La loi morale kantienne tire son autorité de la raison pratique ; l’institution humienne organise les tendances et la critique nietzschéenne interroge la valeur de la loi."
+    ],
+    "route-history-becoming": [
+      "Histoire et finalité",
+      "La ruse de la nature rend pensables les conditions historiques de la liberté ; le devenir deleuzien ne se réduit pas à une histoire orientée vers un but final."
+    ],
+    "route-difference": [
+      "Différence et conditionnement",
+      "La critique des formes de la représentation ne revient pas à nier la révolution kantienne. Deleuze demande des conditions qui produisent la différence réelle."
+    ],
+    "interlude-emp-rat": [
+      "La double rupture",
+      "Kant refuse de réduire la raison à un instrument des fins naturelles et refuse de lui imposer un Bien extérieur comme tribunal. Les intérêts de la raison doivent être déterminés par la critique."
+    ],
+    "interlude-phenom": [
+      "Deux usages du transcendantal",
+      "La recherche phénoménologique des conditions de manifestation n’est pas identique à la doctrine kantienne des facultés ; distinguer les méthodes plutôt que ranger les auteurs sous un seul mot."
+    ],
+    "interlude-struct": [
+      "Conditions non psychologiques",
+      "Comparer les conditions transcendantales et les structures impersonnelles peut éclairer le déplacement du sujet, sans réduire la structure à une catégorie kantienne."
+    ],
+    "interlude-psy": [
+      "Critique de l’usage des synthèses",
+      "L’Anti-Œdipe réemploie le geste critique contre les usages illégitimes des synthèses de désir ; la psychanalyse et la morale kantienne ne sont pas un même régime."
+    ],
+    "interlude-french-theory": [
+      "Héritage transformé",
+      "La question kantienne des conditions traverse des lectures françaises hétérogènes. Chez Deleuze, le problème de la genèse et de l’exercice discordant déplace la simple reconnaissance."
+    ],
+    "interlude-analytic": [
+      "Comparaison délimitée",
+      "Le statut de l’a priori et de l’objectivité ouvre une confrontation avec certaines philosophies analytiques, sans supposer un héritage unique ni confondre analyse logique et critique transcendantale."
+    ]
+  },
+  "gloss": {
+    "Entendement": [
+      "Donner la règle de l’unité.",
+      "Il légifère sur les phénomènes par les catégories dans le régime spéculatif ; il juge par analogie dans la pratique et s’accorde librement avec l’imagination dans le beau.",
+      "I–III"
+    ],
+    "Imagination": [
+      "Relier ce qui est donné.",
+      "Elle synthétise et schématise sous l’entendement ; dans le beau elle réfléchit librement, dans le sublime elle rencontre sa limite. Ne pas la réduire à la fantaisie.",
+      "I, III"
+    ],
+    "Raison": [
+      "Penser l’inconditionné et déterminer des fins.",
+      "Elle régule la connaissance par ses Idées et légifère elle-même dans l’intérêt pratique. Le sublime engage un rapport direct avec l’imagination.",
+      "I–III"
+    ],
+    "Liberté": [
+      "Agir sous une loi que la raison se donne.",
+      "La loi morale détermine pratiquement la liberté comme causalité nouménale ; il ne s’agit pas de connaître théoriquement cette causalité.",
+      "II"
+    ],
+    "Schème": [
+      "Une règle, pas une image.",
+      "L’imagination donne une détermination spatio-temporelle correspondant à une catégorie ; une image particulière ne saurait valoir comme règle universelle.",
+      "I"
+    ],
+    "Type": [
+      "Une analogie pour éprouver une maxime.",
+      "La forme de la légalité naturelle sert de type à la loi morale, sans intuition sensible de la liberté. La comparaison n’est pas le principe qui détermine la volonté.",
+      "II"
+    ],
+    "Sens commun": [
+      "Une coopération des facultés.",
+      "Accord a priori qui rend possible la communicabilité, déterminé dans la connaissance et la pratique, libre dans le jugement esthétique. Ce n’est ni opinion majoritaire ni bon sens empirique.",
+      "I–III"
+    ],
+    "Loi morale": [
+      "Une loi indépendante d’un plaisir recherché.",
+      "La raison pratique détermine la volonté par la forme universelle de la loi, non par un bien ou un intérêt préalable.",
+      "II"
+    ],
+    "Respect": [
+      "L’effet de la loi sur la sensibilité.",
+      "Le respect ne fonde pas la loi morale ; il exprime notamment la limitation des inclinations et de la présomption par la loi.",
+      "II"
+    ],
+    "Souverain Bien": [
+      "Penser la réunion de la vertu et du bonheur.",
+      "L’accord du bonheur avec la dignité d’être heureux engage les postulats pratiques ; il n’est ni le principe de la moralité ni une promesse de bonheur immédiat.",
+      "II"
+    ],
+    "Héautonomie": [
+      "Le jugement se donne une règle à lui-même.",
+      "Le jugement réfléchissant légifère sur sa manière de réfléchir, non sur un domaine d’objets.",
+      "III"
+    ],
+    "Sublime": [
+      "Une limite de l’imagination éprouvée.",
+      "L’immensité ou la puissance occasionne un rapport discordant avec la raison ; la peine et le plaisir ne se réduisent pas à une sensation intense.",
+      "III"
+    ],
+    "Symbolisme": [
+      "Présenter indirectement une Idée.",
+      "Une analogie de réflexion fait penser au-delà du concept de l’objet sensible ; elle ne livre pas une intuition adéquate de l’Idée rationnelle.",
+      "III"
+    ],
+    "Génie": [
+      "Créer une matière qui donne à penser.",
+      "Le génie donne à l’art des Idées esthétiques, des représentations de l’imagination auxquelles aucun concept déterminé n’est adéquat.",
+      "III"
+    ],
+    "Jugement déterminant": [
+      "Le concept est donné.",
+      "Il rapporte un particulier à un universel disponible ; la question de l’application reste néanmoins un problème.",
+      "III"
+    ],
+    "Jugement réfléchissant": [
+      "Le particulier est donné, la règle est à chercher.",
+      "Il cherche l’universel à partir du particulier. Dans le goût, la réflexion demeure libre de concept déterminé ; en téléologie elle recourt à la fin naturelle.",
+      "III"
+    ],
+    "Fin naturelle": [
+      "Réfléchir une organisation réciproque.",
+      "Dans un organisme les parties sont pensées comme se produisant les unes les autres sous l’idée du tout. C’est un principe de réflexion, non une preuve théologique.",
+      "III"
+    ],
+    "Entendement archétype": [
+      "Penser la limite de notre entendement discursif.",
+      "L’idée d’un entendement intuitif permet de réfléchir le rapport du tout aux parties sans affirmer que nous possédons une telle connaissance.",
+      "III"
+    ],
+    "Fin dernière": [
+      "La raison d’existence d’une chose.",
+      "Elle n’établit pas à elle seule la valeur absolue de cette existence ; la distinguer du but final.",
+      "Conclusion"
+    ],
+    "But final": [
+      "Une fin qui ne dépend pas d’une autre fin.",
+      "Kant rapporte ce statut à l’être humain en tant qu’être moral, non à sa seule existence biologique ou à son bonheur.",
+      "Conclusion"
+    ],
+    "Ruse de la Nature": [
+      "Des mécanismes rendent possible une fin qui les dépasse.",
+      "Le conflit des tendances et la formation d’institutions peuvent préparer les conditions de réalisation de la liberté sans constituer eux-mêmes une action morale.",
+      "Conclusion"
+    ],
+    "Intérêt du beau": [
+      "Un intérêt qui s’ajoute au plaisir pur.",
+      "Le goût reste désintéressé ; l’intérêt rationnel concerne l’accord contingent de la nature avec notre libre réflexion et sa portée morale.",
+      "III"
+    ],
+    "Méta-esthétique matérielle": [
+      "Le problème de la matière qui anime le goût.",
+      "Le symbolisme naturel et le génie font intervenir une matière qui donne à penser. Distinguer ce problème de la simple forme du jugement pur.",
+      "III"
+    ]
+  }
+};
+  const kantTitle='La philosophie critique de Kant';
+  const kantLinks=()=>humeLink('author-kant','Kant')+' · '+humeLink('work-kant',kantTitle);
+  const kantNote=(kind,key,row)=>'<div class="bodytext" data-a1-kant-'+kind+'="'+safe(key)+'"><p><b>'+safe(row[0])+'.</b> '+safe(row[1])+'</p></div>';
+  function reviseKantTerritory(page,html){
+    const kind=page==='author-kant'?'author':page==='work-kant'?'work':'';
+    if(kind){
+      html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
+        const n=Number(strip(h).match(/^(\d+)\./)?.[1]);const row=kantEditorial[kind][n-1];
+        return row?m+kantNote(kind,n,row):m;
+      });
+      if(kind==='work')html=html.replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/g,(m,h)=>{
+        const row=kantEditorial.chapters.find(r=>r[0]===strip(h));
+        return row?m+kantNote('chapter',row[0],row.slice(1)):m;
+      });
+      html=html.replace('</main>','<section class="section-card" data-a1-kant-rhizome><h3>Prolonger Kant dans l’Atlas</h3><p class="bodytext">Chaque destination précise en retour la nature du raccord : reprise, déplacement ou comparaison.</p>'+[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<h4>'+label+'</h4><div class="a1matrix-links">'+Object.keys(kantEditorial.links).filter(p=>p.startsWith(prefix)&&pageSet.has(p)).map(p=>humeLink(p,all.find(x=>x.page===p)?.name||all.find(x=>x.page===p)?.title||p)).join('')+'</div>').join('')+'</section></main>');
+    }
+    const row=kantEditorial.links[page];
+    if(row)html=html.replace('</main>','<section class="section-card" data-a1-kant-return><h3>Raccord avec Kant</h3>'+kantNote('raccord',page,row)+'<p class="bodytext">'+kantLinks()+'</p></section></main>');
+    return html;
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    for(const [name,[hook,lead,chapter]] of Object.entries(kantEditorial.gloss)){
+      if(!GLOSS[name])continue;
+      const previous=GLOSS_CONTEXTS[name]?.[kantTitle];
+      addGlossContext(name,kantTitle,{...previous,hook,definition:lead+(previous?.definition?' '+previous.definition:''),sources:kantTitle+', '+chapter+' (guide Atlas ; collation intégrale à poursuivre).'});
+    }
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)));
+    const revised=reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
