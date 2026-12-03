@@ -6383,13 +6383,229 @@
     "L'énumération des propriétés positives de l'entendement appelle encore la détermination de ce dont elles découlent nécessairement. Le texte s'interrompt avant cette définition."
   ]
 ];
+  const spinozaTIEFirst49=[
+  [
+    "La question du bien",
+    "Le point de départ est une expérience de l'insuffisance des biens ordinaires. L'enquête porte sur un bien communicable et une joie durable, non sur la recherche d'une satisfaction privée maximale."
+  ],
+  [
+    "Le risque du changement",
+    "L'objection initiale suppose que les avantages présents sont certains et le bien recherché incertain. Elle oblige à interroger la nature des biens avant de les comparer."
+  ],
+  [
+    "L'impossibilité d'une simple addition",
+    "La nouvelle recherche ne peut se superposer sans difficulté aux anciennes habitudes : celles-ci mobilisent déjà la pensée. La réforme de l'entendement a des conditions existentielles."
+  ],
+  [
+    "La capture par le plaisir",
+    "Le plaisir peut fixer momentanément toute l'attention, puis laisser place à la tristesse. Le problème est moins son intensité que sa capacité à devenir une fin exclusive."
+  ],
+  [
+    "L'honneur comme dépendance",
+    "La réputation exige de régler sa conduite sur autrui. L'accumulation des richesses et des honneurs peut renforcer le désir de les accroître ; la satisfaction ne ferme donc pas le circuit."
+  ],
+  [
+    "Deux incertitudes",
+    "Le raisonnement change de terrain : l'incertitude d'obtenir un bien n'est pas celle de la stabilité de ce bien. La distinction rend pensable le choix de la recherche."
+  ],
+  [
+    "L'urgence de la réforme",
+    "L'analogie du malade fait du changement une nécessité pratique : l'inaction n'est pas neutre lorsque le régime présent menace l'existence. Ce n'est pas une preuve que la recherche réussira."
+  ],
+  [
+    "Les effets destructeurs",
+    "Les exemples donnent une portée concrète au diagnostic : les objets poursuivis peuvent entraîner la destruction de celui qui leur subordonne sa vie."
+  ],
+  [
+    "L'objet de l'amour",
+    "La variabilité des objets aimés rend intelligible la vulnérabilité aux passions de perte et de rivalité. Le texte déplace l'examen du désir vers son objet."
+  ],
+  [
+    "La persistance des anciennes passions",
+    "L'amour de l'éternel et de l'infini est proposé comme autre orientation. Mais une compréhension claire ne suffit pas à supprimer immédiatement les attachements : difficulté capitale pour la suite du spinozisme."
+  ],
+  [
+    "Une transformation par degrés",
+    "L'exercice de la réflexion modifie progressivement les occupations de l'esprit. Les biens ordinaires retrouvent leur fonction de moyens lorsqu'ils ne règnent plus comme fins."
+  ],
+  [
+    "La relativité du bien",
+    "Les qualifications de bon et de mauvais dépendent de rapports ; elles ne constituent pas des propriétés absolues de la Nature. La perfection recherchée doit être comprise dans ce cadre."
+  ],
+  [
+    "La norme de perfection",
+    "La nature humaine supérieure sert de norme pratique ; les moyens qui y conduisent reçoivent le nom de vrai bien. Le souverain bien est la jouissance de cette perfection, autant que possible commune."
+  ],
+  [
+    "La communauté comme fin",
+    "Le progrès d'autrui participe à la fin recherchée. Une société permettant la connaissance au plus grand nombre est requise : le passage à la politique est interne au projet."
+  ],
+  [
+    "Les médiations matérielles",
+    "Éducation, médecine et techniques appartiennent aux conditions de la recherche. Elles empêchent de lire le traité comme une conversion purement intérieure."
+  ],
+  [
+    "La priorité de la réforme",
+    "Les sciences sont ordonnées à la fin définie ; la réforme de l'entendement est prioritaire parce qu'elle concerne leur possibilité de servir cette fin. Ce programme ne démontre pas encore leur contenu."
+  ],
+  [
+    "Les règles provisoires",
+    "Il faut vivre pendant l'enquête : adapter la communication, mesurer les plaisirs et rechercher les ressources nécessaires. Distinguer ces règles de conduite des résultats de la future Éthique."
+  ],
+  [
+    "Inventorier avant de choisir",
+    "La méthode commence par un examen des opérations dont nous nous servons déjà pour affirmer et nier. Le choix du meilleur mode dépend de la fin poursuivie."
+  ],
+  [
+    "Quatre modes",
+    "Le classement oppose signes reçus, expérience non réglée par l'entendement, inférence inadéquate et connaissance de l'essence ou de la cause proche. Ce n'est pas encore la division en trois genres de l'Éthique."
+  ],
+  [
+    "L'usage quotidien",
+    "Le savoir reçu sur sa naissance et les régularités observées illustrent les deux premiers modes. Leur utilité pratique ne les rend pas adéquats à l'essence."
+  ],
+  [
+    "L'inférence depuis un effet",
+    "On peut conclure à une relation causale ou corriger une apparence sans comprendre complètement la nature de la cause. Il faut distinguer la portée légitime d'une conclusion de l'adéquation de son principe."
+  ],
+  [
+    "L'essence ou la cause prochaine",
+    "Le quatrième mode saisit directement ce par quoi la chose est intelligible. Spinoza souligne la rareté des cas qu'il estime connaître ainsi : ne pas transformer cette exigence en prétention d'omniscience."
+  ],
+  [
+    "Une même proportion",
+    "L'exemple des marchands permet de tenir fixe le résultat et de faire varier la manière de l'obtenir. Réussir une opération n'identifie donc pas le mode de connaissance."
+  ],
+  [
+    "Démonstration et intuition",
+    "La preuve euclidienne de la propriété des proportions est distinguée de la saisie de la proportion particulière. La distinction demande de comprendre ce que l'argument démontre, pas de dévaluer les mathématiques."
+  ],
+  [
+    "Critères de choix",
+    "L'inventaire des moyens nécessaires associe connaissance de notre nature, différences et ressemblances, capacités et comparaison avec la puissance humaine. Le choix est relatif à un problème de perfection, non à un classement abstrait des facultés."
+  ],
+  [
+    "Limite du ouï-dire",
+    "La transmission d'une affirmation ne transmet pas automatiquement son intelligibilité. Une distinction entre recevoir une information et comprendre pourquoi elle est vraie prépare la théorie de la méthode."
+  ],
+  [
+    "Limite de l'expérience vague",
+    "La généralisation d'observations régulières ne saisit pas nécessairement ce qui produit la régularité. Le traité ne nie pas l'usage des sens : il interroge leur rôle non réglé."
+  ],
+  [
+    "Valeur relative du troisième mode",
+    "Une inférence peut être fiable tout en demeurant insuffisante pour la perfection recherchée. L'insuffisance n'est pas une équivalence avec l'erreur."
+  ],
+  [
+    "Privilège du quatrième mode",
+    "La fin exige la connaissance adéquate des essences. Ce choix ouvre une nouvelle difficulté : comment acquérir des connaissances encore absentes sans présupposer une méthode infinie ?"
+  ],
+  [
+    "L'aporie des instruments",
+    "Si tout instrument doit être produit à l'aide d'un instrument préalable, aucune fabrication ne paraît possible. Appliquée à la méthode, cette exigence engendre une régression infinie."
+  ],
+  [
+    "La production d'instruments",
+    "L'exemple du travail du fer suggère une croissance cumulative des moyens : une capacité effective produit des résultats qui permettent de nouveaux moyens. L'entendement n'attend pas sa méthode achevée pour agir."
+  ],
+  [
+    "Du modèle à la preuve",
+    "L'analogie des instruments oriente la recherche, mais ne suffit pas à la démontrer. Il faut préciser la nature de l'idée vraie et de la réflexion qui la prend pour objet."
+  ],
+  [
+    "L'être propre de l'idée",
+    "Une idée est distincte de ce qu'elle connaît et possède sa propre intelligibilité. Elle peut donc devenir objet d'une nouvelle idée sans se confondre avec son objet initial."
+  ],
+  [
+    "Asymétrie de la réflexion",
+    "Connaître une chose est la condition de la connaissance réflexive de cette connaissance, non son résultat. La série des idées d'idées est possible, mais ne constitue pas un préalable infini à l'acte de connaître."
+  ],
+  [
+    "Certitude intrinsèque",
+    "La certitude appartient à la connaissance adéquate elle-même. La recherche d'un signe extérieur qui certifierait la vérité ajoute une condition que l'argument de la réflexion rend superflue."
+  ],
+  [
+    "Le déplacement de la méthode",
+    "La méthode ne vérifie pas après coup une vérité au moyen d'un signe : elle règle l'ordre de la recherche. Distinguer théorie de la connaissance et procédure de contrôle externe."
+  ],
+  [
+    "La méthode n'est pas l'opération première",
+    "Comprendre une cause n'est pas identique à réfléchir sur le pouvoir de la comprendre. La méthode analyse et dirige l'activité de l'entendement plutôt qu'elle ne lui fournit sa vérité du dehors."
+  ],
+  [
+    "La méthode parfaite",
+    "La réflexion sur l'idée vraie fournit une norme. Le privilège de l'idée de l'être le plus parfait découle du projet d'ordonner les connaissances : ce n'est pas encore sa démonstration complète."
+  ],
+  [
+    "Un progrès réciproque",
+    "Les connaissances nouvelles fournissent de nouveaux instruments et permettent à l'esprit de mieux connaître sa puissance. La méthode devient plus riche à mesure que sa matière s'accroît."
+  ],
+  [
+    "Deux ordres solidaires",
+    "Comprendre les choses renseigne sur la puissance de l'esprit et sur l'ordre de la Nature. Ces deux connaissances contribuent à régler la recherche et à réduire les efforts sans objet."
+  ],
+  [
+    "La relation entre les idées",
+    "Une idée isolée d'une chose sans relation ne permettrait pas de déduire d'autres idées. La connexité des êtres rend pensable la connexité de leurs essences objectives : argument de passage au système."
+  ],
+  [
+    "La source de la Nature",
+    "L'ordre le plus complet devrait procéder de l'idée de l'origine de la Nature. L'exigence d'une telle idée ne dispense pas de la constituer : distinguer direction méthodique et acquisition effective."
+  ],
+  [
+    "L'objection de circularité",
+    "Si l'on démontre que la vérité n'a pas besoin de garantie, ne présuppose-t-on pas déjà la vérité de la démonstration ? La difficulté est explicitement posée, non dissimulée."
+  ],
+  [
+    "La réponse performative",
+    "Le raisonnement correct peut s'éprouver dans son exercice sans recevoir un titre préalable d'un autre raisonnement. La méthode réfléchie devient nécessaire parce que l'ordre effectif de nos recherches est rarement parfait."
+  ],
+  [
+    "Les obstacles concrets",
+    "Préjugés, effort de discrimination et instabilité des affaires humaines expliquent la difficulté pratique de suivre l'ordre. La certitude intrinsèque ne promet donc pas une connaissance facile."
+  ],
+  [
+    "Pourquoi commencer par des préliminaires",
+    "Spinoza demande que ses thèses soient examinées dans leur enchaînement. Il distingue le chemin d'exposition et l'ordre des vérités que la philosophie devra reconstruire."
+  ],
+  [
+    "L'objection sceptique radicale",
+    "La suspension universelle du savoir atteint jusqu'à la connaissance de l'acte de douter. Le texte oppose cette position à la possibilité d'une discussion qui présuppose déjà certaines opérations reconnues."
+  ],
+  [
+    "Les présupposés du débat",
+    "L'argument distingue le sceptique radical de celui qui formule une objection déterminée. La sévérité de la réponse historique ne doit pas servir à écarter toute critique contemporaine."
+  ],
+  [
+    "Le programme de la méthode",
+    "Le bilan articule fin, meilleur mode, règle de l'idée vraie et trois tâches de la méthode : distinguer les perceptions, produire de nouvelles idées et les ordonner. Le texte doit désormais mettre ce programme à l'épreuve."
+  ]
+];
+  const spinozaTIEArgumentLabs=[
+  [
+    "Aporie et solution (§§30–38)",
+    "Supposons que savoir exige déjà de savoir que l'on sait. Alors cette connaissance réflexive exigerait à son tour d'être connue, et aucune connaissance ne pourrait commencer. Or la distinction entre l'objet, son idée et l'idée de cette idée renverse la dépendance : c'est l'idée initiale qui rend possible la réflexion. Le point délicat est qu'une régression possible n'est pas une régression requise. L'analogie du forgeron rend cette distinction intuitive ; les §§33–38 en donnent le fondement conceptuel."
+  ],
+  [
+    "Deux circularités à distinguer (§§38–44, 106–110)",
+    "La méthode réfléchit des connaissances effectives : ce cercle productif n'exige pas un critère extérieur préalable. Mais la définition de l'entendement demande encore de connaître ce dont découlent ses propriétés. L'inachèvement final interdit de conclure que la première réponse a résolu toutes les difficultés de la seconde."
+  ],
+  [
+    "Un raccord à l'Éthique à vérifier",
+    "Éthique II, propositions 21 et 43 : comparer la réflexivité de l'idée et le rapport de l'idée vraie à la certitude. La comparaison doit porter sur les démonstrations et le contexte, non sur une identité supposée entre deux formules. Éthique IV, préface et propositions 18, 35–37 : examiner le déplacement du modèle de perfection et de la communauté de connaissance. Ce sont des pistes de collation, non des résultats de lecture intégrale."
+  ]
+];
+  function spinozaTIEFirst49Panel(){
+    const ranges=[[1,17,'La fin'],[18,29,'Le moyen'],[30,38,'La certitude et la réflexion'],[39,48,'La méthode et ses objections'],[49,49,'Le programme']];
+    return '<div data-a1-spinoza-tie-first49><h4>Lecture suivie · §§1–49</h4><p>Annotations éditoriales distinctes du texte : un repère par paragraphe, regroupé par mouvement. Source : <a href="https://www.spinozaetnous.org/wiki/Trait%C3%A9_de_la_r%C3%A9forme_de_l%27entendement" target="_blank" rel="noopener noreferrer">Saisset (1842), numérotation Caillois affichée</a>, confrontée au <a href="https://hyperspinoza.caute.lautre.net/-Traite-de-la-reforme-de-l-entendement-et-plan-" target="_blank" rel="noopener noreferrer">plan Bruder / Appuhn 1929</a>. Les titres et commentaires sont des reconstructions Atlas, non des traductions. L’équivalence détaillée des deux systèmes de numérotation reste à contrôler.</p>'+ranges.map(([a,b,label])=>'<details class="a1kant-extra" data-a1-spinoza-tie-follow-range="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(label)+'</summary><div class="bodytext">'+spinozaTIEFirst49.slice(a-1,b).map(([t,d],i)=>'<div data-a1-spinoza-tie-paragraph="'+(a+i)+'"><p><b>§ '+(a+i)+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTIEArgumentLabs.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-tie-lab><summary>'+safe(t)+'</summary><p class="bodytext">'+safe(d)+'</p></details>').join('')+'<p>La suite (§§50–110) demeure à annoter individuellement ; la carte en douze mouvements reste disponible plus haut.</p></div>';
+  }
   function spinozaTIEDeepPanel(){
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte du traité par séquences"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte de l’argumentation (numérotation Bruder)</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Transition</th></tr></thead><tbody>'+spinozaTIEDeep.map(([a,b,title,q,p,d,g,next],i)=>'<tr><th scope="row">§§ '+a+'–'+b+'</th><td>'+safe(title)+'</td><td>'+safe(next)+'</td></tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-spinoza-tie-deep><h4>Approfondir · l’argumentation du traité</h4><p>Le parcours introductif en six moments reste une entrée. La carte suivante couvre les 110 paragraphes selon la numérotation Bruder ; les regroupements et intitulés sont éditoriaux. La traduction Appuhn 1907 emploie une autre numérotation (72 paragraphes). Les passages ont été consultés par séquences ; ce n’est pas encore une concordance paragraphe par paragraphe ni une étude de la traduction Pautrat.</p><p><a href="https://fr.wikisource.org/wiki/Traité_de_la_réforme_de_l’entendement_(trad._Appuhn)" target="_blank" rel="noopener noreferrer">Appuhn 1907 · texte</a> · <a href="https://hyperspinoza.caute.lautre.net/-Traite-de-la-reforme-de-l-entendement-et-plan-" target="_blank" rel="noopener noreferrer">Hyper-Spinoza · plan et numérotation Bruder (Appuhn 1929)</a></p>'+table+spinozaTIEDeep.map(([a,b,title,q,p,d,g,next])=>'<details class="a1kant-extra" data-a1-spinoza-tie-deep-unit="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(title)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(p)+'</p><p><b>Reconstruire :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(g)+'</p><p><b>Pourquoi la suite :</b> '+safe(next)+'</p></div></details>').join('')+'<h4>Distinctions à maîtriser</h4><dl>'+spinozaTIEDistinctions.map(([t,d])=>'<dt><b>'+safe(t)+'</b></dt><dd data-a1-spinoza-tie-distinction>'+safe(d)+'</dd>').join('')+'</dl><h4>Éprouver les arguments</h4>'+spinozaTIECases.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-case><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<h4>Chantiers encore ouverts</h4><p>Concordance des 72 et 110 paragraphes ; lecture linéaire et notes éditoriales ; étude latine des termes intellectus, perceptio, fictio, essentia formalis/objectiva ; confrontation à Descartes puis à l’Éthique II. Distinguer texte, commentaire et raccord Atlas. Ne pas rabattre le traité sur l’optimisation de soi ni remplir ses lacunes à sa place.</p></div>';
   }
 
   function spinozaTIEPanel(){
-    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; la lecture continue et le repérage de tous les paragraphes restent à faire. Ne pas prendre ce premier parcours pour une collation intégrale.</p>'+spinozaTIEDeepPanel()+'</div>';
+    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; la lecture continue et le repérage de tous les paragraphes restent à faire. Ne pas prendre ce premier parcours pour une collation intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+'</div>';
   }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
