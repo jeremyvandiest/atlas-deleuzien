@@ -144,3 +144,11 @@
 #a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] th[scope="row"]{background:#263f46;color:#fff7e6}
 #a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] td[data-nietzsche-label]::before{content:attr(data-nietzsche-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
 #a1-nietzsche-matrix[data-a1-nietzsche-view="rows"] .a1matrix-quality::before{content:"Qualité de la volonté de puissance (pour le groupe)";display:block;font-size:12px;margin-bottom:4px}
+
+/* Accès direct : mêmes dossiers, différents rythmes de lecture. */
+.a1-reading-stops{margin:12px 0;padding:12px;border:1px solid #cfc9bd;border-radius:8px;max-width:100%;min-width:0}
+.a1-reading-stops p{margin:0 0 8px;font:14px/1.6 system-ui,sans-serif}
+.a1-reading-stops>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:7px}
+.a1-reading-stop,.a1-reading-back{border:1px solid #aebbb7;border-radius:6px;background:#fbfaf4;color:#244b54;font:600 13px/1.4 system-ui,sans-serif;cursor:pointer;padding:9px 10px;min-height:44px;text-align:left;overflow-wrap:anywhere}
+.a1-reading-stop:focus-visible,.a1-reading-back:focus-visible{outline:2px solid #346875;outline-offset:2px}
+.a1-reading-back{display:block;margin:4px 0 10px}
