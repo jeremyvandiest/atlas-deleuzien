@@ -355,6 +355,19 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.equal(await cells.first().evaluate(e=>e.firstChild.textContent.trim()),humeExpected[i][0]);
     for(let j=1;j<6;j++)assert.equal(await cells.nth(j).innerText(),humeExpected[i][j]);
   }
+  // Même DOM, deux présentations : aucune perte ni duplication de cellules sur mobile.
+  await page.setViewportSize({width:390,height:900});
+  await page.locator('[data-hume-view-choice="moments"]').click();
+  assert.equal(await page.locator('#a1-lock-work-es').getAttribute('data-a1-hume-view'),'moments');
+  assert.equal(await page.locator('[data-hume-view-choice="moments"]').getAttribute('aria-pressed'),'true');
+  assert.equal(await humeRows.locator('th,td').count(),84);
+  assert.equal(await humeRows.locator('td[data-hume-label]').count(),70);
+  const momentDim=await page.locator('#a1-lock-work-es .a1matrix-scroll').first().evaluate(e=>({scroll:e.scrollWidth,client:e.clientWidth,outer:document.documentElement.scrollWidth,viewport:innerWidth}));
+  assert.ok(momentDim.scroll<=momentDim.client+2&&momentDim.outer<=momentDim.viewport+2,JSON.stringify(momentDim));
+  await page.locator('[data-hume-view-choice="table"]').click();
+  assert.equal(await page.locator('#a1-lock-work-es').getAttribute('data-a1-hume-view'),'table');
+  assert.ok(await page.locator('#a1-lock-work-es .a1matrix-scroll').first().evaluate(e=>e.scrollWidth>e.clientWidth));
+  await page.setViewportSize({width:1280,height:900});
   for(const n of [1,3,7,10,12,14]){
     assert.ok(await page.locator('#a1-es-moment-'+n+' [data-a1-hume-moment="'+n+'"]').isVisible());
   }
@@ -371,7 +384,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       const marker=page.locator('[data-a1-hume-'+kind+'="'+route+'"]');
       await marker.waitFor();
       assert.equal(await marker.count(),1,route);
-      assert.ok(await page.locator('.main button[onclick="go(\\\'work-es\\\')"]').count()>=1,route);
+      assert.ok(await page.locator(`.main button[onclick="go('work-es')"]`).count()>=1,route);
       if(kind==='work')assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-lock-'+route);
     }
   }
