@@ -2791,12 +2791,76 @@
       return section.replace(/<div class="bodytext">[\s\S]*?<\/div>/,enriched);
     });
   }
+
+  // Les raccords restent une couche distincte de la doctrine : expliquer leur opération en phrases.
+  const nietzscheRelations={
+    21:[
+      "Kant demande à quelles conditions une connaissance ou un jugement peut être légitime. Nietzsche, selon Deleuze, déplace cette critique : il demande quelle manière d’exister produit les valeurs qui servent à juger. La question des conditions devient celle de leur genèse et de leur valeur.",
+      "Hume et Nietzsche permettent tous deux de partir de relations plutôt que d’une essence fixe. Mais Hume explique la formation du sujet par les habitudes et les passions ; Nietzsche explique le sens et l’évaluation par des rapports de forces. Leur pluralisme n’est pas une doctrine identique.",
+      "Spinoza évalue les rencontres à partir de ce qu’elles font à la puissance d’un corps. Nietzsche demande quelles forces et quel type de volonté s’expriment dans une évaluation. Tous deux déplacent le jugement moral vers les modes d’existence, mais le conatus de Spinoza n’est pas la volonté de puissance.",
+      "Bergson pense une différenciation qui produit du nouveau au lieu de réaliser des possibilités déjà définies. Nietzsche permet de penser une différence affirmative qui n’a pas besoin de la négation pour exister. Ces deux voies seront transformées dans Différence et répétition.",
+      "Chez Nietzsche, interpréter demande quelles forces donnent un sens à un phénomène. Chez Proust, la rencontre d’un signe oblige la pensée à chercher son sens au-delà de la reconnaissance habituelle. Deleuze rapproche ces deux voies vers une pensée qui doit être suscitée, sans identifier forces et signes.",
+      "Dans Nietzsche, Deleuze distingue les phénomènes selon les forces qui les produisent. Dans Sacher-Masoch, il distingue les mécanismes du sadisme et du masochisme au lieu de supposer leur unité. Le raccord porte sur la méthode : une ressemblance observable ne prouve pas une genèse commune.",
+      "Leibniz pense un monde exprimé sous une multiplicité de points de vue qui appartiennent à un même monde compossible. Nietzsche permet de penser la pluralité des perspectives et des évaluations sans garant supérieur. Le rapprochement ne supprime pas cette divergence sur l’harmonie.",
+      "Dans la lecture de Hegel que Deleuze oppose à Nietzsche, la contradiction et le travail du négatif contribuent à produire la différence. Nietzsche lui permet de penser une différence qui s’affirme d’abord, et dont l’opposition n’est qu’une conséquence. C’est une confrontation de lectures, pas un résumé exhaustif de Hegel.",
+      "Schopenhauer pose le problème de la valeur de l’existence à partir du vouloir et de la souffrance. Deleuze lit chez Nietzsche un déplacement de cette question : ne plus chercher la délivrance dans la négation du vouloir, mais penser l’affirmation du devenir. La question est reprise, la réponse est transformée.",
+      "Heidegger et Deleuze proposent des lectures concurrentes de Nietzsche. Le premier l’inscrit dans l’histoire de la métaphysique et la question de l’être ; le second privilégie les forces, la valeur et l’intensité. Il faut conserver cette divergence plutôt que fabriquer un Nietzsche commun.",
+      "Klossowski interroge la stabilité du moi à partir des fluctuations d’intensité, des signes et des masques. Deleuze transforme ces problèmes dans sa pensée du retour et des identités produites. Il ne faut pas attribuer directement cette transformation à Nietzsche.",
+      "Nietzsche permet de penser les forces qui mettent la pensée en mouvement ; chez Proust, un signe impose une recherche ; chez Artaud, la pensée rencontre sa propre difficulté à penser. Deleuze transforme ces problèmes dans Différence et répétition en une question génétique : comment l’acte de penser devient-il possible ?",
+      "Nietzsche interroge ce qui arrive lorsqu’une force est séparée de ce qu’elle peut. Artaud conteste une organisation du corps qui fixe ses possibilités. Le rapprochement prépare une lecture des expérimentations du corps sans organes dans Mille Plateaux ; ce ne sont pas trois formulations d’une même notion.",
+      "Nietzsche montre comment la dette peut devenir culpabilité et jugement de l’existence. Artaud met en cause le jugement de Dieu et l’organisation corporelle. Deleuze les fait résonner dans sa critique tardive du jugement, mais leurs objets et leurs démarches restent distincts.",
+      "L’affirmation nietzschéenne n’exige pas un retour à une existence originairement pure. Certains gestes d’Artaud prennent au contraire la forme d’une lutte pour en finir avec ce qui double ou organise la vie. Ce contraste aide à comprendre pourquoi la transmutation ne se réduit pas à une purification."
+    ],
+    22:[
+      "La volonté de puissance permet à Deleuze de penser des différences qui produisent les qualités des forces. Dans Différence et répétition, le problème s’étend à la genèse des identités et des formes elles-mêmes. L’éternel retour devient une manière de penser la répétition du différent, non la simple répétition d’un contenu nietzschéen.",
+      "L’affirmation du devenir ouvre chez Deleuze une question nouvelle : comment des séries divergentes peuvent-elles communiquer sans être ramenées à une identité ? Logique du sens transforme ainsi le problème du retour et du simulacre dans une théorie de l’événement.",
+      "La dette, le retournement des forces et la critique du manque constituent des ressources pour L’Anti-Œdipe. Avec Guattari, Deleuze les transforme en problèmes d’inscription sociale et de production du désir. La généalogie morale n’est pas identique à cette analyse des machines sociales.",
+      "Mille Plateaux ne se contente pas de reconduire la typologie actif/réactif. Les rapports de forces sont redistribués dans une pensée des agencements, des affects, des lignes et des devenirs. L’alliance avec Spinoza devient alors particulièrement importante.",
+      "Nietzsche invite à interpréter un phénomène à partir des forces qui s’y expriment. Dans son livre sur Bacon, Deleuze demande comment la peinture peut rendre sensibles des forces qui ne sont pas directement visibles. Le passage est esthétique : interpréter et peindre ne sont pas la même opération.",
+      "Le raccord avec le cinéma est particulièrement fort dans L’Image-temps. La critique de la volonté de vérité y devient une interrogation sur les puissances du faux et la création cinématographique. La rupture du lien au monde appelle aussi une pensée de la croyance au monde. Ces transformations ne font pas de tout cinéma une illustration de Nietzsche.",
+      "Chez Foucault, Deleuze reprend la question des rapports de forces dans une lecture du pouvoir et de son diagramme. Les modes d’existence sont également déplacés vers les formes historiques du rapport à soi. La généalogie nietzschéenne nourrit ce déplacement, mais ne résume pas le travail de Foucault.",
+      "Critique et clinique reprend l’exigence d’évaluer des modes d’existence sans les condamner au nom d’un tribunal supérieur. Les œuvres littéraires permettent alors de discerner des processus, leurs blocages et les possibilités de vie qu’ils ouvrent.",
+      "La figure nietzschéenne du philosophe créateur nourrit la conception tardive de la philosophie comme création de concepts. Dans Qu’est-ce que la philosophie ?, les personnages conceptuels, tels que Zarathoustra ou Dionysos, mettent en mouvement des manières de penser. Le concept et la valeur ne sont pas pour autant synonymes."
+    ]
+  };
+  function finishNietzscheReading(html){
+    return html.replace(/<section\b[^>]*>[\s\S]*?<\/section>/g,section=>{
+      const h=section.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/),n=h&&Number(strip(h[1]).match(/^(\d+)\./)?.[1]);
+      const link=x=>typeof autoLinkPageTerms==='function'?autoLinkPageTerms(x,'work-nietzsche'):x;
+      const body=ps=>link('<div class="bodytext">'+ps.map(p=>'<p>'+safe(p)+'</p>').join('')+'</div>');
+      if(n===1){
+        const lead="Nous utilisons constamment des valeurs pour juger ce que nous faisons : juste, injuste, vrai, faux, admirable ou méprisable. Mais comment interroger ces valeurs elles-mêmes, sans les juger à partir d’une autre valeur supposée indiscutable ? C’est le problème qui commande la lecture deleuzienne de Nietzsche.";
+        return section.replace(/<div class="leadtext">[\s\S]*?<\/div>/,link('<div class="leadtext">'+safe(lead)+'</div>')).replace(/<div class="bodytext">[\s\S]*?<\/div>/,body(["Le premier chapitre met en rapport les phénomènes, les forces qui leur donnent sens et les valeurs. Le deuxième explique comment les forces se composent et ce que Deleuze appelle volonté de puissance. Le troisième applique cette critique à la vérité et à l’acte de penser. Le quatrième examine la formation du ressentiment, de la culpabilité et des procédés de culture. Le cinquième demande comment la dévalorisation de la vie, ou nihilisme, peut se convertir en affirmation créatrice.","Le guide suit ces problèmes dans un ordre pédagogique qui n’est pas toujours celui du livre. Les flèches ne signifient pas toutes une succession chronologique : certaines indiquent une condition, d’autres un mécanisme de production ou une transformation."]));
+      }
+      if(n===2)return section.replace(/<div class="callout">[\s\S]*?<\/div><\/div>/,link('<div class="callout"><b>Question centrale</b><div class="bodytext">Comment comprendre d’où viennent nos valeurs et ce qu’elles font à notre manière de vivre, au lieu de simplement décider quelles valeurs sont bonnes ?</div></div>'));
+      if(n===3)return section.replace(/<div class="bodytext">[\s\S]*?<\/div>/,body(["Ce tableau compare des manières dont les forces fonctionnent, non des catégories de personnes. Lis une ligne de gauche à droite : le type indique l’organisation d’ensemble des forces ; la variété désigne une situation ou une forme de cette organisation ; le mécanisme explique ce qui se passe ; le principe rend compte de cette opération ; le produit indique ce qu’elle fait apparaître.","Actif et réactif qualifient les forces. Affirmation et négation qualifient la volonté de puissance qui oriente leurs rapports. Une force réactive peut l’emporter sans devenir active. Commence par comparer les lignes, puis ouvre leurs développements : le tableau décrit principalement la typologie, tandis que le guide explique aussi ses conditions et la possibilité de la transmutation."]));
+      if(n===21||n===22){
+        let i=0;const result=section.replace(/(<div class="relation-card">[\s\S]*?<p>)[\s\S]*?(<\/p>)/g,(m,a,b)=>i<nietzscheRelations[n].length?a+link(safe(nietzscheRelations[n][i++]))+b:m);
+        return i===nietzscheRelations[n].length?result:section;
+      }
+      if(n===23){
+        const extra=[
+          ["Nihilisme et pessimisme","Le nihilisme désigne la dévalorisation de la vie et ses transformations. Il peut persister sous des valeurs humaines enthousiastes ; il ne se confond donc pas avec une humeur triste."],
+          ["Perspectivisme et arbitraire","La pluralité des sens dépend de rapports de forces à interpréter. Elle ne signifie pas que chacun pourrait décider librement du sens d’une chose."],
+          ["Simulacre et copie","Dans les prolongements de Klossowski et Deleuze, le simulacre produit des effets sans devoir ressembler à un modèle originaire. Il n’est pas seulement une copie ratée."],
+          ["Grande santé et normalité","Dans les textes de Nietzsche repris par le guide, la santé n’est pas une norme unique. La grande santé concerne la capacité de traverser des transformations et de retrouver de nouvelles forces ; ce n’est pas une prescription médicale."]
+        ];
+        return section.replace(/<\/section>$/,link(extra.map(([t,p])=>'<div class="confusion"><b>'+safe(t)+'</b><div>'+safe(p)+'</div></div>').join(''))+'</section>');
+      }
+      if(n===25){
+        const extra=body(["Pour les textes de Nietzsche lui-même, La Naissance de la tragédie éclaire Apollon, Dionysos et le tragique ; Ainsi parlait Zarathoustra éclaire les métamorphoses, le dernier homme, le Surhomme et le retour ; Le Gai savoir éclaire la mort de Dieu, la convalescence et la pluralité des santés. La lecture proposée par Deleuze sélectionne et transforme ces problèmes.","Les fragments posthumes doivent être identifiés comme tels : La Volonté de puissance n’est pas un livre achevé par Nietzsche. Les développements de Klossowski relèvent de Nietzsche et le cercle vicieux et des confrontations de Royaumont. Ces repères bibliographiques proviennent de notre guide historique ; ils ne constituent pas une nouvelle collation de ces éditions."]);
+        return section.replace(/<div class="source-note">/,extra+'<div class="source-note">');
+      }
+      return section;
+    });
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const original=page==='work-nietzsche'?reviseNietzscheBody(body):body;
+    const original=page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(body)):body;
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
     const headings=[];
