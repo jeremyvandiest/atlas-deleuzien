@@ -2885,7 +2885,7 @@
     }
     if(nt.reciprocal[page]){
       const [h,p]=nt.reciprocal[page];
-      const section='<section class="section-card"><h3>Nietzsche — '+safe(h)+'</h3><div class="bodytext">'+ntBody([p],page)+'</div>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</section>';
+      const section='<section class="section-card" data-a1-nietzsche-reciprocal="'+safe(page)+'"><h3>Nietzsche — '+safe(h)+'</h3><div class="bodytext">'+ntBody([p],page)+'</div>'+ntLink('author-nietzsche','Friedrich Nietzsche')+' · '+ntLink('work-nietzsche',ntWork)+'</section>';
       html=ntBeforePager(html,section);
     }
     if(nt.interludes[page]){
