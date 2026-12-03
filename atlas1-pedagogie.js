@@ -779,7 +779,7 @@
 
   Object.assign(lockedMaps,{
   "work-kant": {
-  "source": "Deleuze - Kant Guide · §3, p. 4 du guide ; repères internes à l’édition PUF.",
+  "source": "Deleuze - Kant Guide · §§2–7, p. 3–8 du guide ; repères internes à l’édition PUF.",
   "lead": "Une même série de dix questions permet de comparer les trois Critiques. Commencer par les lignes « faculté », « législation » et « produit », puis revenir aux rôles de chaque faculté.",
   "tables": [
     {
@@ -908,6 +908,279 @@
           ],
           [
             "6."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§2 — Les deux sens du mot faculté",
+      "cols": [
+        "Sens",
+        "Définition",
+        "Ce qu'il distingue",
+        "Fonction dans la méthode"
+      ],
+      "rows": [
+        [
+          [
+            "1er sens (rapport de la représentation)",
+            "Rapport de la représentation à quelque chose d'autre : à l'objet (accord/conformité), à l'objet par causalité, ou au sujet (effet sur sa force vitale).",
+            "Faculté de connaître · Faculté de désirer · Sentiment de plaisir et de peine (p. 8-9).",
+            "Chaque faculté a une forme inférieure (empirique, a posteriori) et une forme supérieure (a priori, autonome). C'est à la forme supérieure que correspond un intérêt de la raison."
+          ],
+          [
+            "2."
+          ]
+        ],
+        [
+          [
+            "2e sens (source de représentations)",
+            "Instance qui produit elle-même des représentations, réceptive ou active.",
+            "Sensibilité (réceptive) · Imagination, Entendement, Raison (actives) (p. 13-15).",
+            "Pour chaque intérêt découvert au 1er sens, il faut chercher laquelle de ces sources légifère réellement — « rien ne nous garantit que la raison se charge elle-même de réaliser son propre intérêt » (p. 16)."
+          ],
+          [
+            "2."
+          ]
+        ],
+        [
+          [
+            "Rapport entre les deux sens",
+            "Le rapport varie selon l'intérêt considéré : ce n'est jamais automatiquement la même faculté qui légifère.",
+            "CRP : l'entendement légifère · CRPr : la raison légifère elle-même · CJ : le jugement légifère sur soi (héautonome).",
+            "« Suivant chaque Critique, l'entendement, la raison, l'imagination entreront dans des rapports divers, sous la présidence d'une de ces facultés » — d'où la doctrine des facultés comme un réseau (p. 17)."
+          ],
+          [
+            "2."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§4 — Le beau et le sublime",
+      "cols": [
+        "Aspect",
+        "Le Beau (p. 68-72, 78-83)",
+        "Le Sublime (p. 72-76)"
+      ],
+      "rows": [
+        [
+          [
+            "Finalité en jeu",
+            "Finalité subjective, formelle, sans fin — liée à une forme objective de l'objet (dessin, composition) (p. 69, 92).",
+            "Présentation directe mais négative de l'infini, par projection sur la nature (p. 74, 83)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Rapport des facultés",
+            "Accord LIBRE entre imagination et entendement : l'imagination réfléchit librement la forme, sans concept déterminé (p. 70-71).",
+            "Rapport DIRECT et d'abord DISCORDANT entre imagination et raison : l'imagination est mise en présence de sa propre limite (p. 73-74)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Occasion dans la nature",
+            "Une forme (le dessin, la composition — la couleur et le son ne sont que des « adjuvants ») (p. 69).",
+            "L'informe ou le difforme ; l'immense (sublime mathématique) ou le puissant (sublime dynamique) (p. 73, 75)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Mouvement affectif",
+            "Plaisir, contentement immédiat (p. 68).",
+            "D'abord une peine (l'imagination perd sa liberté), puis un plaisir par le fond d'accord retrouvé : le sentiment « élargit l'âme » (p. 74)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Genèse du sens commun",
+            "Plus difficile : réclame un principe objectif — l'intérêt (rationnel) du beau et le symbolisme dans la Nature (p. 76-79).",
+            "Engendrée directement DANS le désaccord lui-même, par une « culture » (p. 75)."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Ce que cela révèle",
+            "Le beau est « symbole du bien » : disposition (non perception confuse) à la moralité (p. 80).",
+            "La destination suprasensible de nos facultés = la pré-destinée d'un être moral (p. 75)."
+          ],
+          [
+            "5."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§5 — Les quatre modes de présentation de l’Idée",
+      "cols": [
+        "Mode de présentation",
+        "Rapport de facultés en jeu",
+        "Où dans le livre",
+        "Exemple"
+      ],
+      "rows": [
+        [
+          [
+            "1. Directe mais négative (par projection)",
+            "Imagination / Raison, rapport d'abord discordant.",
+            "Le Sublime (p. 73-75).",
+            "L'immensité de l'océan « présente » négativement l'infini rationnel."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "2. Positive mais indirecte (par réflexion / analogie)",
+            "Entendement élargi / Imagination libérée.",
+            "Le symbolisme naturel, l'intérêt du beau (p. 78-79).",
+            "Le lis blanc n'est pas simplement « blanc » et « fleur » : il éveille par analogie l'Idée de pure innocence."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "3. Positive mais seconde (par création d'une autre nature)",
+            "Génie : disposition innée qui donne à l'art une matière (Idées esthétiques).",
+            "Le symbolisme dans l'art (p. 81-83).",
+            "Une œuvre d'art invente des « événements spirituels » qui expriment l'inexprimable d'une Idée rationnelle."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "4. La plus parfaite : par système de fins",
+            "Jugement téléologique + théorie pratique des fins.",
+            "Annoncé p. 83, développé en Conclusion (p. 97-107).",
+            "L'homme comme « but final » de la création ; l'Histoire comme réalisation."
+          ],
+          [
+            "5."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§6 — Usage légitime et usage illégitime",
+      "cols": [
+        "Faculté",
+        "Usage légitime (immanent)",
+        "Usage illégitime (transcendant / transcendantal)"
+      ],
+      "rows": [
+        [
+          [
+            "Entendement (CRP)",
+            "Usage « expérimental » : s'applique exclusivement aux phénomènes soumis (p. 37).",
+            "Usage « transcendantal » : prétend connaître un « objet en général » indépendamment de la sensibilité → illusion d'une connaissance des noumènes (p. 38-39)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Raison (CRP)",
+            "Usage « immanent ou régulateur » : les Idées organisent les concepts de l'entendement sans prétendre les connaître (p. 30, 38).",
+            "Usage « transcendant ou constitutif » : prétend connaître un objet déterminé correspondant à l'Idée (p. 38-39)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Entendement (CRPr)",
+            "« Symbolise » : extrait de la loi naturelle un type pour la loi morale, par simple analogie (p. 49-50).",
+            "« Schématiser » la loi morale : lui chercher un schème qui la rapporte à une intuition, comme si elle était une loi de la nature (p. 53)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Raison (CRPr)",
+            "Légifère par elle-même, dans son propre intérêt (p. 53).",
+            "Accommoder le devoir à nos désirs empiriques au lieu de commander sans condition → « dialectique naturelle » (p. 53)."
+          ],
+          [
+            "6."
+          ]
+        ],
+        [
+          [
+            "Jugement (CJ)",
+            "Reste réfléchissant, sans concept déterminé : pur et libre (p. 70-71).",
+            "Se laisser déterminer par un concept (espèce biologique, figure géométrique) : le jugement esthétique cesse alors d'être pur (p. 70)."
+          ],
+          [
+            "6."
+          ]
+        ]
+      ]
+    },
+    {
+      "caption": "§7 — Les trois Idées et le Souverain Bien",
+      "cols": [
+        "Idée",
+        "Statut spéculatif (CRP)",
+        "Détermination pratique (CRPr)",
+        "Rôle dans le Souverain Bien"
+      ],
+      "rows": [
+        [
+          [
+            "Liberté",
+            "Idée cosmologique : un aspect de l'antinomie du Monde (causalité). Purement problématique (p. 44-45).",
+            "Immédiatement déterminée par la loi morale : ce n'est pas un postulat mais une « matière de fait » — la seule Idée dont on soit sûr (p. 62).",
+            "Condition de possibilité du Souverain Bien lui-même ; réalité objective donnée directement."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Âme (immortalité)",
+            "Idée psychologique : le sujet absolu, purement problématique (p. 30).",
+            "Postulat : condition nécessaire pour qu'un progrès à l'infini vers la sainteté soit possible (p. 61).",
+            "Assure, dans la durée, la connexion possible entre vertu et bonheur."
+          ],
+          [
+            "5."
+          ]
+        ],
+        [
+          [
+            "Dieu",
+            "Idée théologique : ens realissimum, connu seulement par analogie — une opinion, non une croyance (p. 102).",
+            "Postulat : cause morale du monde, garantissant l'accord entre bonheur et vertu (p. 61).",
+            "Garantit la réalisation du Souverain Bien dans la nature sensible."
+          ],
+          [
+            "5."
           ]
         ]
       ]
@@ -2686,7 +2959,7 @@
     const targets=new Set(prefixes.map(x=>at(x).id));
     const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const viewSwitch=page==='work-es'?'<div class="a1hume-view" role="group" aria-label="Affichage du tableau génétique">'+['table','moments'].map((view,i)=>'<button type="button" class="a1hume-view-btn" data-hume-view-choice="'+view+'" aria-pressed="'+(i===0?'true':'false')+'" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1HumeView=this.dataset.humeViewChoice;for(const b of c.querySelectorAll(\'[data-hume-view-choice]\'))b.setAttribute(\'aria-pressed\',String(b===this));">'+(i===0?'Tableau comparatif':'Lecture par moment')+'</button>').join('')+'</div>':'';
-    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+viewSwitch+map.tables.map(table).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+viewSwitch+map.tables.map((t,i)=>page==='work-kant'&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
       if(!h||!targets.has(h.id))return whole;
