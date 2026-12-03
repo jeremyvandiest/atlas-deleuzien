@@ -79,3 +79,16 @@
 .a1matrix-standard th[scope="row"]{position:sticky;left:0;z-index:1;background:inherit;box-shadow:1px 0 0 #cfc9bd}
 .a1matrix-standard thead th:first-child{position:sticky;left:0;z-index:2}
 @media(max-width:600px){.a1matrix-standard.a1matrix-cols-4{min-width:800px}.a1matrix-standard.a1matrix-cols-6{min-width:1180px}}
+
+/* Hume uniquement : lire le même tableau ligne par ligne sans perdre les cellules ni les renvois. */
+#a1-lock-work-es .a1hume-view{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#a1-lock-work-es .a1hume-view [aria-pressed="true"]{background:#263f46;color:#fff7e6;border-color:#263f46}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6{display:block;width:100%;min-width:0;table-layout:auto}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 caption{display:block;width:100%}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody{display:block;padding:8px}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tr{display:block;border:1px solid #cfc9bd;border-radius:8px;margin:0 0 12px;overflow:hidden}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody th,#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td{display:block;width:100%;min-width:0;position:static;box-shadow:none;border:0;border-bottom:1px solid #cfc9bd}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 tbody th{background:#263f46;color:#fff7e6}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td::before{content:attr(data-hume-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
+#a1-lock-work-es[data-a1-hume-view="moments"] .a1matrix-cols-6 td:last-child{border-bottom:0}
