@@ -616,10 +616,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:1280,height:900});
   for(const route of ['author-kant','work-kant']){
     await page.evaluate(r=>go(r),route);
-    assert.equal(await page.locator('[data-a1-kant-rhizome] button').count(),23);
+    assert.equal(await page.locator('[data-a1-kant-rhizome] button').count(),24);
     if(route==='author-kant')assert.equal(await page.locator('[data-a1-kant-author]').count(),13);
   }
-  for(const route of ["author-hume","author-nietzsche","author-bergson","author-maimon","work-es","work-dr","work-lds","work-ao","work-foucault","work-cc","route-transc-genesis","route-subject","route-difference","route-image-thought","route-time","route-history-becoming","route-law","interlude-emp-rat","interlude-phenom","interlude-struct","interlude-psy","interlude-french-theory","interlude-analytic"]){
+  for(const route of ["author-hume","author-nietzsche","author-bergson","author-maimon","work-nietzsche","work-es","work-dr","work-lds","work-ao","work-foucault","work-cc","route-transc-genesis","route-subject","route-difference","route-image-thought","route-time","route-history-becoming","route-law","interlude-emp-rat","interlude-phenom","interlude-struct","interlude-psy","interlude-french-theory","interlude-analytic"]){
     await page.evaluate(r=>go(r),route);
     const ret=page.locator('[data-a1-kant-return]');
     await ret.waitFor();
