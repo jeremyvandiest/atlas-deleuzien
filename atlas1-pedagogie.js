@@ -37,12 +37,12 @@
         const type=i===0?'<th scope="rowgroup" rowspan="'+(end-start)+'" class="a1matrix-type">'+heads[k==='active'?0:1].split(' · ')[0]+'</th>':'';
         const q=i===0?'<td rowspan="'+(end-start)+'" class="a1matrix-quality">'+quality+'</td>':'';
         const exact=lockRows[start+i];
-        return '<tr>'+type+'<th scope="row"><span data-a1-lock-cell="'+(start+i)+'-0">'+safe(exact[0])+'</span>'+jump(rowTargets[start+i],'Lire')+'</th>'+exact.slice(1).map((v,j)=>'<td data-a1-lock-cell="'+(start+i)+'-'+(j+1)+'">'+safe(v)+'</td>').join('')+q+'</tr>';
+        return '<tr>'+type+'<th scope="row"><span data-a1-lock-cell="'+(start+i)+'-0">'+safe(exact[0])+'</span>'+jump(rowTargets[start+i],'Lire')+'</th>'+exact.slice(1).map((v,j)=>'<td data-nietzsche-label="'+['Mécanisme','Opérateur','Type / produit'][j]+'" data-a1-lock-cell="'+(start+i)+'-'+(j+1)+'">'+safe(v)+'</td>').join('')+q+'</tr>';
       }).join('')+'</tbody>';
     };
     const outline=[[4,'Sens, valeur et généalogie'],[5,'Corps et forces'],[6,'Volonté de puissance'],[7,'Type actif'],[8,'Ressentiment et retournement'],[9,'Culture et dette'],[10,'Nihilisme'],[11,'Mort de Dieu'],[12,'Critique de la dialectique'],[13,'Transmutation'],[14,'Les métamorphoses'],[15,'Tragique et hasard'],[16,'Éternel retour'],[17,'Surhomme'],[18,'Vérité et pensée']];
     const chapterOrder=[[4,"I · Le tragique","D’où viennent nos valeurs ? Interpréter les forces, évaluer leur mode d’existence et affirmer le devenir."],[5,"II · Actif et réactif","Comment les forces se déterminent-elles ? Comprendre leurs rapports et la volonté de puissance."],[18,"III · La critique","Pourquoi pensons-nous ainsi ? Examiner les forces qui déterminent une pensée et la valeur du vrai."],[8,"IV · Ressentiment et mauvaise conscience","Comment la réaction, la dette et la douleur deviennent-elles des mécanismes de culpabilité ?"],[13,"V · Le surhomme","Comment l’alliance du réactif et de la négation peut-elle se défaire ? Penser la transmutation et l’affirmation."]];
-    const table='<p class="a1matrix-help">Sur un écran étroit, fais défiler le tableau horizontalement ou tourne ton appareil. Les boutons Lire ouvrent les explications correspondantes.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Tableau comparatif actif et réactif"><table class="a1matrix-table"><caption>Carte-mère LOCK FINAL — quatre colonnes centrales originales, deux colonnes de lecture ajoutées</caption><thead><tr>'+['Type','Zone','Mécanisme','Opérateur','Type / produit','Qualité de la volonté de puissance'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>'+group(0,3,'active')+group(3,7,'reactive')+'</table></div><div class="a1matrix-outline"><h4>La machine du livre en cinq mouvements</h4><p>Le tableau présente les types ; le livre explique leur genèse, leurs transformations et la sortie du nihilisme. Voici son ordre réel, distinct de l’ordre pédagogique du guide.</p><div data-a1-nietzsche-chapters="true">'+chapterOrder.map(x=>'<p class="bodytext">'+jump(x[0],x[1])+' '+safe(x[2])+'</p>').join('')+'</div><h4>Déplier les mécanismes du tableau</h4><p>Comprendre d’abord sens, valeur et forces ; suivre ensuite les deux types, puis la transformation du négatif en affirmation créatrice.</p><div class="a1matrix-links">'+outline.map(x=>jump(x[0],x[1])).join('')+'</div></div>';
+    const table='<p class="a1matrix-help">Choisis le tableau comparatif ou la lecture verticale. Les boutons Lire ouvrent les explications correspondantes.</p><div class="a1nietzsche-view" role="group" aria-label="Affichage du tableau de Nietzsche"><button type="button" class="a1nietzsche-view-btn" data-nietzsche-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1NietzscheView=this.dataset.nietzscheView;for(const b of c.querySelectorAll(\'[data-nietzsche-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1nietzsche-view-btn" data-nietzsche-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1NietzscheView=this.dataset.nietzscheView;for(const b of c.querySelectorAll(\'[data-nietzsche-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Tableau comparatif actif et réactif"><table class="a1matrix-table"><caption>Carte-mère LOCK FINAL — quatre colonnes centrales originales, deux colonnes de lecture ajoutées</caption><thead><tr>'+['Type','Zone','Mécanisme','Opérateur','Type / produit','Qualité de la volonté de puissance'].map(x=>'<th scope="col">'+x+'</th>').join('')+'</tr></thead>'+group(0,3,'active')+group(3,7,'reactive')+'</table></div><div class="a1matrix-outline"><h4>La machine du livre en cinq mouvements</h4><p>Le tableau présente les types ; le livre explique leur genèse, leurs transformations et la sortie du nihilisme. Voici son ordre réel, distinct de l’ordre pédagogique du guide.</p><div data-a1-nietzsche-chapters="true">'+chapterOrder.map(x=>'<p class="bodytext">'+jump(x[0],x[1])+' '+safe(x[2])+'</p>').join('')+'</div><h4>Déplier les mécanismes du tableau</h4><p>Comprendre d’abord sens, valeur et forces ; suivre ensuite les deux types, puis la transformation du négatif en affirmation créatrice.</p><div class="a1matrix-links">'+outline.map(x=>jump(x[0],x[1])).join('')+'</div></div>';
     const moved=section[0].replace(matrix[0],table).replace('3. Carte-mère','Carte-mère (section 3)').replace('<section class="section-card">','<section class="section-card a1matrix-card" id="a1-nietzsche-matrix">');
     const rest=html.slice(0,section.index)+html.slice(section.index+section[0].length);
     const start=rest.indexOf('<section',rest.indexOf('<main class="main">'));
@@ -2959,7 +2959,7 @@
     const targets=new Set(prefixes.map(x=>at(x).id));
     const table=t=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(t.caption)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+t.cols.length+'"><caption>'+safe(t.caption)+'</caption><thead><tr>'+t.cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(([cells,refs])=>'<tr><th scope="row">'+safe(cells[0])+'<div class="a1matrix-rowlinks">'+((page==='work-es'&&/^\d+ ·/.test(cells[0])&&at('Moment '+parseInt(cells[0],10)))?jump(at('Moment '+parseInt(cells[0],10)),'Lire le moment'): '')+refs.map(p=>jump(at(p),/^\d+\.$|^[IVX]+\.$/.test(p)?'§ '+p.replace(/\.$/,''):'Lire')).join('')+'</div></th>'+cells.slice(1).map((c,k)=>'<td'+(page==='work-es'&&t.cols.length===6?' data-hume-label="'+safe(t.cols[k+1])+'"':page==='work-kant'?' data-kant-label="'+safe(t.cols[k+1])+'"':'')+'>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const viewSwitch=page==='work-es'?'<div class="a1hume-view" role="group" aria-label="Affichage du tableau génétique">'+['table','moments'].map((view,i)=>'<button type="button" class="a1hume-view-btn" data-hume-view-choice="'+view+'" aria-pressed="'+(i===0?'true':'false')+'" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1HumeView=this.dataset.humeViewChoice;for(const b of c.querySelectorAll(\'[data-hume-view-choice]\'))b.setAttribute(\'aria-pressed\',String(b===this));">'+(i===0?'Tableau comparatif':'Lecture par moment')+'</button>').join('')+'</div>':'';
-    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+viewSwitch+(page==='work-kant'?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de Kant"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>page==='work-kant'&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
+    const card='<section class="section-card a1matrix-card" id="'+id+'"><h3>Carte-mère — la machine de l’œuvre</h3><p class="a1matrix-help">'+safe(map.lead)+' Les renvois § mènent aux sections du guide. '+(page==='work-es'?'Choisis le tableau comparatif ou la lecture par moment, plus confortable sur téléphone. Les 84 cellules et les renvois sont identiques.':page==='work-kant'?'Choisis le tableau comparatif ou la lecture verticale. Les cinq tableaux complémentaires s’ouvrent à la demande.':'Sur petit écran, le tableau se parcourt horizontalement.')+'</p>'+(page==='work-kant'?"<div class=\"a1kant-primer\"><h4>Trois questions pour entrer dans le livre</h4><div class=\"a1kant-primer-grid\"><div><b>Connaître · Que puis-je savoir ?</b><p>Observer les vagues et rechercher leurs lois. L’entendement donne les règles de la connaissance des phénomènes.</p></div><div><b>Agir · Que dois-je faire ?</b><p>Réfléchir à mon devoir envers quelqu’un qui a besoin d’aide. La raison détermine la volonté par la loi morale, non par l’avantage attendu.</p></div><div><b>Juger · Comment mes facultés s’accordent-elles librement ?</b><p>Contempler une forme ou éprouver l’immensité de l’océan. Le jugement esthétique n’applique pas une loi à l’objet.</p></div></div><p><b>Mode d’emploi.</b> Lire les trois premières lignes, puis les rôles des facultés. Le tableau original est conservé ; les cinq tableaux qui le détaillent s’ouvrent à la demande.</p></div>":'')+(page==='work-es'?'<div class="a1kant-primer" data-a1-hume-primer><h4>Les deux puissances du sujet</h4><div class="a1kant-primer-grid">'+a1HumePrimer.map(([h,p])=>'<div><b>'+safe(h)+'</b><p>'+safe(p)+'</p></div>').join('')+'</div></div>':'')+viewSwitch+(page==='work-kant'?'<div class="a1kant-view" role="group" aria-label="Affichage des tableaux de Kant"><button type="button" class="a1kant-view-btn" data-kant-view="table" aria-pressed="true" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Tableau comparatif</button><button type="button" class="a1kant-view-btn" data-kant-view="rows" aria-pressed="false" onclick="const c=this.closest(\'.a1matrix-card\');c.dataset.a1KantView=this.dataset.kantView;for(const b of c.querySelectorAll(\'[data-kant-view]\'))b.setAttribute(\'aria-pressed\',String(b===this));">Lecture verticale</button></div>':'')+map.tables.map((t,i)=>page==='work-kant'&&i>0?'<details class="a1kant-extra"><summary>'+safe(t.caption)+'</summary>'+table(t)+'</details>':table(t)).join('')+(page==='work-kant'?"<div class=\"bodytext\" data-a1-kant-guardrails><h4>Précisions pour lire le tableau sans contresens</h4><p><b>La troisième colonne ne décrit pas un troisième législateur.</b> Dans le jugement esthétique, aucune faculté-source ne légifère sur l’objet ; le jugement réfléchissant se règle lui-même. Le jugement téléologique réfléchit néanmoins des objets de la nature, notamment les organismes, comme fins naturelles. L’expression « aucun objet propre » concerne l’absence de législation objective dans le goût, et non l’absence de choses jugées.</p><p><b>Le libre accord ne signifie pas un consensus social.</b> Le sens commun est la condition subjective de communicabilité. Le sublime pose une genèse dans le désaccord ; pour le beau, Deleuze distingue le plaisir pur de l’intérêt rationnel qui peut s’y joindre.</p><p><b>La pratique n’étend pas la connaissance théorique.</b> Les repères sur la liberté et les postulats concernent une détermination pratique ; ils ne prouvent pas spéculativement l’immortalité de l’âme ou l’existence de Dieu. Ces précisions accompagnent le guide historique sans modifier ses cellules.</p></div>":'')+'<p class="a1matrix-chain">'+safe(map.chain)+'</p>'+((map.extra||[]).length?'<div class="a1matrix-links">'+map.extra.map(([p,label])=>jump(at(p),label)).join('')+'</div>':'')+'<div class="source-note"><b>Repères</b> · '+safe(map.source)+'</div></section>';
     let linked=html.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs)=>{
       const h=headings.find(h=>attrs.includes('id="'+h.id+'"'));
       if(!h||!targets.has(h.id))return whole;
@@ -4553,6 +4553,76 @@
     }
   }
 
+
+  const a1AssimilationChecks={
+  "work-es": [
+    [
+      "Pourquoi l’esprit n’est-il pas d’emblée un sujet ?",
+      "L’esprit est d’abord le donné, collection de perceptions. Les principes d’association et de passion produisent une régularité des passages et une orientation pratique ; le sujet est l’effet de cette constitution, non sa cause."
+    ],
+    [
+      "Que fait l’habitude de plus que l’expérience répétée ?",
+      "Les répétitions donnent des cas passés ; l’habitude contracte leur succession et produit une attente qui dépasse le donné actuel. La croyance n’est ni une démonstration ni une libre décision."
+    ],
+    [
+      "Pourquoi la justice est-elle un artifice plutôt qu’une extension immédiate de la sympathie ?",
+      "Les sympathies sont partielles. Les règles et conventions intègrent des intérêts qui autrement s’excluraient ; elles ne supposent ni un contrat fondateur unique ni la disparition des passions."
+    ],
+    [
+      "Pourquoi l’imagination est-elle à la fois indispensable et risquée ?",
+      "Elle rend possibles des transitions, des règles et des inventions ; elle peut aussi prolonger ses fictions au-delà des conditions qui les corrigent. Les principes l’orientent sans l’épuiser."
+    ],
+    [
+      "Quel lien relie la croyance au temps ?",
+      "L’habitude ne conserve pas seulement un ancien présent comme la mémoire : elle contracte le passé dans le présent et ouvre une attente. Le sujet est constitué temporellement."
+    ],
+    [
+      "Pourquoi l’accord entre nature humaine et Nature n’est-il pas une nécessité kantienne ?",
+      "Les principes subjectifs humiens rendent possible le dépassement du donné ; leur accord avec les pouvoirs du donné demeure pensé comme contingent. Kant demande au contraire le droit d’une soumission nécessaire de l’expérience aux formes a priori."
+    ]
+  ],
+  "work-nietzsche": [
+    [
+      "Pourquoi un même geste peut-il recevoir plusieurs sens ?",
+      "Un phénomène change de sens selon les forces qui se l’approprient. Donner peut soutenir une puissance d’agir, produire une dette ou imposer une dépendance ; le geste isolé ne suffit pas à déterminer sa fonction."
+    ],
+    [
+      "Pourquoi une force victorieuse n’est-elle pas nécessairement active ?",
+      "Actif et réactif qualifient la manière dont une force agit. Des forces réactives peuvent triompher en séparant une force active de ce qu’elle peut, sans devenir actives pour autant."
+    ],
+    [
+      "Quelle différence entre force et volonté de puissance ?",
+      "Les forces sont en rapport ; la volonté de puissance est l’élément différentiel et génétique qui détermine leur quantité relative et leur qualité. Elle n’est pas le désir individuel de commander."
+    ],
+    [
+      "Quel passage distingue ressentiment et mauvaise conscience ?",
+      "Le ressentiment déplace la réaction vers la trace et construit une accusation ; la mauvaise conscience retourne la force contre elle-même et intériorise la douleur. Ce ne sont pas des diagnostics psychologiques de personnes."
+    ],
+    [
+      "Pourquoi le dernier homme n’est-il pas déjà le surhomme ?",
+      "La fatigue du vouloir et l’effacement apparent des anciennes valeurs peuvent encore appartenir au nihilisme. La transmutation exige une affirmation créatrice et non le simple abandon des croyances."
+    ],
+    [
+      "Pourquoi l’éternel retour ne signifie-t-il pas le retour à l’identique ?",
+      "Dans la lecture de Deleuze, il éprouve le vouloir et sélectionne l’affirmation du devenir. Il ne faut pas présenter cette interprétation comme l’unique lecture possible de tous les textes de Nietzsche."
+    ]
+  ]
+};
+  const a1HumePrimer=[
+  [
+    "Croire · anticiper",
+    "Un ciel sombre te fait prendre un parapluie avant la pluie. Le passé agit dans le présent par l’habitude."
+  ],
+  [
+    "Inventer · composer",
+    "Des voisins conviennent de règles pour utiliser un espace partagé. Les conventions rendent des intérêts partiels compatibles."
+  ],
+  [
+    "Se constituer · devenir sujet",
+    "Ces deux puissances ne sont pas supposées toutes faites : Deleuze demande comment elles se forment dans le donné."
+  ]
+];
+  const a1CheckPanel=(page)=>'<section class="section-card" data-a1-assimilation="'+safe(page)+'"><h3>Comprendre sans réciter</h3><p class="bodytext">Essaie de reconstruire les mécanismes avec tes mots avant d’ouvrir les réponses. Les exemples sont des repères éditoriaux.</p>'+a1AssimilationChecks[page].map(([q,a])=>'<details class="a1kant-question"><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'</section>';
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
@@ -4565,7 +4635,8 @@
     const headings=[];
     let serial=0;
     const slug=page.replace(/[^a-zA-Z0-9_-]/g,'-');
-    const edited=original.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
+    const reading=a1AssimilationChecks[page]?original.replace('</main>',a1CheckPanel(page)+'</main>'):original;
+    const edited=reading.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
       const title=strip(inner);
       if(!title||headings.length>=35)return whole;
       const existing=attrs.match(/\bid\s*=\s*["']([^"']+)["']/i);
