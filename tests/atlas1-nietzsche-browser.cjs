@@ -722,8 +722,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const route of ["author-hume","author-kant","author-nietzsche","author-hegel","author-riemann","work-es","work-kant","work-proust","work-dr","work-cinema","work-foucault","work-cc","work-qlp","route-transc-genesis","route-difference","route-image-thought","route-time","route-being-immanence","interlude-emp-rat","interlude-phenom","interlude-psy","interlude-french-theory","interlude-analytic"]){
     await page.evaluate(r=>go(r),route);
-    await page.locator('[data-a1-bergson-return]').waitFor();
-    assert.equal(await page.locator('[data-a1-bergson-return] button').count(),2,route);
+    const raccord=page.locator('[data-a1-bergson-return="'+route+'"]');
+    await raccord.waitFor();
+    assert.equal(await raccord.locator('button').count(),2,route);
     assert.ok(await page.evaluate(r=>current().split('/')[0]===r,route));
   }
   await page.setViewportSize({width:1280,height:900});
