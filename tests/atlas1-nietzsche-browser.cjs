@@ -80,10 +80,42 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},'a1-lock-'+route);
   }
 
+
+  // Vérifier le moteur transversal, pas seulement la présence de la carte.
+  await page.evaluate(()=>go('author-nietzsche'));
+  await page.locator('[data-a1-nietzsche-author="1"]').waitFor();
+  assert.equal(await page.locator('[data-a1-nietzsche-author]').count(),10);
+  for(let n=1;n<=10;n++){
+    assert.ok(await page.locator('[data-a1-nietzsche-author="'+n+'"] p').count()>=2);
+  }
+  for(const route of ['route-difference','route-being-immanence','route-image-thought','route-time','route-history-becoming','route-subject','route-sense-event','route-law','route-capital-control']){
+    await page.evaluate(r=>go(r),route);
+    await page.locator('.main h3').filter({hasText:'Approfondir le raccord nietzschéen'}).waitFor();
+  }
+  for(const route of ['author-kant','author-bergson','author-leibniz','author-hegel','author-schopenhauer','author-klossowski','author-spinoza','author-foucault']){
+    await page.evaluate(r=>go(r),route);
+    await page.locator('.main h3').filter({hasText:'Nietzsche —'}).waitFor();
+  }
+  for(const route of ['interlude-french-theory','interlude-psy','interlude-struct']){
+    await page.evaluate(r=>go(r),route);
+    await page.locator('.main button').filter({hasText:'Friedrich Nietzsche'}).first().waitFor();
+  }
+  const regimes=await page.evaluate(()=>({
+    force:Object.keys(GLOSS_CONTEXTS.Force||{}),
+    affirmation:Object.keys(GLOSS_CONTEXTS['Affirmation / négation']||{}),
+    genealogy:Object.keys(GLOSS_CONTEXTS['Généalogie']||{}),
+    thought:Object.keys(GLOSS_CONTEXTS['Pensée forcée']||{})
+  }));
+  assert.ok(regimes.force.includes('Nietzsche et la philosophie'));
+  assert.ok(regimes.force.includes('Francis Bacon. Logique de la sensation'));
+  assert.ok(regimes.affirmation.includes('Nietzsche et la philosophie'));
+  assert.ok(regimes.genealogy.includes('Foucault'));
+  assert.ok(regimes.thought.includes('Différence et répétition'));
+
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
   assert.equal(await page.locator('.a1matrix-card').count(),0);
   assert.deepEqual(errors,[]);
-  console.log('Atlas 1 : Nietzsche et les vingt-deux autres cartes-mères, lignes, liens, quatre largeurs et navigation Atlas 3 OK');
+  console.log('Atlas 1 : 23 cartes-mères, 4 largeurs, 10 développements Nietzsche, 9 routes, 8 raccords auteurs, 3 interludes, régimes du glossaire et navigation Atlas 3 OK');
  }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exit(1)});
