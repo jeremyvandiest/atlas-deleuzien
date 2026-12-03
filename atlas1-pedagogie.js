@@ -6068,6 +6068,159 @@
     }
   }
 
+  // V10.99 — Corpus original de Spinoza : inventaire séparé du commentaire deleuzien.
+  const spinozaCorpus=[
+  [
+    "Traité de l’amendement de l’intellect",
+    "1–43",
+    "Qu’est-ce qui mérite de donner une direction à notre vie, et comment apprendre à connaître ?",
+    "Appuhn, 1907 · texte en ligne",
+    "https://fr.wikisource.org/wiki/Traité_de_la_réforme_de_l’entendement_(trad._Appuhn)",
+    "Première lecture guidée disponible"
+  ],
+  [
+    "Court traité",
+    "45–164",
+    "Comment la connaissance de Dieu et de la Nature transforme-t-elle la manière de vivre ?",
+    "Janet, 1878 · table et chapitres accessibles",
+    "https://fr.wikisource.org/wiki/Court_Traité",
+    "Source repérée"
+  ],
+  [
+    "Principes de la philosophie de Descartes",
+    "165–327 (avec Pensées métaphysiques)",
+    "Comment reconstruire une philosophie par démonstration ? Où situer l’écart avec Descartes ?",
+    "Appuhn, 1928 · texte par parties",
+    "https://www.spinozaetnous.org/wiki/PPD",
+    "Source repérée"
+  ],
+  [
+    "Pensées métaphysiques",
+    "Dans le bloc précédent",
+    "Comment distinguer être, essence, existence, nécessité et durée ?",
+    "Appuhn · texte par parties",
+    "https://www.spinozaetnous.org/wiki/PM",
+    "Source repérée"
+  ],
+  [
+    "Traité théologico-politique",
+    "329–616",
+    "Comment penser et interpréter librement sans défaire la paix civile ?",
+    "Wikisource · édition ancienne à préciser",
+    "https://fr.wikisource.org/wiki/Traité_théologico-politique",
+    "Source repérée"
+  ],
+  [
+    "Éthique",
+    "617–898",
+    "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
+    "Appuhn, 1913 · cinq parties ; PDF privé à auditer",
+    "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
+    "Source repérée"
+  ],
+  [
+    "Traité politique",
+    "899–998",
+    "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
+    "Wikisource · édition ancienne à préciser",
+    "https://fr.wikisource.org/wiki/Traité_politique",
+    "Source repérée"
+  ],
+  [
+    "Correspondance",
+    "999–1242",
+    "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
+    "Spinoza et Nous · traductions multiples, exhaustivité à vérifier",
+    "https://www.spinozaetnous.org/wiki/Lettres",
+    "Source repérée"
+  ],
+  [
+    "Précis de grammaire de la langue hébraïque",
+    "1243–1346",
+    "Comment décrire la structure de l’hébreu ?",
+    "Édition latine ancienne repérée ; traduction française de travail à obtenir",
+    "https://play.google.com/store/books/details/Benedictus_de_Spinoza_Compendium_grammatices_lingu?id=PFBYAAAAYAAJ",
+    "Accès intégral non vérifié"
+  ]
+];
+  const spinozaTIE=[
+  [
+    "I · Le problème de vivre",
+    "§§ initiaux ; Appuhn (5)",
+    "Distinguer ce qui sert une fin et ce que nous érigeons en fin. La recherche d’un bien véritable engage une transformation de la connaissance.",
+    "Si une réussite cesse de te satisfaire dès qu’elle est acquise, qu’attendais-tu réellement d’elle ?"
+  ],
+  [
+    "II · Les quatre voies de connaissance",
+    "Appuhn (10)–(15)",
+    "Distinguer ce que l’on tient d’autrui, de l’expérience non ordonnée, d’une inférence encore inadéquate ou d’une compréhension de l’essence ou de la cause proche.",
+    "Compare une règle répétée, une observation, une déduction et une explication causale."
+  ],
+  [
+    "III · Le problème de la méthode",
+    "Appuhn (26)–(29)",
+    "Réfléchir sur une idée vraie déjà donnée évite de devoir justifier indéfiniment une méthode par une autre méthode.",
+    "Apprendre à examiner un raisonnement que l’on comprend déjà, plutôt que chercher une garantie extérieure infinie."
+  ],
+  [
+    "IV · Distinguer les opérations de pensée",
+    "Appuhn (38), (46)–(48) ; passage sur le doute",
+    "La fiction, l’erreur et le doute exigent des distinctions. La facilité à imaginer une chose n’est pas sa compréhension.",
+    "Une image mentale très nette peut rester une représentation dont on ignore les causes."
+  ],
+  [
+    "V · Définir par la genèse",
+    "Appuhn (51)–(55)",
+    "Une définition d’une chose produite doit permettre d’en comprendre la cause proche et de déduire ses propriétés.",
+    "Exemple du texte : comprendre le cercle à partir du mouvement qui le construit, plutôt que seulement énumérer ses propriétés."
+  ],
+  [
+    "VI · Ordonner la connaissance",
+    "Appuhn (57) et fin du traité",
+    "Chercher un ordre causal des idées plutôt qu’une accumulation de faits. Le traité s’interrompt avant d’accomplir son programme.",
+    "Distinguer un programme philosophique annoncé d’une démonstration effectivement achevée."
+  ]
+];
+  const spinozaTIEQuiz=[
+  [
+    "L’argent et le plaisir sont-ils condamnés en eux-mêmes ?",
+    "Non. Le début du traité examine leur statut de moyens ou de fins. Le problème est ce qui organise l’existence."
+  ],
+  [
+    "Pourquoi une expérience répétée ne suffit-elle pas à expliquer une chose ?",
+    "Elle peut établir une régularité sans en fournir la cause ou l’essence. Les quatre modes de perception du traité ne doivent pas être confondus mot pour mot avec les trois genres de l’Éthique."
+  ],
+  [
+    "Pourquoi ne faut-il pas une méthode de la méthode à l’infini ?",
+    "La réflexion méthodique prend appui sur une connaissance vraie déjà disponible ; elle ne prétend pas produire la vérité depuis une absence totale de connaissance."
+  ],
+  [
+    "Quelle différence entre une propriété et une définition génétique ?",
+    "La propriété caractérise le résultat ; la définition génétique permet d’expliquer comment il est constitué. L’exemple du cercle sert à comprendre cette différence."
+  ],
+  [
+    "Le traité achève-t-il le système de Spinoza ?",
+    "Non. Il formule et développe un projet de réforme de l’entendement, mais demeure inachevé. Il faut suivre les transformations ultérieures sans les lui attribuer rétroactivement."
+  ]
+];
+  function spinozaCorpusPanel(){
+    const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
+    return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
+  }
+  function spinozaTIEPanel(){
+    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; la lecture continue et le repérage de tous les paragraphes restent à faire. Ne pas prendre ce premier parcours pour une collation intégrale.</p></div>';
+  }
+  function reviseSpinozaCorpus(page,html){
+    if(page==='author-spinoza'){
+      // Insertion après le dossier historique : préserve la carte-mère et ses ancrages.
+      html=html.replace('</main>',spinozaCorpusPanel()+'</main>');
+      html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Spinoza</button></p>'+b);
+    }
+    if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button></p>'+b);
+    return html;
+  }
+
   const a1AssimilationChecks={
   "work-bergson": [
   [
@@ -6201,7 +6354,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))));
+    const revised=reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
