@@ -745,6 +745,24 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.equal(await raccord.locator('button').count(),2,route);
     assert.ok(await page.evaluate(r=>current().split('/')[0]===r,route));
   }
+  // V10.99 — Corpus original distinct du dossier des commentaires.
+  await page.evaluate(()=>go('author-spinoza'));
+  const corpus=page.locator('#a1-spinoza-corpus');
+  await corpus.waitFor();
+  assert.equal(await corpus.locator('[data-a1-spinoza-text]').count(),9);
+  assert.equal(await corpus.locator('[data-a1-spinoza-text][open]').count(),0);
+  await page.setViewportSize({width:390,height:900});
+  await page.getByRole('button',{name:'Explorer les textes originaux de Spinoza'}).click();
+  await corpus.locator('[data-a1-spinoza-text="0"] summary').click();
+  assert.equal(await corpus.locator('[data-a1-spinoza-tie-movement]').count(),6);
+  assert.equal(await corpus.locator('[data-a1-spinoza-tie-quiz]').count(),5);
+  await corpus.locator('[data-a1-spinoza-tie-quiz] summary').first().click();
+  assert.ok(await corpus.locator('[data-a1-spinoza-tie-quiz] p').first().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await page.evaluate(()=>go('work-spinoza'));
+  await page.locator('#a1-lock-work-spinoza').waitFor();
+  assert.equal(await page.locator('#a1-lock-work-spinoza tbody th,#a1-lock-work-spinoza tbody td').count(),184);
+  assert.ok(await page.getByRole('button',{name:'Corpus original dans le dossier auteur'}).isVisible());
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
