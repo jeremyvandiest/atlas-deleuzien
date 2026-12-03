@@ -52,7 +52,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('.work-hero h2').filter({hasText:'Proust'}).waitFor();
   assert.equal(await page.locator('#a1-nietzsche-matrix').count(),0);
 
-  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]],['work-kant',[10]],['work-bergson',[5]],['work-dr',[9]],['work-masoch',[11]],['work-kafka',[10]],['work-lds',[8]],['work-es',[14,2]],['work-foucault',[6]],['work-artaud-theatre',[9]],['work-royaumont',[5]],['work-spinoza',[6,6]],['work-foucault-archeologie',[8]],['work-ao',[6]],['work-bacon',[9]],['work-baudrillard',[7]],['work-pli',[9]],['work-cc',[4]]];
+  const works=[['work-proust',[8]],['work-mp',[10,10]],['work-cinema',[7,4,6]],['work-qlp',[8]],['work-epuise',[4]],['work-kant',[10,3,6,4,5,3]],['work-bergson',[5]],['work-dr',[9]],['work-masoch',[11]],['work-kafka',[10]],['work-lds',[8]],['work-es',[14,2]],['work-foucault',[6]],['work-artaud-theatre',[9]],['work-royaumont',[5]],['work-spinoza',[6,6]],['work-foucault-archeologie',[8]],['work-ao',[6]],['work-bacon',[9]],['work-baudrillard',[7]],['work-pli',[9]],['work-cc',[4]]];
   for(const [route,counts] of works){
     await page.evaluate(r=>go(r),route);
     const card=page.locator('#a1-lock-'+route);
@@ -396,6 +396,238 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS.Finalité?.['La philosophie critique de Kant']));
   assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS.Finalité?.['Spinoza selon Deleuze']));
   assert.equal(await page.evaluate(()=>window.ATLAS1_PEDAGOGY_STATUS.wrapped),147);
+
+
+  // Kant : 113 cellules collationnées avec le guide, cinq approfondissements repliables.
+  await page.evaluate(()=>go('work-kant'));
+  const kantCard=page.locator('#a1-lock-work-kant');
+  await kantCard.waitFor();
+  assert.equal(await page.locator('[data-a1-kant-work]').count(),9);
+  assert.equal(await page.locator('[data-a1-kant-chapter]').count(),5);
+  assert.equal(await kantCard.locator('details:not([open])').count(),5);
+  const kantExpected=[
+  [
+    [
+      "Faculté (1er sens) rendue supérieure",
+      "Faculté de connaître (p. 9).",
+      "Faculté de désirer (p. 11).",
+      "Sentiment de plaisir et de peine — dont Kant s'était longtemps demandé s'il avait une forme supérieure (p. 8, 67)."
+    ],
+    [
+      "Intérêt de la raison",
+      "Intérêt spéculatif : porte sur les phénomènes, jamais sur les choses en soi (p. 11).",
+      "Intérêt pratique : « la Raison pratique est profondément intéressée » (p. 12).",
+      "Aucun intérêt déterminant propre : le jugement esthétique est désintéressé (p. 68-69). Mais tout le chapitre III prépare et médiatise le passage entre intérêt spéculatif et intérêt pratique, via l'esthétique puis la téléologie (p. 94-96)."
+    ],
+    [
+      "Instance de détermination / législation",
+      "L'entendement. « La raison pure abandonne tout à l'entendement » (p. 16, 27).",
+      "La raison elle-même — « raison pure pratique » (p. 43).",
+      "Jugement réfléchissant : héautonomie — aucune législation sur l'objet, seulement sur sa propre manière de réfléchir (p. 70)."
+    ],
+    [
+      "Domaine soumis (objet)",
+      "Les phénomènes uniquement — jamais les choses en soi, sous peine d'usage transcendant (p. 11, 37).",
+      "Les êtres libres comme choses en soi (causalité nouménale, « monde suprasensible ») (p. 45-47).",
+      "Aucun objet propre : un accord purement subjectif des facultés (p. 71)."
+    ],
+    [
+      "Rôle de l'imagination",
+      "Synthétise (appréhension, reproduction) et schématise, sous la présidence de l'entendement : le schème est une détermination spatio-temporelle de la catégorie (p. 24-29).",
+      "Aucun rôle direct : remplacée par le « type », forme de la loi naturelle utilisée par analogie, sans matière sensible (p. 49-50).",
+      "Rôle central. Beau : réfléchit librement la forme d'un objet, sans concept déterminé. Sublime : se heurte à sa propre limite devant l'immense/le puissant (p. 68-74)."
+    ],
+    [
+      "Rôle de l'entendement",
+      "Légifère : il juge, dispose des catégories a priori ; usage légitime = « expérimental », exclusivement sur les phénomènes (p. 26-27, 37).",
+      "Ne légifère plus, mais « reçoit en retour » un rôle : il juge/raisonne par comparaison, symbolise la loi morale à l'aide d'un type tiré de la nature sensible (p. 49-51).",
+      "Esthétique : s'accorde librement, sans concept déterminé, avec l'imagination libre (goût, p. 70-71). Téléologique : « acquiert » des concepts conformes aux Idées de la raison, sans légiférer sur la matière (p. 90)."
+    ],
+    [
+      "Rôle de la raison",
+      "Raisonne : forme des Idées régulatrices (Âme, Monde, Dieu) par analogie/symbolisation, pour donner à l'entendement un maximum d'unité systématique (p. 29-32).",
+      "Légifère par elle-même : la loi morale est la simple forme d'une législation universelle (p. 42-43).",
+      "Sublime : met l'imagination en présence de sa propre limite — rapport direct, d'abord discordant (p. 73-74). Téléologique : fournit le concept de fin naturelle (p. 90-91)."
+    ],
+    [
+      "Produit / résultat",
+      "La connaissance : une « Nature sensible en général », c'est-à-dire l'expérience possible (p. 27).",
+      "L'action morale ; réalité objective (pratique) de la liberté ; le Bien moral (p. 59).",
+      "Esthétique : le jugement « c'est beau », le sentiment du sublime. Téléologique : le jugement « fin naturelle » (p. 68, 73, 91)."
+    ],
+    [
+      "Sens commun engendré",
+      "Sens commun logique : accord entendement/imagination/raison sous la présidence de l'entendement — seulement présumé (p. 33-34).",
+      "Sens commun moral : accord entendement/raison sous la présidence de la raison — également présumé (p. 52).",
+      "Sens commun esthétique (le goût) : le seul dont la genèse soit expliquée. Il révèle et engendre, à un niveau originaire, la possibilité de l'accord libre dont les sens communs logique et moral sont des déterminations (p. 71-75)."
+    ],
+    [
+      "Illusion / usage illégitime dénoncé",
+      "Usage transcendantal de l'entendement (connaître un « objet en général ») + usage transcendant de la raison (prétendre connaître les choses en soi) → faux problèmes de l'Âme, du Monde, de Dieu (p. 38-40).",
+      "Confondre le contentement intellectuel négatif avec un plaisir sensible positif (vitium subreptionis) → antinomie du bonheur et de la vertu (p. 54-55).",
+      "Faire dépendre le jugement esthétique d'un concept déterminé : il cesse alors d'être pur et libre (p. 70)."
+    ]
+  ],
+  [
+    [
+      "1er sens (rapport de la représentation)",
+      "Rapport de la représentation à quelque chose d'autre : à l'objet (accord/conformité), à l'objet par causalité, ou au sujet (effet sur sa force vitale).",
+      "Faculté de connaître · Faculté de désirer · Sentiment de plaisir et de peine (p. 8-9).",
+      "Chaque faculté a une forme inférieure (empirique, a posteriori) et une forme supérieure (a priori, autonome). C'est à la forme supérieure que correspond un intérêt de la raison."
+    ],
+    [
+      "2e sens (source de représentations)",
+      "Instance qui produit elle-même des représentations, réceptive ou active.",
+      "Sensibilité (réceptive) · Imagination, Entendement, Raison (actives) (p. 13-15).",
+      "Pour chaque intérêt découvert au 1er sens, il faut chercher laquelle de ces sources légifère réellement — « rien ne nous garantit que la raison se charge elle-même de réaliser son propre intérêt » (p. 16)."
+    ],
+    [
+      "Rapport entre les deux sens",
+      "Le rapport varie selon l'intérêt considéré : ce n'est jamais automatiquement la même faculté qui légifère.",
+      "CRP : l'entendement légifère · CRPr : la raison légifère elle-même · CJ : le jugement légifère sur soi (héautonome).",
+      "« Suivant chaque Critique, l'entendement, la raison, l'imagination entreront dans des rapports divers, sous la présidence d'une de ces facultés » — d'où la doctrine des facultés comme un réseau (p. 17)."
+    ]
+  ],
+  [
+    [
+      "Finalité en jeu",
+      "Finalité subjective, formelle, sans fin — liée à une forme objective de l'objet (dessin, composition) (p. 69, 92).",
+      "Présentation directe mais négative de l'infini, par projection sur la nature (p. 74, 83)."
+    ],
+    [
+      "Rapport des facultés",
+      "Accord LIBRE entre imagination et entendement : l'imagination réfléchit librement la forme, sans concept déterminé (p. 70-71).",
+      "Rapport DIRECT et d'abord DISCORDANT entre imagination et raison : l'imagination est mise en présence de sa propre limite (p. 73-74)."
+    ],
+    [
+      "Occasion dans la nature",
+      "Une forme (le dessin, la composition — la couleur et le son ne sont que des « adjuvants ») (p. 69).",
+      "L'informe ou le difforme ; l'immense (sublime mathématique) ou le puissant (sublime dynamique) (p. 73, 75)."
+    ],
+    [
+      "Mouvement affectif",
+      "Plaisir, contentement immédiat (p. 68).",
+      "D'abord une peine (l'imagination perd sa liberté), puis un plaisir par le fond d'accord retrouvé : le sentiment « élargit l'âme » (p. 74)."
+    ],
+    [
+      "Genèse du sens commun",
+      "Plus difficile : réclame un principe objectif — l'intérêt (rationnel) du beau et le symbolisme dans la Nature (p. 76-79).",
+      "Engendrée directement DANS le désaccord lui-même, par une « culture » (p. 75)."
+    ],
+    [
+      "Ce que cela révèle",
+      "Le beau est « symbole du bien » : disposition (non perception confuse) à la moralité (p. 80).",
+      "La destination suprasensible de nos facultés = la pré-destinée d'un être moral (p. 75)."
+    ]
+  ],
+  [
+    [
+      "1. Directe mais négative (par projection)",
+      "Imagination / Raison, rapport d'abord discordant.",
+      "Le Sublime (p. 73-75).",
+      "L'immensité de l'océan « présente » négativement l'infini rationnel."
+    ],
+    [
+      "2. Positive mais indirecte (par réflexion / analogie)",
+      "Entendement élargi / Imagination libérée.",
+      "Le symbolisme naturel, l'intérêt du beau (p. 78-79).",
+      "Le lis blanc n'est pas simplement « blanc » et « fleur » : il éveille par analogie l'Idée de pure innocence."
+    ],
+    [
+      "3. Positive mais seconde (par création d'une autre nature)",
+      "Génie : disposition innée qui donne à l'art une matière (Idées esthétiques).",
+      "Le symbolisme dans l'art (p. 81-83).",
+      "Une œuvre d'art invente des « événements spirituels » qui expriment l'inexprimable d'une Idée rationnelle."
+    ],
+    [
+      "4. La plus parfaite : par système de fins",
+      "Jugement téléologique + théorie pratique des fins.",
+      "Annoncé p. 83, développé en Conclusion (p. 97-107).",
+      "L'homme comme « but final » de la création ; l'Histoire comme réalisation."
+    ]
+  ],
+  [
+    [
+      "Entendement (CRP)",
+      "Usage « expérimental » : s'applique exclusivement aux phénomènes soumis (p. 37).",
+      "Usage « transcendantal » : prétend connaître un « objet en général » indépendamment de la sensibilité → illusion d'une connaissance des noumènes (p. 38-39)."
+    ],
+    [
+      "Raison (CRP)",
+      "Usage « immanent ou régulateur » : les Idées organisent les concepts de l'entendement sans prétendre les connaître (p. 30, 38).",
+      "Usage « transcendant ou constitutif » : prétend connaître un objet déterminé correspondant à l'Idée (p. 38-39)."
+    ],
+    [
+      "Entendement (CRPr)",
+      "« Symbolise » : extrait de la loi naturelle un type pour la loi morale, par simple analogie (p. 49-50).",
+      "« Schématiser » la loi morale : lui chercher un schème qui la rapporte à une intuition, comme si elle était une loi de la nature (p. 53)."
+    ],
+    [
+      "Raison (CRPr)",
+      "Légifère par elle-même, dans son propre intérêt (p. 53).",
+      "Accommoder le devoir à nos désirs empiriques au lieu de commander sans condition → « dialectique naturelle » (p. 53)."
+    ],
+    [
+      "Jugement (CJ)",
+      "Reste réfléchissant, sans concept déterminé : pur et libre (p. 70-71).",
+      "Se laisser déterminer par un concept (espèce biologique, figure géométrique) : le jugement esthétique cesse alors d'être pur (p. 70)."
+    ]
+  ],
+  [
+    [
+      "Liberté",
+      "Idée cosmologique : un aspect de l'antinomie du Monde (causalité). Purement problématique (p. 44-45).",
+      "Immédiatement déterminée par la loi morale : ce n'est pas un postulat mais une « matière de fait » — la seule Idée dont on soit sûr (p. 62).",
+      "Condition de possibilité du Souverain Bien lui-même ; réalité objective donnée directement."
+    ],
+    [
+      "Âme (immortalité)",
+      "Idée psychologique : le sujet absolu, purement problématique (p. 30).",
+      "Postulat : condition nécessaire pour qu'un progrès à l'infini vers la sainteté soit possible (p. 61).",
+      "Assure, dans la durée, la connexion possible entre vertu et bonheur."
+    ],
+    [
+      "Dieu",
+      "Idée théologique : ens realissimum, connu seulement par analogie — une opinion, non une croyance (p. 102).",
+      "Postulat : cause morale du monde, garantissant l'accord entre bonheur et vertu (p. 61).",
+      "Garantit la réalisation du Souverain Bien dans la nature sensible."
+    ]
+  ]
+];
+  const kantTables=kantCard.locator('table');
+  assert.equal(await kantTables.locator('tbody th,tbody td').count(),113);
+  for(let i=0;i<kantExpected.length;i++){
+    if(i>0)await kantCard.locator('details summary').nth(i-1).click();
+    const rows=kantTables.nth(i).locator('tbody tr');
+    for(let j=0;j<kantExpected[i].length;j++){
+      const cells=rows.nth(j).locator('th,td');
+      assert.equal(await cells.first().evaluate(e=>e.firstChild.textContent.trim()),kantExpected[i][j][0]);
+      for(let k=1;k<kantExpected[i][j].length;k++)assert.equal(await cells.nth(k).innerText(),kantExpected[i][j][k]);
+    }
+  }
+  await page.setViewportSize({width:390,height:900});
+  await kantCard.locator('[data-kant-view="rows"]').click();
+  assert.equal(await kantCard.getAttribute('data-a1-kant-view'),'rows');
+  assert.equal(await kantTables.locator('tbody th,tbody td').count(),113);
+  assert.ok(await kantCard.locator('.a1matrix-scroll').evaluateAll(es=>es.every(e=>e.scrollWidth<=e.clientWidth+2)));
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await kantCard.locator('[data-kant-view="table"]').click();
+  assert.ok(await kantCard.locator('.a1matrix-scroll').first().evaluate(e=>e.scrollWidth>e.clientWidth));
+  await page.setViewportSize({width:1280,height:900});
+  for(const route of ['author-kant','work-kant']){
+    await page.evaluate(r=>go(r),route);
+    assert.equal(await page.locator('[data-a1-kant-rhizome] button').count(),23);
+    if(route==='author-kant')assert.equal(await page.locator('[data-a1-kant-author]').count(),13);
+  }
+  for(const route of ["author-hume","author-nietzsche","author-bergson","author-maimon","work-es","work-dr","work-lds","work-ao","work-foucault","work-cc","route-transc-genesis","route-subject","route-difference","route-image-thought","route-time","route-history-becoming","route-law","interlude-emp-rat","interlude-phenom","interlude-struct","interlude-psy","interlude-french-theory","interlude-analytic"]){
+    await page.evaluate(r=>go(r),route);
+    const ret=page.locator('[data-a1-kant-return]');
+    await ret.waitFor();
+    assert.equal(await ret.locator('button').count(),2);
+  }
+  for(const name of ["Entendement","Imagination","Raison","Liberté","Schème","Type","Sens commun","Loi morale","Respect","Souverain Bien","Héautonomie","Sublime","Symbolisme","Génie","Jugement déterminant","Jugement réfléchissant","Fin naturelle","Entendement archétype","Fin dernière","But final","Ruse de la Nature","Intérêt du beau","Méta-esthétique matérielle"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['La philosophie critique de Kant']?.definition,n),name);
+  }
 
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
