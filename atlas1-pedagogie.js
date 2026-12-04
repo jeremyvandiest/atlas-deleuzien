@@ -6108,7 +6108,7 @@
     "Comment penser et interpréter librement sans défaire la paix civile ?",
     "Saisset 1861 · tome II, texte et notes marginales",
     "https://fr.wikisource.org/wiki/Traité_théologico-politique",
-    "Carte-mère, préface et I–XV étudiés par passages"
+    "Carte-mère, préface et 20 chapitres étudiés par passages"
   ],
   [
     "Éthique",
@@ -7577,12 +7577,12 @@
   [
     "XVI–XIX",
     "Comprendre la puissance politique",
-    "Droit naturel, souveraineté, institutions, religion publique."
+    "Droit naturel, souveraineté, institutions, religion publique · lecture par séquences disponible."
   ],
   [
     "XX",
     "Défendre la liberté de philosopher",
-    "Distinguer jugement, expression et action."
+    "Distinguer jugement, expression et action · lecture par séquences disponible."
   ],
   [
     "Notes marginales",
@@ -7734,6 +7734,51 @@
     "Le texte dit que ce dogme n'est pas découvert par la lumière naturelle, ou du moins n'a pas été démontré. Il faut conserver cette nuance et le problème qu'elle pose face à l'Éthique V. La foi ne dispose pas d'une autorité spéculative contre la raison ; l'autonomie des domaines n'implique pas que leurs préceptes pratiques soient antagonistes. Les passages polémiques sur les traditions sont situés dans leur époque.",
     "239–250",
     "Chapitre_15"
+  ],
+  [
+    "16",
+    "Comment le droit naturel devient-il droit civil ?",
+    "Le droit naturel désigne ce que chaque être peut effectivement accomplir selon sa constitution ; il ne se limite pas à la conduite raisonnable. La coopération devient souhaitable parce que les puissances individuelles isolées sont exposées aux autres.",
+    "Le pacte est expliqué par l'intérêt anticipé de ceux qui le concluent et par les conditions qui maintiennent cet intérêt. Le transfert de puissance à la société fonde sa souveraineté. Spinoza privilégie ici la démocratie : chacun participe à la totalité à laquelle il cède son pouvoir. Il distingue le sujet, l'esclave et l'enfant selon la fin de leur obéissance : intérêt commun, intérêt du maître ou intérêt de celui qui obéit.",
+    "Le droit naturel n'est pas une approbation morale de tous les actes possibles. La théorie du transfert total doit être confrontée à XVII ; l'argument ne se confond pas avec le droit positif contemporain. Comparer Éthique IV.37 scolie 2, Traité politique II et lettre 50 à Jelles ; ces raccords restent à vérifier.",
+    "251–267",
+    "Chapitre_16"
+  ],
+  [
+    "17",
+    "Pourquoi le transfert du droit ne peut-il jamais être absolument complet ?",
+    "Un ordre ne peut pas faire disparaître les dispositions et les capacités de celui qui le reçoit. Le pouvoir dépend des ressorts de l'obéissance, qui ne se réduisent pas à la menace : amour, espoir, crainte et attachement collectif comptent aussi.",
+    "Spinoza éprouve la théorie de XVI par l'exemple de la république hébraïque. Il distingue l'autorité initiale de Moïse, le système de fonctions différenciées qui lui succède, les intérêts matériels et les pratiques communes qui entretiennent la cohésion. Il examine ensuite les conflits engendrés par la distribution inégale des charges et des honneurs. Les lois et les mœurs, plutôt qu'une nature ethnique supposée, expliquent les dispositions collectives.",
+    "L'analyse des affects n'est pas une justification de leur instrumentalisation. Spinoza reconnaît la possibilité d'une obéissance vécue comme liberté sans qu'elle soit autonomie rationnelle. La reconstruction biblique n'est ni un modèle à reproduire ni une histoire établie par la recherche moderne. Raccords : préface, III, V et XX.",
+    "267–295",
+    "Chapitre_17"
+  ],
+  [
+    "18",
+    "Que peut-on apprendre d'une constitution qu'on ne peut pas reproduire ?",
+    "L'étude d'une institution passée sert à examiner des mécanismes politiques, non à transplanter ses règles. Les rapports entre fonctions religieuses, magistratures et habitudes collectives modifient les conditions de la stabilité.",
+    "Le chapitre tire quatre enseignements de l'analyse précédente : limiter les pouvoirs publics du clergé ; empêcher les conflits doctrinaux de devenir des instruments de domination ; réserver la décision juridique au souverain ; considérer les habitudes politiques avant de changer la forme du régime. La discussion des révolutions et de la succession des souverains montre que remplacer une personne ne suffit pas à transformer les rapports de puissance.",
+    "La prudence à l'égard des changements de constitution n'est ni une théorie générale de l'impossibilité des réformes, ni une approbation de toutes les monarchies. Les exemples bibliques et anglais sont des arguments historiques situés ; le tableau des régimes ne doit pas être repris sans vérification moderne. Comparer Traité politique V–VI.",
+    "295–305",
+    "Chapitre_18"
+  ],
+  [
+    "19",
+    "Pourquoi distinguer le culte intérieur et son exercice public ?",
+    "La conscience religieuse ne peut être cédée à une autre personne ; en revanche, les pratiques publiques ont des effets sur les relations entre citoyens. Spinoza examine qui peut donner force juridique à ces pratiques.",
+    "Justice et charité deviennent des obligations civiles par les institutions capables de fixer et d'appliquer les règles communes. L'autorité sur les affaires sacrées extérieures est donc rapportée au souverain, et non à un pouvoir ecclésiastique indépendant. Le texte subordonne les modalités publiques de la piété à la conservation de la communauté politique.",
+    "Cette position ne se confond pas avec la séparation contemporaine des Églises et de l'État. Le chapitre défend des conséquences fortes de la priorité de l'utilité publique ; leur rapport à la conscience et à la liberté doit être examiné avec XX, sans en faire des prescriptions actuelles. La distinction juridique ne détermine pas à elle seule la vérité d'une croyance.",
+    "305–320",
+    "Chapitre_19"
+  ],
+  [
+    "20",
+    "Pourquoi la liberté de philosopher contribue-t-elle à la conservation de l'État ?",
+    "Il est impossible de commander directement le jugement d'autrui. Une institution peut chercher à régler l'expression et les actes, mais l'uniformité des paroles n'assure pas celle des pensées. Spinoza place la liberté au terme de l'argument politique.",
+    "Il distingue le pouvoir de prendre des décisions exécutoires et la faculté d'examiner ces décisions. Le citoyen qui argumente pour modifier une loi sans s'attribuer le pouvoir de l'abroger illustre cette distinction. Le chapitre traite les paroles qui enveloppent des actes de rupture, puis les effets pervers de la répression des opinions : dissimulation, perte de bonne foi et conflits. Amsterdam et les querelles religieuses néerlandaises illustrent la conclusion en six points.",
+    "La liberté d'expression défendue n'est pas inconditionnelle : le chapitre maintient la souveraineté et distingue critique argumentée, action et expression séditieuse. Ses frontières restent discutables ; ne pas assimiler cette théorie à un régime contemporain des libertés publiques. Le jugement libre n'est pas un libre arbitre sans causes. Comparer XVII, XIV–XV et Éthique IV.",
+    "320–332",
+    "Chapitre_20"
   ]
 ];
   const spinozaTTPLabs=[
@@ -7808,6 +7853,30 @@
   [
     "XV : le salut par l'obéissance",
     "Reconstruire l'argument : la raison n'a pas démontré ce dogme, la révélation le transmet, le jugement évalue sa crédibilité à partir des signes et de la doctrine. Comparer les types de certitude de II et la connaissance de l'Éthique V sans effacer la difficulté."
+  ],
+  [
+    "XVI : puissance et norme",
+    "Une personne peut faire quelque chose qui nuit à autrui. Expliquer pourquoi le droit naturel au sens de Spinoza ne constitue pas un jugement d'approbation, puis pourquoi l'établissement de règles communes peut augmenter la sécurité et la puissance des individus."
+  ],
+  [
+    "XVI–XVII : le pacte et ses conditions",
+    "Une convention ne devient pas efficace par sa seule formulation. Distinguer accord, puissance d'exécution et motifs de fidélité. Montrer pourquoi une cession absolue des puissances individuelles reste une abstraction."
+  ],
+  [
+    "XVII : obéissance et liberté",
+    "Comparer un sujet qui agit sous la menace, un sujet attaché à son institution et un sujet qui comprend son intérêt commun. Les trois conduites peuvent être conformes à la loi ; elles ne relèvent pas pour autant de la même activité rationnelle."
+  ],
+  [
+    "XVIII : personne ou institution ?",
+    "Une organisation remplace son chef mais conserve ses mécanismes de décision. Montrer pourquoi le changement de titulaire ne garantit pas la transformation du régime. Exemple Atlas ; il ne démontre pas à lui seul la thèse historique de Spinoza."
+  ],
+  [
+    "XIX–XX : conscience, expression, action",
+    "Distinguer ce que le souverain peut réglementer, ce qu'il peut influencer et ce qu'il ne peut directement déterminer. Ne pas confondre croyance intérieure et acte public ; examiner le problème de la parole qui constitue elle-même un acte."
+  ],
+  [
+    "XX : défendre la liberté par ses effets",
+    "Reconstituer la chaîne : répression des opinions, divergence entre paroles et jugements, fragilisation de la confiance, conflits. Puis examiner l'objection d'une parole qui compromet le pacte. La conclusion ne repose pas sur une simple opposition ordre/liberté."
   ]
 ];
   const spinozaTTPReligionDistinctions=[
@@ -7924,10 +7993,74 @@
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Les sept articles de la foi universelle"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>TTP XIV · sept articles, dans leur fonction religieuse</caption><thead><tr><th scope="col">Article</th><th scope="col">Contenu</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPDogmas.map(([n,t,d])=>'<tr data-a1-spinoza-ttp-dogma="'+safe(n)+'"><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-spinoza-ttp-faith><h4>Relier · foi et philosophie</h4>'+table+'<p>Ces formulations condensent XIV ; elles ne sont ni une profession de foi Atlas ni une liste des propositions ontologiques de Spinoza. Le chapitre autorise différentes interprétations des articles, sous la condition de leur orientation pratique. <a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique/Chapitre_14" target="_blank" rel="noopener noreferrer">Lire les sept articles dans Saisset</a>.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Comparaison foi et philosophie"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Dimension</th><th scope="col">Philosophie</th><th scope="col">Foi et théologie</th></tr></thead><tbody><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Fondement</th><td>Nature et notions communes</td><td>Histoire, langue, révélation</td></tr><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Finalité</th><td>Vérité et sagesse</td><td>Justice, charité et obéissance</td></tr><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Certitude</th><td>Démonstration et connaissance</td><td>Certitude morale concernant le dogme révélé du salut</td></tr><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Limite</th><td>Ne pas imposer son système comme sens du texte</td><td>Ne pas imposer ses représentations à la raison</td></tr></tbody></table></div><details class="a1kant-extra" data-a1-spinoza-ttp-faith-tension><summary>Une difficulté à conserver · le salut par l’obéissance</summary><div class="bodytext"><p>XV ne présente pas le salut par la seule obéissance comme un résultat démontré de la raison. Il invoque une certitude morale et une justification pratique de la confiance accordée aux prophètes. Éthique V, 42 établit une autre relation entre béatitude et vertu. Il faut confronter ces deux arguments sans assimiler salut révélé et béatitude démontrée, ni déduire d’avance une contradiction. Voir aussi II, XII et XIV.</p><p><a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique/Chapitre_15" target="_blank" rel="noopener noreferrer">Source : chapitre XV</a>.</p></div></details></div>';
   }
+  const spinozaTTPPolitics=[
+  [
+    "Droit naturel",
+    "XVI",
+    "Puissance effective de chaque être",
+    "Permission morale ou droit civil moderne"
+  ],
+  [
+    "Pacte",
+    "XVI–XVII",
+    "Rapport dont l'effectivité dépend des puissances et des affects",
+    "Cession magique et irréversible des capacités"
+  ],
+  [
+    "Souveraineté",
+    "XVI–XIX",
+    "Puissance commune instituée, capacité effective de décider",
+    "Pouvoir illimité sur les jugements"
+  ],
+  [
+    "Obéissance",
+    "XVI–XVII",
+    "Conduite conforme à une règle, quels qu'en soient les motifs",
+    "Activité rationnelle dans tous les cas"
+  ],
+  [
+    "Culte intérieur / extérieur",
+    "XIX",
+    "Disposition personnelle / exercice public réglé",
+    "Identification à la laïcité moderne"
+  ],
+  [
+    "Liberté de philosopher",
+    "XX",
+    "Examen et expression argumentée dans la communauté politique",
+    "Indétermination de la volonté ou absence de toute limite"
+  ]
+];
+  const spinozaTTPLinks=[
+  [
+    "Préface → XVII",
+    "Les affects expliquent aussi bien la superstition que la fidélité aux institutions."
+  ],
+  [
+    "III et V → XVII–XVIII",
+    "Les circonstances et les institutions expliquent les dispositions collectives ; les rites contribuent à leur reproduction."
+  ],
+  [
+    "IV et VI → XVI",
+    "La politique reste dans l'ordre naturel, sans principe surnaturel ni exception anthropologique."
+  ],
+  [
+    "VII–XI → XIV–XV",
+    "L'autonomie de l'interprétation prépare la distinction entre vérité et finalité pratique."
+  ],
+  [
+    "XIV–XV → XIX–XX",
+    "L'autonomie de la foi et de la raison rend possible la distinction entre conduite commune et liberté du jugement."
+  ]
+];
+  function spinozaTTPPoliticsPanel(){
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Distinctions politiques du TTP"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Six distinctions politiques</caption><thead><tr><th scope="col">Concept</th><th scope="col">Passage</th><th scope="col">Comprendre</th><th scope="col">Ne pas confondre</th></tr></thead><tbody>'+spinozaTTPPolitics.map(([t,r,d,l])=>'<tr data-a1-spinoza-ttp-politics><th scope="row">'+safe(t)+'</th><td>'+safe(r)+'</td><td>'+safe(d)+'</td><td>'+safe(l)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-ttp-politics-panel><h4>Relier · droit, puissance et liberté</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-politics-tension><summary>Une tension à conserver · le transfert du droit</summary><div class="bodytext"><p>XVI construit la souveraineté à partir de la cession de puissance ; XVII précise qu’une cession absolument complète reste en grande partie une abstraction. XX mobilise cette limite pour distinguer le jugement et le droit de prendre des décisions exécutoires. La lettre 50 et le Traité politique II devront permettre une confrontation avec Hobbes et l’évolution du vocabulaire. Il s’agit d’un programme de lecture, pas d’une comparaison déjà collationnée.</p></div></details><h4>Recomposer · cinq raccords dans l’œuvre</h4>'+spinozaTTPLinks.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-internal-link><summary>'+safe(t)+'</summary><div class="bodytext"><p>'+safe(d)+'</p></div></details>').join('')+'<p>Ces raccords reconstruisent la logique du traité, sans les confondre avec des déductions formelles ni prétendre avoir vérifié tous les renvois à l’Éthique.</p></div>';
+  }
   function spinozaTTPPanel(){
     const base='https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique';
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Traité théologico-politique"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte-mère · de la superstition à la liberté de philosopher</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPMap.map(([r,t,d])=>'<tr data-a1-spinoza-ttp-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · '+(i<15?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–XV</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–XV consultés par séquences. XVI–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+spinozaTTPHermeneuticsPanel()+spinozaTTPFaithPanel()+'</div>';
+    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · Lecture par passages'+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–XX</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–XX consultés par séquences. Les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+spinozaTTPHermeneuticsPanel()+spinozaTTPFaithPanel()+spinozaTTPPoliticsPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
