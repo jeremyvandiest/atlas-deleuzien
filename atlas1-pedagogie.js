@@ -6114,9 +6114,9 @@
     "Éthique",
     "617–898",
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
-    "Appuhn, 1913 · cinq parties ; PDF privé à auditer",
+    "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Source repérée"
+    "Carte-mère, prémisses et I.1–15 annotées"
   ],
   [
     "Traité politique",
@@ -8062,9 +8062,322 @@
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Traité théologico-politique"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte-mère · de la superstition à la liberté de philosopher</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPMap.map(([r,t,d])=>'<tr data-a1-spinoza-ttp-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · Lecture par passages'+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–XX</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–XX consultés par séquences. Les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+spinozaTTPHermeneuticsPanel()+spinozaTTPFaithPanel()+spinozaTTPPoliticsPanel()+'</div>';
   }
+  const spinozaEthicsMap=[
+  [
+    "I",
+    "36",
+    "21–117",
+    "De Dieu",
+    "Substance, attributs, modes ; nécessité de la production naturelle",
+    "Comment concevoir une réalité qui n’a pas besoin d’un principe extérieur ?",
+    "I.1–15 annotées"
+  ],
+  [
+    "II",
+    "49",
+    "118–248",
+    "De la nature et de l’origine de l’âme",
+    "Corps et esprit, individuation, connaissance",
+    "Comment un mode fini connaît-il les choses ?",
+    "Plan repéré"
+  ],
+  [
+    "III",
+    "59",
+    "249–418",
+    "De l’origine et de la nature des affections",
+    "Conatus, activité et passivité, vie affective",
+    "Comment se forment nos désirs et nos affects ?",
+    "Plan repéré"
+  ],
+  [
+    "IV",
+    "73",
+    "419–584",
+    "De la servitude de l’homme",
+    "Limites de la puissance, utile propre et commun, vertu",
+    "Pourquoi la connaissance du bien ne suffit-elle pas toujours à agir ?",
+    "Plan repéré"
+  ],
+  [
+    "V",
+    "42",
+    "585–660",
+    "De la liberté de l’homme",
+    "Remèdes aux passions, science intuitive, éternité, béatitude",
+    "Comment accroître notre activité dans la nécessité ?",
+    "Plan repéré"
+  ]
+];
+  const spinozaEthicsDefs=[
+  [
+    "D1",
+    "Cause de soi",
+    "L’existence suit de l’essence de la chose.",
+    "Ne pas imaginer un événement où une chose déjà inexistante se fabriquerait dans le temps."
+  ],
+  [
+    "D2",
+    "Fini dans son genre",
+    "Limitable par une autre chose de même nature.",
+    "Une pensée ne borne pas un corps comme un corps peut en borner un autre."
+  ],
+  [
+    "D3",
+    "Substance",
+    "Indépendance de l’être et de sa conception.",
+    "L’indépendance conceptuelle n’est pas le simple fait de pouvoir prononcer un mot seul ; distinguer la chose de ses modifications."
+  ],
+  [
+    "D4",
+    "Attribut",
+    "Ce que l’entendement appréhende comme constituant l’essence de la substance.",
+    "Ne pas réduire l’attribut à un point de vue arbitraire ou à une partie. Le statut de cette relation à l’entendement appelle un examen ; voir la note d’Appuhn et I.10."
+  ],
+  [
+    "D5",
+    "Mode",
+    "Modification qui existe dans autre chose et se comprend par elle.",
+    "Un mode n’est pas pour cela une illusion ; sa dépendance ne nie pas sa réalité."
+  ],
+  [
+    "D6",
+    "Dieu",
+    "Substance absolument infinie, avec une infinité d’attributs infinis.",
+    "Infini absolument et infini en son genre ne sont pas synonymes. La définition ne remplace pas la preuve I.11."
+  ],
+  [
+    "D7",
+    "Libre / contraint",
+    "Agir par la seule nécessité de sa nature / être déterminé par une autre chose.",
+    "Liberté ne signifie pas absence de nécessité. Le degré de liberté humaine reste à expliquer."
+  ],
+  [
+    "D8",
+    "Éternité",
+    "Existence conçue comme découlant nécessairement de la définition.",
+    "Ne pas prolonger indéfiniment une ligne de temps pour représenter l’éternité ; voir PM II.1 et Éthique V."
+  ]
+];
+  const spinozaEthicsAxioms=[
+  [
+    "A1",
+    "En soi ou en autre chose",
+    "Alternative ontologique qui fonde la distinction substance/mode."
+  ],
+  [
+    "A2",
+    "Conçu par soi ou par autre chose",
+    "Alternative conceptuelle ; elle ne doit pas être réduite à un choix de vocabulaire."
+  ],
+  [
+    "A3",
+    "Cause déterminée et effet",
+    "La production d’un effet suppose une cause déterminée ; la relation est nécessaire."
+  ],
+  [
+    "A4",
+    "Connaissance par les causes",
+    "Comprendre l’effet implique comprendre sa cause ; le lien conceptuel engage l’explication causale."
+  ],
+  [
+    "A5",
+    "Absence de communauté",
+    "Deux choses sans rien de commun ne s’expliquent pas l’une par l’autre."
+  ],
+  [
+    "A6",
+    "Vérité et objet",
+    "Une idée vraie s’accorde avec son objet ; ce n’est pas encore une méthode empirique de vérification."
+  ],
+  [
+    "A7",
+    "Essence et existence",
+    "Si une chose peut être conçue comme non existante, son essence n’implique pas l’existence."
+  ]
+];
+  const spinozaEthicsFirst=[
+  [
+    1,
+    "Antériorité de la substance",
+    "D3, D5",
+    "Un mode se comprend à partir de ce dont il est la modification ; l’inverse ne vaut pas.",
+    "Antériorité de nature et de conception, non chronologie."
+  ],
+  [
+    2,
+    "Substances d’attributs différents",
+    "D3",
+    "Chaque substance est conçue indépendamment de l’autre ; le raisonnement pose leur absence de communauté.",
+    "La pluralité est ici examinée hypothétiquement, et non affirmée définitivement."
+  ],
+  [
+    3,
+    "Causalité et communauté",
+    "A5, A4",
+    "Si A et B n’ont rien en commun, l’un ne permet pas de connaître l’autre ; or connaître un effet engage sa cause. Donc pas de causalité entre eux.",
+    "Le passage du lien de connaissance au lien causal dépend de l’axiome 4 : expliciter cette prémisse, plutôt que dire simplement que deux choses différentes ne peuvent interagir."
+  ],
+  [
+    4,
+    "Critères de distinction",
+    "A1, D3, D5, D4",
+    "Les différences réelles doivent être rapportées aux attributs ou aux modifications, puisque le cadre ontologique ne pose que substances et modes.",
+    "L’énumération est exhaustive selon A1 et les définitions, non selon une observation de tous les êtres."
+  ],
+  [
+    5,
+    "Une substance par attribut",
+    "I.4, I.1, D3, A6",
+    "Deux substances de même attribut ne peuvent être distinguées par cet attribut. Leurs modifications ne suffisent pas non plus à les distinguer en tant que substances : I.1 permet de les considérer sans ces modifications.",
+    "C’est une unicité par attribut, pas encore l’unicité absolue démontrée en I.14. Discuter la prémisse d’individuation de I.4."
+  ],
+  [
+    6,
+    "Une substance ne peut être produite",
+    "I.5, I.2, I.3 ; cor. A1, D3, D5 ; autre preuve A4, D3",
+    "Si deux substances existent, leurs attributs diffèrent ; elles n’ont donc pas de communauté causale. Le corollaire étend l’exclusion à toute autre chose. Une seconde preuve montre que dépendre d’une cause dans sa connaissance contredirait D3.",
+    "Distinguer conclusion sur les substances et production des modes. Le contraste avec les substances créées de PPD I.8 et PM II.10 est manifeste ; confrontation détaillée à faire."
+  ],
+  [
+    7,
+    "Existence nécessaire",
+    "I.6 cor., D1",
+    "Spinoza passe de l’impossibilité d’une production extérieure à la cause de soi, puis à l’implication de l’existence par l’essence.",
+    "Le passage suppose que l’existence se comprend par une cause interne ou externe ; interroger cette transition avec I.8 scolie 2. Il ne concerne pas l’existence nécessaire par soi d’un individu humain."
+  ],
+  [
+    8,
+    "Infinité de toute substance",
+    "I.5, I.7, D2",
+    "Une substance finie serait limitée par une autre de même nature. Celle-ci devrait également exister ; cela contredirait I.5. Le premier scolie oppose limitation et affirmation ; le second donne une nouvelle preuve de l’unicité par attribut en distinguant définition et nombre d’individus.",
+    "Infini en son genre n’est pas encore absolument infini. Le second scolie montre que la définition de l’homme n’explique pas le nombre effectif d’hommes ; une cause extérieure est requise pour les individus."
+  ],
+  [
+    9,
+    "Réalité et multiplicité des attributs",
+    "D4",
+    "Spinoza rapporte la richesse de l’essence au nombre d’attributs qui l’expriment.",
+    "La preuve est extrêmement brève. Ne pas transformer la réalité en une quantité mesurable ni dissimuler l’insuffisance éventuelle de la seule D4."
+  ],
+  [
+    10,
+    "Autonomie conceptuelle des attributs",
+    "D4, D3",
+    "Puisqu’un attribut exprime l’essence d’une substance, il est conçu par soi. Le scolie interdit de déduire plusieurs substances de la distinction conceptuelle des attributs.",
+    "Le scolie annonce l’unicité absolue, mais la preuve décisive est I.14. Distinction réelle des attributs n’implique pas indépendance ontologique de deux substances."
+  ],
+  [
+    11,
+    "Existence de Dieu",
+    "D6, A7, I.7 ; autres preuves I.2, A1, I.7, D6 et principes de raison et puissance",
+    "La première preuve exclut la non-existence par I.7. La seconde recherche une raison interne ou externe d’inexistence et les exclut. La troisième part de notre existence et de la puissance d’exister. Le scolie reformule a priori le principe de puissance.",
+    "Trois démonstrations et une reformulation dans le scolie (Appuhn compte quatre preuves). Le statut des principes de raison et de puissance mérite examen. Ne pas présenter ces arguments comme des preuves empiriques."
+  ],
+  [
+    12,
+    "Indivisibilité de la substance",
+    "I.8, I.6, I.5, I.2, D4, I.10, I.7",
+    "Si les parties retenaient la nature de substance, la division produirait plusieurs substances, contre I.6. Si elles ne la retenaient pas, la substance pourrait disparaître, contre I.7.",
+    "Ce raisonnement ne nie pas la division des corps finis ; il porte sur la substance comme telle."
+  ],
+  [
+    13,
+    "Indivisibilité de l’absolument infini",
+    "I.5, I.11 ; scolie I.8",
+    "La division produirait soit plusieurs substances absolument infinies, soit la perte de cette nature. Les deux hypothèses sont exclues. Le corollaire étend le résultat à la substance corporelle en tant que substance.",
+    "Ne pas confondre décomposition d’un individu et division réelle de l’étendue comme attribut."
+  ],
+  [
+    14,
+    "Unicité absolue",
+    "D6, I.11, I.5 (I.7 implicite)",
+    "Une substance extérieure à Dieu devrait posséder un attribut exprimant une essence de substance. D6 exclut qu’un tel attribut manque à Dieu ; deux substances de même attribut seraient donc données, contre I.5. La preuve exclut aussi sa conception comme substance existante.",
+    "Le corollaire 1 formule l’unicité. Le corollaire 2 laisse l’alternative attribut/affection pour le pensant et l’étendu, précisée en II.1–2. La preuve ne consiste pas à définir Dieu comme unique au départ."
+  ],
+  [
+    15,
+    "Toute réalité est en Dieu",
+    "I.14, D3, D5, A1",
+    "Il n’existe pas d’autre substance. Tout mode dépend d’une substance ; ainsi les modes existent et se conçoivent dans la Nature divine. Le scolie répond aux objections contre l’étendue divine.",
+    "En Dieu n’est pas une localisation spatiale. Ne pas dire que chaque mode est la totalité de Dieu. I.18 précisera la causalité immanente. Le scolie distingue la division modale de la division substantielle."
+  ]
+];
+  const spinozaEthicsLabs=[
+  [
+    "Substance et mode : l’eau du scolie I.15",
+    "Séparer une quantité d’eau en deux récipients modifie une configuration corporelle. Cela n’établit pas deux étendues indépendantes au sens de D3. L’exemple du scolie distingue la divisibilité de l’eau comme mode et l’indivisibilité de la substance corporelle. Limite : ce n’est pas une preuve par expérience de toute l’ontologie."
+  ],
+  [
+    "I.5 et I.14 : deux unicités",
+    "I.5 exclut plusieurs substances de même attribut. I.11 établit l’existence de la substance absolument infinie. D6 permet alors à I.14 d’exclure une substance ayant un autre attribut. Repérer pourquoi omettre I.11 ou la définition 6 ferait perdre une étape essentielle."
+  ],
+  [
+    "I.6–7 : examiner une transition",
+    "I.6 exclut la production extérieure ; I.7 conclut à la cause de soi. Quelle prémisse relie ces deux affirmations ? Examiner I.8 scolie 2 : toute existence doit avoir une raison dans la nature de la chose ou hors d’elle. Distinguer reconstruction et objection."
+  ],
+  [
+    "I.11 : quatre voies argumentatives",
+    "Comparer essence, raison d’inexistence, puissance à partir de notre existence et puissance a priori dans le scolie. Identifier ce que chaque argument présuppose. La note d’Appuhn distingue quatre preuves, dont trois portent un titre de démonstration ; ce comptage est éditorial."
+  ],
+  [
+    "Infini et éternel",
+    "Expliquer pourquoi prolonger une durée ou additionner des parties finies ne donne pas l’infini substantiel ou l’éternité. D2, D6, D8, I.8, I.15 scolie. Distinguer les questions métaphysiques de la théorie mathématique moderne des infinis."
+  ]
+];
+  const spinozaEthicsBlocks=[
+  [
+    "I.1–4",
+    "Conditions de distinction",
+    "D3, D5, A1, A4, A5"
+  ],
+  [
+    "I.5–8",
+    "Unicité par attribut, non-production, existence et infinité",
+    "I.1–4, D1, D2"
+  ],
+  [
+    "I.9–11",
+    "Attributs et existence de Dieu",
+    "D3, D4, D6, I.7"
+  ],
+  [
+    "I.12–15",
+    "Indivisibilité, unicité absolue et dépendance des modes",
+    "I.5, I.8, I.11, D6, A1"
+  ],
+  [
+    "I.16–20",
+    "Production nécessaire et causalité immanente",
+    "À étudier"
+  ],
+  [
+    "I.21–29",
+    "Modes infinis, modes finis et détermination",
+    "À étudier"
+  ],
+  [
+    "I.30–36 + appendice",
+    "Entendement, volonté, nécessité et critique des fins",
+    "À étudier"
+  ]
+];
+  function spinozaEthicsPanel(){
+    const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
+    const source=base+'/Premi%C3%A8re_partie_:_De_Dieu';
+    const table=(label,heads,body)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table></div>';
+    const row=(attr,cells)=>'<tr '+attr+'><th scope="row">'+safe(cells[0])+'</th>'+cells.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>';
+    const main=table('Carte-mère · cinq parties',['Partie','Propositions','Pages Appuhn','Titre','Concepts','Question','État'],spinozaEthicsMap.map(r=>row('data-a1-spinoza-ethics-map',r)).join(''));
+    const defs=table('Huit définitions de I',['Repère','Notion','Comprendre','Distinction'],spinozaEthicsDefs.map(r=>row('data-a1-spinoza-ethics-def="'+r[0]+'"',r)).join(''));
+    const axioms=table('Sept axiomes de I',['Repère','Notion','Fonction'],spinozaEthicsAxioms.map(r=>row('data-a1-spinoza-ethics-axiom="'+r[0]+'"',r)).join(''));
+    const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
+    const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité']];
+    const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–15</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–15, démonstrations, corollaires et scolies, avec consultation ciblée des notes du traducteur. Les formulations Atlas sont des reconstructions. I.16–36 et appendice, II–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p></div>';
+  }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
-    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
     return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
