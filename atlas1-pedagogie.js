@@ -6897,6 +6897,226 @@
     "Le texte rapporte la perfection de l’idée à celle de ce qu’elle exprime, avec une comparaison architecturale à examiner."
   ]
 ];
+  const spinozaTIENotes=[
+  [
+    1,
+    "L’argent comme moyen ou fin",
+    "Il faut distinguer le bien matériel de la fonction que lui donne le désir. Deux acquisitions identiques peuvent être évaluées différemment selon la fin poursuivie ; le prologue n’est donc pas une condamnation morale de l’argent."
+  ],
+  [
+    2,
+    "La démonstration différée",
+    "L’argument sur le danger des biens ordinaires demande une justification plus précise. Le récit initial fournit un problème et une direction, non toutes les preuves de l’éthique future."
+  ],
+  [
+    3,
+    "L’union à la Nature",
+    "Le bien suprême dépend d’une connaissance dont l’explication est reportée. Ne pas remplacer cette union par un sentiment mystique de fusion : son statut philosophique reste à établir."
+  ],
+  [
+    4,
+    "Inventaire et ordre",
+    "Énumérer les disciplines nécessaires au projet ne suffit pas à démontrer leur ordre de dépendance. Distinguer une liste de moyens pratiques et l’architecture d’une science."
+  ],
+  [
+    5,
+    "Finalité commune des sciences",
+    "L’unité recherchée est ici celle de leur orientation vers la perfection humaine. Ce programme pratique ne constitue pas encore une déduction des sciences depuis un principe unique."
+  ],
+  [
+    6,
+    "Inférence et essence",
+    "Une inférence peut établir une cause indéterminée ou une propriété plus précise sans donner ce qu’est la cause. Si une trace permet d’inférer un passage, elle ne suffit pas à comprendre la nature de ce qui l’a produite. Exemple Atlas ; le problème est celui du troisième mode."
+  ],
+  [
+    7,
+    "L’union de l’âme et du corps",
+    "Spinoza met à l’épreuve son propre exemple : le fait d’éprouver une sensation ne livre pas à lui seul l’essence de son rapport au corps. L’Éthique II reconstruira le problème sur un autre terrain."
+  ],
+  [
+    8,
+    "Le piège d’une inférence correcte",
+    "Le passage d’une conclusion justifiée à une image familière peut ajouter clandestinement des déterminations. On peut savoir que quelque chose existe sans pouvoir le représenter adéquatement. Les mots facilitent cette substitution."
+  ],
+  [
+    9,
+    "L’expérience à reprendre",
+    "Le rejet de l’expérience vague n’est pas le rejet de toute expérience. Le traité annonce une discussion méthodique qui reste en partie programmatique (§§102–103)."
+  ],
+  [
+    10,
+    "La puissance native",
+    "Le problème est la source de l’activité intellectuelle, non l’affirmation que l’individu se serait créé lui-même. Appuhn signale une négation rétablie dans sa leçon du texte. La détermination naturelle de cette puissance reste à expliquer."
+  ],
+  [
+    11,
+    "Les opérations intellectuelles",
+    "Le modèle de l’outil montre une capacité qui se développe par son exercice. Spinoza réserve l’explication de la nature de ces opérations : analogie opératoire et théorie de la pensée ne sont pas identiques."
+  ],
+  [
+    12,
+    "La méthode en acte",
+    "La méthode ne doit pas seulement être décrite ; le raisonnement qui l’expose doit aussi en montrer l’usage. Ce n’est pas un cercle vicieux si une connaissance effective précède sa réflexion."
+  ],
+  [
+    13,
+    "Idée, affirmation, volonté",
+    "La genèse de la première idée et le statut de la volonté sont reportés à l’étude de la Nature. L’Éthique II, 48–49 permet de reprendre cette annonce : il n’y a pas de volonté absolue distincte des volitions singulières, ni d’affirmation surajoutée à l’idée comme faculté indépendante."
+  ],
+  [
+    14,
+    "Chercher dans l’ordre",
+    "Expliquer la règle de recherche et expliquer comment cette recherche se produit dans l’esprit sont deux tâches. La seconde réclame la philosophie de la Nature annoncée par le traité."
+  ],
+  [
+    15,
+    "Le rapport causal",
+    "La relation envisagée entre les choses est une relation de production ; la simple proximité ne suffit pas. Le passage prépare le raccord avec Éthique II, 7, sans tenir lieu de démonstration de cette proposition."
+  ],
+  [
+    16,
+    "Certitude en exercice",
+    "La note invite à considérer la certitude déjà présente dans l’activité de connaissance. Cela ne confère pas à toute assurance subjective le statut d’une idée vraie."
+  ],
+  [
+    17,
+    "Hypothèse et affirmation d’existence",
+    "Une construction explicative peut être intelligible sans établir que son objet existe de cette manière. L’attribution d’un mécanisme déterminé au ciel exige davantage que la possibilité de le concevoir."
+  ],
+  [
+    18,
+    "Exemple et démonstration",
+    "L’exemple sert à rendre une relation intelligible ; il ne remplace pas automatiquement une preuve. La note présuppose une vérité dont la compréhension permet de saisir la nécessité."
+  ],
+  [
+    19,
+    "Le nom de Dieu",
+    "Employer un nom ne garantit pas la possession de son concept. Le lecteur doit distinguer désaccord verbal, représentation confuse et connaissance de l’objet."
+  ],
+  [
+    20,
+    "Vérité éternelle et fait daté",
+    "Un événement peut être nécessaire dans son ordre causal sans que son énoncé soit une vérité éternelle au sens de la note. Ne pas confondre nécessité de la production et vérité indépendante de la durée."
+  ],
+  [
+    21,
+    "La composition imaginative",
+    "L’arbre parlant mobilise des éléments mémorisés ; l’exemple sert à expliquer l’association confuse. La thèse vise la fictio au sens technique du traité, et non une condamnation de toute invention artistique."
+  ],
+  [
+    22,
+    "Pluralité des hypothèses",
+    "La même apparence peut être expliquée par plusieurs mécanismes concevables. Une hypothèse cohérente ne constitue pas à elle seule une connaissance de la cause effectivement à l’œuvre."
+  ],
+  [
+    23,
+    "Le mot et la chose",
+    "Un mot associé à une image corporelle peut donner l’illusion que l’objet a été conçu. L’enjeu est de distinguer la réunion associative de signes et la compréhension de leurs rapports."
+  ],
+  [
+    24,
+    "Pourquoi déduire les conséquences",
+    "Spinoza répond à l’objection selon laquelle son argument reposerait seulement sur un constat. Il invoque la stabilité des lois naturelles et la production intellectuelle des effets de ce qui est conçu. Cette prémisse ontologique n’est pas une simple technique de vérification logique."
+  ],
+  [
+    25,
+    "Rêve, fiction et erreur",
+    "La différence tient au rapport entre les images et les autres perceptions disponibles, non à la seule vivacité des images. L’exemple du rêve rend sensible ce problème ; il ne fournit pas une théorie clinique contemporaine."
+  ],
+  [
+    26,
+    "Attribut et propriété",
+    "Les caractères d’un être ne constituent pas nécessairement les attributs qui en expriment l’essence. Le lecteur retrouvera une définition explicite de l’attribut dans Éthique I, déf. 4."
+  ],
+  [
+    27,
+    "La limite de la construction intellectuelle",
+    "Spinoza refuse qu’une connaissance vraie puisse excéder absolument la puissance de production de la Nature. L’argument engage la relation de la pensée au réel ; il ne signifie pas que tout ce qu’on peut imaginer existe."
+  ],
+  [
+    28,
+    "Savoir que les sens trompent",
+    "Reconnaître une illusion et comprendre pourquoi elle se produit sont deux choses. Le doute peut apparaître entre ces deux moments. Appuhn indique que la note est intégrée au corps du texte dans la traduction néerlandaise."
+  ],
+  [
+    30,
+    "Temps et mémoire",
+    "Le souvenir situe une perception dans la durée ; l’intellection ne se définit pas par cette localisation temporelle. La note ne suffit pas à établir une doctrine de l’éternité de l’esprit."
+  ],
+  [
+    31,
+    "La transition méthodique",
+    "La distinction entre imagination et entendement devient un instrument pour sélectionner les idées dont la seconde partie doit organiser la recherche. Il ne s’agit pas de supprimer les images de l’existence."
+  ],
+  [
+    32,
+    "L’effet et la première cause",
+    "Comprendre un effet accroît la connaissance de sa cause. Reste à établir comment une connaissance des choses finies s’articule à celle de Dieu sans supprimer les médiations causales."
+  ]
+];
+  const spinozaTIEConcordance=[
+  [
+    "§§1–5",
+    "(1)",
+    "Début du prologue et dépendance de l’honneur"
+  ],
+  [
+    "§§30–32",
+    "(26)",
+    "Régression des méthodes et production des instruments"
+  ],
+  [
+    "§§33–38",
+    "(27)–(28)",
+    "Idée, certitude et réflexion ; le changement de repère intervient au sein de ce mouvement"
+  ],
+  [
+    "§§50–51",
+    "(33)",
+    "Annonce et délimitation de la distinction des perceptions"
+  ],
+  [
+    "§§63–65",
+    "(39)",
+    "Analyse du composé et bilan de la fiction ; ce repère commence avant §63"
+  ],
+  [
+    "§§66–67",
+    "(40)",
+    "Assentiment et correction de l’erreur ; le repère (40) se poursuit au-delà"
+  ],
+  [
+    "§§77–80",
+    "(43)",
+    "Genèse du doute"
+  ],
+  [
+    "§§91–94",
+    "(49)–(50)",
+    "But de la seconde partie et recherche des définitions"
+  ],
+  [
+    "§§95–98",
+    "(51)–(56)",
+    "Propriété, essence et conditions des définitions"
+  ],
+  [
+    "§108",
+    "(62)–(70)",
+    "Présentation et huit propriétés de l’entendement"
+  ],
+  [
+    "§§109–110",
+    "(71)",
+    "Limites et principe commun recherché"
+  ]
+];
+  function spinozaTIENotesPanel(){
+    const groups=[[1,5,'La fin et les moyens'],[6,16,'Connaissance et méthode'],[17,25,'Fiction et erreur'],[26,32,'Doute, mémoire et suite de la méthode']];
+    const source='https://fr.wikisource.org/wiki/Traité_de_la_réforme_de_l’entendement_(trad._Appuhn)';
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Concordance partielle des éditions"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Repères de passage, non concordance intégrale</caption><thead><tr><th scope="col">Numéros Atlas</th><th scope="col">Appuhn 1907</th><th scope="col">Repère textuel</th></tr></thead><tbody>'+spinozaTIEConcordance.map(([a,b,d])=>'<tr data-a1-spinoza-tie-concordance><th scope="row">'+safe(a)+'</th><td>'+safe(b)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-tie-notes><h4>Approfondir · les notes du traité</h4><p>31 commentaires Atlas sur les notes attribuées à Spinoza dans la transcription Appuhn 1907 (nos 1–28 et 30–32). Les commentaires sont des reconstructions, pas des citations. La numérotation désigne ici les notes de cette édition, non les 110 paragraphes du parcours. Les interventions du traducteur sont distinguées ci-dessous. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Lire les notes dans l’édition de référence</a>.</p>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-tie-note-group><summary>'+safe(t)+' · notes '+a+'–'+b+'</summary><div class="bodytext">'+spinozaTIENotes.filter(([n])=>n>=a&&n<=b).map(([n,t,d])=>'<div data-a1-spinoza-tie-author-note="'+n+'"><p><b>Note '+n+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-tie-editorial-note="29"><summary>Note 29 · intervention d’Appuhn</summary><p class="bodytext">Au passage sur le Dieu trompeur, Appuhn indique qu’il restitue le mot latin Dei sur la foi de la traduction néerlandaise. Cette note numérotée est bien une intervention éditoriale dans la transcription consultée : ne pas l’attribuer à Spinoza. Les autres notes du traducteur, repérées N ou par astérisque, demandent une étude propre. Cette distinction ne garantit pas encore la concordance avec toutes les éditions.</p></details><details class="a1kant-extra" data-a1-spinoza-tie-text-variant><summary>Un autre problème de texte · Appuhn (60)</summary><div class="bodytext"><p>Dans sa note explicative sur (60), Appuhn discute un passage où le sens de terminari et la présence d’une négation modifient le rôle du principe qui oriente les pensées. Il choisit de lire nequeunt plutôt que queunt et discute la solution alio proposée à partir de la traduction néerlandaise. Il s’agit d’un choix critique argumenté, pas d’une coquille simplement constatée. Ne pas unifier ces leçons sans examen des témoins.</p><p>Problème philosophique : une règle de conséquence valide ne suffit pas à sélectionner le premier objet de la recherche. Les §§104–105 font revenir la connaissance de l’entendement et de ses forces. Le raccord de ces passages reste à collationner.</p></div></details><h4>Se repérer entre les éditions</h4><p>Appuhn annonce 72 paragraphes dans sa notice de 1907, alors que le texte en ligne finit au repère (71). La carte Atlas conserve les 110 repères employés pour ses annotations. Les correspondances ci-dessous sont des repères thématiques contrôlés, parfois inclus dans un repère plus long ; elles ne certifient pas les limites exactes de chaque paragraphe ni l’identité des systèmes Caillois et Bruder.</p>'+table+'</div>';
+  }
   function spinozaTIEConfrontationPanel(){
     const entries=[
       ["§65 · Le simple et la fiction","Le latin rem simplicissimam non posse fingi, sed intelligi contient une négation explicite. Appuhn la conserve ; la transcription Saisset en ligne la perd. Aux §§63–65, la fiction suppose une composition confuse, tandis que le simple est conçu entièrement ou pas du tout. Une composition intelligible n’est pas une fiction simplement parce qu’elle est construite. La faute est attestée dans la transcription consultée, sans attribution à Saisset lui-même faute de fac-similé vérifié.","https://www.caute.lautre.net/hyperspinoza/TRE-65"],
@@ -6908,7 +7128,7 @@
   }
   function spinozaTIESecond61Panel(){
     const ranges=[[50,51,'Délimitation'],[52,65,'Fiction'],[66,76,'Erreur et vérité'],[77,80,'Doute'],[81,90,'Mémoire et langage'],[91,98,'Définition'],[99,105,'Ordre et expérience'],[106,110,'Entendement et interruption']];
-    return '<div data-a1-spinoza-tie-second61><h4>Lecture suivie · §§50–110</h4><p>Annotations éditoriales fondées sur la traduction Saisset (1842) en ligne, numérotation Caillois affichée. Les titres sont reconstruits. Les deux anomalies aux §§65–66 ont été contrôlées sur le latin et Appuhn ; voir le dossier de confrontation ci-dessous. La couverture de tous les numéros n’équivaut pas à une édition critique.</p>'+ranges.map(([a,b,label])=>'<details class="a1kant-extra" data-a1-spinoza-tie-follow-range="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(label)+'</summary><div class="bodytext">'+spinozaTIESecond61.slice(a-50,b-49).map(([t,d],i)=>'<div data-a1-spinoza-tie-paragraph="'+(a+i)+'"><p><b>§ '+(a+i)+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Huit propriétés de l’entendement (§108)</h4><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Huit propriétés de l’entendement"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Reconstruction du problème final</caption><thead><tr><th scope="col">Repère</th><th scope="col">Propriété</th><th scope="col">Enjeu</th></tr></thead><tbody>'+spinozaTIEProperties.map(([n,t,d])=>'<tr data-a1-spinoza-tie-property><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div><h4>Ateliers d’argumentation · suite</h4>'+spinozaTIESecondLabs.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-tie-lab><summary>'+safe(t)+'</summary><p class="bodytext">'+safe(d)+'</p></details>').join('')+'<p><b>Travail restant :</b> compléter la concordance des numéros et les notes, étendre la confrontation latine et les raccords démonstratifs à l’Éthique. Le traité reste inachevé et sa lecture ne doit pas effacer ce fait.</p></div>';
+    return '<div data-a1-spinoza-tie-second61><h4>Lecture suivie · §§50–110</h4><p>Annotations éditoriales fondées sur la traduction Saisset (1842) en ligne, numérotation Caillois affichée. Les titres sont reconstruits. Les deux anomalies aux §§65–66 ont été contrôlées sur le latin et Appuhn ; voir le dossier de confrontation ci-dessous. La couverture de tous les numéros n’équivaut pas à une édition critique.</p>'+ranges.map(([a,b,label])=>'<details class="a1kant-extra" data-a1-spinoza-tie-follow-range="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(label)+'</summary><div class="bodytext">'+spinozaTIESecond61.slice(a-50,b-49).map(([t,d],i)=>'<div data-a1-spinoza-tie-paragraph="'+(a+i)+'"><p><b>§ '+(a+i)+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Huit propriétés de l’entendement (§108)</h4><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Huit propriétés de l’entendement"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Reconstruction du problème final</caption><thead><tr><th scope="col">Repère</th><th scope="col">Propriété</th><th scope="col">Enjeu</th></tr></thead><tbody>'+spinozaTIEProperties.map(([n,t,d])=>'<tr data-a1-spinoza-tie-property><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div><h4>Ateliers d’argumentation · suite</h4>'+spinozaTIESecondLabs.map(([t,d])=>'<details class="a1kant-extra" data-a1-spinoza-tie-lab><summary>'+safe(t)+'</summary><p class="bodytext">'+safe(d)+'</p></details>').join('')+'<p><b>Travail restant :</b> compléter la concordance des numéros et la collation des notes, étendre la confrontation latine et les raccords démonstratifs à l’Éthique. Le traité reste inachevé et sa lecture ne doit pas effacer ce fait.</p></div>';
   }
   function spinozaTIEFirst49Panel(){
     const ranges=[[1,17,'La fin'],[18,29,'Le moyen'],[30,38,'La certitude et la réflexion'],[39,48,'La méthode et ses objections'],[49,49,'Le programme']];
@@ -6916,11 +7136,11 @@
   }
   function spinozaTIEDeepPanel(){
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte du traité par séquences"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte de l’argumentation (numérotation Bruder)</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Transition</th></tr></thead><tbody>'+spinozaTIEDeep.map(([a,b,title,q,p,d,g,next],i)=>'<tr><th scope="row">§§ '+a+'–'+b+'</th><td>'+safe(title)+'</td><td>'+safe(next)+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-spinoza-tie-deep><h4>Approfondir · l’argumentation du traité</h4><p>Le parcours introductif en six moments reste une entrée. La carte suivante couvre les 110 paragraphes selon la numérotation Bruder ; les regroupements et intitulés sont éditoriaux. La traduction Appuhn 1907 emploie une autre numérotation (72 paragraphes). Les passages ont été consultés par séquences ; ce n’est pas encore une concordance paragraphe par paragraphe ni une étude de la traduction Pautrat.</p><p><a href="https://fr.wikisource.org/wiki/Traité_de_la_réforme_de_l’entendement_(trad._Appuhn)" target="_blank" rel="noopener noreferrer">Appuhn 1907 · texte</a> · <a href="https://hyperspinoza.caute.lautre.net/-Traite-de-la-reforme-de-l-entendement-et-plan-" target="_blank" rel="noopener noreferrer">Hyper-Spinoza · plan et numérotation Bruder (Appuhn 1929)</a></p>'+table+spinozaTIEDeep.map(([a,b,title,q,p,d,g,next])=>'<details class="a1kant-extra" data-a1-spinoza-tie-deep-unit="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(title)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(p)+'</p><p><b>Reconstruire :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(g)+'</p><p><b>Pourquoi la suite :</b> '+safe(next)+'</p></div></details>').join('')+'<h4>Distinctions à maîtriser</h4><dl>'+spinozaTIEDistinctions.map(([t,d])=>'<dt><b>'+safe(t)+'</b></dt><dd data-a1-spinoza-tie-distinction>'+safe(d)+'</dd>').join('')+'</dl><h4>Éprouver les arguments</h4>'+spinozaTIECases.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-case><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<h4>Chantiers encore ouverts</h4><p>Concordance des 72 et 110 paragraphes ; relevé complet des notes ; étude latine des termes intellectus, perceptio, fictio, essentia formalis/objectiva ; élargissement de la confrontation à Descartes et à l’Éthique II. Distinguer texte, commentaire et raccord Atlas. Ne pas rabattre le traité sur l’optimisation de soi ni remplir ses lacunes à sa place.</p></div>';
+    return '<div data-a1-spinoza-tie-deep><h4>Approfondir · l’argumentation du traité</h4><p>Le parcours introductif en six moments reste une entrée. La carte suivante couvre les 110 paragraphes selon la numérotation Bruder ; les regroupements et intitulés sont éditoriaux. La traduction Appuhn 1907 emploie une autre numérotation (72 paragraphes). Les passages ont été consultés par séquences ; ce n’est pas encore une concordance paragraphe par paragraphe ni une étude de la traduction Pautrat.</p><p><a href="https://fr.wikisource.org/wiki/Traité_de_la_réforme_de_l’entendement_(trad._Appuhn)" target="_blank" rel="noopener noreferrer">Appuhn 1907 · texte</a> · <a href="https://hyperspinoza.caute.lautre.net/-Traite-de-la-reforme-de-l-entendement-et-plan-" target="_blank" rel="noopener noreferrer">Hyper-Spinoza · plan et numérotation Bruder (Appuhn 1929)</a></p>'+table+spinozaTIEDeep.map(([a,b,title,q,p,d,g,next])=>'<details class="a1kant-extra" data-a1-spinoza-tie-deep-unit="'+a+'"><summary>§§ '+a+'–'+b+' · '+safe(title)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(p)+'</p><p><b>Reconstruire :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(g)+'</p><p><b>Pourquoi la suite :</b> '+safe(next)+'</p></div></details>').join('')+'<h4>Distinctions à maîtriser</h4><dl>'+spinozaTIEDistinctions.map(([t,d])=>'<dt><b>'+safe(t)+'</b></dt><dd data-a1-spinoza-tie-distinction>'+safe(d)+'</dd>').join('')+'</dl><h4>Éprouver les arguments</h4>'+spinozaTIECases.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-case><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<h4>Chantiers encore ouverts</h4><p>Concordance intégrale des repères ; collation des notes d’auteur et des notes critiques ; étude latine des termes intellectus, perceptio, fictio, essentia formalis/objectiva ; élargissement de la confrontation à Descartes et à l’Éthique II. Distinguer texte, commentaire et raccord Atlas. Ne pas rabattre le traité sur l’optimisation de soi ni remplir ses lacunes à sa place.</p></div>';
   }
 
   function spinozaTIEPanel(){
-    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; les 110 paragraphes sont annotés dans les parcours suivants. Ne pas prendre cette couverture pour une collation critique intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+spinozaTIESecond61Panel()+spinozaTIEConfrontationPanel()+'</div>';
+    return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; les 110 paragraphes sont annotés dans les parcours suivants. Ne pas prendre cette couverture pour une collation critique intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+spinozaTIESecond61Panel()+spinozaTIEConfrontationPanel()+spinozaTIENotesPanel()+'</div>';
   }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
