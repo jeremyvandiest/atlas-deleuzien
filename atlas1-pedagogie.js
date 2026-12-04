@@ -6084,7 +6084,7 @@
     "Comment la connaissance de Dieu et de la Nature transforme-t-elle la manière de vivre ?",
     "Janet, 1878 · table et chapitres accessibles",
     "https://fr.wikisource.org/wiki/Court_Traité",
-    "Source repérée"
+    "Carte-mère et première partie disponibles"
   ],
   [
     "Principes de la philosophie de Descartes",
@@ -6203,9 +6203,221 @@
     "Non. Il formule et développe un projet de réforme de l’entendement, mais demeure inachevé. Il faut suivre les transformations ultérieures sans les lui attribuer rétroactivement."
   ]
 ];
+  const spinozaCTMap=[
+  [
+    "I, 1–2",
+    "L’existence et l’essence de Dieu",
+    "Établir le principe de la Nature ; penser le rapport substance/attribut/mode.",
+    "Lecture approfondie"
+  ],
+  [
+    "I, dialogues 1–2",
+    "Éprouver l’immanence",
+    "Relier la connaissance de l’objet à l’amour ; répondre aux objections sur la causalité.",
+    "Lecture approfondie"
+  ],
+  [
+    "I, 3–7",
+    "Causalité, nécessité, providence et définition",
+    "Distinguer ce que Dieu est de ce qui découle de sa nature.",
+    "Lecture approfondie"
+  ],
+  [
+    "I, 8–10",
+    "Nature naturante, nature naturée, bien et mal",
+    "Passer de la production des choses à leur évaluation relative.",
+    "Lecture approfondie"
+  ],
+  [
+    "II, préface et 1–4",
+    "Modes de connaissance",
+    "Comprendre l’homme comme mode et les rapports entre connaissance et passions.",
+    "Plan vérifié"
+  ],
+  [
+    "II, 5–14",
+    "Diversité des passions",
+    "Examiner l’amour, la haine, les affects liés à l’incertitude et aux rapports sociaux.",
+    "Plan vérifié"
+  ],
+  [
+    "II, 15–18",
+    "Vérité, volonté, désir",
+    "Interroger l’erreur, le libre arbitre et les conséquences de la doctrine.",
+    "Plan vérifié"
+  ],
+  [
+    "II, 19–26",
+    "Béatitude et liberté",
+    "Examiner la transformation par la connaissance, la régénération, l’immortalité et la liberté.",
+    "Plan vérifié"
+  ],
+  [
+    "Appendice I",
+    "Substance",
+    "Reprendre certains fondements par axiomes et propositions.",
+    "Plan vérifié"
+  ],
+  [
+    "Appendice II",
+    "Âme humaine",
+    "Revenir à la constitution de l’âme et son rapport au corps.",
+    "Plan vérifié"
+  ]
+];
+  const spinozaCTTOC=[["Existence de Dieu","Nature de Dieu","Dieu comme cause universelle","Nécessité de l’action divine","Providence","Prédestination","Propriétés et attributs","Nature naturante","Nature naturée","Bien et mal"],["Opinion, croyance et connaissance","Distinction des connaissances","Passions issues de l’opinion","Effets de la croyance","Amour","Haine","Joie et affects associés (titre Janet : désir et joie)","Estime et mépris","Espérance, crainte et affects associés","Remords et repentir","Raillerie et plaisanterie","Honneur, honte et pudeur","Bienveillance, gratitude et ingratitude","Regret","Vrai et faux","Volonté","Volonté et désir","Utilité de la doctrine","Béatitude","Confirmation du chapitre précédent","Raison","Vraie connaissance et régénération","Immortalité de l’âme","Amour de Dieu pour l’homme","Démons","Vraie liberté"]];
+  const spinozaCTChapters=[
+  [
+    "I.1",
+    "Existence de Dieu",
+    "Pourquoi commencer par l’existence du principe plutôt que par une description du monde ?",
+    "Le chapitre fait coexister deux arguments a priori (existence impliquée dans la nature divine) et un raisonnement a posteriori à partir de l’idée de Dieu. Ce dernier argument ne dit pas simplement que penser une chose suffit à la faire exister : il présuppose une théorie de la cause de l’idée.",
+    "Les objets possibles de connaissance sont en nombre infini ; l’entendement humain est fini ; il ne détermine pas de lui-même quel objet il connaît. Le texte en déduit une détermination qui n’est pas purement imaginative, puis applique la règle de causalité à l’idée de Dieu. Le passage d’une détermination de l’entendement fini à la cause adéquate de l’idée d’infini demeure un point à examiner, non une évidence acquise.",
+    "La preuve est une construction métaphysique historiquement située ; distinguer la chose et son idée, réalité formelle et objective (vocabulaire cartésien). La note de Janet au début du chapitre indique un choix de traduction essence/existence. Raccord à examiner : Éthique I, 7 et 11.",
+    "3–9",
+    "premier"
+  ],
+  [
+    "I.2",
+    "Nature de Dieu",
+    "Comment penser une Nature infinie qui ne serait ni un assemblage de substances ni un être à l’extérieur du monde ?",
+    "Quatre propositions interdisent la substance finie, la coexistence de deux substances de même nature, la production d’une substance par une autre et la séparation entre les substances conçues par l’entendement divin et celles existant dans la Nature. Les arguments font intervenir perfection, limitation et causalité.",
+    "La limitation d’une substance contredirait son indépendance ou la perfection de sa cause. Deux substances de même nature se limiteraient ; une substance produite présupposerait une cause dont le rapport à elle devient contradictoire. Le texte conclut à l’unité de la Nature et répond à l’objection de la divisibilité de l’étendue : les divisions portent sur les modes, non sur l’étendue substantielle.",
+    "Partager de l’eau ne revient pas à partager l’étendue comme attribut. Ne pas traiter la substance comme un matériau gigantesque. Le vocabulaire substance/attribut est encore mobile ; la formulation de l’Éthique I, déf. 3–5 et prop. 12–15 devra être comparée.",
+    "9–28",
+    "II"
+  ],
+  [
+    "D1",
+    "Entendement, amour, raison et désir",
+    "Pourquoi une discussion ontologique prend-elle la forme d’un dialogue sur l’amour ?",
+    "L’Amour demande de quel objet sa perfection peut dépendre ; l’Entendement désigne la Nature infinie. La Raison répond au Désir, qui introduit l’hypothèse des substances distinctes et soulève la difficulté du tout et de ses parties.",
+    "La discussion oppose deux conceptions de la causalité : dans l’une, la cause est extérieure à son effet ; dans l’autre, l’effet demeure en elle. La production des idées sert d’analogie. Le dialogue est un test du passage de l’unité ontologique à la qualité de l’amour.",
+    "Les paroles des personnages ne sont pas toutes des affirmations de Spinoza ; le Désir formule une objection. Le tout composé de parties ne doit pas être confondu avec la cause immanente. Examiner la tension avec le vocabulaire plus strict de l’Éthique.",
+    "Dans I.2, pp. 9–28",
+    "II"
+  ],
+  [
+    "D2",
+    "Érasme et Théophile",
+    "Comment une cause immanente peut-elle produire des choses périssables sans être elle-même modifiée ?",
+    "Érasme oppose à Théophile trois difficultés : éloignement causal, accroissement apparent de l’essence divine et disparition des effets. Théophile distingue les rapports de dépendance et le degré de médiation.",
+    "L’idée d’une propriété du triangle dépend de l’idée du triangle sans accroître l’essence de cette dernière. L’exemple vise à distinguer dépendance et addition. Le dialogue aborde ensuite les conditions de production des choses et la question de l’entendement humain.",
+    "La distinction entre production immédiate et médiate n’équivaut pas à une séparation spatiale d’avec Dieu. Le problème de l’immortalité reste à reprendre en II.23 et dans l’appendice sur l’âme.",
+    "Dans I.2, pp. 9–28",
+    "II"
+  ],
+  [
+    "I.3",
+    "Cause universelle",
+    "En quels sens différents Dieu est-il cause ?",
+    "Le chapitre classe huit manières de comprendre la causalité. L’immanence est la détermination décisive : les effets ne sont pas produits dans un domaine étranger à la Nature.",
+    "La cause est dite opérante, immanente, libre, par soi, principale, première, générale et proche ou éloignée selon le rapport considéré. La distinction entre effets immédiats et choses particulières laisse place aux causes secondes ; elle interdit de remplacer une explication déterminée par l’invocation abstraite de Dieu.",
+    "Raccord : Éthique I, 18 et 28. Libre n’a pas encore ici le sens courant d’un choix arbitraire ; le chapitre suivant en donne l’explication.",
+    "29–30",
+    "III"
+  ],
+  [
+    "I.4",
+    "Nécessité de l’action divine",
+    "Est-ce être moins libre que de ne pas pouvoir agir autrement ?",
+    "L’action divine ne dépend d’aucune contrainte extérieure. Le texte refuse que la liberté divine consiste à choisir indifféremment entre des possibles ; il relie sa nécessité à sa perfection.",
+    "Deux modèles adverses sont examinés : Dieu décide arbitrairement ce qui est bon, ou un bien indépendant oblige Dieu à agir. Dans les deux cas, la relation entre nécessité et perfection se brouille. Pour Spinoza, l’action suit de la nature même du principe.",
+    "Ne pas assimiler liberté et spontanéité psychologique ni nécessité et coercition. L’argument repose encore sur un lexique de perfection et de bonté à comparer avec Éthique I, déf. 7 et prop. 17, 33.",
+    "31–33",
+    "IV"
+  ],
+  [
+    "I.5",
+    "Providence",
+    "Comment conserver ce concept théologique sans faire de la Nature un plan extérieur ?",
+    "La providence est interprétée par la tendance à se conserver : une chose existe comme partie d’un ensemble et peut aussi être considérée dans son unité propre.",
+    "Le corps humain sert d’exemple : le fonctionnement de l’ensemble et le maintien de chacun de ses membres ne sont pas le même point de vue. Le texte distingue ainsi deux niveaux de conservation.",
+    "Ce passage annonce le problème du conatus (Éthique III, 6–7), mais la doctrine de la providence ne doit pas être identifiée sans examen à la démonstration tardive du conatus.",
+    "34–35",
+    "V"
+  ],
+  [
+    "I.6",
+    "Prédestination",
+    "Si tout a une cause, que signifie encore la possibilité d’un autre monde ou d’une autre action ?",
+    "Le texte rejette une contingence réelle sans cause déterminée. Il examine ensuite le désordre, le péché et les modèles universels censés gouverner les individus.",
+    "La cause contingente invoquée pour expliquer un contingent reconduit le problème à sa propre cause ou laisse l’effet indéterminé. Puis Spinoza retourne la question du désordre : le jugement s’appuie sur des modèles humains, non sur la connaissance de l’intégralité des causes. Pierre n’est pas une version défectueuse d’un homme universel.",
+    "Ne pas déduire du nécessitarisme une permission morale de tout faire ni un fatalisme où les actions n’auraient aucun effet. Raccords à vérifier : Éthique I, 29, 33 et appendice.",
+    "35–39",
+    "VI"
+  ],
+  [
+    "I.7",
+    "Propriétés et attributs",
+    "Pourquoi une liste d’adjectifs divins ne constitue-t-elle pas une définition de Dieu ?",
+    "Être éternel, immuable ou cause de tout peut caractériser Dieu sans exprimer ce qu’il est. L’attribut exprime l’essence, alors que le propre est une détermination qui s’y rapporte.",
+    "Spinoza critique la règle logique qui impose genre et différence à toute définition. Le premier principe ne peut dépendre d’un genre supérieur ; les modes, en revanche, s’expliquent par ce dont ils dépendent. Le raisonnement fait apparaître deux régimes de définition.",
+    "La traduction de la différence entre propres et propriétés est explicitement discutée par Janet. Rapprocher du TRE, §§95–97, et de l’Éthique I, déf. 4, sans identifier les termes de toutes les éditions.",
+    "39–43",
+    "VII"
+  ],
+  [
+    "I.8",
+    "Nature naturante",
+    "Quelle différence entre la Nature comme puissance de production et ce qui en procède ?",
+    "La distinction ne sépare pas deux mondes : elle distingue ce qui se comprend par soi et ce dont l’intelligibilité dépend de la substance.",
+    "Le texte oppose la Nature naturante à la Nature naturée générale (modes immédiatement dépendants) et particulière. La distinction organise des rapports de dépendance, pas une succession d’événements dans le temps.",
+    "Comparer Éthique I, 29, scolie. Le modèle du Court Traité doit être lu dans ses termes, notamment son explication des choses particulières par les modes généraux.",
+    "44–45",
+    "VIII"
+  ],
+  [
+    "I.9",
+    "Nature naturée",
+    "Que peut-on dire des effets qui dépendent immédiatement de la Nature ?",
+    "Deux modes généraux sont connus du texte : le mouvement rapporté à l’étendue et l’entendement rapporté à la pensée. Leur dépendance immédiate est distinguée de celle des choses particulières.",
+    "Ils ne sont pas des attributs de Dieu au même titre que pensée et étendue. Le texte décrit une intellection accompagnée d’une joie infinie et annonce son étude ultérieure. Le langage de filiation sert ici à penser un effet immanent, sans imposer une lecture théologique orthodoxe.",
+    "La note manuscrite A citée par Janet suspend la fermeté de l’affirmation sur le mouvement. Ne pas effacer ce témoin ni supposer qu’il est de Spinoza. Raccord : Éthique I, 21–23, 31 et lettre 64.",
+    "45–46",
+    "IX"
+  ],
+  [
+    "I.10",
+    "Bien et mal",
+    "Si la Nature ne juge pas ses productions, comment une éthique reste-t-elle possible ?",
+    "Le bien et le mal sont examinés comme relations et êtres de raison plutôt que comme choses existantes par elles-mêmes. Une comparaison dépend du modèle ou du rapport adopté.",
+    "L’exemple des pommes et des individus montre que l’évaluation suppose un terme de comparaison. Un individu singulier ne doit pas être traité comme une réalisation déficiente d’une essence universelle. L’analyse prépare la question de ce qui est effectivement bon pour l’être humain.",
+    "Distinguer absence de bien et de mal absolus et absence de différences réelles entre les relations. La partie II devra préciser la norme de la vie humaine ; comparer ensuite Éthique IV, préface et déf. 1–2.",
+    "46–48",
+    "X"
+  ]
+];
+  const spinozaCTQuiz=[
+  [
+    "Pourquoi le Dieu de Spinoza n’est-il pas un artisan extérieur à la Nature ?",
+    "La causalité est immanente : rien n’est extérieur au principe infini. La distinction cause/effet demeure une distinction de dépendance, non de lieux."
+  ],
+  [
+    "Une chose finie peut-elle être une partie détachée de la substance ?",
+    "Les modes peuvent être divisés et transformés ; la substance n’est pas composée de morceaux autonomes. Voir I.2."
+  ],
+  [
+    "Être libre signifie-t-il pouvoir agir sans raison ?",
+    "Non dans I.4 : la cause libre agit par sa propre nature sans contrainte extérieure. La liberté humaine demeure un problème distinct à étudier en II.26."
+  ],
+  [
+    "Les attributs sont-ils une collection de qualités morales divines ?",
+    "Non. I.7 distingue ce qui exprime l’essence et les déterminations dites propres. La pensée et l’étendue ne sont pas des vertus morales."
+  ],
+  [
+    "Si le mal n’est pas une chose en soi, toute action est-elle indifférente ?",
+    "Non. Une relation peut être nuisible ou favorable pour une existence déterminée sans que le mal existe comme substance. Le fondement de cette évaluation est à reconstruire en II."
+  ]
+];
+  function spinozaCTPanel(){
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Court traité"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Carte-mère : de la Nature à la liberté</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction dans l’œuvre</th><th scope="col">État de lecture</th></tr></thead><tbody>'+spinozaCTMap.map(([r,t,d,s])=>'<tr data-a1-spinoza-ct-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td><td>'+safe(s)+'</td></tr>').join('')+'</tbody></table></div>';
+    const toc=spinozaCTTOC.map((part,p)=>'<details class="a1kant-extra" data-a1-spinoza-ct-toc="'+(p+1)+'"><summary>Partie '+(p+1)+' · '+part.length+' chapitres</summary><div class="bodytext">'+(p===1?'<p>Préface</p>':'')+'<ol>'+part.map((t,i)=>'<li data-a1-spinoza-ct-chapter-index="'+(p+1)+'-'+(i+1)+'">'+safe(t)+(p===0&&i===1?' <span>— suivie des deux dialogues</span>':'')+'</li>').join('')+'</ol></div></details>').join('');
+    return '<div data-a1-spinoza-ct><h4>Découvrir · une ontologie qui engage notre manière de vivre</h4><p>Le texte demande comment un être humain, qui appartient à la Nature, peut parvenir à une connaissance et à une manière d’exister plus libres. Il ne commence donc pas par une morale faite de commandements. Il commence par les rapports de dépendance qui constituent le réel.</p><p><b>État du texte :</b> l’original latin est perdu ; les témoins conservés sont néerlandais. La lecture de la première partie se fonde ici sur la traduction de Paul Janet (1878, pp. 3–48), dialogues inclus dans I.2. Les remarques signalées MS dans cette traduction sont des notes manuscrites, dont Janet lui-même questionne l’attribution ; P. J. désigne les interventions du traducteur. <a href="https://www.kb.nl/en/discover-admire/masterpieces/korte-verhandeling-spinoza" target="_blank" rel="noopener noreferrer">Notice du manuscrit 75 G 15</a>. Les titres courts et exemples Atlas sont éditoriaux.</p><h4>Carte-mère de l’œuvre</h4>'+table+toc+'<p>Deux appendices : substance, âme humaine. La carte et l’index donnent la structure complète ; seules les unités de la première partie sont approfondies dans cette version.</p><h4>Assimiler · Partie I, les dix chapitres et deux dialogues</h4>'+spinozaCTChapters.map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-unit="'+safe(r)+'"><summary>'+safe(r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Premi%C3%A8re_partie/Chapitre_'+safe(s)+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'<h4>Éprouver la compréhension</h4>'+spinozaCTQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> lecture de la préface et des 26 chapitres de II, puis des deux appendices ; collation des variantes et des notes, confrontation démonstrative à l’Éthique et révision transversale. Les rapprochements proposés sont des pistes, non des démonstrations déjà vérifiées dans leur détail.</p></div>';
+  }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
-    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
     return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
