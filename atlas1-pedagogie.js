@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, prémisses, 36 propositions de I et appendice"
+    "Carte-mère, I complète en propositions, II.1–13 et physique"
   ],
   [
     "Traité politique",
@@ -8079,7 +8079,7 @@
     "De la nature et de l’origine de l’âme",
     "Corps et esprit, individuation, connaissance",
     "Comment un mode fini connaît-il les choses ?",
-    "Plan repéré"
+    "II.1–13, prémisses et physique étudiées"
   ],
   [
     "III",
@@ -8556,6 +8556,353 @@
   function spinozaEthicsAppendixPanel(){
     return '<div data-a1-spinoza-ethics-appendix><h4>Assimiler · appendice de I</h4><p>Spinoza annonce trois opérations : expliquer la genèse du préjugé finaliste, réfuter ce préjugé, expliquer les notions qui en résultent. Ce découpage suit son annonce explicite, non une nouvelle numérotation du texte.</p>'+spinozaEthicsAppendix.map(([n,t,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-appendix-unit="'+safe(n)+'"><summary>'+safe(t)+'</summary><div class="bodytext"><p>'+safe(d)+'</p><p><b>Limite et raccord :</b> '+safe(l)+'</p></div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-nature><summary>Carte conceptuelle · une Nature, deux statuts</summary><div class="bodytext"><p><b>Nature naturante (I.29 scolie) :</b> substance et attributs considérés comme cause libre.</p><p><b>Nature naturée :</b> modes qui suivent nécessairement de cette nature (I.21–23 pour les modes infinis ; I.28 pour les modes finis).</p><p>La dépendance ne constitue pas un passage temporel entre deux mondes ; les causes finies sont elles-mêmes des modes. I.31 situe l’entendement en acte du côté de la Nature naturée. Le schéma distingue des statuts, sans prétendre résoudre toute la question des modes infinis.</p></div></details></div>';
   }
+  const spinozaEthicsSecond={
+  "blocks": [
+    [
+      "Prémisses",
+      "Corps, essence, idée, adéquation, durée",
+      "Étudiées"
+    ],
+    [
+      "II.1–10",
+      "Attributs et ordre des causes",
+      "Annotées"
+    ],
+    [
+      "II.11–13",
+      "Esprit et corps",
+      "Annotées"
+    ],
+    [
+      "Physique",
+      "Composition, rapports et conservation",
+      "Étudiée"
+    ],
+    [
+      "II.14–23",
+      "Perception, imagination, mémoire",
+      "À étudier"
+    ],
+    [
+      "II.24–36",
+      "Inadéquation, erreur et nécessité",
+      "À étudier"
+    ],
+    [
+      "II.37–47",
+      "Notions communes et genres",
+      "À étudier"
+    ],
+    [
+      "II.48–49",
+      "Volonté et affirmation",
+      "À étudier"
+    ]
+  ],
+  "defs": [
+    [
+      "D1",
+      "Corps",
+      "Mode déterminé de l’Étendue.",
+      "Un corps n’est pas une substance autonome ; I.25 cor."
+    ],
+    [
+      "D2",
+      "Essence",
+      "Condition réciproque : ce qui pose et supprime la chose, et réciproquement.",
+      "Une condition nécessaire seule n’est pas son essence : Dieu est nécessaire à la chose mais celle-ci n’est pas nécessaire à Dieu (II.10 scolie du corollaire)."
+    ],
+    [
+      "D3",
+      "Idée",
+      "Concept formé par l’esprit en tant qu’il pense.",
+      "Le terme concept souligne l’activité ; il ne rend pas pour autant chaque idée adéquate."
+    ],
+    [
+      "D4",
+      "Idée adéquate",
+      "Possède intrinsèquement les caractères d’une idée vraie.",
+      "Distinguer adéquation intrinsèque et accord avec l’objet (I.A6)."
+    ],
+    [
+      "D5",
+      "Durée",
+      "Continuation indéfinie de l’existence.",
+      "Indéfinie ne signifie ni éternelle ni infinie ; la nature de la chose et la cause qui la produit ne fixent pas seules sa cessation."
+    ],
+    [
+      "D6",
+      "Réalité et perfection",
+      "Deux noms pour la même chose dans cette définition.",
+      "Ne pas entendre perfection comme mérite moral."
+    ],
+    [
+      "D7",
+      "Chose singulière",
+      "Être fini d’existence déterminée ; plusieurs individus concourant au même effet comptent à cet égard comme une chose.",
+      "L’unité d’action n’est pas nécessairement identité permanente du composé physique."
+    ]
+  ],
+  "axioms": [
+    [
+      "A1",
+      "Existence humaine",
+      "L’essence humaine ne rend pas nécessaire l’existence de tel individu."
+    ],
+    [
+      "A2",
+      "Pensée",
+      "L’homme pense ; point de départ pour II.11."
+    ],
+    [
+      "A3",
+      "Priorité de l’idée",
+      "Les autres modes de penser supposent une idée ; la réciproque n’est pas exigée."
+    ],
+    [
+      "A4",
+      "Expérience du corps",
+      "Nous éprouvons de multiples affections d’un certain corps."
+    ],
+    [
+      "A5",
+      "Champ de perception",
+      "Les singuliers perçus sont des corps ou des modes de penser."
+    ]
+  ],
+  "props": [
+    [
+      1,
+      "Pensée comme attribut",
+      "I.25 cor., I.D5, I.D6 ; scolie I.D4",
+      "Les pensées déterminées sont des modes. Leur concept enveloppe l’attribut dont elles expriment la nature ; celui-ci appartient donc à la substance infinie.",
+      "Dieu comme chose pensante n’est pas une personne dotée d’un cerveau ni l’entendement en acte de I.31."
+    ],
+    [
+      2,
+      "Étendue comme attribut",
+      "II.1 (même démonstration)",
+      "Transposer la démonstration précédente aux corps : les modes étendus impliquent l’attribut Étendue.",
+      "Rupture avec l’exclusion de l’étendue divine dans PPD I.16. L’attribut n’est pas le total des corps."
+    ],
+    [
+      3,
+      "Idée de Dieu et de ses effets",
+      "II.1, I.16, I.35, I.15",
+      "La puissance de penser infiniment appartient à la nature divine ; son actualité suit de I.35. L’idée de cette essence et de ses conséquences est donc donnée en Dieu.",
+      "Le scolie demande de relire I.16–36 : la puissance divine ne ressemble pas au pouvoir discrétionnaire d’un roi."
+    ],
+    [
+      4,
+      "Unicité de l’idée de Dieu",
+      "I.30, I.14 cor.1",
+      "L’entendement infini comprend les attributs et modes de la seule substance ; le texte en déduit l’unicité de l’idée divine d’où suivent les idées.",
+      "La transition de l’unicité de la substance à celle de son idée mérite examen ; ne pas identifier l’idée à l’attribut Pensée."
+    ],
+    [
+      5,
+      "Causalité propre des idées",
+      "II.3 ; I.25 cor., I.10, I.A4",
+      "Une idée est un mode de penser ; son être formel s’explique par la Pensée et non par son objet considéré sous un autre attribut. Deux voies sont données : II.3, puis autonomie conceptuelle et causale de l’attribut.",
+      "Le corps n’est pas cause efficiente de l’idée du corps ; distinguer l’idée comme mode réel de penser et ce qu’elle représente."
+    ],
+    [
+      6,
+      "Causalité propre de chaque attribut",
+      "I.10, I.A4",
+      "Chaque attribut est conçu par soi ; un mode enveloppe le concept de l’attribut dont il relève. Son explication causale ne traverse donc pas les attributs. Le corollaire refuse une production des corps par un plan mental préalable.",
+      "Il ne s’agit pas de deux univers autonomes : II.7 scolie explicite l’identité de la chose exprimée."
+    ],
+    [
+      7,
+      "Même ordre des idées et des choses",
+      "I.A4 ; corollaire et scolie I.10, I.14 (rappel)",
+      "La connaissance d’un effet dépend de celle de sa cause. Le corollaire rapporte la puissance de penser à la puissance d’agir ; le scolie prend l’exemple du cercle et de son idée pour expliquer une même connexion exprimée distinctement.",
+      "La brièveté de la preuve ne dissipe pas toute difficulté : distinguer correspondance, identité et causalité. Le mot parallélisme est un repère de commentaire, non le terme de la proposition."
+    ],
+    [
+      8,
+      "Essences sans existence en durée",
+      "II.7 et scolie",
+      "Les essences des modes non existants en acte sont comprises dans les attributs, leurs idées dans l’idée infinie. Le scolie illustre cette distinction par les produits égaux des segments de cordes d’un cercle ; deux paires effectivement tracées ont un statut supplémentaire.",
+      "Spinoza signale lui-même la limite de l’analogie. Ne pas transformer les essences en choses subsistant ailleurs ni confondre être objectif (dans l’idée) et objectivité moderne."
+    ],
+    [
+      9,
+      "Causalité des idées singulières",
+      "II.8 cor. et scolie, II.6–7, I.28 ; cor. II.3",
+      "Une idée existant en acte est causée par une autre idée déterminée, et ainsi indéfiniment. Le corollaire rapporte la connaissance des modifications d’un objet à Dieu en tant qu’il a l’idée de cet objet.",
+      "C’est la reprise de I.28 sous la Pensée, non une causalité provenant directement de l’objet corporel."
+    ],
+    [
+      10,
+      "L’homme n’est pas une substance",
+      "I.7, II.D2, II.A1 ; scolie I.5 ; cor. I.15, I.25 cor.",
+      "Si la substance constituait l’essence humaine, la réciprocité de D2 rendrait nécessaire l’existence humaine, contre A1. Le corollaire rapporte cette essence à des modes. Son scolie explicite pourquoi D2 ajoute une réciprocité.",
+      "Dépendre de Dieu ne veut pas dire que Dieu est une partie de l’essence singulière. Ne pas confondre nécessité par les causes et existence nécessaire par essence."
+    ],
+    [
+      11,
+      "Constitution actuelle de l’esprit",
+      "II.10 cor., II.A2–3, II.8 cor., I.21–22, II.A1",
+      "L’idée est première parmi les modes de penser ; l’objet doit exister en acte et ne peut être infini. Le corollaire décrit l’esprit comme partie de l’entendement infini et distingue perception partielle et adéquation selon l’étendue des causes comprises.",
+      "Le mot partie ne désigne pas un fragment spatial de Dieu. L’esprit n’est pas une collection arbitraire de représentations ; II.13 déterminera l’objet, II.15 la composition."
+    ],
+    [
+      12,
+      "Perception des affections de l’objet",
+      "II.9 cor., II.11 et cor. ; scolie II.7",
+      "Ce qui arrive dans l’objet a une idée en Dieu en tant qu’il a l’idée de cet objet. Si cette dernière constitue l’esprit, celui-ci perçoit cette modification.",
+      "Percevoir ne signifie pas connaître distinctement ni avoir une conscience réflexive de chaque processus corporel ; II.24–29 en montrera les limites."
+    ],
+    [
+      13,
+      "Le corps comme objet de l’esprit",
+      "II.9 cor., II.11 et cor., II.A4–5, I.36",
+      "Nous percevons des affections du corps ; l’hypothèse qu’il ne serait pas l’objet de notre esprit contredit II.9 et II.11. Le texte exclut un autre objet par I.36 et A5. Le corollaire affirme l’existence du corps éprouvé ; le scolie relie les aptitudes corporelles et mentales.",
+      "La preuve mobilise un axiome d’expérience ; ce n’est pas un raisonnement de type cogito cartésien. Le scolie distingue multiplicité des affections et aptitude à connaître distinctement. Il ne présente pas une neurophysiologie."
+    ]
+  ],
+  "phys": [
+    [
+      "AX1–2",
+      "Axiomes initiaux",
+      "Mouvement ou repos ; variation de vitesse.",
+      "Prémisses historiques de la physique, non théorie moderne complète."
+    ],
+    [
+      "L1",
+      "Différenciation modale",
+      "I.5, I.8, I.15 scolie : les corps ne se distinguent pas comme substances mais par leurs mouvements.",
+      "Ne pas identifier une différence de vitesse instantanée à toute l’identité d’un corps composé."
+    ],
+    [
+      "L2",
+      "Communauté",
+      "II.D1 et axiomes : tous les corps relèvent de l’Étendue et partagent certaines propriétés de mouvement et repos.",
+      "Prépare II.37–39, sans constituer l’essence singulière d’un individu."
+    ],
+    [
+      "L3",
+      "Détermination corporelle",
+      "II.D1, L1, I.28, II.6, ax.1 : tout changement de mouvement ou repos exige une cause corporelle ; le corollaire expose la persistance d’un état.",
+      "La cause n’est pas une décision de l’esprit ; distinguer cette physique de l’inertie contemporaine."
+    ],
+    [
+      "AX après L3.1",
+      "Rencontre",
+      "L’affection dépend conjointement de la nature du corps affecté et de celui qui l’affecte.",
+      "Un même objet peut nous affecter différemment selon notre état. Prépare II.16."
+    ],
+    [
+      "AX après L3.2",
+      "Réflexion",
+      "Sous la condition d’un obstacle immobile non déplacé, le texte pose l’égalité des angles d’incidence et de réflexion.",
+      "Hypothèse physique historique ; sert à la reconstruction de l’imagination en II.17."
+    ],
+    [
+      "DI",
+      "Définition de l’individu",
+      "Des corps liés par pression ou échange de mouvement selon une relation déterminée composent une unité.",
+      "La forme est l’union des corps, non une forme immatérielle surajoutée ; ne pas réduire le rapport à un quotient numérique universel."
+    ],
+    [
+      "AX3",
+      "Dureté, mollesse, fluidité",
+      "La disposition des surfaces de contact et la mobilité des parties servent à distinguer trois types de corps.",
+      "Modèle corpusculaire historique, pas classification physique moderne."
+    ],
+    [
+      "L4",
+      "Renouvellement des parties",
+      "L1 et DI : le remplacement par autant de parties de même nature conserve la forme si l’union persiste.",
+      "Condition précise, pas affirmation que n’importe quel remplacement conserve l’individu."
+    ],
+    [
+      "L5",
+      "Changement de grandeur",
+      "Même preuve que L4 : des parties peuvent grandir ou diminuer en gardant la proportion de leurs relations.",
+      "Croissance n’est pas nécessairement transformation de nature ; la proportion est une condition."
+    ],
+    [
+      "L6",
+      "Changement de direction",
+      "DI : les directions peuvent changer si la communication selon le même rapport reste possible.",
+      "Ne pas confondre mouvement particulier et organisation du tout."
+    ],
+    [
+      "L7",
+      "Mouvement du tout",
+      "DI : le déplacement ou le repos du composé est compatible avec la conservation des relations internes.",
+      "Le scolie étend la composition à des individus d’ordres différents, puis à la Nature corporelle entière. Il reconnaît ne pas développer une physique complète."
+    ]
+  ],
+  "post": [
+    [
+      "P1",
+      "Composition",
+      "Le corps humain se compose de nombreux individus eux-mêmes complexes."
+    ],
+    [
+      "P2",
+      "Hétérogénéité",
+      "Ses composants sont de types fluides, mous et durs dans le modèle retenu."
+    ],
+    [
+      "P3",
+      "Affections",
+      "Les rencontres peuvent modifier ses composants et le corps entier de nombreuses manières."
+    ],
+    [
+      "P4",
+      "Régénération",
+      "Sa conservation exige l’apport continu d’autres corps."
+    ],
+    [
+      "P5",
+      "Traces",
+      "Le modèle explique des modifications durables des surfaces par des mouvements répétés ; prémisse historique de II.17–18, non description neurologique actuelle."
+    ],
+    [
+      "P6",
+      "Action",
+      "Le corps peut à son tour transformer et disposer de nombreux corps extérieurs."
+    ]
+  ],
+  "labs": [
+    [
+      "II.5–7 : un cercle, son idée",
+      "Distinguer la production du cercle sous l’Étendue et celle de l’idée sous la Pensée. Le scolie II.7 affirme leur identité exprimée différemment ; les relations causales ne traversent pas les attributs. Ne pas remplacer cette thèse par une causalité cerveau-esprit ni par deux mondes synchronisés."
+    ],
+    [
+      "II.10 : dépendance et essence",
+      "Si A ne peut exister sans B, B est-il nécessairement une partie de l’essence de A ? D2 exige aussi la réciproque. La substance ne dépend pas de cet individu, ce qui exclut l’identité de leur essence."
+    ],
+    [
+      "II.11–13 : percevoir n’est pas connaître adéquatement",
+      "Reconstituer l’ordre : l’esprit est l’idée d’un singulier existant, les affections de son objet sont perçues, puis l’objet est identifié comme corps. Expliquer pourquoi cette perception ne suppose pas une compréhension explicite de tous ses composants."
+    ],
+    [
+      "L4–7 : conserver une forme en changeant",
+      "Imaginer un groupe de pièces qui se remplacent, grandissent ou changent de direction. À chaque fois préciser la condition de conservation de leur relation. L’analogie n’est ni une mesure du rapport spinoziste ni une preuve biologique."
+    ],
+    [
+      "AX après L3.1 : une affection relationnelle",
+      "Une même tasse paraît chaude à une main froide et moins chaude à une main déjà chaude. Distinguer état des deux corps et relation qui les affecte ; ne pas attribuer toute qualité ressentie exclusivement à l’objet."
+    ],
+    [
+      "P4 : persister n’est pas s’isoler",
+      "Reprendre la nécessité de corps extérieurs pour la conservation humaine et la condition de stabilité de L4. Expliquer pourquoi dépendance et identité ne sont pas contradictoires. Raccords futurs : III.6–7, IV.18 et IV.38."
+    ]
+  ]
+};
+  function spinozaEthicsSecondPanel(){
+    const d=spinozaEthicsSecond;
+    const source='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Deuxi%C3%A8me_partie_:_De_la_nature_et_de_l%E2%80%99origine_de_l%E2%80%99%C3%A2me';
+    const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const groups=[[1,4,'Pensée et étendue'],[5,10,'Ordre et causalité'],[11,13,'Constitution de l’esprit']];
+    return '<div data-a1-spinoza-ethics-second><h4>Partie II · connaître un individu dans la Nature</h4><p>Le préambule sélectionne les conséquences de I.16 utiles à la compréhension de l’esprit humain et de sa béatitude. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie II</a>. Les reconstructions Atlas distinguent les causes, la compréhension et l’expérience invoquée.</p>'+table('Carte de II',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-ii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-premises><summary>Prémisses · 7 définitions et 5 axiomes</summary><div class="bodytext">'+table('Définitions de II',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-ii-def')+table('Axiomes de II',['Repère','Notion','Fonction'],d.axioms,'data-a1-spinoza-ethics-ii-axiom')+'</div></details><h4>Assimiler · II.1–13</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-group><summary>II.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-prop="'+n+'"><summary>II.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de II',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['II.'+n,p,t]),'data-a1-spinoza-ethics-ii-dependency')+'</div></details><h4>Physique après II.13 · composition des individus</h4><p>Les relations constitutives ne sont pas une deuxième substance ; les lemmes examinent leur conservation sous certaines transformations. Le modèle physique est historique. Les codes AX, DI, L et P sont des repères éditoriaux.</p><details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics><summary>Axiomes, définition de l’individu et sept lemmes</summary><div class="bodytext">'+d.phys.map(([n,t,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics-unit="'+safe(n)+'"><summary>'+safe(n)+' · '+safe(t)+'</summary><div class="bodytext"><p>'+safe(r)+'</p><p><b>Limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-ii-postulates><summary>Six postulats sur le corps humain</summary><div class="bodytext">'+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-ii-postulate')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-ii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences du préambule, des prémisses, de II.1–13 et de la physique jusqu’aux postulats. II.14–49, collation latine, notes et confrontation à Deleuze restent à traiter. Les exemples pédagogiques ne sont pas des preuves supplémentaires.</p></div>';
+  }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
     const source=base+'/Premi%C3%A8re_partie_:_De_Dieu';
@@ -8567,7 +8914,7 @@
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
     const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. II–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+'</div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. II.14–49, III–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
