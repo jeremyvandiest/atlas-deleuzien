@@ -6092,7 +6092,7 @@
     "Comment reconstruire une philosophie par démonstration ? Où situer l’écart avec Descartes ?",
     "Appuhn, 1928 · texte par parties",
     "https://www.spinozaetnous.org/wiki/PPD",
-    "Source repérée"
+    "Carte-mère et 21 propositions de I annotées"
   ],
   [
     "Pensées métaphysiques",
@@ -6100,7 +6100,7 @@
     "Comment distinguer être, essence, existence, nécessité et durée ?",
     "Appuhn · texte par parties",
     "https://www.spinozaetnous.org/wiki/PM",
-    "Source repérée"
+    "Carte-mère et première lecture de I.6"
   ],
   [
     "Traité théologico-politique",
@@ -6832,9 +6832,224 @@
     const toc=spinozaCTTOC.map((part,p)=>'<details class="a1kant-extra" data-a1-spinoza-ct-toc="'+(p+1)+'"><summary>Partie '+(p+1)+' · '+part.length+' chapitres</summary><div class="bodytext">'+(p===1?'<p>Préface</p>':'')+'<ol>'+part.map((t,i)=>'<li data-a1-spinoza-ct-chapter-index="'+(p+1)+'-'+(i+1)+'">'+safe(t)+(p===0&&i===1?' <span>— suivie des deux dialogues</span>':'')+'</li>').join('')+'</ol></div></details>').join('');
     return '<div data-a1-spinoza-ct><h4>Découvrir · une ontologie qui engage notre manière de vivre</h4><p>Le texte demande comment un être humain, qui appartient à la Nature, peut parvenir à une connaissance et à une manière d’exister plus libres. Il ne commence donc pas par une morale faite de commandements. Il commence par les rapports de dépendance qui constituent le réel.</p><p><b>État du texte :</b> l’original latin est perdu ; les témoins conservés sont néerlandais. La lecture de la première partie se fonde ici sur la traduction de Paul Janet (1878, pp. 3–48), dialogues inclus dans I.2. Les remarques signalées MS dans cette traduction sont des notes manuscrites, dont Janet lui-même questionne l’attribution ; P. J. désigne les interventions du traducteur. <a href="https://www.kb.nl/en/discover-admire/masterpieces/korte-verhandeling-spinoza" target="_blank" rel="noopener noreferrer">Notice du manuscrit 75 G 15</a>. Les titres courts et exemples Atlas sont éditoriaux.</p><h4>Carte-mère de l’œuvre</h4>'+table+toc+'<p>Deux appendices : substance, âme humaine. La carte et l’index donnent la structure complète ; les 36 chapitres, les dialogues, la préface et les deux appendices disposent chacun d’une unité de lecture approfondie.</p><h4>Assimiler · Partie I, les dix chapitres et deux dialogues</h4>'+spinozaCTChapters.map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-unit="'+safe(r)+'"><summary>'+safe(r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Premi%C3%A8re_partie/Chapitre_'+safe(s)+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'<h4>Éprouver la compréhension</h4>'+spinozaCTQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> collation des variantes et des notes, confrontation démonstrative à l’Éthique et révision transversale. Les rapprochements proposés sont des pistes, non des démonstrations déjà vérifiées dans leur détail.</p>'+spinozaCTSecondPanel()+spinozaCTFinalPanel()+'</div>';
   }
+  const spinozaPPDMap=[
+  [
+    "Préface de Meyer",
+    "Statut de l’exposition",
+    "Distinguer système exposé, méthode et convictions de l’auteur.",
+    "Étudiée"
+  ],
+  [
+    "I, introduction et définitions",
+    "Conditions de la certitude",
+    "Comprendre le passage du doute à la reconstruction géométrique.",
+    "Étudiées par séquences"
+  ],
+  [
+    "I, prop. 1–4",
+    "Cogito",
+    "Établir la première certitude.",
+    "Annotées"
+  ],
+  [
+    "I, axiomes IV–XI et prop. 5–7",
+    "Existence de Dieu",
+    "Trois arguments et critique de deux prémisses.",
+    "Annotées"
+  ],
+  [
+    "I, prop. 8–12",
+    "Substances et causalité divine",
+    "Distinction réelle, perfection, unicité et conservation.",
+    "Annotées"
+  ],
+  [
+    "I, prop. 13–15",
+    "Vérité et erreur",
+    "Véracité divine, assentiment et volonté.",
+    "Annotées"
+  ],
+  [
+    "I, prop. 16–21",
+    "Attributs divins et existence des corps",
+    "Revenir à l’étendue après la reconstruction de la certitude.",
+    "Annotées"
+  ],
+  [
+    "II, prop. 1–37",
+    "Physique cartésienne",
+    "Étendue, mouvement, repos, chocs et règles de transmission.",
+    "Structure repérée"
+  ],
+  [
+    "III, fragment (2 propositions)",
+    "Monde visible",
+    "Construction hypothétique de la genèse du monde.",
+    "Structure repérée"
+  ]
+];
+  const spinozaPPDProps=[
+  [
+    1,
+    "La certitude de sa propre existence",
+    "La connaissance certaine de quelque chose présuppose celle de notre existence comme sujet affirmant ou niant. Le texte distingue cette condition d’une attention explicite et permanente au moi.",
+    "Point de départ cartésien ; ne pas en faire le point de départ de l’Éthique."
+  ],
+  [
+    2,
+    "Une certitude par soi",
+    "Si la certitude du je suis dépendait d’une vérité antérieure, la première proposition serait contredite. La preuve procède par l’absurde à partir de I.1 et de l’axiome I.",
+    "L’antériorité est ici épistémique, non chronologique."
+  ],
+  [
+    3,
+    "Le corps demeure en question",
+    "L’axiome II, préparé par le doute des sens dans l’introduction, exclut le corps comme contenu de la première certitude. Il reste à établir son existence.",
+    "Douter du corps n’est pas démontrer qu’il n’existe pas."
+  ],
+  [
+    4,
+    "Le cogito",
+    "Les trois propositions précédentes et l’axiome III limitent le premier savoir indubitable à l’existence en tant que pensant. Le cogito est saisi immédiatement, non comme résultat d’un syllogisme universel.",
+    "Ne pas déduire encore de cette certitude que l’âme est une substance autonome ; voir I.8."
+  ],
+  [
+    5,
+    "Existence et concept de Dieu",
+    "Première preuve : le concept de l’être suprêmement parfait est pris comme impliquant l’existence nécessaire. Définition IX et axiome VI sont les repères conceptuels à contrôler ; la transcription consultée renvoie à VIII dans la démonstration.",
+    "Il existe une difficulté de renvoi interne ; ne pas corriger le texte sans collation. L’argument ontologique dépend de prémisses métaphysiques."
+  ],
+  [
+    6,
+    "La cause de l’idée de Dieu",
+    "Deuxième preuve : le contenu représentatif d’une idée exige une cause qui possède la réalité correspondante formellement ou éminemment. La finitude du sujet exclut qu’il suffise à expliquer l’idée de l’infini.",
+    "Réalité objective signifie ici réalité représentée par l’idée, non objectivité scientifique moderne. Argument cartésien, non preuve empirique."
+  ],
+  [
+    7,
+    "La cause de notre existence",
+    "Troisième preuve : notre conservation actuelle réclame une cause. Le scolie conteste les axiomes cartésiens du plus difficile et du moins difficile ; deux lemmes reconstruisent l’argument par nécessité d’existence et conservation par soi.",
+    "Critiquer une preuve sans abandonner sa conclusion : le cas est explicitement documenté. La notion de perfection désigne ici la réalité, non une qualité morale."
+  ],
+  [
+    8,
+    "Distinction réelle de l’âme et du corps",
+    "Les concepts distincts de pensée et d’étendue et la puissance divine de réaliser le clairement conçu conduisent, avec la définition X, à deux substances réellement distinctes.",
+    "C’est la thèse exposée, non celle de Spinoza : Meyer récuse explicitement l’assimilation de l’âme humaine à une substance absolue."
+  ],
+  [
+    9,
+    "Entendement divin",
+    "Le texte écarte une connaissance divine limitée et l’absence totale de connaissance par leur incompatibilité avec la perfection et la causalité divine.",
+    "Le scolie demande de ne pas exclure toute perfection de l’étendue. Examiner ce que signifie perfection chez Descartes et dans l’Éthique."
+  ],
+  [
+    10,
+    "La perfection ne vient pas d’ailleurs",
+    "Une perfection extérieure contredirait l’indépendance du principe suprême. Si une perfection existe par soi et nécessairement, le raisonnement la rapporte à Dieu.",
+    "Le raisonnement mobilise I.7 ; ne pas lire l’indépendance comme un isolement spatial."
+  ],
+  [
+    11,
+    "Unicité",
+    "Supposer deux dieux conduit à rendre la vérité de l’idée de chacun dépendante de l’autre. Cela contredit I.10.",
+    "Unicité du principe parfait et monisme de la substance ne sont pas encore des conclusions identiques."
+  ],
+  [
+    12,
+    "Conservation et création",
+    "L’axiome X assimile la puissance requise pour conserver à celle de la création. La dépendance envers Dieu s’étend par les corollaires aux essences, à l’existence et à la connaissance.",
+    "Comparer Éthique I.25 et le Court Traité I.3 : causalité immanente et création cartésienne ne doivent pas être confondues."
+  ],
+  [
+    13,
+    "Véracité divine",
+    "La tromperie est rapportée à une imperfection, incompatible avec la définition de Dieu. Le résultat prépare la garantie de la connaissance claire et distincte.",
+    "Le vocabulaire de bonté et de tromperie ne doit pas être transposé sans examen à l’ontologie de l’Éthique."
+  ],
+  [
+    14,
+    "Règle de vérité",
+    "La faculté de discerner le vrai est conservée par un Dieu non trompeur (I.12–13). La perception claire et distincte ne peut alors être trompeuse dans le système exposé.",
+    "Distinguer cette garantie cartésienne de la certitude intrinsèque dans TRE §§34–35 et Éthique II.43."
+  ],
+  [
+    15,
+    "Erreur et liberté",
+    "L’erreur est une privation du bon usage d’une volonté qui peut dépasser les limites de l’entendement. Le cheval ailé sert à distinguer représentation et affirmation d’existence.",
+    "Meyer désigne expressément ce scolie comme une thèse rejetée par Spinoza. Comparer Court Traité II.16 et Éthique II.48–49."
+  ],
+  [
+    16,
+    "Incorporéité",
+    "La démonstration suppose qu’un corps est divisible en parties et que la composition est incompatible avec la perfection divine. Une autre preuve distingue parties dépendantes et indépendantes.",
+    "Éthique I.15 scolie traite autrement l’étendue infinie et la divisibilité des modes. Ne pas attribuer à Spinoza une exclusion de l’attribut Étendue."
+  ],
+  [
+    17,
+    "Simplicité",
+    "Des parties constituantes seraient antérieures à Dieu, contrairement à I.12 cor. 4. Le corollaire distingue seulement par raison entendement, décret, volonté et puissance.",
+    "Ce résultat appartient au système exposé ; les distinctions de l’Éthique doivent être examinées séparément."
+  ],
+  [
+    18,
+    "Immutabilité",
+    "L’absence de parties exclut un changement partiel ; l’existence nécessaire exclut un changement de l’essence entière. I.17 et les preuves d’existence sont mobilisées.",
+    "Distinguer immutabilité de l’essence et variation des modes."
+  ],
+  [
+    19,
+    "Éternité",
+    "La limitation de l’existence divine contredirait son existence nécessaire et sa connaissance de soi. Le texte appelle éternité cette existence sans limite.",
+    "Les Pensées métaphysiques II.1 et Éthique I déf. 8 demandent un examen distinct : ne pas confondre éternité et durée indéfinie."
+  ],
+  [
+    20,
+    "Décret éternel",
+    "I.17 et I.19 permettent de rapporter à une même essence la connaissance et le décret éternels. Le corollaire en tire la constance divine.",
+    "La préordination cartésienne doit être confrontée à la nécessité immanente, notamment Éthique I.29 et 33."
+  ],
+  [
+    21,
+    "Retour à l’existence des corps",
+    "La règle de vérité (I.14) est appliquée aux perceptions involontaires. Le texte explique par la substance étendue leur production, puis distingue le corps auquel nous sommes unis des autres corps.",
+    "Le point de départ demeure cartésien et l’argument dépend des prémisses antérieures. Éthique II.13 et III.2 proposent un autre régime de rapport corps-esprit."
+  ]
+];
+  const spinozaPPDQuiz=[
+  [
+    "Le cogito prouve-t-il déjà l’existence des corps ?",
+    "Non : I.3–4 sépare la première certitude du problème du corps, repris en I.21."
+  ],
+  [
+    "Pourquoi l’argument de I.7 mérite-t-il une lecture particulière ?",
+    "Le scolie refuse deux prémisses de Descartes et les remplace par des lemmes sans rejeter la conclusion."
+  ],
+  [
+    "Spinoza défend-il le libre arbitre au scolie de I.15 ?",
+    "Il y expose la position cartésienne ; Meyer précise que Spinoza la rejette."
+  ],
+  [
+    "Une démonstration géométrique suffit-elle à rendre vraies ses prémisses ?",
+    "Non : elle explicite la dépendance de la conclusion à ses prémisses ; leur statut doit encore être examiné."
+  ],
+  [
+    "Pourquoi comparer Pensées métaphysiques I.6 au conatus ?",
+    "Le chapitre refuse de faire de la tendance à persévérer une entité distincte de la chose ; la démonstration d’Éthique III.6–7 reste à reconstruire."
+  ]
+];
+  const spinozaPMIndex=[["Être réel, forgé, de raison","Essence, existence, idée, puissance","Nécessaire, impossible, possible, contingent","Durée et temps","Opposition et ordre","Un, vrai, bien"],["Éternité","Unité","Immensité","Immutabilité","Simplicité","Vie","Entendement","Volonté","Puissance","Création","Concours divin","Âme humaine"]];
+  function spinozaPPDPanel(){
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère des Principes de Descartes"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Carte-mère · de la certitude à la physique</caption><thead><tr><th scope="col">Passage</th><th scope="col">Problème</th><th scope="col">Fonction</th><th scope="col">État</th></tr></thead><tbody>'+spinozaPPDMap.map(([r,t,d,s])=>'<tr data-a1-spinoza-ppd-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td><td>'+safe(s)+'</td></tr>').join('')+'</tbody></table></div>';
+    const groups=[[1,4,'Cogito'],[5,7,'Existence de Dieu'],[8,12,'Substances et conservation'],[13,15,'Vérité et erreur'],[16,21,'Dieu et les corps']];
+    return '<div data-a1-spinoza-ppd><h4>Découvrir · un texte à trois niveaux</h4><p>Publié en 1663, le traité reconstruit géométriquement des thèses cartésiennes. Ne pas confondre les prémisses de Descartes, les choix de démonstration de Spinoza et ses convictions propres. La préface de Louis Meyer le demande explicitement, pour les Principes et les Pensées métaphysiques. <a href="https://www.caute.lautre.net/hyperspinoza/Preface-par-Louis-Meyer" target="_blank" rel="noopener noreferrer">Lire Meyer</a>.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ppd-prelude="meyer"><summary>Préface · pourquoi changer la forme de démonstration ?</summary><div class="bodytext"><p>Meyer distingue la découverte analytique de la présentation synthétique. Le second ordre rend visibles les dépendances entre propositions ; il répond aussi au problème pédagogique des lecteurs qui mémorisent sans pouvoir démontrer. La première partie n’est pas une reproduction complète des Principes de Descartes : elle mobilise notamment les Méditations et les Secondes Réponses.</p><p>Deux désaccords sont explicitement signalés : l’âme humaine comme substance et la volonté indépendante de l’entendement. Une troisième différence concerne la prétendue impossibilité de connaître certaines questions métaphysiques. La préface indique que la troisième partie demeure fragmentaire.</p></div></details><details class="a1kant-extra" data-a1-spinoza-ppd-prelude="intro"><summary>Introduction et prémisses · le problème cartésien</summary><div class="bodytext"><p>Le doute est un instrument destiné à isoler une certitude, non un scepticisme définitif. Sens, rêve et possibilité d’erreur sont examinés avant le cogito. Les définitions initiales précisent pensée, idée, réalité objective, substance, esprit et corps ; les axiomes I–III concernent le sujet pensant. Après I.4 sont introduits les axiomes IV–XI, notamment les degrés de réalité, la causalité et la conservation. La transcription présente des difficultés de renvoi à collationner.</p><p>Comparer ce départ au TRE : réfléchir à une idée vraie déjà donnée n’est pas le même geste que reconstruire la science à partir du doute universel. <a href="https://spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_I" target="_blank" rel="noopener noreferrer">Appuhn 1928, partie I</a>.</p></div></details><h4>Lecture suivie · les 21 propositions de I</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ppd-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaPPDProps.slice(a-1,b).map(([n,t,d,l])=>'<div data-a1-spinoza-ppd-prop="'+n+'"><p><b>I.'+n+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ppd-workshop><summary>Atelier · reconstruire la preuve I.7</summary><div class="bodytext"><p>Descartes suppose qu’une puissance capable de se conserver pourrait plus facilement se donner les perfections qui lui manquent. Spinoza objecte que l’effort nécessaire à la conservation peut mobiliser toute la puissance disponible ; le pouvoir de soulever une charge plus légère ne prouve pas qu’une puissance déjà occupée puisse l’exercer simultanément. Il demande aussi ce que signifient les degrés de difficulté.</p><p>Il substitue deux lemmes : la liaison entre degré de réalité et nécessité d’existence, puis l’implication de l’existence nécessaire par le pouvoir de se conserver. La conclusion est conservée, mais les moyens changent. Exercice : identifier la prémisse qui n’est plus utilisée et les prémisses nouvelles que la preuve requiert. Il reste à contrôler le statut de ces lemmes et tous leurs renvois sur le latin.</p></div></details><h4>Éprouver la compréhension</h4>'+spinozaPPDQuiz.slice(0,4).map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ppd-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> collation détaillée des définitions, axiomes, lemmes et notes ; lecture des 37 propositions de II et du fragment III. <a href="https://www.spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_II" target="_blank" rel="noopener noreferrer">Partie II</a> · <a href="https://www.caute.lautre.net/hyperspinoza/-Les-Principes-de-la-Philosophie-de-Descartes-" target="_blank" rel="noopener noreferrer">Plan et partie III</a>.</p></div>';
+  }
+  function spinozaPMPanel(){
+    return '<div data-a1-spinoza-pm><h4>Découvrir · distinguer les choses et les opérations de pensée</h4><p>Les Pensées métaphysiques forment un appendice de l’ouvrage de 1663, mais leur organisation appelle une lecture autonome. La mise en garde de Meyer vaut également ici. <a href="https://spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques" target="_blank" rel="noopener noreferrer">Table et chapitres, Appuhn</a>.</p><h4>Carte-mère · les 18 chapitres</h4><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte des Pensées métaphysiques"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>De l’être à Dieu et à l’âme</caption><thead><tr><th scope="col">Partie</th><th scope="col">Chapitre</th><th scope="col">État</th></tr></thead><tbody>'+spinozaPMIndex.map((p,i)=>p.map((t,j)=>'<tr data-a1-spinoza-pm-index="'+(i+1)+'-'+(j+1)+'"><th scope="row">'+(i===0?'I':'II')+'.'+(j+1)+'</th><td>'+safe(t)+'</td><td>'+(i===0&&j===5?'Première lecture':'Plan vérifié')+'</td></tr>').join('')).join('')+'</tbody></table></div><details class="a1kant-extra" data-a1-spinoza-pm-unit="1-6"><summary>I.6 · L’un, le vrai et le bien</summary><div class="bodytext"><p><b>Problème :</b> ces trois termes ajoutent-ils des propriétés réelles à tout être ? Le chapitre refuse cette manière de traiter les transcendantaux scolastiques. L’unité relève de l’opération de distinction ; le vrai concerne l’idée et non la chose inerte ; le bon qualifie une relation d’utilité.</p><p><b>Reconstruction :</b> distinguer une chose de sa tendance à persévérer ne revient pas à distinguer deux réalités. Si cette tendance était une entité supplémentaire, il faudrait encore lui attribuer une tendance propre, et ainsi indéfiniment. Le mouvement fournit l’exemple physique de cette difficulté.</p><p><b>Limite :</b> rapprocher du Court Traité I.10 et de l’Éthique III.6–7 et IV préface, sans confondre le cadre cartésien de la conservation divine et la démonstration du conatus. <a href="https://spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques/Premi%C3%A8re_partie/chapitre_VI" target="_blank" rel="noopener noreferrer">Lire I.6</a>.</p></div></details><details class="a1kant-question" data-a1-spinoza-pm-quiz><summary>'+safe(spinozaPPDQuiz[4][0])+'</summary><p>'+safe(spinozaPPDQuiz[4][1])+'</p></details><p>Le sommaire est vérifié ; seule I.6 a fait l’objet d’une lecture développée. Plusieurs pages de l’édition en ligne ont renvoyé une erreur serveur. Il faut reprendre I.1–5 et les douze chapitres de II depuis une source exploitable.</p></div>';
+  }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
-    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
     return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
