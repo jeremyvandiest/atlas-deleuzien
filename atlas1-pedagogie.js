@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, prémisses et I.1–15 annotées"
+    "Carte-mère, prémisses, 36 propositions de I et appendice"
   ],
   [
     "Traité politique",
@@ -8070,7 +8070,7 @@
     "De Dieu",
     "Substance, attributs, modes ; nécessité de la production naturelle",
     "Comment concevoir une réalité qui n’a pas besoin d’un principe extérieur ?",
-    "I.1–15 annotées"
+    "36 propositions et appendice étudiés"
   ],
   [
     "II",
@@ -8301,6 +8301,153 @@
     "I.14, D3, D5, A1",
     "Il n’existe pas d’autre substance. Tout mode dépend d’une substance ; ainsi les modes existent et se conçoivent dans la Nature divine. Le scolie répond aux objections contre l’étendue divine.",
     "En Dieu n’est pas une localisation spatiale. Ne pas dire que chaque mode est la totalité de Dieu. I.18 précisera la causalité immanente. Le scolie distingue la division modale de la division substantielle."
+  ],
+  [
+    16,
+    "Production nécessaire",
+    "D6 ; analogie définition/propriétés",
+    "Une définition adéquate permet de déduire les propriétés nécessaires de la chose. La richesse absolument infinie de la nature divine fonde une infinité d'effets. Les trois corollaires en tirent la causalité efficiente, par soi et première.",
+    "Le passage de la conséquence conceptuelle à la production réelle constitue une prémisse philosophique majeure ; l'analogie géométrique ne doit pas être prise pour une explication mécanique."
+  ],
+  [
+    17,
+    "Liberté divine",
+    "I.15–16 ; cor. 2 : I.11, I.14 cor. 1, D7",
+    "Aucune cause extérieure ne peut contraindre la substance unique ; ses effets suivent de sa propre nature. Le scolie conteste une toute-puissance consistant à retenir arbitrairement des possibles.",
+    "Seul Dieu est cause libre au sens absolu de D7. Le scolie examine conditionnellement l'entendement supposé constituer l'essence divine : ne pas confondre cette hypothèse avec I.31."
+  ],
+  [
+    18,
+    "Causalité immanente",
+    "I.15, I.16 cor. 1, I.14, D3",
+    "Les effets sont dans la cause dont ils dépendent ; il n'existe pas de substance extérieure qui les recevrait. La production n'est donc pas transitive.",
+    "En Dieu ne désigne ni un lieu ni une inclusion matérielle. L'immanence n'abolit pas la distinction entre la substance et ses modes."
+  ],
+  [
+    19,
+    "Éternité des attributs",
+    "D6, I.11, I.7, D8, D4",
+    "L'existence nécessaire de la substance implique son éternité ; les attributs expriment cette même essence et enveloppent donc l'éternité.",
+    "Le scolie renvoie expressément à PPD I.19 : raccord textuel, pas identité de toutes les prémisses des deux œuvres."
+  ],
+  [
+    20,
+    "Essence et existence divines",
+    "I.19, D8, D4",
+    "Les mêmes attributs expriment l'essence et l'existence éternelles. Les corollaires concluent à leur vérité éternelle et à l'immutabilité.",
+    "L'immutabilité des attributs n'implique pas l'absence de changement des modes."
+  ],
+  [
+    21,
+    "Modes infinis immédiats",
+    "D2, I.11, I.20 cor. 2",
+    "Supposer fini un effet de l'attribut pris absolument exigerait une limitation par ce même attribut considéré autrement ; l'effet ne suivrait donc plus de l'attribut absolument. Une limitation de durée contredit pareillement la nécessité de cette conséquence.",
+    "L'exemple de l'idée de Dieu dans la pensée sert la preuve ; ne pas faire des modes infinis des objets spatialement gigantesques."
+  ],
+  [
+    22,
+    "Modes infinis médiats",
+    "I.21 (même démarche)",
+    "Ce qui suit de l'attribut déjà modifié par un mode nécessaire et infini conserve ces caractères.",
+    "Le texte renvoie à la démonstration précédente sans la redéployer. L'exemple de la face de l'univers relève de la lettre 64, à étudier séparément."
+  ],
+  [
+    23,
+    "Deux voies de production des modes infinis",
+    "D5, I.15, D8, D6, I.19, I.21–22",
+    "Un mode nécessaire et infini dépend de l'attribut soit immédiatement, soit par une modification elle-même nécessaire et infinie.",
+    "La proposition classe les modes infinis ; elle ne décrit pas une création successive dans le temps ni ne dérive encore les individus finis."
+  ],
+  [
+    24,
+    "Essence et existence des choses produites",
+    "D1 ; cor. I.14 cor. 1",
+    "Si leur essence enveloppait l'existence, les choses produites seraient causes de soi. Leur existence et leur persistance requièrent donc une cause.",
+    "Distinguer persistance dépendante et effort propre de l'individu, III.6–7 ; ne pas en conclure que les modes n'ont aucune puissance."
+  ],
+  [
+    25,
+    "Cause de l'essence et de l'existence",
+    "A4, I.15 ; scolie I.16 ; cor. D5, I.15",
+    "Une essence indépendante de Dieu dans sa cause serait concevable indépendamment de lui, contrairement à I.15. Le corollaire détermine les choses singulières comme expressions modales.",
+    "La relation causale n'est pas réductible à la transmission d'une existence vers une essence indépendante. Comparer PM I.2, II.10."
+  ],
+  [
+    26,
+    "Détermination à produire",
+    "I.25, I.16",
+    "La détermination d'une chose à agir est quelque chose de positif et requiert donc une cause. L'autodétermination absolue d'un mode non déterminé contredirait cette conclusion.",
+    "Ne pas confondre détermination causale et contrainte extérieure au sens psychologique."
+  ],
+  [
+    27,
+    "Impossibilité de se rendre indéterminé",
+    "A3",
+    "Si une cause déterminée est donnée, un effet en suit. La chose ne peut annuler par simple décision le principe de détermination.",
+    "Une cause contraire peut modifier la situation ; ce n'est pas la même chose qu'une suspension sans cause."
+  ],
+  [
+    28,
+    "Causalité des choses singulières",
+    "I.26, I.24 cor., I.21–22, A1, D3, D5, I.25 cor.",
+    "Puisque l'effet de l'attribut pris absolument ou modifié infiniment est infini, un mode fini requiert une cause modale finie, elle-même déterminée par une autre, indéfiniment. Le scolie distingue cause immédiate et cause dite éloignée.",
+    "Dieu n'est pas un premier événement dans la chaîne des modes finis. La chaîne ne remplace pas leur dépendance ontologique ; elle en précise le régime."
+  ],
+  [
+    29,
+    "Absence de contingence réelle",
+    "I.15–16, I.11, I.21, I.24 cor., I.26–27",
+    "L'existence et les effets des modes suivent nécessairement de la nature divine, prise absolument ou déterminée. Le scolie distingue Nature naturante et naturée.",
+    "Ignorer les causes ne rend pas les événements contingents en eux-mêmes. La distinction naturante/naturée n'est pas deux mondes séparés."
+  ],
+  [
+    30,
+    "Objet de l'entendement",
+    "A6, I.14 cor. 1, I.15",
+    "Ce que comprend véritablement l'entendement doit correspondre à ce qui est donné dans la Nature : la substance, ses attributs et ses affections.",
+    "Cela ne signifie pas que tout entendement fini connaît effectivement tous les attributs et modes."
+  ],
+  [
+    31,
+    "Entendement et volonté comme modes",
+    "D5, I.15, D6, I.29 scolie",
+    "L'acte de connaître, comme vouloir ou aimer, se conçoit par l'attribut Pensée. Il relève donc des effets de la Nature, non de l'attribut pris absolument.",
+    "Ne pas identifier l'attribut Pensée à une personne qui pense. Le scolie précise le choix méthodologique de parler de l'entendement en acte."
+  ],
+  [
+    32,
+    "La volonté est une cause déterminée",
+    "I.28, I.23, D7",
+    "Les volitions finies suivent d'autres causes finies ; une volonté infinie supposée dépend également de l'attribut. Les corollaires excluent la production divine par libre choix.",
+    "L'argument ne nie pas que nous voulions ; il conteste une faculté soustraite à la causalité. II.48–49 approfondira le statut de la volonté."
+  ],
+  [
+    33,
+    "Nécessité de l'ordre des choses",
+    "I.16, I.29, I.11, I.14 cor. 1",
+    "Un autre ordre des effets impliquerait, selon la démonstration, une autre nature divine, donc une autre substance absolument infinie. Le scolie 1 distingue nécessité par essence et par cause ; le scolie 2 critique la création par décret arbitraire, même à partir des prémisses adverses.",
+    "Le raisonnement requiert la relation nécessaire entre nature et effets. Ne pas traiter possible et contingent comme strictement synonymes dans tous les textes : comparer IV déf. 3–4."
+  ],
+  [
+    34,
+    "Puissance et essence",
+    "I.11, I.16 et cor.",
+    "La puissance de produire soi-même et les effets n'est pas une faculté ajoutée à l'essence divine : elle est cette essence.",
+    "Le terme puissance ne désigne pas ici un réservoir d'effets encore irréalisés. Comparer la puissance absolue de PM II.9."
+  ],
+  [
+    35,
+    "Actualité de la puissance divine",
+    "I.34",
+    "Ce qui appartient véritablement à la puissance divine suit nécessairement de son essence.",
+    "Ne pas conclure que tout ce qu'un humain imagine est possible ou réel."
+  ],
+  [
+    36,
+    "Efficacité de toute réalité",
+    "I.25 cor., I.34, I.16",
+    "Chaque existant exprime la puissance divine sous une détermination ; quelque effet doit donc suivre de sa nature.",
+    "Prépare la causalité et la puissance des individus. Cela ne signifie ni toute-puissance finie ni activité adéquate dans tous les cas (III déf. 1–2)."
   ]
 ];
   const spinozaEthicsLabs=[
@@ -8323,6 +8470,30 @@
   [
     "Infini et éternel",
     "Expliquer pourquoi prolonger une durée ou additionner des parties finies ne donne pas l’infini substantiel ou l’éternité. D2, D6, D8, I.8, I.15 scolie. Distinguer les questions métaphysiques de la théorie mathématique moderne des infinis."
+  ],
+  [
+    "I.16–18 : production sans extérieur",
+    "Distinguer la production nécessaire, l'absence de contrainte externe et le statut des effets en Dieu. Refaire la preuve de I.18 à partir de I.14–16 ; ne pas traiter l'immanence comme un synonyme de proximité."
+  ],
+  [
+    "I.21–28 : pourquoi le fini demande une cause finie",
+    "Partir de la conclusion de I.21–22 ; expliquer pourquoi la supposition d'une production directe d'un mode fini est exclue. Reconstruire la réitération de I.28 et distinguer ordre ontologique et enchaînement causal."
+  ],
+  [
+    "I.29 : deux aspects d'une seule Nature",
+    "Classer substance, attribut Pensée, acte singulier de penser et entendement infini selon le scolie et I.31. Distinguer une différence de statut ontologique d'une séparation spatiale."
+  ],
+  [
+    "I.32–33 : nécessité et liberté",
+    "Reprendre D7. Une décision a des causes ; cela n'interdit pas de distinguer, plus tard, une action qui procède de notre nature adéquatement comprise et une passion. Ne pas conclure au fatalisme pratique."
+  ],
+  [
+    "Appendice : expliquer une rencontre",
+    "Une tuile tombe lorsqu'une personne passe dans la rue. Chercher les causes de la chute et du déplacement plutôt qu'un projet visant la personne. L'ignorance restante ne prouve aucune intention cachée."
+  ],
+  [
+    "Appendice : une évaluation relative",
+    "Une même température convient à une activité mais gêne une autre. Identifier le rapport réel entre l'état du corps, l'activité et le milieu. Le caractère relationnel de l'évaluation ne signifie pas que tous les jugements se valent."
   ]
 ];
   const spinozaEthicsBlocks=[
@@ -8349,19 +8520,42 @@
   [
     "I.16–20",
     "Production nécessaire et causalité immanente",
-    "À étudier"
+    "I.16, I.15, D7, D8"
   ],
   [
     "I.21–29",
     "Modes infinis, modes finis et détermination",
-    "À étudier"
+    "I.21–23, I.24–28, I.29"
   ],
   [
     "I.30–36 + appendice",
     "Entendement, volonté, nécessité et critique des fins",
-    "À étudier"
+    "I.29 scolie, I.28, I.16, I.34–36"
   ]
 ];
+  const spinozaEthicsAppendix=[
+  [
+    "A1",
+    "Genèse du préjugé",
+    "Les humains désirent ce qui leur est utile tout en ignorant une grande partie des causes de leur désir. Ils transposent leurs propres fins à l'ensemble de la Nature. Les choses utiles semblent des moyens préparés pour eux. Le passage analyse ensuite les cultes intéressés, la superstition et la résistance aux contre-exemples.",
+    "Le rapprochement avec TTP préface porte sur la genèse affective, non sur une identité complète des démonstrations."
+  ],
+  [
+    "A2",
+    "Critique de la cause finale",
+    "I.16, I.32 corollaires et la nécessité établie précédemment s'opposent à une Nature soumise à un but. L'explication finaliste inverse l'ordre causal et suppose un manque dans le principe parfait. La chute de pierre illustre la régression des pourquoi jusqu'à l'invocation de la volonté divine.",
+    "La critique de la finalité cosmique n'abolit pas les projets humains : IV préface les réexpliquera par l'appétit. Ne pas faire de la critique un jugement sur les personnes croyantes."
+  ],
+  [
+    "A3",
+    "Genèse des valeurs et qualités imaginées",
+    "L'utilité et l'agrément conduisent à qualifier les choses de bonnes, belles ou ordonnées. Spinoza examine la diversité des dispositions corporelles ; les qualités ainsi imaginées sont prises abusivement pour les essences des choses. Il répond à l'objection du mal et de l'imperfection en distinguant nature et puissance des choses de leur convenance à nos intérêts.",
+    "La critique des valeurs absolues ne prouve pas l'absence de différences effectives d'utilité. III–IV construiront des critères éthiques ; distinguer la critique des êtres d'imagination de celle des êtres de raison dans PM I.1."
+  ]
+];
+  function spinozaEthicsAppendixPanel(){
+    return '<div data-a1-spinoza-ethics-appendix><h4>Assimiler · appendice de I</h4><p>Spinoza annonce trois opérations : expliquer la genèse du préjugé finaliste, réfuter ce préjugé, expliquer les notions qui en résultent. Ce découpage suit son annonce explicite, non une nouvelle numérotation du texte.</p>'+spinozaEthicsAppendix.map(([n,t,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-appendix-unit="'+safe(n)+'"><summary>'+safe(t)+'</summary><div class="bodytext"><p>'+safe(d)+'</p><p><b>Limite et raccord :</b> '+safe(l)+'</p></div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-nature><summary>Carte conceptuelle · une Nature, deux statuts</summary><div class="bodytext"><p><b>Nature naturante (I.29 scolie) :</b> substance et attributs considérés comme cause libre.</p><p><b>Nature naturée :</b> modes qui suivent nécessairement de cette nature (I.21–23 pour les modes infinis ; I.28 pour les modes finis).</p><p>La dépendance ne constitue pas un passage temporel entre deux mondes ; les causes finies sont elles-mêmes des modes. I.31 situe l’entendement en acte du côté de la Nature naturée. Le schéma distingue des statuts, sans prétendre résoudre toute la question des modes infinis.</p></div></details></div>';
+  }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
     const source=base+'/Premi%C3%A8re_partie_:_De_Dieu';
@@ -8371,9 +8565,9 @@
     const defs=table('Huit définitions de I',['Repère','Notion','Comprendre','Distinction'],spinozaEthicsDefs.map(r=>row('data-a1-spinoza-ethics-def="'+r[0]+'"',r)).join(''));
     const axioms=table('Sept axiomes de I',['Repère','Notion','Fonction'],spinozaEthicsAxioms.map(r=>row('data-a1-spinoza-ethics-axiom="'+r[0]+'"',r)).join(''));
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
-    const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité']];
+    const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–15</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–15, démonstrations, corollaires et scolies, avec consultation ciblée des notes du traducteur. Les formulations Atlas sont des reconstructions. I.16–36 et appendice, II–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p></div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. II–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
