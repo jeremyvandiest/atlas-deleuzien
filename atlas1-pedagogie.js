@@ -6108,7 +6108,7 @@
     "Comment penser et interpréter librement sans défaire la paix civile ?",
     "Saisset 1861 · tome II, texte et notes marginales",
     "https://fr.wikisource.org/wiki/Traité_théologico-politique",
-    "Carte-mère, préface et I–II étudiés par passages"
+    "Carte-mère, préface et I–VI étudiés par passages"
   ],
   [
     "Éthique",
@@ -7562,7 +7562,7 @@
   [
     "I–VI",
     "Comprendre la religion",
-    "Prophétie, élection, loi, cérémonies, miracles."
+    "Prophétie, élection, loi, cérémonies, miracles · lecture par séquences disponible."
   ],
   [
     "VII–XI",
@@ -7617,6 +7617,42 @@
     "Il ne s’agit pas de juger les personnes par leur religion ou d’adopter les généralisations historiques sur les tempéraments et le genre. Certitude morale n’est ni certitude scientifique ni simple absence de conviction. Comparer Éthique II.17 et 43, III.18 et les définitions de l’espoir et de la crainte. L’exemple de Caïn distingue l’objet pratique de l’exhortation et la prémisse du libre arbitre.",
     "34–52",
     "Chapitre_2"
+  ],
+  [
+    "3",
+    "L’élection d’un peuple implique-t-elle une supériorité humaine ?",
+    "Spinoza distingue la joie de comprendre de celle de se croire supérieur. La sagesse et la vertu ne sont le monopole d’aucune nation ; l’élection biblique concerne, dans sa lecture, une situation politique et ses conditions de conservation.",
+    "Il distingue le secours interne (ce que permet la puissance humaine) et le secours externe (les causes environnantes favorables). La fortune désigne le second sous l’aspect de l’imprévu. Il répartit les biens recherchés entre connaissance, maîtrise des passions et sécurité matérielle. L’existence de prophètes étrangers, notamment Balaam, sert de contre-exemple à une élection intellectuelle exclusive.",
+    "Ne pas traiter les reconstructions bibliques comme histoire indépendante ni reprendre les jugements collectifs du XVIIe siècle. La distinction interne/externe n’oppose pas volonté libre et Nature. Raccord : Éthique IV.3–4, 36.",
+    "53–70",
+    "Chapitre_3"
+  ],
+  [
+    "4",
+    "Pourquoi le mot loi ne désigne-t-il pas toujours un commandement ?",
+    "Une loi naturelle exprime une nécessité ; une loi instituée fixe une conduite en vue d’une fin. L’institution elle-même relève de causes naturelles. La loi divine naturelle désigne ici la conduite orientée vers la connaissance et l’amour de Dieu.",
+    "Quatre propriétés : universalité, indépendance de la croyance historique, absence de rites obligatoires pour la béatitude, récompense immanente. Le récit d’Adam illustre le passage d’une conséquence nécessaire comprise imparfaitement à une interdiction attribuée à un législateur. La fin du chapitre rapporte les différences de langage aux destinataires.",
+    "Distinguer loi divine comme règle éthique et loi de la Nature comme nécessité causale ; elles ne sont pas synonymes. Comparer Court Traité II.24, Pensées métaphysiques II.9–10 et Éthique V.42. L’exemple du choc corporel appartient à la physique historique.",
+    "71–87",
+    "Chapitre_4"
+  ],
+  [
+    "5",
+    "Pourquoi une cérémonie peut-elle être utile sans constituer la béatitude ?",
+    "Les rites possèdent une fonction historique et collective distincte du bien propre à la connaissance. Une pratique commune peut former des habitudes, coordonner des conduites et maintenir une communauté.",
+    "Le chapitre relie les institutions mosaïques à la conservation de la république hébraïque. Il examine les limites d’un pouvoir reposant sur la seule crainte, puis l’accord entre les désirs des sujets et les règles communes. Il distingue enfin l’efficacité persuasive des récits de la compréhension démonstrative : leur valeur pratique dépend de l’enseignement transmis, non de l’accumulation des épisodes.",
+    "Distinguer utilité sociale, légitimité politique et vérité. Les interprétations de l’histoire juive et chrétienne sont celles du texte de 1670, non des jugements sur les pratiques contemporaines. La théorie de la souveraineté doit encore être étudiée en XVI–XIX.",
+    "87–103",
+    "Chapitre_5"
+  ],
+  [
+    "6",
+    "Un miracle constitue-t-il une exception à l’ordre naturel ?",
+    "Pour Spinoza, opposer la puissance de Dieu à celle de la Nature revient à les traiter comme deux puissances rivales. L’ordre naturel exprime la nécessité divine ; un événement exceptionnel pour nous n’est donc pas nécessairement une exception réelle.",
+    "Quatre moments : impossibilité d’une rupture des lois naturelles ; incapacité d’un phénomène inexpliqué à fonder la connaissance de Dieu ; recherche des causes dans les récits bibliques (Saül, l’arc-en-ciel) ; distinction entre événement, jugement du narrateur et figure de langage. En conclusion, Spinoza oppose sa méthode pour la prophétie (enquête scripturaire) à celle pour les miracles (argument philosophique).",
+    "L’ignorance d’une cause ne fournit pas sa connaissance. Le principe métaphysique ne dispense pas de vérifier empiriquement les récits et leurs explications particulières. Comparer Pensées métaphysiques II.9, Éthique I.16–18, 33 et appendice. Ne pas confondre cette position avec une thèse de physique contemporaine.",
+    "103–125",
+    "Chapitre_6"
   ]
 ];
   const spinozaTTPLabs=[
@@ -7635,12 +7671,70 @@
   [
     "II : une exhortation présuppose-t-elle la vérité de toutes ses prémisses ?",
     "L’avertissement adressé à Caïn peut viser la conduite sans enseigner une théorie du libre arbitre. Distinguer le but du discours, le langage accommodé à son destinataire et la validité philosophique des prémisses."
+  ],
+  [
+    "III : un bien partagé diminue-t-il le mien ?",
+    "Exemple Atlas : deux personnes comprennent la même démonstration. La connaissance de l’une n’est pas amoindrie par celle de l’autre. Distinguer bien partageable, distinction sociale et conditions matérielles de son acquisition. Le chapitre ne dit pas que tous possèdent les mêmes moyens effectifs."
+  ],
+  [
+    "IV : trois emplois de loi",
+    "Comparer une régularité naturelle, une règle de circulation et une conduite orientée vers la connaissance. La règle instituée peut être transgressée ; la transgression reste néanmoins un événement naturel. L’orientation éthique se juge par sa fin, pas par l’existence d’une sanction extérieure."
+  ],
+  [
+    "V : convaincre ou comprendre ?",
+    "Un récit peut inspirer un acte juste sans fournir la démonstration d’une théorie de la Nature. Reconstituer la différence entre les conditions de persuasion et celles d’une connaissance adéquate ; examiner pourquoi le rite et le récit ne suffisent pas à constituer la béatitude."
+  ],
+  [
+    "VI : inconnu, improbable, impossible",
+    "Une personne découvre un événement inhabituel. Distinguer absence actuelle d’explication, faible fréquence et contradiction avec un principe. Le raisonnement de Spinoza vise l’interruption réelle de l’ordre naturel ; il ne fournit pas d’avance la cause singulière de chaque événement."
   ]
 ];
+  const spinozaTTPReligionDistinctions=[
+  [
+    "Élection",
+    "III",
+    "Situation et conservation politiques",
+    "Supériorité essentielle d’un peuple"
+  ],
+  [
+    "Secours interne / externe",
+    "III",
+    "Puissance propre / causes environnantes favorables",
+    "Indépendance absolue / surnaturel"
+  ],
+  [
+    "Loi naturelle / instituée / divine naturelle",
+    "IV",
+    "Nécessité / règle commune / orientation vers le bien suprême",
+    "Trois prescriptions identiques"
+  ],
+  [
+    "Cérémonie / béatitude",
+    "V",
+    "Fonction collective / connaissance et amour",
+    "Vertu intrinsèque de tout rite"
+  ],
+  [
+    "Persuasion / démonstration",
+    "V",
+    "Orientation des conduites / compréhension rationnelle",
+    "Intensité de conviction = vérité"
+  ],
+  [
+    "Miracle / cause naturelle",
+    "VI",
+    "Étonnement relatif à notre savoir / ordre causal",
+    "Ignorance = rupture de l’ordre"
+  ]
+];
+  function spinozaTTPReligionPanel(){
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Distinctions religion et immanence"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Six distinctions pour lire les chapitres III–VI</caption><thead><tr><th scope="col">Notion</th><th scope="col">Chapitre</th><th scope="col">Comprendre</th><th scope="col">Ne pas confondre avec</th></tr></thead><tbody>'+spinozaTTPReligionDistinctions.map(([t,r,d,l])=>'<tr data-a1-spinoza-ttp-religion-distinction><th scope="row">'+safe(t)+'</th><td>'+safe(r)+'</td><td>'+safe(d)+'</td><td>'+safe(l)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-ttp-religion><h4>Relier · religion et immanence</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-method><summary>Deux méthodes, deux questions · I et VI</summary><div class="bodytext"><p>Pour déterminer ce que les textes appellent prophétie, Spinoza rassemble les témoignages bibliques ; pour examiner la possibilité d’une exception à la Nature, il part de principes rationnels. Il ne faut donc pas utiliser une conclusion philosophique pour imposer a priori un sens au texte. Cette différence prépare VII, dont la méthode devra être reconstruite dans ses propres termes.</p><p><a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique/Chapitre_6" target="_blank" rel="noopener noreferrer">Saisset 1861, fin du chapitre VI</a>.</p></div></details></div>';
+  }
   function spinozaTTPPanel(){
     const base='https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique';
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Traité théologico-politique"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte-mère · de la superstition à la liberté de philosopher</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPMap.map(([r,t,d])=>'<tr data-a1-spinoza-ttp-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · pp. '+spinozaTTPPages[i]+'–'+(spinozaTTPPages[i+1]-1)+' · '+(i<2?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–II</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–II consultés par séquences. III–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p></div>';
+    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · '+(i<6?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–VI</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–VI consultés par séquences. VII–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
