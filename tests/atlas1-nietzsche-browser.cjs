@@ -838,7 +838,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpus.locator('[data-a1-spinoza-text="2"] > summary').click();
   await corpus.locator('[data-a1-spinoza-text="3"] > summary').click();
   assert.equal(await corpus.locator('[data-a1-spinoza-pm-index]').count(),18);
-  assert.equal(await corpus.locator('[data-a1-spinoza-pm-first]').count(),5);
+  assert.deepEqual(await corpus.locator('details[data-a1-spinoza-pm-first]').evaluateAll(es=>es.map(e=>Number(e.dataset.a1SpinozaPmFirst))),[1,2,3,4,5]);
   await corpus.locator('[data-a1-spinoza-pm-first="3"] > summary').click();
   assert.ok(await corpus.locator('[data-a1-spinoza-pm-first="3"] .bodytext').isVisible());
   await corpus.locator('[data-a1-spinoza-pm-unit="1-6"] > summary').click();
