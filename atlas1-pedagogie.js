@@ -6108,7 +6108,7 @@
     "Comment penser et interpréter librement sans défaire la paix civile ?",
     "Saisset 1861 · tome II, texte et notes marginales",
     "https://fr.wikisource.org/wiki/Traité_théologico-politique",
-    "Carte-mère, préface et I–VI étudiés par passages"
+    "Carte-mère, préface et I–XI étudiés par passages"
   ],
   [
     "Éthique",
@@ -7567,7 +7567,7 @@
   [
     "VII–XI",
     "Interpréter les Écritures",
-    "Langue, contexte, auteurs, transmission, fonction des apôtres."
+    "Langue, contexte, auteurs, transmission, fonction des apôtres · lecture par séquences disponible."
   ],
   [
     "XII–XV",
@@ -7653,6 +7653,51 @@
     "L’ignorance d’une cause ne fournit pas sa connaissance. Le principe métaphysique ne dispense pas de vérifier empiriquement les récits et leurs explications particulières. Comparer Pensées métaphysiques II.9, Éthique I.16–18, 33 et appendice. Ne pas confondre cette position avec une thèse de physique contemporaine.",
     "103–125",
     "Chapitre_6"
+  ],
+  [
+    "7",
+    "Comment établir le sens d’un texte sans lui imposer sa philosophie ?",
+    "Interpréter exige de constituer une histoire du texte : langue, énoncés, auteurs, circonstances et transmission. La raison intervient pour relier ces indices, non pour imposer au texte une doctrine rationnelle préalable.",
+    "Trois opérations : recenser les usages linguistiques ; classer les passages par problème, relever obscurités et contradictions ; établir les conditions de rédaction, réception et transmission. Partir ensuite des enseignements pratiques généraux pour interpréter les prescriptions particulières. Dans le cas du feu divin, la comparaison des usages et des autres affirmations de Moïse autorise une lecture figurée ; elle ne permet pas de lui attribuer la doctrine spinoziste de l’impassibilité divine. Si les indices manquent, il faut suspendre le jugement. La critique de l’autorité interprétative prépare la liberté de juger.",
+    "L’analogie entre interprétation de la Nature et de l’Écriture n’est pas une identité entre une enquête sur le sens et une démonstration causale. La raison est nécessaire à la méthode même lorsqu’elle ne décide pas du sens par sa seule doctrine. Le chapitre admet des pertes irréparables de données linguistiques et historiques, mais soutient que les enseignements moraux essentiels restent accessibles. Raccord : TRE, méthode et ordre ; TTP I–II et VI.",
+    "125–152",
+    "Chapitre_7"
+  ],
+  [
+    "8",
+    "Le nom traditionnel d’un livre établit-il son auteur ?",
+    "Spinoza examine les traces de rédaction postérieure : récit à la troisième personne, événements postérieurs à la mort de la personne désignée, vocabulaire rétrospectif et mention de sources distinctes. Il dialogue notamment avec Abraham ibn Ezra.",
+    "Le Pentateuque raconte la mort de Moïse et contient des repères politiques ultérieurs. Spinoza distingue les écrits attribués à Moïse et mentionnés dans le récit de la compilation conservée. L’enquête s’étend à Josué, aux Juges, à Ruth, à Samuel et aux Rois. La continuité narrative et les transitions entre livres suggèrent à Spinoza une entreprise historiographique commune ; il avance l’hypothèse d’Esdras comme compilateur.",
+    "Distinguer preuve négative contre une attribution traditionnelle et hypothèse positive sur le compilateur. Le mot authentique chez Saisset concerne ici principalement l’attribution des livres, non la vérité ou la valeur de tous leurs contenus. Les hypothèses historiques de 1670 ne représentent pas automatiquement l’état de la recherche biblique actuelle.",
+    "153–168",
+    "Chapitre_8"
+  ],
+  [
+    "9",
+    "Que révèlent les contradictions et les variantes ?",
+    "Spinoza met à l’épreuve l’hypothèse précédente : un compilateur peut avoir rassemblé des sources sans harmoniser leur chronologie ou leur formulation. Les différences textuelles deviennent des indices de transmission, non des énigmes exigeant un sens caché.",
+    "Comparer les récits parallèles d’Ézéchias dans les Rois et Isaïe, ou les versions de l’histoire de David. L’addition des durées donne 580 ans là où 1 Rois 6 indique 480 ; le calcul dépend de l’hypothèse d’une succession des périodes et ne fixe pas à lui seul une chronologie exacte. La seconde partie distingue le texte écrit et la leçon marginale lue. Plusieurs notes peuvent provenir d’incertitudes entre variantes ; d’autres relèvent de l’usage linguistique ou de la bienséance. Un manuscrit divergent n’est pas à corriger arbitrairement.",
+    "Ne pas confondre variante, faute de copie, reprise de source, décision éditoriale et désaccord réel. La question d’Esdras reste une hypothèse ; l’explication de toutes les pratiques scribales n’est pas acquise. Les appréciations polémiques de Spinoza envers les traditions rabbiniques sont situées historiquement. Les références bibliques de Saisset devront être contrôlées dans le latin et une édition critique.",
+    "169–186",
+    "Chapitre_9"
+  ],
+  [
+    "10",
+    "Comment proportionner une conclusion aux indices conservés ?",
+    "L’enquête s’élargit aux autres livres. Le caractère composite d’un recueil, les pertes de documents, les changements de langue et les indices de datation invitent à distinguer ce qui est établi, probable ou seulement conjecturé.",
+    "Spinoza relève des indices de rédaction tardive dans les Chroniques, discute l’origine des Psaumes et des livres prophétiques, puis examine Job et Daniel. Pour Job, il distingue les hypothèses relatives à la personne, à la composition et à la langue, et refuse de convertir ses préférences en preuves. Dans Esdras et Néhémie, il relève des divergences de nombres et de listes. La sélection des livres et les débats d’autorité appartiennent eux-mêmes à l’histoire du corpus.",
+    "La prudence de Spinoza dans certains cas coexiste avec des affirmations fortes ailleurs ; ne pas le présenter comme infaillible. Les datations de Daniel et d’autres livres exigent une confrontation à la recherche historique actuelle avant toute affirmation indépendante. L’universalité de l’enseignement moral se distingue de la langue ou de la provenance d’un livre ; cela prépare XII.",
+    "186–200",
+    "Chapitre_10"
+  ],
+  [
+    "11",
+    "Un apôtre parle-t-il toujours en vertu d’une révélation ?",
+    "Spinoza distingue mission prophétique et activité d’enseignement. Une épître peut argumenter, conseiller et adapter une doctrine au destinataire sans que chaque raisonnement procède d’une révélation nouvelle.",
+    "Il examine les formules du discours, les déductions de Paul et l’absence d’ordre exprès d’écrire. Les apôtres peuvent raisonner à partir de ce qu’ils ont vu, entendu ou reçu, choisir des moyens de persuasion et développer des argumentations différentes. Le chapitre distingue ainsi l’autorité de leur mission et le jugement naturel exercé dans leurs lettres. Les différences entre leurs prémisses ne rendent pas nécessairement incompatibles leurs exhortations morales.",
+    "Docteur signifie ici enseignant, non médecin. Distinguer une inférence à partir de prémisses scripturaires et la démonstration rationnelle de ces prémisses. Spinoza ne dit pas que les apôtres ne sont jamais prophètes. Les exemples et attributions bibliques relèvent de son argumentation historique ; raccord : VII et XIV–XV.",
+    "200–210",
+    "Chapitre_11"
   ]
 ];
   const spinozaTTPLabs=[
@@ -7687,6 +7732,26 @@
   [
     "VI : inconnu, improbable, impossible",
     "Une personne découvre un événement inhabituel. Distinguer absence actuelle d’explication, faible fréquence et contradiction avec un principe. Le raisonnement de Spinoza vise l’interruption réelle de l’ordre naturel ; il ne fournit pas d’avance la cause singulière de chaque événement."
+  ],
+  [
+    "VII : interpréter avant de juger",
+    "Lire l’image de Dieu comme feu. Étape 1 : recenser les significations possibles du mot ; étape 2 : comparer les passages du même auteur ; étape 3 : décider si le sens figuré est attesté ; étape 4 : distinguer la doctrine attribuable à Moïse et le jugement philosophique que l’on porte sur elle."
+  ],
+  [
+    "VIII : deux charges de preuve",
+    "Un texte raconte des événements postérieurs à son auteur supposé. Cela peut contester l’attribution de sa rédaction finale ; cela ne suffit pas à identifier qui l’a compilé. Formuler séparément l’argument négatif et l’hypothèse positive."
+  ],
+  [
+    "IX : calcul et hypothèse",
+    "Comparer 480 et 580 ans dans le calcul rapporté par Spinoza. Demander si les périodes comptées se succèdent toutes sans chevauchement, et ce que permet de conclure une discordance. Ne pas remplacer un chiffre incertain par un chiffre présenté comme certain."
+  ],
+  [
+    "X : degrés de connaissance",
+    "Dans le cas de Job, distinguer données linguistiques, hypothèse sur une traduction, hypothèse sur le genre littéraire et préférence philosophique pour une origine non hébraïque. Expliquer pourquoi suspendre le jugement n’est pas renoncer à la recherche."
+  ],
+  [
+    "XI : prémisses et fonction d’un discours",
+    "Une lettre conseille une conduite à partir d’un récit accepté par ses destinataires. Distinguer l’argument effectivement formulé, la vérité indépendante de ses prémisses et la visée pratique du conseil."
   ]
 ];
   const spinozaTTPReligionDistinctions=[
@@ -7731,10 +7796,41 @@
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Distinctions religion et immanence"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Six distinctions pour lire les chapitres III–VI</caption><thead><tr><th scope="col">Notion</th><th scope="col">Chapitre</th><th scope="col">Comprendre</th><th scope="col">Ne pas confondre avec</th></tr></thead><tbody>'+spinozaTTPReligionDistinctions.map(([t,r,d,l])=>'<tr data-a1-spinoza-ttp-religion-distinction><th scope="row">'+safe(t)+'</th><td>'+safe(r)+'</td><td>'+safe(d)+'</td><td>'+safe(l)+'</td></tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-spinoza-ttp-religion><h4>Relier · religion et immanence</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-method><summary>Deux méthodes, deux questions · I et VI</summary><div class="bodytext"><p>Pour déterminer ce que les textes appellent prophétie, Spinoza rassemble les témoignages bibliques ; pour examiner la possibilité d’une exception à la Nature, il part de principes rationnels. Il ne faut donc pas utiliser une conclusion philosophique pour imposer a priori un sens au texte. Cette différence prépare VII, dont la méthode devra être reconstruite dans ses propres termes.</p><p><a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique/Chapitre_6" target="_blank" rel="noopener noreferrer">Saisset 1861, fin du chapitre VI</a>.</p></div></details></div>';
   }
+  const spinozaTTPHermeneutics=[
+  [
+    "1",
+    "Langue",
+    "Relever les usages attestés et les ambiguïtés, sans inventer un sens compatible avec notre doctrine."
+  ],
+  [
+    "2",
+    "Corpus",
+    "Regrouper les passages par question ; relever convergences, obscurités et contradictions."
+  ],
+  [
+    "3",
+    "Histoire",
+    "Examiner auteur, date, destinataire, circonstance, sources et transmission."
+  ],
+  [
+    "4",
+    "Interprétation",
+    "Partir des enseignements généraux et replacer les prescriptions particulières dans leur contexte."
+  ],
+  [
+    "5",
+    "Limite du jugement",
+    "Si les données ne suffisent pas, noter l’incertitude ; distinguer sens établi et vérité philosophique."
+  ]
+];
+  function spinozaTTPHermeneuticsPanel(){
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Méthode d’interprétation du chapitre VII"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Reconstruire la méthode : trois enquêtes, interprétation et limite</caption><thead><tr><th scope="col">Étape</th><th scope="col">Objet</th><th scope="col">Geste</th></tr></thead><tbody>'+spinozaTTPHermeneutics.map(([n,t,d])=>'<tr data-a1-spinoza-ttp-herm-step="'+safe(n)+'"><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-ttp-herm><h4>Relier · interpréter et confronter</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-herm-limit><summary>Application à Atlas · comprendre avant de rapprocher</summary><div class="bodytext"><p>Cette transposition éditoriale n’est pas une thèse supplémentaire de Spinoza : reconstruire d’abord la logique d’un texte, distinguer les conjectures des affirmations attestées, puis confronter ses problèmes à ceux de Deleuze. Une analogie ne démontre ni une influence ni une identité de concepts.</p><p>Le chapitre VII établit trois enquêtes préparatoires ; les étapes 4 et 5 sont notre reconstruction de leur mise en œuvre et de ses limites. VIII–XI montrent comment les difficultés d’attribution et de transmission s’inscrivent dans cette méthode. Les hypothèses historiques de Spinoza ne sont pas présentées comme consensus actuel.</p></div></details></div>';
+  }
   function spinozaTTPPanel(){
     const base='https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique';
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Traité théologico-politique"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte-mère · de la superstition à la liberté de philosopher</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPMap.map(([r,t,d])=>'<tr data-a1-spinoza-ttp-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · '+(i<6?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–VI</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–VI consultés par séquences. VII–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+'</div>';
+    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · '+(i<11?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–XI</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–XI consultés par séquences. XII–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+spinozaTTPHermeneuticsPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
