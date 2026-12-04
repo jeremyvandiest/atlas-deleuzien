@@ -6084,7 +6084,7 @@
     "Comment la connaissance de Dieu et de la Nature transforme-t-elle la manière de vivre ?",
     "Janet, 1878 · table et chapitres accessibles",
     "https://fr.wikisource.org/wiki/Court_Traité",
-    "Carte-mère et première partie disponibles"
+    "Carte-mère, partie I et II.1–18 disponibles"
   ],
   [
     "Principes de la philosophie de Descartes",
@@ -6232,19 +6232,19 @@
     "II, préface et 1–4",
     "Modes de connaissance",
     "Comprendre l’homme comme mode et les rapports entre connaissance et passions.",
-    "Plan vérifié"
+    "Lecture approfondie"
   ],
   [
     "II, 5–14",
     "Diversité des passions",
     "Examiner l’amour, la haine, les affects liés à l’incertitude et aux rapports sociaux.",
-    "Plan vérifié"
+    "Lecture approfondie"
   ],
   [
     "II, 15–18",
     "Vérité, volonté, désir",
     "Interroger l’erreur, le libre arbitre et les conséquences de la doctrine.",
-    "Plan vérifié"
+    "Lecture approfondie"
   ],
   [
     "II, 19–26",
@@ -6410,10 +6410,251 @@
     "Non. Une relation peut être nuisible ou favorable pour une existence déterminée sans que le mal existe comme substance. Le fondement de cette évaluation est à reconstruire en II."
   ]
 ];
+  const spinozaCTSecond=[
+  [
+    "P",
+    "L’homme comme mode",
+    "Comment une même existence est-elle corporelle et mentale ?",
+    "L’homme n’est pas une substance supplémentaire. La préface définit l’essence par une dépendance réciproque, puis présente l’âme comme l’idée du corps singulier.",
+    "Le corps conserve un certain rapport de mouvement et de repos au milieu de ses changements. Les modifications du corps correspondent à des modifications de son idée ; la sensation exprime ce rapport. L'exemple numérique 1 à 3 est un modèle, non une mesure physiologique.",
+    "Le dernier développement sur l’éternité est marqué MS par Janet. Ne pas attribuer automatiquement ces lignes à Spinoza. Comparer Éthique II, déf. 2, prop. 13 et abrégé de physique.",
+    "49–52",
+    "Préface"
+  ],
+  [
+    "1",
+    "Trois genres, quatre procédés",
+    "Pourquoi réussir un calcul ne suffit-il pas à le comprendre ?",
+    "La règle de trois distingue la répétition d’un enseignement, les essais, la démonstration et la saisie directe du rapport.",
+    "Pour 2, 4, 3, on trouve 6 en suivant la formule, en vérifiant quelques cas, en démontrant la proportion ou en voyant directement le rapport de doublement. Les deux premiers procédés sont réunis sous l’opinion.",
+    "Janet signale que le premier mode est nommé foi dans ce chapitre, alors que le contexte requiert opinion. Ne pas corriger le témoin silencieusement. Comparer TRE et Éthique II, 40 sc. 2.",
+    "53–55",
+    "premier"
+  ],
+  [
+    "2",
+    "La connaissance produit des affects",
+    "Pourquoi notre manière de connaître change-t-elle notre manière d’aimer ?",
+    "L’opinion peut tromper ; la foi vraie saisit par raison la nécessité d’une chose ; la connaissance claire consiste dans une saisie et une jouissance immédiates.",
+    "Le chapitre relie les trois genres à trois régimes affectifs. Il ne suffit donc pas d’énumérer les passions : il faut retrouver le type de connaissance qui détermine leur objet.",
+    "La foi vraie n’est pas ici la croyance religieuse. La jouissance intellectuelle ne signifie pas qu’un sentiment intense garantit la vérité. Ne pas projeter les définitions de l’Éthique III sur cette classification.",
+    "55–56",
+    "II"
+  ],
+  [
+    "3",
+    "Comment l’opinion engendre les passions",
+    "Pourquoi sommes-nous surpris, attirés ou hostiles ?",
+    "L’admiration résulte d’une attente générale démentie par un cas ; l’amour peut se fixer sur un bien appris d’autrui ou estimé par expérience ; la haine se forme autour d’un obstacle au bien supposé.",
+    "Le texte met en série habitudes, jugement implicite, surprise, évaluation et inclination. Son exemple des hostilités confessionnelles montre comment une opinion reçue produit une passion envers des personnes que l’on connaît mal.",
+    "L’amour issu d’idées vraies est réservé pour plus tard ; l’opinion n’explique donc pas tout amour. Exemple Atlas : entendre vanter un objet n’est pas connaître ses qualités.",
+    "57–60",
+    "III"
+  ],
+  [
+    "4",
+    "Le rôle de la foi vraie",
+    "La démonstration est-elle déjà la béatitude ?",
+    "La connaissance rationnelle permet d’évaluer les objets et les passions ; sa valeur tient à son orientation vers une connaissance claire.",
+    "Le bien humain s’apprécie par rapport à la perfection recherchée. La valeur de la connaissance et de l’union varie avec l’objet. Dieu apparaît comme le terme de cette progression.",
+    "La raison est une médiation, non encore la jouissance immédiate. La note MS sur la foi est distincte de l’explication de Janet. Ne pas confondre bien relatif et commandement transcendant.",
+    "60–64",
+    "IV"
+  ],
+  [
+    "5",
+    "L’amour et la nature de son objet",
+    "Pourquoi ne suffit-il pas de décider de ne plus aimer ?",
+    "L’amour est une union avec un bien tel qu’il est connu. Spinoza classe les objets selon leur dépendance et leur corruptibilité : choses particulières, modes immédiatement dépendants de Dieu, Dieu même.",
+    "Deux causes peuvent déplacer l’amour : la rencontre d’un bien jugé supérieur ou l’expérience du dommage causé par l’objet. L’attachement à un bien périssable rend l’amant dépendant de ses vicissitudes. L’argument privilégie donc la connaissance de la cause première.",
+    "Le refus de s’attacher aux biens périssables est une formulation forte du Court Traité ; ne pas la réduire au conseil moderne de se détacher ni l’identifier à la définition de l’amour en Éthique III.",
+    "64–68",
+    "V"
+  ],
+  [
+    "6",
+    "Haine et aversion",
+    "Pourquoi éviter un dommage n’est-il pas identique à haïr une personne ?",
+    "Le traité distingue la haine, liée à l’attribution d’une intention nuisible, de l’aversion envers une chose jugée nuisible par nature.",
+    "Les deux sont examinées par leurs effets : perte, tristesse, destruction. La raison propose une autre logique, celle de la transformation favorable des rapports et de l’aide mutuelle.",
+    "La critique de la haine ne signifie pas qu’il faut s’exposer à un danger. La définition de l’Éthique III, déf. des affects 7, ne conserve pas exactement la condition d’intention.",
+    "68–71",
+    "VI"
+  ],
+  [
+    "7",
+    "Désir, joie et tristesse",
+    "Que faire quand le bien aimé est perdu ?",
+    "Le texte rattache désir et joie à l’amour, puis examine la tristesse provenant de la perte d’un bien.",
+    "Deux possibilités : rechercher ce qui est récupérable ou déplacer l’attachement lorsque la perte est irréversible. L’argument final fonde la stabilité sur l’objet impérissable.",
+    "Le titre français de Janet est Désir et joie, tandis que l’index anglais consulté indique Joy and Sorrow. La tristesse est effectivement traitée. L’exigence du texte n’est pas un protocole clinique de deuil.",
+    "71–72",
+    "VII"
+  ],
+  [
+    "8",
+    "Estime, humilité, orgueil et abjection",
+    "Pourquoi la connaissance de soi n’est-elle ni exaltation ni dépréciation ?",
+    "Le chapitre oppose l’évaluation juste des capacités et des limites à leur surestimation ou sous-estimation.",
+    "Une erreur sur sa puissance modifie ce que l’on ose entreprendre ou ce à quoi l’on renonce. Les cas du sceptique et de celui qui se croit invulnérable illustrent deux erreurs symétriques.",
+    "La générosité et l’humilité sont valorisées ici ; le vocabulaire évolue, notamment Éthique III, 59 sc. et IV, 53. Ne pas lire le terme humilité comme s’il avait déjà la définition tardive.",
+    "72–74",
+    "VIII"
+  ],
+  [
+    "9",
+    "Les passions du futur et de l’action",
+    "Pourquoi la même perspective peut-elle produire espoir, crainte ou désespoir ?",
+    "Le chapitre croise le jugement de valeur et le statut apparent de l’événement. Il distingue ensuite les affects liés à notre capacité supposée d’agir.",
+    "L’espoir et la crainte concernent le futur incertain ; sécurité et désespoir apparaissent lorsque le résultat paraît fixé. Fluctuation, intrépidité, audace, émulation, pusillanimité et consternation concernent les conditions de l’action ; l’envie vise la possession exclusive.",
+    "La nécessité réelle des causes ne se confond pas avec le sentiment de certitude sur le futur. Ce tableau reconstruit le chapitre, sans prétendre remplacer les définitions tardives des affects.",
+    "74–78",
+    "IX"
+  ],
+  [
+    "10",
+    "Remords et repentir",
+    "La culpabilité est-elle une condition de la correction ?",
+    "Le remords est lié à une action dont la valeur reste incertaine ; le repentir suit une action tenue pour mauvaise.",
+    "Le texte reconnaît un possible effet correctif, mais distingue cet effet de la valeur intrinsèque de la tristesse qui le produit. La connaissance et l’amour du vrai sont préférés comme causes de correction.",
+    "Ne pas confondre critique du repentir et irresponsabilité : reconnaître un dommage et le réparer reste distinct de la souffrance comme fin. Comparer Éthique IV, 54 et son scolie.",
+    "78",
+    "X"
+  ],
+  [
+    "11",
+    "Raillerie et rire",
+    "Tout rire est-il une forme de mépris ?",
+    "La raillerie est critiquée lorsqu’elle repose sur une attribution de causalité absolue à autrui ; le rire peut au contraire être une joie.",
+    "Une imperfection réelle appelle une aide plutôt qu’une humiliation ; une imperfection imaginaire ne justifie pas davantage la moquerie. Le rire lié aux mouvements corporels est distingué du rire lié à une idée.",
+    "Le texte n’interdit pas toute plaisanterie au sens actuel. Comparer la distinction rire/raillerie d’Éthique IV, 45 sc. 2.",
+    "79",
+    "XI"
+  ],
+  [
+    "12",
+    "Honneur, honte et impudence",
+    "Peut-on tenir compte du jugement d’autrui sans en dépendre ?",
+    "Honneur et honte sont des affects liés à l’évaluation sociale ; le chapitre critique leur fondement dans l’amour-propre et le mérite conçu comme origine absolue de l’action.",
+    "Le texte admet pourtant un usage social raisonné : choisir une tenue acceptable pour rendre une parole utile n’a pas la même finalité que chercher l’admiration. Même geste, autre cause et autre fonction.",
+    "L’impudence n’est pas la liberté. Le texte maintient une distinction entre un affect qui gouverne l’action et l’usage raisonné des conventions.",
+    "80–81",
+    "XII"
+  ],
+  [
+    "13",
+    "Bienveillance, gratitude et ingratitude",
+    "Pourquoi aider quelqu’un au-delà de la logique de réciprocité ?",
+    "Le traité oppose le secours conditionné par une faveur reçue ou une bonne fortune à une aide déterminée par la connaissance de la condition d’autrui.",
+    "Si la raison détermine le secours, son motif n’est pas une dette personnelle. Le texte cherche une disposition stable à agir favorablement, plutôt qu’une réaction dépendant du mérite supposé.",
+    "Janet signale une confusion rédactionnelle dans les définitions initiales. L’Éthique IV, 71 donnera une place positive à la gratitude entre hommes libres : ne pas effacer l’écart.",
+    "81–82",
+    "XIII"
+  ],
+  [
+    "14",
+    "Regret et bilan de l’amour",
+    "Pourquoi la bonne raison ne suffit-elle pas toujours à transformer les passions ?",
+    "Le regret associe la perte à l’impossibilité supposée de retrouver le bien. Le chapitre rassemble les analyses précédentes autour de l’amour et de la nature de son objet.",
+    "Les affects jugés nécessaires à notre existence (amour, désir) sont distingués des passions destructrices. Le texte annonce que la raison seule ne délivre pas de tout affect et reporte la solution à la connaissance claire.",
+    "Beklag est discuté en note par Janet ; ne pas l’assimiler sans examen à la compassion. Le passage annonce II.21–23 et l’examen de l’éternité.",
+    "82–84",
+    "XIV"
+  ],
+  [
+    "15",
+    "Le vrai et le faux",
+    "Comment une idée fausse peut-elle être produite par une chose réelle ?",
+    "Le texte commence par l’accord ou le désaccord de l’affirmation avec la chose, puis cherche le fondement de la supériorité de l’idée vraie.",
+    "La vérité se reconnaît par elle-même ; la fausseté ne fournit pas son propre critère. Le chapitre explique la différence par l’étendue des déterminations qui affectent l’esprit : l’appréhension partielle peut être prise pour le tout.",
+    "Tension majeure : comprendre est qualifié de passif, alors que l’Éthique III, 1–3 articule idées adéquates et action. Ne pas effacer cette différence de construction ; comparer également TRE §§69–73 et Éthique II, 43.",
+    "84–87",
+    "XV"
+  ],
+  [
+    "16",
+    "La volonté n’est pas une cause générale",
+    "Pourquoi expliquer une décision par la volonté risque-t-il de ne rien expliquer ?",
+    "La volonté conçue comme faculté générale est abstraite de volitions particulières. Le concept général ne produit pas ces événements singuliers.",
+    "Les affirmations et négations sont elles-mêmes déterminées. L’objection du mensonge est traitée par la distinction entre la pensée et les signes ; l’objection de l’erreur par la prise d’une perception partielle pour l’objet entier.",
+    "Le texte distingue ensuite affirmation et désir. Éthique II, 48–49 reconstruit la critique de la faculté indépendante. Ne pas confondre détermination causale et contrainte exercée par une personne.",
+    "87–92",
+    "XVI"
+  ],
+  [
+    "17",
+    "Le désir et sa transformation",
+    "Comment un désir peut-il cesser sans un pouvoir de choisir hors des causes ?",
+    "Le désir singulier suit de la perception d’un bien. L’exemple de l’enfant attiré par une sonnette montre la difficulté d’invoquer une faculté qui supprimerait le désir sans cause.",
+    "Un désir n’explique pas sa propre disparition ; une nouvelle affection et une nouvelle évaluation peuvent déplacer l’inclination. Le concept général de désir ne produit pas ses occurrences.",
+    "Ce chapitre ne démontre pas encore tout le mécanisme de l’Éthique IV, 7. Ne pas confondre l’explication du déplacement des désirs avec une simple recette de distraction.",
+    "92–94",
+    "XVII"
+  ],
+  [
+    "18",
+    "L’utilité de la nécessité",
+    "Une philosophie sans libre arbitre rend-elle l’action inutile ?",
+    "Le chapitre répond par sept conséquences pratiques et théologiques : dépendance envers la Nature, modestie, secours mutuel, justice, transformation des passions, refus de la crainte de Dieu, culte compris comme conformité à la Nature.",
+    "L’exemple du juge montre que la connaissance des causes peut modifier le motif d’une sanction sans abolir son effet. L’image de l’instrument accomplit une autre fonction : expliquer une perfection liée à l’exercice d’une puissance.",
+    "Le lexique de service, d’esclavage et d’instrument appartient à cette œuvre. Il ne doit pas servir à légitimer une domination humaine ni être assimilé sans discussion à la liberté d’Éthique IV–V.",
+    "94–97",
+    "XVIII"
+  ]
+];
+  const spinozaCTSecondQuiz=[
+  [
+    "Un calcul juste appris par cœur est-il une connaissance claire ?",
+    "Non : distinguer résultat correct, preuve et compréhension immédiate du rapport (II.1–2)."
+  ],
+  [
+    "Pourquoi le même objet peut-il être aimé puis abandonné ?",
+    "La connaissance de sa valeur peut changer par expérience du dommage ou par rencontre d’un bien jugé supérieur (II.5)."
+  ],
+  [
+    "Un événement nécessaire est-il pour autant prévisible ?",
+    "Non : l’ordre causal et notre représentation du futur ne sont pas identiques (II.9)."
+  ],
+  [
+    "La critique du repentir dispense-t-elle de réparer un tort ?",
+    "Non : le texte distingue la correction rationnelle de la tristesse qui peut l’accompagner (II.10, II.18)."
+  ],
+  [
+    "Pourquoi un désir ne s’annule-t-il pas par le seul mot volonté ?",
+    "La volonté générale n’est pas une cause ; il faut expliquer ce qui détermine les volitions et les inclinations singulières (II.16–17)."
+  ],
+  [
+    "Peut-on affirmer que le Court Traité a déjà la théorie de l’activité de l’Éthique ?",
+    "Non : II.15 décrit l’intellection comme passive ; Éthique III redéfinit activité et passivité selon la causalité adéquate. Il faut comparer leurs arguments."
+  ]
+];
+  const spinozaCTKnowledge=[
+  [
+    "Opinion : ouï-dire, expérience",
+    "Règle reçue ou induction de cas",
+    "Passions contraires à la raison"
+  ],
+  [
+    "Foi vraie : raisonnement",
+    "Saisir la nécessité sans saisir directement l’objet",
+    "Passions bonnes, orientation vers la connaissance claire"
+  ],
+  [
+    "Connaissance claire",
+    "Saisie immédiate et jouissance intellectuelle",
+    "Amour véritable"
+  ]
+];
+  function spinozaCTSecondPanel(){
+    const base='https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Seconde_partie/';
+    const groups=[['La constitution humaine et la connaissance',0,5],['L’amour et les passions',5,15],['Vérité, volonté, désir et utilité',15,19]];
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Modes de connaissance et affects"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Connaissance et effets affectifs (II.1–2)</caption><thead><tr><th scope="col">Genre</th><th scope="col">Opération</th><th scope="col">Effet selon le texte</th></tr></thead><tbody>'+spinozaCTKnowledge.map(([a,b,c])=>'<tr data-a1-spinoza-ct-knowledge><th scope="row">'+safe(a)+'</th><td>'+safe(b)+'</td><td>'+safe(c)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-ct-second><h4>Assimiler · Partie II, préface et chapitres I–XVIII</h4><p>Lecture de Janet 1878, pp. 49–97. La carte suivante exprime les distinctions du Court Traité, et non une transposition de l’Éthique. Les trois genres comprennent quatre procédés parce que le ouï-dire et l’expérience sont regroupés sous l’opinion.</p>'+table+groups.map(([t,a,b])=>'<details class="a1kant-extra" data-a1-spinoza-ct-second-group><summary>'+safe(t)+'</summary><div class="bodytext">'+spinozaCTSecond.slice(a,b).map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-second-unit="'+safe(r)+'"><summary>'+safe(r==='P'?'Préface':'II.'+r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+(s==='Préface'?'Pr%C3%A9face':'Chapitre_'+safe(s))+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'</div></details>').join('')+'<h4>Éprouver la compréhension · Partie II</h4>'+spinozaCTSecondQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-second-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Les chapitres XIX–XXVI et les deux appendices restent à approfondir. Les références à l’Éthique sont des pistes de comparaison, non une collation démonstrative achevée.</p></div>';
+  }
   function spinozaCTPanel(){
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Court traité"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Carte-mère : de la Nature à la liberté</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction dans l’œuvre</th><th scope="col">État de lecture</th></tr></thead><tbody>'+spinozaCTMap.map(([r,t,d,s])=>'<tr data-a1-spinoza-ct-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td><td>'+safe(s)+'</td></tr>').join('')+'</tbody></table></div>';
     const toc=spinozaCTTOC.map((part,p)=>'<details class="a1kant-extra" data-a1-spinoza-ct-toc="'+(p+1)+'"><summary>Partie '+(p+1)+' · '+part.length+' chapitres</summary><div class="bodytext">'+(p===1?'<p>Préface</p>':'')+'<ol>'+part.map((t,i)=>'<li data-a1-spinoza-ct-chapter-index="'+(p+1)+'-'+(i+1)+'">'+safe(t)+(p===0&&i===1?' <span>— suivie des deux dialogues</span>':'')+'</li>').join('')+'</ol></div></details>').join('');
-    return '<div data-a1-spinoza-ct><h4>Découvrir · une ontologie qui engage notre manière de vivre</h4><p>Le texte demande comment un être humain, qui appartient à la Nature, peut parvenir à une connaissance et à une manière d’exister plus libres. Il ne commence donc pas par une morale faite de commandements. Il commence par les rapports de dépendance qui constituent le réel.</p><p><b>État du texte :</b> l’original latin est perdu ; les témoins conservés sont néerlandais. La lecture de la première partie se fonde ici sur la traduction de Paul Janet (1878, pp. 3–48), dialogues inclus dans I.2. Les remarques signalées MS dans cette traduction sont des notes manuscrites, dont Janet lui-même questionne l’attribution ; P. J. désigne les interventions du traducteur. <a href="https://www.kb.nl/en/discover-admire/masterpieces/korte-verhandeling-spinoza" target="_blank" rel="noopener noreferrer">Notice du manuscrit 75 G 15</a>. Les titres courts et exemples Atlas sont éditoriaux.</p><h4>Carte-mère de l’œuvre</h4>'+table+toc+'<p>Deux appendices : substance, âme humaine. La carte et l’index donnent la structure complète ; seules les unités de la première partie sont approfondies dans cette version.</p><h4>Assimiler · Partie I, les dix chapitres et deux dialogues</h4>'+spinozaCTChapters.map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-unit="'+safe(r)+'"><summary>'+safe(r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Premi%C3%A8re_partie/Chapitre_'+safe(s)+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'<h4>Éprouver la compréhension</h4>'+spinozaCTQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> lecture de la préface et des 26 chapitres de II, puis des deux appendices ; collation des variantes et des notes, confrontation démonstrative à l’Éthique et révision transversale. Les rapprochements proposés sont des pistes, non des démonstrations déjà vérifiées dans leur détail.</p></div>';
+    return '<div data-a1-spinoza-ct><h4>Découvrir · une ontologie qui engage notre manière de vivre</h4><p>Le texte demande comment un être humain, qui appartient à la Nature, peut parvenir à une connaissance et à une manière d’exister plus libres. Il ne commence donc pas par une morale faite de commandements. Il commence par les rapports de dépendance qui constituent le réel.</p><p><b>État du texte :</b> l’original latin est perdu ; les témoins conservés sont néerlandais. La lecture de la première partie se fonde ici sur la traduction de Paul Janet (1878, pp. 3–48), dialogues inclus dans I.2. Les remarques signalées MS dans cette traduction sont des notes manuscrites, dont Janet lui-même questionne l’attribution ; P. J. désigne les interventions du traducteur. <a href="https://www.kb.nl/en/discover-admire/masterpieces/korte-verhandeling-spinoza" target="_blank" rel="noopener noreferrer">Notice du manuscrit 75 G 15</a>. Les titres courts et exemples Atlas sont éditoriaux.</p><h4>Carte-mère de l’œuvre</h4>'+table+toc+'<p>Deux appendices : substance, âme humaine. La carte et l’index donnent la structure complète ; la partie I, la préface et les chapitres II.1–18 sont approfondis dans cette version.</p><h4>Assimiler · Partie I, les dix chapitres et deux dialogues</h4>'+spinozaCTChapters.map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-unit="'+safe(r)+'"><summary>'+safe(r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Premi%C3%A8re_partie/Chapitre_'+safe(s)+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'<h4>Éprouver la compréhension</h4>'+spinozaCTQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> lecture des chapitres II.19–26, puis des deux appendices ; collation des variantes et des notes, confrontation démonstrative à l’Éthique et révision transversale. Les rapprochements proposés sont des pistes, non des démonstrations déjà vérifiées dans leur détail.</p>'+spinozaCTSecondPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
