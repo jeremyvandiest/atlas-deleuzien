@@ -6108,7 +6108,7 @@
     "Comment penser et interpréter librement sans défaire la paix civile ?",
     "Saisset 1861 · tome II, texte et notes marginales",
     "https://fr.wikisource.org/wiki/Traité_théologico-politique",
-    "Carte-mère, préface et I–XI étudiés par passages"
+    "Carte-mère, préface et I–XV étudiés par passages"
   ],
   [
     "Éthique",
@@ -7572,7 +7572,7 @@
   [
     "XII–XV",
     "Distinguer foi et philosophie",
-    "Justice, charité, obéissance et vérité."
+    "Justice, charité, obéissance et vérité · lecture par séquences disponible."
   ],
   [
     "XVI–XIX",
@@ -7698,6 +7698,42 @@
     "Docteur signifie ici enseignant, non médecin. Distinguer une inférence à partir de prémisses scripturaires et la démonstration rationnelle de ces prémisses. Spinoza ne dit pas que les apôtres ne sont jamais prophètes. Les exemples et attributions bibliques relèvent de son argumentation historique ; raccord : VII et XIV–XV.",
     "200–210",
     "Chapitre_11"
+  ],
+  [
+    "12",
+    "Pourquoi un livre peut-il être altéré sans que la parole divine disparaisse ?",
+    "La sainteté ne réside pas dans le papier ni dans une suite intangible de caractères : elle dépend du rapport entre le discours et la disposition à vivre justement.",
+    "Spinoza distingue support, signification linguistique et fonction religieuse. Il examine les tables brisées, le temple, la diversité des livres et les décisions de canonisation. Sa thèse de conservation concerne le sens directeur — amour de Dieu et du prochain — non l'identité de chaque lettre. La récurrence de ce principe dans le corpus soutient son argument contre une altération doctrinale totale.",
+    "Cette argumentation ne prouve pas l'absence de variantes historiques et ne constitue pas une histoire critique moderne du canon. Distinguer religion universelle et ensemble des livres reconnus par une confession. Raccords : IV, VII–XI.",
+    "210–221",
+    "Chapitre_12"
+  ],
+  [
+    "13",
+    "Peut-on vivre justement sans posséder une science de Dieu ?",
+    "Le but religieux n'est pas de transmettre une physique ou une métaphysique. La connaissance requise pour la conduite concerne la justice et la charité ; la connaissance intellectuelle de l'essence divine relève d'une autre démarche.",
+    "Spinoza reprend les résultats sur l'imagination prophétique, les récits et l'accommodation. Il oppose connaissance des attributs absolus et connaissance de Dieu comme modèle de vie. Les patriarches et Moïse illustrent l'écart entre compréhension théorique et fidélité ; Jérémie associe la connaissance de Dieu à la justice rendue aux personnes vulnérables. Une doctrine vraie peut accompagner une conduite injuste, une opinion erronée une conduite pieuse.",
+    "L'ignorance n'est pas valorisée en elle-même. La possibilité d'une conduite juste sans démonstration ne rend pas les opinions également vraies. Ne pas confondre les attributs au sens scripturaire avec ceux de l'Éthique I. Les remarques historiques sur les publics ne constituent pas une hiérarchie humaine à reprendre.",
+    "222–229",
+    "Chapitre_13"
+  ],
+  [
+    "14",
+    "Qu'est-ce qui définit une foi universelle sans imposer une métaphysique unique ?",
+    "Le critère de la foi est l'orientation effective vers la justice et la charité. Spinoza cherche à circonscrire un minimum doctrinal et à laisser libres les interprétations spéculatives compatibles avec cette orientation.",
+    "La définition est suivie de conséquences sur le rapport entre foi et œuvres : une profession orthodoxe n'est pas une garantie de fidélité. Sept articles forment le minimum religieux proposé. Leur interprétation demeure ouverte, notamment quant à la nature de Dieu, à la nécessité de son action et à la liberté humaine. La pluralité des dispositions explique qu'une même représentation puisse avoir des effets différents. La fin distingue explicitement fondements et finalités de la philosophie et de la foi.",
+    "La permission de croire quelque chose de philosophiquement faux concerne une erreur non reconnue comme telle ; elle ne justifie ni le mensonge conscient ni la manipulation. La foi universelle du TTP reste une construction théologique, non un simple programme contemporain de tolérance. Ne pas attribuer chaque article pris littéralement à l'ontologie de l'Éthique.",
+    "229–239",
+    "Chapitre_14"
+  ],
+  [
+    "15",
+    "Pourquoi l'autonomie de la raison ne suppose-t-elle pas de supprimer la foi ?",
+    "Deux subordinations sont refusées : forcer l'Écriture à dire ce que la philosophie démontre ; forcer la raison à accepter les représentations scripturaires. Chacune a son domaine propre.",
+    "Maïmonide et Juda Alpakhar figurent les deux positions discutées. Les contradictions de langage sur Dieu montrent pourquoi la seconde règle échoue elle aussi. Spinoza distingue alors les préceptes pratiques compatibles avec la raison et le dogme révélé du salut par l'obéissance seule, que la raison n'a pas démontré. Il propose pour ce dernier une certitude morale fondée sur les signes et la doctrine des prophètes, conformément à II et XII. La justification pratique de cette confiance n'est pas une démonstration mathématique.",
+    "Le texte dit que ce dogme n'est pas découvert par la lumière naturelle, ou du moins n'a pas été démontré. Il faut conserver cette nuance et le problème qu'elle pose face à l'Éthique V. La foi ne dispose pas d'une autorité spéculative contre la raison ; l'autonomie des domaines n'implique pas que leurs préceptes pratiques soient antagonistes. Les passages polémiques sur les traditions sont situés dans leur époque.",
+    "239–250",
+    "Chapitre_15"
   ]
 ];
   const spinozaTTPLabs=[
@@ -7752,6 +7788,26 @@
   [
     "XI : prémisses et fonction d’un discours",
     "Une lettre conseille une conduite à partir d’un récit accepté par ses destinataires. Distinguer l’argument effectivement formulé, la vérité indépendante de ses prémisses et la visée pratique du conseil."
+  ],
+  [
+    "XII : support, sens et pratique",
+    "Une traduction change les mots d'un texte. Demander si le sens et l'orientation pratique changent nécessairement. Distinguer conservation matérielle, fidélité sémantique et efficacité éthique ; une traduction peut néanmoins être erronée."
+  ],
+  [
+    "XIII : savoir et agir",
+    "Une personne connaît une théorie de la justice mais traite injustement autrui ; une autre n'a pas étudié cette théorie mais agit équitablement. Distinguer savoir démonstratif et critère religieux de la conduite, sans en conclure que la connaissance serait inutile."
+  ],
+  [
+    "XIV : le pluralisme a-t-il des limites ?",
+    "Comparer deux interprétations du gouvernement divin, l'une par décret libre et l'autre par nécessité naturelle. Distinguer le désaccord métaphysique, l'effet sur la conduite et le minimum doctrinal posé par Spinoza. La tolérance de l'erreur sincère n'autorise pas une tromperie consciente."
+  ],
+  [
+    "XV : deux subordinations",
+    "Un lecteur transforme tout énoncé scripturaire en vérité philosophique ; un autre modifie sa philosophie à chaque énoncé du texte. Expliquer pourquoi ces deux démarches compromettent une enquête. Puis distinguer accord pratique, vérité démontrée et certitude morale."
+  ],
+  [
+    "XV : le salut par l'obéissance",
+    "Reconstruire l'argument : la raison n'a pas démontré ce dogme, la révélation le transmet, le jugement évalue sa crédibilité à partir des signes et de la doctrine. Comparer les types de certitude de II et la connaissance de l'Éthique V sans effacer la difficulté."
   ]
 ];
   const spinozaTTPReligionDistinctions=[
@@ -7827,10 +7883,51 @@
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Méthode d’interprétation du chapitre VII"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Reconstruire la méthode : trois enquêtes, interprétation et limite</caption><thead><tr><th scope="col">Étape</th><th scope="col">Objet</th><th scope="col">Geste</th></tr></thead><tbody>'+spinozaTTPHermeneutics.map(([n,t,d])=>'<tr data-a1-spinoza-ttp-herm-step="'+safe(n)+'"><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-spinoza-ttp-herm><h4>Relier · interpréter et confronter</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-herm-limit><summary>Application à Atlas · comprendre avant de rapprocher</summary><div class="bodytext"><p>Cette transposition éditoriale n’est pas une thèse supplémentaire de Spinoza : reconstruire d’abord la logique d’un texte, distinguer les conjectures des affirmations attestées, puis confronter ses problèmes à ceux de Deleuze. Une analogie ne démontre ni une influence ni une identité de concepts.</p><p>Le chapitre VII établit trois enquêtes préparatoires ; les étapes 4 et 5 sont notre reconstruction de leur mise en œuvre et de ses limites. VIII–XI montrent comment les difficultés d’attribution et de transmission s’inscrivent dans cette méthode. Les hypothèses historiques de Spinoza ne sont pas présentées comme consensus actuel.</p></div></details></div>';
   }
+  const spinozaTTPDogmas=[
+  [
+    "1",
+    "Existence de Dieu",
+    "Modèle suprême de vie juste et miséricordieuse."
+  ],
+  [
+    "2",
+    "Unité",
+    "Concentrer l'orientation religieuse vers un seul principe."
+  ],
+  [
+    "3",
+    "Présence universelle",
+    "Rien ne se soustrait à sa connaissance."
+  ],
+  [
+    "4",
+    "Autorité suprême",
+    "Dieu ne dépend d'aucune puissance supérieure ; les hommes lui doivent obéissance."
+  ],
+  [
+    "5",
+    "Culte pratique",
+    "La justice et la charité constituent le culte."
+  ],
+  [
+    "6",
+    "Salut",
+    "Associer le salut à la conduite obéissante, plutôt qu'à la domination des passions."
+  ],
+  [
+    "7",
+    "Pardon",
+    "Maintenir la possibilité du retour à une conduite juste, contre le désespoir."
+  ]
+];
+  function spinozaTTPFaithPanel(){
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Les sept articles de la foi universelle"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>TTP XIV · sept articles, dans leur fonction religieuse</caption><thead><tr><th scope="col">Article</th><th scope="col">Contenu</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPDogmas.map(([n,t,d])=>'<tr data-a1-spinoza-ttp-dogma="'+safe(n)+'"><th scope="row">'+safe(n)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-ttp-faith><h4>Relier · foi et philosophie</h4>'+table+'<p>Ces formulations condensent XIV ; elles ne sont ni une profession de foi Atlas ni une liste des propositions ontologiques de Spinoza. Le chapitre autorise différentes interprétations des articles, sous la condition de leur orientation pratique. <a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique/Chapitre_14" target="_blank" rel="noopener noreferrer">Lire les sept articles dans Saisset</a>.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Comparaison foi et philosophie"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Dimension</th><th scope="col">Philosophie</th><th scope="col">Foi et théologie</th></tr></thead><tbody><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Fondement</th><td>Nature et notions communes</td><td>Histoire, langue, révélation</td></tr><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Finalité</th><td>Vérité et sagesse</td><td>Justice, charité et obéissance</td></tr><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Certitude</th><td>Démonstration et connaissance</td><td>Certitude morale concernant le dogme révélé du salut</td></tr><tr data-a1-spinoza-ttp-faith-comparison><th scope="row">Limite</th><td>Ne pas imposer son système comme sens du texte</td><td>Ne pas imposer ses représentations à la raison</td></tr></tbody></table></div><details class="a1kant-extra" data-a1-spinoza-ttp-faith-tension><summary>Une difficulté à conserver · le salut par l’obéissance</summary><div class="bodytext"><p>XV ne présente pas le salut par la seule obéissance comme un résultat démontré de la raison. Il invoque une certitude morale et une justification pratique de la confiance accordée aux prophètes. Éthique V, 42 établit une autre relation entre béatitude et vertu. Il faut confronter ces deux arguments sans assimiler salut révélé et béatitude démontrée, ni déduire d’avance une contradiction. Voir aussi II, XII et XIV.</p><p><a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique/Chapitre_15" target="_blank" rel="noopener noreferrer">Source : chapitre XV</a>.</p></div></details></div>';
+  }
   function spinozaTTPPanel(){
     const base='https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique';
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Traité théologico-politique"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Carte-mère · de la superstition à la liberté de philosopher</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction</th></tr></thead><tbody>'+spinozaTTPMap.map(([r,t,d])=>'<tr data-a1-spinoza-ttp-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · '+(i<11?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–XI</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–XI consultés par séquences. XII–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+spinozaTTPHermeneuticsPanel()+'</div>';
+    return '<div data-a1-spinoza-ttp><h4>Découvrir · pourquoi la liberté de penser importe à la paix civile</h4><p>Le traité publié anonymement en 1670 examine comment les affects, les textes religieux et les institutions politiques déterminent nos manières de juger et d’agir. Ne pas lire les chapitres religieux comme une digression avant la politique : ils établissent les conditions de la distinction entre foi, connaissance et autorité.</p><p>Édition de travail : <a href="'+base+'" target="_blank" rel="noopener noreferrer">Émile Saisset, 1861, tome II</a>. <a href="https://spinozaetnous.org/wiki/Tractatus_theologico-policitus" target="_blank" rel="noopener noreferrer">Latin, transcription Gebhardt</a> repéré pour la confrontation ultérieure. Les regroupements et intitulés courts sont éditoriaux.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ttp-index-panel><summary>Sommaire des vingt chapitres et pagination</summary><div class="bodytext"><p>Préface, pp. 3–14 ; notes marginales à partir de la p. 333.</p><ol>'+spinozaTTPIndex.map((t,i)=>'<li data-a1-spinoza-ttp-index="'+(i+1)+'">'+safe(t)+' · début p. '+spinozaTTPPages[i]+' · '+(i<15?'Lecture par passages':'Indexé')+'</li>').join('')+'</ol></div></details><h4>Assimiler · Préface et chapitres I–XV</h4>'+spinozaTTPUnits.map(([n,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ttp-unit="'+safe(n)+'"><summary>'+safe(n==='P'?'Préface':'Chapitre '+n)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+'/'+safe(s)+'" target="_blank" rel="noopener noreferrer">Saisset 1861 · pp. '+safe(p)+'</a></p></div></details>').join('')+'<h4>Ateliers d’argumentation</h4>'+spinozaTTPLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ttp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>État de lecture :</b> préface et I–XV consultés par séquences. XVI–XX et les notes marginales restent à étudier ; les rapprochements à l’Éthique sont des pistes, non une collation achevée.</p>'+spinozaTTPReligionPanel()+spinozaTTPHermeneuticsPanel()+spinozaTTPFaithPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
