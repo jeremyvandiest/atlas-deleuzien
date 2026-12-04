@@ -6092,7 +6092,7 @@
     "Comment reconstruire une philosophie par démonstration ? Où situer l’écart avec Descartes ?",
     "Appuhn, 1928 · texte par parties",
     "https://www.spinozaetnous.org/wiki/PPD",
-    "Carte-mère et 21 propositions de I annotées"
+    "Carte-mère, parties I et II annotées"
   ],
   [
     "Pensées métaphysiques",
@@ -6100,7 +6100,7 @@
     "Comment distinguer être, essence, existence, nécessité et durée ?",
     "Appuhn · texte par parties",
     "https://www.spinozaetnous.org/wiki/PM",
-    "Carte-mère et première lecture de I.6"
+    "Carte-mère, I.3 et I.6 étudiés ; extraits provisoires"
   ],
   [
     "Traité théologico-politique",
@@ -6879,7 +6879,7 @@
     "II, prop. 1–37",
     "Physique cartésienne",
     "Étendue, mouvement, repos, chocs et règles de transmission.",
-    "Structure repérée"
+    "37 propositions annotées"
   ],
   [
     "III, fragment (2 propositions)",
@@ -7039,13 +7039,295 @@
   ]
 ];
   const spinozaPMIndex=[["Être réel, forgé, de raison","Essence, existence, idée, puissance","Nécessaire, impossible, possible, contingent","Durée et temps","Opposition et ordre","Un, vrai, bien"],["Éternité","Unité","Immensité","Immutabilité","Simplicité","Vie","Entendement","Volonté","Puissance","Création","Concours divin","Âme humaine"]];
+  const spinozaPPDSecond=[
+  [
+    1,
+    "Distinguer le corps des qualités sensibles",
+    "L’exemple d’un solide réduit en poudre montre que sa résistance au toucher change alors que sa corporéité demeure. L’axiome II.2 permet de distinguer essence et propriété variable.",
+    "L’abstraction des qualités sensibles est un geste de la physique cartésienne ; elle ne nie pas leur réalité comme expériences."
+  ],
+  [
+    2,
+    "L’étendue comme essence de la matière",
+    "II.1 retire les qualités variables ; les axiomes II.2 et 7 identifient ce qui reste nécessaire au corps. Le corollaire identifie réellement espace et corps.",
+    "La notion cartésienne d’étendue corporelle ne coïncide pas sans examen avec l’attribut Étendue d’Éthique II.2."
+  ],
+  [
+    3,
+    "Le vide comme contradiction",
+    "Le vide est défini comme une extension dépourvue de corps ; II.2 rend cette définition contradictoire à l’intérieur du système.",
+    "C’est une conséquence des définitions, non une démonstration expérimentale de l’absence de vide."
+  ],
+  [
+    4,
+    "Quantité de matière et espace",
+    "Si corps et espace ne diffèrent pas réellement, une même quantité d’étendue correspond à une même quantité de matière. Le corollaire compare l’air et l’or occupant un volume égal.",
+    "La quantité cartésienne de matière n’est pas la masse de la physique contemporaine."
+  ],
+  [
+    5,
+    "Divisibilité et atomisme",
+    "La définition de l’atome exige une indivisibilité naturelle, mais II.2, l’axiome 9 et la définition 7 impliquent la divisibilité de toute étendue.",
+    "Le scolie traite des paradoxes de l’infini par la distinction cartésienne infini/indéfini ; il ne réfute pas l’atomisme scientifique moderne."
+  ],
+  [
+    6,
+    "Une même matière partout",
+    "Toute limite conçue suppose une étendue au-delà ; la matière ne possède donc pas de borne assignable par notre entendement. Le ciel et la terre relèvent d’une même matière.",
+    "Indéfini ne veut pas dire infini au sens de la définition spinoziste de Dieu. Le scolie examine Zénon et le rôle des sensations dans la recherche des causes."
+  ],
+  [
+    7,
+    "Déplacement et exclusion mutuelle",
+    "Si deux corps de même volume occupaient simultanément la place de l’un d’eux, II.4 serait contredite. Tout remplacement suppose donc un autre déplacement.",
+    "La proposition appartient à un modèle de plénitude et d’impénétrabilité."
+  ],
+  [
+    8,
+    "Le lieu abandonné",
+    "Dans le même instant où un corps se déplace, les corps voisins se rejoignent ou un autre corps remplit l’espace laissé libre. Le corollaire reconstruit ainsi un circuit de déplacements.",
+    "Le scolie refuse une explication finaliste par l’évitement du vide ; il exige une impulsion positive. Le circuit peut être sinueux."
+  ],
+  [
+    9,
+    "Section du canal et vitesse",
+    "Dans un canal rempli, des sections de tailles différentes exigent des vitesses inverses à leurs sections pour conserver le débit dans les conditions posées.",
+    "C’est un cas géométriquement idéalisé ; ne pas l’étendre sans conditions à tous les écoulements."
+  ],
+  [
+    10,
+    "Variation continue des vitesses",
+    "Un canal dont l’espace varie continûment permet de concevoir une multiplicité indéfinie de vitesses locales, par II.9 et le lemme géométrique intermédiaire.",
+    "Le modèle dépend de la géométrie du canal et de la plénitude."
+  ],
+  [
+    11,
+    "Divisions actuelles de la matière",
+    "L’axiome 16 relie la diversité simultanée des vitesses à une distinction des parties. II.10 sert donc à inférer des divisions réelles en nombre indéfini.",
+    "Distinguer divisibilité possible (II.5) et division effective dans le modèle."
+  ],
+  [
+    12,
+    "Cause générale du mouvement",
+    "Le scolie de II.11 distingue l’origine générale du mouvement et les causes particulières de ses modifications. La première relève ici de Dieu créateur.",
+    "Ne pas confondre création et causalité immanente. Le renvoi du scolie à I.17 est signalé comme problématique par une note de l’édition en ligne."
+  ],
+  [
+    13,
+    "Conservation générale",
+    "La constance de la création divine est appliquée à la quantité totale de mouvement et de repos. La preuve dépend de I.12, I.20 et II.12.",
+    "Ni cette grandeur scalaire ni sa justification théologique ne sont identiques à la conservation moderne de la quantité de mouvement vectorielle ou de l’énergie."
+  ],
+  [
+    14,
+    "Persévérer dans son état",
+    "La constance divine et l’abstraction des causes extérieures conduisent à la persistance d’un état ; le corollaire en tire la continuité du mouvement non contrarié.",
+    "Raccord important avec Pensées métaphysiques I.6 et Éthique III.6–7, sans réduire le conatus d’un individu composé à l’inertie mécanique."
+  ],
+  [
+    15,
+    "La direction rectiligne",
+    "La courbure introduit une détermination qui demande une explication supplémentaire. La proposition et son scolie cherchent à déduire la droite de la définition du mouvement.",
+    "Le scolie reconnaît une objection au raisonnement par la simplicité ; l’accord partiel avec l’inertie moderne ne valide pas toute la démonstration."
+  ],
+  [
+    16,
+    "La tangente",
+    "La pierre en mouvement circulaire sert à distinguer son trajet contraint de sa direction instantanée. Une seconde preuve recourt aux polygones inscrits.",
+    "L’argument géométrique explique une direction, pas une force mystérieuse émanant du corps."
+  ],
+  [
+    17,
+    "S’éloigner du centre",
+    "Une fois la contrainte supprimée, le trajet tangent mène à des points plus éloignés du centre. II.16 et une proposition d’Euclide sont mobilisées.",
+    "La tendance centrifuge décrite ne se confond pas avec une force radiale réelle après libération."
+  ],
+  [
+    18,
+    "Quantité conservée sans transfert",
+    "Dans le cas où le choc ne transmet pas de mouvement, II.13 empêche d’en supposer une disparition. Le raisonnement vaut symétriquement pour le repos.",
+    "Lire l’hypothèse explicite de la démonstration avant de généraliser la formulation de la proposition ; II.20 traite le transfert."
+  ],
+  [
+    19,
+    "Mouvement et détermination",
+    "Le corps peut rebondir sans rester immobile pendant un intervalle. Sa direction a changé alors que sa quantité de mouvement, au sens cartésien, reste identique.",
+    "La séparation de la direction et de la quantité scalaire structure les règles suivantes ; ce n’est pas la définition vectorielle moderne."
+  ],
+  [
+    20,
+    "Transfert",
+    "Lorsque l’un des corps entraîne l’autre, la quantité cédée correspond à la quantité acquise selon II.13.",
+    "La conservation invoquée est celle du système cartésien."
+  ],
+  [
+    21,
+    "Grandeur et quantité de mouvement",
+    "À vitesse identique, la quantité cartésienne croît avec la grandeur corporelle ; le texte raisonne à partir de deux corps égaux réunis.",
+    "La grandeur est ici liée à l’étendue, non à une mesure moderne de masse inerte."
+  ],
+  [
+    22,
+    "Vitesse et quantité de mouvement",
+    "À grandeur égale, le doublement de la vitesse est rapporté à une quantité de mouvement double. Les corollaires mettent en relation volume, rapidité et force de persistance.",
+    "Le terme force change de fonction selon le contexte ; ne pas l’identifier à la force newtonienne."
+  ],
+  [
+    23,
+    "Le changement minimal",
+    "La persistance dans l’état, établie en II.14, sert à poser une règle de moindre modification lors des rencontres.",
+    "C’est une prémisse propre à cette construction mécanique, non un principe variationnel moderne démontré."
+  ],
+  [
+    24,
+    "Règle 1 : symétrie du choc",
+    "Deux corps égaux de vitesses opposées sont supposés rebondir symétriquement. La preuve invoque leur égalité et l’opposition de direction.",
+    "Cas idéalisé ; la symétrie seule ne fixe pas tous les résultats possibles d’un choc réel."
+  ],
+  [
+    25,
+    "Règle 2 : inégalité de grandeur",
+    "Avec vitesses égales et directions opposées, le plus petit corps est supposé changer seul de direction ; II.21 sert à hiérarchiser les forces.",
+    "Cette règle n’est pas en général conforme aux lois physiques modernes."
+  ],
+  [
+    26,
+    "Quantités égales, vitesses différentes",
+    "Un corps deux fois plus grand et deux fois moins rapide est traité comme son partenaire du point de vue de la quantité cartésienne. Le résultat est déduit de II.24.",
+    "Même grandeur scalaire ne signifie pas même vitesse ni même énergie."
+  ],
+  [
+    27,
+    "Règle 3 : inégalité de vitesse",
+    "À grandeurs égales, le texte fait rebondir le plus lent et transfère vers lui une fraction du surplus de vitesse du plus rapide, pour que leurs mouvements deviennent concordants.",
+    "Le scolie et le corollaire introduisent des distinctions supplémentaires sur la détermination ; ils demandent une collation séparée."
+  ],
+  [
+    28,
+    "Règle 4 : obstacle plus grand au repos",
+    "Le corps plus petit est supposé rebondir sans déplacer le plus grand, quelle que soit sa vitesse. La démonstration compare trois issues par le moindre changement.",
+    "Exemple manifeste où les prémisses cartésiennes ne suffisent pas à une physique valide : ce résultat est incompatible avec la mécanique moderne."
+  ],
+  [
+    29,
+    "Règle 5 : obstacle plus petit au repos",
+    "Le mobile plus grand entraîne le plus petit à une vitesse commune ; le texte compare le transfert à une inversion complète de direction.",
+    "Il ne s’agit pas d’une règle générale du choc réel."
+  ],
+  [
+    30,
+    "Règle 6 : grandeurs égales, repos d’un corps",
+    "Le texte rejette le simple entraînement et le simple rebond en invoquant l’égalité des forces. Il retient un transfert partiel accompagné d’un rebond.",
+    "Le classement des issues dépend du modèle du moindre changement."
+  ],
+  [
+    31,
+    "Règle 7 : rattrapage",
+    "Deux mobiles dans une même direction peuvent être traités par comparaison de l’excès de grandeur et de l’excès de vitesse. Le texte en déduit entraînement ou rebond.",
+    "Le scolie annonce le passage des corps abstraitement isolés à leurs environnements."
+  ],
+  [
+    32,
+    "Équilibre dans un milieu",
+    "Un corps entouré d’impulsions égales dans toutes les directions demeure au repos ; une direction privilégiée contredirait la symétrie supposée.",
+    "L’équilibre des actions n’est pas identique à l’absence d’interactions."
+  ],
+  [
+    33,
+    "Une impulsion supplémentaire",
+    "Les corpuscules environnants se remplacent continuellement. Une action même très faible peut alors déterminer le déplacement du corps équilibré.",
+    "Le résultat dépend des hypothèses cartésiennes sur le milieu, notamment du rebond décrit en II.28."
+  ],
+  [
+    34,
+    "Vitesse et impulsion directrice",
+    "Les impulsions environnantes se compensent dans le modèle ; la vitesse attribuée au corps est bornée par celle de l’action extérieure supplémentaire.",
+    "La distinction entre force, quantité et vitesse doit être interprétée dans le lexique historique."
+  ],
+  [
+    35,
+    "Le rôle du milieu",
+    "La quantité de mouvement acquise est attribuée surtout aux corps environnants lorsqu’une petite action suffit à déterminer un grand corps.",
+    "Ne pas présenter cette preuve comme une théorie contemporaine de transfert d’énergie."
+  ],
+  [
+    36,
+    "La main dans un fluide",
+    "Le texte infère des conditions de mouvement des corpuscules à partir d’une main supposée pouvoir se déplacer sans résistance dans toutes les directions.",
+    "L’absence de résistance est une idéalisation ; les renvois aux règles de choc conditionnent l’inférence."
+  ],
+  [
+    37,
+    "Fluidité et dureté",
+    "La possibilité d’un déplacement sous une impulsion quelconque est rapportée à la symétrie du mouvement des particules. Le scolie distingue la fluidité de la dureté par les relations de mouvement et de repos.",
+    "Cette explication corpusculaire historique ouvre une comparaison avec la composition des individus dans Éthique II, après la proposition 13 ; elle ne s’y substitue pas."
+  ]
+];
+  const spinozaPPDSecondLabs=[
+  [
+    "Le plein est-il un fait démontré par l’expérience ?",
+    "Reconstituer II.2 → II.3 : l’impossibilité du vide découle de l’identification de matière et étendue. Si cette prémisse est contestée, la conclusion ne suit plus nécessairement. Une inférence valide et une théorie empiriquement correcte sont deux exigences."
+  ],
+  [
+    "Conservation, persistance, changement",
+    "II.12–14 fondent la conservation et la persistance sur la constance divine. II.19–23 séparent quantité, direction et changement. Repérer pourquoi II.28 dépend de cette architecture et pourquoi son résultat ne peut être repris comme loi physique actuelle."
+  ],
+  [
+    "Du corps isolé au milieu",
+    "Comparer le scolie de II.31 à II.32–37. L’objet n’est plus seulement le couple qui se heurte : les interactions environnantes entrent dans la construction. Le raccord à la théorie de l’individu composé d’Éthique II reste une comparaison à démontrer."
+  ]
+];
+  const spinozaPMFirst=[
+  [
+    1,
+    "Être réel, fiction et êtres de raison",
+    "Un outil de classement ou de mémorisation ne devient pas automatiquement un objet réel supplémentaire. Le chapitre distingue les opérations de pensée et les choses qu’elles aident à ordonner.",
+    "Extraits indexés concordants ; lecture du chapitre complet à reprendre.",
+    "https://www.caute.lautre.net/hyperspinoza/CHAPITRE-I-De-l-Etre-Reel-de-l-Etre-Forge-et-de-l-Etre-de-Raison"
+  ],
+  [
+    2,
+    "Les quatre sens de l’être",
+    "Le texte distingue l’essence comprise dans les attributs divins, la représentation dans l’idée divine, la puissance de production et l’existence effective. Ces distinctions ne valent pas de la même façon pour Dieu.",
+    "Extrait étendu consulté ; la formulation cartésienne de la création libre exige la mise en garde de Meyer. Chapitre complet à reprendre.",
+    "https://www.caute.lautre.net/hyperspinoza/CHAPITRE-II-Ce-que-c-est-que-l-Etre-de-l-Essence-l-Etre-de-l-Existence-l-Etre"
+  ],
+  [
+    3,
+    "Nécessaire, impossible, possible et contingent",
+    "Le chapitre distingue ce qui est impossible par contradiction de ce qui ne peut exister dans un ordre causal donné. La nécessité de l’essence d’une chose finie n’est pas encore la nécessité de son existence effective. Le possible désigne un cas dont la cause efficiente est connue mais dont la détermination nous échappe ; le contingent résulte d’une considération de l’essence qui laisse sa cause de côté.",
+    "Lecture ciblée du passage sur les modalités et l’ordre des causes : le texte conserve le lexique du décret divin. Comparer Court Traité I.6 et Éthique I.29, 33 et IV déf. 3–4. Exemple Atlas : comprendre la structure d’un pont n’établit pas qu’il sera construit ; il faut aussi connaître les conditions de production. Ne pas confondre possibilité logique et ignorance des causes.",
+    "https://www.spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques/Premi%C3%A8re_partie/chapitre_III"
+  ],
+  [
+    4,
+    "Durée et temps",
+    "Le temps sert à mesurer et comparer la durée des choses. Cette fonction de pensée n’est pas la durée réelle dont il permet la comparaison.",
+    "Extraits concordants ; étude intégrale de la distinction durée/éternité reportée.",
+    "https://www.caute.lautre.net/hyperspinoza/CHAPITRE-IV-De-la-duree-et-du-temps"
+  ],
+  [
+    5,
+    "Opposition, ordre et relations",
+    "Le chapitre refuse de faire de ces termes des entités supplémentaires séparées des choses qu’ils servent à distinguer et à retenir.",
+    "Extrait indexé ; il faut vérifier le développement complet avant de tirer des conséquences sur le statut ontologique de toutes les relations.",
+    "https://www.caute.lautre.net/hyperspinoza/CHAPITRE-V-De-l-Opposition-de-l-Ordre-etc"
+  ]
+];
+  function spinozaPPDSecondPanel(){
+    const groups=[[1,6,'Matière et étendue'],[7,11,'Déplacement dans le plein'],[12,17,'Conservation et direction'],[18,23,'Quantité et modification'],[24,31,'Sept règles de choc'],[32,37,'Milieu et fluidité']];
+    return '<div data-a1-spinoza-ppd-second><h4>Lecture suivie · les 37 propositions de II</h4><p>Appuhn, texte de la <a href="https://www.spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_II" target="_blank" rel="noopener noreferrer">deuxième partie</a>, consulté par fenêtres successives. Annotations des propositions et de passages démonstratifs ciblés ; pas de collation exhaustive des scolies, figures ou renvois. Il s’agit d’une physique historique et non d’un enseignement de mécanique actuelle.</p><details class="a1kant-extra" data-a1-spinoza-ppd-second-prelude><summary>Prémisses · 9 définitions, 21 axiomes et 2 lemmes initiaux</summary><div class="bodytext"><p>Le postulat demande de distinguer les perceptions claires des obscures. La définition 8 précise le transport relatif aux corps immédiatement voisins, la définition 9 les circuits de déplacements. L’axiome 2 fournit un critère d’essence, le 9 la divisibilité de l’étendue, les 19–20 les conditions du changement. Les deux lemmes initiaux relient espace et substance, puis expliquent la raréfaction par la redistribution des parties. Distinguer ces prémisses de leurs conséquences et du statut de l’étendue chez Spinoza.</p></div></details>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ppd-second-group><summary>II.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaPPDSecond.slice(a-1,b).map(([n,t,d,l])=>'<div data-a1-spinoza-ppd-second-prop="'+n+'"><p><b>II.'+n+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div>').join('')+'</div></details>').join('')+'<h4>Reconstruire les dépendances</h4>'+spinozaPPDSecondLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ppd-second-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Le fragment de III reste à lire. La collation latine, les figures, axiomes et notes demandent une passe distincte.</p></div>';
+  }
+  function spinozaPMFirstPanel(){
+    return '<div data-a1-spinoza-pm-first><h4>Première partie · reprendre les distinctions</h4><p>Le chapitre III a fait l’objet d’une lecture ciblée. Les chapitres I, II, IV et V sont documentés par des extraits indexés, leurs pages intégrales restant inaccessibles lors de cette passe. Ces quatre fiches sont provisoires.</p>'+spinozaPMFirst.map(([n,t,d,l,u])=>'<details class="a1kant-extra" data-a1-spinoza-pm-first="'+n+'"><summary>I.'+n+' · '+safe(t)+(n===3?' · Lecture ciblée':' · Extrait, provisoire')+'</summary><div class="bodytext"><p>'+safe(d)+'</p><p><b>État et limite :</b> '+safe(l)+'</p><p><a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">Source de référence</a></p></div></details>').join('')+'</div>';
+  }
   function spinozaPPDPanel(){
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère des Principes de Descartes"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Carte-mère · de la certitude à la physique</caption><thead><tr><th scope="col">Passage</th><th scope="col">Problème</th><th scope="col">Fonction</th><th scope="col">État</th></tr></thead><tbody>'+spinozaPPDMap.map(([r,t,d,s])=>'<tr data-a1-spinoza-ppd-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td><td>'+safe(s)+'</td></tr>').join('')+'</tbody></table></div>';
     const groups=[[1,4,'Cogito'],[5,7,'Existence de Dieu'],[8,12,'Substances et conservation'],[13,15,'Vérité et erreur'],[16,21,'Dieu et les corps']];
-    return '<div data-a1-spinoza-ppd><h4>Découvrir · un texte à trois niveaux</h4><p>Publié en 1663, le traité reconstruit géométriquement des thèses cartésiennes. Ne pas confondre les prémisses de Descartes, les choix de démonstration de Spinoza et ses convictions propres. La préface de Louis Meyer le demande explicitement, pour les Principes et les Pensées métaphysiques. <a href="https://www.caute.lautre.net/hyperspinoza/Preface-par-Louis-Meyer" target="_blank" rel="noopener noreferrer">Lire Meyer</a>.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ppd-prelude="meyer"><summary>Préface · pourquoi changer la forme de démonstration ?</summary><div class="bodytext"><p>Meyer distingue la découverte analytique de la présentation synthétique. Le second ordre rend visibles les dépendances entre propositions ; il répond aussi au problème pédagogique des lecteurs qui mémorisent sans pouvoir démontrer. La première partie n’est pas une reproduction complète des Principes de Descartes : elle mobilise notamment les Méditations et les Secondes Réponses.</p><p>Deux désaccords sont explicitement signalés : l’âme humaine comme substance et la volonté indépendante de l’entendement. Une troisième différence concerne la prétendue impossibilité de connaître certaines questions métaphysiques. La préface indique que la troisième partie demeure fragmentaire.</p></div></details><details class="a1kant-extra" data-a1-spinoza-ppd-prelude="intro"><summary>Introduction et prémisses · le problème cartésien</summary><div class="bodytext"><p>Le doute est un instrument destiné à isoler une certitude, non un scepticisme définitif. Sens, rêve et possibilité d’erreur sont examinés avant le cogito. Les définitions initiales précisent pensée, idée, réalité objective, substance, esprit et corps ; les axiomes I–III concernent le sujet pensant. Après I.4 sont introduits les axiomes IV–XI, notamment les degrés de réalité, la causalité et la conservation. La transcription présente des difficultés de renvoi à collationner.</p><p>Comparer ce départ au TRE : réfléchir à une idée vraie déjà donnée n’est pas le même geste que reconstruire la science à partir du doute universel. <a href="https://spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_I" target="_blank" rel="noopener noreferrer">Appuhn 1928, partie I</a>.</p></div></details><h4>Lecture suivie · les 21 propositions de I</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ppd-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaPPDProps.slice(a-1,b).map(([n,t,d,l])=>'<div data-a1-spinoza-ppd-prop="'+n+'"><p><b>I.'+n+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ppd-workshop><summary>Atelier · reconstruire la preuve I.7</summary><div class="bodytext"><p>Descartes suppose qu’une puissance capable de se conserver pourrait plus facilement se donner les perfections qui lui manquent. Spinoza objecte que l’effort nécessaire à la conservation peut mobiliser toute la puissance disponible ; le pouvoir de soulever une charge plus légère ne prouve pas qu’une puissance déjà occupée puisse l’exercer simultanément. Il demande aussi ce que signifient les degrés de difficulté.</p><p>Il substitue deux lemmes : la liaison entre degré de réalité et nécessité d’existence, puis l’implication de l’existence nécessaire par le pouvoir de se conserver. La conclusion est conservée, mais les moyens changent. Exercice : identifier la prémisse qui n’est plus utilisée et les prémisses nouvelles que la preuve requiert. Il reste à contrôler le statut de ces lemmes et tous leurs renvois sur le latin.</p></div></details><h4>Éprouver la compréhension</h4>'+spinozaPPDQuiz.slice(0,4).map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ppd-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> collation détaillée des définitions, axiomes, lemmes et notes ; lecture des 37 propositions de II et du fragment III. <a href="https://www.spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_II" target="_blank" rel="noopener noreferrer">Partie II</a> · <a href="https://www.caute.lautre.net/hyperspinoza/-Les-Principes-de-la-Philosophie-de-Descartes-" target="_blank" rel="noopener noreferrer">Plan et partie III</a>.</p></div>';
+    return '<div data-a1-spinoza-ppd><h4>Découvrir · un texte à trois niveaux</h4><p>Publié en 1663, le traité reconstruit géométriquement des thèses cartésiennes. Ne pas confondre les prémisses de Descartes, les choix de démonstration de Spinoza et ses convictions propres. La préface de Louis Meyer le demande explicitement, pour les Principes et les Pensées métaphysiques. <a href="https://www.caute.lautre.net/hyperspinoza/Preface-par-Louis-Meyer" target="_blank" rel="noopener noreferrer">Lire Meyer</a>.</p><h4>Carte-mère</h4>'+table+'<details class="a1kant-extra" data-a1-spinoza-ppd-prelude="meyer"><summary>Préface · pourquoi changer la forme de démonstration ?</summary><div class="bodytext"><p>Meyer distingue la découverte analytique de la présentation synthétique. Le second ordre rend visibles les dépendances entre propositions ; il répond aussi au problème pédagogique des lecteurs qui mémorisent sans pouvoir démontrer. La première partie n’est pas une reproduction complète des Principes de Descartes : elle mobilise notamment les Méditations et les Secondes Réponses.</p><p>Deux désaccords sont explicitement signalés : l’âme humaine comme substance et la volonté indépendante de l’entendement. Une troisième différence concerne la prétendue impossibilité de connaître certaines questions métaphysiques. La préface indique que la troisième partie demeure fragmentaire.</p></div></details><details class="a1kant-extra" data-a1-spinoza-ppd-prelude="intro"><summary>Introduction et prémisses · le problème cartésien</summary><div class="bodytext"><p>Le doute est un instrument destiné à isoler une certitude, non un scepticisme définitif. Sens, rêve et possibilité d’erreur sont examinés avant le cogito. Les définitions initiales précisent pensée, idée, réalité objective, substance, esprit et corps ; les axiomes I–III concernent le sujet pensant. Après I.4 sont introduits les axiomes IV–XI, notamment les degrés de réalité, la causalité et la conservation. La transcription présente des difficultés de renvoi à collationner.</p><p>Comparer ce départ au TRE : réfléchir à une idée vraie déjà donnée n’est pas le même geste que reconstruire la science à partir du doute universel. <a href="https://spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_I" target="_blank" rel="noopener noreferrer">Appuhn 1928, partie I</a>.</p></div></details><h4>Lecture suivie · les 21 propositions de I</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ppd-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaPPDProps.slice(a-1,b).map(([n,t,d,l])=>'<div data-a1-spinoza-ppd-prop="'+n+'"><p><b>I.'+n+' · '+safe(t)+'</b></p><p>'+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ppd-workshop><summary>Atelier · reconstruire la preuve I.7</summary><div class="bodytext"><p>Descartes suppose qu’une puissance capable de se conserver pourrait plus facilement se donner les perfections qui lui manquent. Spinoza objecte que l’effort nécessaire à la conservation peut mobiliser toute la puissance disponible ; le pouvoir de soulever une charge plus légère ne prouve pas qu’une puissance déjà occupée puisse l’exercer simultanément. Il demande aussi ce que signifient les degrés de difficulté.</p><p>Il substitue deux lemmes : la liaison entre degré de réalité et nécessité d’existence, puis l’implication de l’existence nécessaire par le pouvoir de se conserver. La conclusion est conservée, mais les moyens changent. Exercice : identifier la prémisse qui n’est plus utilisée et les prémisses nouvelles que la preuve requiert. Il reste à contrôler le statut de ces lemmes et tous leurs renvois sur le latin.</p></div></details><h4>Éprouver la compréhension</h4>'+spinozaPPDQuiz.slice(0,4).map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ppd-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> collation détaillée des définitions, axiomes, lemmes et notes ; lecture du fragment III. Les 37 propositions de II sont annotées ci-dessous. <a href="https://www.spinozaetnous.org/wiki/Principes_de_la_philosophie_de_Descartes/Partie_II" target="_blank" rel="noopener noreferrer">Partie II</a> · <a href="https://www.caute.lautre.net/hyperspinoza/-Les-Principes-de-la-Philosophie-de-Descartes-" target="_blank" rel="noopener noreferrer">Plan et partie III</a>.</p>'+spinozaPPDSecondPanel()+'</div>';
   }
   function spinozaPMPanel(){
-    return '<div data-a1-spinoza-pm><h4>Découvrir · distinguer les choses et les opérations de pensée</h4><p>Les Pensées métaphysiques forment un appendice de l’ouvrage de 1663, mais leur organisation appelle une lecture autonome. La mise en garde de Meyer vaut également ici. <a href="https://spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques" target="_blank" rel="noopener noreferrer">Table et chapitres, Appuhn</a>.</p><h4>Carte-mère · les 18 chapitres</h4><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte des Pensées métaphysiques"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>De l’être à Dieu et à l’âme</caption><thead><tr><th scope="col">Partie</th><th scope="col">Chapitre</th><th scope="col">État</th></tr></thead><tbody>'+spinozaPMIndex.map((p,i)=>p.map((t,j)=>'<tr data-a1-spinoza-pm-index="'+(i+1)+'-'+(j+1)+'"><th scope="row">'+(i===0?'I':'II')+'.'+(j+1)+'</th><td>'+safe(t)+'</td><td>'+(i===0&&j===5?'Première lecture':'Plan vérifié')+'</td></tr>').join('')).join('')+'</tbody></table></div><details class="a1kant-extra" data-a1-spinoza-pm-unit="1-6"><summary>I.6 · L’un, le vrai et le bien</summary><div class="bodytext"><p><b>Problème :</b> ces trois termes ajoutent-ils des propriétés réelles à tout être ? Le chapitre refuse cette manière de traiter les transcendantaux scolastiques. L’unité relève de l’opération de distinction ; le vrai concerne l’idée et non la chose inerte ; le bon qualifie une relation d’utilité.</p><p><b>Reconstruction :</b> distinguer une chose de sa tendance à persévérer ne revient pas à distinguer deux réalités. Si cette tendance était une entité supplémentaire, il faudrait encore lui attribuer une tendance propre, et ainsi indéfiniment. Le mouvement fournit l’exemple physique de cette difficulté.</p><p><b>Limite :</b> rapprocher du Court Traité I.10 et de l’Éthique III.6–7 et IV préface, sans confondre le cadre cartésien de la conservation divine et la démonstration du conatus. <a href="https://spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques/Premi%C3%A8re_partie/chapitre_VI" target="_blank" rel="noopener noreferrer">Lire I.6</a>.</p></div></details><details class="a1kant-question" data-a1-spinoza-pm-quiz><summary>'+safe(spinozaPPDQuiz[4][0])+'</summary><p>'+safe(spinozaPPDQuiz[4][1])+'</p></details><p>Le sommaire est vérifié ; seule I.6 a fait l’objet d’une lecture développée. Plusieurs pages de l’édition en ligne ont renvoyé une erreur serveur. Il faut reprendre I.1–5 et les douze chapitres de II depuis une source exploitable.</p></div>';
+    return '<div data-a1-spinoza-pm><h4>Découvrir · distinguer les choses et les opérations de pensée</h4><p>Les Pensées métaphysiques forment un appendice de l’ouvrage de 1663, mais leur organisation appelle une lecture autonome. La mise en garde de Meyer vaut également ici. <a href="https://spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques" target="_blank" rel="noopener noreferrer">Table et chapitres, Appuhn</a>.</p><h4>Carte-mère · les 18 chapitres</h4><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte des Pensées métaphysiques"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>De l’être à Dieu et à l’âme</caption><thead><tr><th scope="col">Partie</th><th scope="col">Chapitre</th><th scope="col">État</th></tr></thead><tbody>'+spinozaPMIndex.map((p,i)=>p.map((t,j)=>'<tr data-a1-spinoza-pm-index="'+(i+1)+'-'+(j+1)+'"><th scope="row">'+(i===0?'I':'II')+'.'+(j+1)+'</th><td>'+safe(t)+'</td><td>'+(i===0?(j===5?'Première lecture':j===2?'Lecture ciblée':'Extrait provisoire'):'Plan vérifié')+'</td></tr>').join('')).join('')+'</tbody></table></div><details class="a1kant-extra" data-a1-spinoza-pm-unit="1-6"><summary>I.6 · L’un, le vrai et le bien</summary><div class="bodytext"><p><b>Problème :</b> ces trois termes ajoutent-ils des propriétés réelles à tout être ? Le chapitre refuse cette manière de traiter les transcendantaux scolastiques. L’unité relève de l’opération de distinction ; le vrai concerne l’idée et non la chose inerte ; le bon qualifie une relation d’utilité.</p><p><b>Reconstruction :</b> distinguer une chose de sa tendance à persévérer ne revient pas à distinguer deux réalités. Si cette tendance était une entité supplémentaire, il faudrait encore lui attribuer une tendance propre, et ainsi indéfiniment. Le mouvement fournit l’exemple physique de cette difficulté.</p><p><b>Limite :</b> rapprocher du Court Traité I.10 et de l’Éthique III.6–7 et IV préface, sans confondre le cadre cartésien de la conservation divine et la démonstration du conatus. <a href="https://spinozaetnous.org/wiki/Pens%C3%A9es_m%C3%A9taphysiques/Premi%C3%A8re_partie/chapitre_VI" target="_blank" rel="noopener noreferrer">Lire I.6</a>.</p></div></details><details class="a1kant-question" data-a1-spinoza-pm-quiz><summary>'+safe(spinozaPPDQuiz[4][0])+'</summary><p>'+safe(spinozaPPDQuiz[4][1])+'</p></details><p>Le sommaire est vérifié. I.6 est approfondi ; I.3 est étudié par passages. Les extraits de I.1, I.2, I.4 et I.5 restent provisoires à cause des erreurs d’accès. Les douze chapitres de II restent à étudier.</p>'+spinozaPMFirstPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
