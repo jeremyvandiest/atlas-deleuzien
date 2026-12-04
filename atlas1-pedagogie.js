@@ -6084,7 +6084,7 @@
     "Comment la connaissance de Dieu et de la Nature transforme-t-elle la manière de vivre ?",
     "Janet, 1878 · table et chapitres accessibles",
     "https://fr.wikisource.org/wiki/Court_Traité",
-    "Carte-mère, partie I et II.1–18 disponibles"
+    "Lecture suivie des 36 chapitres et appendices disponible"
   ],
   [
     "Principes de la philosophie de Descartes",
@@ -6250,19 +6250,19 @@
     "II, 19–26",
     "Béatitude et liberté",
     "Examiner la transformation par la connaissance, la régénération, l’immortalité et la liberté.",
-    "Plan vérifié"
+    "Lecture approfondie"
   ],
   [
     "Appendice I",
     "Substance",
     "Reprendre certains fondements par axiomes et propositions.",
-    "Plan vérifié"
+    "Lecture approfondie"
   ],
   [
     "Appendice II",
     "Âme humaine",
     "Revenir à la constitution de l’âme et son rapport au corps.",
-    "Plan vérifié"
+    "Lecture approfondie"
   ]
 ];
   const spinozaCTTOC=[["Existence de Dieu","Nature de Dieu","Dieu comme cause universelle","Nécessité de l’action divine","Providence","Prédestination","Propriétés et attributs","Nature naturante","Nature naturée","Bien et mal"],["Opinion, croyance et connaissance","Distinction des connaissances","Passions issues de l’opinion","Effets de la croyance","Amour","Haine","Joie et affects associés (titre Janet : désir et joie)","Estime et mépris","Espérance, crainte et affects associés","Remords et repentir","Raillerie et plaisanterie","Honneur, honte et pudeur","Bienveillance, gratitude et ingratitude","Regret","Vrai et faux","Volonté","Volonté et désir","Utilité de la doctrine","Béatitude","Confirmation du chapitre précédent","Raison","Vraie connaissance et régénération","Immortalité de l’âme","Amour de Dieu pour l’homme","Démons","Vraie liberté"]];
@@ -6649,12 +6649,188 @@
     const base='https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Seconde_partie/';
     const groups=[['La constitution humaine et la connaissance',0,5],['L’amour et les passions',5,15],['Vérité, volonté, désir et utilité',15,19]];
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Modes de connaissance et affects"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Connaissance et effets affectifs (II.1–2)</caption><thead><tr><th scope="col">Genre</th><th scope="col">Opération</th><th scope="col">Effet selon le texte</th></tr></thead><tbody>'+spinozaCTKnowledge.map(([a,b,c])=>'<tr data-a1-spinoza-ct-knowledge><th scope="row">'+safe(a)+'</th><td>'+safe(b)+'</td><td>'+safe(c)+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-spinoza-ct-second><h4>Assimiler · Partie II, préface et chapitres I–XVIII</h4><p>Lecture de Janet 1878, pp. 49–97. La carte suivante exprime les distinctions du Court Traité, et non une transposition de l’Éthique. Les trois genres comprennent quatre procédés parce que le ouï-dire et l’expérience sont regroupés sous l’opinion.</p>'+table+groups.map(([t,a,b])=>'<details class="a1kant-extra" data-a1-spinoza-ct-second-group><summary>'+safe(t)+'</summary><div class="bodytext">'+spinozaCTSecond.slice(a,b).map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-second-unit="'+safe(r)+'"><summary>'+safe(r==='P'?'Préface':'II.'+r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+(s==='Préface'?'Pr%C3%A9face':'Chapitre_'+safe(s))+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'</div></details>').join('')+'<h4>Éprouver la compréhension · Partie II</h4>'+spinozaCTSecondQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-second-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Les chapitres XIX–XXVI et les deux appendices restent à approfondir. Les références à l’Éthique sont des pistes de comparaison, non une collation démonstrative achevée.</p></div>';
+    return '<div data-a1-spinoza-ct-second><h4>Assimiler · Partie II, préface et chapitres I–XVIII</h4><p>Lecture de Janet 1878, pp. 49–97. La carte suivante exprime les distinctions du Court Traité, et non une transposition de l’Éthique. Les trois genres comprennent quatre procédés parce que le ouï-dire et l’expérience sont regroupés sous l’opinion.</p>'+table+groups.map(([t,a,b])=>'<details class="a1kant-extra" data-a1-spinoza-ct-second-group><summary>'+safe(t)+'</summary><div class="bodytext">'+spinozaCTSecond.slice(a,b).map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-second-unit="'+safe(r)+'"><summary>'+safe(r==='P'?'Préface':'II.'+r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+(s==='Préface'?'Pr%C3%A9face':'Chapitre_'+safe(s))+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'</div></details>').join('')+'<h4>Éprouver la compréhension · Partie II</h4>'+spinozaCTSecondQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-second-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>La lecture des chapitres XIX–XXVI et des deux appendices se poursuit dans le panneau suivant. Les références à l’Éthique sont des pistes de comparaison, non une collation démonstrative achevée.</p></div>';
+  }
+  const spinozaCTFinal=[
+  [
+    "19",
+    "Béatitude et union de l’âme et du corps",
+    "Pourquoi l’analyse des passions doit-elle revenir à la constitution du corps ?",
+    "Spinoza distingue les effets propres de l’étendue (mouvement et repos) et de la pensée (représentations et affects). Il cherche ensuite à expliquer leur rapport dans l’individu humain.",
+    "Le corps est le premier objet perçu et aimé. Le texte soutient que l’âme ne crée pas le mouvement mais peut en modifier la direction dans les esprits animaux. L’union avec un objet plus parfait doit permettre de déplacer l’attachement premier au corps.",
+    "Ce modèle d’interaction ne correspond pas à Éthique III, 2, qui exclut la détermination du corps par l’esprit et inversement. Les esprits animaux appartiennent à une physiologie historique, non validée aujourd’hui. Ne pas transformer l’affranchissement du corps en prescription de négligence corporelle.",
+    "97–105",
+    "XIX"
+  ],
+  [
+    "20",
+    "Trois objections sur les rapports psychocorporels",
+    "Comment une modification du corps peut-elle changer une tristesse ?",
+    "Le chapitre répond à trois objections : soulagement par des moyens corporels, impossibilité de mouvoir les autres corps par la pensée, production apparente du repos par l’âme.",
+    "La première réponse distingue perception corporelle et évaluation ; la deuxième limite l’action supposée de l’âme à son propre corps ; la troisième explique indirectement le repos par les échanges entre corps. Le texte oppose aussi un soulagement temporaire et un changement d’attachement.",
+    "La distinction entre soulagement et transformation de la connaissance n’est pas une opposition entre soin corporel et soin psychique. Le modèle des esprits animaux demeure une difficulté historique. Les développements signalés MS ne sont pas automatiquement des formulations de Spinoza.",
+    "105–109",
+    "XX"
+  ],
+  [
+    "21",
+    "Les limites de la raison",
+    "Pourquoi savoir ce qui est favorable ne suffit-il pas toujours à agir ?",
+    "La raison peut vaincre une opinion reçue par ouï-dire, mais se révèle parfois moins puissante qu’une inclination ancrée dans une expérience directe.",
+    "Le chapitre reprend la règle de trois : la saisie de la proportion possède une puissance différente de celle d’un raisonnement sur la règle. De même, un amour plus puissant peut remplacer le premier, alors que le désir issu du seul raisonnement n’y suffit pas nécessairement.",
+    "La note finale de Janet explicite cette reconstruction ; elle n’est pas de Spinoza. La distinction immédiat/médiat ne signifie pas que toute expérience vive soit vraie. Rapprocher d’Éthique IV, 7 et 14, sans assimiler leurs mécanismes.",
+    "109–110",
+    "XXI"
+  ],
+  [
+    "22",
+    "Connaissance vraie et régénération",
+    "Comment l’union avec Dieu peut-elle transformer la manière d’exister ?",
+    "Le dernier procédé de connaissance doit être immédiat : Dieu est le principe de l’intelligibilité des choses et ne dépend pas d’un intermédiaire plus fondamental que lui.",
+    "Le corps et son idée ne se comprennent pas indépendamment de leur cause. L’union par la connaissance de cette cause produit un amour dont les effets diffèrent de ceux de l’attachement au corps. Spinoza désigne cette transformation comme une seconde génération.",
+    "L’immédiateté ne garantit pas ici une connaissance exhaustive : le chapitre admet une connaissance de Dieu dans une certaine mesure. Le langage de régénération et l’opposition esprit/chair restent à interpréter ; ne pas en faire une doctrine de séparation de deux substances. Comparer Éthique II, 47 et V, 25–36.",
+    "111–114",
+    "XXII"
+  ],
+  [
+    "23",
+    "Immortalité de l’âme",
+    "Que signifie la permanence de l’esprit si celui-ci est l’idée d’une chose ?",
+    "Le texte oppose deux cas : l’âme unie seulement à un corps périssable et l’âme unie à un objet immuable.",
+    "La permanence est rapportée à la permanence de la cause dont l’idée dépend. Une chose ne peut s’attribuer à elle-même son existence ou sa destruction si elle n’est pas sa propre cause. L’argument prolonge la théorie de l’union par l’amour.",
+    "Ne pas transformer l’argument en preuve de survie de la personnalité, des souvenirs ou d’une conscience après la mort. Le rapport entre l’immortalité du Court Traité et l’éternité d’Éthique V, 21–23 exige une confrontation spécifique.",
+    "114–115",
+    "XXIII"
+  ],
+  [
+    "24",
+    "Amour de Dieu, lois et connaissance",
+    "Pourquoi Dieu n’aime-t-il pas comme un individu qui répond à un autre ?",
+    "Une réciprocité affective supposerait que Dieu soit modifié par une cause extérieure. Le texte refuse cette hypothèse, sans poser une séparation entre Dieu et les hommes.",
+    "Il distingue les lois naturelles, auxquelles aucun événement ne peut déroger, des prescriptions humaines, qui peuvent être enfreintes. Enfin, il refuse de fonder la première connaissance de Dieu sur des paroles ou des signes dont il faudrait déjà comprendre la signification.",
+    "Le passage emploie aussi un langage de finalités et d’instrumentalité à comparer avec l’appendice d’Éthique I. L’exemple des abeilles n’établit pas une finalité cosmique démontrée. Comparer Éthique V, 17–19 et 35–36 ainsi que TTP, chap. IV.",
+    "115–119",
+    "XXIV"
+  ],
+  [
+    "25",
+    "Les démons et l’explication des passions",
+    "Pourquoi une puissance absolument mauvaise serait-elle contradictoire ?",
+    "Un être totalement extérieur et contraire à la Nature infinie n’aurait aucune réalité. Le texte examine aussi l’hypothèse d’un être pensant entièrement privé de perfection.",
+    "La durée et la stabilité sont rapportées à la perfection et à la dépendance envers Dieu. L’explication des passions donnée auparavant rend en outre inutile l’hypothèse de démons qui les produiraient.",
+    "Ne pas confondre l’absence d’un principe métaphysique du mal avec la négation des dommages réels. Le raisonnement de ce chapitre est métaphysique et explicatif, pas une enquête empirique sur le surnaturel.",
+    "119–120",
+    "XXV"
+  ],
+  [
+    "26",
+    "La vraie liberté",
+    "Quel rapport entre agir par une cause interne et communiquer des idées vraies à autrui ?",
+    "Cinq propositions organisent l’argument sur activité, destruction, causes externes et cause immanente. Le texte en déduit une conception de la liberté liée à la puissance du vrai entendement.",
+    "La permanence de l’effet est rattachée à sa cause immanente. L’activité se mesure au degré d’union avec Dieu ; une action envers autrui prend une valeur supérieure lorsqu’elle permet une communauté de connaissance et de désir. La liberté désigne une activité stable de l’intellect, et non une indétermination du choix.",
+    "Le texte défend une liberté soustraite aux causes externes dans un sens fort. Il faut la confronter à la finitude et à la dépendance externe analysées dans Éthique IV. Le conseil de prudence final concerne la communication dans le contexte historique du traité, non le secret comme valeur absolue.",
+    "120–125",
+    "XXVI"
+  ],
+  [
+    "A1",
+    "Substance : première forme géométrique",
+    "Comment passer d’une argumentation suivie à un réseau explicite de dépendances démonstratives ?",
+    "Sept axiomes, quatre propositions et un corollaire reprennent les questions de la distinction des substances, de leur causalité, de leur infinité et de leur existence.",
+    "Axiomes I, II et IV → proposition I (distinction réelle et absence d’attribut partagé) ; I et axiome V → II (impossibilité de produire une autre substance) ; II et axiome VI → III (infinité) ; I–III et axiome III → IV (existence par soi). Le corollaire rapporte l’ensemble à la Nature infinie.",
+    "La numérotation des axiomes et propositions ne coïncide pas avec celle d’Éthique I. La proposition I de Janet contient une formulation dont la relation à sa démonstration appelle un examen ; ne pas lisser la distinction entre substances de même attribut et pluralité de substances. Lire aussi la note du traducteur sur la forme géométrique.",
+    "126–128",
+    "appendice"
+  ],
+  [
+    "A2",
+    "Âme humaine : idée, corps et sensation",
+    "Pourquoi l’âme n’est-elle ni l’attribut Pensée ni le corps dont elle est l’idée ?",
+    "L’âme est étudiée comme idée d’un objet existant ; les autres opérations mentales présupposent cette modification première. Le texte généralise le rapport idée/objet au-delà des seuls modes de l’étendue.",
+    "Pour le cas humain, le corps est défini par une proportion de mouvement et de repos. Les variations et leur distribution dans les parties du corps sont mises en rapport avec la diversité des sensations. Le texte revient enfin à la réflexion, à la connaissance de Dieu et à l’immortalité.",
+    "Les notes de Janet signalent des différences entre manuscrits A et B et un passage obscur sur les essences et les idées ; la citation de Sigwart est un commentaire, pas un fragment de Spinoza. La théorie physique est historique. Raccords : Éthique II, 11–13, physique après II, 13 et II, 19–23.",
+    "129–134",
+    "appendice"
+  ]
+];
+  const spinozaCTFinalQuiz=[
+  [
+    "Pourquoi le Court Traité ne doit-il pas être présenté comme un exposé achevé du parallélisme ?",
+    "II.19–20 attribue encore à l’âme un pouvoir de changer la direction du mouvement corporel ; Éthique III, 2 exclut cette détermination entre attributs."
+  ],
+  [
+    "Une expérience agréable est-elle supérieure à une démonstration parce qu’elle est agréable ?",
+    "Non. II.21–22 distingue la puissance affective d’une expérience et la connaissance immédiate vraie ; la vivacité d’un vécu n’est pas un critère suffisant de vérité."
+  ],
+  [
+    "Que signifie régénération dans le raisonnement ?",
+    "Une transformation des effets de la connaissance et de l’amour, rapportée à l’union avec Dieu ; ce n’est ni une naissance biologique ni une technique de développement personnel."
+  ],
+  [
+    "Éternité et survie de la mémoire sont-elles synonymes ?",
+    "Non. II.23 rapporte la permanence à la nature de l’objet et de la cause. Il faut confronter cette thèse à Éthique V, sans en tirer une preuve de survie autobiographique."
+  ],
+  [
+    "Peut-on transgresser une loi de la Nature comme une loi civile ?",
+    "Non dans II.24 : la première décrit une nécessité, la seconde est une prescription que des êtres humains peuvent enfreindre."
+  ],
+  [
+    "Pourquoi la dernière définition de la liberté ne contredit-elle pas simplement la nécessité ?",
+    "La liberté tient au genre de cause dont une activité dépend, non à une absence de cause. Reste la question de la dépendance inévitable des êtres finis."
+  ],
+  [
+    "Quelle différence entre la substance et l’âme humaine dans les appendices ?",
+    "La substance est examinée dans son indépendance ; l’âme est un mode de la pensée, déterminé comme idée d’un objet. L’attribut et son mode ne sont pas interchangeables."
+  ]
+];
+  const spinozaCTTensions=[
+  [
+    "Corps et esprit",
+    "II.19–20 ; appendice II",
+    "Éthique II, 7 et III, 2",
+    "L’interaction directionnelle est à distinguer de la causalité sous chaque attribut."
+  ],
+  [
+    "Raison et affect",
+    "II.21–22",
+    "Éthique IV, 7, 14 ; V, 25–27",
+    "Distinguer puissance du vécu, connaissance vraie et activité."
+  ],
+  [
+    "Immortalité et éternité",
+    "II.23, 26 ; appendice II",
+    "Éthique V, 21–23, 29–31",
+    "Ne pas assimiler éternité à prolongement de la durée personnelle."
+  ],
+  [
+    "Dieu et les lois",
+    "II.24",
+    "Éthique I, appendice ; V, 17–19 ; TTP IV",
+    "Refus d’un Dieu affectivement réactif ; langage de finalité à interroger."
+  ],
+  [
+    "Liberté et finitude",
+    "II.26",
+    "Éthique I, déf. 7 ; IV, 3–4 ; V",
+    "Cause interne, dépendance naturelle, activité et limites de l’être fini."
+  ],
+  [
+    "Démonstration",
+    "Appendice I",
+    "Éthique I, déf., axiomes et prop. 1–15",
+    "Comparer les prémisses et les dépendances, pas seulement la forme géométrique."
+  ]
+];
+  function spinozaCTFinalPanel(){
+    const base='https://fr.wikisource.org/wiki/Court_Trait%C3%A9/';
+    const render=([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-final-unit="'+safe(r)+'"><summary>'+safe(r.startsWith('A')?'Appendice '+r.slice(1):'II.'+r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+base+(s==='appendice'?'Appendice':'Seconde_partie/Chapitre_'+safe(s))+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>';
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Questions de confrontation avec l’Éthique"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Six questions de confrontation — pistes de travail</caption><thead><tr><th scope="col">Problème</th><th scope="col">Court Traité</th><th scope="col">Éthique et autres textes</th><th scope="col">Distinction</th></tr></thead><tbody>'+spinozaCTTensions.map(([t,a,b,d])=>'<tr data-a1-spinoza-ct-tension><th scope="row">'+safe(t)+'</th><td>'+safe(a)+'</td><td>'+safe(b)+'</td><td>'+safe(d)+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-spinoza-ct-final><h4>Assimiler · II.19–26 et les deux appendices</h4><p>Lecture de Janet 1878, pp. 97–134. Les huit derniers chapitres reviennent sur les causes des passions, le pouvoir de la raison et la définition de la liberté. Les appendices reprennent la substance et l’âme. Chaque commentaire est une reconstruction éditoriale ; les notes MS, P. J. et les variantes ne sont pas assimilées au texte principal.</p><details class="a1kant-extra" data-a1-spinoza-ct-final-group="chapters"><summary>Béatitude, régénération, immortalité et liberté · huit chapitres</summary><div class="bodytext">'+spinozaCTFinal.slice(0,8).map(render).join('')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ct-final-group="appendices"><summary>Les deux appendices · substance et âme humaine</summary><div class="bodytext">'+spinozaCTFinal.slice(8).map(render).join('')+'</div></details><h4>Éprouver la compréhension · aboutissement</h4>'+spinozaCTFinalQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-final-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<h4>Confronter sans confondre</h4>'+table+'<p>Les 36 chapitres, deux dialogues, la préface et les deux appendices ont maintenant une unité de lecture. La couverture structurelle ne garantit pas une collation des témoins, une analyse de chaque note ni la validation de toutes les démonstrations de l’Éthique. Les six questions de confrontation sont un programme explicite.</p></div>';
   }
   function spinozaCTPanel(){
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte-mère du Court traité"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Carte-mère : de la Nature à la liberté</caption><thead><tr><th scope="col">Passages</th><th scope="col">Problème</th><th scope="col">Fonction dans l’œuvre</th><th scope="col">État de lecture</th></tr></thead><tbody>'+spinozaCTMap.map(([r,t,d,s])=>'<tr data-a1-spinoza-ct-map><th scope="row">'+safe(r)+'</th><td>'+safe(t)+'</td><td>'+safe(d)+'</td><td>'+safe(s)+'</td></tr>').join('')+'</tbody></table></div>';
     const toc=spinozaCTTOC.map((part,p)=>'<details class="a1kant-extra" data-a1-spinoza-ct-toc="'+(p+1)+'"><summary>Partie '+(p+1)+' · '+part.length+' chapitres</summary><div class="bodytext">'+(p===1?'<p>Préface</p>':'')+'<ol>'+part.map((t,i)=>'<li data-a1-spinoza-ct-chapter-index="'+(p+1)+'-'+(i+1)+'">'+safe(t)+(p===0&&i===1?' <span>— suivie des deux dialogues</span>':'')+'</li>').join('')+'</ol></div></details>').join('');
-    return '<div data-a1-spinoza-ct><h4>Découvrir · une ontologie qui engage notre manière de vivre</h4><p>Le texte demande comment un être humain, qui appartient à la Nature, peut parvenir à une connaissance et à une manière d’exister plus libres. Il ne commence donc pas par une morale faite de commandements. Il commence par les rapports de dépendance qui constituent le réel.</p><p><b>État du texte :</b> l’original latin est perdu ; les témoins conservés sont néerlandais. La lecture de la première partie se fonde ici sur la traduction de Paul Janet (1878, pp. 3–48), dialogues inclus dans I.2. Les remarques signalées MS dans cette traduction sont des notes manuscrites, dont Janet lui-même questionne l’attribution ; P. J. désigne les interventions du traducteur. <a href="https://www.kb.nl/en/discover-admire/masterpieces/korte-verhandeling-spinoza" target="_blank" rel="noopener noreferrer">Notice du manuscrit 75 G 15</a>. Les titres courts et exemples Atlas sont éditoriaux.</p><h4>Carte-mère de l’œuvre</h4>'+table+toc+'<p>Deux appendices : substance, âme humaine. La carte et l’index donnent la structure complète ; la partie I, la préface et les chapitres II.1–18 sont approfondis dans cette version.</p><h4>Assimiler · Partie I, les dix chapitres et deux dialogues</h4>'+spinozaCTChapters.map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-unit="'+safe(r)+'"><summary>'+safe(r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Premi%C3%A8re_partie/Chapitre_'+safe(s)+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'<h4>Éprouver la compréhension</h4>'+spinozaCTQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> lecture des chapitres II.19–26, puis des deux appendices ; collation des variantes et des notes, confrontation démonstrative à l’Éthique et révision transversale. Les rapprochements proposés sont des pistes, non des démonstrations déjà vérifiées dans leur détail.</p>'+spinozaCTSecondPanel()+'</div>';
+    return '<div data-a1-spinoza-ct><h4>Découvrir · une ontologie qui engage notre manière de vivre</h4><p>Le texte demande comment un être humain, qui appartient à la Nature, peut parvenir à une connaissance et à une manière d’exister plus libres. Il ne commence donc pas par une morale faite de commandements. Il commence par les rapports de dépendance qui constituent le réel.</p><p><b>État du texte :</b> l’original latin est perdu ; les témoins conservés sont néerlandais. La lecture de la première partie se fonde ici sur la traduction de Paul Janet (1878, pp. 3–48), dialogues inclus dans I.2. Les remarques signalées MS dans cette traduction sont des notes manuscrites, dont Janet lui-même questionne l’attribution ; P. J. désigne les interventions du traducteur. <a href="https://www.kb.nl/en/discover-admire/masterpieces/korte-verhandeling-spinoza" target="_blank" rel="noopener noreferrer">Notice du manuscrit 75 G 15</a>. Les titres courts et exemples Atlas sont éditoriaux.</p><h4>Carte-mère de l’œuvre</h4>'+table+toc+'<p>Deux appendices : substance, âme humaine. La carte et l’index donnent la structure complète ; les 36 chapitres, les dialogues, la préface et les deux appendices disposent chacun d’une unité de lecture approfondie.</p><h4>Assimiler · Partie I, les dix chapitres et deux dialogues</h4>'+spinozaCTChapters.map(([r,t,q,d,m,l,p,s])=>'<details class="a1kant-extra" data-a1-spinoza-ct-unit="'+safe(r)+'"><summary>'+safe(r)+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Problème :</b> '+safe(q)+'</p><p><b>Comprendre :</b> '+safe(d)+'</p><p><b>Reconstruction :</b> '+safe(m)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="https://fr.wikisource.org/wiki/Court_Trait%C3%A9/Premi%C3%A8re_partie/Chapitre_'+safe(s)+'" target="_blank" rel="noopener noreferrer">Janet 1878 · '+safe(p)+'</a></p></div></details>').join('')+'<h4>Éprouver la compréhension</h4>'+spinozaCTQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ct-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Suite :</b> collation des variantes et des notes, confrontation démonstrative à l’Éthique et révision transversale. Les rapprochements proposés sont des pistes, non des démonstrations déjà vérifiées dans leur détail.</p>'+spinozaCTSecondPanel()+spinozaCTFinalPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
