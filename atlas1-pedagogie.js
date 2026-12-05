@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, I–III couvertes en propositions ; définitions finales de III ouvertes"
+    "Carte-mère, I–III : propositions et définitions étudiées"
   ],
   [
     "Traité politique",
@@ -8088,7 +8088,7 @@
     "De l’origine et de la nature des affections",
     "Conatus, activité et passivité, vie affective",
     "Comment se forment nos désirs et nos affects ?",
-    "III.1–59, préface et prémisses étudiées ; définitions finales ouvertes"
+    "III.1–59, préface, prémisses et définitions finales étudiées"
   ],
   [
     "IV",
@@ -9337,7 +9337,7 @@
     [
       "Définitions finales",
       "48 définitions et définition générale",
-      "À étudier"
+      "Annotées"
     ]
   ],
   "preface": [
@@ -9897,6 +9897,30 @@
     [
       "III.27 et III.59 : deux manières d’aider",
       "Comparer l’effort de secourir un semblable par commisération et le désir rationnel d’aider par générosité. Un même geste observable ne prouve pas une même causalité. Préparer IV.50."
+    ],
+    [
+      "DA.1–3 : désir et passage",
+      "Distinguer un appétit non conscient, sa prise de conscience et la variation effective de puissance. Comparer III.9 et DA.1, puis III.11 et DA.2–3."
+    ],
+    [
+      "DA.12–15 : incertitude et certitude",
+      "Imaginer une réponse dont on ignore encore le contenu. Reconstruire espoir et crainte puis disparition du doute. Distinguer certitude rationnelle et absence de doute (II.49 sc.)."
+    ],
+    [
+      "DA.18, 24, 35 et III.59 : aider",
+      "Distinguer tristesse imitée, amour du bien d’autrui, désir de secourir et générosité rationnelle. Le même acte ne suffit pas à identifier sa cause."
+    ],
+    [
+      "DA.25–31 : quatre rapports à soi",
+      "Comparer joie de comprendre une capacité, joie d’être loué, surestimation et tristesse comparative. Identifier la source de chaque affect."
+    ],
+    [
+      "DA.39–42 : crainte, peur et inhibition",
+      "Séparer une tristesse sous incertitude, un choix du moindre mal, une comparaison sociale et un conflit qui empêche d’agir."
+    ],
+    [
+      "Définition générale : lire les trois clauses",
+      "À partir d’une rencontre, distinguer la confusion de l’idée, la variation effective du corps et l’orientation du désir. Pourquoi la formule ne définit-elle pas la joie active ?"
     ]
   ],
   "genesis": [
@@ -9978,6 +10002,385 @@
       "Désirs issus de la raison",
       "Force d’âme, non simple volonté."
     ]
+  ],
+  "affectDefs": [
+    [
+      1,
+      "Désir",
+      "III.6–9, II.23",
+      "Essence en tant que déterminée à agir par une disposition donnée.",
+      "Inclut les appétits conscients ou non ; la définition finale élargit la formule du scolie III.9."
+    ],
+    [
+      2,
+      "Joie",
+      "III.11 sc.",
+      "Transition qui accroît la puissance.",
+      "Ni état fixe ni perfection possédée ; peut être active (III.58)."
+    ],
+    [
+      3,
+      "Tristesse",
+      "III.11 sc., III.59",
+      "Transition qui diminue la puissance.",
+      "Processus réel, non simple privation ; jamais active au sens technique."
+    ],
+    [
+      4,
+      "Étonnement",
+      "II.18 sc., III.52",
+      "Fixation sur une image nouvelle non reliée à d’autres.",
+      "Spinoza ne le compte pas comme un affect primitif ni comme un affect proprement dit."
+    ],
+    [
+      5,
+      "Mépris",
+      "III.52 sc.",
+      "L’image d’une chose conduit à considérer surtout ce qui lui manque.",
+      "À distinguer de la haine ; le mépris seul ne fournit pas un quatrième affect primitif."
+    ],
+    [
+      6,
+      "Amour",
+      "III.13 sc., II.48",
+      "Joie rapportée à une cause extérieure.",
+      "L’union à l’objet est une propriété possible, non l’essence de l’amour ; pas de décret libre."
+    ],
+    [
+      7,
+      "Haine",
+      "III.13 sc.",
+      "Tristesse rapportée à une cause extérieure.",
+      "La cause attribuée peut être imaginée inadéquatement (III.48)."
+    ],
+    [
+      8,
+      "Inclination",
+      "III.14–15",
+      "Joie rapportée à un objet associé accidentellement à cette joie.",
+      "Un lieu associé à une fête heureuse peut devenir agréable sans l’avoir produite."
+    ],
+    [
+      9,
+      "Aversion",
+      "III.14–15",
+      "Tristesse rapportée à un objet associé accidentellement à celle-ci.",
+      "Association causale réelle, mais non propriété intrinsèque de l’objet."
+    ],
+    [
+      10,
+      "Ferveur",
+      "III.52 sc.",
+      "Amour envers un objet qui étonne.",
+      "La nouveauté peut disparaître tandis que l’amour demeure."
+    ],
+    [
+      11,
+      "Dérision",
+      "III.20, 49, 52 sc.",
+      "Joie de trouver un motif de mépris dans ce que l’on hait.",
+      "Joie instable car la haine demeure ; pas tout rire."
+    ],
+    [
+      12,
+      "Espoir",
+      "III.18 sc.2",
+      "Joie incertaine liée à une issue passée ou future.",
+      "Inséparable d’une crainte correspondante : l’issue contraire demeure imaginable."
+    ],
+    [
+      13,
+      "Crainte",
+      "III.18 sc.2",
+      "Tristesse incertaine liée à une issue passée ou future.",
+      "Inséparable d’un espoir ; distinguer la peur de DA.39."
+    ],
+    [
+      14,
+      "Sécurité",
+      "III.18 sc.2, II.49 sc.",
+      "Joie lorsque les causes imaginées du doute cessent.",
+      "Ne pas douter n’équivaut pas à savoir adéquatement."
+    ],
+    [
+      15,
+      "Désespoir",
+      "III.18 sc.2, II.49 sc.",
+      "Tristesse lorsque les causes imaginées du doute cessent.",
+      "Terme technique ; ne pas assimiler à un diagnostic."
+    ],
+    [
+      16,
+      "Épanouissement",
+      "III.18 sc.2",
+      "Joie à propos d’un événement passé arrivé contrairement à l’attente.",
+      "Pas l’épanouissement durable au sens contemporain."
+    ],
+    [
+      17,
+      "Resserrement de conscience",
+      "III.18 sc.2",
+      "Tristesse à propos d’un événement passé arrivé contrairement à l’attente.",
+      "À distinguer du repentir DA.27, qui implique une action propre tenue pour libre."
+    ],
+    [
+      18,
+      "Commisération",
+      "III.22 sc., III.27",
+      "Tristesse à la vue imaginée du mal d’un semblable.",
+      "L’explication distingue éventuellement épisode et disposition ; comparer DA.24 et 35."
+    ],
+    [
+      19,
+      "Faveur",
+      "III.22 sc., III.27 cor.1",
+      "Amour envers celui qui fait du bien à autrui.",
+      "Affect envers un tiers, non gratitude pour un bien reçu soi-même."
+    ],
+    [
+      20,
+      "Indignation",
+      "III.22 sc., III.27 cor.1",
+      "Haine envers celui qui nuit à autrui.",
+      "Sens technique différent d’un jugement raisonné de justice."
+    ],
+    [
+      21,
+      "Surestime",
+      "III.26 sc.",
+      "Évaluation excessive d’autrui sous l’effet de l’amour.",
+      "Effet de l’amour ; distinguer l’orgueil tourné vers soi."
+    ],
+    [
+      22,
+      "Mésestime",
+      "III.26 sc.",
+      "Dévalorisation excessive d’autrui sous l’effet de la haine.",
+      "Effet de la haine, non examen impartial."
+    ],
+    [
+      23,
+      "Envie",
+      "III.24 sc., III.32 sc.",
+      "Haine telle que le bonheur d’autrui attriste et son mal réjouit.",
+      "Ne pas réduire au désir de posséder le même bien."
+    ],
+    [
+      24,
+      "Miséricorde",
+      "III.21, III.24 sc., III.32 sc.",
+      "Amour tel que le bien d’autrui réjouit et son mal attriste.",
+      "DA.18 porte sur la tristesse imitée ; l’usage des noms varie."
+    ],
+    [
+      25,
+      "Contentement de soi",
+      "III.53–55, III.30 sc.",
+      "Joie à considérer sa propre puissance.",
+      "Peut relever de la raison (IV.52) ; distinguer de la gloire et de l’orgueil."
+    ],
+    [
+      26,
+      "Humilité",
+      "III.55",
+      "Tristesse à considérer sa faiblesse.",
+      "Sens technique, non modestie ni vertu morale ordinaire (IV.53)."
+    ],
+    [
+      27,
+      "Repentir",
+      "III.30 sc., III.51 sc., II.35 sc.",
+      "Tristesse rapportée à un acte propre tenu pour librement décidé.",
+      "L’éducation contribue à associer approbation et blâme ; IV.54."
+    ],
+    [
+      28,
+      "Orgueil",
+      "III.26 sc., III.53–55",
+      "Surestimation de soi issue de l’amour propre.",
+      "L’explication distingue impuissance actuelle imaginée et opinions sur soi ; pas toute estime de soi."
+    ],
+    [
+      29,
+      "Mésestime de soi",
+      "III.55, III.54",
+      "Sous-évaluation de soi liée à la tristesse.",
+      "À distinguer de l’humilité et des signes extérieurs de modestie."
+    ],
+    [
+      30,
+      "Gloire",
+      "III.30 sc.",
+      "Joie rapportée à une action propre imaginée louée.",
+      "La louange n’a pas besoin d’être réelle ; IV.58 nuance la gloire."
+    ],
+    [
+      31,
+      "Honte",
+      "III.30 sc., III.39 sc.",
+      "Tristesse rapportée à une action propre imaginée blâmée.",
+      "La pudeur anticipe la honte ; l’impudence n’est pas un affect."
+    ],
+    [
+      32,
+      "Souhait frustré",
+      "III.36, III.47 sc., II.17",
+      "Désir mémoriel dont d’autres images empêchent la satisfaction.",
+      "Spinoza le décrit aussi comme tristesse ; classement sous le désir en raison de l’usage du mot."
+    ],
+    [
+      33,
+      "Émulation",
+      "III.27 sc., III.32",
+      "Désir suscité par le désir imaginé chez autrui.",
+      "L’usage réserve souvent le nom à des imitations valorisées ; la cause reste l’imitation."
+    ],
+    [
+      34,
+      "Reconnaissance / gratitude",
+      "III.39, III.41 sc.",
+      "Désir amoureux de faire du bien en retour à qui nous a aidés par amour.",
+      "Réciprocité affective, non générosité rationnelle par définition."
+    ],
+    [
+      35,
+      "Bienveillance",
+      "III.27 cor.3 sc.",
+      "Désir d’aider celui dont on éprouve la commisération.",
+      "Comparer le même geste issu de la générosité III.59."
+    ],
+    [
+      36,
+      "Colère",
+      "III.39, III.40 cor.2 sc.",
+      "Désir de nuire issu de la haine.",
+      "La haine est une tristesse, la colère un désir qui en procède."
+    ],
+    [
+      37,
+      "Vengeance",
+      "III.40 cor.2 sc.",
+      "Désir de rendre le mal à celui qui nous a nui dans une haine réciproque.",
+      "Cas plus déterminé que la colère ; expliquer n’est pas justifier."
+    ],
+    [
+      38,
+      "Cruauté / férocité",
+      "III.41 cor. sc., III.59 sc.",
+      "Désir de nuire à un être aimé ou suscitant la commisération.",
+      "La clémence est une puissance modératrice, non la passion opposée."
+    ],
+    [
+      39,
+      "Peur",
+      "III.39 sc.",
+      "Désir d’éviter un mal redouté plus grand en acceptant un moindre.",
+      "Distinguer la crainte (DA.13), tristesse sous incertitude."
+    ],
+    [
+      40,
+      "Audace",
+      "III.51 sc.",
+      "Désir d’affronter un danger que les semblables redoutent.",
+      "Comparaison sociale, non fermeté rationnelle par définition."
+    ],
+    [
+      41,
+      "Pusillanimité",
+      "III.51 sc.",
+      "Désir entravé par un danger que les semblables osent affronter.",
+      "L’explication la classe en réalité comme crainte, non désir."
+    ],
+    [
+      42,
+      "Consternation",
+      "III.39 sc., III.52 sc.",
+      "Inhibition de l’effort par stupeur devant le mal ou conflit de deux peurs.",
+      "Deux mécanismes à distinguer : fixation et fluctuation."
+    ],
+    [
+      43,
+      "Humanité / modestie",
+      "III.29 sc.",
+      "Désir de plaire et d’éviter de déplaire.",
+      "Distinguer cette détermination sociale de la modestie rattachée à la générosité en III.59."
+    ],
+    [
+      44,
+      "Ambition",
+      "III.27, III.31, III.29 sc.",
+      "Désir excessif d’approbation et de gloire.",
+      "Peut amplifier d’autres affects par imitation et confirmation sociale."
+    ],
+    [
+      45,
+      "Gourmandise",
+      "III.56 sc., III.59 sc.",
+      "Désir ou amour immodéré de la nourriture.",
+      "Le comportement seul ne révèle pas le désir ; la tempérance est puissance, non passion contraire."
+    ],
+    [
+      46,
+      "Ivrognerie",
+      "III.56 sc.",
+      "Désir ou amour immodéré de la boisson.",
+      "Terme historique, non catégorie médicale ; sobriété rationnelle distincte d’une abstention par crainte."
+    ],
+    [
+      47,
+      "Avarice",
+      "III.56 sc.",
+      "Désir ou amour immodéré des richesses.",
+      "Renoncer à un bien sous contrainte ne signifie pas que le désir a changé."
+    ],
+    [
+      48,
+      "Lubricité",
+      "III.56 sc., III.59 sc.",
+      "Désir ou amour de l’union corporelle sexuelle.",
+      "L’explication précise que le terme s’emploie même sans excès ; chasteté comme puissance, non condamnation du désir."
+    ]
+  ],
+  "general": [
+    [
+      "Idée confuse",
+      "III.3, III.D1–3",
+      "La définition générale vise la passion rapportée à l’esprit seul, et non tout affect indistinctement."
+    ],
+    [
+      "Variation corporelle exprimée",
+      "II.16 cor.2, II.11–13, III.11",
+      "L’idée exprime une modification de la force d’exister du corps ou d’une partie de celui-ci ; elle n’identifie pas nécessairement la cause extérieure."
+    ],
+    [
+      "Pas de comparaison réflexive requise",
+      "III.DA2–3, II.11–13",
+      "La transition est réelle même si l’esprit ne compare pas explicitement un avant et un après. Perfection signifie ici réalité, non mérite moral."
+    ],
+    [
+      "Orientation de la pensée",
+      "III.DA1, III.9, III.12–13",
+      "La dernière clause introduit le désir : la disposition actuelle oriente la pensée vers certains objets plutôt que d’autres."
+    ],
+    [
+      "Limite du champ",
+      "III.58–59, III.D3",
+      "Le cadre général de III.D3 comprend les affects actifs et passifs ; la formule finale décrit la passion en tant que mentale. Ne pas effacer l’activité."
+    ]
+  ],
+  "finalScolie": [
+    [
+      "III.59 sc. : changement de disposition",
+      "La satisfaction peut transformer le corps et ses images : un aliment désiré peut devenir repoussant quand la satiété contrarie l’effort antérieur. Ce mécanisme complète III.51."
+    ],
+    [
+      "III.59 sc. : limites du catalogue",
+      "Les combinaisons sont innombrables ; la liste est sélectionnée pour l’usage philosophique. Le texte écarte aussi certains signes corporels extérieurs de cette enquête ; ne pas en conclure que le corps et l’esprit sont deux substances."
+    ],
+    [
+      "DA.48 exp. : les contraires",
+      "Un acte empêché par crainte ou ambition ne prouve pas une transformation du désir. La force d’âme est un autre principe de détermination ; préparer IV.7 et IV.14."
+    ]
   ]
 };
   function spinozaEthicsThirdPanel(){
@@ -9985,7 +10388,7 @@
     const source='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Troisi%C3%A8me_partie_:_De_l%E2%80%99origine_et_de_la_nature_des_affections';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const groups=[[1,3,'Action et passion'],[4,8,'Essence et conatus'],[9,11,'Désir, joie, tristesse'],[12,18,'Imagination, mémoire et fluctuations'],[19,26,'Amour, haine et relations à autrui'],[27,34,'Imitation, approbation et réciprocité'],[35,38,'Jalousie et intensité'],[39,44,'Conflits et réciprocité'],[45,50,'Propagation et attribution'],[51,57,'Variabilité et singularité'],[58,59,'Activité et force d’âme']];
-    return '<div data-a1-spinoza-ethics-third><h4>Partie III · comprendre la production des affects</h4><p>Un être humain est un mode de la Nature et non une exception à ses lois. L’analyse des affects doit expliquer leurs causes et leurs transformations. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie III</a>.</p>'+table('Carte de III',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-preface><summary>Préface · trois opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iii-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iii-premises><summary>Prémisses · 3 définitions et 2 postulats</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iii-def')+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-iii-postulate')+'</div></details><h4>Assimiler · III.1–59</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-group><summary>III.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-prop="'+n+'"><summary>III.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de III',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['III.'+n,p,t]),'data-a1-spinoza-ethics-iii-dependency')+'</div></details><h4>Relier · les trois affects primitifs</h4>'+table('Trois affects primitifs',['Affect','Passage','Fonction','Limite'],d.primitive,'data-a1-spinoza-ethics-iii-primitive')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-axes><summary>Deux axes à distinguer · puissance et causalité</summary><div class="bodytext"><p>Accroissement ou diminution désigne le sens de la variation de puissance ; activité ou passivité désigne le caractère adéquat ou partiel de la causalité. Une joie peut donc être passive. III.58–59 établissent des joies et désirs actifs et excluent la tristesse active. La force d’âme se différencie en fermeté et générosité, selon l’utilité rationnelle de soi et d’autrui.</p></div></details><h4>Recomposer · la genèse des affects</h4>'+table('Genèse des affects',['Affect','Repère','Mécanisme','Distinction'],d.genesis,'data-a1-spinoza-ethics-iii-genesis')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences d’Appuhn : préface, prémisses et III.1–59. Définitions finales, latin, notes et confrontation à Deleuze restent à traiter. Les découpages et exemples Atlas sont éditoriaux.</p></div>';
+    return '<div data-a1-spinoza-ethics-third><h4>Partie III · comprendre la production des affects</h4><p>Un être humain est un mode de la Nature et non une exception à ses lois. L’analyse des affects doit expliquer leurs causes et leurs transformations. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie III</a>.</p>'+table('Carte de III',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-preface><summary>Préface · trois opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iii-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iii-premises><summary>Prémisses · 3 définitions et 2 postulats</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iii-def')+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-iii-postulate')+'</div></details><h4>Assimiler · III.1–59</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-group><summary>III.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-prop="'+n+'"><summary>III.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de III',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['III.'+n,p,t]),'data-a1-spinoza-ethics-iii-dependency')+'</div></details><h4>Relier · les trois affects primitifs</h4>'+table('Trois affects primitifs',['Affect','Passage','Fonction','Limite'],d.primitive,'data-a1-spinoza-ethics-iii-primitive')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-axes><summary>Deux axes à distinguer · puissance et causalité</summary><div class="bodytext"><p>Accroissement ou diminution désigne le sens de la variation de puissance ; activité ou passivité désigne le caractère adéquat ou partiel de la causalité. Une joie peut donc être passive. III.58–59 établissent des joies et désirs actifs et excluent la tristesse active. La force d’âme se différencie en fermeté et générosité, selon l’utilité rationnelle de soi et d’autrui.</p></div></details><h4>Recomposer · la genèse des affects</h4>'+table('Genèse des affects',['Affect','Repère','Mécanisme','Distinction'],d.genesis,'data-a1-spinoza-ethics-iii-genesis')+'<h4>Comprendre · les 48 définitions des affects</h4><p>Les familles suivantes sont des repères éditoriaux ; chaque définition conserve son numéro dans l’ordre d’Appuhn. DA = définitions finales des affects, distinctes des trois définitions initiales de III.</p>'+[[1,5,'Primitifs et modalités de l’imagination'],[6,11,'Cause extérieure et association'],[12,17,'Temps et doute'],[18,24,'Autrui et évaluations'],[25,31,'Rapport à soi'],[32,38,'Désirs et réciprocité'],[39,44,'Menace et approbation'],[45,48,'Objets du désir']].map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-affect-family><summary>DA.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.affectDefs.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-affect-def="'+n+'"><summary>DA.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Genèse et appuis :</b> '+safe(p)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-affect-index><summary>Retrouver un affect · index alphabétique</summary><div class="bodytext">'+table('Index des 48 définitions',['Affect','Repère','Genèse'],[...d.affectDefs].sort((a,b)=>a[1].localeCompare(b[1],'fr')).map(([n,t,p])=>[t,'DA.'+n,p]),'data-a1-spinoza-affect-index-row')+'</div></details><details class="a1kant-extra" data-a1-spinoza-affect-general><summary>Définition générale · cinq distinctions</summary><div class="bodytext">'+table('Définition générale de la passion',['Clause','Appuis','Explication'],d.general,'data-a1-spinoza-affect-general-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-affect-scolie><summary>Clore III · les limites de la liste</summary><div class="bodytext">'+table('Fin de III.59 et des définitions',['Passage','Explication'],d.finalScolie,'data-a1-spinoza-affect-scolie-unit')+'</div></details> '+ '<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences d’Appuhn : préface, prémisses, III.1–59, 48 définitions finales et définition générale. Latin, notes exhaustives et confrontation à Deleuze restent à traiter. Les découpages et exemples Atlas sont éditoriaux.</p></div>';
   }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
