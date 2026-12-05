@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, I–II couvertes en propositions et physique"
+    "Carte-mère, I–II couvertes, III.1–11 annotées"
   ],
   [
     "Traité politique",
@@ -8088,7 +8088,7 @@
     "De l’origine et de la nature des affections",
     "Conatus, activité et passivité, vie affective",
     "Comment se forment nos désirs et nos affects ?",
-    "Plan repéré"
+    "III.1–11, préface et prémisses étudiées"
   ],
   [
     "IV",
@@ -9292,6 +9292,233 @@
     const renderGroups=groups=>groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-group><summary>II.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-prop="'+n+'"><summary>II.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('');
     return '<div data-a1-spinoza-ethics-second><h4>Partie II · connaître un individu dans la Nature</h4><p>Le préambule sélectionne les conséquences de I.16 utiles à la compréhension de l’esprit humain et de sa béatitude. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie II</a>. Les reconstructions Atlas distinguent les causes, la compréhension et l’expérience invoquée.</p>'+table('Carte de II',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-ii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-premises><summary>Prémisses · 7 définitions et 5 axiomes</summary><div class="bodytext">'+table('Définitions de II',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-ii-def')+table('Axiomes de II',['Repère','Notion','Fonction'],d.axioms,'data-a1-spinoza-ethics-ii-axiom')+'</div></details><h4>Assimiler · II.1–13</h4>'+renderGroups(groups)+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de II',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['II.'+n,p,t]),'data-a1-spinoza-ethics-ii-dependency')+'</div></details><h4>Physique après II.13 · composition des individus</h4><p>Les relations constitutives ne sont pas une deuxième substance ; les lemmes examinent leur conservation sous certaines transformations. Le modèle physique est historique. Les codes AX, DI, L et P sont des repères éditoriaux.</p><details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics><summary>Axiomes, définition de l’individu et sept lemmes</summary><div class="bodytext">'+d.phys.map(([n,t,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics-unit="'+safe(n)+'"><summary>'+safe(n)+' · '+safe(t)+'</summary><div class="bodytext"><p>'+safe(r)+'</p><p><b>Limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-ii-postulates><summary>Six postulats sur le corps humain</summary><div class="bodytext">'+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-ii-postulate')+'</div></details><h4>Assimiler · II.14–49</h4>'+renderGroups(later)+'<h4>Relier · de la rencontre à l’erreur</h4>'+table('Cinq distinctions à conserver',['Moment','Passage','Fonction'],d.stages,'data-a1-spinoza-ethics-ii-stage')+'<h4>Relier · les trois genres de connaissance</h4>'+table('Trois genres (II.40 scolie 2)',['Genre','Origine','Exemple numérique','Statut'],d.kinds,'data-a1-spinoza-ethics-ii-kind')+'<p>Le quatrième proportionnel de 1, 2, 3 est 6 dans tous les cas. La voie de connaissance, non le résultat numérique, distingue les genres. L’exemple ne réduit pas la science intuitive à un calcul rapide ; le rapport à l’essence singulière sera repris en V.</p><details class="a1kant-extra" data-a1-spinoza-ethics-ii-final-scholium><summary>II.49 scolie · quatre objections et quatre usages</summary><div class="bodytext"><p>Le scolie distingue idée, image et mot ; certitude positive et simple absence de doute ; volonté et désir. Les objections sont reconstruites avant les réponses. Les usages pratiques annoncent III–V, sans remplacer leurs démonstrations.</p>'+table('Quatre objections',['Repère','Objection','Réponse'],d.objections,'data-a1-spinoza-ethics-ii-objection')+table('Quatre usages',['Domaine','Conséquence'],d.uses,'data-a1-spinoza-ethics-ii-use')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-ii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences du préambule, des prémisses, de II.1–49 et de la physique jusqu’aux postulats. La collation latine, les notes et la confrontation à Deleuze restent à traiter. Les exemples pédagogiques ne sont pas des preuves supplémentaires.</p></div>';
   }
+  const spinozaEthicsThird={
+  "blocks": [
+    [
+      "Préface et prémisses",
+      "Naturaliser les affects ; définir la causalité",
+      "Étudiées"
+    ],
+    [
+      "III.1–3",
+      "Activité et passivité",
+      "Annotées"
+    ],
+    [
+      "III.4–11",
+      "Conatus, désir et variations de puissance",
+      "Annotées"
+    ],
+    [
+      "III.12–20",
+      "Imagination et associations affectives",
+      "À étudier"
+    ],
+    [
+      "III.21–34",
+      "Affects interhumains, imitation et réciprocité",
+      "À étudier"
+    ],
+    [
+      "III.35–47",
+      "Rivalités, amour, haine et leurs transformations",
+      "À étudier"
+    ],
+    [
+      "III.48–57",
+      "Diversité des causes, singularité des affects",
+      "À étudier"
+    ],
+    [
+      "III.58–59",
+      "Joies et désirs actifs, force d’âme",
+      "À étudier"
+    ],
+    [
+      "Définitions finales",
+      "48 définitions et définition générale",
+      "À étudier"
+    ]
+  ],
+  "preface": [
+    [
+      "Le problème",
+      "Traiter l’humain comme une exception à la Nature transforme trop vite son impuissance en faute. Spinoza refuse cette exception."
+    ],
+    [
+      "L’interlocuteur",
+      "Descartes a cherché les causes des passions, mais Spinoza conteste le pouvoir absolu qu’il attribue à l’esprit. La confrontation sera reprise dans la préface de V."
+    ],
+    [
+      "La méthode",
+      "Comprendre les lois et les causes des affects, y compris les plus pénibles, selon la même méthode que les autres phénomènes naturels. Comprendre n’est pas approuver ni s’interdire d’agir."
+    ]
+  ],
+  "defs": [
+    [
+      "D1",
+      "Cause adéquate / partielle",
+      "Une cause est adéquate si son effet se comprend clairement par elle seule ; sinon elle n’en est qu’une cause partielle.",
+      "Critère explicatif, non indépendance absolue de la Nature."
+    ],
+    [
+      "D2",
+      "Action / passion",
+      "Nous agissons lorsque notre nature explique adéquatement un effet en nous ou hors de nous ; nous pâtissons lorsque nous n’en sommes qu’une cause partielle.",
+      "Action ne signifie pas simplement mouvement, passion ne signifie pas immobilité ni tristesse."
+    ],
+    [
+      "D3",
+      "Affect (affectus)",
+      "Modification corporelle qui favorise ou contrarie la puissance d’agir, et simultanément son idée. Elle est action si nous en sommes cause adéquate, passion sinon.",
+      "Appuhn traduit affectus par affection ; distinguer ici affect et affection corporelle (affectio). Ce sont des distinctions de lecture, pas une règle universelle de traduction."
+    ]
+  ],
+  "post": [
+    [
+      "P1",
+      "Variations de puissance",
+      "Les affections peuvent accroître, réduire ou ne pas modifier la puissance d’agir. Appui : II postulat 1, lemmes 5 et 7."
+    ],
+    [
+      "P2",
+      "Persistance des traces",
+      "Un corps peut changer tout en conservant certaines traces de rencontres et images. Appui : II postulat 5 et II.17 scolie. Le modèle physique des traces est historique."
+    ]
+  ],
+  "props": [
+    [
+      1,
+      "Adéquation, activité et passivité",
+      "II.40 sc.2, II.11 cor., I.36, II.9, III.D1–2",
+      "Si l’effet d’une idée s’explique par Dieu en tant qu’il constitue cet esprit, celui-ci en est cause adéquate. Si l’explication requiert également les idées d’autres choses, il n’en est que cause partielle. Le corollaire lie l’activité aux idées adéquates.",
+      "Un même individu peut agir sous un rapport et pâtir sous un autre. La cause adéquate n’est pas une cause de soi."
+    ],
+    [
+      2,
+      "Pas de causalité entre corps et esprit",
+      "II.6, II.D1, II.11 ; scolie II.7, II.12, II.49",
+      "Chaque attribut possède son ordre causal. Le scolie examine le sommeil, le somnambulisme, les arts, la parole, la mémoire et le rêve pour contester le commandement absolu de l’esprit sur le corps. Décret et détermination corporelle expriment une même réalité sous deux attributs.",
+      "Les exemples empiriques contestent une prétention de savoir ; ils ne sont pas une preuve neuroscientifique. La thèse n’inverse pas la hiérarchie en donnant au corps un pouvoir causal sur l’esprit."
+    ],
+    [
+      3,
+      "Origine des actions et des passions",
+      "II.11, II.13, II.15, II.38 cor., II.29 cor., III.1",
+      "L’idée du corps est composée d’idées adéquates et inadéquates. Les effets qui s’expliquent par les premières constituent des actions ; ceux dont l’esprit n’est que cause partielle constituent des passions. Le scolie rapporte la passivité à la finitude et à la dépendance envers les autres parties de la Nature.",
+      "Ne pas confondre passion et erreur morale. L’adéquation est une condition d’activité, pas un privilège psychologique."
+    ],
+    [
+      4,
+      "Destruction et cause extérieure",
+      "Définition de la chose (argument direct)",
+      "La définition affirme l’essence de la chose ; la négation de cette essence ne peut donc être déduite de celle-ci considérée seule.",
+      "L’argument porte sur la chose en tant que telle. Les conflits entre parties d’un composé exigent une analyse de leurs rapports ; le texte n’autorise pas à nier les processus d’autodestruction observables. Voir IV.20 scolie."
+    ],
+    [
+      5,
+      "Contrariété",
+      "III.4",
+      "Deux natures sont contraires sous le rapport où l’une peut détruire l’autre : leur union sous ce rapport constituerait un principe de destruction interne, exclu par III.4.",
+      "Contrariété relative à un rapport déterminé, non impossibilité de toute coexistence ou tension affective. III.17 abordera la fluctuation."
+    ],
+    [
+      6,
+      "Persévérer dans l’être",
+      "I.25 cor., I.34, III.4–5",
+      "Chaque mode exprime une puissance déterminée de la Nature. Puisque rien ne nie son essence considérée seule, il s’oppose à ce qui détruirait son existence, autant que sa puissance le permet.",
+      "Le conatus n’est ni un instinct exclusivement biologique, ni un dessein conscient, ni une garantie de survie. La transition de III.4–5 à l’effort positif mérite examen."
+    ],
+    [
+      7,
+      "Conatus et essence actuelle",
+      "I.36, I.29, III.6",
+      "Les effets suivent de la nature déterminée de la chose ; sa puissance effective, exercée seule ou avec d’autres, n’est pas une faculté ajoutée à cette essence : elle est son effort même de persévérer.",
+      "Essence actuelle ne veut pas dire inventaire immobile de propriétés. Le rapprochement avec la puissance chez Deleuze reste à collationner."
+    ],
+    [
+      8,
+      "Durée indéfinie de l’effort",
+      "III.4",
+      "Si l’effort contenait en lui-même un terme de durée, la chose porterait dans sa propre puissance sa destruction nécessaire. Le terme dépend donc de causes extérieures.",
+      "Indéfini n’est ni éternel ni immortel. La durée effective reste finie ou limitée par les rencontres."
+    ],
+    [
+      9,
+      "Conscience de l’effort et désir",
+      "III.3, III.7–8, II.23",
+      "L’esprit persévère à travers ses idées adéquates aussi bien qu’inadéquates. La perception réflexive des affections implique la conscience de cet effort. Le scolie distingue volonté, appétit et désir, puis explique le jugement de bonté à partir de l’appétit.",
+      "La conscience de l’appétit ne garantit pas la connaissance des causes. La définition finale du désir précisera que la conscience ne crée pas une différence réelle d’essence ; la volonté de III.9 n’est pas exactement celle de II.48–49."
+    ],
+    [
+      10,
+      "Affirmation de l’existence du corps",
+      "III.5, II.9 cor., II.11–13, III.7",
+      "L’esprit est l’idée du corps existant ; son effort affirme cette existence. Une détermination qui l’exclut est contraire à cet effort. III.11 scolie précise cette opposition par les causes de la cessation de l’affirmation.",
+      "Ne pas lire la proposition comme une impossibilité d’imaginer sa mort ou d’avoir des pensées destructrices. Le statut technique de l’idée contraire, l’interaction des causes et IV.20 scolie demandent un examen distinct."
+    ],
+    [
+      11,
+      "Variation de puissance et affects primitifs",
+      "II.7 ou II.14 ; scolie III.9–10, II.8 cor., II.17–18, III.4, II.6",
+      "Les modifications qui changent la puissance corporelle ont leur expression mentale correspondante. Le scolie rapporte joie et tristesse aux transitions vers davantage ou moins de perfection, et distingue les variations locales et globales. Il annonce le désir, la joie et la tristesse comme affects primitifs.",
+      "Joie et tristesse désignent des passages, non des quantités mesurées de bonheur. Une joie peut être passive (III.58 distinguera la joie active). La variation locale peut contrarier le tout ; voir IV.42–43."
+    ]
+  ],
+  "primitive": [
+    [
+      "Désir",
+      "III.9 scolie",
+      "Effort humain en tant qu’il est déterminé et, dans ce scolie, conscient de lui-même.",
+      "Ne pas réduire à un manque ni à un choix souverain."
+    ],
+    [
+      "Joie",
+      "III.11 scolie",
+      "Transition vers une puissance plus grande.",
+      "Peut être passion ; III.58 introduit la joie active."
+    ],
+    [
+      "Tristesse",
+      "III.11 scolie",
+      "Transition vers une puissance moindre.",
+      "Ce n’est ni une faute ni un diagnostic clinique."
+    ]
+  ],
+  "labs": [
+    [
+      "III.D1–3 : action et passion",
+      "Comparer une conclusion comprise par ses raisons et une réaction déterminée par une rencontre dont on ne comprend qu’une partie des causes. Identifier la différence explicative. Une action observable peut être une passion au sens technique."
+    ],
+    [
+      "III.2 : que peut un corps ?",
+      "Reprendre l’objection de l’édifice et l’exemple du somnambulisme. Distinguer les limites de l’expérience invoquée et la démonstration fondée sur II.6–7. Ne pas attribuer à Spinoza une théorie de la conscience contemporaine."
+    ],
+    [
+      "III.4–8 : reconstruire le conatus",
+      "Suivre I.34 → III.4–5 → III.6 → III.7 → III.8. Examiner le passage de la non-négation de l’essence à la puissance positive. Pourquoi la persévérance n’implique-t-elle pas une durée infinie ?"
+    ],
+    [
+      "III.9 : désir et valeur",
+      "Choisir un objet que deux personnes évaluent différemment. Distinguer leur appétit, la conscience de cet appétit et le jugement de valeur. Raccord à I appendice et IV préface : la genèse du jugement ne supprime pas la question de l’utile rationnel."
+    ],
+    [
+      "III.11 : transition et état",
+      "Comparer deux moments d’une activité où les possibilités d’agir s’élargissent puis se réduisent. Repérer le changement plutôt qu’un niveau absolu de bonheur. Ne pas transformer la puissance en score psychométrique."
+    ],
+    [
+      "III.11 : joie passive et activité",
+      "Une rencontre heureuse peut accroître notre puissance sans que nous soyons cause adéquate de cet accroissement. Reprendre D2–3 et distinguer l’axe accroissement/réduction de l’axe action/passion. III.58–59 précisera la joie active."
+    ]
+  ]
+};
+  function spinozaEthicsThirdPanel(){
+    const d=spinozaEthicsThird;
+    const source='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Troisi%C3%A8me_partie_:_De_l%E2%80%99origine_et_de_la_nature_des_affections';
+    const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const groups=[[1,3,'Action et passion'],[4,8,'Essence et conatus'],[9,11,'Désir, joie, tristesse']];
+    return '<div data-a1-spinoza-ethics-third><h4>Partie III · comprendre la production des affects</h4><p>Un être humain est un mode de la Nature et non une exception à ses lois. L’analyse des affects doit expliquer leurs causes et leurs transformations. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie III</a>.</p>'+table('Carte de III',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-preface><summary>Préface · trois opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iii-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iii-premises><summary>Prémisses · 3 définitions et 2 postulats</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iii-def')+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-iii-postulate')+'</div></details><h4>Assimiler · III.1–11</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-group><summary>III.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-prop="'+n+'"><summary>III.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de III',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['III.'+n,p,t]),'data-a1-spinoza-ethics-iii-dependency')+'</div></details><h4>Relier · les trois affects primitifs</h4>'+table('Trois affects primitifs',['Affect','Passage','Fonction','Limite'],d.primitive,'data-a1-spinoza-ethics-iii-primitive')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-axes><summary>Deux axes à distinguer · puissance et causalité</summary><div class="bodytext"><p>Accroissement ou diminution désigne le sens de la variation de puissance ; activité ou passivité désigne le caractère adéquat ou partiel de la causalité. Une joie peut donc être passive. La possibilité d’une tristesse active sera examinée en III.59, qui l’exclut.</p></div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences d’Appuhn : préface, prémisses et III.1–11. III.12–59, définitions finales, latin, notes et confrontation à Deleuze restent à traiter. Les découpages et exemples Atlas sont éditoriaux.</p></div>';
+  }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
     const source=base+'/Premi%C3%A8re_partie_:_De_Dieu';
@@ -9303,7 +9530,7 @@
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
     const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. III–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+'</div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. III.12–59, définitions finales, IV–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
