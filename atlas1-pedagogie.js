@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, I–III étudiées ; IV.1–37 annotées"
+    "Carte-mère, I–III étudiées ; IV.1–58 annotées"
   ],
   [
     "Traité politique",
@@ -8097,7 +8097,7 @@
     "De la servitude de l’homme",
     "Limites de la puissance, utile propre et commun, vertu",
     "Pourquoi la connaissance du bien ne suffit-elle pas toujours à agir ?",
-    "IV.1–37, préface et prémisses étudiées"
+    "IV.1–58, préface et prémisses étudiées"
   ],
   [
     "V",
@@ -10420,7 +10420,7 @@
     [
       "IV.38–58",
       "Évaluation des rapports et des affects",
-      "À étudier"
+      "Annotées"
     ],
     [
       "IV.59–66",
@@ -10781,6 +10781,153 @@
       "IV.35 cor.1, IV.19/24/26, III.DA1, II.11/47, I.15 ; autre dém. III.31/37, IV.36",
       "Premier chemin : l’activité rationnelle des autres favorise notre propre activité et le bien recherché est la connaissance. Second chemin : l’amour d’un bien commun est consolidé par son partage, sans obstacle d’exclusivité. Les deux scolies prolongent cette démonstration vers l’amitié et la cité.",
       "Ne pas confondre désir d’aider rationnellement et désir d’imposer ses goûts. La cité réelle requiert des institutions parce que les humains ne vivent pas exclusivement selon la raison."
+    ],
+    [
+      38,
+      "Diversifier les aptitudes du corps",
+      "II.14, IV.26–27",
+      "Un corps capable de recevoir et de produire davantage de modifications possède un corrélat mental capable de percevoir davantage. L’utile se définit ici par l’élargissement de ces aptitudes.",
+      "Ne pas confondre diversité des aptitudes et accumulation de stimulations ; la conservation de la forme intervient en IV.39."
+    ],
+    [
+      39,
+      "Conserver la forme du corps",
+      "II physique après 13, postulats 3/4/6, IV.38, préface IV",
+      "Les échanges avec d’autres corps peuvent maintenir l’organisation dynamique des parties et donc leur capacité de varier sans perdre leur forme. Le scolie examine le cas d’un poète amnésique et la transformation de l’enfant en adulte pour interroger la continuité individuelle.",
+      "Le rapport de mouvement et de repos est un modèle physique historique ; le scolie ouvre une difficulté, non une définition médicale de la mort."
+    ],
+    [
+      40,
+      "Concorde et utilité",
+      "IV.35, IV.26–27",
+      "La concorde favorise les conditions de l’activité rationnelle commune. Ce qui désagrège ces rapports nuit à cet utile.",
+      "L’accord rationnel n’est pas toute conformité à un ordre social ; distinguer IV.37 sc.2."
+    ],
+    [
+      41,
+      "Valeur directe de la joie et de la tristesse",
+      "III.11 sc., IV.38",
+      "En tant que transition, la joie seconde la puissance corporelle ; la tristesse la réduit. Leur évaluation directe suit donc de IV.38.",
+      "Directement ne signifie pas dans toutes leurs conséquences : IV.43 et 47 introduisent l’utilité ou la nuisance indirecte."
+    ],
+    [
+      42,
+      "Gaieté et mélancolie",
+      "III.11 sc., IV.38–39",
+      "La gaieté désigne ici une joie distribuée dans l’ensemble du corps de manière à conserver son organisation ; la mélancolie désigne une diminution globale de sa puissance.",
+      "Termes techniques historiques : ne pas assimiler la mélancolie à un diagnostic moderne ou la gaieté à une excitation maximale."
+    ],
+    [
+      43,
+      "Plaisir local, excès et douleur",
+      "III.11 sc., IV.3/5/6/38/41",
+      "Une joie localisée peut monopoliser les capacités corporelles au détriment des autres. Une douleur opposée peut indirectement préserver ces capacités en limitant cet excès.",
+      "La douleur reste directement mauvaise ; il n’en découle aucune obligation de se faire souffrir."
+    ],
+    [
+      44,
+      "Excès de l’amour et du désir",
+      "III.DA6, III.11 sc., III.37, IV.6/43",
+      "L’amour peut être attaché à une joie localisée ; le désir issu d’un affect dominant peut éclipser d’autres désirs. Le scolie analyse la fixation de l’imagination sur un seul objet.",
+      "L’excès se définit par la réduction d’autres aptitudes, non par une quantité absolue de plaisir. Le vocabulaire historique du délire n’est pas un diagnostic."
+    ],
+    [
+      45,
+      "Haine et joie sans hostilité",
+      "III.39, IV.37/41",
+      "La haine envers les humains tend à leur destruction, contraire à l’utile rationnel commun. Les corollaires étendent la critique aux affects qui en procèdent. Le second scolie distingue la raillerie du rire et défend la variété des plaisirs non nuisibles.",
+      "Le premier scolie restreint explicitement la proposition à la haine envers les humains ; la critique de la haine ne proscrit ni protection ni opposition à une injustice."
+    ],
+    [
+      46,
+      "Interrompre la réciprocité de la haine",
+      "IV.45 cor.1, IV.19/37, III.43–44/59 sc.",
+      "La raison conduit à chercher une réponse qui n’alimente pas l’hostilité réciproque. La générosité vise une augmentation de puissance, non une victoire par l’affaiblissement d’autrui.",
+      "L’effort est limité par ce qui est possible ; ne pas en faire une prescription de rapprochement avec une personne dangereuse."
+    ],
+    [
+      47,
+      "Espoir, crainte et dépendance",
+      "III.DA12–13, IV.41/43",
+      "Espoir et crainte restent liés à une issue incertaine et comportent une dimension de tristesse. Ils peuvent cependant limiter une joie excessive. Le scolie vise une moindre dépendance à ces oscillations.",
+      "Distinguer ce qui est utile indirectement de ce qui constitue l’activité rationnelle ; IV.54 sc."
+    ],
+    [
+      48,
+      "Surestime et mésestime d’autrui",
+      "III.DA21–22, IV.26–27",
+      "Une évaluation d’autrui déformée par amour ou haine est contraire à la connaissance rationnelle de son rapport à nous.",
+      "Ne pas confondre surestime avec reconnaissance d’une capacité réelle, ni mésestime d’autrui avec mésestime de soi (DA29)."
+    ],
+    [
+      49,
+      "De la flatterie à l’orgueil",
+      "III.41 sc., III.25, III.DA28/30",
+      "La louange excessive favorise une joie qui dispose l’individu à adopter l’évaluation flatteuse de lui-même. Une passion sociale renforce ainsi une représentation inadéquate de soi.",
+      "Le texte décrit une tendance, non une conséquence nécessaire de toute louange."
+    ],
+    [
+      50,
+      "Commisération et aide rationnelle",
+      "III.DA18, III.27 cor.3, IV.41/37/27",
+      "La tristesse imitée n’est pas en elle-même un accroissement de puissance. L’effort d’aider peut néanmoins être produit par la raison sans cette tristesse. Le scolie précise le cas des personnes qui ne vivent pas sous la raison.",
+      "La critique porte sur la cause de l’aide, non sur l’aide elle-même ; l’insensibilité à la souffrance n’est pas l’idéal rationnel."
+    ],
+    [
+      51,
+      "Faveur et indignation",
+      "III.DA19–20, IV.37/45",
+      "L’amour de celui qui aide autrui peut s’accorder avec l’activité rationnelle ; l’indignation, en tant que haine, s’en distingue. Le scolie envisage la sanction civile motivée par la paix plutôt que par la haine.",
+      "Ne pas confondre le sens technique de l’indignation et toute protestation contre une injustice."
+    ],
+    [
+      52,
+      "Contentement rationnel de soi",
+      "III.DA25, III.3/D2, II.4/43",
+      "Une connaissance adéquate de notre activité fait saisir ce que notre propre puissance explique. La joie qui en procède ne dépend pas d’une image flatteuse ; le scolie souligne cependant l’importance effective des louanges.",
+      "Distinguer contentement rationnel, gloire et orgueil ; il ne s’agit pas d’une autosuffisance sans relations."
+    ],
+    [
+      53,
+      "Humilité et connaissance des limites",
+      "III.DA26, III.7/55, IV.26",
+      "La tristesse attachée à l’image de sa propre impuissance n’est pas une vertu. Connaître adéquatement une puissance extérieure supérieure permet au contraire de mieux comprendre sa propre limite.",
+      "Reconnaître une limite réelle n’est pas se dévaloriser ; l’humilité technique diffère de la modestie ordinaire."
+    ],
+    [
+      54,
+      "Repentir et utilité indirecte",
+      "III.DA27, IV.53",
+      "Le repentir ajoute une tristesse au désir qui a déjà dominé l’individu. Le scolie reconnaît cependant une utilité sociale conditionnelle au repentir, à l’humilité, à l’espoir et à la crainte quand la raison ne suffit pas.",
+      "Ne pas abolir responsabilité et réparation ; le passage distingue vertu rationnelle et effets régulateurs des passions."
+    ],
+    [
+      55,
+      "Ignorance de soi aux deux extrêmes",
+      "III.DA28–29",
+      "La surestimation extrême de soi et sa sous-estimation extrême reposent sur une représentation inadéquate de sa puissance.",
+      "Ce n’est ni un test d’estime de soi ni une typologie clinique."
+    ],
+    [
+      56,
+      "Ignorance de soi et passivité",
+      "IV.22 cor./24/55/D8, II.43",
+      "L’ignorance de son activité rend moins possible l’action expliquée par la raison. Le scolie compare la résistance de l’orgueil et de la mésestime selon leur tonalité joyeuse ou triste.",
+      "L’argument porte sur des degrés extrêmes ; ne pas assimiler confiance en soi et orgueil."
+    ],
+    [
+      57,
+      "Boucle de confirmation de l’orgueil",
+      "III.DA28/6, III.13 sc., III.55 sc.",
+      "L’orgueil recherche les relations qui entretiennent son opinion et évite celles qui la rectifient. Le scolie montre une proximité paradoxale entre orgueil et mésestime par la comparaison et l’envie.",
+      "L’évaluation du nuisible reste relative à l’utile humain ; les passions expriment néanmoins la puissance de la Nature."
+    ],
+    [
+      58,
+      "Gloire rationnelle et vaine gloire",
+      "III.DA30, IV.37 sc.1 ; sc. IV.52, III.53/55, IV.50/54",
+      "La joie relative à une action estimée peut s’accorder avec la raison. La vaine gloire dépend en revanche de l’opinion instable du public. Le scolie reconnaît aussi une utilité indirecte à la honte.",
+      "Ne pas assimiler toute reconnaissance sociale à la servitude ; distinguer l’action estimée, sa cause et la dépendance à l’opinion. Le scolie prépare IV.59."
     ]
   ],
   "labs": [
@@ -10839,6 +10986,38 @@
     [
       "IV.37 sc.2 : pourquoi des institutions ?",
       "Comparer une convention maintenue par la crainte d’une sanction et une coopération comprise comme utile. Refaire IV.7, III.39 et IV.34 ; préparer le Traité politique sans assimiler droit naturel et droit civil."
+    ],
+    [
+      "IV.38–39 : variation et organisation",
+      "Comparer un apprentissage qui multiplie les possibilités d’agir et une stimulation qui les monopolise. Refaire II.14 et la physique de II ; distinguer aptitude et intensité."
+    ],
+    [
+      "IV.39 sc. : continuité individuelle",
+      "Reprendre les exemples du poète amnésique et de l’enfant ; distinguer conservation d’un rapport, mémoire biographique et critères modernes d’identité personnelle."
+    ],
+    [
+      "IV.41–44 : trois axes",
+      "Comparer une joie localisée, une joie globale et une douleur qui interrompt un excès. Séparer variation, causalité et utilité pour l’ensemble du corps."
+    ],
+    [
+      "IV.45 sc. : plaisir et ascétisme",
+      "Reconstruire pourquoi la variété des plaisirs peut être utile à un corps composé. Distinguer rire et raillerie, plaisir et fixation ; éviter de transformer les exemples historiques en règles universelles."
+    ],
+    [
+      "IV.46/50/51 : résister et aider",
+      "Comparer opposition motivée par haine, protection motivée par utilité commune et aide issue de la raison. Refaire IV.37 et III.59 sc."
+    ],
+    [
+      "IV.47/54/58 : utilité indirecte",
+      "Imaginer une crainte qui retient un désir nuisible ; distinguer le résultat utile de la cause passive. Pourquoi cette régulation ne constitue-t-elle pas encore la vertu ?"
+    ],
+    [
+      "IV.52–57 : image ou puissance",
+      "Comparer une louange flatteuse, une objection fondée et la compréhension d’une capacité réelle. Refaire III.25/53 et IV.52–53."
+    ],
+    [
+      "IV.58 : reconnaissance et dépendance",
+      "Comparer le plaisir d’une reconnaissance justifiée et la fixation sur l’opinion fluctuante du public. Refaire III.DA30 et IV.37 sc.1."
     ]
   ],
   "chains": [
@@ -10881,6 +11060,26 @@
       "Bien commun",
       "IV.35–36 → IV.37",
       "L’utile rationnel propre s’articule à l’activité d’autrui."
+    ],
+    [
+      "Aptitudes corporelles",
+      "II.14 → IV.38–39 → IV.41–44",
+      "Élargir les capacités tout en maintenant la cohérence du corps."
+    ],
+    [
+      "Rapports humains",
+      "IV.37 → IV.45–46 → IV.50–51",
+      "Distinguer la générosité de la haine et de la tristesse imitée."
+    ],
+    [
+      "Connaissance de soi",
+      "III.53–55 → IV.49/52–58",
+      "Distinguer puissance comprise et image de soi soutenue par la comparaison."
+    ],
+    [
+      "Utilité indirecte",
+      "IV.41/43/47/50/54/58",
+      "Un affect passif peut limiter un autre affect sans devenir une vertu."
     ]
   ],
   "civil": [
@@ -10904,13 +11103,57 @@
       "IV.37 sc.2 · catégories civiles",
       "Justice, propriété, mérite et faute se déterminent dans un ordre institutionnel commun. Ce sont des rapports extrinsèques, non des attributs de l’essence de l’esprit."
     ]
+  ],
+  "evaluation": [
+    [
+      "Joie / tristesse",
+      "IV.41",
+      "Direction de la variation",
+      "Ne suffit pas à établir l’activité ou l’utilité globale."
+    ],
+    [
+      "Gaieté / plaisir local",
+      "IV.42–44",
+      "Distribution dans le corps et disponibilité d’autres capacités",
+      "Un plaisir local peut devenir nuisible sans cesser d’être une joie."
+    ],
+    [
+      "Haine / générosité",
+      "IV.45–46",
+      "Rapport à la puissance d’autrui",
+      "La résistance rationnelle n’exige pas de haine."
+    ],
+    [
+      "Commisération / aide rationnelle",
+      "IV.50",
+      "Cause du geste",
+      "Secourir reste possible sans tristesse imitée."
+    ],
+    [
+      "Humilité / connaissance des limites",
+      "IV.53",
+      "Tristesse comparative ou compréhension",
+      "La connaissance d’une limite peut seconder la puissance."
+    ],
+    [
+      "Repentir / régulation",
+      "IV.54",
+      "Valeur directe ou utilité indirecte",
+      "Une passion peut favoriser la transition sans être une vertu."
+    ],
+    [
+      "Gloire / vaine gloire",
+      "IV.58",
+      "Source du contentement",
+      "Reconnaissance compatible avec la raison ou dépendance à l’opinion."
+    ]
   ]
 };
   function spinozaEthicsFourthPanel(){
     const d=spinozaEthicsFourth, source='https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)/Quatrième_partie_:_De_la_servitude_de_l’homme';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Image et finitude'],[5,8,'Force, contrariété et valeur'],[9,13,'Temps et modalités'],[14,18,'Vérité, désir et limites de la raison'],[19,24,'Conatus et vertu'],[25,28,'Connaissance et bien suprême'],[29,34,'Accord et contrariété'],[35,37,'Raison, bien commun et cité']];
-    return '<div data-a1-spinoza-ethics-fourth><h4>Partie IV · comprendre les limites de notre puissance</h4><p>Pourquoi reconnaître un bien ne suffit-il pas toujours à le poursuivre ? <a href="'+safe(source)+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie IV</a>. La carte distingue les passages annotés et ceux encore ouverts.</p>'+table('Carte de IV',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iv-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-preface><summary>Préface · six opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iv-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iv-premises><summary>Prémisses · 8 définitions et 1 axiome</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iv-def')+table('Axiome',['Repère','Notion','Fonction','Limite'],d.axiom,'data-a1-spinoza-ethics-iv-axiom')+'</div></details><h4>Assimiler · IV.1–37</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-group><summary>IV.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-prop="'+n+'"><summary>IV.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de IV',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['IV.'+n,p,t]),'data-a1-spinoza-ethics-iv-dependency')+'</div></details><h4>Relier · huit chaînes de raisonnement</h4>'+table('Chaînes argumentatives',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-ethics-iv-chain')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-civil><summary>IV.37 · les deux scolies et la cité</summary><div class="bodytext">'+table('Du bien commun au droit civil',['Repère','Reconstruction'],d.civil,'data-a1-spinoza-ethics-iv-civil-unit')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iv-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn par fenêtres : préface, huit définitions, axiome et IV.1–37. Les exemples et regroupements Atlas sont éditoriaux. IV.38–73, appendice, latin, notes exhaustives et confrontation à Deleuze restent ouverts.</p></div>';
+    const groups=[[1,4,'Image et finitude'],[5,8,'Force, contrariété et valeur'],[9,13,'Temps et modalités'],[14,18,'Vérité, désir et limites de la raison'],[19,24,'Conatus et vertu'],[25,28,'Connaissance et bien suprême'],[29,34,'Accord et contrariété'],[35,37,'Raison, bien commun et cité'],[38,40,'Corps, aptitudes et concorde'],[41,44,'Joie, tristesse et excès'],[45,51,'Rapports affectifs à autrui'],[52,57,'Connaissance de soi'],[58,58,'Gloire et reconnaissance']];
+    return '<div data-a1-spinoza-ethics-fourth><h4>Partie IV · comprendre les limites de notre puissance</h4><p>Pourquoi reconnaître un bien ne suffit-il pas toujours à le poursuivre ? <a href="'+safe(source)+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie IV</a>. La carte distingue les passages annotés et ceux encore ouverts.</p>'+table('Carte de IV',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iv-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-preface><summary>Préface · six opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iv-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iv-premises><summary>Prémisses · 8 définitions et 1 axiome</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iv-def')+table('Axiome',['Repère','Notion','Fonction','Limite'],d.axiom,'data-a1-spinoza-ethics-iv-axiom')+'</div></details><h4>Assimiler · IV.1–58</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-group><summary>IV.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-prop="'+n+'"><summary>IV.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de IV',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['IV.'+n,p,t]),'data-a1-spinoza-ethics-iv-dependency')+'</div></details><h4>Relier · douze chaînes de raisonnement</h4>'+table('Chaînes argumentatives',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-ethics-iv-chain')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iv-civil><summary>IV.37 · les deux scolies et la cité</summary><div class="bodytext">'+table('Du bien commun au droit civil',['Repère','Reconstruction'],d.civil,'data-a1-spinoza-ethics-iv-civil-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iv-evaluation><summary>Évaluer · sept distinctions pour ne pas moraliser les affects</summary><div class="bodytext">'+table('Trois axes : variation, causalité et utilité',['Contraste','Repère','Critère','Limite'],d.evaluation,'data-a1-spinoza-ethics-iv-evaluation-unit')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iv-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn par fenêtres : préface, huit définitions, axiome et IV.1–58. Les exemples et regroupements Atlas sont éditoriaux. IV.59–73, appendice, latin, notes exhaustives et confrontation à Deleuze restent ouverts.</p></div>';
   }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
@@ -10923,7 +11166,7 @@
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
     const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. IV.38–73, appendice de IV, V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+'</div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. IV.59–73, appendice de IV, V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
