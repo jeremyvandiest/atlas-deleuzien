@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, I–II couvertes, III.1–34 annotées"
+    "Carte-mère, I–III couvertes en propositions ; définitions finales de III ouvertes"
   ],
   [
     "Traité politique",
@@ -8088,7 +8088,7 @@
     "De l’origine et de la nature des affections",
     "Conatus, activité et passivité, vie affective",
     "Comment se forment nos désirs et nos affects ?",
-    "III.1–34, préface et prémisses étudiées"
+    "III.1–59, préface et prémisses étudiées ; définitions finales ouvertes"
   ],
   [
     "IV",
@@ -9322,17 +9322,17 @@
     [
       "III.35–47",
       "Rivalités, amour, haine et leurs transformations",
-      "À étudier"
+      "Annotées"
     ],
     [
       "III.48–57",
       "Diversité des causes, singularité des affects",
-      "À étudier"
+      "Annotées"
     ],
     [
       "III.58–59",
       "Joies et désirs actifs, force d’âme",
-      "À étudier"
+      "Annotées"
     ],
     [
       "Définitions finales",
@@ -9624,6 +9624,181 @@
       "III.33, III.13 sc., III.11 et sc., III.30",
       "Plus nous imaginons que l’être aimé se réjouit grâce à nous, plus l’effort de réciprocité est soutenu, et plus nous nous considérons avec joie. Ce lien prépare III.35.",
       "La grandeur de l’affect imaginé n’est pas une mesure de la relation effective ni de la valeur personnelle."
+    ],
+    [
+      35,
+      "Jalousie : amour, haine et envie",
+      "III.34, 28, 31, 11 sc., 13 sc., 15 cor., 23",
+      "L’image d’un tiers bénéficiant d’un lien auparavant imaginé exclusif contrarie l’effort de réciprocité ; l’aimé et le tiers deviennent causes imaginées de tristesse. Le scolie relie la jalousie à la fluctuation et à l’envie.",
+      "L’exclusivité est une hypothèse, non un droit. Les exemples sexuels historiques ne sont pas des prescriptions."
+    ],
+    [
+      36,
+      "Retrouver les circonstances d’une joie",
+      "III.15, 28 ; cor. III.19",
+      "Les circonstances associées à une joie deviennent elles-mêmes objets de désir. Leur absence contrarie l’attente : le souhait frustré apparaît.",
+      "Une répétition matérielle des circonstances ne garantit pas la répétition de l’affect : III.51."
+    ],
+    [
+      37,
+      "Force du désir issu d’un affect",
+      "III.11 sc., 7, 5, 9 sc., 13 sc.",
+      "Plus la tristesse contrarie l’effort, plus l’effort opposé tend à l’écarter ; plus la joie le seconde, plus l’effort tend à la conserver. Amour et haine suivent cette relation.",
+      "Il ne s’agit pas d’une mesure numérique ni d’une garantie de succès ; IV.5–7 précisera le rapport des forces."
+    ],
+    [
+      38,
+      "De l’amour à la haine",
+      "III.13 sc., 28, 21, 37, 33, 23, 11 sc.",
+      "Si l’amour est entièrement aboli, l’obstacle nouveau contrarie aussi les appétits que l’attachement avait formés ; à motif égal, la haine est donc accrue.",
+      "La disparition complète de l’amour et l’égalité du motif sont des conditions importantes."
+    ],
+    [
+      39,
+      "Conflit des motifs affectifs",
+      "III.13 sc., 28, 37 ; sc. III.9",
+      "La haine tend à écarter sa cause ; l’anticipation d’un mal plus grand peut contrarier cet effort. Le scolie distingue la peur, la pudeur et la consternation et rapporte les évaluations au désir.",
+      "L’abstention par crainte n’est pas identique à l’action rationnelle. La définition du bien ici est provisoire : IV.D1."
+    ],
+    [
+      40,
+      "Réciprocité de la haine",
+      "III.27, 13 sc. ; sc. III.30, 25, 39 ; cor. III.26",
+      "Se croire haï sans s’attribuer de raison de l’être entraîne une tristesse rapportée à l’autre. Les corollaires traitent le conflit avec l’amour préalable et l’effort de rendre un mal reçu.",
+      "La haine est imaginée ; si l’on s’attribue une cause juste, le scolie introduit la honte. Colère et vengeance sont des désirs dérivés."
+    ],
+    [
+      41,
+      "Réciprocité de l’amour",
+      "III.40 par analogie, 15 cor., 16 ; sc. III.30, 25, 39",
+      "Se croire aimé sans s’en attribuer la cause conduit à aimer en retour ; le scolie distingue gratitude et gloire. Si une haine préalable subsiste, les deux affects entrent en conflit.",
+      "Ni la gratitude ni la résolution du conflit ne sont garanties ; le scolie envisage la cruauté si la haine prévaut."
+    ],
+    [
+      42,
+      "Bienfait et attente déçue",
+      "III.33, 34, 30 sc., 12, 19",
+      "Une action bienfaisante issue de l’amour ou de l’espoir de gloire est liée à une attente ; la réponse imaginée ingrate exclut cette attente et engendre la tristesse.",
+      "La générosité rationnelle de III.59 ne se déduit pas de cette attente de retour."
+    ],
+    [
+      43,
+      "Renforcement ou interruption de la haine",
+      "III.40, 30, 29, 41, 37, 26",
+      "Une haine réciproque ajoute une nouvelle cause de haine ; l’amour reçu peut susciter un effort opposé. Celui-ci n’éteint la haine que s’il l’emporte.",
+      "Possibilité conditionnelle, non devoir de rester auprès de quelqu’un qui nuit ; IV.46."
+    ],
+    [
+      44,
+      "De la haine à l’amour",
+      "III.38 (analogie), 13 sc., 37 ; sc. III.6",
+      "Si l’amour vainc entièrement la haine, sa joie s’ajoute à celle de la suppression d’une contrariété antérieure.",
+      "Le scolie récuse la recherche volontaire de la tristesse en vue d’une compensation future."
+    ],
+    [
+      45,
+      "Propagation de la haine par attachement",
+      "III.40, 21, 13 sc.",
+      "Imaginer l’être aimé haï par un semblable conduit à imaginer la tristesse de l’aimé et à la rapporter au tiers.",
+      "Distinguer ce mécanisme d’une évaluation argumentée du conflit."
+    ],
+    [
+      46,
+      "Généralisation affective à un groupe",
+      "III.16",
+      "Lorsqu’une rencontre est représentée sous un nom collectif, l’affect associé peut être transféré à d’autres personnes classées sous ce nom.",
+      "Spinoza explique le préjugé, il ne justifie aucune généralisation sur un groupe. La catégorie imaginée n’est pas une essence commune."
+    ],
+    [
+      47,
+      "Une joie mêlée de tristesse",
+      "III.27 ; sc. II.17 cor.",
+      "La joie devant la disparition d’un objet haï peut coexister avec l’affect lié à sa ressemblance ou avec la tristesse ravivée par son souvenir. Le scolie explique aussi le soulagement renouvelé d’un péril passé.",
+      "La preuve par imitation suppose un semblable ; le scolie propose un autre chemin par la mémoire."
+    ],
+    [
+      48,
+      "Redistribuer l’attribution causale",
+      "III.13 sc.",
+      "Rapporter la variation de puissance à une autre cause réduit ou supprime l’amour ou la haine envers la personne initialement désignée, selon la part qui lui demeure attribuée.",
+      "Modifier l’attribution ne signifie pas automatiquement acquérir une idée adéquate ni supprimer toute tristesse."
+    ],
+    [
+      49,
+      "Liberté imaginée et intensité de l’affect",
+      "I.D7, III.48, 13 sc. ; sc. III.27, 34, 40, 43",
+      "Imaginer une cause libre la fait apparaître isolée des autres ; la totalité de la variation lui est alors attribuée. Imaginer sa nécessité distribue l’attribution entre plusieurs causes.",
+      "À motif égal. Comprendre la nécessité ne revient pas à nier les conséquences d’un acte ou les protections nécessaires."
+    ],
+    [
+      50,
+      "Présages et superstition",
+      "III.15, 18 sc.2, 28, 25",
+      "Des associations accidentelles deviennent signes espérés ou redoutés ; l’effort pour les rechercher ou les écarter renforce la crédulité sélective.",
+      "Un signe affectivement convaincant n’est pas une preuve. Raccord au préambule du TTP."
+    ],
+    [
+      51,
+      "Variabilité des affects",
+      "II.P3 et axiome après lemme 3 ; sc. III.39, 28, 49",
+      "L’effet d’une rencontre dépend aussi de la disposition du corps rencontré : même objet, individus différents ou moments différents, effets différents. Le scolie relie la variabilité aux jugements et au repentir.",
+      "Ni relativisme intégral ni typologie figée de personnalités ; IV distinguera l’utile rationnel."
+    ],
+    [
+      52,
+      "Étonnement et mépris",
+      "II.18 et sc. ; sc. III.15, 27, 12",
+      "Une image sans association disponible retient l’attention ; au contraire, le mépris oriente l’attention vers ce qui manque à l’objet. Les combinaisons avec amour et peur multiplient les noms.",
+      "L’étonnement n’est pas un quatrième affect primitif ; voir explication de la définition IV des affects."
+    ],
+    [
+      53,
+      "Joie de considérer sa puissance",
+      "II.19, 23, III.11 sc. ; cor. III.29 sc., 27",
+      "La considération de soi et de sa capacité d’agir enveloppe une joie ; l’approbation imaginée peut la renforcer.",
+      "Distinguer la représentation de soi et la connaissance adéquate ; III.58 précisera la joie active."
+    ],
+    [
+      54,
+      "Effort pour affirmer sa puissance",
+      "III.7",
+      "L’effort qui constitue l’essence de l’esprit tend à affirmer ce qui exprime sa capacité plutôt que ce qui la nie.",
+      "Une tendance d’essence ne garantit pas la vérité de l’image de soi."
+    ],
+    [
+      55,
+      "Humilité, comparaison et envie",
+      "III.54, 11 sc. ; cor. III.53 ; sc. III.24, 32, 28, II.40 sc.1 ; cor. III.9",
+      "Imaginer son impuissance contrarie l’effort affirmatif ; le blâme l’alimente. Le scolie explique comment la comparaison des capacités nourrit l’envie ou la dévalorisation d’autrui. L’envie d’une vertu suppose un semblable jugé capable du même type d’action.",
+      "L’humilité est ici une tristesse technique, non une qualité morale ordinaire ; IV.53–55."
+    ],
+    [
+      56,
+      "Diversité des affects selon leurs objets",
+      "III.11 sc., 1, 3, 9 sc., II.40 sc.1, II.17 sc.",
+      "Une passion enveloppe la nature du corps affecté et de sa cause extérieure. Des causes de natures différentes produisent des variations qualitativement distinctes ; le désir se spécifie suivant cette constitution.",
+      "Le texte traite ici les passions ; III.58 introduit les joies et désirs actifs. Le scolie refuse une énumération exhaustive des espèces."
+    ],
+    [
+      57,
+      "Singularité des affects selon les individus",
+      "II axiome après lemme 3, III.9 sc., 11 sc.",
+      "Le désir exprime l’essence singulière et les transitions de puissance expriment la variation de cet effort. Deux individus ne sentent donc pas identiquement parce que leur constitution diffère.",
+      "Une structure commune des affects ne supprime pas la différence qualitative. Le scolie étend l’analyse aux animaux."
+    ],
+    [
+      58,
+      "Joies et désirs actifs",
+      "III.53, II.43, II.40 sc.2, III.1, 9 et sc.",
+      "La compréhension adéquate implique une saisie de sa puissance et donc une joie active. Le conatus opère aussi lorsque l’esprit connaît adéquatement : il existe ainsi un désir actif.",
+      "L’activité n’est pas le simple sentiment d’être autonome ; elle exige une causalité adéquate."
+    ],
+    [
+      59,
+      "Force d’âme : fermeté et générosité",
+      "III.11 sc., 1, 58",
+      "La tristesse contrarie la puissance de connaître ; elle ne se rapporte donc pas à l’esprit en tant qu’actif. Le scolie distingue, au sein de la force d’âme, la fermeté orientée vers la conservation rationnelle de soi et la générosité vers l’aide et l’amitié rationnelles.",
+      "Exclusion de la tristesse active, non condamnation de celui qui souffre. Le scolie insiste sur la combinatoire non dénombrable et sur les changements du désir avec la disposition corporelle."
     ]
   ],
   "primitive": [
@@ -9694,6 +9869,34 @@
     [
       "III.33–34 : la boucle de réciprocité",
       "Tracer amour → recherche de la joie de l’autre → amour imaginé en retour → joie de soi. Préciser ce qui est imaginé. Réciprocité ne signifie pas droit sur autrui."
+    ],
+    [
+      "III.35–38 : reconstruire un attachement",
+      "Distinguer objet aimé, circonstances mémorisées et réciprocité attendue. Refaire III.15 → III.36 et III.33–34 → III.35 ; préciser les conditions de III.38."
+    ],
+    [
+      "III.39–44 : deux forces en conflit",
+      "Comparer l’abstention par crainte et la cessation de l’hostilité par un affect contraire. Refaire III.37 → III.39/43. Pourquoi III.44 n’autorise-t-elle pas de provoquer un mal ?"
+    ],
+    [
+      "III.45–50 : causes et généralisations",
+      "Comparer une attribution individuelle, une attribution collective et la redistribution des causes. Expliquer III.16 → III.46 et III.48 → III.49 sans confondre nécessité et approbation."
+    ],
+    [
+      "III.51–57 : une même situation, deux expériences",
+      "Comparer deux expériences d’une même musique et deux joies différentes chez une même personne. Séparer variabilité (51), nature de l’objet (56) et essence singulière (57)."
+    ],
+    [
+      "III.53–55 : la comparaison de soi",
+      "Distinguer joie de sa capacité, joie de la louange et tristesse comparative. Reprendre II.19/23 ; distinguer la connaissance de soi et son image."
+    ],
+    [
+      "III.58–59 : deux joies, deux causalités",
+      "Comparer une joie dépendant d’une approbation et la joie de comprendre une démonstration. Refaire II.40/43 → III.53 → III.58 ; expliquer l’exclusion de la tristesse active."
+    ],
+    [
+      "III.27 et III.59 : deux manières d’aider",
+      "Comparer l’effort de secourir un semblable par commisération et le désir rationnel d’aider par générosité. Un même geste observable ne prouve pas une même causalité. Préparer IV.50."
     ]
   ],
   "genesis": [
@@ -9738,6 +9941,42 @@
       "III.30",
       "Joie / tristesse de soi liées à la louange / au blâme",
       "Public éventuellement imaginaire."
+    ],
+    [
+      "Jalousie",
+      "III.35",
+      "Amour contrarié + haine + envie",
+      "Lien imaginé exclusif."
+    ],
+    [
+      "Souhait frustré",
+      "III.36",
+      "Absence d’une circonstance associée à la joie",
+      "La répétition ne garantit pas la joie."
+    ],
+    [
+      "Colère / vengeance",
+      "III.40 sc.",
+      "Désir issu de la haine / désir de rendre le mal",
+      "Distinguer geste et cause."
+    ],
+    [
+      "Gratitude",
+      "III.41 sc.",
+      "Amour réciproque et désir de bienfait",
+      "Différente de la générosité rationnelle."
+    ],
+    [
+      "Étonnement / mépris",
+      "III.52",
+      "Fixation de l’image / attention à ce qui manque",
+      "Pas de quatrième affect primitif."
+    ],
+    [
+      "Fermeté / générosité",
+      "III.59 sc.",
+      "Désirs issus de la raison",
+      "Force d’âme, non simple volonté."
     ]
   ]
 };
@@ -9745,8 +9984,8 @@
     const d=spinozaEthicsThird;
     const source='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Troisi%C3%A8me_partie_:_De_l%E2%80%99origine_et_de_la_nature_des_affections';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,3,'Action et passion'],[4,8,'Essence et conatus'],[9,11,'Désir, joie, tristesse'],[12,18,'Imagination, mémoire et fluctuations'],[19,26,'Amour, haine et relations à autrui'],[27,34,'Imitation, approbation et réciprocité']];
-    return '<div data-a1-spinoza-ethics-third><h4>Partie III · comprendre la production des affects</h4><p>Un être humain est un mode de la Nature et non une exception à ses lois. L’analyse des affects doit expliquer leurs causes et leurs transformations. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie III</a>.</p>'+table('Carte de III',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-preface><summary>Préface · trois opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iii-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iii-premises><summary>Prémisses · 3 définitions et 2 postulats</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iii-def')+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-iii-postulate')+'</div></details><h4>Assimiler · III.1–34</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-group><summary>III.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-prop="'+n+'"><summary>III.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de III',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['III.'+n,p,t]),'data-a1-spinoza-ethics-iii-dependency')+'</div></details><h4>Relier · les trois affects primitifs</h4>'+table('Trois affects primitifs',['Affect','Passage','Fonction','Limite'],d.primitive,'data-a1-spinoza-ethics-iii-primitive')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-axes><summary>Deux axes à distinguer · puissance et causalité</summary><div class="bodytext"><p>Accroissement ou diminution désigne le sens de la variation de puissance ; activité ou passivité désigne le caractère adéquat ou partiel de la causalité. Une joie peut donc être passive. La possibilité d’une tristesse active sera examinée en III.59, qui l’exclut.</p></div></details><h4>Recomposer · la genèse des affects</h4>'+table('Genèse des affects',['Affect','Repère','Mécanisme','Distinction'],d.genesis,'data-a1-spinoza-ethics-iii-genesis')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences d’Appuhn : préface, prémisses et III.1–34. III.35–59, définitions finales, latin, notes et confrontation à Deleuze restent à traiter. Les découpages et exemples Atlas sont éditoriaux.</p></div>';
+    const groups=[[1,3,'Action et passion'],[4,8,'Essence et conatus'],[9,11,'Désir, joie, tristesse'],[12,18,'Imagination, mémoire et fluctuations'],[19,26,'Amour, haine et relations à autrui'],[27,34,'Imitation, approbation et réciprocité'],[35,38,'Jalousie et intensité'],[39,44,'Conflits et réciprocité'],[45,50,'Propagation et attribution'],[51,57,'Variabilité et singularité'],[58,59,'Activité et force d’âme']];
+    return '<div data-a1-spinoza-ethics-third><h4>Partie III · comprendre la production des affects</h4><p>Un être humain est un mode de la Nature et non une exception à ses lois. L’analyse des affects doit expliquer leurs causes et leurs transformations. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie III</a>.</p>'+table('Carte de III',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-iii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-preface><summary>Préface · trois opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-iii-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-iii-premises><summary>Prémisses · 3 définitions et 2 postulats</summary><div class="bodytext">'+table('Définitions',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-iii-def')+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-iii-postulate')+'</div></details><h4>Assimiler · III.1–59</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-group><summary>III.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-prop="'+n+'"><summary>III.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de III',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['III.'+n,p,t]),'data-a1-spinoza-ethics-iii-dependency')+'</div></details><h4>Relier · les trois affects primitifs</h4>'+table('Trois affects primitifs',['Affect','Passage','Fonction','Limite'],d.primitive,'data-a1-spinoza-ethics-iii-primitive')+'<details class="a1kant-extra" data-a1-spinoza-ethics-iii-axes><summary>Deux axes à distinguer · puissance et causalité</summary><div class="bodytext"><p>Accroissement ou diminution désigne le sens de la variation de puissance ; activité ou passivité désigne le caractère adéquat ou partiel de la causalité. Une joie peut donc être passive. III.58–59 établissent des joies et désirs actifs et excluent la tristesse active. La force d’âme se différencie en fermeté et générosité, selon l’utilité rationnelle de soi et d’autrui.</p></div></details><h4>Recomposer · la genèse des affects</h4>'+table('Genèse des affects',['Affect','Repère','Mécanisme','Distinction'],d.genesis,'data-a1-spinoza-ethics-iii-genesis')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-iii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences d’Appuhn : préface, prémisses et III.1–59. Définitions finales, latin, notes et confrontation à Deleuze restent à traiter. Les découpages et exemples Atlas sont éditoriaux.</p></div>';
   }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
