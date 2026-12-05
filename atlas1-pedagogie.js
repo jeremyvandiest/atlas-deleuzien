@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, I complète en propositions, II.1–36 et physique"
+    "Carte-mère, I–II couvertes en propositions et physique"
   ],
   [
     "Traité politique",
@@ -8079,7 +8079,7 @@
     "De la nature et de l’origine de l’âme",
     "Corps et esprit, individuation, connaissance",
     "Comment un mode fini connaît-il les choses ?",
-    "II.1–36, prémisses et physique étudiées"
+    "49 propositions, prémisses et physique étudiées"
   ],
   [
     "III",
@@ -8591,12 +8591,12 @@
     [
       "II.37–47",
       "Notions communes et genres",
-      "À étudier"
+      "Annotées"
     ],
     [
       "II.48–49",
       "Volonté et affirmation",
-      "À étudier"
+      "Annotées"
     ]
   ],
   "defs": [
@@ -8922,6 +8922,97 @@
       "I.15, II.32, II.7 cor., II.24, II.28, II.6 cor.",
       "Les idées partielles et adéquates sont toutes des modes déterminés. L’inadéquation ne change pas la nécessité causale suivant laquelle une idée procède d’une autre.",
       "Une erreur s’explique par ses causes, sans devenir vraie pour autant. Prépare la méthode génétique des affects de III."
+    ],
+    [
+      37,
+      "Le commun ne constitue pas l’essence singulière",
+      "II.D2, L2",
+      "Si une propriété commune constituait l’essence de B, elle ne pourrait être ni conçue ni donnée sans B. Or elle est également donnée dans d’autres choses. La réciprocité exigée par D2 échoue.",
+      "Distinguer ce par quoi plusieurs individus conviennent de ce par quoi chacun est cet individu."
+    ],
+    [
+      38,
+      "Adéquation des propriétés communes",
+      "II.7 cor., II.16, II.25, II.27, II.12–13, II.11 cor. ; cor. L2",
+      "Une propriété identiquement donnée dans la partie et le tout n’est pas mutilée lorsqu’elle est saisie à travers une affection corporelle. L’idée de cette propriété est adéquate en Dieu en tant qu’il constitue notre esprit.",
+      "Le résultat porte sur la propriété commune, non sur la connaissance intégrale des corps rencontrés."
+    ],
+    [
+      39,
+      "Les propriétés communes à certains corps",
+      "II.7 cor., II.16, II.13, II.11 cor.",
+      "Une propriété partagée par notre corps et certains corps qui l’affectent, également présente dans les parties et le tout selon les conditions énoncées, peut être connue adéquatement dans l’affection qui l’enveloppe. Le corollaire relie la diversité de ces propriétés communes à l’aptitude de l’esprit.",
+      "Ne pas assimiler n’importe quelle ressemblance empirique à une notion commune. La rencontre ne suffit pas à rendre toutes nos idées adéquates. Confrontation future avec Deleuze."
+    ],
+    [
+      40,
+      "Enchaînement des idées adéquates",
+      "II.11 cor. ; scolies II.17–18, II.29 cor., II.38–39",
+      "Ce qui découle d’idées adéquates dans l’esprit s’explique par celui-ci, au sens précis du corollaire de II.11. Le premier scolie distingue la genèse des notions communes et celle des images générales ; le second expose les trois genres de connaissance à travers la proportion numérique.",
+      "Les universaux imaginatifs ne sont pas les notions communes de la raison. Le troisième genre vise l’essence des choses, non une impression spontanée de certitude. Voir le dossier séparé."
+    ],
+    [
+      41,
+      "Vérité et genres de connaissance",
+      "II.40 scolie 2, II.35, II.34",
+      "Le premier genre enveloppe les idées partielles et confuses, dont la privation constitue l’erreur ; les deux autres genres sont adéquats et donc vrais.",
+      "Le premier genre est la seule source de fausseté, mais il n’en résulte pas que toute perception soit fausse. II.17 scolie reste déterminant."
+    ],
+    [
+      42,
+      "Distinguer le vrai et le faux",
+      "II.40 scolie 2",
+      "La discrimination véritable exige une idée adéquate de ce que signifie connaître, plutôt que la simple succession d’opinions opposées.",
+      "On ne doit pas interpréter ce résultat comme un algorithme général de vérification des affirmations empiriques."
+    ],
+    [
+      43,
+      "La certitude de l’idée vraie",
+      "II.11 cor., II.20, II.34 ; scolie II.21, II.35",
+      "L’idée adéquate et son idée réflexive sont adéquates dans le même esprit. La connaissance vraie possède ainsi sa propre intelligibilité. Le scolie refuse le modèle de l’idée comme image inerte et la recherche d’un critère extérieur infini.",
+      "Certitude au sens technique de Spinoza n’est pas conviction psychologique ni absence de doute (II.49 scolie). Raccord au TRE : examiner les deux arguments sans les confondre."
+    ],
+    [
+      44,
+      "Raison, nécessité et éternité",
+      "II.41, I.A6, I.29 ; cor.2 I.16, II.37–38 ; scolie II.17–18",
+      "La raison connaît l’ordre nécessaire. Le premier corollaire rapporte la contingence imaginée aux associations temporelles ; le scolie décrit un enfant dont les attentes fluctuent après une rencontre inhabituelle. Le second corollaire rapporte la raison à une forme d’éternité : ses principes ne dépendent pas de la date des événements.",
+      "Cette connaissance ne prédit pas chaque événement futur et n’équivaut pas à la connaissance de l’essence singulière par le troisième genre."
+    ],
+    [
+      45,
+      "L’infini enveloppé dans l’idée du singulier",
+      "II.8 cor., I.15, II.6, I.A4, I.D6",
+      "Une idée de singulier actuel implique son essence et son existence. La chose dépend de Dieu sous l’attribut dont elle est un mode ; son idée enveloppe donc le concept de cet attribut. Le scolie distingue existence en Dieu et mesure abstraite de la durée, et relie la force de persévérer à la nécessité divine.",
+      "Envelopper l’essence divine n’implique pas connaître intégralement les causes singulières. Prépare III.6–7 ; ne pas anticiper la démonstration du conatus."
+    ],
+    [
+      46,
+      "Adéquation de cette connaissance",
+      "II.45, II.38",
+      "L’argument de II.45 vaut pour la chose prise comme partie ou comme tout ; ce qu’il fait comprendre de la nature divine satisfait la condition de communauté de II.38.",
+      "La proposition ne rend pas adéquates toutes les idées singulières prises dans leur intégralité."
+    ],
+    [
+      47,
+      "Connaissance humaine de Dieu",
+      "II.22–23, II.19, II.16 cor.1, II.17, II.45–46",
+      "L’esprit possède des idées par lesquelles il perçoit soi, son corps et les corps extérieurs ; il connaît donc adéquatement l’essence éternelle et infinie enveloppée dans ces idées. Le scolie annonce le troisième genre et explique pourquoi les images attachées aux mots peuvent masquer cette connaissance.",
+      "Distinguer la connaissance impliquée dans les idées et sa formulation claire et explicite. Le scolie ne dit pas que tous possèdent une métaphysique élaborée ; ni que toute erreur est exclusivement verbale."
+    ],
+    [
+      48,
+      "La volonté n’est pas une faculté absolue",
+      "II.11, I.17 cor.2, I.28",
+      "L’esprit est un mode déterminé de penser. Ses volitions ont des causes déterminées. Le scolie critique la transformation d’une notion générale en faculté indépendante.",
+      "Volonté signifie ici affirmation et négation, non désir. Ne pas supprimer l’activité humaine en contestant le libre arbitre absolu."
+    ],
+    [
+      49,
+      "L’affirmation est interne à l’idée",
+      "II.48, II.A3, II.D2 ; cor. II.48 scolie",
+      "L’exemple géométrique de la somme des angles du triangle établit une réciprocité entre une affirmation et l’idée qui l’enveloppe. Spinoza généralise l’argument aux volitions singulières ; le corollaire identifie volonté et entendement considérés à partir de ces actes singuliers.",
+      "Il s’agit du triangle dans le cadre euclidien de l’exemple. La généralisation de cette réciprocité mérite examen. Le long scolie répond à quatre objections et expose quatre usages de la doctrine : voir le panneau séparé."
     ]
   ],
   "phys": [
@@ -9078,6 +9169,30 @@
     [
       "II.35 : le soleil et l’erreur",
       "Même après avoir appris la distance du soleil, l’apparence de proximité demeure. Distinguer l’affection présente, le jugement sur la distance et la connaissance de la cause de l’apparence. Raccord à IV.1 : une idée vraie ne supprime pas automatiquement le contenu positif d’une idée inadéquate."
+    ],
+    [
+      "II.37–39 : généralité ou communauté réelle ?",
+      "Comparer une catégorie obtenue en négligeant des différences et une propriété effectivement identique dans la partie et le tout. Expliquer pourquoi la première ne suffit pas à établir l’adéquation, et pourquoi la seconde ne définit pas l’essence du singulier."
+    ],
+    [
+      "II.40 scolie 2 : même résultat, trois connaissances",
+      "Trouver le quatrième proportionnel de 1, 2, 3. Distinguer une recette mémorisée (ou vérifiée par répétition), la démonstration de la propriété commune des proportions, et la saisie directe du rapport dans cet exemple. Le résultat 6 est identique ; les voies de connaissance diffèrent. L’analogie numérique n’épuise pas la science intuitive de l’essence."
+    ],
+    [
+      "II.43 : conviction ou certitude ?",
+      "Une personne adhère sans hésitation à une opinion qu’elle ne peut expliquer. Comparer avec une démonstration dont elle comprend les raisons. La certitude spinoziste ne se mesure pas par l’intensité du sentiment d’être certain."
+    ],
+    [
+      "II.44 : l’attente et ses causes",
+      "L’enfant attend une rencontre familière ; une rencontre différente fait fluctuer cette attente. Distinguer mémoire, imagination du temps et connaissance de la nécessité. Ne pas confondre nécessité des choses et prévisibilité pour nous."
+    ],
+    [
+      "II.45–47 : comprendre une dépendance",
+      "Une idée peut impliquer la nature de l’attribut sans que la totalité de son objet soit adéquatement connue. Refaire le trajet II.45 → II.46 → II.47 ; comparer la limite des idées d’affections établie en II.28."
+    ],
+    [
+      "II.49 : suspendre son jugement",
+      "L’imagination du cheval ailé peut être accompagnée d’une idée qui exclut sa présence ou révèle l’inadéquation de la perception. Reconstituer la réponse de Spinoza : la suspension résulte d’une autre détermination cognitive, non d’une faculté absolue. Distinguer cette analyse de la question du désir."
     ]
   ],
   "stages": [
@@ -9106,6 +9221,66 @@
       "II.32–36",
       "Privation de connaissance au sein d’une idée réelle."
     ]
+  ],
+  "kinds": [
+    [
+      "Premier genre",
+      "Expérience non ordonnée et signes",
+      "Recette retenue ou répétition de cas",
+      "Idées partielles ; possibilité d’erreur"
+    ],
+    [
+      "Deuxième genre",
+      "Notions communes et propriétés adéquates",
+      "Démonstration de la proportion",
+      "Adéquation ; nécessité"
+    ],
+    [
+      "Troisième genre",
+      "Idée adéquate de l’essence formelle des attributs → essence des choses",
+      "Saisie immédiate du rapport 1:2 et 3:6",
+      "Adéquation de l’essence ; portée approfondie en V"
+    ]
+  ],
+  "objections": [
+    [
+      "1",
+      "La volonté serait plus étendue que l’entendement",
+      "Elle dépasse les seules idées claires, non toute conception ; la notion générale de volonté n’est pas une puissance infinie distincte."
+    ],
+    [
+      "2",
+      "Nous pourrions suspendre librement l’assentiment",
+      "Suspendre signifie percevoir l’inadéquation ou rencontrer une idée contraire. Le cheval ailé et le rêve servent à examiner cette détermination."
+    ],
+    [
+      "3",
+      "Toutes les affirmations exigeraient la même puissance",
+      "Le caractère abstrait commun ne rend pas les affirmations singulières identiques ; elles diffèrent comme les idées auxquelles elles appartiennent."
+    ],
+    [
+      "4",
+      "Un équilibre parfait des motifs exigerait un choix sans cause",
+      "Spinoza accepte la conséquence de l’hypothèse d’équilibre sans autre détermination. C’est une expérience de pensée, non une description empirique ordinaire de la décision."
+    ]
+  ],
+  "uses": [
+    [
+      "Connaissance",
+      "Comprendre notre activité comme expression de la Nature ; distinguer vertu et récompense extérieure."
+    ],
+    [
+      "Fortune",
+      "Comprendre les limites de notre puissance à l’égard des causes extérieures."
+    ],
+    [
+      "Relations sociales",
+      "Éviter de transformer l’explication des conduites en haine ou mépris ; aider selon les circonstances et la raison."
+    ],
+    [
+      "Politique",
+      "Organiser les institutions pour rendre possible une conduite libre plutôt que servile ; raccord explicite au TTP XX à examiner."
+    ]
   ]
 };
   function spinozaEthicsSecondPanel(){
@@ -9113,9 +9288,9 @@
     const source='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)/Deuxi%C3%A8me_partie_:_De_la_nature_et_de_l%E2%80%99origine_de_l%E2%80%99%C3%A2me';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const groups=[[1,4,'Pensée et étendue'],[5,10,'Ordre et causalité'],[11,13,'Constitution de l’esprit']];
-    const later=[[14,18,'Perception, imagination et mémoire'],[19,23,'Corps propre et réflexivité'],[24,29,'Limites de la connaissance'],[30,36,'Durée, vérité et erreur']];
+    const later=[[14,18,'Perception, imagination et mémoire'],[19,23,'Corps propre et réflexivité'],[24,29,'Limites de la connaissance'],[30,36,'Durée, vérité et erreur'],[37,40,'Notions communes'],[41,47,'Vérité, nécessité et connaissance de Dieu'],[48,49,'Volonté et affirmation']];
     const renderGroups=groups=>groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-group><summary>II.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-prop="'+n+'"><summary>II.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('');
-    return '<div data-a1-spinoza-ethics-second><h4>Partie II · connaître un individu dans la Nature</h4><p>Le préambule sélectionne les conséquences de I.16 utiles à la compréhension de l’esprit humain et de sa béatitude. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie II</a>. Les reconstructions Atlas distinguent les causes, la compréhension et l’expérience invoquée.</p>'+table('Carte de II',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-ii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-premises><summary>Prémisses · 7 définitions et 5 axiomes</summary><div class="bodytext">'+table('Définitions de II',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-ii-def')+table('Axiomes de II',['Repère','Notion','Fonction'],d.axioms,'data-a1-spinoza-ethics-ii-axiom')+'</div></details><h4>Assimiler · II.1–13</h4>'+renderGroups(groups)+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de II',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['II.'+n,p,t]),'data-a1-spinoza-ethics-ii-dependency')+'</div></details><h4>Physique après II.13 · composition des individus</h4><p>Les relations constitutives ne sont pas une deuxième substance ; les lemmes examinent leur conservation sous certaines transformations. Le modèle physique est historique. Les codes AX, DI, L et P sont des repères éditoriaux.</p><details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics><summary>Axiomes, définition de l’individu et sept lemmes</summary><div class="bodytext">'+d.phys.map(([n,t,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics-unit="'+safe(n)+'"><summary>'+safe(n)+' · '+safe(t)+'</summary><div class="bodytext"><p>'+safe(r)+'</p><p><b>Limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-ii-postulates><summary>Six postulats sur le corps humain</summary><div class="bodytext">'+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-ii-postulate')+'</div></details><h4>Assimiler · II.14–36</h4>'+renderGroups(later)+'<h4>Relier · de la rencontre à l’erreur</h4>'+table('Cinq distinctions à conserver',['Moment','Passage','Fonction'],d.stages,'data-a1-spinoza-ethics-ii-stage')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-ii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences du préambule, des prémisses, de II.1–36 et de la physique jusqu’aux postulats. II.37–49, collation latine, notes et confrontation à Deleuze restent à traiter. Les exemples pédagogiques ne sont pas des preuves supplémentaires.</p></div>';
+    return '<div data-a1-spinoza-ethics-second><h4>Partie II · connaître un individu dans la Nature</h4><p>Le préambule sélectionne les conséquences de I.16 utiles à la compréhension de l’esprit humain et de sa béatitude. <a href="'+source+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie II</a>. Les reconstructions Atlas distinguent les causes, la compréhension et l’expérience invoquée.</p>'+table('Carte de II',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-ii-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-premises><summary>Prémisses · 7 définitions et 5 axiomes</summary><div class="bodytext">'+table('Définitions de II',['Repère','Notion','Comprendre','Distinction'],d.defs,'data-a1-spinoza-ethics-ii-def')+table('Axiomes de II',['Repère','Notion','Fonction'],d.axioms,'data-a1-spinoza-ethics-ii-axiom')+'</div></details><h4>Assimiler · II.1–13</h4>'+renderGroups(groups)+'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de II',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['II.'+n,p,t]),'data-a1-spinoza-ethics-ii-dependency')+'</div></details><h4>Physique après II.13 · composition des individus</h4><p>Les relations constitutives ne sont pas une deuxième substance ; les lemmes examinent leur conservation sous certaines transformations. Le modèle physique est historique. Les codes AX, DI, L et P sont des repères éditoriaux.</p><details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics><summary>Axiomes, définition de l’individu et sept lemmes</summary><div class="bodytext">'+d.phys.map(([n,t,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-ii-physics-unit="'+safe(n)+'"><summary>'+safe(n)+' · '+safe(t)+'</summary><div class="bodytext"><p>'+safe(r)+'</p><p><b>Limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-ii-postulates><summary>Six postulats sur le corps humain</summary><div class="bodytext">'+table('Postulats',['Repère','Notion','Fonction'],d.post,'data-a1-spinoza-ethics-ii-postulate')+'</div></details><h4>Assimiler · II.14–49</h4>'+renderGroups(later)+'<h4>Relier · de la rencontre à l’erreur</h4>'+table('Cinq distinctions à conserver',['Moment','Passage','Fonction'],d.stages,'data-a1-spinoza-ethics-ii-stage')+'<h4>Relier · les trois genres de connaissance</h4>'+table('Trois genres (II.40 scolie 2)',['Genre','Origine','Exemple numérique','Statut'],d.kinds,'data-a1-spinoza-ethics-ii-kind')+'<p>Le quatrième proportionnel de 1, 2, 3 est 6 dans tous les cas. La voie de connaissance, non le résultat numérique, distingue les genres. L’exemple ne réduit pas la science intuitive à un calcul rapide ; le rapport à l’essence singulière sera repris en V.</p><details class="a1kant-extra" data-a1-spinoza-ethics-ii-final-scholium><summary>II.49 scolie · quatre objections et quatre usages</summary><div class="bodytext"><p>Le scolie distingue idée, image et mot ; certitude positive et simple absence de doute ; volonté et désir. Les objections sont reconstruites avant les réponses. Les usages pratiques annoncent III–V, sans remplacer leurs démonstrations.</p>'+table('Quatre objections',['Repère','Objection','Réponse'],d.objections,'data-a1-spinoza-ethics-ii-objection')+table('Quatre usages',['Domaine','Conséquence'],d.uses,'data-a1-spinoza-ethics-ii-use')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-ii-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture par séquences du préambule, des prémisses, de II.1–49 et de la physique jusqu’aux postulats. La collation latine, les notes et la confrontation à Deleuze restent à traiter. Les exemples pédagogiques ne sont pas des preuves supplémentaires.</p></div>';
   }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
@@ -9128,7 +9303,7 @@
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
     const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. II.37–49, III–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+'</div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. III–V, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
