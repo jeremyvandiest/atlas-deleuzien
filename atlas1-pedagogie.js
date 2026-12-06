@@ -6116,7 +6116,7 @@
     "Comment notre condition dans la Nature rend-elle possibles la connaissance et la liberté ?",
     "Appuhn, 1913 · cinq parties ; latin Gebhardt repéré",
     "https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)",
-    "Carte-mère, I–IV couvertes structurellement ; V.1–20 annotées"
+    "Carte-mère, I–V : 259 propositions annotées ; couverture structurelle"
   ],
   [
     "Traité politique",
@@ -8106,7 +8106,7 @@
     "De la liberté de l’homme",
     "Remèdes aux passions, science intuitive, éternité, béatitude",
     "Comment accroître notre activité dans la nécessité ?",
-    "V.1–20, préface et axiomes étudiés"
+    "V.1–42, préface et axiomes étudiés"
   ]
 ];
   const spinozaEthicsDefs=[
@@ -11643,22 +11643,22 @@
     [
       "V.21–23",
       "Durée, mémoire et éternité",
-      "À étudier"
+      "Annotées"
     ],
     [
       "V.24–31",
       "Troisième genre de connaissance",
-      "À étudier"
+      "Annotées"
     ],
     [
       "V.32–36",
       "Amour intellectuel de Dieu",
-      "À étudier"
+      "Annotées"
     ],
     [
       "V.37–42",
       "Éternité et béatitude",
-      "À étudier"
+      "Annotées"
     ]
   ],
   "preface": [
@@ -11841,6 +11841,160 @@
       "IV.28/36–37, III.DA23/35 sc./31, V.18 ; sc. V.2–4/7/9–14/15–16, IV.5",
       "La connaissance de la Nature est un bien non exclusif ; imaginer d’autres personnes le partageant peut renforcer notre amour au lieu de susciter envie ou jalousie. Le scolie rassemble les cinq ressources de transformation et clôt l’étude de la vie présente.",
       "Les passions ne sont pas toutes supprimées : l’activité peut devenir prépondérante. L’amour considéré ici avec le corps ne doit pas être confondu avec son statut sous l’éternité."
+    ],
+    [
+      21,
+      "Imagination et mémoire dans la durée",
+      "II.8 cor./26/17 sc./18 sc.",
+      "Imaginer un objet comme actuellement présent et se souvenir de lui supposent les affections du corps existant. L’ordre mémoriel appartient donc à la durée de ce corps.",
+      "Le texte écarte la survie de la mémoire biographique ; il ne nie pas encore toute éternité de l’esprit."
+    ],
+    [
+      22,
+      "L’idée éternelle de l’essence du corps",
+      "I.25/A4/16, II.3",
+      "Dieu est cause de l’essence aussi bien que de l’existence des modes. La conception de l’essence de ce corps singulier par la nature divine a une nécessité qui ne relève pas de sa durée actuelle.",
+      "Il s’agit de l’essence de ce corps, non d’une âme générique détachée de tout corps ; distinguer essence et existence dans la durée."
+    ],
+    [
+      23,
+      "Quelque chose de l’esprit est éternel",
+      "V.22, II.13/8 cor., I.D8 ; sc. V.21",
+      "L’idée de l’essence du corps appartient à l’essence de l’esprit. Sa nécessité ne dépend pas de la durée du corps ; quelque chose de l’esprit possède ainsi un statut éternel. Le scolie relie l’expérience de cette éternité à l’exercice de l’entendement et aux démonstrations.",
+      "Ni souvenir d’une existence antérieure ni prolongation indéfinie de la personne après la mort. La nature du rapport entre connaissance et éternité demeure une difficulté interprétative réelle."
+    ],
+    [
+      24,
+      "Connaître le singulier, connaître Dieu",
+      "I.25 cor.",
+      "Les choses singulières sont des expressions déterminées des attributs de Dieu ; saisir leurs essences revient à mieux comprendre la réalité dont elles dépendent.",
+      "Accumuler des observations particulières n’est pas encore connaître leur essence adéquatement."
+    ],
+    [
+      25,
+      "La science intuitive comme vertu suprême",
+      "II.40 sc.2, V.24, IV.28/D8, III.7",
+      "Le troisième genre part de la connaissance adéquate des attributs pour saisir l’essence d’une chose singulière. Puisque cette connaissance approfondit celle de Dieu, elle constitue l’exercice suprême du conatus de l’esprit.",
+      "L’intuition technique n’est ni pressentiment, ni perception immédiate sans justification ; reprendre l’exemple des nombres proportionnels en II.40 sc.2."
+    ],
+    [
+      26,
+      "L’aptitude qui soutient le désir de connaître",
+      "III.DA1",
+      "Être davantage apte à connaître intuitivement signifie être davantage déterminé à cette activité. Le désir exprime cette disposition même.",
+      "Ne pas convertir cette implication en loi psychologique selon laquelle toute expertise rend nécessairement curieux."
+    ],
+    [
+      27,
+      "Le contentement suprême",
+      "IV.28, V.24–25, III.DA2/25, II.43",
+      "L’activité cognitive suprême implique une joie accompagnée de la connaissance de sa propre puissance. C’est le contentement de soi porté à sa forme la plus haute.",
+      "Ne pas confondre ce contentement avec la louange ni avec une émotion intense ; V.33 sc. distinguera passage et perfection éternelle."
+    ],
+    [
+      28,
+      "De la raison à la connaissance intuitive",
+      "II.40 sc.2, III.DA1",
+      "Une connaissance adéquate ne peut être déduite d’idées mutilées prises comme telles. Le désir du troisième genre procède donc de l’activité rationnelle, et non du premier genre.",
+      "La rencontre imaginative peut occasionner une enquête, mais elle n’en est pas le fondement adéquat. V.28 n’établit pas à lui seul un cursus chronologique universel."
+    ],
+    [
+      29,
+      "Deux façons de concevoir une chose actuelle",
+      "V.21/23, II.26/44 cor.2/13/45 sc., I.D8",
+      "L’esprit peut considérer une chose à partir de sa présence dans le temps ou à partir de sa nécessité dans la Nature. La seconde considération dépend de la conception éternelle de l’essence de son corps.",
+      "Sub specie aeternitatis ne veut pas dire oublier l’existence singulière au profit d’un universel abstrait. La raison aussi conçoit sous l’aspect de l’éternité (II.44 cor.2)."
+    ],
+    [
+      30,
+      "Se comprendre en Dieu",
+      "I.D8, V.29",
+      "Se connaître ainsi, et connaître son corps, implique de concevoir ces réalités par la nécessité de Dieu. L’esprit comprend donc son inscription dans la Nature plutôt que sa séparation d’avec elle.",
+      "Ne pas assimiler cette conscience à une fusion qui abolirait toute distinction entre mode fini et substance infinie."
+    ],
+    [
+      31,
+      "L’esprit éternel, cause formelle de l’intuition",
+      "V.29/21/23/30, II.46/40/40 sc.2, III.D1",
+      "La connaissance adéquate de Dieu appartient à l’esprit en tant qu’éternel ; les connaissances intuitives qui en découlent s’expliquent par ce même rapport. L’esprit en est cause adéquate ou formelle. Le scolie autorise une présentation comme si cette connaissance commençait dans le temps.",
+      "La genèse pédagogique dans la durée est une fiction d’exposition explicitement reconnue ; elle n’est pas le commencement réel de l’éternité."
+    ],
+    [
+      32,
+      "L’amour intellectuel issu de l’intuition",
+      "V.27/30, III.DA25/6, V.29",
+      "La compréhension intuitive réjouit l’esprit par sa propre activité, accompagnée de l’idée de Dieu comme cause. Le corollaire distingue cet amour de celui qui dépend d’une présence imaginée.",
+      "Le mot amour conserve une difficulté : V.33 sc. précisera que l’éternité exclut une transition réelle."
+    ],
+    [
+      33,
+      "Éternité de l’amour intellectuel",
+      "V.31, I.A3 ; sc. V.32",
+      "L’amour issu d’une connaissance éternelle possède lui-même ce statut. Le scolie distingue la représentation fictive d’un commencement et la possession éternelle de la perfection qui définit la béatitude.",
+      "Ne pas représenter un sentiment agréable qui durerait pour toujours : la joie ordinaire est une transition (III.DA2), la béatitude est ici perfection possédée."
+    ],
+    [
+      34,
+      "Les passions appartiennent à la durée",
+      "II.17 sc./16 cor.2, III déf. générale, V.21",
+      "Les passions en tant qu’images expriment l’état présent du corps. Le corollaire en distingue l’amour intellectuel ; le scolie dénonce la confusion entre éternité et survivance de l’imagination.",
+      "La limitation de la passion à la durée n’implique pas que le corps serait un obstacle à la connaissance : voir V.39."
+    ],
+    [
+      35,
+      "L’amour intellectuel infini de Dieu",
+      "I.D6/11/D1, II.D6/3, V.32 cor.",
+      "La réalité infinie comporte la connaissance de sa propre perfection et de sa causalité. Spinoza appelle amour intellectuel cette affirmation qui ne suppose aucun passage d’un état à un autre.",
+      "Résoudre la tension avec V.17 par la distinction entre passion et affirmation intellectuelle éternelle ; aucun Dieu personnel ému par un événement."
+    ],
+    [
+      36,
+      "L’amour du mode comme expression de l’amour infini",
+      "V.32 et cor./35, III.3, I.25 cor., II.11 cor. ; sc. I.15/II.47 sc.",
+      "L’activité adéquate de l’esprit est celle de Dieu expliquée sous le rapport de ce mode singulier. L’amour intellectuel humain est ainsi une partie de l’amour infini. Le corollaire identifie les deux rapports plutôt que de poser une réciprocité entre personnes. Le scolie distingue la preuve générale de la dépendance et sa saisie dans une essence singulière.",
+      "L’identité porte sur l’acte intellectuel considéré sous deux rapports ; elle n’identifie pas la totalité du mode humain à la substance infinie."
+    ],
+    [
+      37,
+      "Ce qui ne peut contredire une vérité éternelle",
+      "V.29/33 ; sc. IV.A1",
+      "La nécessité éternelle de cet amour exclut qu’une cause puisse rendre fausse la vérité dont il procède. Le scolie restreint l’axiome de la puissance extérieure supérieure aux choses considérées dans le temps et le lieu.",
+      "Aucune invulnérabilité physique ou psychique de l’individu dans la durée ; IV.4 demeure pleinement valable."
+    ],
+    [
+      38,
+      "Connaissance et moindre crainte de la mort",
+      "II.11, V.29/23/37, IV.30 ; sc. IV.39/V.27",
+      "Plus l’esprit connaît adéquatement, plus son activité est considérée sous l’éternité et moins les passions contraires à sa nature le dominent. Le scolie reprend la difficulté de la mort posée en IV.39.",
+      "La comparaison des parties n’est ni une mesure de l’âme ni une promesse de ne plus craindre la mort."
+    ],
+    [
+      39,
+      "Les aptitudes du corps et l’éternité",
+      "IV.38/30, V.10/14–16/33 ; sc. V.38",
+      "Un corps dont les aptitudes sont nombreuses peut soutenir davantage l’ordre rationnel des affections, la compréhension et l’amour intellectuel. Le scolie pense la transformation du corps de l’enfance vers une plus grande aptitude, dans les limites de sa nature.",
+      "Le lien est une articulation interne à la philosophie de Spinoza, non un résultat expérimental ni un classement de la valeur des personnes selon leurs capacités physiques."
+    ],
+    [
+      40,
+      "Perfection, activité et entendement",
+      "II.D6, III.3 sc., V.23/29/21 ; sc. I.21",
+      "Perfection signifie réalité ; une plus grande activité exprime davantage de puissance. Le corollaire distingue entendement éternel et imagination périssable ; le scolie inscrit les modes éternels du penser dans l’entendement infini.",
+      "Ce ne sont pas deux substances ou des organes séparés. Le statut des modes éternels du penser et de leur individuation reste à interroger."
+    ],
+    [
+      41,
+      "L’éthique indépendante d’une récompense posthume",
+      "IV.22 cor./24 ; sc. IV.45/63/67",
+      "La vertu, la fermeté et la générosité ont été déduites de l’utile rationnel avant la démonstration de l’éternité. Leur valeur ne dépend donc pas d’une croyance à celle-ci. Le scolie critique la motivation par espoir d’une récompense ou crainte d’une peine après la mort.",
+      "Moralité et religion sont ici des termes techniques de IV.37 sc.1 ; ne pas réduire la religion spinoziste à l’obéissance confessionnelle."
+    ],
+    [
+      42,
+      "La béatitude est la vertu elle-même",
+      "V.36 et sc./32 cor./3 cor./38, III.59/3, IV.D8",
+      "La béatitude, amour intellectuel, est une activité et donc la vertu elle-même. La puissance de modérer les passions procède de cette activité ; elle n’est pas achetée par une privation préalable. Le scolie oppose le sage considéré en tant que sage à l’individu dominé par les causes extérieures, et maintient la difficulté de la voie.",
+      "L’ordre causal est inversé par rapport à une éthique de la récompense. Ni ascétisme préalable ni promesse de facilité ; la distinction entre sagesse et ignorance ne fixe pas des catégories humaines immuables."
     ]
   ],
   "remedies": [
@@ -11900,6 +12054,31 @@
       "Amour non exclusif",
       "I.15 + IV.28/36–37 → V.14–20",
       "Compréhension de la Nature, joie et partage du bien."
+    ],
+    [
+      "Durée et éternité",
+      "I.D8 + II.8/13 → V.21–23",
+      "La mémoire dure avec le corps ; l’entendement exprime aussi l’essence sous l’éternité."
+    ],
+    [
+      "Science intuitive",
+      "II.40 sc.2 + IV.28 → V.24–31",
+      "Saisir l’essence singulière par la connaissance adéquate de la Nature."
+    ],
+    [
+      "Amour intellectuel",
+      "V.27/30–32 → V.33–37",
+      "De l’activité singulière à son expression de l’amour infini ; sans transition temporelle."
+    ],
+    [
+      "Corps et connaissance",
+      "IV.38–39 → V.38–40",
+      "Les aptitudes corporelles soutiennent l’activité de l’entendement ; ne pas dévaluer le corps."
+    ],
+    [
+      "Béatitude",
+      "IV.22/24 + V.32/36/38 → V.41–42",
+      "La vertu n’est pas un moyen d’obtenir une récompense : elle est l’activité dont procède la liberté."
     ]
   ],
   "labs": [
@@ -11934,14 +12113,101 @@
     [
       "V.20 : cinq moyens et leurs limites",
       "Associer chaque remède à ses propositions ; relire IV.4/15 et la conclusion du scolie. Pourquoi accroître l’activité ne requiert-il pas d’éliminer toutes les idées inadéquates ?"
+    ],
+    [
+      "V.21–23 : durée et éternité",
+      "Reprendre I.D8, II.8 cor. et II.13 ; comparer une histoire mémorisée et la conception de l’essence du corps. Expliquer pourquoi l’une ne survit pas et pourquoi l’autre n’est pas une durée."
+    ],
+    [
+      "V.24–28 : trois genres de connaissance",
+      "Reprendre l’exemple des nombres proportionnels en II.40 sc.2 ; distinguer règle apprise, démonstration et saisie intuitive. Pourquoi l’adéquation est-elle requise par V.28 ?"
+    ],
+    [
+      "V.29–31 : deux actualités",
+      "Expliquer le scolie de V.29 et celui de V.31. Distinguer une circonstance temporelle, une essence singulière et la fiction d’un commencement de l’éternité."
+    ],
+    [
+      "V.32–36 : un amour qui ne commence pas",
+      "Recomposer III.DA2/6, V.17, V.32 cor. et V.33 sc. Comment le mot amour change-t-il de fonction sans faire de Dieu un sujet passionnel ?"
+    ],
+    [
+      "V.36 : deux rapports d’un même acte",
+      "Reprendre I.25 cor. et II.11 cor. ; expliquer pourquoi l’identité de l’amour ne fait pas du mode fini la totalité de Dieu."
+    ],
+    [
+      "V.37–40 : finitude et corps",
+      "Confronter IV.A1, IV.4 et V.37 sc. ; relier IV.38–39 à V.39. Distinguer exposition corporelle aux causes et nécessité éternelle."
+    ],
+    [
+      "V.41–42 : l’inversion éthique",
+      "Reconstruire IV.22/24 puis V.32/36/38/42. Comparer une conduite motivée par une récompense et la puissance de modérer les passions issue de l’activité elle-même."
+    ],
+    [
+      "Clôture : une œuvre, deux parcours",
+      "Revenir de V.42 à I.D8/25/34, II.40, III.7/58–59 et IV.24/38. Puis relire V.20 sc. et V.41 : pourquoi l’éthique de la vie présente n’est-elle pas subordonnée à une croyance en l’éternité ?"
+    ]
+  ],
+  "distinctions": [
+    [
+      "Durée / éternité",
+      "I.D8, V.21–23/29",
+      "Une existence considérée selon le temps ou selon la nécessité ; pas deux vies successives."
+    ],
+    [
+      "Mémoire / entendement",
+      "V.21/23/34/40",
+      "La mémoire ne survit pas à la durée du corps ; l’éternité de l’entendement n’est pas une biographie prolongée."
+    ],
+    [
+      "Raison / science intuitive",
+      "II.40 sc.2/44 cor.2, V.24–31",
+      "Deux genres adéquats ; le troisième saisit l’essence singulière par les attributs."
+    ],
+    [
+      "Joie / béatitude",
+      "III.DA2, V.27/33 sc.",
+      "Passage à davantage de perfection / perfection considérée éternellement."
+    ],
+    [
+      "Amour envers Dieu / amour intellectuel",
+      "V.14–20/32–36",
+      "Le premier est étudié dans la vie présente ; le second découle de la science intuitive sous l’éternité."
+    ],
+    [
+      "Mode / substance",
+      "I.15/25 cor., V.30/36",
+      "L’activité adéquate du mode exprime Dieu sans en épuiser la puissance infinie."
+    ],
+    [
+      "Vertu / récompense",
+      "IV.22–24, V.41–42",
+      "La vertu a son principe dans l’activité, non dans l’attente d’un bénéfice ultérieur."
+    ]
+  ],
+  "questions": [
+    [
+      "V.23 : que signifie sentir son éternité ?",
+      "Le scolie fait des démonstrations les moyens de cette expérience ; ni souvenir antérieur ni preuve d’un au-delà. Reste à préciser ce que signifie cette expérience et son rapport à la singularité."
+    ],
+    [
+      "V.31/33 : comment acquérir une connaissance éternelle ?",
+      "Les scolies distinguent le récit d’un commencement et le statut éternel de ce qui est connu. Ne pas résoudre la tension par une simple opposition entre temps et hors-temps."
+    ],
+    [
+      "V.17/35–36 : Dieu peut-il aimer ?",
+      "V.17 exclut l’affect comme variation, V.35 affirme l’amour intellectuel comme perfection. V.36 établit une identité d’acte sous deux rapports, non un échange sentimental."
+    ],
+    [
+      "V.39–40 : comment comprendre une plus grande partie éternelle ?",
+      "Le vocabulaire de partie et de degré concerne l’activité de l’entendement ; ne pas l’arithmétiser. Reste à examiner le rapport entre les aptitudes corporelles et l’individuation éternelle."
     ]
   ]
 };
   function spinozaEthicsFifthPanel(){
     const d=spinozaEthicsFifth, source='https://fr.wikisource.org/wiki/Éthique_(Appuhn,_1913)/Cinquième_partie_:_De_la_liberté_de_l’homme';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Connaissance des affects'],[5,7,'Nécessité et durée'],[8,10,'Pluralité et organisation'],[11,14,'Associations et idée de Dieu'],[15,20,'Amour envers Dieu et remèdes']];
-    return '<div data-a1-spinoza-ethics-fifth><h4>Partie V · devenir actif dans la nécessité</h4><p>La liberté est un accroissement de notre activité, non une souveraineté absolue de la volonté. <a href="'+safe(source)+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie V</a>. V.20 sc. distingue l’étude de la vie présente de celle qui suit.</p>'+table('Carte de V',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-v-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-preface><summary>Préface · six opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-v-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-v-premises><summary>Prémisses · deux axiomes</summary><div class="bodytext">'+table('Axiomes',['Repère','Notion','Fonction','Limite'],d.axioms,'data-a1-spinoza-ethics-v-axiom')+'</div></details><h4>Assimiler · V.1–20</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-v-group><summary>V.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-v-prop="'+n+'"><summary>V.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de V',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['V.'+n,p,t]),'data-a1-spinoza-ethics-v-dependency')+'</div></details><h4>Relier · cinq chaînes argumentatives</h4>'+table('Chaînes argumentatives',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-ethics-v-chain')+'<h4>Recomposer · les cinq remèdes de V.20 sc.</h4>'+table('Les cinq moyens de réduire la passivité',['N°','Moyen','Repères','Fonction'],d.remedies,'data-a1-spinoza-ethics-v-remedy')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-v-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn par fenêtres : préface, deux axiomes, V.1–20 et scolies. Les regroupements et exemples Atlas sont éditoriaux. V.21–42, collation latine, notes exhaustives et confrontation à Deleuze restent ouverts.</p></div>';
+    const groups=[[1,4,'Connaissance des affects'],[5,7,'Nécessité et durée'],[8,10,'Pluralité et organisation'],[11,14,'Associations et idée de Dieu'],[15,20,'Amour envers Dieu et remèdes'],[21,23,'Durée et éternité'],[24,28,'Science intuitive et désir'],[29,31,'Connaître sous l’éternité'],[32,36,'Amour intellectuel'],[37,40,'Corps, activité et éternité'],[41,42,'Vertu et béatitude']];
+    return '<div data-a1-spinoza-ethics-fifth><h4>Partie V · devenir actif dans la nécessité</h4><p>La liberté est un accroissement de notre activité, non une souveraineté absolue de la volonté. <a href="'+safe(source)+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie V</a>. V.20 sc. distingue l’étude de la vie présente de celle qui suit.</p>'+table('Carte de V',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-v-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-preface><summary>Préface · six opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-v-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-v-premises><summary>Prémisses · deux axiomes</summary><div class="bodytext">'+table('Axiomes',['Repère','Notion','Fonction','Limite'],d.axioms,'data-a1-spinoza-ethics-v-axiom')+'</div></details><h4>Assimiler · V.1–42</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-v-group><summary>V.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-v-prop="'+n+'"><summary>V.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de V',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['V.'+n,p,t]),'data-a1-spinoza-ethics-v-dependency')+'</div></details><h4>Relier · dix chaînes argumentatives</h4>'+table('Chaînes argumentatives',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-ethics-v-chain')+'<h4>Recomposer · les cinq remèdes de V.20 sc.</h4>'+table('Les cinq moyens de réduire la passivité',['N°','Moyen','Repères','Fonction'],d.remedies,'data-a1-spinoza-ethics-v-remedy')+'<h4>Recomposer · sept distinctions de la dernière partie</h4>'+table('Éternité, connaissance et béatitude',['Contraste','Repères','Distinction'],d.distinctions,'data-a1-spinoza-ethics-v-distinction')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-questions><summary>Approfondir · quatre difficultés interprétatives</summary><div class="bodytext">'+table('Questions ouvertes',['Question','Éléments de lecture'],d.questions,'data-a1-spinoza-ethics-v-question')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-v-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn par fenêtres : préface, deux axiomes, V.1–42 et scolies. Les regroupements et exemples Atlas sont éditoriaux. Collation latine, notes exhaustives et confrontation à Deleuze restent ouverts.</p></div>';
   }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
@@ -11954,7 +12220,7 @@
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
     const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. V.21–42, collation latine et notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+spinozaEthicsFifthPanel()+'</div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. Les cinq parties sont couvertes structurellement. La collation latine et les notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+spinozaEthicsFifthPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
