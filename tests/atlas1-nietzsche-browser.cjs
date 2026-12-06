@@ -1102,6 +1102,28 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpus.locator('[data-a1-spinoza-ethics-v-proof] > summary').click();
   assert.ok(await corpus.locator('[data-a1-spinoza-ethics-v-dependency="V.20"]').isVisible());
   assert.ok(await corpus.locator('[data-a1-spinoza-ethics-v-dependency="V.42"]').isVisible());
+  const overview=corpus.locator('[data-a1-ethics-overview]');
+  assert.equal(await overview.count(),1);
+  assert.equal(await overview.locator('[data-a1-ethics-overview-part]').count(),5);
+  assert.equal(await overview.locator('[data-a1-ethics-route]').count(),6);
+  assert.equal(await overview.locator('[data-a1-ethics-scene]').count(),4);
+  assert.equal(await overview.locator('[data-a1-ethics-bridge]').count(),5);
+  assert.equal(await overview.locator('[data-a1-ethics-limit]').count(),8);
+  assert.equal(await overview.locator('[data-a1-ethics-select] option').count(),259);
+  assert.deepEqual(await overview.evaluate(el=>{
+    const root=el.closest('[data-a1-spinoza-ethics]');
+    const refs=[...el.querySelectorAll('option,[data-a1-ethics-jump]')].map(e=>e.value||e.dataset.ethicsRef);
+    return refs.filter(ref=>{const [p,n]=ref.split('.'),a={I:'',II:'ii-',III:'iii-',IV:'iv-',V:'v-'}[p];return root.querySelectorAll('[data-a1-spinoza-ethics-'+a+'prop='+JSON.stringify(n)+']').length!==1;});
+  }),[]);
+  await overview.locator('[data-a1-ethics-route="2"] > summary').click();
+  await overview.locator('[data-a1-ethics-route="2"] [data-a1-ethics-jump="IV.38"]').click();
+  assert.ok(await corpus.locator('[data-a1-spinoza-ethics-iv-prop="38"] .bodytext').isVisible());
+  assert.equal(await page.evaluate(()=>document.activeElement.parentElement.dataset.a1SpinozaEthicsIvProp),'38');
+  await overview.locator('[data-a1-ethics-select]').selectOption('V.31');
+  await overview.locator('[data-a1-ethics-open]').click();
+  assert.ok(await corpus.locator('[data-a1-spinoza-ethics-v-prop="31"] .bodytext').isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
   await corpus.locator('[data-a1-spinoza-ethics-iv-proof] > summary').click();
   assert.ok(await corpus.locator('[data-a1-spinoza-ethics-iv-dependency="IV.14"]').isVisible());
   await corpus.locator('[data-a1-spinoza-ethics-iii-lab] > summary').last().click();
