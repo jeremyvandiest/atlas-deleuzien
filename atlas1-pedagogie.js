@@ -6076,7 +6076,7 @@
     "Qu’est-ce qui mérite de donner une direction à notre vie, et comment apprendre à connaître ?",
     "Appuhn, 1907 · texte en ligne",
     "https://fr.wikisource.org/wiki/Traité_de_la_réforme_de_l’entendement_(trad._Appuhn)",
-    "Première lecture guidée disponible"
+    "Lecture suivie des 110 paragraphes, ateliers et notes étudiées"
   ],
   [
     "Court traité",
@@ -6124,7 +6124,7 @@
     "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
     "Wikisource · édition ancienne à préciser",
     "https://fr.wikisource.org/wiki/Traité_politique",
-    "Source repérée"
+    "Source repérée · lecture suivie à entreprendre"
   ],
   [
     "Correspondance",
@@ -13512,6 +13512,194 @@
   function spinozaTIEPanel(){
     return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; les 110 paragraphes sont annotés dans les parcours suivants. Ne pas prendre cette couverture pour une collation critique intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+spinozaTIESecond61Panel()+spinozaTIEConfrontationPanel()+spinozaTIENotesPanel()+'</div>';
   }
+  const spinozaCrosswalk=[
+  [
+    "Immanence",
+    "I.15 / I.18 / I.29 sc.",
+    "Tout ce qui existe est en Dieu ; Dieu est cause immanente des choses. Les modes suivent nécessairement de sa nature.",
+    "L’expression et l’univocité deviennent chez Deleuze des opérateurs d’interprétation : ne pas les présenter comme des définitions littérales de l’Éthique.",
+    "Expression, ch. X–XI ; Philosophie pratique, VI"
+  ],
+  [
+    "Mode fini",
+    "I.D5 / I.28 / II.13 et physique",
+    "Une modification est en autre chose et se conçoit par cette autre chose ; une chose finie dépend d’autres causes finies. Le corps individuel se conserve selon une certaine organisation.",
+    "La distinction entre essence intensive, rapport et parties extensives est la reconstruction deleuzienne, et non une définition tripartite explicitement donnée par Spinoza.",
+    "Expression, ch. XII–XIV"
+  ],
+  [
+    "Parallélisme",
+    "II.7 et sc. / III.2",
+    "L’ordre et la connexion des idées sont les mêmes que l’ordre et la connexion des choses. Un mode et son idée sont une même chose exprimée sous deux attributs.",
+    "Le mot parallélisme et la distinction de ses trois identités relèvent de la lecture de Deleuze ; aucun commandement causal de l’esprit sur le corps.",
+    "Expression, ch. VI–VII"
+  ],
+  [
+    "Puissance",
+    "I.34 / III.7 / IV.D8",
+    "La puissance de Dieu est son essence ; l’effort par lequel une chose persévère est son essence actuelle ; la vertu humaine est définie par sa puissance propre.",
+    "Ne pas confondre l’essence intensive dans la lecture deleuzienne avec les variations de l’existence effective, ni puissance et domination.",
+    "Expression, ch. V, XII–XVI"
+  ],
+  [
+    "Conatus",
+    "III.6–9 / III.DA1",
+    "Toute chose s’efforce de persévérer dans son être ; cet effort est son essence actuelle. Chez l’humain, le désir exprime cette essence selon une disposition donnée.",
+    "Il ne s’agit pas d’un instinct psychologique autonome, d’un manque ou d’une décision libre.",
+    "Expression, ch. XIV ; Philosophie pratique, Index"
+  ],
+  [
+    "Désir",
+    "III.9 sc. / III.DA1 / IV.61",
+    "L’essence humaine en tant que conçue comme déterminée à agir par une affection donnée. La définition comprend les appétits conscients et non conscients.",
+    "Distinguer ce désir du désir-production et des machines désirantes de Deleuze et Guattari ; le rapprochement n’efface pas leur déplacement.",
+    "Philosophie pratique, Index ; L’Anti-Œdipe (prolongement distinct)"
+  ],
+  [
+    "Affection",
+    "II.16 / III.D3",
+    "Une modification du corps et l’idée de cette modification ; l’affection exprime à la fois la constitution du corps affecté et celle du corps extérieur.",
+    "Chez Deleuze, affectio/affectus deviennent une distinction systématique ; vérifier chaque usage local du latin avant d’étendre cette opposition à tout Spinoza.",
+    "Expression, ch. XIV ; Philosophie pratique, Index"
+  ],
+  [
+    "Affect",
+    "III.D3 / III.11 sc. / III.DA2–3",
+    "Affection du corps augmentant, diminuant, aidant ou contrariant sa puissance d’agir, et idée de cette affection. Joie et tristesse désignent des transitions.",
+    "Les affects actifs existent : ne pas réduire l’affect à l’émotion consciente ni toute affection corporelle à une variation de puissance.",
+    "Expression, ch. XIV–XVII ; Philosophie pratique, Index"
+  ],
+  [
+    "Passion / action",
+    "III.D1–3 / III.1 / III.58–59",
+    "Nous agissons lorsque nous sommes cause adéquate de ce qui arrive ; nous pâtissons lorsque nous n’en sommes que cause partielle.",
+    "Le contraste actif/réactif de Nietzsche n’est pas équivalent terme à terme à action/passion chez Spinoza.",
+    "Expression, ch. XIV–XVI"
+  ],
+  [
+    "Joie / tristesse",
+    "III.11 sc. / IV.41–43",
+    "Passages à une perfection plus grande ou moindre. La joie est directement favorable, mais un plaisir local peut avoir des effets nuisibles sur l’ensemble du corps.",
+    "Joie ≠ activité ; une joie passive n’est pas encore une idée adéquate. Une passion triste peut indirectement limiter un excès.",
+    "Expression, ch. XV–XVII ; Philosophie pratique, II"
+  ],
+  [
+    "Bon / mauvais",
+    "IV préface / IV.D1–2 / IV.26–27",
+    "Le bien est ce que nous savons certainement être utile ; le mal ce qui empêche la possession d’un bien. La préface maintient un modèle de nature humaine.",
+    "L’opposition deleuzienne entre bon/mauvais et Bien/Mal ne doit pas effacer ce modèle ni les difficultés de l’évaluation rationnelle.",
+    "Philosophie pratique, II"
+  ],
+  [
+    "Notion commune",
+    "II.37–40 / IV.35",
+    "Ce qui est commun et se trouve également dans la partie et le tout est conçu adéquatement. Les propriétés communes aux corps permettent une connaissance rationnelle.",
+    "La pédagogie deleuzienne des rencontres joyeuses et de la formation des notions communes est une reconstruction pratique, non une condition chronologique universelle.",
+    "Expression, ch. XVII–XVIII"
+  ],
+  [
+    "Genres de connaissance",
+    "II.40 sc.2 / V.28",
+    "L’imagination procède notamment des expériences singulières et des signes ; la raison des notions communes ; la science intuitive de la connaissance adéquate des attributs vers les essences singulières.",
+    "Ne pas hiérarchiser des personnes ni confondre la science intuitive avec une intuition psychologique. Les trois genres ne constituent pas une chronologie obligatoire.",
+    "Expression, ch. XVII–XIX"
+  ],
+  [
+    "Troisième genre",
+    "II.40 sc.2 / V.24–32",
+    "La science intuitive connaît adéquatement l’essence des choses singulières à partir de la connaissance des attributs de Dieu. Son désir peut naître du deuxième genre.",
+    "L’intuition bergsonienne est une autre méthode ; le mot intuition n’établit pas à lui seul une identité doctrinale.",
+    "Expression, ch. XIX"
+  ],
+  [
+    "Éternité",
+    "I.D8 / V.21–23 / V.29–31",
+    "L’éternité est l’existence conçue comme conséquence nécessaire de la définition d’une chose éternelle. La mémoire dépend de la durée du corps ; quelque chose de l’esprit est éternel.",
+    "Ni durée illimitée ni survie biographique. L’essence intensive relève de la reconstruction de Deleuze ; la singularité éternelle reste à examiner.",
+    "Expression, ch. XIX"
+  ],
+  [
+    "Béatitude",
+    "V.33 sc. / V.36 / V.41–42",
+    "L’amour intellectuel de Dieu est éternel ; la béatitude est la vertu elle-même et non sa récompense. L’éthique rationnelle ne présuppose pas de croyance à l’éternité.",
+    "Distinguer la perfection éternelle de la transition ordinaire de joie et ne pas convertir la béatitude en promesse de bien-être.",
+    "Expression, ch. XIX ; Philosophie pratique, Index"
+  ],
+  [
+    "Pouvoir d’être affecté",
+    "II.14 / IV.38–39 / V.39",
+    "L’utile accroît la capacité du corps à affecter et être affecté de multiples manières, tout en préservant son organisation.",
+    "Le pouvoir d’être affecté devient un opérateur éthologique chez Deleuze ; l’accroissement des aptitudes n’équivaut ni à la quantité de sensations ni à la domination.",
+    "Expression, ch. XIV ; Philosophie pratique, VI"
+  ]
+];
+  const spinozaCrossPages={
+  "route-being-immanence": [
+    "Ontologie : de l’immanence spinoziste à l’univocité deleuzienne",
+    "I.15 / I.18 / I.28–29",
+    "Spinoza déduit la causalité immanente et la nécessité des modes ; Deleuze construit une histoire de l’univocité qui le relie à Scot et Nietzsche. L’univocité n’est pas une définition numérotée de l’Éthique.",
+    "Expression, ch. X–XI ; Différence et répétition"
+  ],
+  "route-subject": [
+    "Individu et sujet : ne pas confondre les genèses",
+    "II.11–13 / III.7–9",
+    "L’esprit est l’idée d’un corps singulier et le conatus son essence actuelle. La genèse humienne du sujet et le préindividuel de Simondon posent d’autres problèmes ; le rapprochement concerne la critique du sujet souverain, non une identité.",
+    "Expression, ch. XII–XIV"
+  ],
+  "route-image-thought": [
+    "Vérité et transformation de la pensée",
+    "II.35 / II.40 / IV.14 / V.3",
+    "L’adéquation et les notions communes expliquent l’activité rationnelle ; la vérité seule ne détruit pas une passion. Chez Deleuze la rencontre qui force à penser met aussi en question l’image dogmatique de la pensée. Ne pas réduire ce déplacement à la seule connaissance adéquate.",
+    "Expression, ch. VIII–IX, XVII ; Différence et répétition, III"
+  ],
+  "route-time": [
+    "Durée et éternité : une différence de problème",
+    "I.D8 / II.D5 / V.21–23 / V.29",
+    "L’éternité spinoziste ne prolonge pas la durée. Les synthèses du temps, l’Aiôn et la durée bergsonienne sont d’autres constructions. Ne pas rabattre leurs problèmes sur le même hors-temps.",
+    "Expression, ch. XIX ; Différence et répétition, II"
+  ],
+  "route-law": [
+    "Droit, puissance et institutions",
+    "IV.37 sc.2 / IV.72–73 ; TTP XVI–XX",
+    "L’accord rationnel n’efface pas les conflits passionnels : une cité doit instituer des règles communes. Le droit naturel comme puissance et le droit civil sont distincts ; la jurisprudence deleuzienne ne se déduit pas directement de Spinoza.",
+    "TTP, XVI–XX ; Traité politique : dossier à approfondir"
+  ],
+  "interlude-emp-rat": [
+    "Spinoza et Hume : deux problèmes de relation",
+    "I.28 / II.16 / II.37–40 / IV.35",
+    "Spinoza pense les modes, l’ordre nécessaire et les notions communes ; Hume interroge la constitution du sujet à partir de relations extérieures et de principes associatifs. Les deux approches contestent une souveraineté abstraite du sujet sans partager une même théorie de la connaissance.",
+    "Expression ; Empirisme et subjectivité"
+  ],
+  "interlude-prag": [
+    "La coopération : accord rationnel et alliance expérimentale",
+    "IV.35–37 / IV.73",
+    "Le bien de la connaissance est non exclusif chez Spinoza ; le pragmatisme et les alliances deleuziennes posent le problème de la construction de relations nouvelles. Une communauté peut être utile sans que toute relation soit un accord rationnel.",
+    "Philosophie pratique, VI ; textes pragmatistes : rapprochement à approfondir"
+  ]
+};
+  function spinozaCrossPanel(page){
+    const jump=(p,label)=>'<button class="a1matrix-jump" type="button" onclick="go(\''+safe(p)+'\')">'+safe(label)+'</button>';
+    const links='<div class="a1matrix-links">'+jump('author-spinoza','Spinoza · textes originaux')+jump('work-spinoza','Deleuze · deux commentaires')+jump('glossary','Glossaire')+'</div>';
+    if(spinozaCrossPages[page]){
+      const [t,ref,ex,source]=spinozaCrossPages[page];
+      return '<section class="section-card" data-a1-spinoza-cross-page="'+safe(page)+'"><h3>Raccord Spinoza · '+safe(t)+'</h3><div class="bodytext"><p><b>Textes :</b> '+safe(ref)+'</p><p>'+safe(ex)+'</p><p><b>Repères de confrontation :</b> '+safe(source)+'</p>'+links+'</div></section>';
+    }
+    const rows=spinozaCrosswalk.map(([name,ref,orig,dist,del])=>'<details class="a1kant-extra" data-a1-spinoza-cross-term="'+safe(name)+'"><summary>'+safe(name)+' · '+safe(ref)+'</summary><div class="bodytext"><p><b>Spinoza :</b> '+safe(orig)+'</p><p><b>Vigilance :</b> '+safe(dist)+'</p><p><b>Deleuze · repères :</b> '+safe(del)+'</p>'+jump('glossary/'+encodeURIComponent(name),'Consulter la notion')+'</div></details>').join('');
+    return '<section class="section-card" data-a1-spinoza-cross-panel><h3>Confronter · le texte de Spinoza et sa lecture par Deleuze</h3><p class="bodytext">Dix-sept repères de confrontation : les références aux propositions identifient le texte de Spinoza ; les chapitres de Deleuze orientent la relecture. Ce tableau est un raccord éditorial à partir des dossiers existants, pas une nouvelle collation exhaustive des commentaires.</p>'+rows+'<h4>Circuler dans Atlas 1</h4><div class="a1matrix-links">'+Object.entries(spinozaCrossPages).map(([p,v])=>jump(p,v[0])).join('')+'</div>'+links+'</section>';
+  }
+  function installSpinozaOriginalGloss(){
+    if(typeof GLOSS==='undefined'||typeof GLOSS_CONTEXT_AUTHORS==='undefined'||typeof addGlossContext!=='function')return;
+    const regime='Éthique — Spinoza';
+    GLOSS_CONTEXT_AUTHORS[regime]='Spinoza';
+    for(const [name,ref,orig,dist] of spinozaCrosswalk){
+      if(!GLOSS[name])continue;
+      addGlossContext(name,regime,{hook:orig,definition:dist,sources:'Éthique, '+ref+' · reconstruction Atlas, Appuhn 1913'});
+    }
+    if(typeof AUTHOR_CONCEPTS!=='undefined'&&Array.isArray(AUTHOR_CONCEPTS['author-spinoza'])){
+      AUTHOR_CONCEPTS['author-spinoza']=[...new Set([...AUTHOR_CONCEPTS['author-spinoza'],...spinozaCrosswalk.map(r=>r[0])])];
+    }
+  }
+  installSpinozaOriginalGloss();
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
       // Insertion après le dossier historique : préserve la carte-mère et ses ancrages.
@@ -13519,6 +13707,7 @@
       html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Spinoza</button></p>'+b);
     }
     if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button></p>'+b);
+    if(page==='author-spinoza'||page==='work-spinoza'||spinozaCrossPages[page])html=html.replace('</main>',spinozaCrossPanel(page)+'</main>');
     return html;
   }
 
