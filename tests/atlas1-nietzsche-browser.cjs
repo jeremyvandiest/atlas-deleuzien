@@ -750,6 +750,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const corpus=page.locator('#a1-spinoza-corpus');
   await corpus.waitFor();
   assert.equal(await corpus.locator('[data-a1-spinoza-text]').count(),9);
+  assert.equal(await page.locator('[data-a1-spinoza-confrontation-unit]').count(),6);
+  for(const name of ['Immanence','Puissance','Conatus','Affect','Affection','Passion / action','Joie / tristesse','Notion commune','Raison','Imagination','Liberté','Béatitude','Parallélisme','Nature naturante / Nature naturée','Finalité','Univocité']){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Éthique — Spinoza (texte original)']?.definition,name),name);
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Spinoza selon Deleuze']?.definition,name),name);
+  }
+  await page.locator('[data-a1-spinoza-confrontation-unit="3"] > summary').click();
+  assert.match(await page.locator('[data-a1-spinoza-confrontation-unit="3"] .bodytext').innerText(),/ne produit pas automatiquement/);
+  await page.locator('[data-a1-spinoza-confrontation-unit="3"] > summary').click();
+
   assert.equal(await corpus.locator('[data-a1-spinoza-text][open]').count(),0);
   await page.setViewportSize({width:390,height:900});
   await page.getByRole('button',{name:'Explorer les textes originaux de Spinoza'}).click();
@@ -1133,6 +1142,17 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-lock-work-spinoza').waitFor();
   assert.equal(await page.locator('#a1-lock-work-spinoza tbody th,#a1-lock-work-spinoza tbody td').count(),184);
   assert.ok(await page.getByRole('button',{name:'Corpus original dans le dossier auteur'}).isVisible());
+  assert.equal(await page.locator('[data-a1-spinoza-confrontation-unit]').count(),6);
+  for(const route of ['route-being-immanence','route-image-thought','route-law','route-subject','interlude-emp-rat','interlude-prag','work-mp','work-ao','transversal-anti-judgment']){
+    await page.evaluate(r=>go(r),route);
+    const raccord=page.locator('[data-a1-spinoza-raccord="'+route+'"]');
+    await raccord.waitFor();
+    assert.equal(await raccord.locator('button').count(),2,route);
+    assert.ok(await raccord.locator('button').first().isVisible());
+  }
+  await page.locator('[data-a1-spinoza-raccord="transversal-anti-judgment"] button').first().click();
+  await page.locator('#a1-spinoza-corpus').waitFor();
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
