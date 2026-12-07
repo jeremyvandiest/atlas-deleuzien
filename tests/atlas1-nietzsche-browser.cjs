@@ -1133,6 +1133,25 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-lock-work-spinoza').waitFor();
   assert.equal(await page.locator('#a1-lock-work-spinoza tbody th,#a1-lock-work-spinoza tbody td').count(),184);
   assert.ok(await page.getByRole('button',{name:'Corpus original dans le dossier auteur'}).isVisible());
+  assert.equal(await page.locator('[data-a1-spinoza-cross-panel] [data-a1-spinoza-cross-term]').count(),18);
+  await page.locator('[data-a1-spinoza-cross-term="Conatus"] > summary').click();
+  assert.match(await page.locator('[data-a1-spinoza-cross-term="Conatus"] .bodytext').innerText(),/essence actuelle/);
+  const localTerms=['Immanence','Mode fini','Parallélisme','Puissance','Conatus','Désir','Affection','Affect','Passion / action','Joie / tristesse','Bon / mauvais','Notion commune','Genres de connaissance','Troisième genre','Éternité','Béatitude','Pouvoir d’être affecté','Éthologie'];
+  assert.deepEqual(await page.evaluate(names=>names.filter(n=>!GLOSS_CONTEXTS[n]?.['Éthique — Spinoza']||!GLOSS_CONTEXTS[n]?.['Spinoza selon Deleuze']),localTerms),[]);
+  for(const p of ['route-being-immanence','route-subject','route-difference','route-image-thought','route-time','route-law','interlude-emp-rat','interlude-prag','work-mp','work-ao','transversal-anti-judgment']){
+    await page.evaluate(p=>go(p),p);
+    const panel=page.locator('[data-a1-spinoza-cross-page="'+p+'"]');
+    await panel.waitFor();
+    assert.ok(await panel.getByRole('button',{name:'Spinoza · textes originaux'}).isVisible());
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  await page.evaluate(()=>go('author-spinoza'));
+  await page.locator('[data-a1-spinoza-cross-panel]').waitFor();
+  assert.equal(await page.locator('[data-a1-spinoza-cross-term]').count(),18);
+  await page.evaluate(()=>go('glossary/'+encodeURIComponent('Conatus')));
+  await page.locator('.glossary-item[data-name="conatus"]').waitFor();
+  assert.match(await page.locator('.glossary-item[data-name="conatus"]').innerText(),/Éthique — Spinoza/);
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
