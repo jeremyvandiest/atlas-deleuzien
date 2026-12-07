@@ -6511,6 +6511,107 @@ for(const [n,g] of Object.entries(ARTAUD_THEATRE_TERMS)){
 }
 for(const n of ['Cruauté','Double','Mise en scène','Langage physique / poésie dans l’espace','Théâtre-peste / crise','Hiéroglyphe scénique','Métaphysique en action','Athlétisme affectif'])if(!CONCEPT_NAV_TERMS.includes(n))CONCEPT_NAV_TERMS.push(n);
 
+
+// V10.133 : un régime textuel distinct des commentaires deleuziens ; aucun écrasement des régimes existants.
+GLOSS_CONTEXT_AUTHORS['Éthique — Spinoza (texte original)']='Spinoza';
+[
+  [
+    "Immanence",
+    "La cause demeure dans ses effets.",
+    "Tout est en Dieu ; Dieu est cause immanente et non transitive. Les modes dépendent de la substance sans constituer un second monde.",
+    "Éthique I.15/18/25 cor."
+  ],
+  [
+    "Puissance",
+    "La puissance de Dieu est son essence même.",
+    "La puissance finie exprime la puissance de la Nature ; la vertu humaine désigne la capacité d’agir par les lois de sa propre nature. Elle n’est pas un pouvoir sur autrui.",
+    "Éthique I.34 ; III.7 ; IV.D8"
+  ],
+  [
+    "Conatus",
+    "L’effort par lequel chaque chose persévère dans son être.",
+    "L’effort constitue l’essence actuelle de la chose ; il n’implique ni décision consciente ni finalité future. Le désir en exprime les déterminations.",
+    "Éthique III.6–9 ; III.DA1"
+  ],
+  [
+    "Affect",
+    "Modification corporelle et idée de cette modification.",
+    "L’affect augmente, diminue, seconde ou réduit la puissance d’agir. Il est action si nous en sommes cause adéquate, passion sinon. La joie et la tristesse sont des transitions ; le désir exprime l’essence déterminée à agir.",
+    "Éthique III.D3 ; III.11 sc. ; III.DA1–3"
+  ],
+  [
+    "Affection",
+    "État ou modification du corps dans une rencontre.",
+    "L’idée d’une affection enveloppe la nature du corps affecté et celle du corps extérieur. Toute affection ne constitue pas nécessairement une variation affective de puissance.",
+    "Éthique II.16 ; III.D3"
+  ],
+  [
+    "Passion / action",
+    "Deux statuts de causalité, non deux comportements visibles.",
+    "Une action s’explique adéquatement par notre nature ; une passion ne s’explique que partiellement par elle. Un même mouvement du corps peut relever de déterminations différentes.",
+    "Éthique III.D1–3 ; III.1–3 ; IV.59"
+  ],
+  [
+    "Joie / tristesse",
+    "Passages à une perfection plus grande ou moindre.",
+    "La joie ne garantit ni activité ni utilité globale ; un plaisir local peut être excessif. La tristesse ne relève pas de l’esprit en tant qu’actif.",
+    "Éthique III.DA2–3 ; III.58–59 ; IV.41–44"
+  ],
+  [
+    "Notion commune",
+    "Idée adéquate d’une propriété commune.",
+    "Les propriétés communes aux corps et également présentes dans le tout et la partie ne peuvent être conçues qu’adéquatement. Ce ne sont pas des images générales obtenues par accumulation.",
+    "Éthique II.37–40"
+  ],
+  [
+    "Raison",
+    "Deuxième genre de connaissance.",
+    "Les notions communes et les idées adéquates des propriétés des choses fondent ce genre ; la connaissance vraie n’écarte une passion qu’en tant qu’affect contraire et plus puissant.",
+    "Éthique II.40 sc.2 ; IV.7/14"
+  ],
+  [
+    "Imagination",
+    "Connaissance par images, signes et expérience fragmentaire.",
+    "L’idée d’une affection ne fournit pas nécessairement la connaissance adéquate de sa cause. L’image n’est pas une erreur par elle-même ; la connaissance vraie peut laisser subsister l’apparence.",
+    "Éthique II.17 sc./35/40 sc.2 ; IV.1"
+  ],
+  [
+    "Liberté",
+    "Agir par la nécessité de sa propre nature.",
+    "Dieu seul est absolument libre ; l’humain fini devient plus actif dans la mesure où il comprend adéquatement. L’existence commune peut soutenir cette liberté.",
+    "Éthique I.D7 ; I.17 cor.2 ; IV.4/73 ; V.3"
+  ],
+  [
+    "Béatitude",
+    "La vertu elle-même, non son prix.",
+    "L’amour intellectuel issu de la science intuitive constitue la béatitude ; la puissance de modérer les passions en découle. Elle ne dépend pas d’une récompense posthume.",
+    "Éthique V.27/32–36/41–42"
+  ],
+  [
+    "Parallélisme",
+    "L’ordre et la connexion des idées et des choses sont les mêmes.",
+    "Le mot est un terme de commentaire, non celui de la proposition. Une même chose s’exprime sous des attributs différents ; le corps ne détermine pas l’esprit à penser ni l’inverse.",
+    "Éthique II.7 et sc. ; III.2"
+  ],
+  [
+    "Nature naturante / Nature naturée",
+    "Deux rapports d’une même Nature.",
+    "La première désigne Dieu considéré comme cause libre, la seconde ce qui suit de la nécessité de sa nature. La distinction n’introduit aucun monde créé extérieur.",
+    "Éthique I.29 sc."
+  ],
+  [
+    "Finalité",
+    "Les fins humaines sont des appétits projetés sur les choses.",
+    "L’ignorance des causes et la conscience du désir produisent le préjugé finaliste. La Nature n’agit pas pour atteindre un but extérieur.",
+    "Éthique I appendice ; IV préface/D7"
+  ],
+  [
+    "Univocité",
+    "Terme de la reconstruction deleuzienne, non définition de l’Éthique.",
+    "Les attributs sont conçus par eux-mêmes ; la substance est unique et les modes sont en elle. La généalogie de l’univocité et sa qualification affirmative relèvent de la lecture de Deleuze.",
+    "Éthique I.10/14–15 ; à distinguer de Différence et répétition"
+  ]
+].forEach(([name,hook,definition,sources])=>{if(!GLOSS[name])GLOSS[name]={hook,definition,sources};addGlossContext(name,'Éthique — Spinoza (texte original)',{hook,definition,sources});});
 const PAGE_HANDLERS={home,authors,'author-baudrillard':authorBaudrillard,'author-hume':authorHume,'author-kafka':authorKafka,'author-brod':authorBrod,'author-geoffroy':authorGeoffroy,'author-saussure':authorSaussure,'author-benveniste':authorBenveniste,'author-chomsky':authorChomsky,'author-labov':authorLabov,'author-dumezil':authorDumezil,'author-riemann':authorRiemann,'author-leroi':authorLeroi,'author-boulez':authorBoulez,'author-peirce':authorPeirce,'author-kant':authorKant,'author-clastres':authorClastres,'author-mauss':authorMauss,'author-hjelmslev':authorHjelmslev,'author-fanon':authorFanon,'author-laing':authorLaing,'author-marx':authorMarx,'author-spinoza':authorSpinoza,'author-reich':authorReich,'author-bateson':authorBateson,'author-bacon':authorBacon,'author-hitchcock':authorHitchcock,'author-bazin':authorBazin,'author-eisenstein':authorEisenstein,'author-vertov':authorVertov,'author-welles':authorWelles,'author-resnais':authorResnais,'author-godard':authorGodard,'author-rossellini':authorRossellini,'author-ozu':authorOzu,'author-pasolini':authorPasolini,'author-tarkovski':authorTarkovski,'author-cassavetes':authorCassavetes,'author-cezanne':authorCezanne,'author-maldiney':authorMaldiney,'author-messiaen':authorMessiaen,'author-goethe':authorGoethe,'author-newton':authorNewton,'author-worringer':authorWorringer,'author-riegl':authorRiegl,'author-pollock':authorPollock,'author-kandinsky':authorKandinsky,'author-michelangelo':authorMichelangelo,'author-foucault':authorFoucault,'author-blanchot':authorBlanchot,'author-heidegger':authorHeidegger,'author-stirner':authorStirner,'author-mallarme':authorMallarme,'author-heraclite':authorHeraclite,'author-sade':authorSade,'author-bachofen':authorBachofen,'author-reik':authorReik,'author-whitehead':authorWhitehead,'author-melville':authorMelville,'author-whitman':authorWhitman,'author-roussel':authorRoussel,'author-brisset':authorBrisset,'author-wolfson':authorWolfson,'author-dhlawrence':authorDHLawrence,'author-telawrence':authorTELawrence,'author-beckett':authorBeckett,'author-uexkull':authorUexkull,'author-virilio':authorVirilio,'author-bousquet':authorBousquet,'author-presocratiques':authorPresocratiques,'author-stoiciens':authorStoiciens,'author-carroll':authorCarroll,'author-epicure':authorEpicure,'author-lucrece':authorLucrece,'author-levi-strauss':authorLeviStrauss,'author-husserl':authorHusserl,'author-meinong':authorMeinong,'author-russell':authorRussell,'author-sartre':authorSartre,'author-klein':authorKlein,'author-fitzgerald':authorFitzgerald,'author-lowry':authorLowry,'author-tournier':authorTournier,'author-zola':authorZola,'author-kierkegaard':authorKierkegaard,'author-artaud':authorArtaud,'author-lacan':authorLacan,'author-klossowski':authorKlossowski,'author-holderlin':authorHolderlin,'author-peguy':authorPeguy,'author-tarde':authorTarde,'author-platon':authorPlaton,'author-aristote':authorAristote,'author-scot':authorScot,'author-descartes':authorDescartes,'author-maimon':authorMaimon,'author-lautman':authorLautman,'author-simondon':authorSimondon,'author-freud':authorFreud,'author-bergson':authorBergson,'author-hegel':authorHegel,'author-schopenhauer':authorSchopenhauer,'author-nietzsche':authorNietzsche,'author-proust':authorProust,'author-joyce':authorJoyce,'author-masoch':authorMasoch,'author-leibniz':authorLeibniz,'author-guattari':authorGuattari,'work-spinoza':workSpinoza,'work-artaud-theatre':workArtaudTheatre,'work-foucault-archeologie':workFoucaultArcheologie,'work-baudrillard':workBaudrillard,'work-royaumont':workRoyaumont,works,'work-es':workES,'work-nietzsche':workNietzsche,'work-proust':workProust,'work-masoch':workMasoch,'work-dr':workDR,'work-lds':workLDS,'work-ao':workAO,'work-kafka':workKafka,'work-mp':workMP,'work-cinema':workCinema,'work-foucault':workFoucault,'work-epuise':workEpuise,'work-cc':workCC,'work-bacon':workBacon,'work-kant':workKant,'work-bergson':workBergson,'work-pli':workPli,'work-qlp':workQLP,concepts,'transversal-critique-clinique':transversalCritiqueClinique,'transversal-language':transversalLanguage,'transversal-people':transversalPeople,'transversal-anti-judgment':transversalAntiJudgment,'transversal-world':transversalWorld,'transversal-control':transversalControl,'concept-difference':conceptDifference,routes,'route-transc-genesis':routeTranscGenesis,'route-subject':routeSubject,'route-difference':routeDifference,'route-being-immanence':routeBeingImmanence,'route-sense-event':routeSenseEvent,'route-image-thought':routeImageThought,'route-time':routeTime,'route-history-becoming':routeHistoryBecoming,'route-law':routeLaw,'route-capital-control':routeCapitalControl,'interlude-emp-rat':interludeEmpRat,'interlude-phenom':interludePhenom,'interlude-struct':interludeStruct,'interlude-psy':interludePsy,'interlude-prag':interludePrag,'interlude-french-theory':interludeFrenchTheory,'interlude-analytic':interludeAnalytic,interludes,audit:auditPage};
 const ATLAS_REGISTRY=Object.freeze({authors:AUTHORS,works:WORKS,routes:ROUTES,interludes:INTERLUDES,concepts:CONCEPT_NAV_TERMS,pageHandlers:PAGE_HANDLERS});
 function resolvePageHandler(p,arg){if(p==='concept')return ()=>conceptPage(arg);if(p==='glossary')return ()=>glossary(arg);return PAGE_HANDLERS[p]||notFound}
