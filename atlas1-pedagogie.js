@@ -13512,13 +13512,118 @@
   function spinozaTIEPanel(){
     return '<div data-a1-spinoza-tie><h4>Découvrir · pourquoi réformer l’entendement ?</h4><p>Le point de départ n’est pas une définition abstraite de Dieu. C’est une enquête sur la vie que nous cherchons à mener, qui oblige à interroger notre manière de connaître.</p><h4>Assimiler · six mouvements éditoriaux</h4><p>Carte provisoire fondée sur des passages repérés dans la traduction Appuhn de 1907. Les exemples de lecture sont des constructions Atlas, sauf mention explicite. Ce ne sont pas des divisions de l’auteur.</p><ol>'+spinozaTIE.map(r=>'<li data-a1-spinoza-tie-movement><p><b>'+safe(r[0])+'</b> · '+safe(r[1])+'</p><p>'+safe(r[2])+'</p><p><i>Pour comprendre : </i>'+safe(r[3])+'</p></li>').join('')+'</ol><h4>Vérifier ma compréhension</h4>'+spinozaTIEQuiz.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tie-quiz><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p><b>Approfondir.</b> Le texte est inachevé ; les 110 paragraphes sont annotés dans les parcours suivants. Ne pas prendre cette couverture pour une collation critique intégrale.</p>'+spinozaTIEDeepPanel()+spinozaTIEFirst49Panel()+spinozaTIESecond61Panel()+spinozaTIEConfrontationPanel()+spinozaTIENotesPanel()+'</div>';
   }
+
+  const spinozaConfrontations=[
+  [
+    "Ontologie de l’expression",
+    "I.10/15/18/25/34",
+    "Spinoza déduit l’unicité de la substance, la causalité immanente et la puissance divine.",
+    "Deleuze organise les rapports substance–attributs–modes par le concept d’expression et la distinction réelle non numérique (Spinoza et le problème de l’expression, parties I–II).",
+    "L’univocité et l’expression comme architecture systématique sont des outils de lecture : ne pas les présenter comme les titres de propositions de l’Éthique.",
+    "route-being-immanence"
+  ],
+  [
+    "Corps et affects",
+    "II.7/13–16 ; III.D3/7/11 ; IV.38–39",
+    "L’esprit est l’idée du corps ; l’affect exprime une variation de puissance et un statut causal.",
+    "Deleuze met en relation essence intensive, rapport caractéristique, parties extensives et pouvoir d’être affecté (Expression, partie III ; Philosophie pratique, index).",
+    "La longitude et la latitude de Mille Plateaux étendent l’éthologie à des agencements hétérogènes ; ce n’est pas une simple transcription de II.13.",
+    "work-mp"
+  ],
+  [
+    "Raison et genèse de l’activité",
+    "II.37–40 ; III.58–59 ; IV.14 ; V.3–10",
+    "Les notions communes sont adéquates ; une passion n’est transformée qu’à travers un rapport de forces et une compréhension effective.",
+    "Deleuze privilégie la rencontre joyeuse comme condition favorable de formation des notions communes (Expression, chap. XVI–XVII).",
+    "La joie passive ne produit pas automatiquement une idée adéquate ; l’ordre génétique de la lecture ne remplace pas l’ordre de démonstration.",
+    "interlude-emp-rat"
+  ],
+  [
+    "Servitude et désir politique",
+    "TTP préface ; III.27/31–34 ; IV.37 sc.2",
+    "Les institutions doivent tenir compte des passions ; la préface du TTP examine l’usage politique de la superstition.",
+    "L’Anti-Œdipe déplace le problème vers les investissements libidinaux du champ social et le dialogue avec Reich.",
+    "Conatus spinoziste et production désirante deleuzo-guattarienne ne sont pas des synonymes ; le TP reste à étudier.",
+    "work-ao"
+  ],
+  [
+    "Évaluation et anti-jugement",
+    "IV préface/D1–2/38–44/63/67",
+    "L’utile n’est pas une valeur transcendante ; un modèle de nature humaine oriente cependant les évaluations rationnelles.",
+    "Deleuze oppose une éthique des modes d’existence à la morale du jugement (Philosophie pratique, chap. II ; Critique et clinique).",
+    "Anti-jugement ne signifie ni arbitraire ni refus de toute norme ; l’écart entre le modèle humain de IV et l’expérimentation deleuzienne doit rester visible.",
+    "transversal-anti-judgment"
+  ],
+  [
+    "Éternité et béatitude",
+    "V.21–23/25/32–36/39–42",
+    "L’éternité n’est pas une prolongation de la mémoire ; la béatitude est la vertu elle-même.",
+    "Deleuze relit l’éternité comme affirmation de l’essence intensive et la science intuitive comme connaissance des essences singulières (Expression, chap. XVIII–XIX).",
+    "Le vocabulaire des degrés intensifs et la difficulté de l’individuation éternelle ne se substituent pas aux arguments de V.",
+    "work-spinoza"
+  ]
+];
+  const spinozaRaccords=[
+  [
+    "route-being-immanence",
+    "Univocité : de Spinoza à Deleuze",
+    "I.10, I.15 et I.18 établissent la distinction des attributs, l’immanence et la causalité. Le passage Scot–Spinoza–Nietzsche est une généalogie de Deleuze dans Différence et répétition, non une thèse formulée ainsi par Spinoza. La distinction réelle ne rend pas les modes indépendants de la substance."
+  ],
+  [
+    "route-image-thought",
+    "Une idée vraie n’est pas une image qui s’impose",
+    "II.35/40, IV.1/14 et V.3 distinguent image, connaissance adéquate et efficacité affective. Le problème deleuzien de ce qui force à penser ne se réduit pas aux genres spinozistes ; il déplace la question de la genèse de la pensée."
+  ],
+  [
+    "route-law",
+    "Puissance naturelle et institution",
+    "IV.37 sc.2 et IV.73 distinguent droit naturel, ordre civil et utilité commune ; le TTP développe liberté de philosopher et souveraineté. Ce n’est ni l’institution humienne ni la jurisprudence deleuzienne : le Traité politique devra préciser la transition."
+  ],
+  [
+    "route-subject",
+    "Un individu sans souveraineté absolue",
+    "II.13 et III.7 définissent l’esprit et l’effort par la constitution d’un mode fini. La critique du libre arbitre (II.48) n’abolit pas la singularité. Le champ impersonnel et préindividuel de Deleuze constitue un déplacement, pas une équivalence."
+  ],
+  [
+    "interlude-emp-rat",
+    "Spinoza : une raison qui dépend des rapports réels",
+    "II.37–40 fonde la raison sur les propriétés communes des corps, non sur la généralisation des images ; IV.14 et V.3–10 montrent que la connaissance a des conditions affectives. Hume explique la genèse des croyances par des principes d’association ; il ne partage pas la nécessité démonstrative de Spinoza. Deleuze fait travailler ces problèmes sans les fusionner."
+  ],
+  [
+    "interlude-prag",
+    "Composition et communauté : une comparaison à délimiter",
+    "IV.35–37 déduit l’utile commun et l’accord rationnel à partir de la nature humaine. Le pragmatisme pose autrement les relations, l’expérimentation et la communauté à construire. Le raccord est comparatif, non une filiation historique."
+  ],
+  [
+    "work-mp",
+    "Raccord retour : de l’Éthique à l’éthologie",
+    "II.13–14 et IV.38–39 étudient les aptitudes et l’organisation du corps ; le concept deleuzo-guattarien d’agencement déplace ces critères vers des ensembles hétérogènes. Longitude et latitude ne sont pas les termes originaux de Spinoza."
+  ],
+  [
+    "work-ao",
+    "Raccord retour : le désir de servitude",
+    "Le TTP, préface, et Éthique III.27/31–34, IV.37 éclairent la propagation des affects et la vie commune. L’investissement social inconscient du désir appartient à la reconstruction de Deleuze et Guattari, et ne doit pas être ramené au conatus seul."
+  ],
+  [
+    "transversal-anti-judgment",
+    "Raccord retour : évaluer sans tribunal transcendant",
+    "IV préface et IV.38–44 permettent de distinguer bien/mal absolus, utile rationnel et plaisir local. Le modèle humain de Spinoza ne se confond pas avec les critères de création deleuziens."
+  ]
+];
+  function spinozaConfrontationPanel(){
+    const cards=spinozaConfrontations.map(([title,refs,original,reading,limit,route],i)=>'<details class="a1kant-extra" data-a1-spinoza-confrontation-unit="'+(i+1)+'"><summary>'+safe(title)+'</summary><div class="bodytext"><p><b>Texte original · '+safe(refs)+' :</b> '+safe(original)+'</p><p><b>Lecture de Deleuze :</b> '+safe(reading)+'</p><p><b>Écart à préserver :</b> '+safe(limit)+'</p><div class="a1matrix-links">'+buttons([route])+'</div></div></details>').join('');
+    return '<section class="section-card" data-a1-spinoza-confrontation><h3>Spinoza, Deleuze et les déplacements · six confrontations</h3><div class="bodytext"><p>Trois plans : les arguments de Spinoza, leur reconstruction par Deleuze, puis leurs transformations dans d’autres œuvres. Ce tableau est un premier raccord conceptuel, pas une collation intégrale des deux commentaires.</p></div>'+cards+'<div class="a1matrix-links">'+buttons(['author-spinoza','work-spinoza','route-being-immanence','interlude-emp-rat','route-law'])+'</div></section>';
+  }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
       // Insertion après le dossier historique : préserve la carte-mère et ses ancrages.
-      html=html.replace('</main>',spinozaCorpusPanel()+'</main>');
+      html=html.replace('</main>',spinozaConfrontationPanel()+spinozaCorpusPanel()+'</main>');
       html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Spinoza</button></p>'+b);
     }
     if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button></p>'+b);
+    if(page==='work-spinoza')html=html.replace('</main>',spinozaConfrontationPanel()+'</main>');
+    const raccord=spinozaRaccords.find(r=>r[0]===page);
+    if(raccord)html=html.replace('</main>','<section class="section-card" data-a1-spinoza-raccord="'+safe(page)+'"><h3>'+safe(raccord[1])+'</h3><div class="bodytext"><p>'+safe(raccord[2])+'</p></div><div class="a1matrix-links">'+buttons(['author-spinoza','work-spinoza'])+'</div></section></main>');
     return html;
   }
 
