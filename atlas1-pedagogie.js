@@ -12209,6 +12209,357 @@
     const groups=[[1,4,'Connaissance des affects'],[5,7,'Nécessité et durée'],[8,10,'Pluralité et organisation'],[11,14,'Associations et idée de Dieu'],[15,20,'Amour envers Dieu et remèdes'],[21,23,'Durée et éternité'],[24,28,'Science intuitive et désir'],[29,31,'Connaître sous l’éternité'],[32,36,'Amour intellectuel'],[37,40,'Corps, activité et éternité'],[41,42,'Vertu et béatitude']];
     return '<div data-a1-spinoza-ethics-fifth><h4>Partie V · devenir actif dans la nécessité</h4><p>La liberté est un accroissement de notre activité, non une souveraineté absolue de la volonté. <a href="'+safe(source)+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, partie V</a>. V.20 sc. distingue l’étude de la vie présente de celle qui suit.</p>'+table('Carte de V',['Passage','Problème','État'],d.blocks,'data-a1-spinoza-ethics-v-block')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-preface><summary>Préface · six opérations</summary><div class="bodytext">'+table('Préface',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-ethics-v-preface-unit')+'</div></details><details class="a1kant-extra" data-a1-spinoza-ethics-v-premises><summary>Prémisses · deux axiomes</summary><div class="bodytext">'+table('Axiomes',['Repère','Notion','Fonction','Limite'],d.axioms,'data-a1-spinoza-ethics-v-axiom')+'</div></details><h4>Assimiler · V.1–42</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-v-group><summary>V.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+d.props.slice(a-1,b).map(([n,t,p,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-v-prop="'+n+'"><summary>V.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-proof><summary>Recomposer · les dépendances</summary><div class="bodytext">'+table('Dépendances principales de V',['Proposition','Appuis','Résultat'],d.props.map(([n,t,p])=>['V.'+n,p,t]),'data-a1-spinoza-ethics-v-dependency')+'</div></details><h4>Relier · dix chaînes argumentatives</h4>'+table('Chaînes argumentatives',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-ethics-v-chain')+'<h4>Recomposer · les cinq remèdes de V.20 sc.</h4>'+table('Les cinq moyens de réduire la passivité',['N°','Moyen','Repères','Fonction'],d.remedies,'data-a1-spinoza-ethics-v-remedy')+'<h4>Recomposer · sept distinctions de la dernière partie</h4>'+table('Éternité, connaissance et béatitude',['Contraste','Repères','Distinction'],d.distinctions,'data-a1-spinoza-ethics-v-distinction')+'<details class="a1kant-extra" data-a1-spinoza-ethics-v-questions><summary>Approfondir · quatre difficultés interprétatives</summary><div class="bodytext">'+table('Questions ouvertes',['Question','Éléments de lecture'],d.questions,'data-a1-spinoza-ethics-v-question')+'</div></details><h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-v-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn par fenêtres : préface, deux axiomes, V.1–42 et scolies. Les regroupements et exemples Atlas sont éditoriaux. Collation latine, notes exhaustives et confrontation à Deleuze restent ouverts.</p></div>';
   }
+  const spinozaEthicsOverview={
+  "overview": [
+    [
+      "I",
+      "Être",
+      "Pourquoi rien n’existe-t-il hors de la Nature ?",
+      "Une substance, une infinité d’attributs, des modes produits nécessairement. Une personne est une réalité finie, non un empire indépendant.",
+      "I.15 I.28 I.34",
+      "II demande comment un mode fini existe comme corps et esprit."
+    ],
+    [
+      "II",
+      "Connaître",
+      "Comment une rencontre devient-elle une idée ?",
+      "L’esprit est l’idée du corps ; les images expriment des rencontres partielles ; les notions communes et la science intuitive constituent d’autres rapports de connaissance.",
+      "II.13 II.38 II.40",
+      "III demande ce que ces rapports font à notre puissance."
+    ],
+    [
+      "III",
+      "Sentir",
+      "Pourquoi une rencontre nous réjouit-elle, nous attriste-t-elle ou nous détermine-t-elle à désirer ?",
+      "Le conatus, ses variations et ses associations produisent les affects ; la causalité distingue les actions des passions.",
+      "III.7 III.11 III.59",
+      "IV demande quelles rencontres nous sont réellement utiles."
+    ],
+    [
+      "IV",
+      "Vivre",
+      "Pourquoi connaître son intérêt ne suffit-il pas toujours ?",
+      "La puissance finie affronte des forces extérieures ; la raison détermine l’utile propre et commun, et favorise la diversité des aptitudes corporelles.",
+      "IV.7 IV.35 IV.38",
+      "V demande comment la connaissance peut transformer la passivité."
+    ],
+    [
+      "V",
+      "Se libérer",
+      "Comment devenir actif sans sortir de la nécessité ?",
+      "La connaissance transforme les passions dans la durée ; sous l’éternité, la connaissance intuitive et l’amour intellectuel culminent dans la béatitude.",
+      "V.3 V.23 V.42",
+      "V.41 confirme que la valeur de la vie rationnelle ne dépend pas d’une récompense posthume."
+    ]
+  ],
+  "routes": [
+    [
+      "Une seule Nature",
+      "De la substance à la liberté du mode",
+      "Ne pas imaginer une création extérieure ni un libre arbitre sans causes.",
+      [
+        [
+          "I.15",
+          "Tout est en Dieu."
+        ],
+        [
+          "I.28",
+          "Les modes finis dépendent d’autres modes."
+        ],
+        [
+          "II.13",
+          "L’esprit est l’idée du corps."
+        ],
+        [
+          "III.7",
+          "L’effort exprime l’essence actuelle."
+        ],
+        [
+          "IV.4",
+          "La finitude demeure."
+        ],
+        [
+          "V.6",
+          "Comprendre la nécessité transforme les passions."
+        ]
+      ]
+    ],
+    [
+      "Corps et individuation",
+      "De l’organisation corporelle à la diversité du sentir",
+      "Ne pas confondre quantité de stimulations, aptitude et puissance active.",
+      [
+        [
+          "II.13",
+          "L’esprit et son corps."
+        ],
+        [
+          "II.14",
+          "Diversité des perceptions et des aptitudes."
+        ],
+        [
+          "III.51",
+          "Même objet, affects différents."
+        ],
+        [
+          "IV.38",
+          "Diversifier les capacités."
+        ],
+        [
+          "IV.39",
+          "Conserver l’organisation."
+        ],
+        [
+          "V.39",
+          "Aptitudes corporelles et entendement."
+        ]
+      ]
+    ],
+    [
+      "Connaissance et vérité",
+      "De l’expérience partielle à la science intuitive",
+      "La vérité d’une idée n’est pas sa force affective ; le troisième genre n’est pas un pressentiment.",
+      [
+        [
+          "II.16",
+          "La rencontre et son idée."
+        ],
+        [
+          "II.35",
+          "L’inadéquation et l’erreur."
+        ],
+        [
+          "II.40",
+          "Les trois genres."
+        ],
+        [
+          "IV.14",
+          "La vérité considérée comme affect."
+        ],
+        [
+          "V.4",
+          "Comprendre les affections."
+        ],
+        [
+          "V.28",
+          "De la raison au désir de connaissance intuitive."
+        ]
+      ]
+    ],
+    [
+      "Désir et transformation",
+      "De la genèse des affects à leur réorganisation",
+      "La joie n’est pas toujours active ni utile en toutes ses conséquences.",
+      [
+        [
+          "III.7",
+          "Le conatus."
+        ],
+        [
+          "III.11",
+          "Joie et tristesse."
+        ],
+        [
+          "III.27",
+          "Imitation affective."
+        ],
+        [
+          "IV.7",
+          "Affect contraire et plus puissant."
+        ],
+        [
+          "IV.43",
+          "Plaisir local et excès."
+        ],
+        [
+          "V.3",
+          "Connaître la passion."
+        ],
+        [
+          "V.20",
+          "Cinq ressources de transformation."
+        ]
+      ]
+    ],
+    [
+      "Autrui et le commun",
+      "De la rivalité à la composition des puissances",
+      "L’accord rationnel n’est ni ressemblance ni obéissance aveugle ; les institutions demeurent nécessaires.",
+      [
+        [
+          "III.32",
+          "Bien exclusif et rivalité."
+        ],
+        [
+          "IV.34",
+          "Contrariété passionnelle."
+        ],
+        [
+          "IV.35",
+          "Accord sous la raison."
+        ],
+        [
+          "IV.37",
+          "Bien commun et cité."
+        ],
+        [
+          "IV.50",
+          "Aide rationnelle."
+        ],
+        [
+          "IV.73",
+          "Liberté et droit commun."
+        ]
+      ]
+    ],
+    [
+      "Éternité et affirmation",
+      "De la nécessité à la béatitude",
+      "Ne pas confondre éternité et prolongation temporelle, ni activité et invulnérabilité.",
+      [
+        [
+          "I.29",
+          "Nécessité."
+        ],
+        [
+          "II.44",
+          "Raison et éternité."
+        ],
+        [
+          "IV.67",
+          "Sagesse de la vie."
+        ],
+        [
+          "V.23",
+          "Éternité de l’esprit."
+        ],
+        [
+          "V.36",
+          "Amour intellectuel."
+        ],
+        [
+          "V.41",
+          "Vertu sans récompense posthume."
+        ],
+        [
+          "V.42",
+          "Béatitude et vertu."
+        ]
+      ]
+    ]
+  ],
+  "scene": [
+    [
+      "Rencontrer",
+      "Une amie ne répond pas à un message. L’image de son silence ne donne pas une connaissance exhaustive de ses causes.",
+      "II.16 II.35"
+    ],
+    [
+      "Être affecté",
+      "La tristesse et le désir de réciprocité peuvent transformer le silence en signe de rejet. L’association dépend aussi de nos dispositions.",
+      "III.15 III.51"
+    ],
+    [
+      "Évaluer",
+      "Une réaction impulsive peut satisfaire un désir local tout en détériorant un rapport utile. La seule connaissance de cette difficulté ne garantit pas la maîtrise.",
+      "IV.7 IV.43"
+    ],
+    [
+      "Comprendre et agir",
+      "Distinguer ce que l’on sait de ce que l’on imagine, envisager plusieurs causes, et choisir une conduite favorable à la relation ou à sa propre protection.",
+      "V.2 V.6"
+    ]
+  ],
+  "bridges": [
+    [
+      "I → II",
+      "I.25",
+      "II.13",
+      "L’essence d’un mode dépend de Dieu ; l’esprit humain est l’idée d’un corps singulier."
+    ],
+    [
+      "II → III",
+      "II.40",
+      "III.3",
+      "Les genres de connaissance rendent intelligible la distinction causale entre actions et passions."
+    ],
+    [
+      "III → IV",
+      "III.7",
+      "IV.4",
+      "L’effort constitutif s’exerce dans un champ de puissances qui le dépassent."
+    ],
+    [
+      "IV → V",
+      "IV.14",
+      "V.3",
+      "La vérité ne commande pas la passion de l’extérieur ; la connaissance adéquate transforme son statut causal."
+    ],
+    [
+      "V → I",
+      "V.42",
+      "I.34",
+      "La béatitude est une expression active de puissance, non un don extérieur à la Nature."
+    ]
+  ],
+  "limits": [
+    [
+      "Substance et mode",
+      "I.15",
+      "Ne pas identifier un individu à la totalité de Dieu."
+    ],
+    [
+      "Idée adéquate et image",
+      "II.35",
+      "La vérité ne supprime pas automatiquement une image (IV.1)."
+    ],
+    [
+      "Conatus et désir conscient",
+      "III.7",
+      "Le conatus n’est pas une décision ; le désir inclut des dispositions non conscientes (III.DA1)."
+    ],
+    [
+      "Joie et activité",
+      "III.58",
+      "Une joie peut être passive ; une action n’est pas définie par son intensité."
+    ],
+    [
+      "Utile et plaisir",
+      "IV.43",
+      "L’utile global n’est pas nécessairement le plaisir local."
+    ],
+    [
+      "Liberté et arbitraire",
+      "IV.73",
+      "La liberté est une activité dans la nécessité et peut être commune."
+    ],
+    [
+      "Éternité et durée",
+      "V.23",
+      "L’éternité n’est pas une survie de la mémoire."
+    ],
+    [
+      "Béatitude et récompense",
+      "V.42",
+      "La vertu ne sert pas à acquérir une récompense ultérieure."
+    ]
+  ]
+};
+  function spinozaEthicsOverviewPanel(){
+    const d=spinozaEthicsOverview;
+    const parts=[['I',spinozaEthicsFirst,''],['II',spinozaEthicsSecond.props,'ii-'],['III',spinozaEthicsThird.props,'iii-'],['IV',spinozaEthicsFourth.props,'iv-'],['V',spinozaEthicsFifth.props,'v-']];
+    const valid=ref=>{const [part,n]=ref.split('.'),p=parts.find(x=>x[0]===part);return p&&p[1].some(r=>Number(r[0])===Number(n));};
+    const jumpCode='const root=this.closest("[data-a1-spinoza-ethics]");const ref=this.dataset.ethicsRef||root.querySelector("[data-a1-ethics-select]").value;const p=ref.split(".");const a={"I":"","II":"ii-","III":"iii-","IV":"iv-","V":"v-"}[p[0]];const target=root.querySelector("[data-a1-spinoza-ethics-"+a+"prop="+JSON.stringify(p[1])+"]");if(target){for(let el=target;el&&el!==root;el=el.parentElement){if(el.tagName==="DETAILS")el.open=true;}const summary=target.querySelector("summary");if(summary)summary.focus({preventScroll:true});target.scrollIntoView({block:"start"});}';
+    const button=ref=>valid(ref)?'<button type="button" class="a1matrix-jump" data-ethics-ref="'+safe(ref)+'" data-a1-ethics-jump="'+safe(ref)+'" onclick="'+safe(jumpCode)+'">'+safe(ref)+'</button>':safe(ref);
+    const links=refs=>'<div class="a1matrix-links">'+refs.split(' ').map(button).join('')+'</div>';
+    const cards=d.overview.map(([p,t,q,r,refs,next])=>'<div class="section-card" data-a1-ethics-overview-part="'+p+'"><h4>'+p+' · '+safe(t)+'</h4><p><b>'+safe(q)+'</b></p><p>'+safe(r)+'</p>'+links(refs)+'<p><b>Transition :</b> '+safe(next)+'</p></div>').join('');
+    const routeCards=d.routes.map(([t,q,l,steps],i)=>'<details class="a1kant-extra" data-a1-ethics-route="'+(i+1)+'"><summary>'+safe(t)+' · '+safe(q)+'</summary><div class="bodytext"><p><b>Point de vigilance :</b> '+safe(l)+'</p><ol>'+steps.map(([ref,desc])=>'<li>'+button(ref)+' '+safe(desc)+'</li>').join('')+'</ol></div></details>').join('');
+    const scene=d.scene.map(([t,desc,refs],i)=>'<div data-a1-ethics-scene="'+(i+1)+'"><p><b>'+safe(t)+' :</b> '+safe(desc)+'</p>'+links(refs)+'</div>').join('');
+    const bridges=d.bridges.map(([p,a,b,r])=>'<div data-a1-ethics-bridge><p><b>'+safe(p)+'</b> · '+safe(r)+'</p>'+links(a+' '+b)+'</div>').join('');
+    const limits=d.limits.map(([t,ref,r])=>'<div data-a1-ethics-limit><p><b>'+safe(t)+'</b> · '+safe(r)+'</p>'+links(ref)+'</div>').join('');
+    const options=parts.map(([p,rows])=>'<optgroup label="Partie '+p+'">'+rows.map(([n,t])=>'<option value="'+safe(p+'.'+n)+'">'+safe(p+'.'+n+' · '+t)+'</option>').join('')+'</optgroup>').join('');
+    return '<section data-a1-ethics-overview aria-label="Vue d’ensemble de l’Éthique"><h3>Carte-mère · une pensée en cinq mouvements</h3><p>Tu peux suivre les cinq parties, partir d’une question concrète, ou retrouver directement une démonstration. La lecture suivie complète reste disponible plus bas. Les chaînes de lecture suivantes sont éditoriales : elles ne prétendent pas reproduire tous les renvois explicites de Spinoza.</p>'+cards+'<details class="a1kant-extra" data-a1-ethics-example><summary>Entrer par une situation concrète · une rencontre, quatre opérations</summary><div class="bodytext"><p>Exemple inventé, non prescription psychologique ni démonstration du texte.</p>'+scene+'</div></details><h4>Circuler · six parcours conceptuels</h4>'+routeCards+'<details class="a1kant-extra" data-a1-ethics-bridges><summary>Recomposer · les charnières des cinq parties</summary><div class="bodytext">'+bridges+'</div></details><details class="a1kant-extra" data-a1-ethics-limits><summary>Vérifier · huit distinctions à ne jamais perdre</summary><div class="bodytext">'+limits+'</div></details><h4>Retrouver · les 259 propositions</h4><p><label for="a1-ethics-proposition-select">Choisir une proposition (numéro et intitulé Atlas)</label></p><div class="a1matrix-links"><select id="a1-ethics-proposition-select" data-a1-ethics-select style="max-width:100%;min-width:0">'+options+'</select><button type="button" class="a1matrix-jump" data-a1-ethics-open onclick="'+safe(jumpCode)+'">Ouvrir l’annotation</button></div><p>Chaque accès ouvre le groupe et l’annotation correspondants, sans quitter le dossier. Les autres unités du texte restent dans leurs sections respectives.</p></section>';
+  }
   function spinozaEthicsPanel(){
     const base='https://fr.wikisource.org/wiki/%C3%89thique_(Appuhn,_1913)';
     const source=base+'/Premi%C3%A8re_partie_:_De_Dieu';
@@ -12220,7 +12571,7 @@
     const blocks=table('Carte de I · ordre des problèmes',['Passages','Fonction','Repères'],spinozaEthicsBlocks.map(r=>row('data-a1-spinoza-ethics-block',r)).join(''));
     const groups=[[1,4,'Conditions de distinction'],[5,8,'Existence et infinité'],[9,11,'Attributs et existence de Dieu'],[12,15,'Indivisibilité et unicité'],[16,20,'Production et immanence'],[21,23,'Modes infinis'],[24,29,'Modes finis et nécessité'],[30,36,'Entendement, volonté et puissance']];
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
-    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. Les cinq parties sont couvertes structurellement. La collation latine et les notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+spinozaEthicsFifthPanel()+'</div>';
+    return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+spinozaEthicsOverviewPanel()+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. Les cinq parties sont couvertes structurellement. La collation latine et les notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+spinozaEthicsFifthPanel()+'</div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
