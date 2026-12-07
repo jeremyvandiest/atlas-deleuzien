@@ -13631,6 +13631,13 @@
     "L’utile accroît la capacité du corps à affecter et être affecté de multiples manières, tout en préservant son organisation.",
     "Le pouvoir d’être affecté devient un opérateur éthologique chez Deleuze ; l’accroissement des aptitudes n’équivaut ni à la quantité de sensations ni à la domination.",
     "Expression, ch. XIV ; Philosophie pratique, VI"
+  ],
+  [
+    "Éthologie",
+    "II.14 ; IV.38–39 ; V.39",
+    "L’évaluation des rencontres porte sur les aptitudes corporelles et leur conservation.",
+    "Le terme éthologie appartient à la reconstruction de Deleuze : il cartographie les rapports et les capacités affectives. Ne pas le présenter comme un terme technique de l’Éthique.",
+    "Philosophie pratique, VI ; Mille Plateaux, 1730."
   ]
 ];
   const spinozaCrossPages={
@@ -13675,6 +13682,30 @@
     "IV.35–37 / IV.73",
     "Le bien de la connaissance est non exclusif chez Spinoza ; le pragmatisme et les alliances deleuziennes posent le problème de la construction de relations nouvelles. Une communauté peut être utile sans que toute relation soit un accord rationnel.",
     "Philosophie pratique, VI ; textes pragmatistes : rapprochement à approfondir"
+  ],
+  "route-difference": [
+    "Différence et puissance",
+    "I.10 sc. ; III.57",
+    "La distinction réelle des attributs et la singularité des affects soutiennent des problèmes de différence sans constituer la théorie deleuzienne de la différence en elle-même.",
+    "Expression, chap. I–IV ; Différence et répétition"
+  ],
+  "work-mp": [
+    "De l’Éthique à l’éthologie",
+    "II.13–14 ; IV.38–39 ; V.39",
+    "La diversité des aptitudes corporelles et leur organisation constituent des problèmes spinozistes ; le concept d’agencement déplace ces critères vers des ensembles hétérogènes. Longitude et latitude relèvent du commentaire et du déplacement deleuzien.",
+    "Philosophie pratique, VI ; Mille Plateaux, 1730"
+  ],
+  "work-ao": [
+    "Désir et servitude",
+    "TTP, préface ; III.27/31–34 ; IV.37",
+    "L’imitation affective et la vie commune permettent de poser la question de la servitude ; la production désirante et l’investissement social inconscient constituent des déplacements de Deleuze et Guattari.",
+    "L’Anti-Œdipe, I ; TTP, préface"
+  ],
+  "transversal-anti-judgment": [
+    "Évaluer sans tribunal transcendant",
+    "IV préface ; IV.38–44",
+    "L’utile rationnel et le plaisir local ne se confondent pas. Le modèle humain conservé par Spinoza ne se confond pas avec les critères de création deleuziens.",
+    "Philosophie pratique, II ; Critique et clinique"
   ]
 };
   function spinozaCrossPanel(page){
@@ -13685,7 +13716,7 @@
       return '<section class="section-card" data-a1-spinoza-cross-page="'+safe(page)+'"><h3>Raccord Spinoza · '+safe(t)+'</h3><div class="bodytext"><p><b>Textes :</b> '+safe(ref)+'</p><p>'+safe(ex)+'</p><p><b>Repères de confrontation :</b> '+safe(source)+'</p>'+links+'</div></section>';
     }
     const rows=spinozaCrosswalk.map(([name,ref,orig,dist,del])=>'<details class="a1kant-extra" data-a1-spinoza-cross-term="'+safe(name)+'"><summary>'+safe(name)+' · '+safe(ref)+'</summary><div class="bodytext"><p><b>Spinoza :</b> '+safe(orig)+'</p><p><b>Vigilance :</b> '+safe(dist)+'</p><p><b>Deleuze · repères :</b> '+safe(del)+'</p>'+jump('glossary/'+encodeURIComponent(name),'Consulter la notion')+'</div></details>').join('');
-    return '<section class="section-card" data-a1-spinoza-cross-panel><h3>Confronter · le texte de Spinoza et sa lecture par Deleuze</h3><p class="bodytext">Dix-sept repères de confrontation : les références aux propositions identifient le texte de Spinoza ; les chapitres de Deleuze orientent la relecture. Ce tableau est un raccord éditorial à partir des dossiers existants, pas une nouvelle collation exhaustive des commentaires.</p>'+rows+'<h4>Circuler dans Atlas 1</h4><div class="a1matrix-links">'+Object.entries(spinozaCrossPages).map(([p,v])=>jump(p,v[0])).join('')+'</div>'+links+'</section>';
+    return '<section class="section-card" data-a1-spinoza-cross-panel><h3>Confronter · le texte de Spinoza et sa lecture par Deleuze</h3><p class="bodytext">Dix-huit repères de confrontation : les références aux propositions identifient le texte de Spinoza ; les chapitres de Deleuze orientent la relecture. Ce tableau est un raccord éditorial à partir des dossiers existants, pas une nouvelle collation exhaustive des commentaires.</p>'+rows+'<h4>Circuler dans Atlas 1</h4><div class="a1matrix-links">'+Object.entries(spinozaCrossPages).map(([p,v])=>jump(p,v[0])).join('')+'</div>'+links+'</section>';
   }
   function installSpinozaOriginalGloss(){
     if(typeof GLOSS==='undefined'||typeof GLOSS_CONTEXT_AUTHORS==='undefined'||typeof addGlossContext!=='function')return;
@@ -13906,6 +13937,11 @@
     wrapped++;
     if(guides[route]&&!guides[route].provenance)manuallyWritten++;
     if(guides[route]?.provenance)contextualized++;
+  }
+  if(typeof PAGE_HANDLERS['transversal-anti-judgment']==='function'&&!PAGE_HANDLERS['transversal-anti-judgment'].__a1ped){
+    const base=PAGE_HANDLERS['transversal-anti-judgment'];
+    PAGE_HANDLERS['transversal-anti-judgment']=function(){return reviseSpinozaCorpus('transversal-anti-judgment',base.apply(this,arguments));};
+    PAGE_HANDLERS['transversal-anti-judgment'].__a1ped=true;
   }
   window.ATLAS1_PEDAGOGY_STATUS={version:'V4',wrapped,manuallyWritten,contextualized,withoutGuide:wrapped-manuallyWritten-contextualized};
   if(typeof current==='function'&&typeof render==='function'){
