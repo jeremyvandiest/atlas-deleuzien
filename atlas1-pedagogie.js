@@ -6122,9 +6122,9 @@
     "Traité politique",
     "899–998",
     "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
-    "Wikisource · édition ancienne à préciser",
+    "Saisset 1861 · texte par chapitres",
     "https://fr.wikisource.org/wiki/Traité_politique",
-    "Source repérée · lecture suivie à entreprendre"
+    "Carte-mère, préface et 31 articles (I–II) annotés"
   ],
   [
     "Correspondance",
@@ -12573,9 +12573,348 @@
     const proof=table('Dépendances immédiates citées ou explicitement indiquées',['Proposition','Appuis','Résultat'],spinozaEthicsFirst.map(([n,t,p])=>row('data-a1-spinoza-ethics-dependency="'+n+'"',['I.'+n,p,t])).join(''));
     return '<div data-a1-spinoza-ethics><h4>Découvrir · une ontologie pour comprendre notre manière d’exister</h4><p>Les cinq parties articulent existence, connaissance, affects, servitude et liberté. Les 259 propositions numérotées ne sont pas tout le texte : définitions, axiomes, démonstrations, scolies, corollaires, physique de II et appendices doivent rester lisibles. <a href="'+base+'" target="_blank" rel="noopener noreferrer">Appuhn 1913, texte et notes</a> · <a href="https://www.iliesi.cnr.it/spinoza/pagina_xhtml.php?autore=Spinoza%2C+Baruch&amp;lingua=latino&amp;opsigla=SpiE&amp;par1=autore&amp;scelta=22&amp;titolo=Ethica" target="_blank" rel="noopener noreferrer">Latin Gebhardt, archive CNR (repéré)</a>.</p>'+spinozaEthicsOverviewPanel()+main+'<h4>Partie I · de Dieu</h4>'+blocks+'<p>Le point de départ n’est pas une affirmation de l’existence d’un Dieu personnel. Il faut suivre l’établissement progressif de l’indépendance, de l’existence et de l’unicité de la substance.</p><details class="a1kant-extra" data-a1-spinoza-ethics-premises><summary>Prémisses · 8 définitions et 7 axiomes</summary><div class="bodytext">'+defs+axioms+'</div></details><h4>Assimiler · I.1–36</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-group><summary>I.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+spinozaEthicsFirst.slice(a-1,b).map(([n,t,p,d,l])=>'<details class="a1kant-extra" data-a1-spinoza-ethics-prop="'+n+'"><summary>I.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis :</b> '+safe(p)+'</p><p><b>Reconstruction :</b> '+safe(d)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p><p><a href="'+source+'" target="_blank" rel="noopener noreferrer">Source · Appuhn 1913, partie I</a></p></div></details>').join('')+'</div></details>').join('')+'<details class="a1kant-extra" data-a1-spinoza-ethics-proof-panel><summary>Recomposer · les dépendances démonstratives</summary><div class="bodytext">'+proof+'<p>D = définition, A = axiome, I.n = proposition. Les références implicites sont signalées ; les renvois des scolies et corollaires ne sont pas encore exhaustivement recensés. La dépendance textuelle n’est pas une validation logique de chaque prémisse.</p></div></details><h4>Ateliers de reconstruction</h4>'+spinozaEthicsLabs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-ethics-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Appuhn des 8 définitions, 7 axiomes, I.1–36 et de l’appendice par fenêtres, avec reconstructions des démonstrations et lectures ciblées des scolies, corollaires et notes. Les formulations Atlas ne sont pas une traduction. Les cinq parties sont couvertes structurellement. La collation latine et les notes exhaustives restent à traiter. Les dossiers Deleuze sont conservés séparément.</p>'+spinozaEthicsAppendixPanel()+spinozaEthicsSecondPanel()+spinozaEthicsThirdPanel()+spinozaEthicsFourthPanel()+spinozaEthicsFifthPanel()+'</div>';
   }
+  const spinozaTP={
+  "map": [
+    [
+      "Préface",
+      "Lettre 84 et projet d’ensemble",
+      "Étudiée"
+    ],
+    [
+      "I",
+      "Méthode : les humains tels qu’ils sont",
+      "7 articles annotés"
+    ],
+    [
+      "II",
+      "Droit naturel, puissance et multitude",
+      "24 articles annotés"
+    ],
+    [
+      "III",
+      "Droit de la souveraineté",
+      "À étudier"
+    ],
+    [
+      "IV",
+      "Affaires de l’État et limites du souverain",
+      "À étudier"
+    ],
+    [
+      "V",
+      "Meilleure condition de l’État",
+      "À étudier"
+    ],
+    [
+      "VI–VII",
+      "Monarchie : organisation et justification",
+      "À étudier"
+    ],
+    [
+      "VIII–X",
+      "Aristocratie : organisation, variantes et stabilité",
+      "À étudier"
+    ],
+    [
+      "XI",
+      "Démocratie (texte inachevé)",
+      "À étudier"
+    ]
+  ],
+  "preface": [
+    [
+      "Statut",
+      "La préface éditoriale transmet un extrait de lettre de Spinoza (lettre 84), non une préface achevée de sa main."
+    ],
+    [
+      "Projet",
+      "Les cinq premiers chapitres établissent les conditions communes de la politique ; les suivants examinent les formes de gouvernement et leur stabilité."
+    ],
+    [
+      "Inachèvement",
+      "La mort de Spinoza interrompt le chapitre XI. Ne pas inventer une conclusion sur la démocratie ni les chapitres projetés."
+    ]
+  ],
+  "first": [
+    [
+      1,
+      "Sortir de la satire",
+      "Éthique III préface ; IV.4",
+      "La politique échoue si elle construit ses institutions pour une humanité supposée parfaite plutôt que pour des êtres réellement affectés.",
+      "Comprendre les passions ne revient pas à approuver les dommages."
+    ],
+    [
+      2,
+      "L’expérience des gouvernants",
+      "TP I.1 ; Éthique IV.7",
+      "Les praticiens ont appris à tenir compte des mobiles passionnels et des circonstances ; leur expérience corrige les constructions abstraites.",
+      "Le succès pratique n’établit pas à lui seul la justice d’une institution."
+    ],
+    [
+      3,
+      "Expérience et droit commun",
+      "Éthique IV.35 sc./37 sc.2",
+      "Les formes politiques connues constituent un matériau d’enquête ; le besoin de règles communes explique leur apparition et leur diversité.",
+      "La confiance de Spinoza dans les formes déjà expérimentées ne démontre pas qu’aucune invention politique future soit possible."
+    ],
+    [
+      4,
+      "Comprendre les passions",
+      "Éthique III préface ; I.29",
+      "L’enquête déduit des principes de la condition humaine et les confronte à l’expérience ; les passions appartiennent à la nécessité naturelle.",
+      "La méthode ne supprime pas l’évaluation de l’utile ni le jugement civil ; elle refuse de faire du blâme une explication causale."
+    ],
+    [
+      5,
+      "Pourquoi la vertu ne suffit pas",
+      "Éthique III.27/31/32/40 ; IV.14–18 ; V.42 sc.",
+      "Les conflits et l’ambition ne disparaissent pas par la seule connaissance des devoirs. Une politique applicable ne présuppose donc pas que chacun agisse constamment selon la raison.",
+      "Le texte décrit une condition passionnelle commune, non une hostilité invariable entre tous."
+    ],
+    [
+      6,
+      "Instituer plutôt que moraliser",
+      "Éthique IV.7/37 sc.2",
+      "La stabilité publique demande des arrangements qui rendent la bonne administration possible indépendamment de la vertu personnelle des titulaires des charges.",
+      "Distinguer vertu individuelle et sécurité publique. Les institutions ne rendent pas automatiquement toute conduite juste."
+    ],
+    [
+      7,
+      "Les fondements naturels de la cité",
+      "Éthique IV.4/35–37 ; TP II à venir",
+      "L’existence commune doit être expliquée à partir de la condition ordinaire des humains, y compris leurs passions, et non de la seule raison.",
+      "La rationalité peut orienter les institutions sans constituer leur unique cause historique."
+    ]
+  ],
+  "second": [
+    [
+      1,
+      "Reprendre les fondements",
+      "TTP XVI ; Éthique IV.37 sc.2 ; II.48–49",
+      "Spinoza réexpose des concepts déjà élaborés afin que le raisonnement politique puisse être suivi sans parcourir préalablement les autres œuvres.",
+      "Ce n’est pas une simple répétition : le contexte institutionnel modifie la fonction des notions."
+    ],
+    [
+      2,
+      "Une seule puissance naturelle",
+      "Éthique I.24 cor./25/34",
+      "Les modes ne possèdent pas une puissance créée et indépendante qui assurerait leur durée ; leur existence et leur persistance expriment la puissance divine.",
+      "Distinguer l’essence d’un mode et les conditions de son existence actuelle ; raccord à I.28 et III.7."
+    ],
+    [
+      3,
+      "Le droit à partir de la puissance",
+      "TP II.2 ; Éthique I.34",
+      "Le droit de la Nature s’étend à ce que sa puissance produit ; celui d’une chose singulière s’étend à ce qu’elle peut effectivement.",
+      "Le droit naturel n’est pas une permission morale ni un titre juridique positif."
+    ],
+    [
+      4,
+      "Les lois de la Nature",
+      "TP II.3 ; Éthique I.29",
+      "Le droit naturel désigne la puissance et les régularités causales de la Nature, non un ensemble d’interdits qu’une volonté pourrait enfreindre.",
+      "Ce sens technique n’abolit pas les lois civiles."
+    ],
+    [
+      5,
+      "Les passions aussi relèvent du droit naturel",
+      "TP II.4 ; Éthique III.D2/7",
+      "Raison et appétits passifs relèvent également de l’ordre naturel. Le droit naturel se définit par la puissance effective, pas par la seule activité rationnelle.",
+      "Leur appartenance commune à la Nature ne rend pas les passions également utiles."
+    ],
+    [
+      6,
+      "L’impossible empire de la volonté",
+      "Éthique III préface ; II.48–49 ; IV.4",
+      "La fiction d’une volonté indépendante ne rend pas compte de l’impuissance réelle. Le récit de la chute ne résout pas la difficulté s’il suppose une liberté absolue initiale.",
+      "Argument philosophique contre une hypothèse théologique ; ne pas le lire comme explication historique d’un événement."
+    ],
+    [
+      7,
+      "Liberté et nécessité",
+      "Éthique I.D7 ; IV.D8 ; TP II.6",
+      "Agir librement signifie agir selon la nécessité de sa propre nature. L’incapacité de comprendre ne devient pas un supplément de liberté.",
+      "Seul Dieu est absolument libre ; la liberté humaine est limitée et graduée."
+    ],
+    [
+      8,
+      "Les limites du droit naturel",
+      "TP II.4–7 ; Éthique IV préface",
+      "Ce qui arrive selon les lois naturelles ne peut être interdit par la Nature elle-même ; les lois de l’utile humain n’épuisent pas son ordre.",
+      "Ne pas passer de la nécessité d’un acte à sa justification éthique ou légale."
+    ],
+    [
+      9,
+      "Être sous le droit d’autrui",
+      "TP II.4/8",
+      "L’autonomie et la dépendance se définissent par les capacités effectives de résistance, de protection et d’action.",
+      "Il ne s’agit pas encore de droits fondamentaux au sens juridique moderne."
+    ],
+    [
+      10,
+      "Les formes de dépendance",
+      "TP II.9 ; Éthique III.18/DA12–13 ; IV.70",
+      "La contrainte corporelle se distingue des relations qui orientent aussi le jugement et le désir par la crainte ou l’attente d’un bienfait.",
+      "Description des rapports de domination, non manuel pour les exercer ; leur stabilité demeure conditionnelle."
+    ],
+    [
+      11,
+      "L’autonomie par la raison",
+      "TP II.7/10 ; Éthique III.D2 ; IV.23–24",
+      "Plus l’individu explique adéquatement ce qui le détermine, plus il agit selon sa nature et s’appartient à lui-même.",
+      "La force d’âme n’est ni vigueur musculaire ni absence de relations extérieures."
+    ],
+    [
+      12,
+      "La fragilité de la promesse",
+      "TP II.9 ; TTP XVI",
+      "Un engagement verbal isolé ne transforme pas à lui seul le rapport effectif des forces. Sa persistance dépend notamment de l’utilité telle qu’elle est jugée.",
+      "Analyser la tension avec Éthique IV.72 : droit naturel descriptif et vertu rationnelle ne sont pas le même registre."
+    ],
+    [
+      13,
+      "Composer les puissances",
+      "TP II.3–4 ; Éthique IV.18 sc./35",
+      "L’union effective d’individus augmente la puissance commune et le droit qui lui correspond.",
+      "La composition suppose un rapport effectif ; elle n’est pas la somme mécanique de forces isolées."
+    ],
+    [
+      14,
+      "La possibilité structurelle du conflit",
+      "TP I.5 ; Éthique IV.32–34",
+      "En tant qu’affectés par des passions contraires, les humains peuvent devenir les uns pour les autres des obstacles redoutables.",
+      "L’hostilité n’est pas leur essence exclusive : TP II.13 et II.15 exposent aussi leur interdépendance."
+    ],
+    [
+      15,
+      "Pourquoi le droit devient commun",
+      "TP II.9/13–14 ; Éthique IV.35 sc./73",
+      "Un droit individuel impossible à garantir reste précaire. Les ressources et la protection communes rendent effectives des capacités qui seraient fragiles dans l’isolement.",
+      "La sociabilité repose sur une condition matérielle et affective, non sur la seule bienveillance."
+    ],
+    [
+      16,
+      "La contrainte du droit commun",
+      "TP II.4/13/15",
+      "Une fois une puissance commune constituée, le droit de chacun se règle sur ce que ce rapport collectif permet ; la contrainte civile devient possible.",
+      "Ne pas assimiler la puissance commune à l’accord rationnel unanime ni à la volonté générale de Rousseau."
+    ],
+    [
+      17,
+      "La puissance de la multitude",
+      "TP II.16 ; TP III à venir",
+      "L’État désigne le droit défini par la puissance de la multitude. Le mode d’administration de ce droit distingue démocratie, aristocratie et monarchie.",
+      "La définition ne suffit pas à établir la meilleure forme de gouvernement. Imperium et multitudo devront être collationnés en latin."
+    ],
+    [
+      18,
+      "Le péché et l’état de nature",
+      "TP II.5/8/16",
+      "Hors d’un ordre commun, la transgression d’un commandement civil ne peut être constituée comme telle ; une action peut cependant compromettre la puissance de celui qui l’accomplit.",
+      "Il ne s’agit ni de supprimer l’éthique ni de nier les torts subis."
+    ],
+    [
+      19,
+      "Faute et obéissance civiles",
+      "TP II.16/18 ; Éthique IV.37 sc.2",
+      "L’interdit et l’obligation au sens juridique résultent de l’ordre commun et non des seules régularités naturelles.",
+      "Le caractère légal d’une conduite ne garantit pas sa rationalité."
+    ],
+    [
+      20,
+      "L’impuissance n’est pas une liberté",
+      "TP II.7/11/19",
+      "Appeler péché ce qui contredit la raison et obéissance la conduite rationnelle relève d’un usage impropre si l’on assimile liberté à licence.",
+      "L’activité rationnelle ne se comprend pas comme soumission à un ordre extérieur."
+    ],
+    [
+      21,
+      "Raison et condition sociale",
+      "TP II.18–20 ; Éthique IV.35–37",
+      "La vie rationnelle demande des relations communes ; cela explique certains usages élargis des termes civils. Spinoza annonce le problème de la faute du souverain en IV.4–5.",
+      "Ne pas déduire que toutes les lois existantes sont rationnelles."
+    ],
+    [
+      22,
+      "Deux sens de la loi divine",
+      "TP II.2–4/20 ; TTP IV",
+      "Les prescriptions religieuses, telles qu’elles sont comprises ou révélées, doivent être distinguées de la nécessité universelle de la Nature, que personne ne peut violer.",
+      "Ne pas confondre connaissance rationnelle de Dieu et croyance à un législateur transcendant."
+    ],
+    [
+      23,
+      "Justice et propriété",
+      "TP II.18–19 ; Éthique IV.37 sc.2",
+      "Les attributions de propriété et le juste/injuste au sens strict supposent une règle commune ; la volonté de respecter ce qui revient à chacun se définit alors.",
+      "La genèse institutionnelle de la propriété ne justifie pas toute distribution existante."
+    ],
+    [
+      24,
+      "Louange et blâme",
+      "Éthique III.29 sc./DA30–31 ; TP II.19–23",
+      "La louange et le blâme appartiennent aussi à la vie affective : joie ou tristesse accompagnée de l’idée de la vertu ou de l’impuissance humaine.",
+      "Ne pas substituer l’approbation du public à une évaluation rationnelle ou juridique."
+    ]
+  ],
+  "chains": [
+    [
+      "Méthode",
+      "TP I.1–4 → I.5–7",
+      "Les passions sont le matériau de la politique ; les institutions doivent fonctionner avec des humains réels."
+    ],
+    [
+      "Droit naturel",
+      "TP II.2–5 → II.8",
+      "La puissance de la Nature inclut les actes rationnels et passionnels."
+    ],
+    [
+      "Autonomie",
+      "TP II.7 → II.9–11",
+      "La liberté est une puissance d’agir, non la contingence."
+    ],
+    [
+      "Multitude",
+      "TP II.13–17",
+      "L’interdépendance et la composition des forces fondent le droit commun."
+    ],
+    [
+      "Normes civiles",
+      "TP II.18–24 → IV.4–5 (à venir)",
+      "Distinguer régularités naturelles, utilité rationnelle et obligation civile."
+    ]
+  ],
+  "labs": [
+    [
+      "I.1–6 : gouverner sans présupposer la vertu",
+      "Comparer deux institutions, l’une dépendant d’un titulaire irréprochable, l’autre prévoyant des contrôles effectifs. L’exemple est moderne ; identifier la question spinoziste sans lui attribuer un dispositif particulier."
+    ],
+    [
+      "II.3–5 : droit et puissance",
+      "Expliquer pourquoi une passion relève du droit naturel sans être pour autant une vertu. Confronter Éthique III.D2 et IV.D8."
+    ],
+    [
+      "II.9–12 : dépendance et promesse",
+      "Distinguer contrainte, dépendance affective, autonomie rationnelle et force effective d’une promesse. Confronter IV.72 et II.12, sans supprimer leur tension."
+    ],
+    [
+      "II.13–17 : multitude",
+      "Reconstruire la nécessité des secours mutuels, de la puissance commune et des institutions ; comparer II.13 et II.16."
+    ],
+    [
+      "II.18–24 : trois registres",
+      "Pour une même conduite, distinguer son explication naturelle, son évaluation rationnelle et sa qualification civile. Pourquoi ces jugements ne sont-ils pas interchangeables ?"
+    ]
+  ]
+};
+  function spinozaTPPanel(){
+    const d=spinozaTP, base='https://fr.wikisource.org/wiki/Traité_politique';
+    const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second]];
+    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I et II</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · cinq chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. III–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
+  }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
-    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():i===6?spinozaTPPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
     return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
