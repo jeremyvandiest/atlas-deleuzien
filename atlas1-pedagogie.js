@@ -6124,7 +6124,7 @@
     "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
     "Saisset 1861 · texte par chapitres",
     "https://fr.wikisource.org/wiki/Traité_politique",
-    "Carte-mère, préface et 31 articles (I–II) annotés"
+    "Carte-mère, préface et 62 articles (I–V) annotés"
   ],
   [
     "Correspondance",
@@ -12593,17 +12593,17 @@
     [
       "III",
       "Droit de la souveraineté",
-      "À étudier"
+      "18 articles annotés"
     ],
     [
       "IV",
       "Affaires de l’État et limites du souverain",
-      "À étudier"
+      "6 articles annotés"
     ],
     [
       "V",
       "Meilleure condition de l’État",
-      "À étudier"
+      "7 articles annotés"
     ],
     [
       "VI–VII",
@@ -12879,8 +12879,33 @@
     ],
     [
       "Normes civiles",
-      "TP II.18–24 → IV.4–5 (à venir)",
+      "TP II.18–24 → IV.4–5",
       "Distinguer régularités naturelles, utilité rationnelle et obligation civile."
+    ],
+    [
+      "Souveraineté et résistance",
+      "TP II.13–16 → III.2,8–9 → IV.4,6",
+      "L'organisation du pouvoir ne peut abolir les capacités naturelles dont elle dépend."
+    ],
+    [
+      "Obéissance et raison",
+      "TP II.11 → III.5–8 → Éthique IV.73 (raccord)",
+      "La liberté rationnelle et la règle commune peuvent se soutenir sans devenir identiques."
+    ],
+    [
+      "Alliances",
+      "TP II.12–13 → III.11–17",
+      "Les engagements reposent sur des conditions effectives de coopération ; bonne foi et durée du pacte restent distinctes."
+    ],
+    [
+      "Droit et qualité",
+      "TP III.2,7 → IV.4–6 → V.1–5",
+      "L'exercice du droit peut consolider ou détruire les conditions de la vie commune."
+    ],
+    [
+      "Affects et institutions",
+      "TP III.9 → V.4–7 → VI (à venir)",
+      "Une paix active exige davantage que la peur ; agir sur les causes de domination plutôt que seulement sur les personnes."
     ]
   ],
   "labs": [
@@ -12903,14 +12928,257 @@
     [
       "II.18–24 : trois registres",
       "Pour une même conduite, distinguer son explication naturelle, son évaluation rationnelle et sa qualification civile. Pourquoi ces jugements ne sont-ils pas interchangeables ?"
+    ],
+    [
+      "III.3–8 : obéir et juger",
+      "Inventer une règle de circulation contestée. Distinguer sa force civile, l'accord intérieur et les raisons de la respecter ; puis identifier les limites de l'analogie."
+    ],
+    [
+      "III.9 et IV.4–6 : la boucle de l'indignation",
+      "Reconstituer la boucle entre abus, grief commun, association et perte d'autorité. Pourquoi une injonction juridique ne peut-elle annuler les causes affectives ?"
+    ],
+    [
+      "III.12–17 : alliance",
+      "Comparer deux collectivités qui mutualisent un service. Distinguer les moyens gagnés, les décisions désormais communes et la durée de l'accord ; ce cas moderne ne reproduit pas tout le droit des États de Spinoza."
+    ],
+    [
+      "V.1–5 : droit et qualité de vie",
+      "Comparer deux cités imaginaires également calmes : l'une par intimidation, l'autre par coopération. Examiner les causes de la stabilité et les possibilités d'action, pas seulement le nombre de conflits."
+    ],
+    [
+      "V.6–7 : transformer les causes",
+      "Pourquoi changer le titulaire du pouvoir sans changer la structure peut-il reproduire la domination ? Distinguer le texte de Spinoza de sa lecture hypothétique de Machiavel."
+    ]
+  ],
+  "third": [
+    [
+      1,
+      "Citoyen et sujet",
+      "TP II.17 ; III.2",
+      "Une même personne reçoit les avantages de la vie commune comme citoyen et se trouve tenue par ses règles comme sujet. Le chapitre commence par le vocabulaire commun aux trois régimes.",
+      "Distinguer appartenance politique et exercice direct de la souveraineté."
+    ],
+    [
+      2,
+      "La souveraineté comme rapport de puissance",
+      "TP II.15–16 ; Éthique I.34",
+      "L'État ne tire pas son droit d'une puissance séparée de ceux qui le composent : la coordination de la multitude constitue sa capacité d'agir.",
+      "L'unité politique n'implique pas que tous pensent effectivement la même chose."
+    ],
+    [
+      3,
+      "Ce qui subsiste du droit naturel",
+      "TP II.12 ; III.4–5",
+      "La décision privée ne peut tenir lieu de règle publique. Cependant les personnes continuent à agir selon leur nature et à apprécier leurs intérêts, même quand elles obéissent.",
+      "Renoncer à décider juridiquement pour tous n'est pas perdre la faculté de juger."
+    ],
+    [
+      4,
+      "Interpréter la loi",
+      "TP III.3, IV.1",
+      "Si chacun pouvait imposer sa propre interprétation de la règle dans son affaire, la décision commune serait remplacée par autant de décisions concurrentes.",
+      "Interpréter pour soi n'est pas disposer d'une interprétation juridiquement contraignante."
+    ],
+    [
+      5,
+      "Obligation civile et désaccord",
+      "TP III.3–4 ; III.8",
+      "L'unité de l'ordre civil suppose une décision publique applicable aussi aux personnes qui la désapprouvent.",
+      "L'obligation d'exécuter une règle ne prouve ni sa justice rationnelle ni la conviction intime du sujet."
+    ],
+    [
+      6,
+      "Obéir sans renoncer à la raison",
+      "TP II.11,15 ; Éthique IV.65,73",
+      "Même une règle particulière jugée mauvaise peut être suivie rationnellement lorsque le bénéfice de l'ordre commun l'emporte sur ce désavantage.",
+      "Le raisonnement suppose les limites effectives de la souveraineté examinées ensuite ; il ne rend pas toute loi bonne."
+    ],
+    [
+      7,
+      "La rationalité de l'État",
+      "TP II.11 ; Éthique IV.35–37",
+      "Une organisation orientée vers des intérêts partageables consolide la coordination dont dépend sa puissance.",
+      "Une rationalité institutionnelle ne présuppose pas des citoyens individuellement sages."
+    ],
+    [
+      8,
+      "Les limites de la contrainte",
+      "TP II.10 ; TTP XX",
+      "La menace et la récompense peuvent modifier les conduites, mais ne permettent pas de produire arbitrairement une croyance ou un affect déterminé.",
+      "Une impossibilité effective ne se confond pas avec une immunité juridique absolue de toutes les conduites."
+    ],
+    [
+      9,
+      "L'indignation collective",
+      "TP II.13,16 ; Éthique III DA20",
+      "Lorsqu'une décision suscite un grief partagé, les capacités auparavant coordonnées par l'État peuvent se coordonner contre lui.",
+      "Une contestation individuelle et une coalition capable d'affaiblir l'État sont deux phénomènes distincts."
+    ],
+    [
+      10,
+      "Religion intérieure et concorde",
+      "TP II.8,11 ; TTP XIV, XIX–XX",
+      "L'exercice de la raison et la connaissance de Dieu ne sont pas des décisions qu'un souverain puisse prendre à la place du sujet. Le culte public relève d'un autre problème.",
+      "Ne pas assimiler liberté intérieure, propagation publique d'un culte et compétence civile."
+    ],
+    [
+      11,
+      "Les États entre eux",
+      "TP III.2 ; II.14",
+      "Faute de souverain commun, les relations extérieures reproduisent certains traits de l'état de nature. Les États disposent toutefois d'une continuité supérieure à celle d'une personne isolée.",
+      "Analogie de structure, non identité biologique entre personne et État."
+    ],
+    [
+      12,
+      "Indépendance et coopération",
+      "TP II.9–10,13,15",
+      "La dépendance envers un autre État limite l'autonomie ; une coopération peut néanmoins augmenter les ressources dont chacun dispose.",
+      "L'autonomie ne signifie donc pas nécessairement l'isolement."
+    ],
+    [
+      13,
+      "Asymétrie de la guerre et de la paix",
+      "TP III.11–12",
+      "Une confrontation peut être engagée unilatéralement, mais une relation pacifique suppose au moins deux parties.",
+      "Décrire le droit naturel des États ne revient pas à approuver moralement la guerre."
+    ],
+    [
+      14,
+      "Les causes d'une alliance",
+      "TP II.10,12 ; III.13",
+      "Les engagements entre États dépendent des intérêts et des circonstances qui rendent leur maintien possible.",
+      "Ce constat n'abolit pas la bonne foi rationnelle : voir III.17 ; ne pas le transposer sans précaution au droit international contemporain."
+    ],
+    [
+      15,
+      "Interprétation commune du traité",
+      "TP III.13–14",
+      "Le règlement des désaccords portant sur une paix appartient aux parties qui l'ont constituée.",
+      "Une convention partagée n'est pas une décision qu'un partenaire peut imposer seul comme interprétation commune."
+    ],
+    [
+      16,
+      "Étendre la confédération",
+      "TP III.12–15",
+      "Multiplier les partenaires modifie la capacité de chacun d'agir isolément et accroît sa dépendance envers les décisions communes.",
+      "Une réduction des possibilités unilatérales peut accompagner un accroissement de la puissance collective."
+    ],
+    [
+      17,
+      "Bonne foi et engagements",
+      "Éthique IV.72 ; TP II.12, III.14",
+      "Spinoza répond à l'objection morale : une promesse dont le maintien nuit désormais au bien commun ne doit pas être tenue mécaniquement.",
+      "Distinguer l'engagement initial, la modification de ses conditions et l'exigence rationnelle de bonne foi."
+    ],
+    [
+      18,
+      "La généralité de la démonstration",
+      "Éthique III.6–7 ; TP I.7",
+      "Le raisonnement prend pour base l'effort de conservation commun aux sages et aux ignorants, non une psychologie réservée aux individus vertueux.",
+      "Un fondement universel ne signifie pas que les conduites passionnelles et rationnelles produisent les mêmes effets."
+    ]
+  ],
+  "fourth": [
+    [
+      1,
+      "Les compétences du souverain",
+      "TP III.3–5,12–13",
+      "La décision législative, l'interprétation publique et les décisions de guerre ou de paix relèvent de l'autorité commune.",
+      "La compétence de décider ne garantit pas la qualité de la décision."
+    ],
+    [
+      2,
+      "Les moyens de l'action publique",
+      "TP III.1 ; IV.1",
+      "L'administration de la justice et les ressources nécessaires aux affaires communes dérivent de la direction de la république, y compris lorsqu'elles sont confiées à des agents.",
+      "Délégation d'une tâche et possession indépendante de la souveraineté ne sont pas identiques."
+    ],
+    [
+      3,
+      "Agir pour l'État sans mandat",
+      "TP IV.1–2",
+      "L'initiative privée qui se substitue à l'autorité commune empiète sur son pouvoir, même lorsqu'elle se prétend utile.",
+      "L'intention bienveillante ne suffit pas à constituer une compétence publique."
+    ],
+    [
+      4,
+      "Les lois de conservation de l'État",
+      "TP III.7–9 ; Éthique IV.20",
+      "L'autorité ne peut produire des effets incompatibles avec la nature des personnes. Ses propres actes peuvent détruire les dispositions affectives qui rendent l'obéissance possible.",
+      "La limite est causale et relationnelle, non une règle civile supérieure simplement supposée."
+    ],
+    [
+      5,
+      "En quel sens l'État peut-il fauter ?",
+      "TP IV.4 ; Éthique IV.18 sc.",
+      "L'État peut être évalué selon les conditions de sa propre conservation sans être pour autant un sujet civil placé sous une autorité souveraine supérieure.",
+      "Distinguer faute contre sa propre puissance et infraction à une loi civile."
+    ],
+    [
+      6,
+      "Les conditions du pacte politique",
+      "TP III.9 ; IV.4–5",
+      "La violation des règles constitutives peut faire perdre au gouvernement l'appui dont il dépend et défaire l'ordre civil lui-même.",
+      "Ce mécanisme ne constitue pas encore une théorie moderne du contrôle juridictionnel des gouvernants."
+    ]
+  ],
+  "fifth": [
+    [
+      1,
+      "Pouvoir et meilleur usage du pouvoir",
+      "TP II.11, III.7 ; Éthique IV.24",
+      "L'aptitude à gouverner n'est pas le critère suffisant d'un bon gouvernement : il faut encore examiner comment cette aptitude est exercée.",
+      "Droit naturel effectif et évaluation rationnelle ne se recouvrent pas."
+    ],
+    [
+      2,
+      "Juger l'organisation plutôt que les individus",
+      "TP I.6 ; V.1",
+      "La qualité d'un État se mesure à sa capacité d'assurer la sécurité et la concorde. Des désordres récurrents invitent à examiner l'agencement des institutions.",
+      "Cette méthode n'implique pas que les individus n'aient aucune causalité propre."
+    ],
+    [
+      3,
+      "La vertu institutionnelle",
+      "TP II.15 ; V.2",
+      "Les habitudes de coopération et le respect durable des règles signalent une organisation capable de les favoriser.",
+      "Un comportement individuel vertueux n'est pas exclusivement attribuable à une disposition privée."
+    ],
+    [
+      4,
+      "La paix est une capacité positive",
+      "TP II.19 ; Éthique IV.73",
+      "Le silence d'une population paralysée n'atteste pas sa capacité de vivre et d'agir ensemble.",
+      "Distinguer absence de conflit observable, obéissance stable et concorde active."
+    ],
+    [
+      5,
+      "La vie proprement humaine",
+      "TP V.4 ; Éthique IV.24–28",
+      "La conservation organique ne suffit pas à définir la qualité d'une vie humaine : l'exercice de la raison et de la vertu en est une dimension décisive.",
+      "La vie rationnelle n'est pas une sortie de la Nature ni un mépris du corps."
+    ],
+    [
+      6,
+      "Multitude libre et multitude subjuguée",
+      "TP III.8–9 ; Éthique III DA12–13",
+      "Un ordre institué librement et un ordre imposé peuvent relever du même principe de droit naturel mais différer par leurs fins et leurs ressorts affectifs.",
+      "L'espérance et la crainte sont des affects instables ; leur comparaison politique n'identifie pas l'espérance à la liberté rationnelle."
+    ],
+    [
+      7,
+      "Machiavel et les causes de la tyrannie",
+      "TP I.6 ; V.6 ; Le Prince (rapprochement)",
+      "Éliminer un tyran sans transformer les rapports qui rendent possible la tyrannie ne garantit aucune liberté durable. Spinoza envisage une lecture du projet de Machiavel favorable à la liberté.",
+      "Il s'agit d'une hypothèse interprétative explicite de Spinoza, non d'une preuve de l'intention de Machiavel."
     ]
   ]
 };
   function spinozaTPPanel(){
     const d=spinozaTP, base='https://fr.wikisource.org/wiki/Traité_politique';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second]];
-    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I et II</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · cinq chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. III–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
+    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth]];
+    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à V</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · dix chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. VI–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
