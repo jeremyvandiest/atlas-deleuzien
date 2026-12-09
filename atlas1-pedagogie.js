@@ -6124,7 +6124,7 @@
     "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
     "Saisset 1861 · texte par chapitres",
     "https://fr.wikisource.org/wiki/Traité_politique",
-    "Carte-mère, préface et 62 articles (I–V) annotés"
+    "Carte-mère, préface et 102 articles (I–VI) annotés"
   ],
   [
     "Correspondance",
@@ -12608,7 +12608,7 @@
     [
       "VI–VII",
       "Monarchie : organisation et justification",
-      "À étudier"
+      "VI : 40 articles annotés ; VII à étudier"
     ],
     [
       "VIII–X",
@@ -12906,6 +12906,31 @@
       "Affects et institutions",
       "TP III.9 → V.4–7 → VI (à venir)",
       "Une paix active exige davantage que la peur ; agir sur les causes de domination plutôt que seulement sur les personnes."
+    ],
+    [
+      "Genèse et forme",
+      "VI.1–4 → VI.8",
+      "La sociabilité affective subsiste au-delà d’un régime ; la durée ne suffit pas à établir sa qualité."
+    ],
+    [
+      "Paradoxe du pouvoir personnel",
+      "VI.5–8 → VI.15–19",
+      "La concentration nominale accroît la dépendance réelle ; instituer les médiations rend possible une monarchie moins fragile."
+    ],
+    [
+      "Constitution matérielle",
+      "VI.9–14,31–38",
+      "Le territoire, les ressources, l’appartenance civique et la succession sont des conditions politiques, non de simples détails."
+    ],
+    [
+      "Délibération et continuité",
+      "VI.15–25 → VI.39",
+      "Le conseil rend les informations et les avis disponibles, tandis que la décision et l’exécution sont distinguées."
+    ],
+    [
+      "Justice et limites du modèle",
+      "VI.26–30,35–40 → VII",
+      "La collégialité et les règles de justice demandent justification ; les exclusions et contradictions historiques restent examinables."
     ]
   ],
   "labs": [
@@ -12948,6 +12973,26 @@
     [
       "V.6–7 : transformer les causes",
       "Pourquoi changer le titulaire du pouvoir sans changer la structure peut-il reproduire la domination ? Distinguer le texte de Spinoza de sa lecture hypothétique de Machiavel."
+    ],
+    [
+      "VI.1–4 : stabilité ou liberté ?",
+      "Comparer une association qui se maintient grâce à la coopération et une autre par la peur. Distinguer maintien de la forme et qualité de la vie commune."
+    ],
+    [
+      "VI.5–8 : le paradoxe du roi",
+      "Dessiner les dépendances d’un décideur qui porte seul le titre mais dépend de conseillers. Pourquoi l’officialisation de ces médiations peut-elle modifier sa capacité d’agir ?"
+    ],
+    [
+      "VI.15–25 : délibération",
+      "Reconstruire le circuit de l’information, de la consultation et de la décision. Distinguer une consultation obligatoire d’une décision collégiale."
+    ],
+    [
+      "VI.26–29 : justice et incitations",
+      "Examiner les garanties de procédure et la tension possible entre financement par sanctions et impartialité. La justification de VII reste à lire."
+    ],
+    [
+      "VI.11,32,37 : périmètre de la liberté",
+      "Repérer les conditions d’appartenance et exclusions, puis distinguer les principes généraux du TP de ce modèle historique."
     ]
   ],
   "third": [
@@ -13172,13 +13217,295 @@
       "Éliminer un tyran sans transformer les rapports qui rendent possible la tyrannie ne garantit aucune liberté durable. Spinoza envisage une lecture du projet de Machiavel favorable à la liberté.",
       "Il s'agit d'une hypothèse interprétative explicite de Spinoza, non d'une preuve de l'intention de Machiavel."
     ]
+  ],
+  "sixth": [
+    [
+      1,
+      "Genèse affective de la multitude",
+      "III.9 ; II.15",
+      "Une association naît souvent d’un affect partagé, tandis que la difficulté de vivre isolé entretient le besoin de relations sociales.",
+      "La genèse passionnelle ne préjuge pas de la qualité rationnelle de l’institution."
+    ],
+    [
+      2,
+      "Changer la forme de l’État",
+      "VI.1 ; IV.6",
+      "Le besoin de société subsiste même lorsque le régime se défait : les conflits peuvent produire une autre constitution.",
+      "Distinguer persistance de la vie sociale et conservation d’une forme politique déterminée."
+    ],
+    [
+      3,
+      "L’art des institutions",
+      "I.6 ; V.2",
+      "Organiser les responsabilités pour que l’intérêt commun ne dépende pas de la vigilance exceptionnelle d’un individu.",
+      "Une conduite conforme à la raison n’est pas nécessairement motivée par une idée adéquate."
+    ],
+    [
+      4,
+      "Durée et servitude",
+      "V.4–6",
+      "Une longue stabilité ne suffit pas à justifier un régime : les désaccords visibles peuvent accompagner une vie plus libre.",
+      "Les exemples historiques du texte ne démontrent pas une loi comparative universelle."
+    ],
+    [
+      5,
+      "Le pouvoir solitaire est une fiction",
+      "III.2 ; II.13",
+      "Un roi ne dispose pas personnellement des capacités nécessaires à toutes les fonctions publiques. Une cour peut exercer le pouvoir effectif derrière son titre.",
+      "Aristocratie cachée désigne ici un diagnostic du fonctionnement, non le régime VIII–X."
+    ],
+    [
+      6,
+      "La peur du gouvernant",
+      "III.9 ; V.7",
+      "Lorsque sa sécurité est dissociée de celle des sujets, le roi risque de consacrer ses efforts à neutraliser les personnes dont il dépend.",
+      "Il s’agit d’un mécanisme institutionnel, non d’une psychologie de tous les monarques."
+    ],
+    [
+      7,
+      "Le problème du successeur",
+      "VI.6",
+      "La rivalité dynastique peut favoriser une éducation qui diminue les capacités du futur souverain.",
+      "Ne pas naturaliser cette rivalité : elle dépend des rapports de pouvoir."
+    ],
+    [
+      8,
+      "Aligner les intérêts",
+      "VI.3–7",
+      "La constitution recherchée doit rendre compatibles l’autonomie du roi et la sécurité de la multitude.",
+      "Le chapitre VI énonce le dispositif ; VII en apportera les raisons."
+    ],
+    [
+      9,
+      "Égalité territoriale",
+      "VI.8 ; II.15",
+      "La participation à la défense commune conditionne le statut des villes et l’égalité de leurs citoyens.",
+      "L’égalité du modèle demeure limitée au corps civique défini par VI.11 et 32."
+    ],
+    [
+      10,
+      "Organisation de la défense",
+      "VI.5,9",
+      "La défense confiée aux citoyens et la limitation du commandement supérieur visent à éviter une puissance militaire séparée.",
+      "Prescription historique à examiner en VII, non recommandation militaire contemporaine."
+    ],
+    [
+      11,
+      "Familles civiques et exclusions",
+      "VI.9–10",
+      "Le corps civique est organisé en groupes enregistrés, avec des conditions d’admission et des exclusions.",
+      "Les exclusions liées au handicap, au statut domestique et aux condamnations doivent rester visibles."
+    ],
+    [
+      12,
+      "Sol et financement",
+      "VI.8–9",
+      "La propriété publique du sol et les loyers réguliers constituent la base matérielle du modèle monarchique.",
+      "Il ne s’agit pas d’une théorie générale abolissant toute propriété privée."
+    ],
+    [
+      13,
+      "Limiter la noblesse",
+      "VI.5,11",
+      "Le privilège nobiliaire est circonscrit à la lignée royale plutôt que diffusé dans l’ensemble des familles civiques.",
+      "Une distinction héréditaire subsiste malgré la limitation de son extension."
+    ],
+    [
+      14,
+      "Limiter les ramifications dynastiques",
+      "VI.7,13",
+      "Les restrictions matrimoniales et successorales visent certaines branches proches de la famille royale.",
+      "Règles historiquement situées ; ne pas les présenter comme des normes contemporaines."
+    ],
+    [
+      15,
+      "Un conseil nombreux et renouvelé",
+      "VI.5,8,11",
+      "La représentation des familles, la pluralité des conseillers et la durée limitée des charges rendent visible la médiation collective.",
+      "La représentation par familles ne correspond pas au suffrage individuel moderne."
+    ],
+    [
+      16,
+      "Transmission de l’expérience",
+      "VI.15",
+      "Le choix royal s’effectue parmi des candidats issus des familles ; le renouvellement échelonné maintient une continuité de compétence.",
+      "Distinguer sélection par le roi et constitution des listes de candidats."
+    ],
+    [
+      17,
+      "Conseiller avant de décider",
+      "VI.8,15–16",
+      "Le conseil protège les règles fondamentales et doit être entendu avant la décision royale, y compris en cas de désaccord.",
+      "L’avis obligatoire ne signifie pas que le conseil tranche seul."
+    ],
+    [
+      18,
+      "Exécution et administration",
+      "VI.17 ; IV.2",
+      "Le conseil assure la publicité et la mise en œuvre des décisions ; il n’est pas seulement une assemblée consultative.",
+      "Distinguer élaboration, décision et exécution."
+    ],
+    [
+      19,
+      "Circulation publique de l’information",
+      "VI.17–18",
+      "Les demandes et informations extérieures passent par le conseil, qui rend la situation de la cité accessible au roi.",
+      "L’image du corps et des sens est une analogie fonctionnelle, non une identité biologique."
+    ],
+    [
+      20,
+      "Tutelle et continuité",
+      "VI.7,19",
+      "Le conseil prend en charge l’éducation et la minorité du successeur, avec un remplacement provisoire du monarque.",
+      "La succession n’est pas laissée à la seule disponibilité personnelle du roi."
+    ],
+    [
+      21,
+      "Compétence des conseillers",
+      "VI.15–16",
+      "La connaissance des institutions et, pour les juristes, des États voisins est une condition d’accès au conseil.",
+      "Les seuils d’âge et exclusions pénales sont propres au modèle."
+    ],
+    [
+      22,
+      "Présence et niveau de décision",
+      "VI.17,21",
+      "La présence complète est exigée pour les affaires générales, avec remplacement ; des affaires limitées admettent un quorum moindre.",
+      "Distinguer présence requise et unanimité des votes."
+    ],
+    [
+      23,
+      "Égalité de procédure",
+      "VI.15,22",
+      "La rotation des présidences et de l’ordre des prises de parole empêche la priorité permanente d’une famille.",
+      "L’égalité procédurale ne supprime pas les exclusions du corps civique."
+    ],
+    [
+      24,
+      "Continuité administrative",
+      "VI.18,22",
+      "Un groupe restreint assure les tâches courantes entre les sessions du grand conseil sans ouvrir de nouvelles affaires.",
+      "Distinguer gestion quotidienne et pouvoir d’innovation décisionnelle."
+    ],
+    [
+      25,
+      "Délibération et pluralité des avis",
+      "VI.17,23–24",
+      "L’examen en plusieurs temps rend possibles des avis concurrents soutenus par une fraction suffisante du conseil, parmi lesquels le roi choisit.",
+      "Le vote familial et le seuil fixé ne sont pas un principe majoritaire moderne."
+    ],
+    [
+      26,
+      "Justice et réexamen",
+      "IV.2 ; VI.21,24",
+      "Les juristes jugent sous contrôle de régularité ; la partialité démontrée peut rouvrir le procès. Spinoza oppose l’administration de preuves à la torture.",
+      "Ne pas assimiler ce contrôle à une séparation contemporaine complète des pouvoirs."
+    ],
+    [
+      27,
+      "Pluralité des juges",
+      "VI.26",
+      "Le nombre impair, le renouvellement et la répartition des juges entre familles visent une justice moins dépendante d’une personne.",
+      "Le texte propose des effectifs et conditions d’âge précis à confronter à VII."
+    ],
+    [
+      28,
+      "Vote judiciaire secret",
+      "VI.26–27",
+      "La présence des juges et le vote secret structurent la décision collégiale.",
+      "La confidentialité du vote ne suffit pas à garantir l’impartialité."
+    ],
+    [
+      29,
+      "Rémunération de la justice",
+      "VI.26–28",
+      "Spinoza propose de financer les fonctions judiciaires et certaines fonctions du conseil à partir des sanctions et des frais de procès.",
+      "Ce dispositif peut soulever une difficulté d’incitation : la justification de VII doit être examinée."
+    ],
+    [
+      30,
+      "Conseils locaux",
+      "VI.9,24",
+      "Des conseils renouvelés prennent en charge les affaires des villes sous l’organisation commune.",
+      "Autonomie locale limitée : ils restent subordonnés aux conseils centraux."
+    ],
+    [
+      31,
+      "Coût de la défense",
+      "VI.10,12",
+      "La répartition des charges de défense distingue la paix et la guerre et tient compte de la perte de revenu du travail quotidien.",
+      "Les modalités historiques de rémunération ne sont pas une norme à transposer."
+    ],
+    [
+      32,
+      "Admission des nouveaux citoyens",
+      "VI.11",
+      "Des voies d’entrée dans le corps civique existent pour certains descendants ou habitants étrangers ; l’accroissement de la population est valorisé.",
+      "L’accès reste conditionnel et les non-citoyens n’ont pas le même statut."
+    ],
+    [
+      33,
+      "Diplomatie et trésor public",
+      "III.15 ; VI.13",
+      "Les ambassadeurs appartiennent à la noblesse, mais leur mission est financée par le trésor commun.",
+      "Séparation financière partielle entre maison royale et affaires publiques."
+    ],
+    [
+      34,
+      "Distinguer cour et État",
+      "VI.5,12",
+      "Les dépendants rémunérés par la maison royale sont exclus des fonctions publiques ; la protection du roi dépend du corps civique.",
+      "Le mécanisme vise la confusion entre fidélité privée et charge commune."
+    ],
+    [
+      35,
+      "Finalité déclarée de la guerre",
+      "V.6 ; VI.8",
+      "La paix est donnée comme fin de la guerre ; Spinoza propose néanmoins des mesures coercitives envers les villes conquises.",
+      "Ne pas masquer la violence de ces prescriptions ni les confondre avec l’éthique de la concorde."
+    ],
+    [
+      36,
+      "Mariage et conflits d’intérêts",
+      "VI.13–14,34",
+      "Les restrictions matrimoniales du roi et les incompatibilités de charges limitent certaines dépendances familiales et étrangères.",
+      "Ces règles dynastiques ne constituent pas une théorie générale du mariage."
+    ],
+    [
+      37,
+      "Indivisibilité du régime",
+      "VI.2,7",
+      "La succession unique vise à éviter le partage patrimonial de la cité entre héritiers.",
+      "L’exclusion des femmes de la succession marque une limite historique du modèle."
+    ],
+    [
+      38,
+      "Succession sans fils",
+      "VI.36–37",
+      "La règle prévoit un héritier de substitution selon la proximité dynastique et la situation matrimoniale.",
+      "Le critère masculin est une exclusion explicite, non une conséquence nécessaire de l’ontologie."
+    ],
+    [
+      39,
+      "Obligation civile et annonce de la preuve",
+      "III.5 ; VI.18–19",
+      "Les citoyens restent soumis aux décrets royaux régulièrement transmis ; Spinoza annonce la justification des fondements au chapitre VII.",
+      "L’obligation civile ne transforme pas toute décision en bonne décision ; voir V.1."
+    ],
+    [
+      40,
+      "Culte et opinions",
+      "III.10 ; TTP XIX–XX",
+      "Le financement des cultes est séparé des villes et les opinions ne sont visées que dans la mesure où elles sont jugées séditieuses.",
+      "La liberté d’opinion et l’autorisation du culte public demeurent distinctes."
+    ]
   ]
 };
   function spinozaTPPanel(){
     const d=spinozaTP, base='https://fr.wikisource.org/wiki/Traité_politique';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth]];
-    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à V</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · dix chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. VI–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
+    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth],['VI',1,8,'Genèse et paradoxe monarchique',d.sixth],['VI',9,14,'Bases matérielles et civiques',d.sixth],['VI',15,25,'Conseil et délibération',d.sixth],['VI',26,30,'Justice et conseils locaux',d.sixth],['VI',31,40,'Défense, citoyenneté, succession et cultes',d.sixth]];
+    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à VI</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · quinze chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a> et <a href="'+safe(base+'/De_la_monarchie')+'" target="_blank" rel="noopener noreferrer">VI.1–40</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. VII–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
