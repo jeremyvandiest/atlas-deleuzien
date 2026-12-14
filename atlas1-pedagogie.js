@@ -6132,7 +6132,7 @@
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
     "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
     "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
-    "Carte-mère et lettres 1–58 annotées (59 avec 48 bis)"
+    "Carte-mère et lettres 1–66 annotées (67 avec 48 bis)"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14564,7 +14564,7 @@
       "59–83",
       "Tschirnhaus, Oldenburg, Schuller, Burgh, Velthuysen",
       "Vérité, attributs, religion, publication, physique",
-      "À étudier"
+      "8 lettres annotées (59–66) ; 67–83 à étudier"
     ],
     [
       "Fin du corpus numéroté",
@@ -15164,6 +15164,86 @@
       "Éthique I.D7,28–29 ; II.48–49 ; III.D1–2,2 sc.,6–9 ; IV.17 sc. ; V.3,10 ; TP II.7 ; lettres 56–57 ; Deleuze, Philosophie pratique (raccord éditorial)",
       "La pierre est une expérience de pensée, non une réduction de la complexité humaine à l’inertie mécanique. La liberté humaine n’est ni l’indépendance causale absolue de Dieu ni le fatalisme : l’Éthique étudie comment des êtres finis deviennent relativement plus actifs par des idées adéquates et des rapports favorables. Cette dernière articulation est un raccord systématique, pas une citation de la lettre.",
       "https://caute.lautre.net/hyperspinoza/Lettre-58-Spinoza-a-Schuller"
+    ],
+    [
+      59,
+      "Tschirnhaus → Spinoza",
+      "5 janvier 1675",
+      "Quelle définition choisir pour chercher la vérité ?",
+      "Tschirnhaus demande une méthode de découverte et une physique, notamment la déduction de la diversité corporelle à partir de l’étendue. Il essaie de distinguer vérité et adéquation en remontant aux causes de ses concepts, puis demande comment choisir entre plusieurs définitions du cercle dont les propriétés paraissent également déductibles.",
+      "TRE §§ 30–38,50–80,94–98 ; Éthique II.D4,43,48–49 ; lettres 60,80–83 (suite à étudier)",
+      "La remontée des concepts et l’analyse cartésienne de l’erreur appartiennent à l’objection de Tschirnhaus. Ne pas les présenter comme la méthode arrêtée de Spinoza. La demande de physique reste distincte.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-59-Tschirnhaus-a-Spinoza-5-janvier-1675"
+    ],
+    [
+      60,
+      "Spinoza → Tschirnhaus",
+      "1675 (réponse à 59, non datée dans le texte)",
+      "Idée vraie, idée adéquate et définition génétique",
+      "Spinoza distingue l’accord avec l’objet, qui caractérise le vrai, et les propriétés intrinsèques de l’idée, qui caractérisent son adéquation. Pour déduire les propriétés d’une chose, il privilégie la définition qui en livre la cause efficiente : le cercle engendré par la rotation d’un segment autour d’une extrémité fixe plutôt qu’une relation géométrique entre segments. Il renvoie à Éthique I.D6 pour Dieu et diffère son exposé du mouvement et de la méthode.",
+      "TRE §§ 69–76,92–98 ; Éthique I.D1,D6, axiome 6 ; II.D4,43 ; lettre 59",
+      "Vrai et adéquat ne sont pas deux classes opposées d’idées. La cause efficiente peut être interne ou externe ; la construction géométrique n’implique pas que Dieu soit fabriqué dans le temps. La lettre ne fournit pas la physique promise.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-60-Spinoza-a-Tschirnhaus"
+    ],
+    [
+      61,
+      "Oldenburg → Spinoza",
+      "8 juin 1675",
+      "Réexaminer le Traité théologico-politique",
+      "Oldenburg revient sur un premier jugement qu’il estime trop dépendant des critères confessionnels. Il reconnaît désormais une visée religieuse et philosophique positive au Traité, offre sa discrétion et propose de préparer des lecteurs favorables. Il demande aussi des éclaircissements sur les capacités de l’esprit et son rapport au corps.",
+      "Lettres 30–31,62,68 (à étudier) ; TTP préface, XIV–XV,XX ; Éthique II.7,13",
+      "Cette réévaluation ne prouve pas l’adhésion d’Oldenburg à tout le système. Les échanges ultérieurs permettront de mesurer la persistance des désaccords.",
+      "https://caute.lautre.net/hyperspinoza/Lettre-61-Oldenburg-a-Spinoza-8-juin-1675"
+    ],
+    [
+      62,
+      "Oldenburg → Spinoza",
+      "22 juillet 1675",
+      "Publier l’Éthique : une difficulté intellectuelle et sociale",
+      "Oldenburg atteste avoir appris, par une réponse du 5 juillet, le projet de publier un traité en cinq parties. Il recommande de ne rien laisser paraître qui puisse être interprété comme une légitimation du vice ; il propose de distribuer discrètement des exemplaires à Londres par un intermédiaire commercial.",
+      "Lettres 28,30,47–48,61,68 (à étudier) ; Éthique IV–V ; TTP XX",
+      "La prudence éditoriale est celle d’Oldenburg. Son témoignage établit un projet de publication, non une publication effective en 1675 ni le contenu de la réponse non conservée du 5 juillet.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-62-Oldenburg-a-Spinoza-22-juillet-1675"
+    ],
+    [
+      63,
+      "Schuller → Spinoza (questions de Tschirnhaus)",
+      "25 juillet 1675",
+      "Quatre difficultés autour des attributs et des modes",
+      "Schuller transmet une demande de preuve directe de la limitation de notre connaissance à la Pensée et à l’Étendue, puis trois difficultés : la causalité malgré la différence entre entendements, l’articulation du degré de réalité et du nombre d’attributs, et des exemples de modes infinis immédiats et médiats. La première question envisage une pluralité de mondes.",
+      "Éthique I.3,10 sc.,21–23,25 ; II.6–7,13 ; lettre 64",
+      "Ces hypothèses appartiennent aux correspondants. En particulier, Pensée et Étendue sont des attributs, non des modes infinis produits immédiatement. Ne pas confondre l’axiome sur la causalité avec une identité d’essence entre cause et effet.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-63-Schuller-a-Spinoza-25-juillet-1675"
+    ],
+    [
+      64,
+      "Spinoza → Schuller",
+      "29 juillet 1675",
+      "Pourquoi deux attributs connus ? Les modes infinis",
+      "Spinoza répond en partant de l’esprit humain comme idée d’un corps existant en acte : l’objet relève de l’Étendue, l’idée et l’idée de cette idée de la Pensée. Les attributs ne se déduisent pas les uns des autres. Il renvoie à Éthique II.7 sc. contre la pluralisation des mondes et à I.25 pour la causalité. Il donne comme modes infinis immédiats l’entendement absolument infini et le mouvement et repos ; comme mode médiat la figure de l’univers entier, stable à travers ses variations.",
+      "Éthique I.10,21–23,25 ; II.6–7,13 et lemme 7 sc. ; lettres 12,32,63,65–66 ; Deleuze, Expression (raccord éditorial)",
+      "Distinguer attribut, mode infini immédiat, mode infini médiat et mode fini. L’infinité des attributs ne dépend pas de notre faculté de les connaître. La figure de l’univers ne désigne pas nécessairement son contour spatial ; la lettre donne des exemples, non une théorie physique exhaustive.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-64-Spinoza-a-Schuller-29-juillet-1675"
+    ],
+    [
+      65,
+      "Tschirnhaus → Spinoza",
+      "12 août 1675",
+      "Une même réalité, une infinité d’expressions : l’objection",
+      "Tschirnhaus accepte l’unité du monde, mais tire de l’infinité des attributs et de l’identité de l’ordre des modes une conséquence problématique : pourquoi l’esprit humain, correspondant à une modification exprimée sous une infinité d’attributs, ne perçoit-il que son corps sous l’Étendue ? Il interroge précisément le scolie de Éthique II.7.",
+      "Éthique I.10 ; II.7 sc.,13 ; lettres 63–64,66",
+      "Ne pas substituer à son objection une théorie moderne des univers parallèles. La difficulté porte sur l’unité d’une modification et la constitution d’un esprit déterminé, non sur la découverte empirique d’attributs inconnus.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-65-Tschirnhaus-a-Spinoza-12-aout-1675"
+    ],
+    [
+      66,
+      "Spinoza → Tschirnhaus",
+      "18 août 1675",
+      "L’unité d’une chose n’implique pas un esprit omniscient",
+      "Spinoza admet une infinité d’expressions idéelles de toute chose dans l’entendement infini, mais refuse que toutes constituent un seul esprit : les idées relatives à des attributs distincts n’ont pas entre elles la connexion nécessaire pour former cet esprit. Il renvoie à Éthique I.10 et II.7 sc. La réponse est brève et doit être lue avec les propositions invoquées.",
+      "Éthique I.10 ; II.6–7,13 ; lettres 64–65",
+      "Ne pas transformer l’infinité d’esprits mentionnée dans la réponse en pluralité de substances, ni en théorie de vies psychiques multiples accessibles à l’individu. La portée de l’expression et du parallélisme demeure un problème interprétatif ; aucune description positive des attributs inconnus n’est fournie.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-66-Spinoza-a-Tschirnhaus-18-aout-1675"
     ]
   ],
   "chains": [
@@ -15261,6 +15341,21 @@
       "Du libre arbitre à la libre nécessité",
       "56 → 57 → 58 → Éthique I.D7,III.2 sc.,IV–V",
       "L’absence de violence ne démontre pas une volonté sans cause ; la progression éthique de l’activité n’est pas une sortie de la nature."
+    ],
+    [
+      "Vérité, adéquation et genèse",
+      "59 → 60 → TRE §§ 94–98 ; Éthique II.D4,43",
+      "Passer d’une propriété reconnue à une définition qui rende la chose et ses propriétés intelligibles."
+    ],
+    [
+      "Projet de publication et réception",
+      "30 → 48 → 61 → 62 → 68 (à étudier)",
+      "Distinguer la réception du TTP, le projet d’imprimer l’Éthique et les conditions réelles de sa circulation."
+    ],
+    [
+      "Attributs, modes et puissance de connaître",
+      "63 → 64 → 65 → 66 → Éthique I.10 ; II.7,13",
+      "Distinguer l’infinité de la substance, la diversité de ses expressions et les conditions de constitution d’un esprit fini."
     ]
   ],
   "labs": [
@@ -15339,6 +15434,18 @@
     [
       "57–58 · De l’effort éprouvé à ses causes",
       "Dessiner la chaîne impulsion → mouvement → conscience de l’effort → attribution imaginaire à la volonté. Appliquer la distinction à une décision d’écrire, en identifiant les dispositions et motifs concurrents. Expliquer pourquoi comprendre et modifier ces rapports peut augmenter l’activité sans abolir la nécessité."
+    ],
+    [
+      "59–60 · Définir pour comprendre",
+      "Tracer un cercle avec un compas. Comparer la propriété des rayons égaux et la règle de génération par rotation. Expliquer pourquoi la seconde est une définition génétique dans l’argument de Spinoza, sans opposer vérité et adéquation comme deux classes."
+    ],
+    [
+      "61–62 · Lire une correspondance comme document historique",
+      "Séparer jugement initial, révision du jugement, intention de publication attestée et publication effectivement réalisée. Identifier qui énonce chaque proposition et pourquoi un témoignage sur une lettre perdue ne restitue pas son texte."
+    ],
+    [
+      "63–66 · Distinguer quatre niveaux ontologiques",
+      "Classer Pensée, Étendue, mouvement et repos, figure de l’univers et un corps individuel. Reconstruire l’objection de 65 puis la réponse de 66 : pourquoi l’unité d’une réalité ne suffit-elle pas à attribuer toutes ses expressions à un seul esprit ?"
     ]
   ],
   "mal": [
@@ -15367,9 +15474,9 @@
   function spinozaLettersPanel(){
     const d=spinozaLetters;
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation'],[51,53,'Témoignage, croyance et objections'],[54,56,'Finalité, nécessité et connaissance'],[57,58,'Libre arbitre et libre nécessité']];
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation'],[51,53,'Témoignage, croyance et objections'],[54,56,'Finalité, nécessité et connaissance'],[57,58,'Libre arbitre et libre nécessité'],[59,60,'Vérité, adéquation et définition génétique'],[61,62,'Réception du TTP et projet de publication'],[63,66,'Attributs, modes infinis et esprit fini']];
     const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+safe(String(r[0]))+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
-    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–58 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 59 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–66 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 67 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
