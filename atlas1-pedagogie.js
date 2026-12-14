@@ -6124,7 +6124,7 @@
     "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
     "Saisset 1861 · texte par chapitres",
     "https://fr.wikisource.org/wiki/Traité_politique",
-    "Carte-mère, préface et 133 articles (I–VII) annotés"
+    "Carte-mère, préface et 182 articles (I–VIII) annotés"
   ],
   [
     "Correspondance",
@@ -12613,7 +12613,7 @@
     [
       "VIII–X",
       "Aristocratie : organisation, variantes et stabilité",
-      "À étudier"
+      "VIII : 49 articles annotés ; IX–X à étudier"
     ],
     [
       "XI",
@@ -12961,6 +12961,36 @@
       "Liberté et publicité",
       "VII.27–31 → III.9 → V.4–6",
       "Une nature humaine commune, la possibilité de juger les affaires et la puissance collective soutiennent les garanties de liberté."
+    ],
+    [
+      "Définition et continuité",
+      "VIII.1–4 → VI.5 → VII.25",
+      "La souveraineté collective distingue l'assemblée des individus qui l'occupent ; la puissance de la population subsiste hors du droit de vote."
+    ],
+    [
+      "Genèse et fermeture",
+      "VIII.11–16 → VIII.39",
+      "Le rétrécissement du patriciat appelle des garanties de renouvellement, mais celles-ci maintiennent une frontière politique."
+    ],
+    [
+      "Contrôle de la constitution",
+      "VIII.17–28 → IV.6",
+      "La loi seule ne garantit pas la loi ; le conseil des syndics donne une réalité institutionnelle au contrôle."
+    ],
+    [
+      "Décision et administration",
+      "VIII.29–36 → VIII.44–45",
+      "Sénat, consuls et agents permanents assurent la continuité sans être propriétaires de la souveraineté."
+    ],
+    [
+      "Affects et justice",
+      "VIII.37–41 → Éthique IV.7 (raccord)",
+      "La partialité est combattue par des rapports institutionnels et des affects contraires, dont il faut examiner les effets pervers."
+    ],
+    [
+      "Territoire et liberté",
+      "VIII.42–49 → III.9–10 ; TTP XX",
+      "La participation territoriale, le statut des agents, les cultes et l'enseignement montrent les limites et possibilités du régime."
     ]
   ],
   "labs": [
@@ -13043,6 +13073,30 @@
     [
       "VII.26–31 : liberté et conditions de transition",
       "Pourquoi une constitution valable pour une multitude libre ne peut-elle être imposée sans risque à toute société ? Distinguer droit institué, secret nécessaire et domination."
+    ],
+    [
+      "VIII.1–6 : aristocratie et absolu",
+      "Expliquer pourquoi une assemblée est plus durable que ses membres et pourquoi l'exclusion politique n'annule pas la puissance du peuple. Distinguer souveraineté formelle, puissance effective et qualité du régime."
+    ],
+    [
+      "VIII.12–16 : fermeture progressive",
+      "Reconstituer la succession entre installation des habitants, exclusion des nouveaux venus et concentration des droits. Repérer le caractère conjectural du récit et les limites du remède proposé."
+    ],
+    [
+      "VIII.19–28 : qui contrôle ?",
+      "Dessiner les fonctions de l'assemblée et des syndics. Expliquer le cercle vicieux des lois sans garanties, puis examiner les conflits d'intérêts des contrôleurs."
+    ],
+    [
+      "VIII.29–36 : décision et incertitude",
+      "Reconstituer une délibération fictive où aucun avis ne recueille d'abord une majorité. Distinguer préparation, vote, ajournement et résolution du désaccord."
+    ],
+    [
+      "VIII.37–41 : objection à l'alignement des intérêts",
+      "Pourquoi la rémunération par sanctions pourrait-elle corriger une partialité tout en en créant une autre ? Confronter l'argument de Spinoza à cette objection sans supprimer l'un ou l'autre."
+    ],
+    [
+      "VIII.44–49 : savoir et liberté",
+      "Comparer l'autorité officielle et l'autorité issue de l'expérience administrative. Puis distinguer liberté d'expression, culte public, accès au pouvoir et liberté d'enseigner."
     ]
   ],
   "third": [
@@ -13768,13 +13822,358 @@
       "Le chapitre conclut que la liberté sous un roi dépend de la détermination de sa puissance par celle de la multitude. L'institution doit soutenir cette relation dans la durée.",
       "La monarchie ainsi définie n'est pas une souveraineté individuelle absolue ; VIII introduira un autre mode de composition."
     ]
+  ],
+  "eighth": [
+    [
+      1,
+      "Élection et aristocratie",
+      "II.17 ; VIII.2 ; XI (à venir)",
+      "L’accès à la souveraineté dépend d’une élection par laquelle on devient patricien ; même une éligibilité très large ne change pas cette définition. Un groupe trop petit favorise les factions.",
+      "Ne pas confondre élection des patriciens et suffrage universel : le principe d'admission distingue les régimes."
+    ],
+    [
+      2,
+      "Le risque de concentration",
+      "VIII.1 ; VI.5",
+      "La cooptation des proches peut réduire le nombre réel de gouvernants à quelques personnes influentes. Spinoza propose un effectif très large pour que des compétences suffisantes subsistent.",
+      "Son estimation numérique repose sur des hypothèses empiriques, non sur une démonstration démographique."
+    ],
+    [
+      3,
+      "L'assemblée au-delà des individus",
+      "VI.5 ; VII.25 ; III.2",
+      "Une assemblée suffisamment nombreuse surmonte les limites personnelles du roi : insuffisance de capacité, succession, maladie et variations de volonté. Elle approche davantage la souveraineté absolue.",
+      "La permanence institutionnelle n'est pas l'éternité au sens de l'Éthique I.D8. Spinoza réserve l'absolu au peuple entier s'il existe."
+    ],
+    [
+      4,
+      "L'absolu en droit et en fait",
+      "II.16–17 ; III.9 ; VIII.3",
+      "Le peuple exclu ne participe pas formellement à la décision, mais sa capacité de résistance demeure. Les gouvernants doivent tenir compte de cette puissance effective.",
+      "La liberté obtenue par cette pression n'est pas une liberté garantie par une loi ; ne pas effacer l'écart entre titre et puissance."
+    ],
+    [
+      5,
+      "Le paradoxe de la stabilité aristocratique",
+      "VIII.4 ; V.1–6",
+      "Spinoza souhaite que les libertés des sujets résultent des conditions constitutives du régime plutôt que d'un conflit permanent entre corps patricien et population.",
+      "Cette conception n'accorde pas au peuple une participation égale : elle pose une tension réelle avec l'émancipation politique."
+    ],
+    [
+      6,
+      "Les passions divergentes et la raison",
+      "Éthique IV.32–35 ; VIII.3–5",
+      "La diversité des passions individuelles peut rendre leur convergence plus difficile ; l'assemblée nombreuse est supposée pouvoir se réunir autour d'intérêts honnêtes ou tenus pour tels.",
+      "Il s'agit d'une hypothèse de rationalisation collective, pas d'une preuve que toute majorité pense adéquatement."
+    ],
+    [
+      7,
+      "Recomposer les institutions selon le régime",
+      "III.5 ; VIII.3–6 ; VI.9 sqq.",
+      "Il faut reprendre les fonctions remplies par la constitution monarchique et rechercher des équivalents compatibles avec la souveraineté patricienne.",
+      "Une même finalité politique n'implique pas l'identité des dispositifs ; la comparaison est fonctionnelle."
+    ],
+    [
+      8,
+      "Centre politique et territoire",
+      "VI.9,11 ; VIII.3",
+      "Le modèle privilégie une capitale et des villes frontières, mais n'exige plus la division familiale propre à la monarchie décrite au VI.",
+      "Le chapitre IX examinera un autre agencement territorial ; ne pas identifier toute aristocratie à une capitale unique."
+    ],
+    [
+      9,
+      "La défense et le statut des sujets",
+      "VI.10,31 ; VIII.3–5",
+      "L'exclusion de la décision change les raisons de la participation à la défense et de sa rémunération. Spinoza maintient aussi le problème de la puissance autonome des commandants.",
+      "Analyser la cohérence politique de prescriptions historiques, sans en faire des conseils militaires contemporains."
+    ],
+    [
+      10,
+      "Propriété foncière et attachement",
+      "VI.12 ; VII.8 ; VIII.9",
+      "Les sujets sans droits politiques risquent de quitter une cité à laquelle rien ne les attache matériellement. La vente du sol assortie d'une contribution publique remplace donc le modèle locatif monarchique.",
+      "Le changement de régime foncier est lié au statut politique des habitants, non à une doctrine universelle de la propriété."
+    ],
+    [
+      11,
+      "Les quatre exigences de l'assemblée",
+      "VIII.1–2,5",
+      "Maintenir l'effectif, l'égalité relative des patriciens, la rapidité de décision et une puissance collective qui ne nuise pas aux sujets : ces exigences organisent la suite.",
+      "Il faut distinguer égalité interne au corps dirigeant et égalité de tous les habitants."
+    ],
+    [
+      12,
+      "Genèse de l'oligarchisation",
+      "I.5 ; VIII.2 ; Éthique III.27,32",
+      "Le récit des fondateurs et des nouveaux habitants explique comment des droits initialement communs se ferment, puis comment l'extinction des familles et la recherche du pouvoir accélèrent la concentration.",
+      "Spinoza propose une genèse plausible, pas une histoire universelle ni une justification de l'exclusion des nouveaux arrivants."
+    ],
+    [
+      13,
+      "Un rapport démographique à préserver",
+      "VIII.1–2,11–12",
+      "Le nombre des patriciens doit croître avec celui des habitants. Spinoza retient un rapport minimal d'un pour cinquante pour éviter le rétrécissement du corps souverain.",
+      "Ce chiffre est un paramètre du modèle ; il ne rend pas la minorité dirigeante démocratique."
+    ],
+    [
+      14,
+      "Cooptation sans hérédité légale",
+      "VIII.1,12 ; VIII.39",
+      "Spinoza refuse de transformer l'accès des proches en privilège légal héréditaire, mais ne veut pas interdire leur élection. Il énumère néanmoins plusieurs critères restrictifs d'admission.",
+      "Les exclusions de métier, d'origine et de mariage sont explicites ; ne pas les déduire de l'ontologie ni les normaliser."
+    ],
+    [
+      15,
+      "L'âge comme condition d'accès",
+      "VIII.14",
+      "Le seuil d'âge doit ralentir la concentration dans quelques lignées et élargir les possibilités de renouvellement au-delà d'une seule génération.",
+      "Le seuil de trente ans est une prescription historiquement située, non une mesure universelle de compétence."
+    ],
+    [
+      16,
+      "Participation effective et obligation",
+      "I.6 ; VIII.11",
+      "Des sanctions d'absence visent à empêcher les intérêts privés de vider l'assemblée de sa capacité d'agir.",
+      "L'assiduité ne prouve ni l'accord ni la qualité de la délibération."
+    ],
+    [
+      17,
+      "Ce que le souverain peut déléguer",
+      "III.3–5 ; IV.1–3",
+      "L'assemblée conserve le pouvoir de modifier les lois et de choisir les titulaires des charges ; elle peut en revanche déléguer l'administration quotidienne.",
+      "Distinguer souveraineté législative et exécution ; cette distinction ne coïncide pas avec la séparation moderne des pouvoirs."
+    ],
+    [
+      18,
+      "Le directeur et le retour du pouvoir personnel",
+      "VI.5 ; VIII.3",
+      "La présence d'un prince ou d'un doge rapproche le régime de la monarchie. Spinoza l'explique par des circonstances historiques particulières plutôt que par une nécessité de l'aristocratie.",
+      "Une fonction de coordination ne doit pas être confondue avec un droit souverain individuel."
+    ],
+    [
+      19,
+      "Qui garantit les garanties ?",
+      "I.6 ; IV.6 ; III.2",
+      "Le pouvoir appartient à l'assemblée entière, non à chacun de ses membres. Si les mêmes personnes doivent observer et faire respecter les règles, leur seule proclamation laisse un cercle institutionnel.",
+      "La métaphore du corps et de l'âme commune ne signifie pas que les patriciens forment littéralement un seul esprit."
+    ],
+    [
+      20,
+      "Le conseil des syndics",
+      "VIII.19 ; IV.2",
+      "Une instance distincte, issue du patriciat, contrôle les assemblées et les agents publics et peut sanctionner leurs manquements.",
+      "Il s'agit d'une différenciation interne au corps souverain, non d'une autorité extérieure indépendante au sens moderne."
+    ],
+    [
+      21,
+      "Durée des charges de contrôle",
+      "VIII.19–20",
+      "Les syndics sont élus à vie pour réduire leur dépendance envers de futures nominations ; l'âge et l'expérience sénatoriale visent à limiter les risques liés à cette durée.",
+      "Le dispositif échange un risque de dépendance contre un risque de permanence : son efficacité n'est pas certaine."
+    ],
+    [
+      22,
+      "Dimensionner la surveillance",
+      "VIII.13,20–21",
+      "Le nombre de syndics doit être proportionné au nombre de patriciens, comme celui des patriciens à la population.",
+      "La symétrie des rapports numériques est une construction du modèle, non une équivalence de légitimité."
+    ],
+    [
+      23,
+      "Une compétence qui doit être effective",
+      "II.9–10 ; VIII.20",
+      "Pour que le contrôle ne reste pas nominal, Spinoza lui associe des moyens effectifs d'exécution.",
+      "La distinction entre attribution juridique et puissance réelle importe davantage ici que la forme historique des moyens coercitifs."
+    ],
+    [
+      24,
+      "Rémunération et intérêt commun",
+      "VII.4 ; I.6",
+      "Les revenus des titulaires des charges doivent dépendre de la bonne administration, afin que leur intérêt personnel ne soit pas séparé de l'intérêt public.",
+      "L'alignement des intérêts est un objectif institutionnel ; une rémunération variable peut aussi produire des effets pervers."
+    ],
+    [
+      25,
+      "Contrôler le contrôleur",
+      "VIII.13,15–16,20,24",
+      "Recensement, droits d'admission et sanctions financent le contrôle ; une chaîne de responsabilité impose de signaler la baisse de l'effectif. Spinoza distingue lois fondamentales et lois révisables.",
+      "La peine de mort proposée contre certaines atteintes constitutionnelles et le financement par confiscations sont des difficultés graves, non des garanties à célébrer."
+    ],
+    [
+      26,
+      "Convocation sans pouvoir de vote",
+      "VIII.20,25 ; IV.1",
+      "Les syndics président l'ouverture des affaires de l'assemblée suprême sans y exercer le suffrage à ce titre.",
+      "Distinguer contrôle de la procédure et participation à la décision souveraine."
+    ],
+    [
+      27,
+      "Le vote protégé des représailles",
+      "VIII.11,17",
+      "Le tirage au sort des personnes qui proposent des candidats et le vote secret cherchent à préserver l'égalité entre patriciens et la liberté du choix.",
+      "Le secret du suffrage protège une décision individuelle ; il ne garantit pas la transparence de toute l'administration."
+    ],
+    [
+      28,
+      "La permanence de la fonction de contrôle",
+      "VIII.21,25–27",
+      "Un groupe renouvelé de syndics traite les plaintes, reçoit des accusations et peut faire convoquer les organes nécessaires ; la rotation distingue fonction permanente et service quotidien.",
+      "Les plaintes du peuple constituent un recours interne, non un droit de vote ou une égalité politique."
+    ],
+    [
+      29,
+      "Le Sénat et la décision souveraine",
+      "VIII.17,20",
+      "Le Sénat administre les affaires publiques et soumet les changements majeurs de situation à l'assemblée suprême, qui conserve les nominations.",
+      "Distinguer administration, proposition et ratification ; le Sénat ne possède pas un droit législatif autonome."
+    ],
+    [
+      30,
+      "Expérience et circulation des charges",
+      "VIII.2,11,15",
+      "L'âge, la durée courte et les intervalles de réélection doivent conjuguer expérience et espoir partagé de servir au Sénat.",
+      "Les nombres proposés sont des approximations du modèle ; ne pas transformer la rotation en garantie mécanique de compétence."
+    ],
+    [
+      31,
+      "Le coût politique de la paix",
+      "V.4–6 ; VII.7 ; VIII.24",
+      "Spinoza lie les revenus des sénateurs au commerce et distingue leurs charges de celles de la guerre. Il répond aussi à l'objection du coût fiscal par la finalité publique des dépenses.",
+      "L'impôt peut être supporté pour un bien commun sans être toujours équitable ; l'intérêt économique ne garantit pas à lui seul la paix."
+    ],
+    [
+      32,
+      "La circulation d'une proposition",
+      "VIII.26,29",
+      "Les syndics convoquent l'assemblée ; le président du Sénat présente l'état du problème, son avis et ses raisons avant le vote.",
+      "Le contrôle de procédure et la justification des propositions sont deux fonctions distinctes."
+    ],
+    [
+      33,
+      "La continuité entre les sessions",
+      "VIII.29,32",
+      "Un groupe restreint assure l'administration et prépare les questions entre les réunions du Sénat entier.",
+      "Une permanence administrative ne doit pas devenir une souveraineté de substitution."
+    ],
+    [
+      34,
+      "Rotation des présidences et consuls",
+      "VIII.17,29,33",
+      "La division du Sénat en groupes alternants répartit la présidence et le service permanent. Les consuls sont désignés en son sein avec les syndics présents.",
+      "Spinoza distingue ici une désignation interne d'une nomination souveraine à une fonction publique."
+    ],
+    [
+      35,
+      "Le pouvoir de sélectionner l'information",
+      "VIII.33–34 ; VI.19",
+      "Même sans trancher seul, un petit groupe peut orienter l'action collective en retardant ou en filtrant les affaires. Le nombre et la durée courte des consuls cherchent à réduire cette dépendance.",
+      "Le contrôle de l'ordre du jour est une puissance réelle, distincte du droit formel de décider."
+    ],
+    [
+      36,
+      "Délibérer en présence d'incertitude",
+      "VIII.27,29,33–35",
+      "La procédure organise la présentation des avis divergents, les ajournements, puis la prise en compte des votes favorables, opposés et incertains. Les syndics interviennent en cas de blocage persistant.",
+      "Distinguer la formation d'un avis, la décision et la résolution du blocage ; l'incertitude n'est pas simplement un refus."
+    ],
+    [
+      37,
+      "La partialité judiciaire de classe",
+      "VI.27 sqq. ; VIII.14",
+      "Des juges issus des patriciens risquent d'épargner leurs pairs et de traiter durement les autres habitants. Spinoza examine le recours génois à des juges étrangers mais préfère chercher un dispositif compatible avec son modèle.",
+      "La critique de la partialité ne supprime pas l'inégalité constitutive du régime."
+    ],
+    [
+      38,
+      "Compétence judiciaire et différends publics",
+      "IV.2 ; VIII.17,37",
+      "Le tribunal règle les conflits individuels et sanctionne les violations des lois communes, y compris par des magistrats. Les différends entre villes relèvent de l'assemblée souveraine.",
+      "Distinguer litige entre particuliers et conflit entre composantes politiques de l'État."
+    ],
+    [
+      39,
+      "Parenté et incompatibilités",
+      "VIII.14,17,27",
+      "Le renouvellement et l'exclusion de proches siégeant ensemble limitent certains conflits d'intérêts ; des règles de récusation s'appliquent aux élections dans l'assemblée suprême.",
+      "La cooptation familiale subsiste : limiter les conflits n'est pas abolir la reproduction sociale des élites."
+    ],
+    [
+      40,
+      "Contrôle des décisions judiciaires",
+      "VIII.20,37–39",
+      "Les juges sont choisis parmi ceux qui participent à la législation, mais la régularité et l'impartialité de leurs sentences peuvent être contrôlées par les syndics.",
+      "Il ne s'agit pas d'une indépendance judiciaire complète au sens contemporain."
+    ],
+    [
+      41,
+      "Contrebalancer des passions",
+      "Éthique IV.7 ; VI.29 ; VIII.24,37,40",
+      "Spinoza entend opposer à la crainte des puissants l'intérêt pécuniaire des juges, le secret du vote et le contrôle des syndics ; il interdit les aveux arrachés par torture.",
+      "La rémunération par amendes et confiscations risque d'encourager des condamnations : l'objection ne doit pas être masquée par le rapprochement avec IV.7."
+    ],
+    [
+      42,
+      "Représenter les villes dépendantes",
+      "VIII.3,8,29 ; III.9",
+      "Une capitale qui refuse toute participation aux villes voisines risque de ne pas maintenir leur concours. Spinoza prévoit leur admission partielle au patriciat et aux charges.",
+      "La représentation territoriale n'est pas une égalité universelle ; IX approfondira une autre configuration."
+    ],
+    [
+      43,
+      "Justice et appartenance locale",
+      "VIII.38,42",
+      "Les juges des villes sont pris parmi leurs propres patriciens ; Spinoza laisse les détails secondaires ouverts.",
+      "Ne pas attribuer une souveraineté judiciaire indépendante aux villes sur la seule base de ce passage."
+    ],
+    [
+      44,
+      "Le savoir administratif et le pouvoir réel",
+      "VI.5–7 ; VIII.17,29,35",
+      "Les secrétaires issus du peuple peuvent devenir indispensables par leur expérience, puis dominer des assemblées incapables de penser les affaires elles-mêmes. Spinoza prévoit une limitation de durée et une division des tâches.",
+      "La compétence technique n'est pas un droit souverain ; l'exclusion du peuple demeure néanmoins une donnée contestable du modèle."
+    ],
+    [
+      45,
+      "Le contrôle des deniers publics",
+      "VIII.20,29,44",
+      "Les agents du trésor, choisis parmi le peuple, rendent compte à la fois au Sénat et aux syndics.",
+      "Une double responsabilité institutionnelle n'est pas une participation du peuple à la décision."
+    ],
+    [
+      46,
+      "Religion commune et liberté d'expression",
+      "TTP XIV, XIX–XX ; III.10",
+      "Spinoza veut une religion commune simple parmi les patriciens et entend préserver l'expression des opinions ; il prévoit pourtant des restrictions sur les cultes publics dissidents.",
+      "Le terme catholique signifie ici universel dans le projet du TTP ; les restrictions de culte et le privilège religieux patricien restent à critiquer."
+    ],
+    [
+      47,
+      "Honneurs et conditions matérielles du rang",
+      "VIII.14,24",
+      "Les signes distinctifs et le soutien des patriciens ruinés par accident préservent leur position ; la ruine imputée à la prodigalité peut entraîner la perte de dignité.",
+      "Ce dispositif maintient une hiérarchie sociale et ne constitue pas un droit social universel."
+    ],
+    [
+      48,
+      "Le serment comme engagement public",
+      "II.12 ; VIII.26",
+      "Le serment par la sécurité de la patrie et la liberté engage un bien commun plutôt qu'une appréciation individuelle du salut religieux.",
+      "Sa force dépend de rapports effectifs et ne se substitue pas aux institutions ; comparer II.12 et Éthique IV.72."
+    ],
+    [
+      49,
+      "La liberté d'enseigner",
+      "TTP XX ; VIII.46",
+      "Spinoza oppose aux académies qui contraignent les esprits la possibilité d'enseigner publiquement sous sa propre responsabilité, dans un État libre.",
+      "Il annonce un traitement plus ample qu'il n'a pas achevé ici ; ne pas en déduire une théorie complète de l'éducation publique."
+    ]
   ]
 };
   function spinozaTPPanel(){
     const d=spinozaTP, base='https://fr.wikisource.org/wiki/Traité_politique';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth],['VI',1,8,'Genèse et paradoxe monarchique',d.sixth],['VI',9,14,'Bases matérielles et civiques',d.sixth],['VI',15,25,'Conseil et délibération',d.sixth],['VI',26,30,'Justice et conseils locaux',d.sixth],['VI',31,40,'Défense, citoyenneté, succession et cultes',d.sixth],['VII',1,2,'Fondements et autolimitation',d.seventh],['VII',3,6,'Conseil et décision',d.seventh],['VII',7,14,'Intérêts, paix et renouvellement',d.seventh],['VII',15,24,'Supports matériels et charges',d.seventh],['VII',25,31,'Succession, liberté et publicité',d.seventh]];
-    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à VII</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · vingt et une chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a> et <a href="'+safe(base+'/De_la_monarchie')+'" target="_blank" rel="noopener noreferrer">VI.1–40</a> et <a href="'+safe(base+'/De_la_monarchie_(suite)')+'" target="_blank" rel="noopener noreferrer">VII.1–31</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. VIII–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
+    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth],['VI',1,8,'Genèse et paradoxe monarchique',d.sixth],['VI',9,14,'Bases matérielles et civiques',d.sixth],['VI',15,25,'Conseil et délibération',d.sixth],['VI',26,30,'Justice et conseils locaux',d.sixth],['VI',31,40,'Défense, citoyenneté, succession et cultes',d.sixth],['VII',1,2,'Fondements et autolimitation',d.seventh],['VII',3,6,'Conseil et décision',d.seventh],['VII',7,14,'Intérêts, paix et renouvellement',d.seventh],['VII',15,24,'Supports matériels et charges',d.seventh],['VII',25,31,'Succession, liberté et publicité',d.seventh],['VIII',1,7,'Définition et souveraineté collective',d.eighth],['VIII',8,16,'Territoire, ressources et renouvellement',d.eighth],['VIII',17,28,'Assemblée et syndics',d.eighth],['VIII',29,36,'Sénat, consuls et décision',d.eighth],['VIII',37,41,'Justice et partialité',d.eighth],['VIII',42,49,'Villes, administration, religion et savoir',d.eighth]];
+    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à VIII</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · vingt-sept chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a> et <a href="'+safe(base+'/De_la_monarchie')+'" target="_blank" rel="noopener noreferrer">VI.1–40</a> et <a href="'+safe(base+'/De_la_monarchie_(suite)')+'" target="_blank" rel="noopener noreferrer">VII.1–31</a> et <a href="'+safe(base+'/De_l’aristocratie')+'" target="_blank" rel="noopener noreferrer">VIII.1–49</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. IX–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
