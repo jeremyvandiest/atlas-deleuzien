@@ -6132,7 +6132,7 @@
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
     "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
     "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
-    "Carte-mère et lettres 1–38 annotées"
+    "Carte-mère et lettres 1–50 annotées (51 avec 48 bis)"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14550,14 +14550,14 @@
       "39–49, 48 bis",
       "Jelles, Osten, Velthuysen, Leibniz, Fabritius, Graevius",
       "Optique, théologie, liberté de philosopher",
-      "À étudier"
+      "12 lettres annotées (dont 48 bis)"
     ],
     [
       "1674",
       "50–58",
       "Jelles, Boxel, Tschirnhaus, Schuller",
       "Droit naturel, spectres, libre nécessité",
-      "À étudier"
+      "Lettre 50 annotée ; 51–58 à étudier"
     ],
     [
       "1675–1676",
@@ -14954,6 +14954,136 @@
       "Lettre 12 (mesure, contraste) ; Éthique II.40 sc.2 (raccord éditorial)",
       "L'espérance mathématique dans ce problème ne se confond pas avec l'affect d'espoir de l'Éthique III. Il ne s'agit pas d'une théorie générale du hasard ni d'un conseil de jeu.",
       "https://hyperspinoza.caute.lautre.net/Lettre-38-Spinoza-a-van-der-Meer-1er-octobre-1666"
+    ],
+    [
+      39,
+      "Spinoza → Jarig Jelles",
+      "3 mars 1667",
+      "Optique : choisir les variables pertinentes",
+      "Spinoza discute la Dioptrique de Descartes. Il distingue le croisement des rayons issus de différents points de l'objet de leur angle à la surface de l'œil, et défend l'intérêt des surfaces circulaires pour la formation d'images. Il propose de communiquer une démonstration.",
+      "Lettres 40,45–46 ; Principes de Descartes II (contexte scientifique)",
+      "Les propriétés optiques avancées doivent être replacées dans les approximations de l'époque ; la lettre n'est pas une validation moderne des lentilles sphériques.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-39-Spinoza-a-Jarig-Jelles-3-mars-1667"
+    ],
+    [
+      40,
+      "Spinoza → Jarig Jelles",
+      "25 mars 1667",
+      "Témoignage, causalité et optique",
+      "Spinoza enquête sur une prétendue transmutation de métaux en interrogeant les témoins, sans produire de preuve décisive. Il reformule ensuite un axiome cartésien en rapprochant puissance de penser et puissance d'exister ; une chaîne de copies ne suffit pas à expliquer le contenu intellectuel d'un livre. Enfin, il précise son argument optique et ses approximations.",
+      "Lettres 39,34–36 ; Principes de Descartes I, axiome 9 ; Éthique I.11,II.7 ; TRE §§ 19–29",
+      "Rapporter une expérience alléguée n'est pas en établir la réalité. L'analogie du livre vise une insuffisance explicative précise, non le rejet général des séries causales infinies.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-40-Spinoza-a-Jarig-Jelles-25-mars-1667"
+    ],
+    [
+      41,
+      "Spinoza → Jarig Jelles",
+      "5 septembre 1669",
+      "Mesurer, répéter, reconnaître l'incertitude",
+      "À propos de l'écoulement de l'eau, Spinoza compare les observations obtenues avec deux parcours de longueur différente. Il emploie une mesure indirecte du temps, répète l'expérience et reconnaît les limites de précision. Il avance une explication de la différence initiale et de l'écoulement ultérieur.",
+      "Lettres 6,13,16,39–40 ; TRE §§ 19–29",
+      "Distinguer ce que le dispositif mesure de l'explication proposée. La conclusion ne tient pas lieu de loi contemporaine de mécanique des fluides.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-41-Spinoza-a-Jarig-Jelles-5-septembre-1669"
+    ],
+    [
+      42,
+      "Lambert de Velthuysen → Jacob Osten",
+      "24 janvier 1671",
+      "La nécessité menace-t-elle la religion ?",
+      "Velthuysen lit le TTP comme une menace pour le jugement divin, la révélation et la responsabilité. Il rapproche nécessité naturelle et fatalisme, conteste la conception des miracles et de l'autorité prophétique, puis met en cause la distinction entre foi et philosophie. Il soupçonne un athéisme dissimulé.",
+      "TTP IV,VI–VII,XIII–XV ; Éthique I.D7,I.29 ; lettres 18–23,43,69",
+      "Il s'agit du réquisitoire d'un lecteur et non d'un exposé neutre du TTP. Ne pas adopter ses accusations ni réduire toutes ses objections à un malentendu.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-42-Velthuysen-a-Jacob-Osten-24-janvier-1671"
+    ],
+    [
+      43,
+      "Spinoza → Jacob Osten",
+      "1671 (date précise non établie ici)",
+      "Nécessité, liberté et vertu",
+      "Spinoza répond que l'action nécessaire de Dieu découle de sa nature sans contrainte extérieure. Le bien attaché à la vertu et les effets nocifs des conduites demeurent désirables ou redoutables indépendamment d'un juge transcendant. Il réaffirme la loi divine d'aimer Dieu pour lui-même et corrige plusieurs lectures de son herméneutique.",
+      "Lettre 42 ; TTP IV,XII–XV ; Éthique I.D7,17,29,V.42 ; lettres 19,23,58",
+      "La liberté divine n'est pas le libre arbitre humain. La réponse comporte aussi des jugements polémiques sur des religions et des personnes, historiquement situés : distinguer l'argument philosophique de ces jugements.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-43-Spinoza-a-Jacob-Osten"
+    ],
+    [
+      44,
+      "Spinoza → Jarig Jelles",
+      "17 février 1671",
+      "Le souverain bien et le coût de la publication",
+      "Craignant l'interdiction du TTP, Spinoza demande de retarder une traduction néerlandaise. Il critique ensuite l'Homo Politicus, qui subordonne les engagements et la religion aux honneurs et aux richesses. L'exemple de Thalès oppose la capacité d'acquérir des biens à la dépendance envers leur accumulation.",
+      "TRE §§ 1–17 ; Éthique IV.72, appendice ch. XXVIII–XXIX ; TTP XX ; TP V",
+      "La prudence éditoriale ne contredit pas nécessairement la défense de la liberté. La critique d'une fin exclusive n'est pas une condamnation universelle de la richesse ni une preuve historique du récit de Thalès.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-44-Spinoza-a-Jarig-Jelles-17-fevrier-1671"
+    ],
+    [
+      45,
+      "Leibniz → Spinoza",
+      "5 octobre 1671",
+      "Une question d'optique adressée à un praticien",
+      "Leibniz envoie un mémoire sur les lentilles et souhaite obtenir le jugement de Spinoza et de Hudde. Il distingue son objectif — améliorer la netteté des rayons provenant de points hors axe — d'une convergence parfaite pour n'importe quel objet et à toute distance.",
+      "Lettres 39–40,46 ; dossier Leibniz (raccord historique)",
+      "Cet échange concerne d'abord l'optique. Il ne prouve ni l'accord ni le désaccord métaphysique des deux philosophes.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-45-Leibniz-a-Spinoza-5-octobre-1671"
+    ],
+    [
+      46,
+      "Spinoza → Leibniz",
+      "9 novembre 1671",
+      "Suspendre le jugement devant une difficulté",
+      "Spinoza demande si les lentilles proposées maintiennent constante la zone de convergence des rayons malgré une ouverture accrue. Il reconnaît un avantage possible et attend une clarification avant de se prononcer. Il a transmis le mémoire à Hudde et propose à Leibniz un exemplaire du TTP.",
+      "Lettres 39–40,45 ; TRE §§ 77–80 ; TTP (circulation éditoriale)",
+      "La suspension porte sur une question déterminée dont l'explication manque, non sur un scepticisme général. Ne pas transformer cet échange technique en confrontation métaphysique achevée.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-46-Spinoza-a-Leibniz-9-novembre-1671"
+    ],
+    [
+      47,
+      "Fabritius → Spinoza",
+      "16 février 1673",
+      "Une liberté sous condition",
+      "Au nom de l'Électeur palatin, Fabritius propose à Spinoza une chaire ordinaire à Heidelberg et lui promet une grande liberté de philosopher, sous réserve de ne pas troubler la religion établie.",
+      "Lettre 48 ; TTP XIX–XX",
+      "L'offre est une promesse institutionnelle conditionnelle et non une garantie illimitée. La lettre exprime le point de vue du mandataire.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-47-Fabritius-a-Spinoza-16-fevrier-1673"
+    ],
+    [
+      48,
+      "Spinoza → Fabritius",
+      "30 mars 1673",
+      "Autonomie de la recherche et liberté effective",
+      "Spinoza décline l'offre : l'enseignement public risquerait de lui prendre le temps de poursuivre ses travaux ; il ignore surtout où se situeraient les limites imposées au nom de la religion. Il distingue la bienveillance du prince des effets possibles des controverses et préfère préserver sa tranquillité.",
+      "Lettre 47 ; TTP XX ; TRE §§ 12–17 ; Éthique IV.73",
+      "Ce choix situé n'est pas une condamnation de l'enseignement. Il distingue une liberté annoncée des conditions effectives de son exercice.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-48-Spinoza-a-Fabritius-30-mars-1673"
+    ],
+    [
+      "48 bis",
+      "Spinoza → Jarig Jelles",
+      "19 avril 1673 (?)",
+      "Un témoignage de lecture fragmentaire",
+      "Le bref fragment conservé exprime une appréciation favorable d'un écrit envoyé par Jelles. Il documente un échange de textes entre proches, mais son contenu transmis ne permet pas de reconstituer une argumentation philosophique.",
+      "Lettre 44 ; réseau éditorial de Jelles (contexte)",
+      "La date est incertaine ; le texte s'interrompt. Ne pas inventer le contenu de l'écrit évalué ni transformer cette appréciation en adhésion à une doctrine déterminée.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-48-bis-Spinoza-a-Jarig-Jelles-19-avril-1673"
+    ],
+    [
+      49,
+      "Spinoza → Graevius",
+      "14 décembre 1673",
+      "La circulation des documents sur Descartes",
+      "Spinoza réclame la restitution d'une lettre sur la mort de Descartes qu'il avait prêtée et dont le propriétaire demande le retour. Le document éclaire un circuit de circulation de manuscrits, non une thèse de Spinoza sur les circonstances du décès.",
+      "Principes de Descartes (contexte historique) ; lettre 48 bis",
+      "Distinguer la demande de Spinoza, le document historique auquel elle renvoie et les indications ajoutées par les éditeurs.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-49-Spinoza-a-Graevius-14-decembre-1673"
+    ],
+    [
+      50,
+      "Spinoza → Jarig Jelles",
+      "2 juin 1674",
+      "Droit naturel, unité divine et détermination",
+      "Spinoza précise son écart avec Hobbes : le droit naturel demeure dans la cité et le droit du souverain dépend de sa puissance effective. Il explique ensuite que le nombre suppose un genre commun, auquel Dieu ne se laisse pas ramener comme un exemplaire. Enfin, la figure est une limitation des corps finis, non une propriété positive de l'étendue indéfinie.",
+      "TP II.3–5,13–17,III.2 ; TTP XVI–XVII ; Pensées métaphysiques I.6 ; Éthique I.D2,8,14–15 ; lettres 12,34–36 ; Deleuze, Expression",
+      "Ne pas réduire Hobbes à un abandon sans reste du droit naturel ; ne pas confondre l'unicité de Dieu et le nombre un ; ne pas généraliser la limitation géométrique en principe selon lequel toute détermination réelle serait négative.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-50-Spinoza-a-Jarig-Jelles-2-juin-1674"
     ]
   ],
   "chains": [
@@ -15016,6 +15146,26 @@
       "Méthode et exercice",
       "28 → 37 → TRE §§ 17,30–48",
       "Le travail de pensée s'inscrit dans une règle de vie ; distinguer puissance de l'entendement et simple succession des images."
+    ],
+    [
+      "Optique et expérience",
+      "39 → 40 → 41 → 45 → 46",
+      "Décrire les conditions de l'observation, formuler une explication, en reconnaître les limites et demander les précisions manquantes."
+    ],
+    [
+      "Nécessité et religion",
+      "42 → 43 → 69 (à étudier)",
+      "Distinguer nécessité interne et contrainte extérieure, vertu et rétribution, doctrine et accusation."
+    ],
+    [
+      "Liberté de philosopher et conditions réelles",
+      "44 → 47 → 48 → TTP XX",
+      "La prudence éditoriale et l'indépendance du travail répondent à des conditions institutionnelles précises."
+    ],
+    [
+      "Droit, nombre et limite",
+      "50 → TP II–III ; lettres 12,34–36",
+      "Trois problèmes distincts : puissance politique effective, unicité non numérique et limitation des corps finis."
     ]
   ],
   "labs": [
@@ -15066,6 +15216,22 @@
     [
       "37–38 · Deux sens de la méthode",
       "Expliquer le passage de la connaissance descriptive à la connaissance des lois de l'entendement. Distinguer ensuite le calcul de l'espérance d'un affect d'espoir."
+    ],
+    [
+      "39–41 et 45–46 · Évaluer une observation",
+      "Distinguer une hypothèse optique, un résultat de mesure et les conditions qui justifient une conclusion. Expliquer pourquoi la suspension du jugement de 46 est locale."
+    ],
+    [
+      "42–43 · Répondre sans déformer",
+      "Présenter l'objection de Velthuysen sur le fatalisme dans sa version la plus forte. Reconstituer la distinction entre nécessité et contrainte et expliquer pourquoi l'évaluation éthique demeure."
+    ],
+    [
+      "44 et 47–48 · Liberté annoncée ou effective ?",
+      "Comparer une liberté juridiquement promise et les conditions qui la rendent praticable. Articuler la prudence de Spinoza à la finalité du TTP, sans réduire la liberté à l'indépendance financière."
+    ],
+    [
+      "50 · Trois distinctions",
+      "Expliquer le droit naturel dans la cité, pourquoi Dieu n'est pas un exemplaire dénombrable, et pourquoi une figure implique une limite. Ne pas transformer ces trois réponses en une seule définition."
     ]
   ],
   "mal": [
@@ -15094,9 +15260,9 @@
   function spinozaLettersPanel(){
     const d=spinozaLetters;
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel']];
-    const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+r[0]+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
-    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–38</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>r[0]>=a&&r[0]<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 39 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation']];
+    const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+safe(String(r[0]))+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–50 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 51 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
