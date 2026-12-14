@@ -1218,6 +1218,38 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('.glossary-item[data-name="conatus"]').waitFor();
   assert.match(await page.locator('.glossary-item[data-name="conatus"]').innerText(),/Éthique — Spinoza/);
 
+  // V10.140: political cross-reading, distinct glossary regimes and reciprocal links.
+  const politicalTerms=['Droit naturel','Droit civil','Multitude','Souveraineté','État','Institution','Concorde','Liberté','Puissance','Indignation','Affect','Patriciat'];
+  const politicalPages=['route-law','route-being-immanence','route-subject','route-capital-control','route-history-becoming','interlude-emp-rat','interlude-prag','author-hume','work-es','author-foucault','work-foucault','work-ao','work-mp'];
+  assert.deepEqual(await page.evaluate(names=>names.filter(n=>!GLOSS[n]||!GLOSS_CONTEXTS[n]?.['Traité politique — Spinoza']||!AUTHOR_CONCEPTS['author-spinoza'].includes(n)),politicalTerms),[]);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Droit naturel']?.['Léviathan — Hobbes']&&GLOSS_CONTEXTS['Institution']?.['Empirisme et subjectivité']&&GLOSS_CONTEXTS['Puissance']?.['Éthique — Spinoza']));
+  for(const p of ['author-spinoza','work-spinoza']){
+    await page.evaluate(p=>go(p),p);
+    const panel=page.locator('[data-a1-tp-cross="'+p+'"]');
+    await panel.waitFor();
+    assert.equal(await panel.locator('[data-a1-tp-comparison]').count(),5);
+    assert.equal(await panel.locator('[data-a1-tp-term]').count(),12);
+    for(const target of politicalPages)assert.equal(await panel.locator('[data-a1-tp-target="'+target+'"]').count(),target==='route-law'?2:1);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  for(const p of politicalPages){
+    await page.evaluate(p=>go(p),p);
+    const panel=page.locator('[data-a1-tp-cross="'+p+'"]');
+    await panel.waitFor();
+    assert.ok(await panel.getByRole('button',{name:'Spinoza · corpus original',exact:true}).isVisible());
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  await page.evaluate(()=>go('route-law'));
+  await page.locator('[data-a1-tp-cross="route-law"] [data-a1-tp-comparison="0"] > summary').click();
+  assert.match(await page.locator('[data-a1-tp-cross="route-law"] [data-a1-tp-comparison="0"] .bodytext').innerText(),/autorisation/);
+  await page.locator('[data-a1-tp-cross="route-law"]').getByRole('button',{name:'Spinoza · corpus original',exact:true}).click();
+  await page.locator('[data-a1-tp-cross="author-spinoza"]').waitFor();
+  assert.equal(await page.locator('[data-a1-spinoza-tp-article]').count(),211);
+  await page.evaluate(()=>go('glossary/'+encodeURIComponent('Droit naturel')));
+  await page.locator('.glossary-item[data-name="droit naturel"]').waitFor();
+  assert.match(await page.locator('.glossary-item[data-name="droit naturel"]').innerText(),/Traité politique — Spinoza/);
+  assert.match(await page.locator('.glossary-item[data-name="droit naturel"]').innerText(),/Léviathan — Hobbes/);
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
