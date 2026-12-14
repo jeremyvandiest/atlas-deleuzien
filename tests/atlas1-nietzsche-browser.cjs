@@ -1338,6 +1338,23 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-lock-work-spinoza').waitFor();
   assert.equal(await page.locator('#a1-lock-work-spinoza tbody th,#a1-lock-work-spinoza tbody td').count(),184);
   assert.ok(await page.getByRole('button',{name:'Corpus original dans le dossier auteur'}).isVisible());
+  const comparison=page.locator('#a1-spinoza-deleuze');
+  await comparison.waitFor();
+  assert.equal(await comparison.locator('[data-a1-spinoza-deleuze-map]').count(),4);
+  assert.equal(await comparison.locator('[data-a1-spinoza-expression]').count(),22);
+  assert.equal(await comparison.locator('[data-a1-spinoza-pratique]').count(),6);
+  assert.equal(await comparison.locator('[data-a1-spinoza-deleuze-move]').count(),5);
+  assert.equal(await comparison.locator('[data-a1-spinoza-deleuze-lab]').count(),4);
+  await comparison.locator('[data-a1-spinoza-expression] > summary').nth(1).click();
+  assert.match(await comparison.locator('[data-a1-spinoza-expression]').nth(1).innerText(),/pluralité qualitative/);
+  await comparison.locator('[data-a1-spinoza-pratique] > summary').nth(5).click();
+  assert.match(await comparison.locator('[data-a1-spinoza-pratique]').nth(5).innerText(),/formulations deleuziennes/);
+  for(const entry of await comparison.locator('[data-a1-spinoza-deleuze-move]').all()){
+    await entry.locator(':scope > summary').click();
+    assert.ok(await entry.getByRole('button',{name:'Explorer le dossier de l’œuvre'}).isVisible());
+  }
+  assert.ok(await page.getByRole('button',{name:'Confronter les deux commentaires'}).isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   assert.equal(await page.locator('[data-a1-spinoza-cross-panel] [data-a1-spinoza-cross-term]').count(),18);
   await page.locator('[data-a1-spinoza-cross-term="Conatus"] > summary').click();
   assert.match(await page.locator('[data-a1-spinoza-cross-term="Conatus"] .bodytext').innerText(),/essence actuelle/);
