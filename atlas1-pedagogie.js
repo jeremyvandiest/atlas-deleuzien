@@ -15618,7 +15618,7 @@
     "Droit, puissance et institutions",
     "IV.37 sc.2 / IV.72–73 ; TTP XVI–XX",
     "L’accord rationnel n’efface pas les conflits passionnels : une cité doit instituer des règles communes. Le droit naturel comme puissance et le droit civil sont distincts ; la jurisprudence deleuzienne ne se déduit pas directement de Spinoza.",
-    "TTP, XVI–XX ; Traité politique : dossier à approfondir"
+    "TTP, XVI–XX ; TP II.13–23, III.8–9, V.1–5 ; voir le raccord politique ci-dessous"
   ],
   "interlude-emp-rat": [
     "Spinoza et Hume : deux problèmes de relation",
@@ -15680,6 +15680,315 @@
     }
   }
   installSpinozaOriginalGloss();
+  const spinozaPoliticalTerms=[
+  [
+    "Droit naturel",
+    "TP II.3–5,8,13–17 ; lettre 50",
+    "Capacité effective d'un être, définie par les lois de sa nature ; le droit commun dépend de la puissance composée de la multitude.",
+    "Une permission civile ou une justification morale n'est pas la même chose. La nécessité naturelle d'une action ne suffit pas à la rendre bonne."
+  ],
+  [
+    "Droit civil",
+    "TP II.18–23 ; III.3–6",
+    "Les règles et qualifications obligatoires dans une cité résultent de l'autorité commune. Elles déterminent notamment le mien, le tien et la faute civile.",
+    "Le droit civil ne supprime pas les puissances naturelles et son existence ne garantit pas sa rationalité."
+  ],
+  [
+    "Multitude",
+    "TP II.13–17 ; III.2,9 ; VII.31",
+    "La puissance de personnes dont les relations peuvent former un droit commun et déterminer la puissance de l'État.",
+    "La multitude n'est ni une somme arithmétique, ni un sujet unanime, ni nécessairement l'ensemble des titulaires du droit de vote."
+  ],
+  [
+    "Souveraineté",
+    "TP II.17 ; III.2,8–9 ; VIII.3–4 ; XI.1",
+    "Droit de l'autorité commune, mesuré par la puissance de la multitude qui le rend effectif. La forme du régime détermine qui l'exerce.",
+    "L'absolu ne désigne pas une capacité illimitée à imposer une croyance ou à détruire les conditions de l'obéissance."
+  ],
+  [
+    "État",
+    "TP II.17 ; III.1–2 ; IV.4–6 ; V.1–5",
+    "Organisation de la puissance commune : les institutions permettent une décision et une action publiques relativement stables.",
+    "La conservation d'un État et la qualité de sa vie commune ne sont pas synonymes ; ne pas identifier l'État au seul titulaire du pouvoir."
+  ],
+  [
+    "Institution",
+    "TP I.6 ; VI.5–8 ; VII.1–2 ; VIII.19–25 ; X.1–2",
+    "Agencement de règles, fonctions et rapports effectifs qui soutient des conduites compatibles avec la vie commune, malgré la variabilité des passions.",
+    "Cette formulation éditoriale ne constitue pas une définition littérale de Spinoza ; distinguer l'artifice humien et l'agencement deleuzien."
+  ],
+  [
+    "Concorde",
+    "TP V.2–5 ; Éthique IV.35–37",
+    "Accord pratique permettant une vie commune relativement stable ; la paix ne se réduit pas à l'absence de conflit visible.",
+    "La concorde civile peut impliquer des mobiles passionnels ; elle n'est pas identique à l'accord des êtres conduits par la raison."
+  ],
+  [
+    "Liberté",
+    "TP II.7,11 ; III.6–8 ; V.4–6 ; Éthique IV.73",
+    "La liberté rationnelle consiste à agir selon sa nature comprise ; la liberté civile concerne les conditions communes qui permettent d'agir et de juger.",
+    "Ni absence de toute contrainte ni garantie d'une participation politique universelle dans les régimes décrits."
+  ],
+  [
+    "Puissance",
+    "TP II.2–4,13–17 ; III.2,9 ; Éthique I.34,III.7",
+    "La puissance naturelle n'est pas transférée comme un objet indépendant : une cité compose des capacités, qui peuvent également se retourner contre son gouvernement.",
+    "Distinguer puissance effective, domination, puissance d'agir rationnelle et titre juridique."
+  ],
+  [
+    "Indignation",
+    "TP III.9 ; Éthique III.DA20",
+    "La haine éprouvée envers celui qui fait du mal à autrui peut contribuer à coaliser des personnes contre une autorité.",
+    "Le grief commun peut modifier un rapport de puissance sans que toute indignation soit rationnelle ou juste."
+  ],
+  [
+    "Affect",
+    "TP I.4–6 ; V.6 ; X.4–10 ; Éthique IV.7",
+    "Les affects entrent dans la causalité des institutions : la crainte, l'espérance, l'ambition ou l'indignation peuvent orienter l'action collective.",
+    "Un résultat utile issu de passions n'est pas encore une action adéquate. Une passion commune ne garantit pas une bonne constitution."
+  ],
+  [
+    "Patriciat",
+    "TP VIII.1–4,12–16 ; XI.1–3",
+    "Corps souverain aristocratique auquel on accède par élection ou cooptation selon les règles de la cité.",
+    "L'égalité entre patriciens ne signifie pas l'égalité de tous les habitants ; l'élection ne suffit pas à définir la démocratie."
+  ]
+];
+  const spinozaPoliticalComparisons=[
+  [
+    "Hobbes · droit naturel et autorisation",
+    "TP II.3–5,13–17 ; III.2 ; lettre 50 (2 juin 1674) ; Léviathan XIV, XVI–XVIII, XXI",
+    "Les deux auteurs prennent au sérieux les puissances et les conflits humains. Hobbes analyse l'autorisation d'un représentant par le pacte ; Spinoza affirme que le droit naturel demeure et que la souveraineté se mesure à la puissance effective. Il ne suffit donc pas d'invoquer un transfert juridique pour expliquer la continuité de la cité.",
+    "Ne pas caricaturer Hobbes : il reconnaît notamment le droit de résister à une menace directe contre sa vie. Le contraste est formulé par Spinoza, pas un verdict exhaustif sur Hobbes.",
+    "https://www.caute.lautre.net/hyperspinoza/Lettre-50-Spinoza-a-Jarig-Jelles-2-juin-1674"
+  ],
+  [
+    "Machiavel · causes de la domination",
+    "TP V.7 ; X.1–2 ; Le Prince ; Discours III.1",
+    "Spinoza envisage que Machiavel avertisse une multitude libre des dangers du pouvoir personnel. Il reprend aussi le problème du retour aux principes, mais critique le recours à un pouvoir exceptionnel qui altère la constitution aristocratique.",
+    "Le motif prêté à Machiavel en V.7 demeure une hypothèse explicite. La correction permanente du TP n'est pas une simple répétition des Discours.",
+    "https://fr.wikisource.org/wiki/Traité_politique/De_la_meilleure_condition_possible_pour_un_état"
+  ],
+  [
+    "Deleuze · éthique et politique",
+    "Éthique IV.35–37,73 ; TP II.13–17,V.4–6 ; Expression XVI ; Philosophie pratique II,VI",
+    "La ville peut être examinée selon la manière dont elle compose les relations humaines et augmente les possibilités d'action. La lecture deleuzienne privilégie les conditions éthiques des rencontres ; le TP analyse en outre des dispositifs constitutionnels précis.",
+    "Le rapprochement n'identifie pas l'agencement, l'éthologie ou la jurisprudence deleuziens aux institutions spinozistes ; les chapitres cités sont des repères de confrontation, non une nouvelle collation intégrale.",
+    "https://leseditionsdeminuit.fr/livre-Spinoza_et_le_problème_de_l’expression-2011-1-1-0-1.html"
+  ],
+  [
+    "Hume · institution et intérêts partiels",
+    "TP I.6,II.13–17 ; Éthique IV.35–37 ; Empirisme et subjectivité, II–III",
+    "Les règles communes rendent compatibles des tendances qui ne s'accordent pas spontanément. Hume explique la justice par des conventions et la limitation des sympathies ; Spinoza rapporte le droit commun à la composition effective des puissances.",
+    "Le passage des passions aux institutions est une analogie de problème, non une filiation ni une identité ontologique.",
+    "https://fr.wikisource.org/wiki/Traité_politique/Du_Droit_naturel"
+  ],
+  [
+    "Foucault · relations de pouvoir",
+    "TP III.8–9 ; VIII.44 ; Foucault (Deleuze), cartographie",
+    "La différence entre pouvoir titulaire et puissance effective permet de poser une question commune : comment des relations concrètes rendent-elles l'exercice d'une autorité possible ?",
+    "La conception foucaldienne des rapports de pouvoir, des dispositifs et des résistances a sa propre généalogie ; elle ne se déduit pas du droit naturel spinoziste.",
+    "https://fr.wikisource.org/wiki/Traité_politique/Du_droit_des_pouvoirs_souverains"
+  ]
+];
+  const spinozaPoliticalPages={
+  "route-law": [
+    "Droit, puissance et institution",
+    "TP II.3–5,13–23 ; III.8–9 ; V.1–5",
+    "Spinoza distingue droit naturel effectif, règle civile et évaluation rationnelle. Hume interroge la convention ; Foucault les rapports de pouvoir et leur intégration ; Deleuze la création jurisprudentielle. Ces étapes posent des problèmes distincts et ne forment pas une filiation linéaire.",
+    [
+      0,
+      1,
+      3,
+      4
+    ],
+    [
+      "author-hume",
+      "work-es",
+      "author-foucault",
+      "work-foucault"
+    ]
+  ],
+  "route-being-immanence": [
+    "De l'immanence à la puissance commune",
+    "Éthique I.34,III.7 ; TP II.2–5,13–17",
+    "Le droit de la Nature s'étend à sa puissance ; les individus en expriment des capacités finies. L'institution politique relève de cette même nature, sans en épuiser la nécessité.",
+    [
+      0,
+      2
+    ],
+    [
+      "route-law",
+      "work-spinoza"
+    ]
+  ],
+  "route-subject": [
+    "Autonomie et dépendance",
+    "TP II.9–11 ; III.8 ; XI.3–4",
+    "L'indépendance se définit par des relations effectives. La naturalisation de la dépendance des femmes en XI.4 appelle une objection éditoriale : un rapport institué ne prouve pas une incapacité naturelle.",
+    [
+      0,
+      3
+    ],
+    [
+      "author-hume",
+      "route-law"
+    ]
+  ],
+  "route-capital-control": [
+    "Pouvoir nominal et conditions matérielles",
+    "TP VI.5,12 ; VIII.10,44 ; X.6",
+    "Le titre du souverain ne garantit pas sa capacité d'agir : propriété, information et intérêts soutiennent ou fragilisent l'institution. Marx, Foucault et Deleuze analysent d'autres formations historiques ; ne pas projeter le capitalisme moderne sur les constitutions du TP.",
+    [
+      4
+    ],
+    [
+      "work-ao",
+      "work-mp",
+      "work-foucault"
+    ]
+  ],
+  "route-history-becoming": [
+    "Conservation et transformation du régime",
+    "TP V.7 ; VI.2–4 ; IX.14 ; X.1–2",
+    "La cité peut survivre à la chute d'une constitution ; le maintien d'une forme n'est pas le critère de sa qualité. Machiavel et Spinoza permettent d'interroger la transformation des institutions sans assimiler ce problème au devenir deleuzien.",
+    [
+      1
+    ],
+    [
+      "route-law",
+      "work-spinoza"
+    ]
+  ],
+  "interlude-emp-rat": [
+    "Passions, convention et raison",
+    "TP I.4–6 ; II.13–17 ; Éthique IV.35–37",
+    "Spinoza ne présuppose pas la raison comme cause exclusive de la société. Hume explique les conventions à partir de sympathies partielles ; le désaccord métaphysique reste entier.",
+    [
+      0,
+      3
+    ],
+    [
+      "author-hume",
+      "work-es",
+      "route-law"
+    ]
+  ],
+  "interlude-prag": [
+    "Expérimenter les arrangements communs",
+    "TP I.2–6 ; IX.14 ; X.6",
+    "L'expérience des institutions et les conséquences de leurs dispositifs comptent pour Spinoza. Ce point autorise une comparaison avec les problèmes pragmatistes, pas une identification de la vérité spinoziste à leurs critères de vérité.",
+    [
+      3
+    ],
+    [
+      "route-law",
+      "work-es"
+    ]
+  ],
+  "author-hume": [
+    "Deux genèses de l'institution",
+    "TP I.6 ; II.13–17 ; Empirisme et subjectivité II–III",
+    "L'artifice humien ne suppose pas une sympathie illimitée ; la composition spinoziste ne suppose pas une humanité déjà raisonnable.",
+    [
+      3
+    ],
+    [
+      "work-es",
+      "interlude-emp-rat",
+      "route-law"
+    ]
+  ],
+  "work-es": [
+    "L'artifice et le droit commun",
+    "TP II.12–17 ; Éthique IV.72 ; Empirisme et subjectivité",
+    "Le rapprochement porte sur le besoin d'institutions qui stabilisent des intérêts partiels. La promesse chez Spinoza et la convention humienne ne sont pas des mécanismes interchangeables.",
+    [
+      3
+    ],
+    [
+      "author-hume",
+      "route-law"
+    ]
+  ],
+  "author-foucault": [
+    "Pouvoir effectif et institutions",
+    "TP III.8–9 ; VIII.44 ; Foucault (Deleuze)",
+    "L'écart entre titre juridique et conditions effectives de l'action invite à distinguer le pouvoir de ses seules formes officielles. La divergence de méthode demeure.",
+    [
+      4
+    ],
+    [
+      "work-foucault",
+      "route-law"
+    ]
+  ],
+  "work-foucault": [
+    "Cartographie des rapports et souveraineté",
+    "TP III.2,9 ; VIII.44 ; Foucault (Deleuze)",
+    "Le TP explique la dépendance de l'État envers une puissance collective. Le dossier Foucault analyse l'intégration de rapports de forces dans des dispositifs : comparaison de problèmes et non identité.",
+    [
+      4
+    ],
+    [
+      "author-foucault",
+      "route-law"
+    ]
+  ],
+  "work-ao": [
+    "Désir, passions et servitude",
+    "TTP préface ; TP V.4–6 ; X.4–8 ; Éthique IV.7",
+    "La servitude peut se reproduire à travers les affects ; L'Anti-Œdipe déplace ce problème vers l'investissement désirant du champ social et une critique de la représentation du désir.",
+    [
+      2
+    ],
+    [
+      "work-mp",
+      "route-capital-control"
+    ]
+  ],
+  "work-mp": [
+    "Composition et agencement",
+    "TP II.13–17 ; IX.2–6 ; Éthique II.13 ; Mille Plateaux",
+    "La composition politique des puissances et l'interdépendance des villes ne sont pas des définitions du rhizome. L'agencement deleuzien implique des composantes hétérogènes et des opérations distinctes.",
+    [
+      2
+    ],
+    [
+      "work-ao",
+      "route-capital-control",
+      "route-being-immanence"
+    ]
+  ]
+};
+
+  function installSpinozaPoliticalGloss(){
+    if(typeof GLOSS==='undefined'||typeof GLOSS_CONTEXT_AUTHORS==='undefined'||typeof addGlossContext!=='function')return;
+    const regime='Traité politique — Spinoza';
+    GLOSS_CONTEXT_AUTHORS[regime]='Spinoza';
+    for(const [name,ref,hook,definition] of spinozaPoliticalTerms){
+      const sources=ref+' · Saisset 1861 ; reconstruction éditoriale';
+      if(!GLOSS[name])GLOSS[name]={hook,definition:hook,steps:[],connections:[],guardrail:definition,sources};
+      addGlossContext(name,regime,{hook,definition,sources});
+    }
+    GLOSS_CONTEXT_AUTHORS['Léviathan — Hobbes']='Hobbes';
+    addGlossContext('Droit naturel','Léviathan — Hobbes',{hook:'Liberté d’employer sa propre puissance à sa conservation.',definition:'Hobbes distingue le droit comme liberté de la loi comme obligation ; l’autorisation du souverain et les limites des renoncements aux droits exigent une analyse distincte de celle de Spinoza.',sources:'Léviathan XIV, XVI–XVIII, XXI ; lettre 50 de Spinoza pour le contraste'});
+    if(typeof AUTHOR_CONCEPTS!=='undefined'&&Array.isArray(AUTHOR_CONCEPTS['author-spinoza']))AUTHOR_CONCEPTS['author-spinoza']=[...new Set([...AUTHOR_CONCEPTS['author-spinoza'],...spinozaPoliticalTerms.map(r=>r[0])])];
+  }
+  installSpinozaPoliticalGloss();
+  function spinozaPoliticalPanel(page){
+    const jump=(p,label)=>'<button type="button" class="a1matrix-jump" data-a1-tp-target="'+safe(p)+'" onclick="go(this.dataset.a1TpTarget)">'+safe(label)+'</button>';
+    const name=p=>{const m=all.find(x=>x.page===p);return m?.name||m?.title||p};
+    const central=page==='author-spinoza'||page==='work-spinoza';
+    const local=spinozaPoliticalPages[page];
+    if(!central&&!local)return '';
+    const comparison=i=>{const [t,ref,ex,guard,url]=spinozaPoliticalComparisons[i];return '<details class="a1kant-extra" data-a1-tp-comparison="'+i+'"><summary>'+safe(t)+'</summary><div class="bodytext"><p><b>Repères :</b> '+safe(ref)+'</p><p>'+safe(ex)+'</p><p><b>Distinction :</b> '+safe(guard)+'</p><p><a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">Repère textuel ou bibliographique</a></p></div></details>'};
+    const returnLinks='<div class="a1matrix-links">'+jump('author-spinoza','Spinoza · corpus original')+jump('work-spinoza','Deleuze · commentaires de Spinoza')+jump('route-law','Route du droit')+'</div>';
+    const localLinks=central?Object.keys(spinozaPoliticalPages):local[4];
+    const connections='<h4>Raccords de lecture · réseau local</h4><p class="bodytext">Rapprochements éditoriaux typés par leur problème, et non filiation historique ni arêtes attestées d’un graphe global.</p><div class="a1matrix-links">'+localLinks.filter(p=>p!==page&&pageSet.has(p)).map(p=>jump(p,name(p))).join('')+'</div>';
+    const body=central?'<p class="bodytext">Partir de la puissance naturelle, suivre la constitution du droit commun, distinguer la souveraineté effective de son titre et juger la qualité des institutions. Les comparaisons suivantes sont des repères situés, non une lecture exhaustive des autres œuvres.</p>'+spinozaPoliticalComparisons.map((_,i)=>comparison(i)).join('')+'<h4>Douze notions politiques</h4>'+spinozaPoliticalTerms.map(([n,ref,hook,guard])=>'<details class="a1kant-extra" data-a1-tp-term="'+safe(n)+'"><summary>'+safe(n)+' · '+safe(ref)+'</summary><div class="bodytext"><p>'+safe(hook)+'</p><p><b>Distinction :</b> '+safe(guard)+'</p>'+jump('glossary/'+encodeURIComponent(n),'Consulter la notion')+'</div></details>').join(''):'<p class="bodytext"><b>Repères :</b> '+safe(local[1])+'</p><p class="bodytext">'+safe(local[2])+'</p>'+local[3].map(comparison).join('');
+    return '<section class="section-card" data-a1-tp-cross="'+safe(page)+'"><h3>Traité politique · '+safe(central?'Confrontations et notions':local[0])+'</h3>'+body+connections+returnLinks+'</section>';
+  }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
       // Insertion après le dossier historique : préserve la carte-mère et ses ancrages.
@@ -15688,6 +15997,7 @@
     }
     if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button></p>'+b);
     if(page==='author-spinoza'||page==='work-spinoza'||spinozaCrossPages[page])html=html.replace('</main>',spinozaCrossPanel(page)+'</main>');
+    if(page==='author-spinoza'||page==='work-spinoza'||spinozaPoliticalPages[page])html=html.replace('</main>',spinozaPoliticalPanel(page)+'</main>');
     return html;
   }
 
