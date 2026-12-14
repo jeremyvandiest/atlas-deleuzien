@@ -17515,13 +17515,282 @@
     const cases=spinozaSynthesisCases.map((r,i)=>'<details class="a1kant-extra" data-a1-spinoza-synthesis-case="'+i+'"><summary>'+safe(r[0])+'</summary><div class="bodytext"><p><b>Consigne :</b> '+safe(r[2])+'</p><p><b>Repères :</b> '+safe(r[1])+'</p><p><b>Limite :</b> '+safe(r[3])+'</p></div></details>').join('');
     return '<section class="section-card" id="a1-spinoza-synthesis" data-a1-spinoza-synthesis><h3>Spinoza · comprendre le système entier</h3><div class="bodytext"><p>Problème directeur : comment un être fini, entièrement inscrit dans la nécessité de la nature, peut-il acquérir une puissance plus active et composer une vie commune ? Cette synthèse est une architecture pédagogique, pas un remplacement de l’ordre géométrique de l’Éthique. L’individuation est présentée après la connaissance pour la lisibilité ; dans l’Éthique II, les deux questions se construisent conjointement.</p><p>Première lecture : la carte-mère et les situations. Deuxième lecture : les articulations et les textes. Troisième lecture : reconstruire les chaînes, éprouver les distinctions et revenir aux œuvres. Les références I–V désignent les parties de l’Éthique, D les définitions, sc. les scolies.</p></div>'+table('Carte-mère du système',['Mouvement','Question','Concepts','Repères'],spinozaSynthesisModules.map(r=>r.slice(0,4)),'data-a1-spinoza-synthesis-map')+'<h4>Six mouvements · du premier accès à la lecture avancée</h4>'+modules+'<h4>Recomposer · dix articulations</h4>'+table('Chaînes argumentatives et raccords',['Problème','Repères','Articulation','Limite'],spinozaSynthesisChains,'data-a1-spinoza-synthesis-chain')+'<h4>Mettre la pensée à l’épreuve</h4>'+cases+'<h4>Ne pas fermer artificiellement le système</h4>'+table('Six difficultés de lecture',['Difficulté','Textes','Précaution'],spinozaSynthesisTensions,'data-a1-spinoza-synthesis-tension')+'<div class="bodytext"><p>Sources primaires : <a href="https://fr.wikisource.org/wiki/%C3%89thique_%28Appuhn%2C_1913%29" target="_blank" rel="noopener noreferrer">Éthique, Appuhn</a> · <a href="https://fr.wikisource.org/wiki/Trait%C3%A9_politique" target="_blank" rel="noopener noreferrer">Traité politique, Saisset</a> · <a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique" target="_blank" rel="noopener noreferrer">Traité théologico-politique, Saisset</a>. Raccords aux lectures suivies existantes, non nouvelle collation de toutes les propositions.</p></div><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Approfondir dans les textes originaux</button><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Confronter aux commentaires de Deleuze</button></div></section>';
   }
+
+  // V10.151 — Deux architectures de lecture et les transformations deleuziennes.
+  const spinozaDeleuzeExpression=[
+  [
+    "Introduction",
+    "Pourquoi l’expression ?",
+    "Éthique I.D6,25 cor. ; II.7",
+    "Deleuze fait du rapport entre ce qui exprime, l’expression et l’exprimé un principe de lecture reliant ontologie et connaissance.",
+    "Ne pas en faire une définition supplémentaire de l’Éthique."
+  ],
+  [
+    "I",
+    "Distinction réelle et nombre",
+    "I.5–14 ; lettres 34–36,50",
+    "Une diversité réelle d’attributs ne suppose pas plusieurs substances ; Deleuze distingue la pluralité qualitative et le nombre.",
+    "La distinction formelle est son instrument interprétatif, pas une formule littérale de Spinoza."
+  ],
+  [
+    "II",
+    "L’attribut comme expression",
+    "I.D4,6,10 ; Court Traité I",
+    "La substance, l’attribut et l’essence forment trois termes qu’il faut distinguer sans les séparer en trois choses.",
+    "Un attribut n’est ni un morceau de Dieu ni une simple apparence subjective."
+  ],
+  [
+    "III",
+    "Attributs et noms divins",
+    "I.D4,17 sc. ; TTP I–II",
+    "Deleuze oppose la connaissance expressive de la nature divine aux qualifications analogiques et aux signes de révélation.",
+    "Ne pas nier toute fonction pratique des signes religieux."
+  ],
+  [
+    "IV",
+    "L’absolu",
+    "I.D6,8,11,14",
+    "La distinction entre infinité en son genre et infinité absolue éclaire l’unité de tous les attributs.",
+    "L’absolu n’est pas une somme de quantités finies."
+  ],
+  [
+    "V",
+    "La puissance",
+    "I.16,25,34–36",
+    "La puissance ne s’ajoute pas à l’essence divine comme une faculté disponible pour choisir entre des possibles.",
+    "La production nécessaire ne se ramène pas à une création temporelle."
+  ],
+  [
+    "VI",
+    "Expression et parallélisme",
+    "II.5–7 ; III.2",
+    "Deleuze analyse la correspondance des ordres et l’identité de ce qui s’exprime sous des attributs distincts.",
+    "Le mot parallélisme ne signifie pas deux séries causalement indépendantes au sens de deux substances."
+  ],
+  [
+    "VII",
+    "Les deux puissances et l’idée de Dieu",
+    "II.1–4,7 cor. ; lettres 63–66",
+    "La puissance de penser exprime l’ordre de la puissance d’exister ; la Pensée possède une fonction spécifique dans la connaissance des expressions.",
+    "Ne pas convertir cette spécificité en hiérarchie des attributs."
+  ],
+  [
+    "VIII",
+    "Expression et idée",
+    "II.D4,34,43 ; TRE 69–76",
+    "L’adéquation concerne la constitution intelligible de l’idée, non seulement sa conformité à un objet.",
+    "Une idée vraie n’est pas pour cela une représentation exhaustive."
+  ],
+  [
+    "IX",
+    "L’inadéquat",
+    "II.16–29,35",
+    "Une idée partielle exprime une affection mais enveloppe des causes que l’esprit fini ne connaît pas adéquatement.",
+    "L’inadéquat n’est pas une pure absence de réalité."
+  ],
+  [
+    "X",
+    "Spinoza contre Descartes",
+    "I.10,18 ; II.5–7,48–49",
+    "La critique vise la séparation des substances, la causalité transitive divine et l’autonomie absolue de la volonté.",
+    "Les principes cartésiens exposés par Spinoza ne sont pas tous sa doctrine."
+  ],
+  [
+    "XI",
+    "Immanence et histoire de l’expression",
+    "I.15–18,25 ; lettre 73",
+    "Deleuze oppose expression immanente à une dérivation depuis une unité supérieure et mobilise l’histoire des concepts d’émanation et de participation.",
+    "L’univocité est un opérateur historique et interprétatif ; ne pas effacer les différences entre traditions."
+  ],
+  [
+    "XII",
+    "Essence de mode",
+    "I.25 ; II.8 ; III.7",
+    "Deleuze reconstruit les essences modales comme degrés intrinsèques de puissance.",
+    "La distinction intensive est son interprétation ; la physique détaillée demeure ouverte (lettre 83)."
+  ],
+  [
+    "XIII",
+    "Existence du mode",
+    "I.28 ; II après 13 ; IV.39",
+    "L’existence d’un individu implique des parties qui réalisent un rapport caractéristique sous des causes extérieures.",
+    "Ne pas identifier essence, rapport et parties ; leur articulation est une reconstruction."
+  ],
+  [
+    "XIV",
+    "Ce que peut un corps",
+    "II.14 ; III.2 sc.,6–11 ; IV.38",
+    "Définir un individu aussi par ses aptitudes et la manière dont son pouvoir d’être affecté est rempli.",
+    "Une puissance n’est ni une domination ni un simple inventaire de sensations."
+  ],
+  [
+    "XV",
+    "Trois ordres et mal",
+    "IV préface ; lettres 18–24,27",
+    "Distinguer les rapports, les rencontres et les essences dans l’analyse de la composition et de la destruction.",
+    "La destruction réelle d’un individu ne se transforme pas en mal ontologique ; ne pas supprimer l’évaluation rationnelle."
+  ],
+  [
+    "XVI",
+    "Vision éthique",
+    "IV.D1–2,8,18,35–37 ; V.42",
+    "L’évaluation des manières de vivre dépend de leurs effets sur la puissance et l’activité plutôt que d’un tribunal extérieur à la nature.",
+    "La distinction éthique/morale ne supprime pas le modèle de nature humaine de la préface IV."
+  ],
+  [
+    "XVII",
+    "Notions communes",
+    "II.37–40 ; IV.35",
+    "Deleuze met l’accent sur les rencontres qui permettent de former des idées adéquates des rapports communs.",
+    "Les notions communes ne sont ni des opinions partagées ni un simple effet automatique de la joie."
+  ],
+  [
+    "XVIII",
+    "Vers le troisième genre",
+    "II.40 sc.2 ; V.28–31",
+    "Les notions communes ouvrent une voie vers la connaissance intuitive, qui porte sur les essences singulières.",
+    "Le passage n’est ni une chronologie universelle ni une identité des deux genres."
+  ],
+  [
+    "XIX",
+    "Béatitude",
+    "V.23–36,42",
+    "La connaissance intuitive et l’amour intellectuel de Dieu permettent à Deleuze de lier puissance, éternité et activité.",
+    "Ne pas confondre éternité de l’esprit et survie de la mémoire individuelle."
+  ],
+  [
+    "Conclusion",
+    "Spinoza et Leibniz",
+    "I.16,18,29,33 ; Leibniz, Discours de métaphysique",
+    "Le problème commun de l’expression aboutit à des solutions différentes concernant la causalité, le possible et les rapports entre unités.",
+    "Ne pas réduire Leibniz à un Spinoza incomplet."
+  ],
+  [
+    "Appendice",
+    "Les deux Éthiques",
+    "Éthique I–V, propositions et scolies",
+    "Deleuze lit ensemble le développement démonstratif et les interventions polémiques ou pratiques des scolies.",
+    "Cette lecture formelle ne signifie pas qu’il existe deux œuvres séparées."
+  ]
+];
+  const spinozaDeleuzePratique=[
+  [
+    "I",
+    "Vie philosophique",
+    "TRE ouverture ; lettres 44,48,68",
+    "Lire les choix de vie comme conditions d’une pensée indépendante, et non comme anecdotes édifiantes.",
+    "Les biographies anciennes sont des témoignages situés."
+  ],
+  [
+    "II",
+    "Éthique et morale",
+    "III.2 sc.,11 ; IV préface,7,18",
+    "Trois déplacements : de la conscience vers la pensée et le corps, du jugement transcendant vers l’évaluation, des passions tristes vers l’activité.",
+    "Joie passive et activité restent distinctes ; le modèle rationnel humain n’est pas supprimé."
+  ],
+  [
+    "III",
+    "Les lettres du mal",
+    "Lettres 18–24,27",
+    "Le cas du poison permet de penser la décomposition d’un rapport sans postuler un mal substantiel.",
+    "La privation, la négation et la destruction d’un rapport ne sont pas synonymes."
+  ],
+  [
+    "IV",
+    "Index conceptuel",
+    "Éthique I–V ; glossaire Atlas",
+    "Utiliser les concepts comme instruments reliés à leurs propositions et à des problèmes pratiques.",
+    "Ne pas substituer les définitions de Deleuze aux définitions de Spinoza."
+  ],
+  [
+    "V",
+    "Évolution de Spinoza",
+    "TRE ; Court Traité ; II.37–40",
+    "La place des notions communes éclaire le déplacement vers une connaissance adéquate qui part des rapports entre corps.",
+    "Hypothèse de genèse doctrinale à confronter à la chronologie des textes ; ne pas inventer des étapes datées."
+  ],
+  [
+    "VI",
+    "Spinoza et nous",
+    "II après 13 ; IV.38–39 ; V.39",
+    "La cartographie cinétique et dynamique d’un corps devient une méthode éthologique : rapports de vitesses et capacités affectives.",
+    "Longitude, latitude et plan d’immanence sont des formulations deleuziennes ; ne pas les attribuer littéralement à Spinoza."
+  ]
+];
+  const spinozaDeleuzeMoves=[
+  [
+    "Univocité",
+    "I.D4,10,14 ; Expression I–III,XI",
+    "Différence et répétition, I",
+    "Héritage transformé",
+    "Deleuze reprend la non-hiérarchie ontologique, mais demande que l’être univoque se dise de la différence et non que les modes soient seulement rapportés à la substance. L’univocité ne rend pas les êtres identiques.",
+    "work-dr"
+  ],
+  [
+    "Désir",
+    "III.6–9,DA1 ; Philosophie pratique IV",
+    "L’Anti-Œdipe, I",
+    "Création à partir d’un héritage",
+    "Le désir-production déplace la question du conatus vers les productions et couplages sociaux et inconscients. Ne pas identifier conatus et machine désirante.",
+    "work-ao"
+  ],
+  [
+    "Corps et affects",
+    "II après 13 ; III.D3 ; Philosophie pratique VI",
+    "Mille plateaux, 1730",
+    "Déplacement",
+    "Longitude et latitude deviennent des outils de cartographie des corps et agencements. Les devenirs ne sont pas une simple application de la physique spinoziste.",
+    "work-mp"
+  ],
+  [
+    "Plan d’immanence",
+    "I.15,18 ; Expression XI ; Philosophie pratique VI",
+    "Qu’est-ce que la philosophie ?, ch. 2",
+    "Création conceptuelle",
+    "L’immanence ontologique nourrit la question du plan sur lequel les concepts sont créés. Ne pas identifier ce plan à la substance divine ni effacer le travail de Guattari.",
+    "work-qlp"
+  ],
+  [
+    "Critique du jugement",
+    "IV préface ; lettres 18–27 ; Philosophie pratique II–III",
+    "Critique et clinique, Pour en finir avec le jugement",
+    "Déplacement",
+    "L’évaluation immanente ouvre une critique du jugement appliqué à la vie, en dialogue aussi avec Nietzsche, Artaud et d’autres. Ne pas en déduire une indifférence à la violence.",
+    "work-cc"
+  ]
+];
+  const spinozaDeleuzeLabs=[
+  [
+    "Trois termes ou trois choses ?",
+    "Recomposer substance, attribut et essence ; expliquer pourquoi la distinction réelle des attributs ne multiplie pas les substances. Repères : I.10,14 ; Expression I–II."
+  ],
+  [
+    "Joie, connaissance, action",
+    "Comparer une rencontre qui réjouit sans être comprise et une activité guidée par une idée adéquate. Expliquer pourquoi l’une n’entraîne pas mécaniquement l’autre (II.38–40 ; III.58–59 ; Expression XVII)."
+  ],
+  [
+    "Éthique sans tribunal",
+    "Comparer une intoxication et un conflit social : distinguer cause positive, perte d’un rapport et jugement. Puis rappeler pourquoi le modèle humain rationnel conserve une fonction (IV préface)."
+  ],
+  [
+    "Héritage ou création ?",
+    "Choisir un rapprochement du tableau des transformations. Identifier le passage original, la reconstruction de Deleuze et le nouveau problème de l’œuvre ultérieure. Expliquer ce qui serait perdu si l’on confondait les trois."
+  ]
+];
+  function spinozaDeleuzePanel(){
+    const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const card=(r,attr)=>'<details class="a1kant-extra" '+attr+'><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Spinoza · repères :</b> '+safe(r[2])+'</p><p><b>Deleuze · geste de lecture :</b> '+safe(r[3])+'</p><p><b>Distinction :</b> '+safe(r[4])+'</p></div></details>';
+    const jump=(p,t)=>'<button type="button" class="a1matrix-jump" data-a1-spinoza-deleuze-target="'+safe(p)+'" onclick="go(this.dataset.a1SpinozaDeleuzeTarget)">'+safe(t)+'</button>';
+    return '<section class="section-card" id="a1-spinoza-deleuze" data-a1-spinoza-deleuze><h3>Spinoza et Deleuze · de l’expression à l’expérimentation</h3><div class="bodytext"><p>Trois plans : le texte original, sa reconstruction par Deleuze et les problèmes nouveaux de sa philosophie. Un raccord n’est pas une identité doctrinale. Les cartes existantes et les dix-huit confrontations sont conservées.</p><p>Dans les repères suivants, les références I–V désignent les parties de l’Éthique sauf indication contraire. Les notices sont des synthèses éditoriales et non des citations.</p></div>'+table('Carte-mère des deux commentaires',['Ensemble','Question','Mouvement'],[['Expression I–V','Comment distinguer sans séparer ?','Substance, attributs, essence et puissance'],['Expression VI–XI','Comment une idée exprime-t-elle le réel ?','Parallélisme, connaissance et immanence'],['Expression XII–XIX','Comment un mode devient-il actif ?','Existence, rencontres, notions communes et béatitude'],['Philosophie pratique I–VI','Comment vivre et expérimenter ?','Éthologie, affects et cartographie']],'data-a1-spinoza-deleuze-map')+'<h4>Expression · parcours des 19 chapitres</h4>'+spinozaDeleuzeExpression.map(r=>card(r,'data-a1-spinoza-expression')).join('')+'<h4>Philosophie pratique · six chapitres</h4>'+spinozaDeleuzePratique.map(r=>card(r,'data-a1-spinoza-pratique')).join('')+'<h4>Transformations dans les œuvres de Deleuze et Guattari</h4>'+spinozaDeleuzeMoves.map(r=>'<details class="a1kant-extra" data-a1-spinoza-deleuze-move><summary>'+safe(r[0])+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Point de départ :</b> '+safe(r[1])+'</p><p><b>Nouvelle œuvre :</b> '+safe(r[2])+'</p><p>'+safe(r[4])+'</p>'+jump(r[5],'Explorer le dossier de l’œuvre')+'</div></details>').join('')+'<h4>Ateliers de confrontation</h4>'+spinozaDeleuzeLabs.map(r=>'<details class="a1kant-question" data-a1-spinoza-deleuze-lab><summary>'+safe(r[0])+'</summary><p class="bodytext">'+safe(r[1])+'</p></details>').join('')+'<p class="bodytext">Sources : texte Expression (édition électronique Minuit 2013, édition originale 1968), passages et sommaire de la bibliothèque de travail ; guide interne Philosophie pratique et présentation Minuit de l’édition augmentée de 1981. Vérification ciblée, pas de relecture intégrale des deux livres ou des œuvres ultérieures. <a href="https://www.leseditionsdeminuit.com/livre-Spinoza_Philosophie_pratique-2016-1-1-0-1.html" target="_blank" rel="noopener noreferrer">Minuit</a> · <a href="https://plato.stanford.edu/entries/deleuze/" target="_blank" rel="noopener noreferrer">SEP · Deleuze</a>.</p><div class="a1matrix-links">'+jump('author-spinoza','Retour au système et aux textes de Spinoza')+'</div></section>';
+  }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
       // Insertion après le dossier historique : préserve la carte-mère et ses ancrages.
       html=html.replace('</main>',spinozaSynthesisPanel()+spinozaCorpusPanel()+'</main>');
       html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Spinoza</button> <button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-synthesis\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Commencer par la grande synthèse</button></p>'+b);
     }
-    if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button></p>'+b);
+    if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button> <button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-deleuze\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Confronter les deux commentaires</button></p>'+b);
+    if(page==='work-spinoza')html=html.replace('</main>',spinozaDeleuzePanel()+'</main>');
     if(page==='author-spinoza'||page==='work-spinoza'||spinozaCrossPages[page])html=html.replace('</main>',spinozaCrossPanel(page)+'</main>');
     if(page==='author-spinoza'||page==='work-spinoza'||spinozaPoliticalPages[page])html=html.replace('</main>',spinozaPoliticalPanel(page)+'</main>');
     return html;
