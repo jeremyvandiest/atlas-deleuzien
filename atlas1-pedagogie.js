@@ -6132,7 +6132,7 @@
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
     "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
     "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
-    "Carte-mère et lettres 1–50 annotées (51 avec 48 bis)"
+    "Carte-mère et lettres 1–58 annotées (59 avec 48 bis)"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14557,7 +14557,7 @@
       "50–58",
       "Jelles, Boxel, Tschirnhaus, Schuller",
       "Droit naturel, spectres, libre nécessité",
-      "Lettre 50 annotée ; 51–58 à étudier"
+      "9 lettres annotées"
     ],
     [
       "1675–1676",
@@ -15084,6 +15084,86 @@
       "TP II.3–5,13–17,III.2 ; TTP XVI–XVII ; Pensées métaphysiques I.6 ; Éthique I.D2,8,14–15 ; lettres 12,34–36 ; Deleuze, Expression",
       "Ne pas réduire Hobbes à un abandon sans reste du droit naturel ; ne pas confondre l'unicité de Dieu et le nombre un ; ne pas généraliser la limitation géométrique en principe selon lequel toute détermination réelle serait négative.",
       "https://hyperspinoza.caute.lautre.net/Lettre-50-Spinoza-a-Jarig-Jelles-2-juin-1674"
+    ],
+    [
+      51,
+      "Hugo Boxel → Spinoza",
+      "14 septembre 1674",
+      "Une tradition de récits suffit-elle à établir une existence ?",
+      "Boxel sollicite l’avis de Spinoza sur les apparitions, leur durée et leur nature. Il invoque la convergence des récits antiques et modernes malgré le désaccord sur la constitution des esprits : matière subtile ou êtres immatériels.",
+      "Lettres 52–53 ; TTP I–II, VI ; Éthique II.40 sc.2",
+      "La lettre expose une question et les présupposés de Boxel, non la doctrine de Spinoza. L’ancienneté ou la multiplicité des témoignages ne décide pas à elle seule de leur indépendance ni de leur portée.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-51-Boxel-a-Spinoza-14-septembre-1674"
+    ],
+    [
+      52,
+      "Spinoza → Hugo Boxel",
+      "septembre 1674",
+      "Examiner les conditions de production d’un témoignage",
+      "Spinoza demande une définition de ce dont on affirme l’existence et les récits qui ont convaincu son correspondant. Il décrit comment la peur, le désir de prestige et l’absence de contradicteurs peuvent orienter le récit. Une imagination peut ainsi devenir un objet d’enquête même si ce qu’elle représente n’existe pas comme on le suppose.",
+      "Lettre 17 ; Éthique II.16–18,35 ; TTP VI–VII ; TRE §§ 50–65",
+      "Distinguer ce qui est éprouvé, ce qui est raconté et l’interprétation causale. Il ne s’agit pas de déclarer a priori tout témoin menteur : les circonstances doivent être examinées.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-52-Spinoza-a-Boxel"
+    ],
+    [
+      53,
+      "Hugo Boxel → Spinoza",
+      "21 septembre 1674",
+      "Quatre raisons en faveur des spectres",
+      "Boxel défend l’amitié malgré le désaccord. Il avance quatre raisons : perfection et beauté de l’univers, ressemblance des esprits avec le créateur, symétrie supposée entre corps sans âme et âme sans corps, peuplement des régions célestes. Il mobilise aussi des récits et des autorités.",
+      "Lettres 51–52,54 ; Éthique I appendice, II.13 ; TTP VI",
+      "Reconstruire les raisons de Boxel avant de les critiquer. Elles supposent une création ordonnée selon une échelle de perfection et une séparation de l’âme et du corps ; ce ne sont pas des conclusions spinozistes.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-53-Boxel-a-Spinoza-21-septembre-1674"
+    ],
+    [
+      54,
+      "Spinoza → Hugo Boxel",
+      "automne 1674",
+      "Démonter la finalité et la projection humaine",
+      "Spinoza refuse l’alternative entre un monde choisi arbitrairement et un monde fortuit : le monde suit de la nature divine. Il rapporte le jugement de beauté à la constitution de celui qui perçoit, comme le montre la main vue au microscope. Aucune proportion entre fini et infini ne permet de classer les créatures par ressemblance à Dieu ; les autres arguments de Boxel n’établissent pas l’essence ni l’existence des spectres.",
+      "Éthique I.16,29,33 et appendice ; II.13 ; IV préface ; lettre 56",
+      "La relativité du beau ne rend pas toute connaissance relative. Ne pas confondre la perfection ontologique, la perfection évaluée selon un modèle et la beauté éprouvée. La Pensée, attribut divin, n’est pas une faculté humaine agrandie.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-54-Spinoza-a-Boxel"
+    ],
+    [
+      55,
+      "Hugo Boxel → Spinoza",
+      "automne 1674",
+      "Le probable peut-il remplacer la démonstration ?",
+      "Boxel distingue l’événement fortuit d’une décision libre, défend une volonté divine capable de choisir, et soutient que certaines opérations humaines existent éminemment en Dieu. Face à la rareté des démonstrations, il revendique la vraisemblance et invoque notamment l’expérience du rapport entre âme et corps.",
+      "Lettres 54,56 ; Éthique I.17 sc.,33 ; II.48–49 ; TRE §§ 77–80",
+      "Il s’agit de l’objection de Boxel. L’absence de preuve contre une hypothèse ne constitue pas sa preuve ; la portée du probable dans la conduite ordinaire reste une question distincte.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-55-Boxel-a-Spinoza"
+    ],
+    [
+      56,
+      "Spinoza → Hugo Boxel",
+      "automne 1674",
+      "Concevoir sans imaginer ; nécessité sans violence",
+      "Spinoza distingue la nécessité de la contrainte et critique la projection de nos facultés en Dieu par l’image du triangle parlant. Il distingue la vraisemblance nécessaire à la conduite quotidienne de la vérité exigée en philosophie. Il affirme pouvoir concevoir Dieu sans en produire une image ni connaître tous ses attributs ; les propriétés négatives des spectres ne donnent pas leur nature intelligible. Il récuse enfin le poids décisif de l’autorité philosophique.",
+      "Éthique I.D7,15 sc.,17,29 ; II.40 sc.2,47 ; TRE §§ 50–80 ; lettres 55,58",
+      "La connaissance adéquate n’est pas une connaissance exhaustive ; ne pas assimiler l’usage pratique d’une conjecture à la validation théorique d’une existence. L’éloge des atomistes ne signifie pas adoption de leur physique.",
+      "https://caute.lautre.net/hyperspinoza/Lettre-56-Spinoza-a-Boxel"
+    ],
+    [
+      57,
+      "Tschirnhaus → Spinoza",
+      "8 octobre 1674",
+      "Être déterminé mais ne pas être contraint ?",
+      "Tschirnhaus admet la détermination causale des actes tout en défendant, à partir de la conscience, la possibilité de consentir ou non. Il distingue la maîtrise des choses extérieures, le pouvoir limité sur le corps et l’usage prétendument absolu de la raison. Il objecte qu’en l’absence de libre arbitre, la vertu et l’imputabilité deviendraient problématiques.",
+      "Lettre 58 ; Descartes, Principes I §§ 37–41 ; Éthique II.48–49, III.2 sc. ; lettres 18–27",
+      "La définition de la liberté attribuée à Spinoza par Tschirnhaus sera rectifiée dans la réponse. Distinguer une action voulue, une action non empêchée et une action absolument indéterminée.",
+      "https://caute.lautre.net/hyperspinoza/Lettre-57-Tschirnhaus-a-Spinoza-8-octobre-1674"
+    ],
+    [
+      58,
+      "Spinoza → Schuller (réponse à Tschirnhaus)",
+      "octobre 1674",
+      "La pierre consciente et la libre nécessité",
+      "Est libre ce qui existe et agit par la nécessité de sa nature ; est contraint ce qui est déterminé par autre chose. La pierre consciente imagine choisir son mouvement parce qu’elle en éprouve l’effort sans connaître l’impulsion extérieure. Spinoza transpose ce mécanisme aux appétits humains, puis examine le rêve, la disposition corporelle et les motifs concurrents de l’écriture. Il distingue agir contre sa volonté et être déterminé jusque dans sa volonté.",
+      "Éthique I.D7,28–29 ; II.48–49 ; III.D1–2,2 sc.,6–9 ; IV.17 sc. ; V.3,10 ; TP II.7 ; lettres 56–57 ; Deleuze, Philosophie pratique (raccord éditorial)",
+      "La pierre est une expérience de pensée, non une réduction de la complexité humaine à l’inertie mécanique. La liberté humaine n’est ni l’indépendance causale absolue de Dieu ni le fatalisme : l’Éthique étudie comment des êtres finis deviennent relativement plus actifs par des idées adéquates et des rapports favorables. Cette dernière articulation est un raccord systématique, pas une citation de la lettre.",
+      "https://caute.lautre.net/hyperspinoza/Lettre-58-Spinoza-a-Schuller"
     ]
   ],
   "chains": [
@@ -15166,6 +15246,21 @@
       "Droit, nombre et limite",
       "50 → TP II–III ; lettres 12,34–36",
       "Trois problèmes distincts : puissance politique effective, unicité non numérique et limitation des corps finis."
+    ],
+    [
+      "Du témoignage à l’examen des causes",
+      "51 → 52 → 53",
+      "Distinguer l’événement rapporté, les motifs du récit et la preuve d’existence ; reconstruire les quatre raisons de Boxel."
+    ],
+    [
+      "Contingence, projection et vérité",
+      "54 → 55 → 56",
+      "Le désaccord sur les spectres révèle deux conceptions de Dieu, de la nécessité et des conditions de la connaissance."
+    ],
+    [
+      "Du libre arbitre à la libre nécessité",
+      "56 → 57 → 58 → Éthique I.D7,III.2 sc.,IV–V",
+      "L’absence de violence ne démontre pas une volonté sans cause ; la progression éthique de l’activité n’est pas une sortie de la nature."
     ]
   ],
   "labs": [
@@ -15232,6 +15327,18 @@
     [
       "50 · Trois distinctions",
       "Expliquer le droit naturel dans la cité, pourquoi Dieu n'est pas un exemplaire dénombrable, et pourquoi une figure implique une limite. Ne pas transformer ces trois réponses en une seule définition."
+    ],
+    [
+      "51–53 · Témoignage et explication",
+      "Une personne entend un bruit et affirme qu’une présence invisible en est la cause. Distinguer l’expérience, sa description et l’hypothèse ; chercher ce qui permettrait de départager les explications. Reconstituer ensuite les quatre arguments de Boxel."
+    ],
+    [
+      "54–56 · Image, idée et vraisemblance",
+      "Comparer une main vue à l’œil nu et au microscope. Expliquer pourquoi le changement de jugement esthétique ne réfute pas la possibilité d’une connaissance vraie. Distinguer ensuite choisir une conduite probable faute de certitude et tenir une conjecture pour démontrée."
+    ],
+    [
+      "57–58 · De l’effort éprouvé à ses causes",
+      "Dessiner la chaîne impulsion → mouvement → conscience de l’effort → attribution imaginaire à la volonté. Appliquer la distinction à une décision d’écrire, en identifiant les dispositions et motifs concurrents. Expliquer pourquoi comprendre et modifier ces rapports peut augmenter l’activité sans abolir la nécessité."
     ]
   ],
   "mal": [
@@ -15260,9 +15367,9 @@
   function spinozaLettersPanel(){
     const d=spinozaLetters;
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation']];
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation'],[51,53,'Témoignage, croyance et objections'],[54,56,'Finalité, nécessité et connaissance'],[57,58,'Libre arbitre et libre nécessité']];
     const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+safe(String(r[0]))+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
-    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–50 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 51 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–58 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 59 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
