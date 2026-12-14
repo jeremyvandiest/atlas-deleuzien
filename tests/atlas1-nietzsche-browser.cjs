@@ -1406,6 +1406,42 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('.glossary-item[data-name="droit naturel"]').innerText(),/Traité politique — Spinoza/);
   assert.match(await page.locator('.glossary-item[data-name="droit naturel"]').innerText(),/Léviathan — Hobbes/);
 
+  // V10.152 : couverture transversale, définitions et liens réciproques.
+  const spinozaExtraTerms=['Substance','Attribut','Mode infini','Idée adéquate','Imagination','Nécessité','Liberté','Causalité immanente','Expression'];
+  assert.deepEqual(await page.evaluate(names=>names.filter(n=>!GLOSS[n]||!GLOSS_CONTEXTS[n]?.['Éthique — Spinoza']||!AUTHOR_CONCEPTS['author-spinoza'].includes(n)),spinozaExtraTerms),[]);
+  assert.match(await page.evaluate(()=>GLOSS_CONTEXTS['Conatus']['Éthique — Spinoza'].definition),/essence actuelle/);
+  assert.match(await page.evaluate(()=>GLOSS_CONTEXTS['Éthologie']['Éthique — Spinoza'].definition),/reconstruction de Deleuze/);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Liberté']?.['Traité politique — Spinoza']));
+  const additionalSpinozaPages=['route-transc-genesis','route-sense-event','interlude-phenom','interlude-struct','interlude-psy','interlude-french-theory','interlude-analytic','work-dr','work-qlp','work-cc','author-descartes','author-leibniz','author-scot','author-nietzsche'];
+  for(const p of ['author-spinoza','work-spinoza']){
+    await page.evaluate(p=>go(p),p);
+    const network=page.locator('[data-a1-spinoza-network="'+p+'"]');
+    await network.waitFor();
+    assert.equal(await network.locator('[data-a1-spinoza-network-group="route"] [data-a1-spinoza-network-entry]').count(),10);
+    assert.equal(await network.locator('[data-a1-spinoza-network-group="interlude"] [data-a1-spinoza-network-entry]').count(),7);
+    for(const target of additionalSpinozaPages)assert.equal(await network.locator('[data-a1-spinoza-network-entry="'+target+'"]').count(),1);
+    const destinations=await network.locator('[data-a1-spinoza-network-entry]').evaluateAll(es=>es.map(e=>e.dataset.a1SpinozaNetworkEntry));
+    assert.equal(new Set(destinations).size,destinations.length);
+    assert.deepEqual(await page.evaluate(ps=>ps.filter(p=>typeof PAGE_HANDLERS[p]!=='function'),destinations),[]);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  for(const p of additionalSpinozaPages){
+    await page.evaluate(p=>go(p),p);
+    const panel=page.locator('[data-a1-spinoza-cross-page="'+p+'"]');
+    await panel.waitFor();
+    assert.ok(await panel.getByRole('button',{name:'Spinoza · textes originaux',exact:true}).isVisible());
+    assert.ok(await panel.getByRole('button',{name:'Deleuze · deux commentaires',exact:true}).isVisible());
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  await page.evaluate(()=>go('author-spinoza'));
+  const network=page.locator('[data-a1-spinoza-network="author-spinoza"]');
+  await network.locator('[data-a1-spinoza-network-group="work"] > summary').click();
+  await network.locator('[data-a1-spinoza-network-entry="work-dr"] button').click();
+  const drSpinoza=page.locator('[data-a1-spinoza-cross-page="work-dr"]');
+  await drSpinoza.waitFor();
+  await drSpinoza.getByRole('button',{name:'Spinoza · textes originaux',exact:true}).click();
+  await page.locator('[data-a1-spinoza-network="author-spinoza"]').waitFor();
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
