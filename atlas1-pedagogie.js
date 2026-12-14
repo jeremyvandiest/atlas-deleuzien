@@ -6132,7 +6132,7 @@
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
     "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
     "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
-    "Carte-mère et lettres 1–12 annotées"
+    "Carte-mère et lettres 1–27 annotées"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14536,7 +14536,7 @@
       "13–27",
       "Oldenburg, Meyer, Balling, Blyenbergh",
       "Publication, imagination, mal et nécessité",
-      "À étudier"
+      "15 lettres annotées"
     ],
     [
       "1665–1666",
@@ -14694,6 +14694,156 @@
       "Éthique I.D8,I.8,12–15 sc.,21–23 ; II.D5 ; V.29",
       "Ne pas confondre éternité et temps indéfini, indivisibilité substantielle et indivisibilité de tous les modes, ni transformer le texte en théorie moderne des ensembles.",
       "https://www.caute.lautre.net/hyperspinoza/Lettre-12-Spinoza-a-Louis-Meyer-20-avril-1663"
+    ],
+    [
+      13,
+      "Spinoza → Oldenburg",
+      "17/27 juillet 1663",
+      "Les limites de la confirmation expérimentale",
+      "Spinoza reprend les objections de Boyle et distingue la compatibilité d'une observation avec une hypothèse de sa démonstration complète. Leur désaccord porte notamment sur les conditions connues de l'expérience et sur le statut de l'impossibilité du vide. Il annonce aussi l'édition de son exposé de Descartes.",
+      "Lettres 6,11,14,16 ; Principes de Descartes ; Éthique II.13 et physique",
+      "Une confirmation partielle ne valide pas toute la théorie ; le modèle physique historique ne doit pas être pris pour un résultat de la chimie actuelle.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-13-Spinoza-a-Oldenburg-17-27-juillet-1663"
+    ],
+    [
+      14,
+      "Oldenburg → Spinoza",
+      "31 juillet/10 août 1663",
+      "Publier et expérimenter",
+      "Oldenburg accueille le projet des Principes, encourage Spinoza à publier ses propres recherches et envisage l'anonymat. Il présente le programme expérimental de la Royal Society et une observation qui semble compliquer l'interprétation de la pression atmosphérique.",
+      "Lettres 13,16 ; TTP préface, XX",
+      "L'optimisme d'Oldenburg sur la liberté de publier ne constitue pas un diagnostic partagé par Spinoza ; les interprétations physiques restent discutées.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-14-Oldenburg-a-Spinoza-31-juillet-1663"
+    ],
+    [
+      15,
+      "Spinoza → Louis Meyer",
+      "3 août 1663",
+      "Distinguer exposition et adhésion",
+      "Spinoza demande de préciser dans la préface que ses démonstrations différentes de celles de Descartes répondent à un ordre géométrique propre, pas nécessairement à une volonté de réfutation. Il demande de supprimer une attaque personnelle et communique des corrections à imprimer.",
+      "Principes de Descartes, préface de Meyer ; lettre 24",
+      "L'ouvrage expose des thèses cartésiennes sans être une profession de foi de Spinoza ; distinguer la raison éditoriale des divergences doctrinales.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-15-Spinoza-a-Louis-Meyer-3-aout-1663"
+    ],
+    [
+      16,
+      "Oldenburg → Spinoza",
+      "4 août 1663",
+      "Une médiation entre deux méthodes",
+      "Oldenburg rapporte la réponse de Boyle : illustrer des principes mécaniques par des expériences n'est pas prétendre avoir épuisé la nature du phénomène. Il cherche une coopération entre la construction des principes et leur confrontation répétée à l'observation.",
+      "Lettres 6,11,13,14",
+      "La convergence alléguée par Oldenburg relève de son effort de médiation ; les divergences sur le vide et l'explication ne sont pas résolues.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-16-Oldenburg-a-Spinoza-4-aout-1663"
+    ],
+    [
+      17,
+      "Spinoza → Pierre Balling",
+      "20 juillet 1664",
+      "Imagination et présages",
+      "À un père endeuillé, Spinoza propose une explication naturelle des images auditives, en les comparant à une expérience de rêve au réveil. Il distingue les dispositions corporelles et les enchaînements de l'imagination associés à la pensée, puis envisage un pressentiment confus lié à l'union affective du père et du fils.",
+      "Éthique II.16–18, III.27 ; TTP I–II",
+      "Le texte avance une hypothèse de présage naturel, non une démonstration d'une faculté paranormale ; ne pas effacer sa difficulté au regard de l'Éthique ni lire les expressions de causalité comme un dualisme établi.",
+      "https://www.spinozaetnous.org/wiki/Lettre_17"
+    ],
+    [
+      18,
+      "Blyenbergh → Spinoza",
+      "12 décembre 1664",
+      "Dieu est-il cause du mal ?",
+      "À partir des Principes et des Pensées métaphysiques, Blyenbergh demande comment la causalité divine universelle peut s'accorder avec la faute. Si l'acte et sa détermination suivent de Dieu, pourquoi ne pas lui attribuer aussi le mal ?",
+      "Pensées métaphysiques II.6–9 ; lettres 19–23 ; Éthique I.29",
+      "L'objection utilise encore le vocabulaire de la création et du décret divins ; elle n'est pas la doctrine de Spinoza.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-18-G-de-Blyenbergh-a-Spinoza-12-decembre-1664"
+    ],
+    [
+      19,
+      "Spinoza → Blyenbergh",
+      "5 janvier 1665",
+      "Réalité de l'acte et privation",
+      "L'acte d'Adam suit de la causalité naturelle ; sa qualification comme mal ne désigne pas une réalité positive supplémentaire, mais la perte d'un état meilleur, considérée relativement à une norme de comparaison. Le langage biblique de l'ordre et de la sanction traduit des rapports causaux sous une forme accessible à l'imagination.",
+      "Éthique I appendice, II.35, IV préface ; TTP IV ; Deleuze, Philosophie pratique III",
+      "Nier un mal absolu ne nie ni la perte subie ni ses causes réelles. L'interprétation deleuzienne de la décomposition d'un rapport doit être identifiée comme telle.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-19-Spinoza-a-Blyenbergh-5-janvier-1665"
+    ],
+    [
+      20,
+      "Blyenbergh → Spinoza",
+      "16 janvier 1665",
+      "Comment perdre une perfection nécessaire ?",
+      "Blyenbergh oppose à la théorie de la privation un problème temporel : si chaque acte découle nécessairement de l'essence effective, comment un individu peut-il perdre un état meilleur ? Il demande aussi comment la responsabilité et l'espérance religieuse subsistent, en donnant à l'Écriture la priorité en cas de conflit avec sa raison.",
+      "Lettres 19,21 ; Éthique III.11, IV préface ; TTP XV",
+      "Prendre l'objection au sérieux : la différence entre nécessité causale et évaluation comparative doit être explicitée, pas seulement répétée.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-20-Blyenbergh-a-Spinoza-16-janvier-1665"
+    ],
+    [
+      21,
+      "Spinoza → Blyenbergh",
+      "28 janvier 1665",
+      "Privation, négation et critères de vérité",
+      "Spinoza distingue l'absence d'une propriété qu'on attribue à une nature par comparaison et la simple négation de ce qui ne lui appartient pas dans l'ordre causal considéré. La cécité comparée à une vision passée ou possible illustre la première. Il oppose aussi son refus du libre arbitre au modèle cartésien et constate le désaccord sur la norme de vérité.",
+      "Éthique II.35,48–49, IV préface ; lettres 19–20 ; TTP XV",
+      "La comparaison n'efface pas les besoins ou difficultés vécus ; l'exemple historique n'autorise aucun jugement sur la valeur des personnes aveugles. Distinguer l'exposé cartésien de la conviction propre de Spinoza.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-21-Spinoza-a-Blyenbergh-28-janvier-1665"
+    ],
+    [
+      22,
+      "Blyenbergh → Spinoza",
+      "19 février 1665",
+      "La nécessité rend-elle toutes les vies équivalentes ?",
+      "Blyenbergh reformule sa difficulté : si le juste et le criminel agissent selon la même nécessité divine, par quel critère distinguer leurs degrés de perfection ? Il interroge le motif de pratiquer la vertu et le sens d'un progrès éthique.",
+      "Lettres 20–21,23 ; Éthique IV.D1–2,IV.20–28,V.42",
+      "Ne pas déduire une égalité de valeur de l'identité du principe causal ; c'est précisément l'inférence contestée.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-22-Blyenbergh-a-Spinoza-19-fevrier-1665"
+    ],
+    [
+      23,
+      "Spinoza → Blyenbergh",
+      "13 mars 1665",
+      "Même nécessité, modes d'existence différents",
+      "Spinoza distingue l'acte positif, son évaluation et la disposition de l'agent. La comparaison de Néron et Oreste sert à montrer que la description extérieure d'un acte n'épuise pas sa qualification. La justice procède de la connaissance et du désir rationnel d'accorder à chacun ce qui lui revient, non de l'attente d'un salaire divin.",
+      "Éthique III.1–3, IV.23–28,37, V.42 ; Deleuze, Expression XV",
+      "La distinction ne disculpe pas les actes nuisibles : leurs effets et les dispositions des agents restent évaluables. Le critère de composition des rapports chez Deleuze est un prolongement interprétatif, non une citation de la lettre.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-23-Spinoza-a-Blyenbergh-13-mars-1665"
+    ],
+    [
+      24,
+      "Blyenbergh → Spinoza",
+      "27 mars 1665",
+      "L'objection devient une demande de système",
+      "Après une rencontre, Blyenbergh demande cinq éclaircissements : différence avec Descartes, réalité de l'erreur, absence de libre arbitre, statut de l'esprit et relation entre connaissance de Dieu et justice. Il demande ensuite les bases démonstratives de l'Éthique.",
+      "Lettres 15,21,23,27 ; Éthique II.11–13,35,48–49,IV.37,V.21–23",
+      "La décomposition de l'âme en pensées proposée ici est une interrogation de Blyenbergh, non une conclusion de Spinoza.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-24-Blyenbergh-a-Spinoza-27-mars-1665"
+    ],
+    [
+      25,
+      "Oldenburg → Spinoza",
+      "28 avril 1665",
+      "Les conditions matérielles de la circulation des savoirs",
+      "Après une interruption, Oldenburg reprend contact et évoque les travaux de Boyle et les observations microscopiques dont la circulation est freinée par la guerre. Il encourage encore Spinoza à rendre publiques ses recherches propres.",
+      "Lettres 14,16,26 ; TTP préface",
+      "La lettre documente les réseaux scientifiques et éditoriaux ; ne pas lui attribuer une proposition ontologique nouvelle.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-25-Oldenburg-a-Spinoza-28-avril-1665"
+    ],
+    [
+      26,
+      "Spinoza → Oldenburg",
+      "1665 (jour à collationner)",
+      "Observer avant de conclure",
+      "Spinoza évoque les livres de Boyle accessibles en latin, les échanges avec Huygens et les observations astronomiques. Il reproche à Descartes d'avoir proposé une explication précipitée de la configuration de Saturne.",
+      "Lettres 13–16,25 ; TRE §§ 19–29",
+      "La critique porte sur la relation entre observations, principes et préjugés ; ne pas présenter cette lettre comme un exposé achevé de l'astronomie.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-26-Spinoza-a-Oldenburg"
+    ],
+    [
+      27,
+      "Spinoza → Blyenbergh",
+      "3 juin 1665",
+      "L'ordre des problèmes et les limites du dialogue",
+      "Spinoza refuse de développer par lettre une part considérable de l'Éthique, dont les réponses supposent la métaphysique et la physique. Il inverse l'ordre proposé par son interlocuteur : les objections nouvelles exigent d'abord la compréhension de sa thèse sur la nécessité.",
+      "Lettres 18–24 ; Éthique I–II → III–V",
+      "La rupture de cet échange ne constitue pas une preuve de la doctrine ; elle indique les conditions argumentatives qui manquent et l'importance de l'architecture du système.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-27-Spinoza-a-Blyenbergh-3-juin-1665"
     ]
   ],
   "chains": [
@@ -14704,7 +14854,7 @@
     ],
     [
       "Les sciences de la nature",
-      "5 → 6 → 7 → 11 → 13 (à étudier)",
+      "5 → 6 → 7 → 11 → 13 → 16",
       "Distinguer observation, explication causale et hypothèse concurrente ; la controverse ne s'achève pas à la lettre 11."
     ],
     [
@@ -14716,6 +14866,26 @@
       "Infini et imagination",
       "12 → Éthique I.15 sc. ; II.D5 ; V.29",
       "Distinguer le mode de représentation d'une grandeur et le mode d'existence de ce qui est conçu."
+    ],
+    [
+      "Exposition cartésienne et pensée propre",
+      "13–15 → 21 → 24 → 27",
+      "La distinction éditoriale entre exposer et adhérer devient une condition de compréhension du débat."
+    ],
+    [
+      "Le mal comme problème causal",
+      "18 → 19 → 20 → 21",
+      "Distinguer réalité positive, privation comparative, négation et nécessité."
+    ],
+    [
+      "Évaluation sans tribunal divin",
+      "22 → 23 → 24 → 27",
+      "La causalité commune n'abolit pas la différence entre modes de vie ; la démonstration suppose les fondements de l'Éthique."
+    ],
+    [
+      "Imagination et vérité",
+      "17 → 19 → TTP I–IV",
+      "Une expérience imaginée, une hypothèse causale et une règle figurée dans un récit ne sont pas du même ordre."
     ]
   ],
   "labs": [
@@ -14734,20 +14904,58 @@
     [
       "12 · Infini, durée et mesure",
       "Distinguer une durée mesurée, une grandeur dont les variations ne se laissent pas épuiser par un nombre fini et l'éternité de la substance. Pourquoi la dernière ne s'obtient-elle pas en ajoutant des instants ?"
+    ],
+    [
+      "13–16 · Confirmer ou démontrer",
+      "Comparer une observation compatible avec deux hypothèses et une preuve qui permet de les départager ; préciser le rôle d'une hypothèse auxiliaire."
+    ],
+    [
+      "18–21 · Privation et réalité",
+      "Distinguer la cause positive d'une perte, l'état antérieur auquel on compare l'état présent et le jugement porté sur la perte. Reconstituer l'objection de Blyenbergh."
+    ],
+    [
+      "22–23 · Nécessité et évaluation",
+      "Deux conduites nécessaires peuvent avoir des effets opposés sur les capacités d'agir. Expliquer pourquoi l'absence de jugement divin n'implique pas l'indifférence éthique."
+    ],
+    [
+      "24–27 · Reconstruire l'ordre",
+      "Classer les cinq questions de Blyenbergh selon les parties de l'Éthique qui les éclairent ; distinguer le refus épistolaire d'une réfutation démonstrative."
+    ]
+  ],
+  "mal": [
+    [
+      "Ontologie",
+      "Lettres 18–21 ; Éthique I",
+      "La réalité d'un événement a des causes naturelles ; le mal n'est pas une substance supplémentaire."
+    ],
+    [
+      "Évaluation",
+      "Lettres 19–23 ; Éthique IV préface",
+      "Les changements de perfection et les rapports aux autres êtres peuvent être évalués, sans jugement transcendant."
+    ],
+    [
+      "Éthologie (Deleuze)",
+      "Philosophie pratique III ; Expression XV",
+      "La composition ou la décomposition des rapports est un opérateur de lecture des lettres ; ne pas le substituer aux formulations épistolaires."
+    ],
+    [
+      "Pratique",
+      "Lettre 23 ; Éthique IV.37, V.42",
+      "La justice et la béatitude se comprennent par les dispositions et la connaissance, pas comme récompense externe de l'obéissance."
     ]
   ]
 };
   function spinozaLettersPanel(){
     const d=spinozaLetters;
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini']];
-    const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+r[0]+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · Appuhn</a></p></div></details>';
-    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · premières lettres</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>r[0]>=a&&r[0]<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 13 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue']];
+    const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+r[0]+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–27</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>r[0]>=a&&r[0]<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 28 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():i===6?spinozaTPPanel():i===7?spinozaLettersPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
-    return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
+    return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial · périmètre Pléiade 2022</summary><div class="bodytext"><p>Six documents à étudier, en les distinguant des œuvres de Spinoza :</p><ol data-a1-spinoza-appendices><li>Inventaire après décès et bibliothèque (p. 1349–1368)</li><li>Préface de Jarig Jelles aux Opera posthuma (p. 1369–1389)</li><li>Index des Opera posthuma (p. 1390–1440)</li><li>Vie attribuée à Lucas (p. 1441–1455)</li><li>Préface de Sébastien Kortholt (p. 1456–1458)</li><li>Vie par Jean Colerus (p. 1459–1493)</li></ol><p>Appareil critique à confronter : introduction, chronologie, notices et notes p. 1495–1811, bibliographie p. 1813–1847, index. Les repères du sommaire ne constituent pas une lecture de ces pages. Au-delà du volume : variantes des éditions, lettres supplémentaires attestées, documents de réception, commentaires de Deleuze et lectures divergentes. Aucun statut complet avant vérification des sources.</p></div></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
   const spinozaTIEDeep=[
