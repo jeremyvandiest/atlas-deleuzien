@@ -17319,11 +17319,207 @@
     const body=central?'<p class="bodytext">Partir de la puissance naturelle, suivre la constitution du droit commun, distinguer la souveraineté effective de son titre et juger la qualité des institutions. Les comparaisons suivantes sont des repères situés, non une lecture exhaustive des autres œuvres.</p>'+spinozaPoliticalComparisons.map((_,i)=>comparison(i)).join('')+'<h4>Douze notions politiques</h4>'+spinozaPoliticalTerms.map(([n,ref,hook,guard])=>'<details class="a1kant-extra" data-a1-tp-term="'+safe(n)+'"><summary>'+safe(n)+' · '+safe(ref)+'</summary><div class="bodytext"><p>'+safe(hook)+'</p><p><b>Distinction :</b> '+safe(guard)+'</p>'+jump('glossary/'+encodeURIComponent(n),'Consulter la notion')+'</div></details>').join(''):'<p class="bodytext"><b>Repères :</b> '+safe(local[1])+'</p><p class="bodytext">'+safe(local[2])+'</p>'+local[3].map(comparison).join('');
     return '<section class="section-card" data-a1-tp-cross="'+safe(page)+'"><h3>Traité politique · '+safe(central?'Confrontations et notions':local[0])+'</h3>'+body+connections+returnLinks+'</section>';
   }
+
+  // V10.150 — Synthèse systématique à trois niveaux. Les chaînes sont éditoriales et référencées.
+  const spinozaSynthesisModules=[
+  [
+    "1 · Ontologie",
+    "Pourquoi aucune chose n’existe-t-elle isolément ?",
+    "Substance, attribut, mode, immanence, nécessité",
+    "Éthique I.D3–7,5–16,18,25,28–29,33 et appendice",
+    "Partir d’une chose singulière, par exemple un arbre : son existence dépend de causes que sa seule définition ne suffit pas à expliquer. Spinoza réserve le statut de substance à ce qui est en soi et se conçoit par soi ; un mode est en autre chose et se conçoit par cette autre chose.",
+    "Les propositions I.5–8 articulent substance, attribut et infinité ; I.11 affirme l’existence nécessaire de Dieu, I.14 l’unicité de la substance, I.15–18 la dépendance immanente des modes. I.28 inscrit chaque chose finie dans un ordre de causes finies, I.29 exclut la contingence de la nature. Cette série suppose les définitions et démonstrations, elle ne se déduit pas de la seule observation de l’arbre.",
+    "L’unité de substance n’efface ni la diversité des attributs ni les différences réelles entre modes. L’immanence n’est pas l’identité de chaque chose finie avec Dieu pris absolument. Le rejet de la finalité naturelle n’interdit pas aux humains de former des projets.",
+    "Court Traité I ; Pensées métaphysiques II ; lettres 12,34–36,50,73,83",
+    "Pourquoi l’arbre n’est-il pas une substance, sans être pour autant une illusion ?",
+    "Parce que son existence et sa conception dépendent d’autres réalités ; cette dépendance n’abolit pas la réalité positive de sa puissance déterminée."
+  ],
+  [
+    "2 · Épistémologie",
+    "Comment une idée peut-elle être vraie sans tout connaître ?",
+    "Idée, affection, imagination, adéquation, notions communes, intuition",
+    "Éthique II.D4,5–7,11–13,16–18,24–29,35,38–43,47–49",
+    "Le soleil continue à paraître proche même lorsque nous connaissons sa distance. La perception exprime la façon dont notre corps est affecté ; elle ne livre pas à elle seule une connaissance complète de la cause extérieure. L’image n’est donc pas une faute volontaire.",
+    "II.5–7 distingue l’ordre causal des idées et celui des corps sans rompre leur correspondance. II.11–13 situe l’esprit comme idée du corps existant. II.16–29 explique la connaissance partielle liée aux affections. II.38–40 établit la possibilité de notions communes adéquates ; II.40 sc.2 distingue imagination, raison et science intuitive. II.43 relie vérité et certitude ; II.48–49 récuse une volonté absolue distincte des idées.",
+    "Une idée adéquate n’exige pas l’omniscience. Les notions communes ne sont pas des images générales obtenues par simple abstraction. Le troisième genre ne se réduit ni à une intuition spontanée ni à une accumulation de connaissances du deuxième genre.",
+    "TRE §§ 30–38,50–80,94–98 ; Court Traité II ; lettres 17,51–60,63–66,70–72",
+    "Pourquoi savoir que le soleil est lointain ne supprime-t-il pas nécessairement son apparence ?",
+    "La connaissance corrige le jugement sur la cause de l’image, mais l’affection corporelle qui la produit peut persister (II.35 sc. ; IV.1 sc.)."
+  ],
+  [
+    "3 · Individuation",
+    "Qu’est-ce qui fait qu’un être reste lui-même en changeant ?",
+    "Rapport de mouvement et repos, individu composé, aptitude, conatus",
+    "Éthique II après 13, définition de l’individu, lemmes 4–7 ; III.4–8 ; IV.39",
+    "Un organisme échange constamment de la matière avec son milieu. Il ne reste pas le même parce que toutes ses parties demeurent identiques. Spinoza propose de penser sa cohésion par un rapport de communication des mouvements entre ses parties.",
+    "La petite physique de II après 13 définit un individu composé par l’union des corps selon un certain rapport. Les lemmes montrent comment des remplacements et variations peuvent préserver cette union. III.4–8 introduit le principe selon lequel une chose tend à persévérer dans son être ; le conatus est son essence actuelle, non un but ajouté de l’extérieur. IV.39 relie l’utile corporel à la conservation du rapport.",
+    "Le rapport physique et le conatus ne sont pas des synonymes : l’un décrit une forme de composition corporelle, l’autre une puissance actuelle qui vaut pour les choses singulières. Spinoza ne fournit pas une biologie moderne ni une déduction achevée de tous les corps depuis l’attribut Étendue (lettre 83).",
+    "Lettres 32,64,80–83 ; Éthique IV.38–39 ; TP II",
+    "Une personne reste-t-elle nécessairement identique parce que sa matière est la même ?",
+    "Non : la persistance d’un individu dépend de l’organisation des rapports. Spinoza envisage même en IV.39 sc. des transformations profondes sans mort au sens ordinaire."
+  ],
+  [
+    "4 · Affects",
+    "Pourquoi une connaissance vraie ne suffit-elle pas toujours à changer une conduite ?",
+    "Affection, affect, désir, joie, tristesse, passion, action",
+    "Éthique III.D1–3,1–3,6–11,14–18,27 ; IV.5–7,14–17",
+    "Une remarque peut déclencher de la colère ; elle rappelle parfois d’autres expériences, même lorsque son auteur n’avait pas l’intention qu’on lui prête. L’affect engage à la fois une modification de la puissance corporelle et l’idée de cette modification.",
+    "III.D1–2 distingue cause adéquate et cause partielle, action et passion. III.6–9 articule conatus et désir ; III.11 définit joie et tristesse comme passages. III.14–18 explique les associations et variations imaginatives ; III.27 traite l’imitation affective. IV.5–7 montre la force des causes extérieures et le fait qu’un affect ne peut être contrarié que par un affect contraire et plus fort. IV.14–17 explique les limites de la connaissance vraie prise isolément.",
+    "Une joie n’est pas nécessairement active ; une passion peut augmenter momentanément la puissance. Le conatus n’est ni un instinct biologique unique ni un choix conscient. Un affect n’est pas une émotion intérieure détachée du corps ; les idées adéquates ne garantissent pas la disparition immédiate des passions.",
+    "Court Traité II ; lettres 17–24,57–58,77–79",
+    "Si une personne comprend son affect et continue de l’éprouver, sa compréhension est-elle forcément fausse ?",
+    "Non : il faut distinguer la vérité d’une idée et la force affective des causes concurrentes. L’activité se construit par des rapports et des idées capables de modifier effectivement la situation."
+  ],
+  [
+    "5 · Éthique",
+    "Que signifie devenir libre dans une nature nécessaire ?",
+    "Utile, vertu, raison, liberté, éternité, béatitude",
+    "Éthique I.D7 ; IV préface,D8,18,24–28,35–37,67–73 ; V.2–10,20,23–36,42",
+    "Une personne qui modifie les conditions qui entretiennent sa colère ne sort pas de la causalité naturelle : elle participe autrement à cette causalité. Une connaissance de ses déterminations peut accroître sa capacité à agir.",
+    "IV.D8 identifie vertu et puissance ; IV.18–28 articule utile propre, raison et connaissance. IV.35–37 montre la convergence possible des utilités rationnelles. V.2–10 étudie les moyens de modifier les passions par la connaissance, les associations et l’organisation des affections. V.23–36 développe la question de l’éternité de l’esprit et de la connaissance intuitive ; V.42 distingue béatitude et récompense morale.",
+    "Liberté humaine graduelle et liberté absolue de Dieu ne sont pas identiques. La raison ne rend pas invulnérable. L’éternité n’est pas une durée infinie après la mort ; son rapport à l’individualité est une difficulté interprétative. Ne pas réduire la béatitude à un sentiment de bien-être ou à une technique thérapeutique.",
+    "TRE ouverture ; Court Traité II ; lettres 23,43,58,78",
+    "Pourquoi la béatitude ne récompense-t-elle pas la vertu ?",
+    "V.42 affirme leur identité : l’activité de connaissance n’est pas un prix extérieur obtenu après avoir renoncé aux désirs ; elle transforme les conditions de leur maîtrise."
+  ],
+  [
+    "6 · Politique et religion",
+    "Comment une liberté collective est-elle possible entre des êtres souvent passionnels ?",
+    "Droit naturel, puissance commune, souveraineté, institutions, foi, liberté de philosopher",
+    "TP I.1–6,II.3–17,III.2,V.2–6,VI–XI ; TTP VII,XIV–XX ; Éthique IV.35–37,73",
+    "Un groupe ne devient pas libre simplement parce que chacun reçoit une promesse de liberté. Il lui faut des institutions qui rendent la coopération possible malgré les divergences d’intérêts et les affects. L’exercice effectif d’un droit dépend des rapports de puissance.",
+    "TP II.3–5 rattache droit et puissance à la nature ; II.13–17 fait intervenir la puissance commune. III.2 définit le droit souverain par la puissance de la multitude ; V.2–6 demande ce qui rend un État stable et humainement vivable. Les chapitres VI–XI étudient des dispositifs propres à différents régimes. Dans le TTP, VII construit la méthode d’interprétation, XIV–XV distingue foi et philosophie, XVI–XX examine souveraineté et liberté de penser.",
+    "Le droit naturel n’est pas une approbation morale de toute violence. La puissance commune n’est pas la somme arithmétique des forces privées. L’État ne doit pas être conçu comme une âme individuelle agrandie. Les exclusions historiques du TP XI et l’inachèvement de la démocratie sont à conserver ; la justice et la charité de la foi ne sont pas une démonstration philosophique.",
+    "TTP ; TP ; lettres 30,47–50,67–79,84 ; grammaire hébraïque (notice)",
+    "Pourquoi l’autorisation officielle de philosopher ne garantit-elle pas sa pratique ?",
+    "La lettre 48 distingue la promesse et les contraintes possibles de son exercice. L’ordre politique doit être examiné à partir de ses conditions effectives, pas seulement de ses déclarations."
+  ]
+];
+  const spinozaSynthesisChains=[
+  [
+    "De la substance à la chose finie",
+    "I.D3–6 → I.11,14–15 → I.18,25,28–29",
+    "La substance n’est pas un individu parmi les autres ; chaque mode dépend de Dieu et les modes finis se déterminent dans un ordre causal fini.",
+    "Le passage exact aux configurations physiques reste une difficulté (lettre 83)."
+  ],
+  [
+    "Du corps à la constitution de l’esprit",
+    "II.5–7 → II.11–13 → II.16–18",
+    "L’esprit est l’idée du corps ; sa perception du monde passe par ses affections.",
+    "Ne pas décrire un transfert causal du corps vers l’esprit."
+  ],
+  [
+    "De la composition corporelle à la puissance",
+    "II après 13 ; III.4–8 ; IV.38–39",
+    "Les rapports de composition permettent de penser les conditions de persistance et les aptitudes d’un corps.",
+    "Raccord systématique entre séries, non déduction immédiate du conatus à partir des lemmes."
+  ],
+  [
+    "De l’imagination à la raison",
+    "II.16–29 → II.35 → II.38–40,43",
+    "La connaissance partielle n’est pas le dernier mot : certaines propriétés communes rendent possible l’adéquation.",
+    "La raison ne consiste pas simplement à effacer les images."
+  ],
+  [
+    "Du conatus aux affects primitifs",
+    "III.6–11 → III.14–18,27",
+    "Désir, joie et tristesse permettent d’expliquer associations, amour, haine et imitation.",
+    "Ne pas confondre joie et vertu ni tristesse et faute."
+  ],
+  [
+    "De la passion à une activité accrue",
+    "III.D1–3 ; IV.7,14–17 → V.2–10",
+    "La connaissance peut devenir une force effective dans l’organisation des affects.",
+    "La vérité seule ne supprime pas automatiquement les déterminations extérieures."
+  ],
+  [
+    "De l’utile propre à la coopération",
+    "IV.18–24 → IV.35–37,73 ; TP II.13–17",
+    "La raison fait comprendre l’utilité commune ; la politique organise aussi les hommes sous le régime des passions.",
+    "L’accord rationnel n’est pas un préalable historique à toute société."
+  ],
+  [
+    "De la connaissance à la béatitude",
+    "II.40 sc.2 ; V.23–36 → V.42",
+    "Le troisième genre et l’amour intellectuel de Dieu ouvrent le problème de l’éternité et de la liberté.",
+    "Ne pas assimiler éternité à survie temporelle de la mémoire."
+  ],
+  [
+    "Du droit naturel à la liberté publique",
+    "TP II–III,V ; TTP XVI–XX ; lettre 48",
+    "La puissance collective et les institutions rendent possible ou entravent la liberté effective.",
+    "Distinguer droit naturel, droit civil et évaluation du régime."
+  ],
+  [
+    "De l’interprétation à la séparation foi/philosophie",
+    "TTP VII → XIV–XV → XX ; lettre 75",
+    "Le sens historique d’un texte n’est pas sa vérité rationnelle ; foi et philosophie n’ont pas la même finalité.",
+    "Ne pas confondre obéissance religieuse et connaissance adéquate."
+  ]
+];
+  const spinozaSynthesisCases=[
+  [
+    "Une remarque déclenche de la colère",
+    "II.16–18 ; III.14–18 ; IV.7,14 ; V.3,10",
+    "Distinguer événement, image de l’intention, associations antérieures, variation de puissance, causes et moyens de recomposition.",
+    "Une interprétation alternative doit être éprouvée ; connaître une cause n’exige pas d’endurer une situation nuisible."
+  ],
+  [
+    "Un groupe s’organise autour d’un projet",
+    "IV.35–37 ; TP II.13–17,III.2,V",
+    "Distinguer convergence des intérêts, imitation des affects, règles de décision, puissance commune et conditions de stabilité.",
+    "Le groupe n’est pas nécessairement un individu au sens physique strict ; l’exemple est une analogie politique."
+  ],
+  [
+    "Une croyance circule comme une certitude",
+    "II.35,40 sc.2,43 ; lettres 51–56 ; TTP VII",
+    "Séparer ce qui a été perçu, ce qui a été rapporté, ce que l’on infère et ce qu’on peut établir par des raisons adéquates.",
+    "Le doute méthodique sur un récit n’implique pas que l’expérience du témoin soit inventée."
+  ]
+];
+  const spinozaSynthesisTensions=[
+  [
+    "Diversité des corps",
+    "Lettres 80–83",
+    "Le passage détaillé de l’Étendue aux corps reste non exposé ; éviter de compléter la physique par un schéma fictif."
+  ],
+  [
+    "Attributs inconnus et esprit fini",
+    "Lettres 63–66",
+    "L’unité de la substance et l’infinité des expressions ne signifient pas que chaque esprit perçoit tous les attributs."
+  ],
+  [
+    "Force de la raison",
+    "IV.14–17 ; V.20 sc.",
+    "L’activité humaine est limitée par les causes extérieures, même quand les idées vraies sont disponibles."
+  ],
+  [
+    "Éternité et individualité",
+    "V.23,29–36,39",
+    "La portée de l’éternité de l’esprit demeure discutée ; ne pas la transformer en doctrine simple de l’immortalité personnelle."
+  ],
+  [
+    "Démocratie et exclusions",
+    "TP XI.3–4 ; lettre 84",
+    "Le texte est interrompu ; ses exclusions historiques ne doivent être ni effacées ni présentées comme des conséquences incontestables de l’immanence."
+  ],
+  [
+    "Pluralité des registres du salut",
+    "TTP XV ; Éthique V ; lettres 73–79",
+    "Distinguer le salut par obéissance et la béatitude philosophique ; conserver la force des objections théologiques."
+  ]
+];
+  function spinozaSynthesisPanel(){
+    const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const modules=spinozaSynthesisModules.map((r,i)=>'<details class="a1kant-extra" data-a1-spinoza-synthesis-module="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir · situation :</b> '+safe(r[4])+'</p><p><b>Assimiler · articulation :</b> '+safe(r[5])+'</p><p><b>Approfondir · distinction et difficulté :</b> '+safe(r[6])+'</p><p><b>Textes :</b> '+safe(r[3])+' · '+safe(r[7])+'</p><details class="a1kant-question" data-a1-spinoza-synthesis-check><summary>'+safe(r[8])+'</summary><p class="bodytext">'+safe(r[9])+'</p></details></div></details>').join('');
+    const cases=spinozaSynthesisCases.map((r,i)=>'<details class="a1kant-extra" data-a1-spinoza-synthesis-case="'+i+'"><summary>'+safe(r[0])+'</summary><div class="bodytext"><p><b>Consigne :</b> '+safe(r[2])+'</p><p><b>Repères :</b> '+safe(r[1])+'</p><p><b>Limite :</b> '+safe(r[3])+'</p></div></details>').join('');
+    return '<section class="section-card" id="a1-spinoza-synthesis" data-a1-spinoza-synthesis><h3>Spinoza · comprendre le système entier</h3><div class="bodytext"><p>Problème directeur : comment un être fini, entièrement inscrit dans la nécessité de la nature, peut-il acquérir une puissance plus active et composer une vie commune ? Cette synthèse est une architecture pédagogique, pas un remplacement de l’ordre géométrique de l’Éthique. L’individuation est présentée après la connaissance pour la lisibilité ; dans l’Éthique II, les deux questions se construisent conjointement.</p><p>Première lecture : la carte-mère et les situations. Deuxième lecture : les articulations et les textes. Troisième lecture : reconstruire les chaînes, éprouver les distinctions et revenir aux œuvres. Les références I–V désignent les parties de l’Éthique, D les définitions, sc. les scolies.</p></div>'+table('Carte-mère du système',['Mouvement','Question','Concepts','Repères'],spinozaSynthesisModules.map(r=>r.slice(0,4)),'data-a1-spinoza-synthesis-map')+'<h4>Six mouvements · du premier accès à la lecture avancée</h4>'+modules+'<h4>Recomposer · dix articulations</h4>'+table('Chaînes argumentatives et raccords',['Problème','Repères','Articulation','Limite'],spinozaSynthesisChains,'data-a1-spinoza-synthesis-chain')+'<h4>Mettre la pensée à l’épreuve</h4>'+cases+'<h4>Ne pas fermer artificiellement le système</h4>'+table('Six difficultés de lecture',['Difficulté','Textes','Précaution'],spinozaSynthesisTensions,'data-a1-spinoza-synthesis-tension')+'<div class="bodytext"><p>Sources primaires : <a href="https://fr.wikisource.org/wiki/%C3%89thique_%28Appuhn%2C_1913%29" target="_blank" rel="noopener noreferrer">Éthique, Appuhn</a> · <a href="https://fr.wikisource.org/wiki/Trait%C3%A9_politique" target="_blank" rel="noopener noreferrer">Traité politique, Saisset</a> · <a href="https://fr.wikisource.org/wiki/Trait%C3%A9_th%C3%A9ologico-politique" target="_blank" rel="noopener noreferrer">Traité théologico-politique, Saisset</a>. Raccords aux lectures suivies existantes, non nouvelle collation de toutes les propositions.</p></div><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Approfondir dans les textes originaux</button><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Confronter aux commentaires de Deleuze</button></div></section>';
+  }
   function reviseSpinozaCorpus(page,html){
     if(page==='author-spinoza'){
       // Insertion après le dossier historique : préserve la carte-mère et ses ancrages.
-      html=html.replace('</main>',spinozaCorpusPanel()+'</main>');
-      html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Spinoza</button></p>'+b);
+      html=html.replace('</main>',spinozaSynthesisPanel()+spinozaCorpusPanel()+'</main>');
+      html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Spinoza</button> <button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-spinoza-synthesis\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Commencer par la grande synthèse</button></p>'+b);
     }
     if(page==='work-spinoza')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,b)=>a+'<p class="bodytext">Ce dossier réunit les deux commentaires de Deleuze. Pour lire les textes de Spinoza eux-mêmes : <button class="a1matrix-jump" type="button" onclick="go(\'author-spinoza\')">Corpus original dans le dossier auteur</button></p>'+b);
     if(page==='author-spinoza'||page==='work-spinoza'||spinozaCrossPages[page])html=html.replace('</main>',spinozaCrossPanel(page)+'</main>');
