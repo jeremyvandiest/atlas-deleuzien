@@ -6132,7 +6132,7 @@
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
     "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
     "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
-    "Carte-mère et lettres 1–27 annotées"
+    "Carte-mère et lettres 1–38 annotées"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14543,7 +14543,7 @@
       "28–38",
       "Bouwmeester, Oldenburg, Hudde, Van der Meer",
       "Méthode, science, tout et parties, Dieu",
-      "À étudier"
+      "11 lettres annotées"
     ],
     [
       "1667–1673",
@@ -14844,6 +14844,116 @@
       "Lettres 18–24 ; Éthique I–II → III–V",
       "La rupture de cet échange ne constitue pas une preuve de la doctrine ; elle indique les conditions argumentatives qui manquent et l'importance de l'architecture du système.",
       "https://www.caute.lautre.net/hyperspinoza/Lettre-27-Spinoza-a-Blyenbergh-3-juin-1665"
+    ],
+    [
+      28,
+      "Spinoza → Bouwmeester",
+      "juin 1665 (datation éditoriale)",
+      "Une œuvre en cours de transformation",
+      "Spinoza évoque leur projet de correspondance, sa santé et le travail du cercle d'amis. Il annonce un envoi de la troisième partie de sa philosophie allant approximativement jusqu'à la proposition 80. La longueur du travail l'oblige à renoncer à attendre son achèvement avant de le partager.",
+      "Éthique III–IV ; lettre 37",
+      "La partie III publiée ne compte que 59 propositions. La lettre atteste un état antérieur de rédaction, non la numérotation finale ; elle ne permet pas de reconstituer à elle seule le plan exact du manuscrit.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-28-Spinoza-a-Bouwmeester-juin-1665"
+    ],
+    [
+      29,
+      "Oldenburg → Spinoza",
+      "mi-septembre 1665 (Appuhn)",
+      "La recherche à l'épreuve de la guerre et de la peste",
+      "Oldenburg décrit l'interruption des échanges savants et la poursuite de recherches malgré ces conditions. Il demande à Spinoza de préciser le but de son travail sur la prophétie, les miracles et les anges. Il oppose aux conflits humains l'idéal d'une conduite rationnelle.",
+      "Lettre 30 ; TTP préface, I–II, VI ; Éthique IV.35",
+      "Le jugement d'Oldenburg sur le vice humain ne se confond pas avec le naturalisme de Spinoza. La demande révèle la genèse du TTP, non son contenu déjà achevé.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-29-Oldenburg-a-Spinoza-mi-septembre-1665"
+    ],
+    [
+      30,
+      "Spinoza → Oldenburg",
+      "1665 (avant le 12 octobre)",
+      "Comprendre au lieu de condamner : naissance du TTP",
+      "Les troubles politiques incitent Spinoza à enquêter sur la nature humaine plutôt qu'à la tourner en dérision. Il rapporte le jugement de désordre à la connaissance partielle des relations naturelles. Il annonce trois motifs du TTP : combattre les préjugés théologiques, répondre à l'accusation d'athéisme et défendre la liberté de philosopher.",
+      "TTP préface, XIV–XV, XX ; Éthique III préface ; TP I.4 ; lettre 32",
+      "Comprendre les causes d'un conflit n'interdit pas de juger ses effets ni d'agir pour les transformer. La lettre prépare le TTP ; sa transmission et ses passages manquants restent à collationner.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-30-Spinoza-a-Oldenburg"
+    ],
+    [
+      31,
+      "Oldenburg → Spinoza",
+      "12 octobre 1665",
+      "Deux demandes : totalité naturelle et publication",
+      "Oldenburg demande comment les parties de la Nature s'accordent avec leur ensemble. Il encourage le traité sur l'Écriture et la publication de la philosophie propre de Spinoza, mais suppose encore que celle-ci ne met pas en question Dieu et la Providence. Il interroge aussi le statut des règles cartésiennes du mouvement dans les Principes.",
+      "Lettres 15,30,32 ; Principes de Descartes ; TTP VI",
+      "L'approbation d'Oldenburg repose sur des présupposés théologiques qui ne sont pas ceux de Spinoza. La question du tout et des parties recevra sa réponse en 32.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-31-Oldenburg-a-Spinoza-12-octobre-1665"
+    ],
+    [
+      32,
+      "Spinoza → Oldenburg",
+      "20 novembre 1665",
+      "Tout et parties : le ver dans le sang",
+      "Un ensemble de corps forme un individu relativement à la compatibilité de leurs mouvements. Un ver hypothétique dans le sang percevrait des parties comme des ensembles autonomes, faute d'accéder aux relations plus vastes qui les déterminent. Le sang lui-même dépend du reste de l'organisme ; corps et esprit humains appartiennent à la Nature.",
+      "Éthique I.15,28 ; II.11–13 et physique ; lettre 12 ; Deleuze, Expression XII–XIV, Philosophie pratique VI",
+      "Le tout relatif n'est pas la substance : celle-ci n'est pas fabriquée par addition de parties indépendantes. La composition de rapports chez Deleuze prolonge la lecture du texte sans constituer une citation de cette lettre.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-32-Spinoza-a-Oldenburg-20-novembre-1665"
+    ],
+    [
+      33,
+      "Oldenburg → Spinoza",
+      "8 décembre 1665",
+      "L'ordre naturel est-il réellement un ordre ?",
+      "Oldenburg accepte l'idée d'une détermination réciproque des corps mais demande pourquoi elle ne constitue pas un ordre véritable. Il sollicite des précisions sur les divergences avec Descartes et Huygens, rapporte des observations expérimentales de seconde main et évoque une rumeur concernant le retour des Juifs dans leur patrie.",
+      "Lettres 30–32 ; Éthique I appendice ; II.13 et physique ; TTP III",
+      "La régularité des relations causales et l'ordre finalisé pour un observateur ne sont pas identiques. Les observations et la rumeur rapportées ne sont pas validées par Spinoza ; les distinguer de faits établis.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-33-Oldenburg-a-Spinoza-8-decembre-1665"
+    ],
+    [
+      34,
+      "Spinoza → Hudde",
+      "7 janvier 1666",
+      "Pourquoi une pluralité exige une cause extérieure",
+      "Une définition vraie détermine une nature, pas le nombre de ses exemplaires. Expliquer pourquoi vingt individus existent demande donc des causes supplémentaires. Spinoza applique ce raisonnement à l'être dont la nature implique l'existence : une pluralité d'êtres de ce type contredirait leur existence par soi.",
+      "Éthique I.D1,3,6 ; I.8 sc.2,11,14 ; lettre 50",
+      "L'argument suppose ses prémisses sur définition, existence et causalité ; il ne consiste pas simplement à compter Dieu comme un objet parmi d'autres.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-34-Spinoza-a-Hudde-7-janvier-1666"
+    ],
+    [
+      35,
+      "Spinoza → Hudde",
+      "10 avril 1666",
+      "Les propriétés de l'existence nécessaire",
+      "Spinoza déduit de l'existence par soi l'éternité, la simplicité, l'infinité, l'indivisibilité et l'absence de déficience. Il ajoute un argument de puissance : l'être absolument parfait ne saurait avoir moins de puissance d'exister qu'un être parfait dans un genre seulement. Il conclut que Dieu seul existe par soi.",
+      "Éthique I.8,11–14,34 ; lettre 36",
+      "L'étape qui relie perfection et puissance d'exister est une prémisse argumentative décisive, non une simple évidence logique. L'infinité n'est pas une grandeur sans fin.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-35-Spinoza-a-Hudde-10avril-1666"
+    ],
+    [
+      36,
+      "Spinoza → Hudde",
+      "mi-juin 1666",
+      "Infini dans son genre et absolument infini",
+      "Hudde envisage des réalités différentes, pensée et étendue, qui existeraient séparément par elles-mêmes. Spinoza répond que l'absence d'une propriété étrangère à un genre n'est pas un défaut de ce genre ; l'être absolument infini doit cependant comprendre toute perfection exprimée par l'être. Les attributs expriment donc Dieu sans former plusieurs substances. La lettre aborde ensuite un calcul d'optique.",
+      "Éthique I.D2,4,6 ; I.10 sc.,14 ; Expression I–IV",
+      "Distinguer différence réelle des attributs et séparation substantielle. La démonstration dépend du sens de l'absolument infini ; l'optique est un autre objet de la lettre.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-36-Spinoza-a-Hudde-mi-juin-1666"
+    ],
+    [
+      37,
+      "Spinoza → Bouwmeester",
+      "10 (?) juin 1666",
+      "La méthode comme exercice de l'entendement",
+      "Une idée claire et distincte peut engendrer une autre idée claire et distincte. La méthode consiste à connaître les lois de l'entendement et à distinguer les idées vraies des productions de l'imagination et de la mémoire. Spinoza juge une connaissance descriptive initiale suffisante pour commencer ; la recherche exige ensuite une pratique assidue, un but et une règle de vie.",
+      "TRE §§ 17,30–48,50–90,106–110 ; Éthique II.40–43 ; lettre 28",
+      "L'autonomie de l'entendement ne signifie pas que l'esprit existe indépendamment du corps ou que la méthode garantisse toute opinion. Le hasard désigne ici des causes inconnues, non une rupture de la nécessité.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-37-Spinoza-a-Bouwmeester-10-juin-1666"
+    ],
+    [
+      38,
+      "Spinoza → Van der Meer",
+      "1er octobre 1666",
+      "L'équité d'un jeu et la proportion des chances",
+      "Pour rendre équitable un jeu où les chances sont inégales, Spinoza rapporte les mises aux chances de gain et de perte. Il analyse ensuite une situation comportant plusieurs conjectures et montre comment comparer les espérances. C'est un exercice de raisonnement proportionnel appliqué à un problème déterminé.",
+      "Lettre 12 (mesure, contraste) ; Éthique II.40 sc.2 (raccord éditorial)",
+      "L'espérance mathématique dans ce problème ne se confond pas avec l'affect d'espoir de l'Éthique III. Il ne s'agit pas d'une théorie générale du hasard ni d'un conseil de jeu.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-38-Spinoza-a-van-der-Meer-1er-octobre-1666"
     ]
   ],
   "chains": [
@@ -14886,6 +14996,26 @@
       "Imagination et vérité",
       "17 → 19 → TTP I–IV",
       "Une expérience imaginée, une hypothèse causale et une règle figurée dans un récit ne sont pas du même ordre."
+    ],
+    [
+      "Genèse du Traité théologico-politique",
+      "28 → 29 → 30 → 31",
+      "Le travail sur l'Éthique se poursuit tandis que la défense publique de la philosophie devient un problème propre."
+    ],
+    [
+      "Parties, totalité et individu",
+      "30 → 31 → 32 → 33",
+      "L'ordre causal ne doit pas être confondu avec une finalité ; les ensembles relatifs dépendent de relations plus vastes."
+    ],
+    [
+      "Unicité et attributs",
+      "34 → 35 → 36",
+      "Trois arguments complémentaires : nombre et cause, existence nécessaire et perfection, distinction des attributs sans pluralité de substances."
+    ],
+    [
+      "Méthode et exercice",
+      "28 → 37 → TRE §§ 17,30–48",
+      "Le travail de pensée s'inscrit dans une règle de vie ; distinguer puissance de l'entendement et simple succession des images."
     ]
   ],
   "labs": [
@@ -14920,6 +15050,22 @@
     [
       "24–27 · Reconstruire l'ordre",
       "Classer les cinq questions de Blyenbergh selon les parties de l'Éthique qui les éclairent ; distinguer le refus épistolaire d'une réfutation démonstrative."
+    ],
+    [
+      "28–31 · Une œuvre et sa situation",
+      "Identifier ce qui relève de l'état de rédaction de l'Éthique, des obstacles historiques et des trois motifs explicites du TTP. Ne pas déduire de ces lettres un calendrier complet."
+    ],
+    [
+      "32–33 · Individu et milieu",
+      "Choisir un ensemble composé, par exemple un organisme. Distinguer sa cohésion interne, ses échanges extérieurs et le point de vue limité d'une de ses parties. Pourquoi la substance n'est-elle pas un organisme géant ?"
+    ],
+    [
+      "34–36 · Refaire la démonstration",
+      "Distinguer la définition du triangle de la raison pour laquelle plusieurs triangles existent. Reconstruire les prémisses supplémentaires qui permettent à Spinoza de conclure à l'unicité de Dieu ; indiquer où Hudde objecte."
+    ],
+    [
+      "37–38 · Deux sens de la méthode",
+      "Expliquer le passage de la connaissance descriptive à la connaissance des lois de l'entendement. Distinguer ensuite le calcul de l'espérance d'un affect d'espoir."
     ]
   ],
   "mal": [
@@ -14948,9 +15094,9 @@
   function spinozaLettersPanel(){
     const d=spinozaLetters;
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue']];
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel']];
     const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+r[0]+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
-    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–27</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>r[0]>=a&&r[0]<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 28 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–38</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>r[0]>=a&&r[0]<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 39 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
