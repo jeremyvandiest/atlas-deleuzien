@@ -6124,7 +6124,7 @@
     "Comment concevoir des institutions pour des humains tels qu’ils sont ?",
     "Saisset 1861 · texte par chapitres",
     "https://fr.wikisource.org/wiki/Traité_politique",
-    "Carte-mère, préface et 182 articles (I–VIII) annotés"
+    "Carte-mère, préface et 211 articles (I–XI) annotés ; texte inachevé"
   ],
   [
     "Correspondance",
@@ -12613,12 +12613,12 @@
     [
       "VIII–X",
       "Aristocratie : organisation, variantes et stabilité",
-      "VIII : 49 articles annotés ; IX–X à étudier"
+      "VIII–X : 74 articles annotés"
     ],
     [
       "XI",
       "Démocratie (texte inachevé)",
-      "À étudier"
+      "XI : 4 articles annotés ; texte interrompu"
     ]
   ],
   "preface": [
@@ -12991,6 +12991,36 @@
       "Territoire et liberté",
       "VIII.42–49 → III.9–10 ; TTP XX",
       "La participation territoriale, le statut des agents, les cultes et l'enseignement montrent les limites et possibilités du régime."
+    ],
+    [
+      "Unité pluricentrique",
+      "IX.1–6 → II.13–17",
+      "Une union politique compose des puissances locales sans réduire toutes les décisions à un seul centre."
+    ],
+    [
+      "Conflit et intelligence commune",
+      "IX.6–15 → VIII.35–36",
+      "Les procédures et la pluralité des intérêts peuvent produire une solution nouvelle ; elles ne rendent pas tous les conflits utiles."
+    ],
+    [
+      "Correction compatible avec le régime",
+      "X.1–3 → VIII.20–28",
+      "La conservation demande des contrôles effectifs et continus qui ne dénaturent pas le régime qu'ils protègent."
+    ],
+    [
+      "Affects et conservation",
+      "X.4–10 → Éthique IV.7 ; TP I.6,V.4–6",
+      "Les lois s'appuient sur les affects communs autant que sur la raison ; la crise éprouve ces supports."
+    ],
+    [
+      "Critère démocratique",
+      "XI.1–3 → VIII.1,14",
+      "La différence de régime porte sur le mode d'accès au corps souverain, pas seulement sur le nombre de gouvernants."
+    ],
+    [
+      "Exclusions et inachèvement",
+      "XI.3–4 → II.9–11 (tension éditoriale)",
+      "La dépendance instituée peut être naturalisée à tort ; le texte s'interrompt avant de développer l'architecture démocratique."
     ]
   ],
   "labs": [
@@ -13097,6 +13127,30 @@
     [
       "VIII.44–49 : savoir et liberté",
       "Comparer l'autorité officielle et l'autorité issue de l'expérience administrative. Puis distinguer liberté d'expression, culte public, accès au pouvoir et liberté d'enseigner."
+    ],
+    [
+      "IX.2–6 : unité et autonomie",
+      "Dessiner les affaires propres à trois villes et les affaires communes. Distinguer une alliance réversible d'un État uni et la majorité des villes de la représentation proportionnelle."
+    ],
+    [
+      "IX.14–15 : délibération",
+      "Reconstruire un désaccord qui produit une proposition nouvelle ; préciser les conditions qui empêchent la confrontation de se transformer en domination."
+    ],
+    [
+      "X.1–3 : corriger sans détruire",
+      "Comparer un correcteur exceptionnel et une fonction de contrôle continue. Identifier le risque de concentration et l'objection possible au contrôle permanent."
+    ],
+    [
+      "X.4–10 : trois registres",
+      "Distinguer sanction, orientation des affects et action rationnelle. Pourquoi la terreur collective représente-t-elle un test difficile pour toute règle durable ?"
+    ],
+    [
+      "XI.1–3 : qui participe ?",
+      "Comparer une assemblée nombreuse par cooptation et une plus petite dont l'accès est fixé par la loi. Expliquer le critère de Spinoza et ses différences avec l'usage moderne."
+    ],
+    [
+      "XI.4 : tester une inférence",
+      "Distinguer l'observation d'une dépendance, l'hypothèse de son origine institutionnelle et l'affirmation d'une faiblesse naturelle. Qu'est-ce que le texte permet réellement de conclure ? Ne pas inventer la suite manquante."
     ]
   ],
   "third": [
@@ -14167,13 +14221,306 @@
       "Spinoza oppose aux académies qui contraignent les esprits la possibilité d'enseigner publiquement sous sa propre responsabilité, dans un État libre.",
       "Il annonce un traitement plus ample qu'il n'a pas achevé ici ; ne pas en déduire une théorie complète de l'éducation publique."
     ]
+  ],
+  "ninth": [
+    [
+      1,
+      "Comparer deux aristocraties",
+      "VIII.8,42 ; IX.4–6",
+      "Spinoza préfère un État dont plusieurs villes participent à la souveraineté. Il reprend les règles du chapitre VIII pour distinguer celles qui restent valides de celles qui supposent une capitale unique.",
+      "Ce jugement compare deux architectures aristocratiques, non l'aristocratie à toute démocratie possible."
+    ],
+    [
+      2,
+      "Interdépendance des villes",
+      "II.9,13–17 ; IX.4",
+      "Chaque ville doit dépendre des autres pour sa conservation, et sa séparation doit affaiblir l'ensemble. L'unité repose ainsi sur des relations réciproques effectives.",
+      "Distinguer interdépendance mutuelle et dépendance unilatérale ; l'autonomie n'est pas l'isolement."
+    ],
+    [
+      3,
+      "Le problème du lieu souverain",
+      "VIII.9–16 ; IX.5–6",
+      "Les règles de recrutement du patriciat restent en grande partie les mêmes. En revanche, réunir constamment le conseil suprême dans une ville recréerait une capitale de fait ; le déplacer sans cesse pose des difficultés pratiques.",
+      "La distribution territoriale d'un pouvoir ne se réduit pas à l'adresse de ses institutions."
+    ],
+    [
+      4,
+      "Union, non simple alliance",
+      "II.4,13–17 ; III.16 ; IX.5",
+      "Les villes doivent former un seul État tout en conservant une capacité propre dans leur juridiction. Leur poids dans l'ensemble dépend de leur puissance relative. Sénat et magistrature rendent cette union effective.",
+      "Spinoza distingue l'égalité relative des citoyens et la puissance inégale des villes ; ne pas assimiler son modèle au fédéralisme contemporain."
+    ],
+    [
+      5,
+      "Deux échelles de décision",
+      "VIII.38 ; IX.4,6",
+      "Chaque conseil local dispose des affaires de sa ville ; le Sénat commun traite les affaires de l'ensemble et tranche les différends entre villes, faute d'une capitale souveraine.",
+      "L'autonomie locale n'est pas un droit de se soustraire à toute décision commune."
+    ],
+    [
+      6,
+      "Ratification et représentation",
+      "VIII.17,30,33–34 ; IX.5",
+      "Les réformes communes peuvent être proposées par le Sénat puis ratifiées par la majorité des villes. Les sièges de sénateurs et de juges sont distribués en proportion du nombre de patriciens de chaque ville.",
+      "Distinguer majorité des villes pour la ratification et représentation proportionnelle dans les organes communs."
+    ],
+    [
+      7,
+      "Charges communes et représentation",
+      "VIII.9 ; IX.6",
+      "Le texte applique le rapport entre contribution collective et droit de désigner des responsables aux obligations de défense des villes.",
+      "Il s'agit d'une prescription historique d'organisation politique, non d'une recommandation militaire contemporaine."
+    ],
+    [
+      8,
+      "Deux niveaux de fiscalité",
+      "IX.4–6",
+      "Le Sénat répartit les dépenses communes entre villes selon leurs ressources ; les autorités locales décident de la manière de lever leur part auprès des habitants.",
+      "La distinction entre contribution des villes et impôt sur les personnes n'assure pas à elle seule une répartition équitable."
+    ],
+    [
+      9,
+      "Un siège commun sans capitale souveraine",
+      "VIII.31 ; IX.3–6",
+      "Les dispositions du Sénat et de la magistrature restent largement applicables. Leur lieu de réunion peut être distinct des villes qui détiennent le suffrage, sans imposer de rassemblements fréquents de tous les patriciens.",
+      "Les liens économiques entre villes restent à préciser ; le lieu administratif ne doit pas devenir un centre de souveraineté autonome."
+    ],
+    [
+      10,
+      "Contrôle local et commun",
+      "VIII.20–28 ; IX.5",
+      "Les syndics surveillent les institutions dans chaque juridiction. Certains siègent aussi auprès du Sénat commun sans voter, pour garantir les règles de l'ensemble ; les petites villes peuvent recourir à des juges adjoints ou au conseil commun.",
+      "Distinguer compétence de surveillance et pouvoir de décision, ainsi que l'échelle locale et l'échelle commune."
+    ],
+    [
+      11,
+      "Le secret dépend de la taille de l'assemblée",
+      "VIII.27,36 ; IX.5",
+      "Dans un conseil peu nombreux, un vote prétendument secret peut être deviné et exploité. Spinoza préfère alors un vote ouvert ; la procédure dépend des conditions effectives de la délibération.",
+      "Ne pas généraliser cette prescription à toute élection ni confondre publicité et absence de pression."
+    ],
+    [
+      12,
+      "Justice et recours",
+      "VIII.37–41 ; IX.4–5",
+      "Chaque conseil nomme ses juges, mais un recours devant le tribunal suprême commun est prévu, sous réserve d'exceptions définies par le texte.",
+      "Le recours commun limite l'autonomie judiciaire locale sans établir une séparation moderne des pouvoirs."
+    ],
+    [
+      13,
+      "Les limites de l'union",
+      "IX.2,5–6",
+      "Les villes non autonomes sont rattachées à des juridictions existantes. Pour les villes conquises, Spinoza oppose une intégration bienveillante à des solutions de colonisation et de destruction de la population.",
+      "Ces prescriptions violentes sont inacceptables comme normes contemporaines ; ne pas confondre la liberté des villes souveraines avec celle de tous les habitants."
+    ],
+    [
+      14,
+      "Le conflit peut produire une invention",
+      "I.6 ; VIII.2 ; IX.6 ; Éthique IV.35–37",
+      "Le désir de chaque ville d'accroître son poids peut encourager l'élargissement du patriciat et la recherche du soutien populaire. La confrontation des avis peut faire émerger une solution que nul n'avait envisagée. Le récit hollandais attribue l'échec à la constitution, non à la délibération seule.",
+      "L'intérêt local ne devient pas automatiquement intérêt commun ; la comparaison historique est celle de Spinoza, pas une vérification indépendante."
+    ],
+    [
+      15,
+      "Une liberté plus largement distribuée",
+      "IX.3–6,14 ; VIII.42",
+      "Plusieurs centres de pouvoir rendent plus difficile la captation de l'ensemble par un seul et étendent la liberté au-delà de la capitale. Le bien des autres villes ne dépend plus seulement de leur utilité pour celle-ci.",
+      "La liberté est plus largement répartie dans le modèle, sans devenir universelle : le patriciat demeure souverain."
+    ]
+  ],
+  "tenth": [
+    [
+      1,
+      "Renouveler sans dénaturer",
+      "IV.6 ; VIII.19–25 ; Machiavel, Discours III.1",
+      "Spinoza reprend le problème machiavélien du retour aux principes lorsque les défauts s'accumulent. Il refuse cependant qu'un remède transforme périodiquement l'aristocratie en pouvoir personnel absolu : cela crée de nouvelles rivalités et fragilise les lois.",
+      "Le retour aux principes n'est pas un retour nostalgique aux origines ; il faut des moyens compatibles avec la constitution."
+    ],
+    [
+      2,
+      "La correction comme fonction permanente",
+      "VIII.20–28 ; IX.10",
+      "Le conseil des syndics exerce une fonction de correction continue, sans faire d'un individu le maître temporaire de l'État. Les incompatibilités de charges et la décision collective visent à séparer contrôle et appropriation du pouvoir.",
+      "L'efficacité des garanties est l'objet de l'argument de Spinoza ; elle n'est pas démontrée pour toute institution réelle."
+    ],
+    [
+      3,
+      "Pourquoi les tribuns ne suffisent pas",
+      "X.2 ; VIII.20",
+      "L'exemple romain sert à opposer la permanence nominale d'une charge à son pouvoir effectif de contrôler les plus puissants. Le soutien populaire seul pouvait laisser les tribuns dépendants de rapports conflictuels.",
+      "L'histoire romaine est mobilisée comme argument par Spinoza ; elle ne vaut pas collation historique."
+    ],
+    [
+      4,
+      "Les limites de la sanction",
+      "V.4–6 ; X.5–6",
+      "Les syndics peuvent faire respecter les règles constitutives, mais ne peuvent pas supprimer tous les comportements qui dégradent la vie publique en temps de paix. La conformité légale et la conservation des dispositions civiques sont distinctes.",
+      "Les jugements du texte sur les mœurs et les usages étrangers ne doivent pas être repris comme des vérités universelles."
+    ],
+    [
+      5,
+      "L'interdiction peut nourrir le désir",
+      "Éthique III.27,31 ; IV.7 ; X.4,6",
+      "Les lois somptuaires cherchent à supprimer des excès dont le seuil varie selon les situations. Elles peuvent encourager le contournement et accroître l'attrait de ce qu'elles interdisent.",
+      "Ce mécanisme ne signifie pas que toute interdiction soit contre-productive ; le passage concerne certaines pratiques et passions."
+    ],
+    [
+      6,
+      "Agir sur les conditions plutôt que moraliser",
+      "I.5–6 ; VIII.14,24,47 ; Éthique IV.7",
+      "Spinoza propose de faire jouer les intérêts et les passions ordinaires de telle sorte que les conduites servent davantage la cité, même sans sagesse préalable.",
+      "Un comportement utile motivé par l'ambition ou l'argent n'est pas identique à une action rationnelle ; examiner aussi les incitations perverses."
+    ],
+    [
+      7,
+      "Adapter les lois à leur milieu",
+      "VIII.25,47 ; X.6",
+      "Le statut matériel et symbolique des patriciens doit orienter leur conduite ; d'autres lois peuvent être élaborées selon les conditions locales. Le but est que les devoirs soient accomplis avec moins de contrainte directe.",
+      "Les critères de richesse et de distinction du rang sont historiquement et socialement situés."
+    ],
+    [
+      8,
+      "Crainte, récompenses et liberté commune",
+      "V.4–6 ; Éthique V.42 ; X.7",
+      "La peur peut empêcher certains vices sans susciter l'activité vertueuse. Les distinctions extraordinaires récompensant la vertu risquent de devenir des privilèges héréditaires et de défaire l'égalité requise pour la liberté commune.",
+      "Distinguer le sentiment de vivre à son gré, la liberté civile et la liberté rationnelle ; la critique des récompenses n'abolit pas toute reconnaissance publique."
+    ],
+    [
+      9,
+      "La conservation par des causes internes",
+      "IV.4–6 ; Éthique III.6–7 ; X.10",
+      "Une constitution ne se conserve pas par la seule raison abstraite : ses lois doivent être soutenues par la raison et les affects communs. Spinoza en tire une thèse de durée indéfinie sous certaines conditions.",
+      "L'éternité institutionnelle dont il est question n'est pas l'éternité métaphysique de l'Éthique I.D8."
+    ],
+    [
+      10,
+      "La crise comme épreuve de la constitution",
+      "VIII.9,25 ; Éthique IV.7 ; X.9",
+      "Spinoza admet que la terreur peut submerger d'autres affects et défaire les habitudes légales. Il répond que la pluralité des puissances et les garanties constitutionnelles de son modèle devraient permettre un retour aux lois, sauf cause extérieure inévitable.",
+      "La conclusion très forte sur l'indestructibilité par les causes internes reste une thèse argumentée, non une certitude empirique ; la frontière entre causes internes et externes mérite examen."
+    ]
+  ],
+  "eleventh": [
+    [
+      1,
+      "Un droit d'accès défini par la loi",
+      "II.17 ; VIII.1,14 ; XI.2",
+      "Dans l'aristocratie l'admission dépend de la cooptation ; dans la démocratie le droit de participer résulte de conditions légales préétablies, sans devoir obtenir la faveur du conseil souverain. Spinoza la qualifie de gouvernement entièrement absolu.",
+      "Le terme absolu concerne ici la souveraineté, non le pouvoir sans limites naturelles ; il ne signifie pas non plus suffrage universel moderne."
+    ],
+    [
+      2,
+      "Plusieurs démocraties possibles",
+      "XI.1,3 ; VIII.12–16",
+      "Des critères légaux d'âge, de naissance ou de fortune pourraient produire une démocratie dont l'assemblée est moins nombreuse qu'une aristocratie. Le critère de distinction est le mode d'accès, non le seul effectif. La cooptation prétendument méritocratique reste exposée aux passions.",
+      "La définition est plus large que la démocratie contemporaine ; ne pas prendre les exemples de critères légaux pour des prescriptions définitives."
+    ],
+    [
+      3,
+      "Le périmètre du corps souverain",
+      "II.9–11 ; XI.1–2,4",
+      "Le régime que Spinoza entend étudier réserve la participation à ceux qui relèvent des lois de leur patrie, sont juridiquement indépendants et satisfont à ses critères de conduite. Il exclut explicitement étrangers, femmes, esclaves, mineurs sous tutelle et certaines personnes condamnées ou jugées infâmes.",
+      "L'indépendance juridique est ici historiquement déterminée ; ne pas présenter cette restriction comme une conséquence nécessaire du droit naturel."
+    ],
+    [
+      4,
+      "Une naturalisation contestable de l'inégalité",
+      "XI.3 ; I.4 ; Éthique III préface ; II.9–11 du TP",
+      "Spinoza demande si la subordination des femmes est naturelle ou instituée, puis invoque la domination masculine observée et les passions des hommes pour conclure à leur exclusion. Le raisonnement passe d'une situation sociale à une prétendue incapacité naturelle.",
+      "L'observation d'une domination ne démontre pas une infériorité naturelle : elle peut résulter de l'éducation et des institutions. Cette objection éditoriale utilise la distinction que Spinoza ouvre lui-même, sans lui attribuer une conclusion égalitaire absente du texte. Le traité s'interrompt ici."
+    ]
+  ],
+  "overview": [
+    [
+      "I–II",
+      "Pourquoi une cité ?",
+      "Les individus réels sont affectés, interdépendants et capables de composer leurs puissances. Le droit commun naît de cette composition, non d'une volonté extérieure à la Nature."
+    ],
+    [
+      "III–V",
+      "Qu'est-ce qu'un bon État ?",
+      "La souveraineté dépend des puissances qu'elle organise ; elle ne peut supprimer leurs conditions d'existence. La qualité de l'État se mesure à la vie et à la concorde, pas au seul silence."
+    ],
+    [
+      "VI–VII",
+      "Monarchie",
+      "Un seul titulaire ne peut gouverner seul ; le conseil, les règles de succession et les médiations rendent possible une direction moins dépendante des passions momentanées."
+    ],
+    [
+      "VIII–IX",
+      "Aristocratie",
+      "Une assemblée survit à ses membres ; des organes distincts et plusieurs centres territoriaux peuvent limiter la captation. La souveraineté reste toutefois réservée au patriciat."
+    ],
+    [
+      "X",
+      "Conservation",
+      "Le régime doit pouvoir corriger ses défauts sans se dénaturer, en s'appuyant sur les affects et la raison plutôt que sur la seule sanction."
+    ],
+    [
+      "XI",
+      "Démocratie",
+      "L'accès au corps souverain découle de conditions légales et non d'une cooptation. Les exclusions explicites et l'interruption du texte interdisent d'en faire une théorie achevée de la démocratie universelle."
+    ]
+  ],
+  "regimes": [
+    [
+      "Monarchie (VI–VII)",
+      "Un roi, dans une constitution qui organise sa dépendance envers la multitude",
+      "Conseil, règles fondamentales, succession",
+      "Confusion du titre avec la puissance réelle ; entourage et impulsions du souverain"
+    ],
+    [
+      "Aristocratie (VIII–X)",
+      "Patriciens admis par élection du conseil",
+      "Renouvellement, syndics, Sénat ; éventuellement plusieurs villes",
+      "Fermeture du corps souverain et exclusion politique du peuple"
+    ],
+    [
+      "Démocratie (XI)",
+      "Citoyens remplissant les conditions légales",
+      "Accès de droit au conseil et aux fonctions ; suite non rédigée",
+      "Exclusions explicites ; architecture et conservation non développées"
+    ]
+  ],
+  "distinctions": [
+    [
+      "Droit naturel / droit civil / utile",
+      "II.3–5,18–23 ; V.1",
+      "La capacité effective, la qualification juridique et le jugement rationnel d'une action sont trois registres différents."
+    ],
+    [
+      "Pouvoir nominal / puissance réelle",
+      "III.2,8–9 ; VI.5 ; VIII.4",
+      "Le titre ne suffit pas à garantir l'obéissance ; les relations qui rendent l'action possible sont déterminantes."
+    ],
+    [
+      "Paix / simple absence de guerre",
+      "V.4–6",
+      "Le silence produit par la peur ne prouve pas une concorde active."
+    ],
+    [
+      "Conservation / qualité",
+      "V.1–5 ; VI.4 ; X.9–10",
+      "Une forme peut durer sans être bonne ; la conservation par sa propre constitution ne signifie pas immortalité métaphysique."
+    ],
+    [
+      "Égalité interne / égalité universelle",
+      "VIII.11–16 ; IX.4 ; XI.3–4",
+      "Il faut distinguer égalité entre membres du corps souverain et accès de tous à ce corps."
+    ],
+    [
+      "Activité rationnelle / conduite utile",
+      "I.6 ; X.6–8 ; Éthique IV.7,23",
+      "Un affect peut soutenir une conduite utile sans que l'individu agisse à partir d'une idée adéquate."
+    ]
   ]
 };
   function spinozaTPPanel(){
     const d=spinozaTP, base='https://fr.wikisource.org/wiki/Traité_politique';
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth],['VI',1,8,'Genèse et paradoxe monarchique',d.sixth],['VI',9,14,'Bases matérielles et civiques',d.sixth],['VI',15,25,'Conseil et délibération',d.sixth],['VI',26,30,'Justice et conseils locaux',d.sixth],['VI',31,40,'Défense, citoyenneté, succession et cultes',d.sixth],['VII',1,2,'Fondements et autolimitation',d.seventh],['VII',3,6,'Conseil et décision',d.seventh],['VII',7,14,'Intérêts, paix et renouvellement',d.seventh],['VII',15,24,'Supports matériels et charges',d.seventh],['VII',25,31,'Succession, liberté et publicité',d.seventh],['VIII',1,7,'Définition et souveraineté collective',d.eighth],['VIII',8,16,'Territoire, ressources et renouvellement',d.eighth],['VIII',17,28,'Assemblée et syndics',d.eighth],['VIII',29,36,'Sénat, consuls et décision',d.eighth],['VIII',37,41,'Justice et partialité',d.eighth],['VIII',42,49,'Villes, administration, religion et savoir',d.eighth]];
-    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à VIII</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · vingt-sept chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a> et <a href="'+safe(base+'/De_la_monarchie')+'" target="_blank" rel="noopener noreferrer">VI.1–40</a> et <a href="'+safe(base+'/De_la_monarchie_(suite)')+'" target="_blank" rel="noopener noreferrer">VII.1–31</a> et <a href="'+safe(base+'/De_l’aristocratie')+'" target="_blank" rel="noopener noreferrer">VIII.1–49</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. IX–XI, collation latine, comparaison Appuhn et notes restent ouverts.</p></div>';
+    const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth],['VI',1,8,'Genèse et paradoxe monarchique',d.sixth],['VI',9,14,'Bases matérielles et civiques',d.sixth],['VI',15,25,'Conseil et délibération',d.sixth],['VI',26,30,'Justice et conseils locaux',d.sixth],['VI',31,40,'Défense, citoyenneté, succession et cultes',d.sixth],['VII',1,2,'Fondements et autolimitation',d.seventh],['VII',3,6,'Conseil et décision',d.seventh],['VII',7,14,'Intérêts, paix et renouvellement',d.seventh],['VII',15,24,'Supports matériels et charges',d.seventh],['VII',25,31,'Succession, liberté et publicité',d.seventh],['VIII',1,7,'Définition et souveraineté collective',d.eighth],['VIII',8,16,'Territoire, ressources et renouvellement',d.eighth],['VIII',17,28,'Assemblée et syndics',d.eighth],['VIII',29,36,'Sénat, consuls et décision',d.eighth],['VIII',37,41,'Justice et partialité',d.eighth],['VIII',42,49,'Villes, administration, religion et savoir',d.eighth],['IX',1,6,'Union et autonomie des villes',d.ninth],['IX',7,13,'Institutions à plusieurs échelles',d.ninth],['IX',14,15,'Délibération et liberté distribuée',d.ninth],['X',1,3,'Correction institutionnelle',d.tenth],['X',4,8,'Affects, conduite et liberté',d.tenth],['X',9,10,'Conservation et crise',d.tenth],['XI',1,4,'Accès à la souveraineté et exclusions',d.eleventh]];
+    return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<h4>Comprendre l’ensemble avant la lecture suivie</h4>'+table('Six mouvements du Traité politique',['Passage','Question','Mécanisme'],d.overview,'data-a1-spinoza-tp-overview')+table('Comparer les formes de gouvernement',['Régime','Souveraineté','Médiations','Difficulté'],d.regimes,'data-a1-spinoza-tp-regime')+table('Six distinctions à ne pas perdre',['Distinction','Repères','Comprendre'],d.distinctions,'data-a1-spinoza-tp-distinction')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à XI</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · trente-trois chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a> et <a href="'+safe(base+'/De_la_monarchie')+'" target="_blank" rel="noopener noreferrer">VI.1–40</a> et <a href="'+safe(base+'/De_la_monarchie_(suite)')+'" target="_blank" rel="noopener noreferrer">VII.1–31</a> et <a href="'+safe(base+'/De_l’aristocratie')+'" target="_blank" rel="noopener noreferrer">VIII.1–49</a>, <a href="'+safe(base+'/De_l’aristocratie_(suite)')+'" target="_blank" rel="noopener noreferrer">IX.1–15</a>, <a href="'+safe(base+'/De_l’aristocratie_(fin)')+'" target="_blank" rel="noopener noreferrer">X.1–10</a> et <a href="'+safe(base+'/De_la_démocratie')+'" target="_blank" rel="noopener noreferrer">XI.1–4</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. Les 211 articles conservés sont annotés ; XI reste inachevé. Collation latine, comparaison Appuhn et notes restent ouvertes.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
