@@ -6138,9 +6138,9 @@
     "Précis de grammaire de la langue hébraïque",
     "1243–1346",
     "Comment décrire la structure de l’hébreu ?",
-    "Édition latine ancienne repérée ; traduction française de travail à obtenir",
-    "https://play.google.com/store/books/details/Benedictus_de_Spinoza_Compendium_grammatices_lingu?id=PFBYAAAAYAAJ",
-    "Accès intégral non vérifié"
+    "Notice philosophique fondée sur repères scientifiques ; traduction intégrale non collationnée",
+    "https://www.cnrseditions.fr/catalogue/philosophie-et-histoire-des-idees/spinoza-philosophe-grammairien/",
+    "Notice synthétique"
   ]
 ];
   const spinozaTIE=[
@@ -15759,10 +15759,103 @@
     const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+safe(String(r[0]))+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
     return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>S’orienter · six problèmes traversant la correspondance</h4>'+table('Synthèse thématique',['Problème','Lettres','Œuvres','Distinction directrice'],d.synthesis,'data-a1-spinoza-letter-synthesis')+'<h4>Assimiler · lettres 1–84 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>85 entrées annotées : couverture du corpus numéroté de travail, non exhaustivité critique moderne. Les notes, la chronologie fine, la concordance avec la Pléiade et les variantes restent à étudier. La synthèse thématique est un outil éditorial, non un ordre démonstratif attribué à Spinoza.</p></div>';
   }
+
+  // V10.149 — Deux dossiers synthétiques, distincts des lectures suivies.
+  const spinozaGrammarRows=[
+  [
+    "Une langue et non un texte sacré",
+    "Décrire les régularités de l’hébreu comme langue, plutôt que réduire sa grammaire à l’interprétation de la Bible. Le corpus biblique est une source essentielle mais partielle des usages anciens.",
+    "TTP VII ; lettre 75",
+    "Ne pas assimiler cette démarche à une description de l’hébreu moderne ni prétendre reconstituer tous les usages perdus."
+  ],
+  [
+    "Méthode et analogie",
+    "Organiser les formes et leurs relations pour rendre intelligibles leurs variations. Le projet rationnel rejoint l’exigence d’explication du TRE, sans reproduire exactement la démonstration de l’Éthique.",
+    "TRE §§ 30–38,94–98 ; lettre 60",
+    "La régularité grammaticale n’est pas identique à la nécessité ontologique ; une reconstruction analogique peut rester incertaine."
+  ],
+  [
+    "Le nom comme catégorie directrice",
+    "Le chapitre V donne au nom un sens large : la plupart des mots hébreux relèvent, selon Spinoza, de cette catégorie. Les infinitifs et formes verbales sont étudiés dans ce cadre.",
+    "Compendium V et chapitres sur les infinitifs ; Éthique I.D3–5 (comparaison)",
+    "Le rapprochement de cette grammaire nominale avec le monisme est une hypothèse discutée ; les substantifs grammaticaux ne sont pas des substances au sens de l’Éthique."
+  ],
+  [
+    "Langue, interprétation et vérité",
+    "Pour interpréter une expression biblique, il faut établir ses usages linguistiques et son contexte avant de lui attribuer un contenu philosophique. La signification d’un énoncé et sa vérité rationnelle sont deux questions distinctes.",
+    "TTP VII,XV ; lettre 75 ; Éthique II.40 sc.2",
+    "Ne pas faire du sens littéral d’une phrase une démonstration ontologique. La grammaire ne remplace ni l’histoire du texte ni l’enquête philosophique."
+  ]
+];
+  const spinozaAppendixRows=[
+  [
+    "Inventaire après décès et bibliothèque (p. 1349–1368)",
+    "Document d’archive ; inventaires de 1677",
+    "Les livres et biens conservés documentent un milieu de travail : exégèse, philosophie, sciences et politique. Les ouvrages des De la Court constituent un exemple de piste républicaine à confronter au Traité politique.",
+    "Posséder un livre ne prouve ni lecture intégrale, ni adhésion, ni influence directe. Une bibliothèque posthume ne restitue pas toutes les lectures d’une vie.",
+    "https://spinozaweb.org/people/387",
+    "https://spinozaweb.org/people/136",
+    "Repères archivistiques et étude historique, non collation de l’inventaire Pléiade."
+  ],
+  [
+    "Préface de Jarig Jelles aux Opera posthuma (p. 1369–1389)",
+    "Préface éditoriale ; 1677, version latine par Louis Meyer",
+    "Elle introduit les œuvres publiées après la mort de Spinoza et défend la portée morale de sa philosophie, en proposant une lecture compatible avec une certaine compréhension du christianisme. À rapprocher des lettres 44,48 bis,73,76 et du TTP XIV–XV.",
+    "La lecture de Jelles est celle d’un proche : ne pas attribuer automatiquement son interprétation chrétienne à Spinoza. La préface a une fonction de transmission et de défense.",
+    "https://www.editions-allia.com/fr/livre/799/allia%40editions-allia.com",
+    "https://catalogue.bnf.fr/ark%3A/12148/cb45360531k",
+    "Présentation éditoriale et notice bibliographique ; texte intégral de la traduction moderne non consulté."
+  ],
+  [
+    "Index des Opera posthuma (p. 1390–1440)",
+    "Instrument éditorial de 1677 ; attribué à Louis Meyer",
+    "Il permet de retrouver des matières à travers les textes posthumes et témoigne d’un premier travail de mise en relation du corpus. Il constitue un précédent documentaire pour notre glossaire, non son modèle doctrinal obligatoire.",
+    "Un index sélectionne et classe des occurrences ; il ne constitue pas un ordre démonstratif de Spinoza. Les entrées historiques n’ont pas été collationnées une à une.",
+    "https://spinoza.hab.de/index.php?action=show_detail&id=8610&module=Bibliografie&origin=show_results&reference=true",
+    "https://spinoza.hab.de/index.php?LANG=EN&action=show_detail&id=18090&module=Bibliografie&origin=none&reference=true",
+    "Notice de l’édition de 1677 et attribution bibliographique."
+  ],
+  [
+    "Vie de Spinoza attribuée à Lucas (p. 1441–1455)",
+    "Biographie ancienne favorable ; publication en 1719",
+    "Le récit présente la vie du philosophe comme un exemple de fidélité à la raison et invite à imiter sa conduite. Il éclaire la formation d’une figure exemplaire du philosophe.",
+    "L’attribution est discutée et le portrait admiratif n’est pas un compte rendu neutre. Distinguer une anecdote biographique, une source indépendante et un argument de l’Éthique.",
+    "https://fr.wikisource.org/wiki/Vie_de_Spinoza",
+    "https://spinoza.hab.de/index.php?LANG=EN&action=show_detail&aspect=normal&id=5379&module=Bibliografie&origin=show_results",
+    "Traduction ancienne consultée par passages ; variantes modernes non collationnées."
+  ],
+  [
+    "Préface de Sébastien Kortholt (p. 1456–1458)",
+    "Préface polémique de la seconde édition du livre de Christian Kortholt ; 1700",
+    "Elle situe Spinoza dans une réception confessionnelle hostile et fournit des renseignements rapportés sur son milieu et la dispersion de ses biens. Le contraste avec Jelles aide à comprendre les conflits de réception.",
+    "Séparer les assertions historiques vérifiables des qualifications polémiques. Le titre sur les trois imposteurs ne désigne pas le traité clandestin homonyme.",
+    "https://spinozaweb.org/people/335",
+    "https://www.catalogue-pleiade.fr/SPINOZA.FE.htm",
+    "Notice biographique et périmètre éditorial ; préface intégrale non consultée."
+  ],
+  [
+    "Vie de Spinoza par Jean Colerus (p. 1459–1493)",
+    "Biographie par un pasteur luthérien ; première édition néerlandaise en 1705",
+    "Colerus rapporte des témoignages sur le logement, les habitudes, les relations et les publications de Spinoza, tout en combattant certaines de ses positions. Il signale parfois les limites de ses propres recherches.",
+    "Distinguer ce que le biographe dit avoir vérifié de ce qu’il reprend d’autrui ; son hostilité doctrinale n’invalide pas automatiquement chaque fait, pas plus qu’elle ne garantit sa fiabilité.",
+    "https://fr.wikisource.org/wiki/%C5%92uvres_de_Spinoza/Vie_de_Beno%C3%AEt_de_Spinoza",
+    "https://academic.oup.com/book/49685/chapter-abstract/422037959",
+    "Traduction Saisset consultée par passages ; confrontation exhaustive aux archives non réalisée."
+  ]
+];
+  function spinozaGrammarPanel(){
+    const links=[["https://www.cnrseditions.fr/catalogue/philosophie-et-histoire-des-idees/spinoza-philosophe-grammairien/","CNRS Éditions · contexte et méthode"],["https://www.cambridge.org/core/books/abs/cambridge-spinoza-lexicon/compendium-of-the-grammar-of-the-hebrew-language/64B877EE05AB913009144ED6C8520246","Cambridge Spinoza Lexicon · contexte éditorial"],["https://onlinelibrary.wiley.com/doi/abs/10.1002/9781119538349.ch45","Grammaire nominale et hypothèse ontologique"]];
+    const link=([u,t])=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    return '<div data-a1-spinoza-grammar><h4>Découvrir · comprendre une langue</h4><p>Le Compendium, inachevé, est publié dans les Opera posthuma latins en 1677. Il étudie l’hébreu comme langue régie par des usages et des relations intelligibles. Il complète la méthode de lecture du Traité théologico-politique, sans constituer un second système métaphysique.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Carte de la grammaire hébraïque"><table class="a1matrix-table a1matrix-standard a1matrix-cols-4"><caption>Quatre problèmes philosophiques</caption><thead><tr><th scope="col">Problème</th><th scope="col">Comprendre</th><th scope="col">Raccords</th><th scope="col">Distinction</th></tr></thead><tbody>'+spinozaGrammarRows.map(r=>'<tr data-a1-spinoza-grammar-row><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div><h4>Atelier · sens et vérité</h4><p>Prendre une expression imagée dans une langue familière. Distinguer son sens dans son contexte, la règle de langue qui aide à le comprendre et la question de sa vérité factuelle. Revenir au TTP VII et à la lettre 75 : pourquoi une interprétation linguistique ne démontre-t-elle pas une thèse métaphysique ?</p><p><b>Sources et limites :</b> notice construite à partir de présentations scientifiques et de repères bibliographiques, sans lecture suivie du texte latin ni de la traduction Pléiade. '+links.map(link).join(' · ')+'</p></div>';
+  }
+  function spinozaAppendicesPanel(){
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    return '<details class="a1kant-extra" data-a1-spinoza-appendix-panel><summary>Spinoza : vie, bibliothèque et transmission de sa pensée · six appendices</summary><div class="bodytext"><p>Ces documents ne sont pas des œuvres doctrinales de Spinoza. Trois gestes de lecture : établir les traces matérielles, comprendre les choix des éditeurs, comparer les récits de réception.</p><ol data-a1-spinoza-appendices>'+spinozaAppendixRows.map(r=>'<li><details class="a1kant-extra" data-a1-spinoza-appendix-entry><summary>'+safe(r[0])+'</summary><div class="bodytext"><p><b>Statut :</b> '+safe(r[1])+'</p><p><b>Apport :</b> '+safe(r[2])+'</p><p><b>Précaution :</b> '+safe(r[3])+'</p><p><b>Vérification :</b> '+safe(r[6])+' · '+ext(r[4],'Source 1')+' · '+ext(r[5],'Source 2')+'</p></div></details></li>').join('')+'</ol><h4>Atelier · confronter les témoins</h4><p>Comparer Jelles, Lucas, Kortholt et Colerus : identifier l’auteur, la date, la proximité avec les faits, le but du récit et les preuves indépendantes disponibles. Pourquoi le désaccord entre deux témoignages ne se tranche-t-il pas par leur seule sympathie ou hostilité envers Spinoza ?</p><p>Appareil critique à confronter : introduction, chronologie, notices et notes p. 1495–1811, bibliographie p. 1813–1847, index. Les repères du sommaire de 2022 ne constituent pas une lecture de ces pages. Dossier documentaire synthétique, sans prétention à une édition critique des six appendices.</p></div></details>';
+  }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
-    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():i===6?spinozaTPPanel():i===7?spinozaLettersPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
-    return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial · périmètre Pléiade 2022</summary><div class="bodytext"><p>Six documents à étudier, en les distinguant des œuvres de Spinoza :</p><ol data-a1-spinoza-appendices><li>Inventaire après décès et bibliothèque (p. 1349–1368)</li><li>Préface de Jarig Jelles aux Opera posthuma (p. 1369–1389)</li><li>Index des Opera posthuma (p. 1390–1440)</li><li>Vie attribuée à Lucas (p. 1441–1455)</li><li>Préface de Sébastien Kortholt (p. 1456–1458)</li><li>Vie par Jean Colerus (p. 1459–1493)</li></ol><p>Appareil critique à confronter : introduction, chronologie, notices et notes p. 1495–1811, bibliographie p. 1813–1847, index. Les repères du sommaire ne constituent pas une lecture de ces pages. Au-delà du volume : variantes des éditions, lettres supplémentaires attestées, documents de réception, commentaires de Deleuze et lectures divergentes. Aucun statut complet avant vérification des sources.</p></div></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():i===6?spinozaTPPanel():i===7?spinozaLettersPanel():i===8?spinozaGrammarPanel():'')+'</div></details>';
+    return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+spinozaAppendicesPanel()+'<div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
   const spinozaTIEDeep=[
