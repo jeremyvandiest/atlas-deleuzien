@@ -1297,6 +1297,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await letters.locator('[data-a1-spinoza-letter="84"] > summary').click();
   assert.match(await letters.locator('[data-a1-spinoza-letter="84"] .bodytext').innerText(),/chapitres effectivement conservés/);
   assert.ok(await letters.locator('[data-a1-spinoza-letter="84"] a').isVisible());
+  await corpus.locator('[data-a1-spinoza-text="8"] > summary').click();
+  const grammar=corpus.locator('[data-a1-spinoza-grammar]');
+  assert.equal(await grammar.locator('[data-a1-spinoza-grammar-row]').count(),4);
+  assert.match(await grammar.innerText(),/hypothèse discutée/);
+  assert.match(await grammar.innerText(),/sans lecture suivie/);
+  assert.ok(await grammar.locator('a').first().isVisible());
+  await corpus.locator('[data-a1-spinoza-appendix-panel] > summary').click();
+  const appendix=corpus.locator('[data-a1-spinoza-appendix-panel]');
+  assert.equal(await appendix.locator('[data-a1-spinoza-appendix-entry]').count(),6);
+  for(const entry of await appendix.locator('[data-a1-spinoza-appendix-entry]').all()){
+    await entry.locator('summary').click();
+    assert.match(await entry.innerText(),/Précaution/);
+    assert.match(await entry.innerText(),/Vérification/);
+    assert.equal(await entry.locator('a').count(),2);
+  }
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await page.evaluate(()=>go('work-spinoza'));
