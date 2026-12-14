@@ -722,6 +722,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('[data-a1-bergson-rhizome]').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-author]').count(),11);
   assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),23);
+  const bergsonCorpus=page.locator('#a1-bergson-corpus');
+  await bergsonCorpus.waitFor();
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-corpus-row]').count(),8);
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-original]').count(),8);
+  await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').count(),3);
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-chain]').count(),3);
+  for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
+    await entry.locator(':scope > summary').click();
+    assert.match(await entry.innerText(),/Découvrir/);
+    assert.match(await entry.innerText(),/Assimiler/);
+    assert.match(await entry.innerText(),/Approfondir/);
+    assert.ok(await entry.getByRole('link',{name:'Lire le chapitre · Alcan, 1908'}).isVisible());
+  }
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await page.evaluate(()=>go('work-bergson'));
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
