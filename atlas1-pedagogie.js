@@ -6130,9 +6130,9 @@
     "Correspondance",
     "999–1242",
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
-    "Spinoza et Nous · traductions multiples, exhaustivité à vérifier",
-    "https://www.spinozaetnous.org/wiki/Lettres",
-    "Source repérée"
+    "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
+    "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
+    "Carte-mère et lettres 1–12 annotées"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14522,9 +14522,231 @@
     const groups=[['I',1,4,'Méthode',d.first],['I',5,7,'Institutions et passions',d.first],['II',1,8,'Droit naturel et nécessité',d.second],['II',9,12,'Autonomie et dépendance',d.second],['II',13,17,'Composition et multitude',d.second],['II',18,24,'Normes civiles',d.second],['III',1,5,'Ordre civil et décision commune',d.third],['III',6,10,'Raison, limites et religion',d.third],['III',11,18,'Relations extérieures et méthode',d.third],['IV',1,3,'Compétences publiques',d.fourth],['IV',4,6,'Conservation et limites',d.fourth],['V',1,3,'Évaluer les institutions',d.fifth],['V',4,7,'Paix, vie et liberté',d.fifth],['VI',1,8,'Genèse et paradoxe monarchique',d.sixth],['VI',9,14,'Bases matérielles et civiques',d.sixth],['VI',15,25,'Conseil et délibération',d.sixth],['VI',26,30,'Justice et conseils locaux',d.sixth],['VI',31,40,'Défense, citoyenneté, succession et cultes',d.sixth],['VII',1,2,'Fondements et autolimitation',d.seventh],['VII',3,6,'Conseil et décision',d.seventh],['VII',7,14,'Intérêts, paix et renouvellement',d.seventh],['VII',15,24,'Supports matériels et charges',d.seventh],['VII',25,31,'Succession, liberté et publicité',d.seventh],['VIII',1,7,'Définition et souveraineté collective',d.eighth],['VIII',8,16,'Territoire, ressources et renouvellement',d.eighth],['VIII',17,28,'Assemblée et syndics',d.eighth],['VIII',29,36,'Sénat, consuls et décision',d.eighth],['VIII',37,41,'Justice et partialité',d.eighth],['VIII',42,49,'Villes, administration, religion et savoir',d.eighth],['IX',1,6,'Union et autonomie des villes',d.ninth],['IX',7,13,'Institutions à plusieurs échelles',d.ninth],['IX',14,15,'Délibération et liberté distribuée',d.ninth],['X',1,3,'Correction institutionnelle',d.tenth],['X',4,8,'Affects, conduite et liberté',d.tenth],['X',9,10,'Conservation et crise',d.tenth],['XI',1,4,'Accès à la souveraineté et exclusions',d.eleventh]];
     return '<div data-a1-spinoza-tp><h4>Découvrir · le politique à partir des puissances réelles</h4><p>Une institution qui fonctionne seulement avec des personnes parfaitement vertueuses est fragile. Comment organiser une puissance commune pour des êtres effectivement exposés aux passions ? Le Traité politique reprend les fondements de l’Éthique et du TTP mais déplace la question vers les conditions institutionnelles. <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Saisset 1861, texte et table</a>.</p>'+table('Carte-mère du Traité politique',['Chapitre','Problème directeur','État'],d.map,'data-a1-spinoza-tp-map')+'<h4>Comprendre l’ensemble avant la lecture suivie</h4>'+table('Six mouvements du Traité politique',['Passage','Question','Mécanisme'],d.overview,'data-a1-spinoza-tp-overview')+table('Comparer les formes de gouvernement',['Régime','Souveraineté','Médiations','Difficulté'],d.regimes,'data-a1-spinoza-tp-regime')+table('Six distinctions à ne pas perdre',['Distinction','Repères','Comprendre'],d.distinctions,'data-a1-spinoza-tp-distinction')+'<details class="a1kant-extra" data-a1-spinoza-tp-preface><summary>Préface · lettre et projet</summary><div class="bodytext">'+table('Statut du texte',['Repère','Reconstruction'],d.preface,'data-a1-spinoza-tp-preface-unit')+'</div></details><h4>Assimiler · I à XI</h4>'+groups.map(([p,a,b,t,rows])=>'<details class="a1kant-extra" data-a1-spinoza-tp-group><summary>'+p+'.'+a+'–'+b+' · '+safe(t)+'</summary><div class="bodytext">'+rows.slice(a-1,b).map(([n,t,ref,r,l])=>'<details class="a1kant-extra" data-a1-spinoza-tp-article="'+p+'.'+n+'"><summary>'+p+'.'+n+' · '+safe(t)+'</summary><div class="bodytext"><p><b>Appuis et rapprochements :</b> '+safe(ref)+'</p><p><b>Comprendre :</b> '+safe(r)+'</p><p><b>Distinction et limite :</b> '+safe(l)+'</p></div></details>').join('')+'</div></details>').join('')+'<h4>Recomposer · trente-trois chaînes argumentatives</h4>'+table('Dépendances et raccords de lecture',['Problème','Repères','Résultat'],d.chains,'data-a1-spinoza-tp-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-tp-lab><summary>'+safe(q)+'</summary><p>'+safe(a)+'</p></details>').join('')+'<p>Lecture Saisset 1861 : <a href="'+safe(base+'/Introduction')+'" target="_blank" rel="noopener noreferrer">I.1–7</a> et <a href="'+safe(base+'/Du_Droit_naturel')+'" target="_blank" rel="noopener noreferrer">II.1–24</a>, <a href="'+safe(base+'/Du_droit_des_pouvoirs_souverains')+'" target="_blank" rel="noopener noreferrer">III.1–18</a>, <a href="'+safe(base+'/Des_grandes_affaires_d’état')+'" target="_blank" rel="noopener noreferrer">IV.1–6</a> et <a href="'+safe(base+'/De_la_meilleure_condition_possible_pour_un_état')+'" target="_blank" rel="noopener noreferrer">V.1–7</a> et <a href="'+safe(base+'/De_la_monarchie')+'" target="_blank" rel="noopener noreferrer">VI.1–40</a> et <a href="'+safe(base+'/De_la_monarchie_(suite)')+'" target="_blank" rel="noopener noreferrer">VII.1–31</a> et <a href="'+safe(base+'/De_l’aristocratie')+'" target="_blank" rel="noopener noreferrer">VIII.1–49</a>, <a href="'+safe(base+'/De_l’aristocratie_(suite)')+'" target="_blank" rel="noopener noreferrer">IX.1–15</a>, <a href="'+safe(base+'/De_l’aristocratie_(fin)')+'" target="_blank" rel="noopener noreferrer">X.1–10</a> et <a href="'+safe(base+'/De_la_démocratie')+'" target="_blank" rel="noopener noreferrer">XI.1–4</a>. Les rapprochements avec l’Éthique et le TTP sont éditoriaux sauf renvoi explicite. Les 211 articles conservés sont annotés ; XI reste inachevé. Collation latine, comparaison Appuhn et notes restent ouvertes.</p></div>';
   }
+  const spinozaLetters={
+  "map": [
+    [
+      "1661–1663",
+      "1–12",
+      "Oldenburg, De Vries, Meyer",
+      "Substance, preuve, expérience, infini",
+      "12 lettres annotées"
+    ],
+    [
+      "1663–1665",
+      "13–27",
+      "Oldenburg, Meyer, Balling, Blyenbergh",
+      "Publication, imagination, mal et nécessité",
+      "À étudier"
+    ],
+    [
+      "1665–1666",
+      "28–38",
+      "Bouwmeester, Oldenburg, Hudde, Van der Meer",
+      "Méthode, science, tout et parties, Dieu",
+      "À étudier"
+    ],
+    [
+      "1667–1673",
+      "39–49, 48 bis",
+      "Jelles, Osten, Velthuysen, Leibniz, Fabritius, Graevius",
+      "Optique, théologie, liberté de philosopher",
+      "À étudier"
+    ],
+    [
+      "1674",
+      "50–58",
+      "Jelles, Boxel, Tschirnhaus, Schuller",
+      "Droit naturel, spectres, libre nécessité",
+      "À étudier"
+    ],
+    [
+      "1675–1676",
+      "59–83",
+      "Tschirnhaus, Oldenburg, Schuller, Burgh, Velthuysen",
+      "Vérité, attributs, religion, publication, physique",
+      "À étudier"
+    ],
+    [
+      "Fin du corpus numéroté",
+      "84",
+      "Ami non nommé",
+      "Plan du Traité politique",
+      "À étudier"
+    ]
+  ],
+  "rows": [
+    [
+      1,
+      "Oldenburg → Spinoza",
+      "16/26 août 1661",
+      "Deux questions pour entrer dans le système",
+      "Pourquoi distinguer Pensée et Étendue, et comment rectifier Descartes et Bacon ? Oldenburg transforme une conversation de Rijnsburg en programme d'échange et annonce un ouvrage de sciences naturelles.",
+      "Éthique I.D4, I.10 ; II.1–2,7",
+      "Les questions appartiennent à Oldenburg ; elles ne sont pas encore les conclusions de Spinoza.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-01-Oldenburg-a-Spinoza-16-26-aout-1661"
+    ],
+    [
+      2,
+      "Spinoza → Oldenburg",
+      "1661",
+      "Dieu, substance et critique de la volonté",
+      "Spinoza expose sa définition de Dieu par les attributs, annonce trois propositions sur la substance et refuse d'expliquer les volitions particulières par une faculté générale appelée volonté. Comme l'humanité abstraite ne cause pas Pierre, la volonté abstraite ne cause pas une décision singulière.",
+      "Éthique I.D3–6,I.5–8,11 ; II.48–49",
+      "Les trois propositions appartiennent à un état antérieur de la démonstration ; ne pas assimiler leurs formulations à celles de l'Éthique publiée.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-02-Spinoza-a-Oldenburg"
+    ],
+    [
+      3,
+      "Oldenburg → Spinoza",
+      "27 septembre 1661",
+      "Une définition peut-elle démontrer l'existence ?",
+      "Oldenburg objecte qu'un esprit peut composer un concept sans objet réel ; il conteste aussi la distinction des attributs, la certitude des axiomes et l'impossibilité de produire une substance. Ses exemples de deux hommes et de Dieu créateur mettent à l'épreuve le sens du terme substance.",
+      "Lettre 2 ; Éthique I.A1–5,I.5,11",
+      "Ne pas attribuer à Spinoza les exemples et objections de son correspondant ; leur intérêt est de rendre visibles les prémisses en litige.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-03-Oldenburg-a-Spinoza-27-Septembre-1661"
+    ],
+    [
+      4,
+      "Spinoza → Oldenburg",
+      "1661",
+      "Concevoir par soi ou par autre chose",
+      "Spinoza distingue l'existence qui suit d'une définition d'attribut de celle d'un objet quelconque ; il oppose la substance conçue par soi à ses modifications. Il défend l'absence de causalité entre choses qui n'ont rien en commun et précise que la distinction de deux attributs ne fait pas deux dieux.",
+      "Lettres 2–3 ; Éthique I.D3–5,I.2–5,10–11",
+      "La réponse présuppose la différence entre fiction et idée claire ; elle ne convainc pas nécessairement celui qui conteste cette prémisse.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-04-Spinoza-a-Oldenburg"
+    ],
+    [
+      5,
+      "Oldenburg → Spinoza",
+      "11/21 octobre 1661",
+      "Relier les effets à leur cause première",
+      "La clarification des axiomes ne suffit pas à Oldenburg : il veut comprendre comment les choses viennent à l'existence et dépendent de leur cause. Il transmet en même temps l'ouvrage de Boyle et demande un jugement sur ses recherches.",
+      "Lettres 3–4,6 ; Éthique I.16–18,25,28",
+      "Distinguer la demande d'une explication ontologique de la demande d'un examen expérimental.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-05-Oldenburg-a-Spinoza-11-21-Octobre-1661"
+    ],
+    [
+      6,
+      "Spinoza → Oldenburg",
+      "1661–1662 (date précise à collationner)",
+      "Expérience et explication mécanique",
+      "Spinoza examine les inférences de Boyle à partir de ses observations et propose une interprétation concurrente par le mouvement et le repos. Il distingue les catégories liées à nos sens des concepts qui expliquent les rapports naturels, tout en reconnaissant l'utilité des observations soigneuses. Le passage final évoque aussi son projet philosophique et la crainte des controverses.",
+      "Lettre 11 ; Éthique I appendice, II.13 et physique ; TRE",
+      "Ne pas transformer cette controverse en opposition caricaturale entre expérience et raison. Le passage final entre crochets n'est pas transmis dans les Opera posthuma selon la note Appuhn.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-06-Spinoza-a-Oldenburg"
+    ],
+    [
+      7,
+      "Oldenburg → Spinoza",
+      "1662 (date précise à collationner)",
+      "La temporalité de la recherche collective",
+      "Oldenburg accuse réception des objections et transmet les remerciements de Boyle, qui diffère sa réponse en raison d'autres affaires et controverses. La circulation du savoir dépend ici de médiations et de délais concrets.",
+      "Lettres 5–6,11,13",
+      "Cette lettre n'est pas encore la réponse scientifique de Boyle ; ne pas lui attribuer les objections exposées en 11.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-07-Oldenburg-a-Spinoza"
+    ],
+    [
+      8,
+      "Simon de Vries → Spinoza",
+      "24 février 1663",
+      "Les difficultés du cercle de lecture",
+      "Le groupe confronte plusieurs conceptions de la définition et demande ce qui la distingue d'un axiome. Il interroge en outre la possibilité de plusieurs attributs d'une même substance et la distinction entre pensée et intellect.",
+      "Lettres 9–10 ; Éthique I.D3–4,I.10,31 ; TRE §§ 94–98",
+      "Les hésitations du groupe témoignent d'un travail en cours ; ne pas les présenter comme des définitions définitives.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-08-Simon-de-Vries-a-Spinoza-24-Fevrier-1663"
+    ],
+    [
+      9,
+      "Spinoza → Simon de Vries",
+      "1663",
+      "Deux fonctions de la définition",
+      "Décrire un temple existant et tracer le plan d'un temple à construire ne demandent pas le même type de validation. Spinoza distingue une définition portant sur une chose déterminée d'une définition posée pour être examinée, qui doit être intelligible. Il revient aussi sur substance, attribut et intellect infini.",
+      "Lettre 8 ; TRE §§ 94–98 ; Éthique I.D3–4,I.10,31",
+      "La cohérence d'une définition posée ne prouve pas l'existence de son objet ; la formulation de l'attribut dans cette lettre doit être confrontée à l'Éthique sans trancher hâtivement le débat interprétatif.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-09-Spinoza-a-Simon-de-Vries"
+    ],
+    [
+      10,
+      "Spinoza → Simon de Vries",
+      "1663",
+      "Quand l'expérience est-elle nécessaire ?",
+      "L'expérience est requise lorsque l'existence de la chose ne découle pas de sa définition, notamment pour les modes. Elle ne fournit pas à elle seule la connaissance de l'essence des attributs ; elle peut orienter l'attention de l'esprit.",
+      "Lettre 9 ; Éthique I.24,II.40 sc.2 ; TRE §§ 19–29",
+      "Ne pas conclure que Spinoza rejette toute enquête empirique : comparer son examen de Boyle en 6.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-10-Spinoza-a-Simon-de-Vries"
+    ],
+    [
+      11,
+      "Oldenburg → Spinoza",
+      "3 avril 1663",
+      "Boyle répond : fait établi et hypothèse causale",
+      "Oldenburg transmet la réponse de Boyle, qui distingue son projet de confirmer les principes mécaniques par la chimie d'une analyse causale complète du phénomène. Il juge certaines hypothèses de Spinoza insuffisamment étayées et insiste sur les conditions contrôlées de l'expérience.",
+      "Lettres 6,13 ; Éthique II.13 et physique",
+      "Cette réponse est médiatisée par Oldenburg ; ne pas la présenter comme une lettre autographe de Boyle ni comme une résolution définitive du débat.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-11-Oldenburg-a-Spinoza-3-avril-1663"
+    ],
+    [
+      12,
+      "Spinoza → Louis Meyer",
+      "20 avril 1663",
+      "Les différents sens de l'infini",
+      "Spinoza distingue l'infini par essence, l'absence de limites en vertu d'une cause et ce qui échappe à une détermination numérique malgré des bornes. Il oppose éternité et durée, puis explique pourquoi temps, mesure et nombre sont des auxiliaires de l'imagination. La substance n'est pas un assemblage de parties séparables.",
+      "Éthique I.D8,I.8,12–15 sc.,21–23 ; II.D5 ; V.29",
+      "Ne pas confondre éternité et temps indéfini, indivisibilité substantielle et indivisibilité de tous les modes, ni transformer le texte en théorie moderne des ensembles.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-12-Spinoza-a-Louis-Meyer-20-avril-1663"
+    ]
+  ],
+  "chains": [
+    [
+      "La substance mise à l'épreuve",
+      "1 → 2 → 3 → 4 → 5",
+      "Une question d'ontologie devient une dispute sur les conditions de preuve et le sens des termes."
+    ],
+    [
+      "Les sciences de la nature",
+      "5 → 6 → 7 → 11 → 13 (à étudier)",
+      "Distinguer observation, explication causale et hypothèse concurrente ; la controverse ne s'achève pas à la lettre 11."
+    ],
+    [
+      "Définition et expérience",
+      "8 → 9 → 10",
+      "Le statut d'une définition dépend de sa fonction ; l'existence modale et l'essence d'un attribut ne se connaissent pas de la même façon."
+    ],
+    [
+      "Infini et imagination",
+      "12 → Éthique I.15 sc. ; II.D5 ; V.29",
+      "Distinguer le mode de représentation d'une grandeur et le mode d'existence de ce qui est conçu."
+    ]
+  ],
+  "labs": [
+    [
+      "1–4 · Argumenter sans circularité",
+      "Reconstituer la question d'Oldenburg, les propositions annoncées par Spinoza puis l'objection sur l'existence. Identifier la prémisse disputée et expliquer la différence entre substance et modification."
+    ],
+    [
+      "5–11 · Un fait, plusieurs explications",
+      "Prendre un phénomène banal : une vitre s'embue. Distinguer observation, hypothèse et condition permettant de les départager. Revenir à la controverse de Boyle sans reproduire les expériences historiques."
+    ],
+    [
+      "8–10 · Définir sans postuler l'existence",
+      "Comparer la description d'un bâtiment réel à un plan de bâtiment possible. Expliquer pourquoi le second peut être intelligible sans être réalisé, puis pourquoi l'existence d'un attribut pose un autre problème."
+    ],
+    [
+      "12 · Infini, durée et mesure",
+      "Distinguer une durée mesurée, une grandeur dont les variations ne se laissent pas épuiser par un nombre fini et l'éternité de la substance. Pourquoi la dernière ne s'obtient-elle pas en ajoutant des instants ?"
+    ]
+  ]
+};
+  function spinozaLettersPanel(){
+    const d=spinozaLetters;
+    const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini']];
+    const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+r[0]+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · Appuhn</a></p></div></details>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · premières lettres</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>r[0]>=a&&r[0]<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 13 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+  }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
-    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():i===6?spinozaTPPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
+    const card=(r,i)=>'<details class="a1kant-extra" data-a1-spinoza-text="'+i+'"><summary>'+safe(r[0])+' · '+safe(r[5])+'</summary><div class="bodytext"><p><b>Question de lecture : </b>'+safe(r[2])+'</p><p><b>Repère Pléiade 2022 : </b>'+safe(r[1])+'</p><p>'+safe(r[3])+' · '+external(r[4],'Consulter la source')+'</p>'+(i===0?spinozaTIEPanel():i===1?spinozaCTPanel():i===2?spinozaPPDPanel():i===3?spinozaPMPanel():i===4?spinozaTTPPanel():i===5?spinozaEthicsPanel():i===6?spinozaTPPanel():i===7?spinozaLettersPanel():'<p>Inventaire de départ, pas encore un dossier de lecture intégrale.</p>')+'</div></details>';
     return '<section class="section-card" data-a1-spinoza-corpus id="a1-spinoza-corpus"><h3>Spinoza dans ses textes — parcours du corpus complet</h3><div class="bodytext"><p>Trois lectures sont distinctes : les textes de Spinoza ; les deux commentaires de Deleuze ; les transformations du spinozisme chez Deleuze. Ici, nous partons des textes originaux.</p><p><b>Mode d’emploi.</b> Ouvre un texte pour voir son problème directeur, son édition de travail et son état de lecture. Les repères de pagination de la Pléiade de 2022 définissent le périmètre, pas la traduction consultée.</p><p>'+external('https://catalogue.bnf.fr/ark:/12148/cb47172676f','Notice BnF de la Pléiade')+' · '+external('https://www.catalogue-pleiade.fr/SPINOZA.FE.htm','Composition du volume')+'</p></div>'+spinozaCorpus.map(card).join('')+'<details class="a1kant-extra"><summary>Appendices et contexte éditorial</summary><p class="bodytext">Inventaire après décès, bibliothèque, préface de Jarig Jelles, index des Opera posthuma, vies attribuée à Lucas et par Colerus, préface de Kortholt. Témoignages et documents distincts des œuvres de Spinoza ; lecture à entreprendre.</p></details><div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="go(\'work-spinoza\')">Revenir aux deux commentaires de Deleuze</button></div></section>';
   }
   // Étude du TRE : strates cumulatives, avec références Bruder et distinction de l'inachèvement.
