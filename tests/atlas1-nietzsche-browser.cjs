@@ -747,6 +747,25 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   // V10.99 — Corpus original distinct du dossier des commentaires.
   await page.evaluate(()=>go('author-spinoza'));
+  const synth=page.locator('#a1-spinoza-synthesis');
+  await synth.waitFor();
+  assert.equal(await synth.locator('[data-a1-spinoza-synthesis-map]').count(),6);
+  assert.equal(await synth.locator('[data-a1-spinoza-synthesis-module]').count(),6);
+  assert.equal(await synth.locator('[data-a1-spinoza-synthesis-chain]').count(),10);
+  assert.equal(await synth.locator('[data-a1-spinoza-synthesis-case]').count(),3);
+  assert.equal(await synth.locator('[data-a1-spinoza-synthesis-tension]').count(),6);
+  assert.equal(await synth.locator('[data-a1-spinoza-synthesis-check]').count(),6);
+  for(const entry of await synth.locator('[data-a1-spinoza-synthesis-module]').all()){
+    await entry.locator(':scope > summary').click();
+    assert.match(await entry.innerText(),/Découvrir · situation/);
+    assert.match(await entry.innerText(),/Assimiler · articulation/);
+    assert.match(await entry.innerText(),/Approfondir · distinction et difficulté/);
+    await entry.locator('[data-a1-spinoza-synthesis-check] > summary').click();
+    assert.ok(await entry.locator('[data-a1-spinoza-synthesis-check] p').isVisible());
+  }
+  assert.ok(await synth.getByRole('button',{name:'Approfondir dans les textes originaux'}).isVisible());
+  assert.ok(await synth.getByRole('button',{name:'Confronter aux commentaires de Deleuze'}).isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   const corpus=page.locator('#a1-spinoza-corpus');
   await corpus.waitFor();
   assert.equal(await corpus.locator('[data-a1-spinoza-text]').count(),9);
