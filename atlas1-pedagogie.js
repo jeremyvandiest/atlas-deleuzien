@@ -6132,7 +6132,7 @@
     "Comment les objections obligent-elles Spinoza à préciser ses concepts ?",
     "Appuhn 1929 · édition Gebhardt ; concordance Pléiade à établir",
     "https://www.caute.lautre.net/hyperspinoza/-Lettres-",
-    "Carte-mère et lettres 1–76 annotées (77 avec 48 bis)"
+    "Carte-mère et lettres 1–84 annotées (85 avec 48 bis)"
   ],
   [
     "Précis de grammaire de la langue hébraïque",
@@ -14564,14 +14564,14 @@
       "59–83",
       "Tschirnhaus, Oldenburg, Schuller, Burgh, Velthuysen",
       "Vérité, attributs, religion, publication, physique",
-      "18 lettres annotées (59–76) ; 77–83 à étudier"
+      "25 lettres annotées (59–83)"
     ],
     [
       "Fin du corpus numéroté",
       "84",
       "Ami non nommé",
       "Plan du Traité politique",
-      "À étudier"
+      "Lettre 84 annotée"
     ]
   ],
   "rows": [
@@ -15344,6 +15344,86 @@
       "Éthique II.43 ; III.18 sc.2 ; IV.47,63 ; TTP préface,VII,XIV–XV ; lettres 67,73,75",
       "La certitude d'une idée vraie n'est pas la prétention de tout savoir. Les passages polémiques sur les religions et leurs histoires sont situés et ne doivent pas être repris comme des jugements historiques établis ou universels.",
       "https://www.caute.lautre.net/hyperspinoza/Lettre-76-Spinoza-a-Albert-Burgh"
+    ],
+    [
+      77,
+      "Oldenburg → Spinoza",
+      "14 janvier 1676 (titre ; 16 janvier dans le corps)",
+      "La nécessité rend-elle les hommes excusables ?",
+      "Oldenburg retourne l'image de l'argile et du potier : si nul ne pouvait agir autrement, pourquoi lui infliger un châtiment ? Il craint que cette doctrine ne ruine la vertu et conteste aussi la réduction du miracle à l'ignorance. Il demande si la résurrection doit être comprise littéralement.",
+      "Lettres 74–75,78–79 ; Éthique I.29,33 ; TTP VI",
+      "Reconstruire l'objection dans sa force : le problème concerne la justice des peines, et non seulement leur efficacité. La date diverge entre le titre de la page et la signature ; ne pas trancher sans collation.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-77-Oldenburg-a-Spinoza-14-janvier-1676"
+    ],
+    [
+      78,
+      "Spinoza → Oldenburg",
+      "7 février 1676",
+      "Excusabilité, conséquences et béatitude",
+      "Spinoza distingue l'absence de colère divine de la possession effective de la béatitude. Une faiblesse nécessaire n'implique pas que l'individu possède la connaissance ou la puissance qui lui manquent. Il distingue ainsi l'excuse et les conséquences de la conduite ; il maintient une lecture spirituelle de la résurrection, différente de la croyance des évangélistes.",
+      "Éthique III.2 sc. ; IV préface,37,63 ; V.42 ; TTP I–II,VI,XIII–XV ; lettres 23,58,77,79 ; Deleuze, Philosophie pratique III (raccord éditorial)",
+      "L'exemple historique de la rage illustre une différence entre absence de faute et protection contre un danger ; il ne constitue ni une règle médicale moderne ni une théorie pénale complète. La béatitude n'est pas une récompense attribuée par un juge divin.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-78-Spinoza-a-Oldenburg"
+    ],
+    [
+      79,
+      "Oldenburg → Spinoza",
+      "11 février 1676",
+      "La justice de Dieu et la possibilité de délibérer",
+      "Oldenburg refuse que la santé de l'esprit soit aussi peu au pouvoir humain que celle du corps : il invoque la délibération et l'image divine. Il juge insuffisante l'analogie du danger à prévenir, puisque Dieu pourrait selon lui donner à tous une âme saine. Il défend la réalité corporelle de la résurrection et réaffirme sa liberté de discussion.",
+      "Lettres 77–78 ; Éthique II.48–49,III.2 sc.,IV.17 sc. ; TTP VI,XV",
+      "Cette dernière lettre conservée de leur échange maintient le désaccord. Ne pas inventer une réponse ultérieure de Spinoza ni assimiler délibération et libre arbitre sans argument.",
+      "https://hyperspinoza.caute.lautre.net/Lettre-79-Oldenburg-a-Spinoza-11-fevrier-1676"
+    ],
+    [
+      80,
+      "Tschirnhaus → Spinoza",
+      "2 mai 1676",
+      "Comment déduire la diversité des corps et comprendre l'infini ?",
+      "Tschirnhaus formule deux objections : comment les mouvements et figures se déduiraient-ils de l'étendue considérée absolument ? Et pourquoi la lettre 12 refuse-t-elle de faire dériver certains infinis du nombre de leurs parties ? Il conteste la suffisance de l'exemple des cercles.",
+      "Lettre 12,59–60,81–83 ; Éthique I.15,21–23,28 ; Principes de Descartes II",
+      "Les deux objections sont distinctes : l'une concerne la genèse des corps, l'autre la mesure et la divisibilité. Le passage sur Huet est signalé comme variante provenant de l'ancienne traduction néerlandaise.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-80-Tschirnhaus-a-Spinoza-2-mai-1676"
+    ],
+    [
+      81,
+      "Spinoza → Tschirnhaus",
+      "5 mai 1676",
+      "L'infini n'est pas un nombre ; critique de la matière au repos",
+      "Spinoza oppose l'espace entre deux cercles non concentriques et une moitié de cet espace : leur nombre de parties dépasse toute mesure assignable, alors qu'une comparaison de grandeur demeure possible. Il refuse ensuite de déduire des corps en mouvement d'une matière cartésienne conçue au repos, sans autre cause.",
+      "Lettre 12,80,82–83 ; Éthique I.15 sc.,28 ; II après 13 ; Principes de Descartes II",
+      "Ne pas traduire cet argument du XVIIe siècle directement en théorie moderne des cardinaux. La critique d'une matière au repos ne fournit pas encore une déduction positive de la diversité des corps.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-81-Spinoza-a-Tschirnhaus-5-mai-1676"
+    ],
+    [
+      82,
+      "Tschirnhaus → Spinoza",
+      "23 juin 1676",
+      "Une définition suffit-elle à produire plusieurs propriétés ?",
+      "Tschirnhaus rappelle que Descartes suppose Dieu comme moteur et demande à Spinoza sa propre déduction. Il conteste le principe mobilisé en Éthique I.16 : une définition isolée ne livrerait selon lui qu'une propriété ; les autres supposeraient des relations avec d'autres objets. Il demande si la diversité requiert tous les attributs ensemble.",
+      "Éthique I.10,16,21–23 ; II.6–7 ; TRE §§ 94–98 ; lettres 60,64–66,83",
+      "L'objection ne doit pas être réduite à une confusion triviale : elle interroge le passage de la définition à la production réelle. La suggestion d'une déduction à partir de tous les attributs est celle de Tschirnhaus.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-82-Tschirnhaus-a-Spinoza-23-juin-1676"
+    ],
+    [
+      83,
+      "Spinoza → Tschirnhaus",
+      "15 juillet 1676",
+      "L'étendue comme attribut et la limite d'une déduction inachevée",
+      "Spinoza rejette la réduction cartésienne de la matière à l'étendue ainsi conçue et renvoie à un attribut exprimant une essence éternelle et infinie. Il admet ne pas avoir encore ordonné son explication. Contre la restriction à une propriété, il distingue les figures ou êtres de raison des choses réelles et invoque les propriétés déduites de la définition de Dieu.",
+      "Éthique I.D1,D6,11,16,19–20,28 ; II.2 ; lettres 60,64,80–82 ; Deleuze, Expression (raccord éditorial)",
+      "La déduction physique détaillée reste ouverte : ne pas la suppléer par une chaîne inventée entre attribut, modes infinis et corps singuliers. La réponse sur Dieu concerne la fécondité de la définition réelle, non l'achèvement de cette physique.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-83-Spinoza-a-Tschirnhaus-15-juillet-1676"
+    ],
+    [
+      84,
+      "Spinoza → un ami non identifié",
+      "sans date (rédaction du Traité politique)",
+      "L'architecture du Traité politique et son état d'inachèvement",
+      "Spinoza annonce six chapitres terminés : introduction, droit naturel, droit souverain, affaires relevant du gouvernement, finalité de la société, organisation monarchique contre la tyrannie. Il rédige le chapitre VII et prévoit ensuite aristocratie, démocratie, lois et questions particulières. Les éditeurs posthumes utilisent cette lettre comme préface.",
+      "TP I–XI, notamment V–VII ; lettres 48,50,68 ; TTP XVI–XX",
+      "Distinguer le plan annoncé, les chapitres effectivement conservés et les développements jamais achevés. Le destinataire est incertain ; Appuhn propose Jelles comme hypothèse. La place finale dans le corpus ne fixe pas une date précise.",
+      "https://www.caute.lautre.net/hyperspinoza/Lettre-84-Spinoza-a-un-ami-au-sujet-du-Traite-politique"
     ]
   ],
   "chains": [
@@ -15476,6 +15556,21 @@
       "Immanence, nécessité et religion",
       "71 → 73 → 74 → 75 → 77 (à étudier)",
       "Passer de l'objection théologique à la causalité immanente ; distinguer nécessité et fatalité, évaluation et jugement divin, ignorance et impossibilité."
+    ],
+    [
+      "Excuse, nécessité et béatitude",
+      "74 → 75 → 77 → 78 → 79",
+      "Distinguer absence de colère divine, effets nécessaires des conduites et accès effectif à la béatitude ; conserver la réplique d'Oldenburg."
+    ],
+    [
+      "Infini, définition et physique ouverte",
+      "12 → 60 → 64 → 80 → 81 → 82 → 83",
+      "Séparer grandeur, nombre, définition réelle et genèse des corps ; marquer ce que Spinoza n'a pas développé."
+    ],
+    [
+      "Du droit naturel à l'architecture institutionnelle",
+      "50 → 84 → TP I–XI",
+      "Relier droit et puissance aux institutions ; distinguer le plan annoncé et le texte transmis."
     ]
   ],
   "labs": [
@@ -15582,6 +15677,18 @@
     [
       "71–75 · Nécessité et évaluation",
       "Formuler l'objection de 74 avec force. Comparer deux actions également nécessaires mais dont les effets sur autrui diffèrent. Expliquer pourquoi la connaissance de leurs causes n'efface pas cette différence. Distinguer ensuite récit de miracle, explication naturelle et suspension du jugement."
+    ],
+    [
+      "77–79 · Excuser n'est pas supprimer les conséquences",
+      "Comparer une conduite nuisible explicable par ses causes et les mesures de prévention proportionnées. Distinguer excuse, protection, évaluation et béatitude. Reformuler ensuite l'objection d'Oldenburg sans la déclarer réfutée par avance."
+    ],
+    [
+      "80–83 · Où s'arrête la démonstration ?",
+      "Reprendre l'exemple des cercles de la lettre 12, puis distinguer définition d'une figure et définition réelle. Identifier ce que la lettre 83 affirme, ce qu'elle critique et l'explication physique qu'elle ne livre pas."
+    ],
+    [
+      "84 · Lire un plan d'œuvre inachevée",
+      "Comparer les six chapitres annoncés comme terminés, le VII en cours et les chapitres I–XI transmis. Repérer les développements annoncés qui ne sont pas conservés ; ne pas en inventer le contenu."
     ]
   ],
   "mal": [
@@ -15605,14 +15712,52 @@
       "Lettre 23 ; Éthique IV.37, V.42",
       "La justice et la béatitude se comprennent par les dispositions et la connaissance, pas comme récompense externe de l'obéissance."
     ]
+  ],
+  "synthesis": [
+    [
+      "Ontologie et immanence",
+      "2–4,12,34–36,50,63–66,73,80–83",
+      "Éthique I–II ; Pensées métaphysiques",
+      "Substance, attribut et mode ; nécessité interne ; ne pas supposer la physique intégralement déduite."
+    ],
+    [
+      "Méthode et connaissance",
+      "8–10,17,37,51–56,59–60,70–72,82–83",
+      "TRE ; Éthique II ; Principes de Descartes",
+      "Distinguer idée vraie, adéquation, imagination, témoignage et genèse ; vérifier les prémisses avant de réfuter."
+    ],
+    [
+      "Affects, liberté et évaluation",
+      "18–24,27,43,58,74–79",
+      "Éthique III–V ; Court Traité",
+      "Comprendre les causes et augmenter l'activité sans postuler de libre arbitre ; excuse et béatitude ne se confondent pas."
+    ],
+    [
+      "Religion et interprétation",
+      "30,42–43,61,67,69,71,73–79",
+      "TTP I–VII,XIII–XV",
+      "Distinguer vérité philosophique, justice et charité, foi et interprétation historique ; les objections chrétiennes demeurent visibles."
+    ],
+    [
+      "Politique et autonomie",
+      "30,44,47–50,68,84",
+      "TTP XVI–XX ; TP I–XI",
+      "Droit et puissance, liberté effective, conditions de publication, institutions et limites de l'œuvre inachevée."
+    ],
+    [
+      "Sciences et pratique savante",
+      "5–7,11,13–16,25–26,38–41,45–46,70–72,80–83",
+      "Principes de Descartes ; Éthique II",
+      "Observer, expliquer, confronter les hypothèses et reconnaître l'incertitude ; ne pas assimiler physique historique et science contemporaine."
+    ]
   ]
 };
   function spinozaLettersPanel(){
     const d=spinozaLetters;
     const table=(label,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(label)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(label)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'="'+safe(r[0])+'"><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation'],[51,53,'Témoignage, croyance et objections'],[54,56,'Finalité, nécessité et connaissance'],[57,58,'Libre arbitre et libre nécessité'],[59,60,'Vérité, adéquation et définition génétique'],[61,62,'Réception du TTP et projet de publication'],[63,66,'Attributs, modes infinis et esprit fini'],[67,69,'Conversion, publication et objections'],[70,72,'Causalité des idées et correspondance savante'],[73,75,'Immanence, nécessité et religion'],[76,76,'Vérité, autorité et vie juste']];
+    const groups=[[1,4,'Dieu, substance et preuve'],[5,7,'Sciences naturelles et échanges'],[8,10,'Définition et expérience'],[11,12,'Boyle et l’infini'],[13,17,'Publication, sciences et imagination'],[18,21,'Mal, nécessité et privation'],[22,24,'Vertu, justice et objection'],[25,27,'Reprise scientifique et fin du dialogue'],[28,31,'Éthique en chantier et genèse du TTP'],[32,33,'Tout, parties et ordre naturel'],[34,36,'Unicité de Dieu et attributs'],[37,38,'Méthode et raisonnement proportionnel'],[39,41,'Optique, causalité et expérimentation'],[42,44,'Nécessité, religion et souverain bien'],[45,46,'Dialogue scientifique avec Leibniz'],[47,49,'Liberté de philosopher et circulation des textes'],[50,50,'Hobbes, unité et limitation'],[51,53,'Témoignage, croyance et objections'],[54,56,'Finalité, nécessité et connaissance'],[57,58,'Libre arbitre et libre nécessité'],[59,60,'Vérité, adéquation et définition génétique'],[61,62,'Réception du TTP et projet de publication'],[63,66,'Attributs, modes infinis et esprit fini'],[67,69,'Conversion, publication et objections'],[70,72,'Causalité des idées et correspondance savante'],[73,75,'Immanence, nécessité et religion'],[76,76,'Vérité, autorité et vie juste'],[77,79,'Nécessité, excuse et béatitude'],[80,83,'Infini, définition et physique inachevée'],[84,84,'Architecture du Traité politique']];
     const detail=r=>'<details class="a1kant-extra" data-a1-spinoza-letter="'+safe(String(r[0]))+'"><summary>Lettre '+r[0]+' · '+safe(r[3])+'</summary><div class="bodytext"><p><b>Échange :</b> '+safe(r[1])+' · '+safe(r[2])+'</p><p><b>Comprendre :</b> '+safe(r[4])+'</p><p><b>Raccords éditoriaux :</b> '+safe(r[5])+'</p><p><b>Distinction et limite :</b> '+safe(r[6])+'</p><p><a href="'+safe(r[7])+'" target="_blank" rel="noopener noreferrer">Lire la lettre · source de travail</a></p></div></details>';
-    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>Assimiler · lettres 1–76 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>Les lettres 77 et suivantes, les notes, la chronologie fine et la comparaison des éditions restent à étudier.</p></div>';
+    return '<div data-a1-spinoza-letters><h4>Découvrir · une pensée en dialogue</h4><p>Une lettre de Spinoza n’est pas une proposition définitive de l’Éthique ; une lettre reçue n’exprime pas sa doctrine. Lire question, réponse, objection et reformulation. Les dates incertaines sont conservées comme telles.</p><p>Édition de travail : Appuhn 1929, d’après Gebhardt, numérisation Jean-Luc Derrien (Hyper-Spinoza). La numérotation historique 1–84 inclut une 48 bis ; le périmètre et les variantes de la Pléiade 2022 restent à collationner. Ne pas traiter 84 comme un total critique moderne.</p>'+table('Carte-mère chronologique',['Période','Lettres','Interlocuteurs','Problèmes','État'],d.map,'data-a1-spinoza-letter-map')+'<h4>S’orienter · six problèmes traversant la correspondance</h4>'+table('Synthèse thématique',['Problème','Lettres','Œuvres','Distinction directrice'],d.synthesis,'data-a1-spinoza-letter-synthesis')+'<h4>Assimiler · lettres 1–84 et 48 bis</h4>'+groups.map(([a,b,t])=>'<details class="a1kant-extra" data-a1-spinoza-letter-group><summary>'+a+'–'+b+' · '+safe(t)+'</summary>'+d.rows.filter(r=>parseInt(r[0],10)>=a&&parseInt(r[0],10)<=b).map(detail).join('')+'</details>').join('')+'<h4>Recomposer · les échanges</h4>'+table('Chaînes de lecture',['Problème','Repères','Mouvement'],d.chains,'data-a1-spinoza-letter-chain')+'<h4>Confronter · les lettres du mal</h4>'+table('Quatre plans de lecture',['Plan','Repères','Distinction'],d.mal,'data-a1-spinoza-letter-mal')+'<h4>Ateliers</h4>'+d.labs.map(([q,a])=>'<details class="a1kant-question" data-a1-spinoza-letter-lab><summary>'+safe(q)+'</summary><p class="bodytext">'+safe(a)+'</p></details>').join('')+'<p>85 entrées annotées : couverture du corpus numéroté de travail, non exhaustivité critique moderne. Les notes, la chronologie fine, la concordance avec la Pléiade et les variantes restent à étudier. La synthèse thématique est un outil éditorial, non un ordre démonstratif attribué à Spinoza.</p></div>';
   }
   function spinozaCorpusPanel(){
     const external=(url,label)=>'<a href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
