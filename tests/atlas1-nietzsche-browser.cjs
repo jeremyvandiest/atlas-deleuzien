@@ -730,6 +730,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').count(),3);
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-chain]').count(),3);
+  const essayDeep=bergsonCorpus.locator('[data-a1-bergson-essay-deep]');
+  assert.equal(await essayDeep.locator('[data-a1-bergson-essay-frame]').count(),2);
+  assert.equal(await essayDeep.locator('[data-a1-bergson-essay-group]').count(),3);
+  assert.equal(await essayDeep.locator('[data-a1-bergson-essay-unit]').count(),19);
+  assert.equal(await essayDeep.locator('[data-a1-bergson-essay-lab]').count(),3);
+  const essayGroups=essayDeep.locator('[data-a1-bergson-essay-group]');
+  for(const [j,n] of [6,6,7].entries()){
+    const group=essayGroups.nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-essay-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-essay-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Revenir au chapitre original'}).isVisible());
+  }
+  await essayDeep.locator('[data-a1-bergson-essay-unit="III.6"] > summary').click();
+  assert.match(await essayDeep.locator('[data-a1-bergson-essay-unit="III.6"]').innerText(),/Spinoza/);
+  assert.match(await essayDeep.locator('[data-a1-bergson-essay-unit="III.6"]').innerText(),/reconstructions critiques/);
+  assert.ok(await essayDeep.getByRole('button',{name:'Comparer la liberté et la nécessité chez Spinoza'}).isVisible());
+  await essayDeep.locator('[data-a1-bergson-essay-lab]').last().locator(':scope > summary').click();
+  await essayDeep.locator('[data-a1-bergson-essay-lab]').last().getByText('Proposition de réponse',{exact:true}).click();
+  assert.match(await essayDeep.locator('[data-a1-bergson-essay-lab]').last().innerText(),/désaccord métaphysique/);
   for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
     await entry.locator(':scope > summary').click();
     assert.match(await entry.innerText(),/Découvrir/);
