@@ -6041,7 +6041,7 @@
     "Comment la durée vécue et la liberté échappent-elles à la spatialisation ?",
     "Intensité, multiplicité qualitative, moi profond, acte libre",
     "Le Bergsonisme I–II",
-    "Lecture structurée ouverte · trois chapitres",
+    "Lecture suivie · trois chapitres et 19 moments",
     "https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience"
   ],
   [
@@ -6166,10 +6166,200 @@
     "Raccord prospectif : la nouveauté d’un acte ouvre la question de la nouveauté réelle ; ne pas traiter le dernier Bergson comme déjà entièrement déduit de l’Essai."
   ]
 ];
+
+  // V10.154 — Segmentation éditoriale de l'Essai, non sous-titres de Bergson.
+  const bergsonEssayUnits=[
+  [
+    "I.1",
+    "Le problème du plus et du moins",
+    "Ouverture : comparaison des états et des grandeurs",
+    "Une quantité additive comporte des unités séparables. Le fait de pouvoir ordonner deux sensations par intensité ne prouve pas qu'elles contiennent de telles unités.",
+    "Comparer deux douleurs : leur classement ordinal ne donne pas une proportion numérique.",
+    "Ne pas confondre comparaison, mesure et addition."
+  ],
+  [
+    "I.2",
+    "Les sentiments profonds",
+    "Désir, joie, tristesse",
+    "Un sentiment se transforme lorsqu'il engage davantage de notre existence ; il ne suffit pas d'imaginer un même contenu auquel on ajouterait des unités.",
+    "Un projet longtemps indifférent devient central : les autres préoccupations changent de place.",
+    "Le changement qualitatif n'implique pas que toute variation soit inaccessible à l'observation."
+  ],
+  [
+    "I.3",
+    "Grâce et émotion esthétique",
+    "Analyse de la grâce et du rythme",
+    "Le sentiment de grâce se compose à mesure que le mouvement devient anticipable et suscite une participation du spectateur. De nouvelles dimensions modifient l'expérience entière.",
+    "Comparer une danse fluide et une suite de gestes indépendants.",
+    "Ne pas réduire l'esthétique à la prévision des gestes."
+  ],
+  [
+    "I.4",
+    "Effort, plaisir et douleur",
+    "Analyse des sensations musculaires et affectives",
+    "L'extension des réactions corporelles et les tendances à agir contribuent à l'impression d'intensité. Cela ne transforme pas le vécu en une grandeur physique superposable.",
+    "Un effort de plus en plus important mobilise d'autres muscles et modifie la respiration.",
+    "Ces exemples physiologiques historiques ne constituent pas une théorie neuroscientifique actuelle."
+  ],
+  [
+    "I.5",
+    "La grandeur de la cause",
+    "Sensation représentative et excitation",
+    "Un effet qualitatif peut servir d'indice d'une cause quantitativement variable. La mesure de la cause ne mesure pas directement la sensation elle-même.",
+    "Comparer l'intensité lumineuse mesurée et la différence perçue entre deux éclairages.",
+    "Une mesure indirecte exige des hypothèses et des critères explicités."
+  ],
+  [
+    "I.6",
+    "Psychophysique et bilan",
+    "Delbœuf, Fechner ; fin du chapitre",
+    "Bergson examine les opérations qui traitent des contrastes perceptifs comme des différences égales et additionnables. Il distingue finalement l'évaluation de la cause externe et la multiplicité interne d'un état profond.",
+    "Une échelle de douleur peut aider à communiquer sans prouver que 8 représente deux fois 4 en vécu.",
+    "La critique de Bergson n'invalide pas à elle seule les méthodes contemporaines de mesure psychologique."
+  ],
+  [
+    "II.1",
+    "Constitution du nombre",
+    "Ouverture : unités et somme",
+    "Compter suppose de faire abstraction des différences et de maintenir les unités distinctes dans une représentation commune.",
+    "Compter des moutons sans s'intéresser à leur singularité.",
+    "L'unité d'une somme n'est pas l'unité d'un vécu continu."
+  ],
+  [
+    "II.2",
+    "L'espace homogène",
+    "Discussion de Kant et des théories de l'espace",
+    "L'espace homogène permet de séparer et juxtaposer des éléments. Bergson demande si le temps représenté comme milieu homogène n'emprunte pas précisément cette fonction à l'espace.",
+    "Sur une ligne graduée, les instants apparaissent simultanément à l'observateur.",
+    "La représentation spatiale est utile ; elle ne décrit pas nécessairement la durée qu'elle symbolise."
+  ],
+  [
+    "II.3",
+    "La durée qualitative",
+    "Succession et organisation",
+    "Dans une succession vécue, le moment nouveau transforme le sens de ce qui a précédé ; les moments ne sont pas des parties autonomes mises côte à côte.",
+    "Une note finale change la tonalité affective d'une phrase musicale.",
+    "L'interpénétration ne signifie pas une fusion sans distinctions."
+  ],
+  [
+    "II.4",
+    "Horloge et mouvement",
+    "Pendule ; mesure des simultanéités",
+    "Le dispositif de mesure met en correspondance des positions et des événements ; l'expérience de leur succession demande une conscience qui conserve le passé. Bergson distingue également le mouvement accompli du trajet spatial divisible.",
+    "Une série de photographies du déplacement n'est pas encore l'expérience du déplacement.",
+    "Ne pas transformer l'analyse de 1889 en réfutation des sciences physiques ni en théorie définitive du temps cosmique."
+  ],
+  [
+    "II.5",
+    "Les deux multiplicités",
+    "Bilan des coups frappés",
+    "La conscience peut saisir une série de coups comme une configuration qualitative ou la représenter par un nombre d'unités. Il ne s'agit pas de deux objets séparés mais de deux modes d'appréhension.",
+    "Un rythme reconnu avant de compter ses battements.",
+    "Ne pas faire de la multiplicité qualitative une simple quantité mal connue."
+  ],
+  [
+    "II.6",
+    "Deux aspects du moi",
+    "Langage, vie sociale ; fin du chapitre",
+    "Les mots stabilisent des aspects de l'expérience et rendent possibles l'action et la communication. Le moi ainsi représenté ne restitue pas entièrement la mobilité de la vie intérieure.",
+    "Deux expériences très différentes peuvent être dites avec le même mot : tristesse.",
+    "Le moi profond n'est pas une seconde personne immuable cachée dans le sujet."
+  ],
+  [
+    "III.1",
+    "Mécanisme et dynamisme",
+    "Ouverture du chapitre",
+    "Les deux doctrines ne partent pas de la même conception du simple : l'une privilégie la régularité calculable, l'autre l'activité concrète. Cette différence oriente leur interprétation de la liberté.",
+    "Une loi générale peut expliquer une régularité sans épuiser la singularité d'une décision.",
+    "Ne pas déclarer la science mécanique illégitime : distinguer domaine et extrapolation métaphysique."
+  ],
+  [
+    "III.2",
+    "Le déterminisme physique",
+    "Conservation de l'énergie ; retour aux mêmes antécédents",
+    "Bergson interroge le passage d'un principe de conservation à une nécessité universelle de l'acte. Pour une conscience qui dure, le passé modifie la situation : une répétition exacte ne va pas de soi.",
+    "Revivre une conversation après l'avoir connue n'est pas la même situation vécue.",
+    "L'hypothèse historique sur l'énergie ne démontre ni une violation de la conservation ni l'indéterminisme physique."
+  ],
+  [
+    "III.3",
+    "Le déterminisme psychologique",
+    "Associationnisme, motifs et personnalité",
+    "Le modèle de motifs distincts traités comme forces fixes manque le fait que chaque motif reçoit sa signification de la personnalité en transformation. Des conduites routinières peuvent cependant relever d'un fonctionnement relativement automatique.",
+    "Une décision mûrie transforme le poids des raisons et celui qui les évalue.",
+    "Bergson ne dit pas que tous les actes sont libres."
+  ],
+  [
+    "III.4",
+    "La bifurcation rétrospective",
+    "Discussion de Stuart Mill et des partis possibles",
+    "Déterministes et défenseurs du libre arbitre peuvent partager le même schéma : une ligne temporelle déjà tracée et des branches disponibles. Bergson conteste ce modèle spatial de la décision vivante.",
+    "Dessiner deux chemins après avoir choisi ne restitue pas la maturation du choix.",
+    "Le dessin est un outil d'analyse, non une preuve métaphysique de la possibilité ou de l'impossibilité d'agir autrement."
+  ],
+  [
+    "III.5",
+    "Peut-on prévoir un acte ?",
+    "Prévision astronomique ; hypothèse d'accélération",
+    "Bergson distingue prévoir un événement à partir de relations mesurables et anticiper intégralement un acte singulier dont la maturation change le sujet. L'imprévisibilité n'est toutefois pas à elle seule sa définition de la liberté.",
+    "Prévoir une éclipse et comprendre une décision ne mobilisent pas exactement les mêmes conditions.",
+    "L'incapacité pratique de prédire ne réfute pas logiquement tout déterminisme."
+  ],
+  [
+    "III.6",
+    "Causalité : Spinoza et Leibniz",
+    "Deux conceptions de la liaison causale",
+    "Bergson associe à Spinoza une lecture de la nécessité sous le modèle logique et à Leibniz une conception où la succession est intérieure aux unités. Il examine les présupposés temporels de ces conceptions pour dégager la causalité vécue.",
+    "Comparer la conséquence d'une définition et la formation progressive d'une intention.",
+    "Ce sont les reconstructions critiques de Bergson. Elles ne remplacent ni Éthique I.16,28–29 et III.D1–2, ni la théorie leibnizienne des monades."
+  ],
+  [
+    "III.7",
+    "L'acte libre",
+    "Fin du chapitre : rapport du moi à son acte",
+    "Un acte est libre dans la mesure où il exprime la personnalité entière dans son devenir, et pas seulement un motif isolé. Définir ce processus comme un objet immobile ferait perdre la durée qui le constitue.",
+    "Une décision longuement mûrie exprime une transformation de soi, sans être arbitraire.",
+    "L'acte libre n'est pas garanti par l'intensité du sentiment ou par un simple récit d'authenticité."
+  ]
+];
+  const bergsonEssayLabs=[
+  [
+    "Mesure ou qualité ?",
+    "Construire trois descriptions d'une sensation : stimulus mesuré, classement de l'intensité, description qualitative. Dire ce que chacune autorise à conclure.",
+    "Le stimulus est une quantité physique ; le classement établit un ordre ; la description donne la texture du vécu. Leur correspondance doit être étudiée, non postulée."
+  ],
+  [
+    "Compter ou écouter ?",
+    "Écouter quatre battements, puis changer leur rythme sans changer leur nombre. Expliquer pourquoi le nombre ne suffit pas à caractériser ce qui est entendu.",
+    "Le comptage conserve les unités ; la succession rythmique change leur organisation et donc la qualité du tout."
+  ],
+  [
+    "Deux libertés",
+    "Comparer l'acte libre chez Bergson et l'activité adéquate chez Spinoza à partir d'une décision mûrie. Qu'est-ce qui définit la liberté pour chacun ?",
+    "Chez Bergson, l'acte exprime une personnalité qui dure ; chez Spinoza, l'activité dépend de l'adéquation des causes et des idées, à l'intérieur de la nécessité. Le rapprochement ne supprime pas leur désaccord métaphysique."
+  ]
+];
+  const bergsonEssayFraming=[
+  [
+    "Avant-propos",
+    "Le langage et les habitudes intellectuelles introduisent dans la vie intérieure des distinctions empruntées aux choses étendues. La question de la liberté sert de terrain à la critique de cette confusion.",
+    "Avant-propos"
+  ],
+  [
+    "Conclusion",
+    "Le livre reconduit les difficultés de la liberté à la distinction entre la durée vécue et sa représentation spatialisée. La discussion avec Kant porte notamment sur le statut du temps et les conditions sous lesquelles la liberté est pensable.",
+    "Conclusion"
+  ]
+];
+  function bergsonEssayDeepPanel(){
+    const base=bergsonCorpus[0][6];
+    const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    return '<div data-a1-bergson-essay-deep><h4>Suivre les arguments · dix-neuf moments de lecture</h4><p>Le découpage est éditorial ; les trois chapitres originaux restent les repères de l’édition Alcan 1908. Les intitulés de passages orientent vers le texte, sans inventer des numéros de paragraphes ou des pages précises.</p>'+bergsonEssayFraming.slice(0,1).map(r=>'<p data-a1-bergson-essay-frame><b>'+safe(r[0])+' :</b> '+safe(r[1])+' · '+link(r[2],'Lire le texte')+'</p>').join('')+['I','II','III'].map((ch,i)=>'<details class="a1kant-extra" data-a1-bergson-essay-group><summary>Chapitre '+ch+' · '+bergsonEssayUnits.filter(r=>r[0].startsWith(ch+'.')).length+' moments</summary>'+bergsonEssayUnits.filter(r=>r[0].startsWith(ch+'.')).map(r=>'<details class="a1kant-extra" data-a1-bergson-essay-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+link('Chapitre_'+ch,'Revenir au chapitre original')+'</p></div></details>').join('')+'</details>').join('')+bergsonEssayFraming.slice(1).map(r=>'<p data-a1-bergson-essay-frame><b>'+safe(r[0])+' :</b> '+safe(r[1])+' · '+link(r[2],'Lire le texte')+'</p>').join('')+'<h4>Ateliers · reconstruire plutôt que mémoriser</h4>'+bergsonEssayLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-essay-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Raccord : '+bergsonLink('author-spinoza','Comparer la liberté et la nécessité chez Spinoza')+' · '+bergsonLink('author-leibniz','Comparer la causalité chez Leibniz')+' · '+bergsonLink('work-bergson','Retrouver la reconstruction de Deleuze')+'</p></div>';
+  }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+'<p>Lecture structurée sur les trois chapitres, édition Alcan 1908 numérisée. Vérification ciblée de passages ; pas encore une annotation exhaustive par unité argumentative, ni une collation critique.</p>':'<p>Notice d’orientation : lecture suivie à développer. Le lien seul ne vaut pas lecture intégrale.</p>')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':'<p>Notice d’orientation : lecture suivie à développer. Le lien seul ne vaut pas lecture intégrale.</p>')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
