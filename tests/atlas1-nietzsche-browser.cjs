@@ -753,6 +753,26 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await essayDeep.locator('[data-a1-bergson-essay-lab]').last().locator(':scope > summary').click();
   await essayDeep.locator('[data-a1-bergson-essay-lab]').last().getByText('Proposition de réponse',{exact:true}).click();
   assert.match(await essayDeep.locator('[data-a1-bergson-essay-lab]').last().innerText(),/désaccord métaphysique/);
+  await bergsonCorpus.locator('[data-a1-bergson-original="1"] > summary').click();
+  const memory=bergsonCorpus.locator('[data-a1-bergson-memory]');
+  assert.equal(await memory.locator('[data-a1-bergson-memory-map]').count(),4);
+  assert.equal(await memory.locator('[data-a1-bergson-memory-chapter]').count(),4);
+  assert.equal(await memory.locator('[data-a1-bergson-memory-frame]').count(),2);
+  assert.equal(await memory.locator('[data-a1-bergson-memory-chain]').count(),5);
+  assert.equal(await memory.locator('[data-a1-bergson-memory-check]').count(),4);
+  for(const entry of await memory.locator('[data-a1-bergson-memory-chapter]').all()){
+    await entry.locator(':scope > summary').click();
+    assert.match(await entry.innerText(),/Découvrir/);
+    assert.match(await entry.innerText(),/Assimiler/);
+    assert.match(await entry.innerText(),/Approfondir/);
+    assert.ok(await entry.getByRole('link',{name:'Lire le chapitre original'}).isVisible());
+    await entry.locator('[data-a1-bergson-memory-check] > summary').click();
+    assert.ok(await entry.locator('[data-a1-bergson-memory-check] p').isVisible());
+  }
+  assert.match(await memory.locator('[data-a1-bergson-memory-chapter="III"]').innerText(),/carte anatomique/);
+  assert.match(await memory.locator('[data-a1-bergson-memory-chapter="IV"]').innerText(),/dualisme/);
+  assert.ok(await memory.getByRole('button',{name:'Cinéma 1 et 2'}).isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
     await entry.locator(':scope > summary').click();
     assert.match(await entry.innerText(),/Découvrir/);

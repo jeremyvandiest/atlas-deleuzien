@@ -6050,7 +6050,7 @@
     "Comment expliquer ensemble perception, action et mémoire ?",
     "Image, corps, perception pure, souvenir pur, reconnaissance, contraction",
     "Le Bergsonisme II–IV ; Cinéma 1–2",
-    "Lecture à développer",
+    "Lecture structurée · quatre chapitres",
     "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire"
   ],
   [
@@ -6356,10 +6356,115 @@
     const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     return '<div data-a1-bergson-essay-deep><h4>Suivre les arguments · dix-neuf moments de lecture</h4><p>Le découpage est éditorial ; les trois chapitres originaux restent les repères de l’édition Alcan 1908. Les intitulés de passages orientent vers le texte, sans inventer des numéros de paragraphes ou des pages précises.</p>'+bergsonEssayFraming.slice(0,1).map(r=>'<p data-a1-bergson-essay-frame><b>'+safe(r[0])+' :</b> '+safe(r[1])+' · '+link(r[2],'Lire le texte')+'</p>').join('')+['I','II','III'].map((ch,i)=>'<details class="a1kant-extra" data-a1-bergson-essay-group><summary>Chapitre '+ch+' · '+bergsonEssayUnits.filter(r=>r[0].startsWith(ch+'.')).length+' moments</summary>'+bergsonEssayUnits.filter(r=>r[0].startsWith(ch+'.')).map(r=>'<details class="a1kant-extra" data-a1-bergson-essay-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+link('Chapitre_'+ch,'Revenir au chapitre original')+'</p></div></details>').join('')+'</details>').join('')+bergsonEssayFraming.slice(1).map(r=>'<p data-a1-bergson-essay-frame><b>'+safe(r[0])+' :</b> '+safe(r[1])+' · '+link(r[2],'Lire le texte')+'</p>').join('')+'<h4>Ateliers · reconstruire plutôt que mémoriser</h4>'+bergsonEssayLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-essay-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Raccord : '+bergsonLink('author-spinoza','Comparer la liberté et la nécessité chez Spinoza')+' · '+bergsonLink('author-leibniz','Comparer la causalité chez Leibniz')+' · '+bergsonLink('work-bergson','Retrouver la reconstruction de Deleuze')+'</p></div>';
   }
+
+  // V10.155 — Matière et mémoire : première carte-mère et niveaux de lecture.
+  const bergsonMemoryChapters=[
+  [
+    "I",
+    "De la sélection des images pour la représentation. Le rôle du corps",
+    "1–72",
+    "Comment le monde devient-il perceptible pour un être capable d’agir ?",
+    "Dans une pièce, nous remarquons surtout les objets qui importent à ce que nous faisons. La perception sélectionne dans un champ qui ne se réduit pas à ce que nous percevons actuellement.",
+    "Bergson part d’un univers d’images qui agissent les unes sur les autres. Le corps est une image singulière par ses possibilités de réponse. À mesure que l’action devient moins immédiatement déterminée, la perception distingue davantage de prises possibles sur les choses. La perception pure est une limite théorique : isoler le rapport aux choses de l’apport de la mémoire et des affections.",
+    "L’image au sens bergsonien n’est ni une copie mentale ni une photographie. La perception pure n’est pas une expérience ordinaire effectivement dépourvue de mémoire. L’affection concerne ce qui se produit dans le corps propre, et ne doit pas être identifiée à l’affect spinoziste.",
+    "Le Bergsonisme II ; Cinéma 1, ch. IV. Deleuze transforme le champ des images en un problème de cinéma.",
+    "Pourquoi le corps n’a-t-il pas besoin de fabriquer intérieurement une copie du monde pour agir ?",
+    "Il appartient au même champ d’images que les autres corps ; la perception pure sélectionne les aspects pertinents pour ses actions possibles."
+  ],
+  [
+    "II",
+    "De la reconnaissance des images. La mémoire et le cerveau",
+    "73–142",
+    "Comment reconnaître une chose sans supposer que tout souvenir soit un mécanisme acquis ?",
+    "Savoir réciter une leçon et se rappeler l’instant où on l’a apprise sont deux manières différentes de se rapporter au passé.",
+    "Le chapitre distingue les acquisitions motrices répétées et les souvenirs d’événements singuliers. La reconnaissance habituelle repose sur des dispositions à agir ; la reconnaissance attentive fait aussi intervenir des souvenirs susceptibles d’éclairer la perception. Bergson examine les troubles de reconnaissance et de langage pour mettre à l’épreuve la fonction du cerveau dans cette actualisation.",
+    "Mémoire-habitude et souvenir singulier peuvent coopérer. La thèse de Bergson sur le rôle du cerveau est une hypothèse philosophique historiquement argumentée, non un résultat consensuel de la neurologie actuelle. Une aphasie ne prouve pas à elle seule une conservation intégrale du passé.",
+    "Le Bergsonisme III ; Cinéma 2, ch. III. Ne pas confondre reconnaissance attentive et image-temps.",
+    "Pourquoi savoir faire une chose ne revient-il pas à se souvenir du moment où on l’a apprise ?",
+    "L’habitude se manifeste dans une conduite disponible aujourd’hui ; le souvenir singulier renvoie à un événement situé dans un passé."
+  ],
+  [
+    "III",
+    "De la survivance des images. La mémoire et l’esprit",
+    "143–196",
+    "Comment un passé qui n’agit plus immédiatement peut-il revenir au présent ?",
+    "Un lieu familier fait revenir un souvenir précis. Avant ce rappel, le souvenir n’était pas vécu comme une image actuelle.",
+    "Bergson distingue souvenir pur, souvenir-image et perception. La remémoration est un mouvement d’actualisation, non la simple récupération d’une petite perception affaiblie. Le cône SAB figure le rapport du passé conservé à la situation présente : sa base AB représente l’ensemble des souvenirs, son sommet S le présent corporel sur le plan de la représentation actuelle. Des sections intermédiaires figurent des niveaux différents de tension de la mémoire. L’ajustement au présent implique des opérations de sélection et de mise en relief.",
+    "Le cône n’est pas une carte anatomique, ni une succession de tiroirs contenant des dates. Le souvenir pur est une thèse sur le mode d’existence du passé ; l’image-souvenir est une actualisation. Distinguer ce que Bergson affirme de l’accent ontologique que Deleuze lui donne.",
+    "Le Bergsonisme III–IV ; Différence et répétition II ; Cinéma 2, ch. V.",
+    "Pourquoi l’absence d’un souvenir dans la conscience actuelle ne signifie-t-elle pas, dans cette philosophie, qu’il n’existe plus ?",
+    "Bergson sépare l’existence du passé et sa capacité présente à intervenir dans une action ; l’actualisation ne se confond pas avec la conservation."
+  ],
+  [
+    "IV",
+    "De la délimitation et de la fixation des images. Perception et matière. Âme et corps",
+    "197–249",
+    "Comment rapprocher matière et esprit sans les réduire l’un à l’autre ?",
+    "La perception saisit en une qualité sensible une multitude de changements que l’analyse physique distingue. Bergson demande comment ces deux descriptions peuvent porter sur la même réalité.",
+    "La matière n’est pas d’abord une juxtaposition de solides séparés. Bergson réexamine le mouvement, les limites des corps et le caractère abstrait du découpage spatial. La contraction d’une multiplicité de moments par la mémoire permet de penser la qualité perçue et le rapport de l’esprit à la matière en termes de rythmes de durée plutôt que d’une séparation spatiale absolue.",
+    "Cette solution métaphysique ne constitue ni une identification simple du physique et du psychique, ni une théorie physique contemporaine. L’avant-propos revendique le dualisme : la lecture deleuzienne des degrés de contraction et du monisme virtuel ne doit pas effacer ce point de départ.",
+    "Le Bergsonisme IV ; Cinéma 1–2. Raccord à Durée et simultanéité à traiter séparément.",
+    "Pourquoi le dernier chapitre revient-il à la matière après avoir étudié la mémoire ?",
+    "La distinction initiale des tendances permet de repenser leur union dans l’expérience concrète, qui engage à la fois perception et mémoire."
+  ]
+];
+  const bergsonMemoryChains=[
+  [
+    "Images → sélection",
+    "I",
+    "Partir d’un champ d’interactions, puis dégager les conditions de la perception orientée vers l’action.",
+    "Le corps ne constitue pas un spectateur extérieur au monde."
+  ],
+  [
+    "Perception pure → perception concrète",
+    "I–II",
+    "Isoler méthodiquement la perception pour examiner ensuite ce que l’affection et le souvenir lui apportent.",
+    "La distinction de droit ne décrit pas deux expériences empiriques isolées."
+  ],
+  [
+    "Habitude → reconnaissance attentive",
+    "II",
+    "Distinguer ce que la répétition rend disponible de ce que la mémoire singulière apporte au présent.",
+    "Les deux mécanismes peuvent collaborer ; aucune hiérarchie universelle des conduites."
+  ],
+  [
+    "Passé virtuel → souvenir-image",
+    "III",
+    "Comprendre l’actualisation du souvenir à partir du passé, et non le passé comme une copie affaiblie du présent.",
+    "Ne pas confondre le virtuel et le possible, ni l’actualisation avec la simple récupération informatique."
+  ],
+  [
+    "Distinction → union",
+    "I–IV et conclusion",
+    "Rapprocher matière et esprit en replaçant leur rapport dans la durée et les degrés de contraction.",
+    "Ne pas déduire une identité doctrinale entre le dualisme de Bergson et le monisme interprété par Deleuze."
+  ]
+];
+  const bergsonMemoryFrames=[
+  [
+    "Avant-propos de la septième édition",
+    "i–xii",
+    "Bergson revendique la réalité de la matière et de l’esprit et formule leur rapport comme le problème central. Il refuse de réduire la matière à la représentation mentale ou de la rendre absolument étrangère à ce que nous percevons. La mémoire fournit le terrain de l’enquête.",
+    "Avant-propos"
+  ],
+  [
+    "Résumé et conclusion",
+    "251–279",
+    "L’ouvrage reprend le rôle pratique du corps, la distinction de la perception et de la mémoire pures, puis leur réunion dans l’expérience effective. La question de l’union est déplacée vers le temps et les rythmes de durée. Ce bilan n’abolit pas les difficultés de la thèse sur la conservation du passé.",
+    "R%C3%A9sum%C3%A9_et_conclusion"
+  ]
+];
+  function bergsonMemoryPanel(){
+    const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire';
+    const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const frame=r=>'<div class="bodytext" data-a1-bergson-memory-frame><h4>'+safe(r[0])+'</h4><p>'+safe(r[2])+'</p><p>'+link(r[3],'Lire le texte · p. '+r[1])+'</p></div>';
+    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p></div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
+  }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':'<p>Notice d’orientation : lecture suivie à développer. Le lien seul ne vaut pas lecture intégrale.</p>')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():'<p>Notice d’orientation : lecture suivie à développer. Le lien seul ne vaut pas lecture intégrale.</p>')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
