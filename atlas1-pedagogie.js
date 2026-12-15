@@ -6032,6 +6032,145 @@
 };
   const bergsonTitle='Le Bergsonisme';
   const bergsonLink=(p,label)=>'<button type="button" class="a1matrix-jump" onclick="go(\''+safe(p)+'\')">'+safe(label)+'</button>';
+
+  // V10.153 — Corpus original et première architecture de lecture.
+  const bergsonCorpus=[
+  [
+    "1889",
+    "Essai sur les données immédiates de la conscience",
+    "Comment la durée vécue et la liberté échappent-elles à la spatialisation ?",
+    "Intensité, multiplicité qualitative, moi profond, acte libre",
+    "Le Bergsonisme I–II",
+    "Lecture structurée ouverte · trois chapitres",
+    "https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience"
+  ],
+  [
+    "1896",
+    "Matière et mémoire",
+    "Comment expliquer ensemble perception, action et mémoire ?",
+    "Image, corps, perception pure, souvenir pur, reconnaissance, contraction",
+    "Le Bergsonisme II–IV ; Cinéma 1–2",
+    "Lecture à développer",
+    "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire"
+  ],
+  [
+    "1900",
+    "Le Rire",
+    "Pourquoi le comique révèle-t-il une rigidité du vivant et une fonction sociale ?",
+    "Automatisme, comique, insensibilité, correction sociale",
+    "Comparaison avec la création et les automatismes",
+    "Lecture à développer",
+    "https://fr.wikisource.org/wiki/Le_Rire"
+  ],
+  [
+    "1907",
+    "L’Évolution créatrice",
+    "Comment la vie produit-elle de la nouveauté irréductible à un programme ?",
+    "Durée, élan vital, divergence, instinct, intelligence",
+    "Le Bergsonisme V",
+    "Lecture à développer",
+    "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice"
+  ],
+  [
+    "1919",
+    "L’Énergie spirituelle",
+    "Comment articuler conscience, mémoire, effort et activité spirituelle ?",
+    "Conscience, effort intellectuel, rêve, faux souvenir",
+    "Le Bergsonisme II–III",
+    "Lecture à développer",
+    "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle"
+  ],
+  [
+    "1922",
+    "Durée et simultanéité",
+    "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
+    "Simultanéité, durée, temps physique, pluralité des flux",
+    "Le Bergsonisme IV",
+    "Lecture à développer · source partielle",
+    "https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9"
+  ],
+  [
+    "1932",
+    "Les Deux Sources de la morale et de la religion",
+    "Comment une société close peut-elle s’ouvrir à une création morale ?",
+    "Obligation, société close, ouverture, fabulation, mystique",
+    "Le Bergsonisme V ; Critique et clinique",
+    "Lecture à développer",
+    "https://fr.wikisource.org/wiki/Les_Deux_Sources_de_la_morale_et_de_la_religion"
+  ],
+  [
+    "1934",
+    "La Pensée et le mouvant",
+    "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
+    "Intuition, faux problèmes, possible rétrojeté, mobilité",
+    "Le Bergsonisme I,V",
+    "Lecture à développer",
+    "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
+  ]
+];
+  const bergsonEssay=[
+  [
+    "I",
+    "Intensité des états psychologiques",
+    "p. 1–55",
+    "Peut-on dire qu’une douleur est deux fois une autre ?",
+    "Nous comparons des vécus plus ou moins intenses, mais une grandeur mesurable suppose des unités comparables et une opération d’addition. Bergson demande ce que signifie réellement le plus ou le moins pour une sensation ou un sentiment.",
+    "Il distingue les variations qualitatives d’un sentiment, les modifications corporelles qui accompagnent l’effort et les grandeurs physiques des excitations. L’intensité ressentie ne peut être identifiée d’emblée à la quantité de sa cause. Sa discussion de la psychophysique cherche à montrer comment une mesure indirecte risque de substituer un symbole à ce qu’elle prétend mesurer.",
+    "Une différence qualitative n’est pas une absence de variation. Bergson ne nie pas toute mesure des stimuli ni toute utilité de la psychophysique ; son argument porte sur la confusion de la grandeur de l’excitation et du vécu.",
+    "Le Bergsonisme I–II ; différence de nature ; ne pas assimiler directement à la théorie deleuzienne de l’intensité.",
+    "Comment expliquer qu’une joie plus profonde change notre manière de percevoir sans être une somme de petites joies ?",
+    "La variation transforme l’organisation du vécu entier ; elle ne s’obtient pas nécessairement par addition d’unités homogènes.",
+    "Chapitre_I"
+  ],
+  [
+    "II",
+    "Multiplicité et durée",
+    "p. 57–106",
+    "Pourquoi une mélodie n’est-elle pas une collection de sons indépendants ?",
+    "On peut compter des objets en faisant abstraction de leurs différences. Une succession vécue, au contraire, change de qualité à mesure qu’un nouvel élément arrive et transforme ce qui précède.",
+    "Bergson examine les conditions de formation du nombre, distingue l’espace homogène et la succession qualitative, puis montre comment la conscience peut symboliser ses états en les juxtaposant. Le temps homogène est une représentation spatialisée, tandis que la durée vécue implique une continuité où les moments s’interpénètrent. La vie sociale et le langage stabilisent des états que l’analyse distingue pour agir.",
+    "La durée ne signifie pas un temps subjectif dont toutes les mesures seraient fausses. La mesure repose sur une abstraction utile ; elle ne restitue pas pour autant l’organisation qualitative. Distinguer les deux multiplicités ne veut pas dire opposer unité simple et pluralité.",
+    "Le Bergsonisme II ; Différence et répétition II ; matière et mémoire (prolongement).",
+    "Si on joue une mélodie en inversant deux notes, conserve-t-on exactement la même expérience ?",
+    "Même si la quantité de notes et la durée chronométrée restent identiques, leur succession transforme leur signification et la qualité du tout.",
+    "Chapitre_II"
+  ],
+  [
+    "III",
+    "Organisation des états de conscience et liberté",
+    "p. 107–169",
+    "Une décision libre est-elle un choix arbitraire entre des options déjà données ?",
+    "Une décision importante mûrit parfois avec nous : nos motifs ne restent pas identiques pendant la délibération. On ne peut pas traiter ce processus comme le résultat d’une pesée entre objets déjà constitués.",
+    "Bergson examine le déterminisme physique et le déterminisme psychologique. Il critique la représentation d’une délibération par des chemins préexistants et celle de motifs isolables qui exerceraient chacun une force fixe. Il rapporte l’acte libre à l’expression de la personnalité entière dans son devenir, et distingue le temps qui s’écoule du temps déjà écoulé que l’on reconstitue après coup.",
+    "La liberté n’est ni le hasard ni une suspension magique de toute causalité. Le caractère imprévisible d’un acte ne suffit pas à le rendre libre. L’acte qui exprime le moi profond n’implique pas que toute conduite soit libre. Cette conception diffère de la liberté comme activité adéquate chez Spinoza.",
+    "Le Bergsonisme I–II ; La Pensée et le mouvant, Le possible et le réel ; route sujet.",
+    "Pourquoi une carte des choix tracée après la décision ne décrit-elle pas nécessairement la délibération réelle ?",
+    "Elle immobilise rétrospectivement les motifs et les possibilités, alors que le sujet et les motifs évoluaient ensemble.",
+    "Chapitre_III"
+  ]
+];
+  const bergsonEssayChains=[
+  [
+    "De l’intensité à la qualité",
+    "I → II",
+    "La critique de la mesure directe des vécus prépare la distinction entre multiplicité qualitative et juxtaposition quantitative."
+  ],
+  [
+    "De la durée à la liberté",
+    "II → III",
+    "Les états qui s’interpénètrent ne sont pas des motifs isolés et fixes ; la délibération transforme la personnalité."
+  ],
+  [
+    "De la liberté à la création",
+    "III → La Pensée et le mouvant ; L’Évolution créatrice",
+    "Raccord prospectif : la nouveauté d’un acte ouvre la question de la nouveauté réelle ; ne pas traiter le dernier Bergson comme déjà entièrement déduit de l’Essai."
+  ]
+];
+  function bergsonOriginalPanel(){
+    const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+'<p>Lecture structurée sur les trois chapitres, édition Alcan 1908 numérisée. Vérification ciblée de passages ; pas encore une annotation exhaustive par unité argumentative, ni une collation critique.</p>':'<p>Notice d’orientation : lecture suivie à développer. Le lien seul ne vaut pas lecture intégrale.</p>')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+  }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
     if(kind){
@@ -6044,6 +6183,8 @@
       html=html.replace('</main>','<section class="section-card" data-a1-bergson-rhizome><h3>Prolonger Bergson dans l’Atlas</h3><p class="bodytext">Chaque raccord est qualifié : comparaison, déplacement ou transformation. Les dossiers de destination précisent la relation en retour.</p>'+links+'</section></main>');
       if(kind==='author')html=html.replace('</main>','<section class="section-card" data-a1-bergson-primary><h3>Lire Bergson directement</h3><p class="bodytext">Ces textes de Bergson sont distincts du commentaire de Deleuze. Ils permettent de vérifier les thèmes du guide, non de prétendre à une collation intégrale du Bergsonisme.</p><p><a href="https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience" target="_blank" rel="noopener noreferrer">Essai sur les données immédiates de la conscience (1889), chap. II–III</a></p><p><a href="https://fr.wikisource.org/wiki/Mati%C3%A8re_et_m%C3%A9moire" target="_blank" rel="noopener noreferrer">Matière et mémoire (1896), chap. II–IV</a></p></section></main>');
     }
+    if(kind==='author')html=html.replace('</main>',bergsonOriginalPanel()+'</main>');
+    if(kind==='author')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,z)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-bergson-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Bergson</button></p>'+z);
     const r=bergsonEditorial.links[page];
     if(r)html=html.replace('</main>','<section class="section-card" data-a1-bergson-return="'+safe(page)+'"><h3>Raccord avec Bergson</h3><p class="bodytext"><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="a1matrix-links">'+bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme')+'</div></section></main>');
     return html;
