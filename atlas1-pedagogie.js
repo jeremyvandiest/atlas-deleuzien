@@ -6073,7 +6073,7 @@
     "Comment la vie produit-elle de la nouveauté irréductible à un programme ?",
     "Durée, élan vital, divergence, instinct, intelligence",
     "Le Bergsonisme V",
-    "Carte-mère · chapitre I approfondi (19 moments)",
+    "Carte-mère · chapitres I–II approfondis (43 moments)",
     "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice"
   ],
   [
@@ -7171,11 +7171,245 @@
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Comparer les interprétations"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Trois manières de penser l’évolution</caption><thead><tr><th scope="col">Régime</th><th scope="col">Explication</th><th scope="col">Problème</th></tr></thead><tbody>'+[['Mécanisme radical','Déduire les états depuis le donné initial','Rendre le temps inefficace'],['Finalisme radical','Supposer un résultat préformé','Rendre le temps inefficace'],['Hypothèse bergsonienne','Production temporelle et divergence des tendances','Penser la nouveauté et ses conditions']].map(r=>'<tr data-a1-bergson-life-contrast><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-bergson-life><h4>Suivre les arguments · dix-neuf moments</h4><p>Découpage éditorial du chapitre I, selon ses grandes articulations. Les exemples sont pédagogiques ; les controverses biologiques sont restituées dans leur état historique.</p>'+group('I.1–6 · De la durée vécue à la durée du vivant',0,6)+group('I.7–11 · Le temps contre les modèles du tout donné',6,11)+table+group('I.12–16 · Le problème des convergences et les théories de 1907',11,16)+group('I.17–19 · L’élan, l’organisation et l’action',16,19)+'<h4>Ateliers d’appropriation</h4>'+bergsonEvolutionLifeLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-life-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Deleuze</h4><p>Le Bergsonisme V transforme la divergence en problème de l’actualisation : une unité de départ n’est pas une forme préexistante à réaliser. Le passage de l’élan originel bergsonien à la logique deleuzienne du virtuel exige de distinguer hypothèse philosophique sur la vie et théorie générale de la différenciation. Raccord non collationné dans cette passe.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('author-leibniz','Leibniz')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1908, p. 1–106</a>, passages consultés des quatre articulations ; non collation intégrale. Les faits scientifiques cités sont ceux du débat de 1907, et non une évaluation des théories actuelles.</p></div>';
   }
+  const bergsonEvolutionDivergenceUnits=[
+  [
+    "II.1",
+    "Une évolution ramifiée",
+    "p. 107 sqq. · croissance et divergence",
+    "Le mouvement de la vie se partage en directions qui prolongent inégalement des tendances initialement mêlées. L’évolution ne se réduit pas à une série d’étapes parcourues par tous.",
+    "Les ramifications d’un arbre suggèrent la coexistence des directions ; elles ne rendent pas compte du caractère imprévisible de leur formation.",
+    "Une ramification n’est ni une simple séparation spatiale ni l’exécution d’un plan."
+  ],
+  [
+    "II.2",
+    "La dissociation des tendances",
+    "p. 107 sqq. · personnalité et croissance",
+    "La croissance peut différencier des dispositions qui coexistaient virtuellement. Bergson compare la vie à une personnalité dont les directions se distribueraient entre plusieurs existences.",
+    "Un enfant manifeste des dispositions différentes ; l’adulte ne peut pas développer également toutes les vies possibles.",
+    "La comparaison ne suppose pas que l’évolution ait une personnalité ou un catalogue préalable de formes."
+  ],
+  [
+    "II.3",
+    "Les conditions de la divergence",
+    "p. 107 sqq. · adaptation",
+    "Les circonstances imposent des limites, mais la réponse organisée n’est pas à ses yeux intégralement déductible de ces contraintes. Le vivant peut inventer une manière de les utiliser.",
+    "Un obstacle impose de modifier un trajet sans déterminer à lui seul tous les détours.",
+    "L’adaptation ne désigne pas ici une volonté consciente ; la distinction bergsonienne n’épuise pas les mécanismes de l’évolution scientifique."
+  ],
+  [
+    "II.4",
+    "L’harmonie derrière nous",
+    "p. 107 sqq. · divergence et progrès",
+    "Les complémentarités peuvent être comprises depuis une origine commune sans présupposer une destination commune. Bergson reconnaît arrêts, déviations et antagonismes.",
+    "Deux départs issus d’un même carrefour peuvent aboutir à des directions incompatibles.",
+    "Ni perfection générale ni harmonie providentielle : l’unité postulée est du côté de l’impulsion."
+  ],
+  [
+    "II.5",
+    "Définir des directions, non des essences fixes",
+    "p. 115 sqq. · plante et animal",
+    "Les caractères végétaux et animaux ne fournissent pas toujours des critères statiques exclusifs ; Bergson examine les tendances dominantes et leur développement.",
+    "Des organismes végétaux se meuvent et des animaux peuvent être fixés.",
+    "Les classifications et certains exemples de 1907 sont historiquement datés ; l’argument méthodologique ne les transforme pas en taxonomie actuelle."
+  ],
+  [
+    "II.6",
+    "Nutrition, mobilité et choix",
+    "p. 115 sqq. · régimes de vie",
+    "Bergson relie la différence des modes d’alimentation à des possibilités d’action différentes. Il cherche la direction dominante plutôt qu’un caractère isolé.",
+    "Chercher une nourriture mobile engage d’autres possibilités d’action que rester attaché au substrat.",
+    "Ne pas dire que la plante ne se meut jamais ni que l’animal est toujours libre de se déplacer."
+  ],
+  [
+    "II.7",
+    "Accumulation et dépense d’énergie",
+    "p. 115 sqq. · complémentarité",
+    "Le texte oppose schématiquement des modalités d’accumulation et de libération de l’énergie pour éclairer la séparation des lignées et leur complémentarité.",
+    "Une réserve peut rendre possible une action différée ; c’est le contraste que Bergson cherche à élaborer.",
+    "L’élan vital ne crée pas une énergie physique supplémentaire. Le schème de 1907 ne suffit pas à décrire toute la bioénergétique actuelle."
+  ],
+  [
+    "II.8",
+    "L’organisation sensori-motrice",
+    "p. 115 sqq. · développement animal",
+    "Certaines organisations de la matière vivante rendent possibles la réception des excitations et la décharge d’énergie selon plusieurs réponses. Elles ouvrent une marge d’indétermination.",
+    "Un animal peut suspendre une réponse immédiate et modifier sa fuite selon ce qu’il perçoit.",
+    "Il s’agit d’une articulation philosophique entre action et perception, non d’une mesure physiologique de la liberté."
+  ],
+  [
+    "II.9",
+    "La protection peut devenir obstacle",
+    "p. 115–146 · directions de l’animalité",
+    "Bergson examine les formes de stabilisation qui protègent le vivant tout en pouvant limiter sa mobilité. Une organisation viable n’équivaut pas à un optimum universel.",
+    "Une carapace peut protéger un organisme tout en modifiant ses possibilités de déplacement.",
+    "Sa classification historique des branches animales n’est pas un classement biologique ou moral actuel."
+  ],
+  [
+    "II.10",
+    "Torpeur, instinct, intelligence",
+    "p. 146 sqq. · trois directions",
+    "Trois tendances se différencient ; leur prédominance varie. Même l’instinct et l’intelligence qui divergent conservent des traces l’un de l’autre.",
+    "Un apprentissage humain s’appuie aussi sur des conduites déjà incorporées ; une conduite instinctive peut comporter une part de souplesse.",
+    "Les termes bergsoniens ne désignent ni trois espèces pures de conscience ni une échelle linéaire de valeur."
+  ],
+  [
+    "II.11",
+    "Homo faber",
+    "p. 146 sqq. · définition fonctionnelle de l’intelligence",
+    "L’intelligence est d’abord envisagée à partir de la fabrication, notamment la production d’instruments qui permettent d’en produire d’autres. L’invention modifie les problèmes possibles.",
+    "Créer un gabarit pour fabriquer plusieurs outils augmente le champ des opérations suivantes.",
+    "Ce geste philosophique ne signifie pas que seuls les humains utilisent ou produisent des outils."
+  ],
+  [
+    "II.12",
+    "L’instrument organisé et l’instrument fabriqué",
+    "p. 146 sqq. · instinct et intelligence",
+    "À leurs limites idéales, l’instinct mobilise un instrument organisé et l’intelligence fabrique un instrument inorganisé. La spécialisation immédiate contraste avec une souplesse coûteuse et inventive.",
+    "L’usage d’une structure corporelle spécialisée contraste avec l’élaboration d’un outil ajustable à plusieurs usages.",
+    "Ce sont des modèles limites, non une opposition empirique exclusive entre comportements."
+  ],
+  [
+    "II.13",
+    "L’écart où apparaît la conscience",
+    "p. 146 sqq. · action et conscience",
+    "Bergson rapporte la conscience d’une action à la différence entre les actions possibles et l’action accomplie. Lorsque l’action s’exécute automatiquement, sa conscience peut s’effacer.",
+    "Un geste familier devient objet d’attention lorsqu’une résistance imprévue interrompt son exécution.",
+    "Il distingue la conscience neutralisée par l’automatisme de l’absence de possibilités ; ce n’est pas une théorie neuroscientifique établie."
+  ],
+  [
+    "II.14",
+    "Connaissance formelle et connaissance matérielle",
+    "p. 146–164 · objet de l’intelligence et de l’instinct",
+    "À la limite, l’instinct est orienté vers des choses déterminées, l’intelligence vers des rapports transposables. Une disposition formelle n’est pas la possession innée d’une collection de connaissances.",
+    "Comprendre la forme d’une proportion permet de l’utiliser avec des valeurs encore inconnues.",
+    "L’intensité de conscience ne définit pas la différence de nature entre les deux tendances ; ne pas assimiler directement les rapports bergsoniens aux catégories kantiennes."
+  ],
+  [
+    "II.15",
+    "L’intelligence et la matière solide",
+    "p. 164 sqq. · fabrication",
+    "La fabrication exige de pouvoir isoler, déplacer et recomposer des éléments relativement stables. Bergson cherche dans cette fonction l’orientation originaire de l’intelligence.",
+    "Pour construire une table, on traite des planches comme des unités manipulables.",
+    "L’intelligence ne se limite pas à ce domaine ; sa genèse et son accord avec la matière seront repris au chapitre III."
+  ],
+  [
+    "II.16",
+    "Décomposer et recomposer",
+    "p. 164 sqq. · espace homogène",
+    "L’espace homogène rend pensables des décompositions et recompositions indéfinies ; il correspond au schème d’une action possible sur la matière.",
+    "Une grille facilite le découpage d’une surface en parties interchangeables.",
+    "Cette grille n’est pas l’extension concrète vécue ; voir Matière et mémoire IV."
+  ],
+  [
+    "II.17",
+    "Le signe mobile et la généralisation",
+    "p. 164 sqq. · langage et concepts",
+    "Le signe peut se détacher de la situation où il est employé et être réutilisé. Ce déplacement ouvre l’accès à de nouveaux objets, mais peut aussi stabiliser abusivement ce qui change.",
+    "Le mot outil désigne une classe d’objets, alors que chaque usage et chaque transformation sont singuliers.",
+    "Le caractère mobile des signes rend l’abstraction possible ; il ne signifie pas que tout langage trahit nécessairement le réel."
+  ],
+  [
+    "II.18",
+    "La nouveauté et le changement réel",
+    "p. 164–179 · limites des habitudes intellectuelles",
+    "Les formes stables, utiles pour l’action, rendent difficile la compréhension d’un devenir qui produit réellement du nouveau. Bergson met en question leur emploi métaphysique exclusif.",
+    "Une suite de photographies renseigne sur une transformation sans épuiser la continuité vécue de son développement.",
+    "Critiquer la réduction du mouvement à des états n’est pas rejeter les descriptions scientifiques ou les calculs."
+  ],
+  [
+    "II.19",
+    "Les explications historiques de l’instinct",
+    "p. 179 sqq. · sélection et habitude héréditaire",
+    "Bergson discute les explications sélectionnistes et celles qui font de certains instincts des habitudes intelligentes héritées. Il en distingue les mécanismes et la question philosophique de la spécificité de l’instinct.",
+    "Les conduites d’insectes spécialisés sont l’un de ses terrains de confrontation.",
+    "Ces discussions de 1907 ne permettent pas de conclure à l’insuffisance des sciences contemporaines du comportement."
+  ],
+  [
+    "II.20",
+    "L’instinct comme sympathie",
+    "p. 179 sqq. · rapport au vivant",
+    "Bergson caractérise certains instincts par une correspondance pratique singulière avec une organisation vivante, par contraste avec l’appréhension externe et générale des rapports.",
+    "Une conduite précise peut s’accorder à une situation sans construire une représentation explicite de celle-ci.",
+    "La sympathie est ici une hypothèse philosophique sur un mode de rapport ; ni empathie ordinaire ni faculté surnaturelle attestée."
+  ],
+  [
+    "II.21",
+    "De l’instinct à l’intuition",
+    "p. 179–191 · connaissance désintéressée",
+    "L’intuition désigne le prolongement possible de cette sympathie lorsqu’elle se libère de son intérêt pratique immédiat, devient consciente et se réfléchit. Bergson évoque l’art pour éclairer ce geste.",
+    "Une attention artistique cherche à saisir la manière singulière dont un être se développe plutôt qu’à le ranger dans une catégorie.",
+    "La méthode demande l’intelligence pour prendre conscience de ses limites et élaborer une réflexion ; intuition n’est pas instinct brut, sentiment arbitraire ou simple révélation."
+  ],
+  [
+    "II.22",
+    "La conscience en relation avec l’action",
+    "p. 191 sqq. · vie et conscience",
+    "Bergson envisage la conscience comme liée aux possibilités d’action et discute la relation qu’elle entretient avec leur organisation. Il préfère une lecture où elle ne se réduit pas au produit passif des mécanismes cérébraux.",
+    "Une hésitation dans une action fait apparaître plusieurs conduites possibles là où l’habitude en imposait une.",
+    "C’est une thèse métaphysique soutenue par des analyses historiques, non une causalité empirique démontrée ni une négation du rôle du cerveau."
+  ],
+  [
+    "II.23",
+    "La place humaine et les médiations",
+    "p. 191 sqq. · outils, langage, liberté",
+    "L’invention technique, le langage et la possibilité de contrebalancer les habitudes ouvrent selon Bergson de nouveaux champs à la conscience. Il donne à l’humain une place privilégiée dans son interprétation philosophique.",
+    "Un instrument nouveau transforme non seulement l’action mais la question que son utilisateur est capable de se poser.",
+    "Ne pas convertir ce privilège philosophique en jugement de valeur sur les espèces ou en négation de leurs capacités cognitives."
+  ],
+  [
+    "II.24",
+    "La théorie de la vie et celle de la connaissance",
+    "conclusion du chapitre II · transition",
+    "Si l’intelligence s’est développée dans l’action sur la matière, sa structure doit être expliquée en relation avec la matérialité elle-même. La connaissance et la théorie du vivant sont interdépendantes.",
+    "Comprendre la fonction d’un outil aide à comprendre pourquoi il a telle forme ; cette comparaison pose le problème sans le résoudre.",
+    "Le chapitre III approfondit l’accord de l’intelligence et de la matière ; l’intuition ne remplace ni l’analyse ni la science."
+  ]
+];
+  const bergsonEvolutionDivergenceLabs=[
+  [
+    "1 · Reconstruire la divergence",
+    "Pourquoi une origine commune n’implique-t-elle pas un résultat déjà inscrit dans cette origine ?",
+    "Une tendance peut se différencier selon des contraintes et produire des directions nouvelles. Le rapport d’origine ne fixe donc pas d’avance toutes les formes produites."
+  ],
+  [
+    "2 · Tester une définition dynamique",
+    "Une plante mobile ou un animal fixé suffit-il à réfuter le contraste bergsonien ?",
+    "Non, si le contraste porte sur des tendances dominantes plutôt que des caractères nécessaires. Cela ne valide pas pour autant sa taxonomie historique."
+  ],
+  [
+    "3 · Comparer deux instruments",
+    "En quoi la fabrication d’un outil ajustable diffère-t-elle d’une structure spécialisée dans le modèle de Bergson ?",
+    "Le premier demande invention et détour, mais devient utilisable dans des circonstances nouvelles ; la seconde est directement ajustée à certaines opérations. Les deux tendances peuvent se mêler."
+  ],
+  [
+    "4 · L’automatisme interrompu",
+    "Pourquoi prendre conscience d’un geste lorsqu’il cesse d’aller de soi ?",
+    "L’obstacle fait apparaître une différence entre ce que l’on peut faire et ce que l’on fait effectivement. La conscience accompagne selon Bergson cette ouverture ; l’exemple n’est pas une preuve neuroscientifique."
+  ],
+  [
+    "5 · L’intuition n’est pas une impression",
+    "Pourquoi l’intuition ne se réduit-elle pas à un sentiment spontané ou à l’instinct ?",
+    "Elle suppose de suspendre l’intérêt immédiat, de rendre consciente et réfléchie une sympathie avec le devenir singulier. L’intelligence contribue à expliciter cette méthode et ses limites."
+  ],
+  [
+    "6 · Distinguer une thèse de sa preuve",
+    "L’existence de comportements spécialisés et de comportements flexibles démontre-t-elle l’élan vital ?",
+    "Non. Le contraste permet de saisir l’argument de Bergson ; il ne prouve pas sa glose métaphysique sur l’origine commune de ces directions. Il faut distinguer les données historiques, leur interprétation et les sciences actuelles."
+  ]
+];
+  function bergsonEvolutionDivergencePanel(){
+    const base=bergsonCorpus[3][6]+'/Chapitre_II';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-divergence-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre II · Alcan, 1908</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-divergence-group><summary>'+safe(title)+'</summary>'+bergsonEvolutionDivergenceUnits.slice(from,to).map(detail).join('')+'</details>';
+    const rows=[['Direction','Opération spécialisée','Fabrication et relations'],['Instrument','Organisé','Fabriqué'],['Connaissance limite','Choses déterminées','Rapports transposables'],['Souplesse','Ajustement spécialisé','Invention et recomposition'],['Conscience','Variable selon les actions possibles','Variable selon les actions possibles']];
+    const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Comparer instinct et intelligence"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Instinct et intelligence · modèles limites, non classes exclusives</caption><thead><tr><th scope="col">Dimension</th><th scope="col">Instinct</th><th scope="col">Intelligence</th></tr></thead><tbody>'+rows.map(r=>'<tr data-a1-bergson-divergence-contrast><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-bergson-divergence><h4>Suivre les arguments · vingt-quatre moments</h4><p>Une lecture progressive du chapitre II : comment une impulsion commune se différencie-t-elle, et pourquoi notre faculté de connaître porte-t-elle les traces de cette histoire ? Les subdivisions, exemples et exercices sont éditoriaux.</p>'+group('II.1–4 · Croissance, divergence et adaptation',0,4)+group('II.5–9 · Le vivant entre réserve, mouvement et organisation',4,9)+group('II.10–14 · Torpeur, instinct et intelligence',9,14)+table+group('II.15–18 · Fabrication, espace et pensée conceptuelle',14,18)+group('II.19–24 · Instinct, intuition et conscience',18,24)+'<p><b>Point décisif :</b> l’intuition ne constitue pas un troisième type d’instrument au même niveau que les deux autres. Elle désigne un effort de connaissance réfléchie qui prolonge la sympathie de l’instinct en se dégageant de ses intérêts pratiques immédiats, avec l’appui de l’intelligence.</p><h4>Ateliers d’appropriation</h4>'+bergsonEvolutionDivergenceLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-divergence-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Raccords à éprouver</h4><p>Le Bergsonisme I et V reprend la différence de nature, l’intuition comme méthode et la différenciation ; Cinéma 1 reprend les rapports entre perception et possibilité d’action. Ces rapprochements, et non identifications, demandent une collation des textes de Deleuze. Matière et mémoire I et IV éclaire déjà le lien entre indétermination, action et espace.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1908, p. 107–201</a>, passages structurants consultés ; non collation intégrale. Les classifications, théories du comportement et hypothèses physiologiques sont historiques, non des conclusions de la biologie contemporaine.</p></div>';
+  }
   function bergsonEvolutionPanel(){
     const base=bergsonCorpus[3][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():'')+'</div></details>').join('')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Chapitre I approfondi en 19 moments ; chapitres II–IV à approfondir, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
+    return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():r[0]==='II'?bergsonEvolutionDivergencePanel():'')+'</div></details>').join('')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Chapitres I–II approfondis en 43 moments ; chapitres III–IV à approfondir, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -7193,7 +7427,14 @@
     ["L’Évolution créatrice","Durée","Une histoire qui transforme ce qu’elle fait durer.","La durée vécue engendre des moments irréversibles, et le chapitre I étend la question au changement du vivant. La métaphysique de la durée ne se confond pas avec le temps mesuré en science.","I"],
     ["L’Évolution créatrice","Finalité","Orientation discernable après coup plutôt que but entièrement préformé.","Bergson conteste la finalité radicale du programme déjà tracé, mais reconnaît des directions et des complémentarités issues d’un mouvement commun. Ni dessein préétabli ni absence de toute organisation.","I"],
     ["L’Évolution créatrice","Élan vital","Hypothèse d’une impulsion commune qui se divise entre les lignées de vie.","Bergson propose de rapporter les variations organisées à une impulsion qui se prolonge entre générations et rencontre des obstacles. Ce n’est ni une mesure physique ni une preuve scientifique fournie par les convergences ; l’actualisation deleuzienne est un développement distinct.","I"],
-    ["L’Évolution créatrice","Adaptation","Répondre aux conditions d’existence plutôt que simplement épouser un moule.","Le chapitre distingue l’empreinte passive et la production d’une organisation qui permet au vivant de tirer parti de circonstances. C’est une distinction dans l’argument de 1907, non la définition exhaustive de l’adaptation en biologie moderne.","I"]
+    ["L’Évolution créatrice","Adaptation","Répondre aux conditions d’existence plutôt que simplement épouser un moule.","Le chapitre distingue l’empreinte passive et la production d’une organisation qui permet au vivant de tirer parti de circonstances. C’est une distinction dans l’argument de 1907, non la définition exhaustive de l’adaptation en biologie moderne.","I"],
+    ["L’Évolution créatrice","Divergence","Des tendances communes produisent des directions distinctes.","L’unité postulée se prolonge en lignes divergentes plutôt qu’en formes préétablies. Les directions ne sont pas des parties matérielles séparées ; le terme deleuzien de différenciation doit rester distinct.","II"],
+    ["L’Évolution créatrice","Torpeur","Une direction où l’activité consciente s’assoupit.","Bergson relie la prédominance de la torpeur à un régime de vie qui sollicite moins l’action mobile. C’est une tendance schématique, non une négation de toute activité végétale ni un fait établi sur la conscience des plantes.","II"],
+    ["L’Évolution créatrice","Instinct","Une orientation vers une opération spécialisée.","À sa limite, l’instinct exploite un instrument organisé et présente un rapport pratique déterminé aux choses. Il ne se définit pas par une absence absolue d’intelligence ou de conscience.","II"],
+    ["L’Évolution créatrice","Intelligence","Une puissance de fabrication et de transposition.","La faculté de fabriquer des instruments et de saisir des rapports conduit au privilège du solide, du découpage et des signes mobiles ; cette genèse ne condamne pas la connaissance scientifique.","II"],
+    ["L’Évolution créatrice","Intuition","Une sympathie qui devient réfléchie et désintéressée.","Bergson cherche à prolonger le rapport pratique de l’instinct en attention consciente au devenir singulier. L’intelligence aide cette démarche ; elle ne se confond pas avec la systématisation méthodologique du Bergsonisme de Deleuze.","II"],
+    ["L’Évolution créatrice","Conscience","L’écart entre une action possible et celle qui s’accomplit.","La conscience de l’action varie avec l’indétermination et peut s’atténuer dans l’automatisme. Il s’agit du schème métaphysique bergsonien, pas d’une équation neurobiologique.","II"],
+    ["L’Évolution créatrice","Homo faber","L’humain envisagé à travers la fabrication.","Le chapitre II met en avant la production d’instruments, notamment d’outils pour fabriquer des outils, qui transforme les possibilités d’action. Ne pas en faire une exclusivité empirique humaine.","II"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;

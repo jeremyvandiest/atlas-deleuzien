@@ -916,7 +916,30 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await lifeLab.locator('details > summary').click();
   assert.match(await lifeLab.innerText(),/ne prouve pas son interprétation métaphysique/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation']]]){
+  // V10.162 : divergence, distinctions de nature et prudence sur les savoirs historiques.
+  const divergence=evolution.locator('[data-a1-bergson-divergence]');
+  assert.equal(await divergence.locator('[data-a1-bergson-divergence-unit]').count(),24);
+  assert.equal(await divergence.locator('[data-a1-bergson-divergence-group]').count(),5);
+  assert.equal(await divergence.locator('[data-a1-bergson-divergence-lab]').count(),6);
+  assert.equal(await divergence.locator('[data-a1-bergson-divergence-contrast]').count(),5);
+  for(const [j,n] of [4,5,5,4,6].entries()){
+    const group=divergence.locator('[data-a1-bergson-divergence-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-divergence-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-divergence-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre II · Alcan, 1908'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const divergenceLab=divergence.locator('[data-a1-bergson-divergence-lab]').nth(4);
+  await divergenceLab.locator(':scope > summary').click();
+  await divergenceLab.locator('details > summary').click();
+  assert.match(await divergenceLab.innerText(),/expliciter cette méthode/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
