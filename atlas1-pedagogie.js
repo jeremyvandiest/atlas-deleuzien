@@ -6050,7 +6050,7 @@
     "Comment expliquer ensemble perception, action et mémoire ?",
     "Image, corps, perception pure, souvenir pur, reconnaissance, contraction",
     "Le Bergsonisme II–IV ; Cinéma 1–2",
-    "Lecture structurée · chapitre I approfondi",
+    "Lecture structurée · chapitres I–II approfondis",
     "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire"
   ],
   [
@@ -6577,12 +6577,149 @@
     const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-perception-group><summary>'+safe(title)+'</summary>'+bergsonPerceptionUnits.slice(from,to).map(detail).join('')+'</details>';
     return '<div data-a1-bergson-perception><h4>Suivre les arguments · douze moments</h4><p>Le découpage est éditorial. Les repères thématiques permettent de retrouver les passages du chapitre I de l’édition de 1929 ; les exemples sont des constructions pédagogiques, non des citations.</p>'+group('I.1–4 · Poser le monde et le corps',0,4)+group('I.5–9 · Déduire la sélection perceptive',4,9)+group('I.10–12 · Corriger le modèle par l’affection et la mémoire',9,12)+'<h4>Ateliers d’appropriation</h4>'+bergsonPerceptionLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-perception-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Cinéma 1</h4><p>Le champ des images et le rôle du corps fournissent à Deleuze un point de départ pour son premier commentaire de Bergson (chap. IV). L’écart sensori-moteur est réinvesti dans la différenciation des images-perception, affection et action. Le concept cinématographique n’est pas une simple illustration d’une thèse de 1896. Le rapprochement est éditorial, non une nouvelle collation du texte de Deleuze.</p><div class="a1matrix-links">'+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+'</div><p>Source : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre I, édition Alcan 1929</a>, ouverture et passages jusqu’à la réintégration de la mémoire et la contraction. Lecture ciblée, non annotation exhaustive de chaque paragraphe.</p></div>';
   }
+
+  // V10.157 — Chapitre II : unités éditoriales et circuits de reconnaissance.
+  const bergsonRecognitionUnits=[
+  [
+    "II.1",
+    "Trois hypothèses à éprouver",
+    "Ouverture : les trois propositions",
+    "Le corps conserve les effets moteurs du passé ; le souvenir singulier relève d’un autre mode de conservation. La reconnaissance met ces deux dimensions en rapport, et Bergson suppose que les lésions atteignent les conditions de leur jonction.",
+    "Savoir saisir un outil familier et se rappeler quand on l’a acheté ne sont pas la même opération.",
+    "Ces propositions sont des hypothèses directrices, non des résultats cliniques déjà démontrés."
+  ],
+  [
+    "II.2",
+    "La leçon apprise et ses lectures",
+    "I. Les deux formes de la mémoire : exemple de la leçon",
+    "Réciter un texte appris exige de déployer une suite organisée de gestes ou de mouvements d’articulation. Évoquer une séance d’apprentissage revient à se rapporter à un événement unique, situé dans sa propre histoire.",
+    "Je peux réciter un poème sans retrouver le souvenir du jour où je l’ai appris.",
+    "La différence porte sur la fonction et le mode temporel, pas seulement sur la force du souvenir."
+  ],
+  [
+    "II.3",
+    "Deux directions du passé",
+    "I. Mémoire spontanée et mémoire motrice",
+    "L’habitude rend le passé efficace au présent ; le souvenir personnel permet un recul par rapport aux nécessités immédiates. Bergson distingue ces pôles pour expliquer leurs mélanges.",
+    "Un musicien joue un morceau et se souvient simultanément de son premier concert.",
+    "Deux formes théoriquement distinguées ne signifient pas deux compartiments cérébraux."
+  ],
+  [
+    "II.4",
+    "Coopération et inhibition",
+    "I. Rêve, apprentissage et expériences de mémorisation",
+    "L’action tend à écarter les images inutiles, mais les souvenirs peuvent orienter l’apprentissage et aider à construire des habitudes. La mémoire motrice peut aussi suppléer une évocation incertaine.",
+    "En répétant une phrase, on peut s’aider du souvenir de la page pour corriger une erreur.",
+    "La conservation parfaite du passé est une thèse de Bergson ; elle ne décrit pas la fiabilité des souvenirs selon la psychologie actuelle."
+  ],
+  [
+    "II.5",
+    "Les limites de l’associationnisme",
+    "II. De la reconnaissance en général : ressemblance et contiguïté",
+    "Associer au présent le contexte d’une rencontre passée présuppose déjà un moyen de retrouver la rencontre pertinente. Bergson cherche donc une condition de reconnaissance plus élémentaire que la simple association d’images.",
+    "Retrouver les circonstances d’une première rencontre suppose de reconnaître la personne ou d’avoir un autre indice pertinent.",
+    "Une critique de cette théorie historique n’invalide pas toute étude contemporaine des associations."
+  ],
+  [
+    "II.6",
+    "Reconnaître en agissant",
+    "II. Exemple de la ville et des objets usuels",
+    "La familiarité peut naître d’une coordination acquise entre perception et mouvements possibles. On reconnaît d’abord pratiquement un objet sans nécessairement évoquer son histoire.",
+    "Dans une rue connue, les changements de direction s’enchaînent sans que l’on reconstitue les promenades antérieures.",
+    "Reconnaissance automatique ne veut pas dire absence complète de conscience."
+  ],
+  [
+    "II.7",
+    "L’attitude corporelle sélectionne",
+    "II. Double rôle des mouvements et troubles de la reconnaissance",
+    "L’attitude présente limite les souvenirs pertinents tout en préparant leur insertion. Bergson distingue des troubles où l’évocation fait défaut et d’autres où le lien moteur habituel est rompu.",
+    "Une posture de jeu d’échecs peut rendre disponibles certaines configurations anciennes plutôt que le souvenir d’un repas.",
+    "Les troubles rapportés sont des observations historiques, non des diagnostics modernes."
+  ],
+  [
+    "II.8",
+    "L’attention comme reconstruction",
+    "III. De la reconnaissance attentive : mouvements et souvenirs",
+    "L’attention ne se réduit pas à intensifier une sensation. Des essais de reconstruction interprètent le donné, puis se confrontent à ses contours pour préciser la perception.",
+    "Un bruit indistinct devient identifiable quand on réexamine son rythme à partir de plusieurs interprétations.",
+    "L’interprétation peut échouer ; elle n’est ni création arbitraire du réel ni infaillible."
+  ],
+  [
+    "II.9",
+    "Les circuits de reconnaissance",
+    "III. Figure des circuits A, B, C, D et de l’objet O",
+    "La mémoire et l’objet se répondent ; des circuits plus vastes réorganisent l’interprétation et révèlent d’autres relations de l’objet. Ils ne constituent pas une chaîne linéaire de représentations ajoutées.",
+    "Un plan de film d’abord perçu comme un couloir vide prend une autre portée lorsque le spectateur le rapporte à une scène antérieure.",
+    "Les circuits sont un modèle philosophique, non une carte anatomique ni une suite obligatoire de stades."
+  ],
+  [
+    "II.10",
+    "Le schème moteur de la parole",
+    "III. Analyse de la parole entendue et répétition intérieure",
+    "Le schème moteur esquisse les articulations et le rythme d’un flux sonore ; il prépare le cadre où pourront s’insérer des souvenirs de mots. Il ne faut pas le confondre avec leur prononciation intégrale.",
+    "Une phrase dans une langue peu familière peut être entendue sans que ses unités soient immédiatement repérées.",
+    "Le modèle de 1896 ne suffit pas à expliquer les mécanismes contemporains du langage."
+  ],
+  [
+    "II.11",
+    "Comprendre à partir du mouvement du sens",
+    "III. Critique des images verbales comme éléments indépendants",
+    "Bergson soutient que l’intelligence suit une orientation globale de pensée, que les mots précisent. Il critique le modèle qui recompose mécaniquement une idée à partir d’unités déjà constituées.",
+    "Un mot ambigu se détermine en fonction de la direction générale de la phrase.",
+    "Ce primat du mouvement de pensée ne nie pas l’importance des mots ni des informations perceptives."
+  ],
+  [
+    "II.12",
+    "Aphasies et actualisation",
+    "III. Cas cliniques, Ribot, Janet et localisation",
+    "Bergson lit des dissociations entre entendre, répéter, comprendre et évoquer comme des indices d’une atteinte de l’actualisation. Il oppose ainsi sa théorie à celle d’un dépôt cérébral d’images toutes faites.",
+    "Un indice peut permettre de retrouver un mot qui semblait inaccessible ; cela distingue difficulté de rappel et perte irréversible, sans les départager à lui seul.",
+    "Les observations historiques ne prouvent pas que les souvenirs survivent indépendamment du cerveau ; distinguer la thèse métaphysique des données actuelles."
+  ],
+  [
+    "II.13",
+    "Deux courants et une question ouverte",
+    "III. Fin du chapitre : perception et souvenir pur",
+    "Le donné sensoriel et le souvenir en voie d’actualisation convergent dans la reconnaissance distincte. Le chapitre suivant devra expliquer le statut du passé qui rendrait possible ce mouvement.",
+    "Une voix présente et l’histoire que l’on partage avec elle se rencontrent dans une même perception concrète.",
+    "Le souvenir pur n’est pas encore une image-souvenir actuelle ; ne pas anticiper la démonstration du chapitre III."
+  ]
+];
+  const bergsonRecognitionLabs=[
+  [
+    "Deux façons de retenir une leçon",
+    "Choisis une compétence apprise et un épisode singulier de son apprentissage. Explique pourquoi répéter l’épisode n’est pas perfectionner la compétence.",
+    "La compétence est une disposition à agir ; l’épisode est daté et non répétable comme le même événement. Leur coopération n’abolit pas la distinction."
+  ],
+  [
+    "Reconnaissance automatique ou attentive ?",
+    "Tu entends un son familier sans y penser, puis tu hésites et réexamines ce que tu entends. Décris les deux rapports au présent et le rôle du passé.",
+    "Le premier cas peut engager une réponse organisée ; le second appelle des essais d’interprétation qui reviennent au donné. L’attention ne signifie pas seulement une intensité accrue."
+  ],
+  [
+    "Une lésion efface-t-elle nécessairement un souvenir ?",
+    "Distingue ce qui est observé (une difficulté de rappel), ce que Bergson en infère et ce qu’il faudrait encore démontrer.",
+    "Une difficulté de rappel ne suffit pas à trancher le mode de conservation. Bergson propose une théorie de l’actualisation ; la clinique historique ne constitue pas une preuve de l’indépendance du souvenir à l’égard du cerveau."
+  ],
+  [
+    "De Bergson à Deleuze",
+    "Compare un personnage qui reconnaît immédiatement un lieu et un autre qui ne parvient pas à le reconnaître malgré plusieurs souvenirs possibles.",
+    "La reconnaissance attentive fournit à Deleuze un point d’appui pour penser les circuits entre image actuelle et image-souvenir dans Cinéma 2, chapitre III. Le déplacement cinématographique n’est ni un équivalent exact ni une déduction automatique."
+  ]
+];
+  function bergsonRecognitionPanel(){
+    const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_II';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-recognition-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+base+'" target="_blank" rel="noopener noreferrer">Revenir au chapitre II · Alcan 1929, p. 73–142</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-recognition-group><summary>'+safe(title)+'</summary>'+bergsonRecognitionUnits.slice(from,to).map(detail).join('')+'</details>';
+    const circuits='<div class="bodytext" data-a1-bergson-recognition-circuits><h4>Deux modes de reconnaissance</h4><p><b>Automatique :</b> objet présent → attitude familière → action possible.</p><p><b>Attentive :</b> objet présent ⇄ essais d’interprétation par la mémoire.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Circuits de reconnaissance"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Circuits de reconnaissance attentive · reconstruction pédagogique de la figure O, A, B, C, D</caption><thead><tr><th scope="col">Circuit</th><th scope="col">Travail de la mémoire</th><th scope="col">Retour à l’objet</th></tr></thead><tbody><tr><th scope="row">A</th><td>Écho immédiat</td><td>Contours de O</td></tr><tr><th scope="row">B</th><td>Souvenirs proches</td><td>Détails et contexte</td></tr><tr><th scope="row">C–D</th><td>Expansion de l’interprétation</td><td>Relations plus lointaines</td></tr></tbody></table></div><p>Chaque circuit revient à l’objet : le plus vaste reconfigure l’ensemble au lieu de simplement ajouter une information. Ce tableau interprète la figure, il ne la reproduit pas littéralement.</p></div>';
+    return '<div data-a1-bergson-recognition><h4>Suivre les arguments · treize moments</h4><p>Découpage éditorial guidé par les trois sections originales ; les exemples et les distinctions sont des outils de lecture.</p>'+group('II.1–4 · Les deux formes de mémoire',0,4)+group('II.5–7 · La reconnaissance en général',4,7)+group('II.8–13 · Reconnaissance attentive et cerveau',7,13)+circuits+'<h4>Ateliers d’appropriation</h4>'+bergsonRecognitionLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-recognition-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Deleuze</h4><p>Le Bergsonisme, chapitre III, approfondit la question de la coexistence et de l’actualisation du passé ; Cinéma 2, chapitre III, réinvestit la reconnaissance attentive et ses circuits. Le rapprochement est éditorial et prépare la lecture du chapitre III de Matière et mémoire : il ne constitue pas une collation de Deleuze.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+'</div><p>Source primaire : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre II, Alcan 1929, p. 73–142</a>. Passages ciblés, non annotation exhaustive ; les conclusions neurologiques de Bergson doivent être historiquement situées.</p></div>';
+  }
   function bergsonMemoryPanel(){
     const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire';
     const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const frame=r=>'<div class="bodytext" data-a1-bergson-memory-frame><h4>'+safe(r[0])+'</h4><p>'+safe(r[2])+'</p><p>'+link(r[3],'Lire le texte · p. '+r[1])+'</p></div>';
-    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
+    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():r[0]==='II'?bergsonRecognitionPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
