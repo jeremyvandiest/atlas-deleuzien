@@ -794,6 +794,28 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await cinemaLab.getByText('Proposition de réponse',{exact:true}).click();
   assert.match(await cinemaLab.innerText(),/déplacement/);
   assert.ok(await perception.getByRole('button',{name:'Cinéma 1–2 · dossier Deleuze'}).isVisible());
+  const recognition=memory.locator('[data-a1-bergson-recognition]');
+  assert.equal(await recognition.locator('[data-a1-bergson-recognition-unit]').count(),13);
+  assert.equal(await recognition.locator('[data-a1-bergson-recognition-group]').count(),3);
+  assert.equal(await recognition.locator('[data-a1-bergson-recognition-lab]').count(),4);
+  const recChapter=memory.locator('[data-a1-bergson-memory-chapter="II"]');
+  if(!(await recChapter.evaluate(el=>el.open))) await recChapter.locator(':scope > summary').click();
+  for(const [j,n] of [4,3,6].entries()){
+    const group=recognition.locator('[data-a1-bergson-recognition-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-recognition-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-recognition-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Revenir au chapitre II · Alcan 1929, p. 73–142'}).isVisible());
+  }
+  assert.match(await recognition.locator('[data-a1-bergson-recognition-circuits]').innerText(),/Chaque circuit revient/);
+  const recLab=recognition.locator('[data-a1-bergson-recognition-lab]').nth(2);
+  await recLab.locator(':scope > summary').click();
+  await recLab.getByText('Proposition de réponse',{exact:true}).click();
+  assert.match(await recLab.innerText(),/ne constitue pas une preuve/);
+  assert.ok(await recognition.getByRole('button',{name:'Cinéma 1–2 · dossier Deleuze'}).isVisible());
   assert.ok(await memory.getByRole('button',{name:'Cinéma 1 et 2'}).isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
