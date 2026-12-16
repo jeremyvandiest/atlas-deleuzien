@@ -6050,7 +6050,7 @@
     "Comment expliquer ensemble perception, action et mémoire ?",
     "Image, corps, perception pure, souvenir pur, reconnaissance, contraction",
     "Le Bergsonisme II–IV ; Cinéma 1–2",
-    "Lecture structurée · quatre chapitres",
+    "Lecture structurée · chapitre I approfondi",
     "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire"
   ],
   [
@@ -6454,12 +6454,135 @@
     "R%C3%A9sum%C3%A9_et_conclusion"
   ]
 ];
+
+  // V10.156 — Chapitre I : unités argumentatives éditoriales et exercices.
+  const bergsonPerceptionUnits=[
+  [
+    "I.1",
+    "Le champ des images",
+    "Ouverture : suspension des théories de la matière et de l’esprit",
+    "Bergson commence par les interactions entre images, perçues ou non. Il ne commence ni par un sujet constituant les objets ni par une matière définie comme radicalement étrangère à l’expérience.",
+    "Une pièce continue d’exister quand on ferme les yeux ; l’expérience perceptive n’épuise pas ses rapports.",
+    "Image n’est pas synonyme d’image mentale ou d’apparence visuelle."
+  ],
+  [
+    "I.2",
+    "La singularité du corps",
+    "Les affections et l’initiative",
+    "Mon corps est connu extérieurement comme les autres images, mais aussi par ce qui est éprouvé en lui. Entre l’influence reçue et la réponse, une latitude peut apparaître.",
+    "Un bruit inattendu peut conduire à s’orienter, attendre ou poursuivre son activité.",
+    "L’hésitation n’est pas à elle seule une preuve d’indéterminisme physique."
+  ],
+  [
+    "I.3",
+    "Le cerveau dans le monde",
+    "Les nerfs afférents et efférents ; le centre d’action",
+    "Bergson conteste l’idée que l’ensemble des images soit engendré par une de ses parties. Il attribue au système nerveux une fonction pratique dans les relations entre le corps et son milieu.",
+    "Une porte est perçue selon les possibilités de passage qu’elle offre à un corps.",
+    "L’argument métaphysique ne dispense pas d’étudier les bases neurales de la perception."
+  ],
+  [
+    "I.4",
+    "Deux systèmes de relations",
+    "Confrontation du réalisme et de l’idéalisme",
+    "Le monde étudié par la science et le monde perçu relativement au corps n’ont pas la même organisation. Bergson cherche à rendre intelligible leur coexistence plutôt que de faire de l’un une copie mystérieuse de l’autre.",
+    "Le même paysage peut être décrit par des distances et par les obstacles qu’il offre à une promenade.",
+    "Les positions critiquées sont les reconstructions de Bergson ; elles n’épuisent pas tous les réalismes et idéalismes."
+  ],
+  [
+    "I.5",
+    "La perception et les possibilités d’action",
+    "Série animale ; fonctionnement sensori-moteur",
+    "Bergson rapporte la richesse de la perception à la diversité des réponses disponibles et à leur possibilité d’être différées. Le système nerveux répartit et oriente les mouvements dans son modèle.",
+    "Un conducteur aperçoit au loin un obstacle avant de décider de ralentir ou de changer de direction.",
+    "Ne pas présenter la physiologie de 1896 comme une description neuroscientifique contemporaine."
+  ],
+  [
+    "I.6",
+    "La perception pure comme limite",
+    "Élimination méthodique de la mémoire",
+    "Pour isoler la contribution propre des choses à la perception, Bergson suspend provisoirement le rappel du passé et sa contraction dans le présent. Il construit une limite théorique, pas une expérience ordinaire.",
+    "Imagine une perception sans reconnaissance du lieu ni référence à ce que tu y as vécu ; la situation est une abstraction.",
+    "Le mot pur désigne ici une distinction méthodique, non une perception supérieure ou mystique."
+  ],
+  [
+    "I.7",
+    "Sélection plutôt que fabrication",
+    "Présence, représentation ; analogie optique",
+    "La représentation perceptive ne contient pas davantage de réalité que l’objet. Elle en détache les aspects avec lesquels l’organisme peut entrer en rapport pratique. Les analogies optiques explicitent ce filtrage.",
+    "Un menuisier et un promeneur remarquent des propriétés différentes du même arbre.",
+    "La sélection bergsonienne n’est ni une simple préférence consciente ni l’équivalent exact d’un filtre attentionnel moderne."
+  ],
+  [
+    "I.8",
+    "L’indétermination comme troisième terme",
+    "Correspondance entre perception et état cérébral ; point lumineux P",
+    "Dans le raisonnement bergsonien, la perception et l’organisation cérébrale correspondent parce que toutes deux dépendent des possibilités d’action. La perception n’est pas conçue comme un tableau fabriqué puis projeté vers l’extérieur.",
+    "Un même objet sollicite le regard, l’approche et la préhension selon la situation du corps.",
+    "Cette explication philosophique de la correspondance ne réfute pas les dépendances causales étudiées par la science."
+  ],
+  [
+    "I.9",
+    "Les objections sensorielles",
+    "Coordination des sens et énergie spécifique des nerfs",
+    "Bergson examine les objections qui semblent soutenir une construction intérieure du monde à partir de sensations. Il défend l’idée que l’unité des choses précède le découpage opéré par nos fonctions perceptives.",
+    "Reconnaître un objet par le toucher puis par la vue pose un problème de coordination sans imposer une réponse métaphysique unique.",
+    "Les hypothèses historiques sur l’excitation des nerfs doivent rester distinctes de la physiologie actuelle."
+  ],
+  [
+    "I.10",
+    "Perception et affection",
+    "Douleur ; action effective sur le corps",
+    "L’action possible sur les autres images se distingue de la modification éprouvée dans le corps. Bergson réintroduit ainsi la matérialité de ce centre, qui n’est pas un point géométrique.",
+    "Voir un objet chaud à distance et éprouver une brûlure sont deux rapports différents.",
+    "La douleur n’est pas réductible au modèle local proposé en 1896 ; ne pas assimiler cette affection à l’affect de Spinoza."
+  ],
+  [
+    "I.11",
+    "Retour du passé",
+    "Réintégration de la mémoire et distinction de nature",
+    "Les souvenirs participent à la reconnaissance et éclairent les réponses. Bergson refuse pourtant de définir le souvenir comme une perception seulement moins intense : la perception est orientée vers l’action présente, tandis que le passé n’agit qu’en s’actualisant.",
+    "Un visage familier est immédiatement chargé d’une histoire qui n’est pas contenue dans ses seuls traits actuels.",
+    "Une perception concrète et un souvenir actualisé peuvent se mêler sans perdre leurs différences de fonction."
+  ],
+  [
+    "I.12",
+    "La contraction du réel",
+    "Épaisseur temporelle de la perception ; transition vers la mémoire",
+    "Même la perception la plus brève possède une durée. La mémoire contracte une multiplicité de moments dans une qualité vécue. La relation sujet-objet doit donc être interrogée temporellement et non seulement spatialement.",
+    "Un son est éprouvé comme une qualité alors que son analyse physique distingue une succession de vibrations.",
+    "Ce raccord annonce le chapitre IV ; il ne démontre pas encore l’union du corps et de l’esprit."
+  ]
+];
+  const bergsonPerceptionLabs=[
+  [
+    "Percevoir pour agir",
+    "Décris une tasse à partir de trois situations : boire, la nettoyer, la protéger d’une chute. Distingue les propriétés de la chose et les possibilités d’action qu’elle présente.",
+    "L’objet ne change pas nécessairement, mais les rapports pertinents changent. La perception bergsonienne n’est ni création arbitraire de l’objet ni copie exhaustive."
+  ],
+  [
+    "Deux corrections de la perception pure",
+    "Compare voir une tasse chaude, sentir sa chaleur et reconnaître la tasse de son enfance. Identifie sélection perceptive, affection corporelle et contribution du souvenir.",
+    "Les trois dimensions se combinent dans l’expérience concrète. La perception pure est une limite obtenue en distinguant leurs fonctions, et non un état à atteindre."
+  ],
+  [
+    "De Bergson à Deleuze",
+    "Explique comment un intervalle entre mouvement reçu et mouvement exécuté rend possible une perception orientée, puis distingue cette lecture du classement des images cinématographiques.",
+    "Deleuze reconstruit cet intervalle comme condition de différenciation des images-perception, affection et action. Ces catégories cinématographiques sont un déplacement, pas une taxonomie littérale du chapitre I."
+  ]
+];
+  function bergsonPerceptionPanel(){
+    const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_I';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-perception-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+base+'" target="_blank" rel="noopener noreferrer">Revenir au chapitre I · Alcan 1929, p. 1–72</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-perception-group><summary>'+safe(title)+'</summary>'+bergsonPerceptionUnits.slice(from,to).map(detail).join('')+'</details>';
+    return '<div data-a1-bergson-perception><h4>Suivre les arguments · douze moments</h4><p>Le découpage est éditorial. Les repères thématiques permettent de retrouver les passages du chapitre I de l’édition de 1929 ; les exemples sont des constructions pédagogiques, non des citations.</p>'+group('I.1–4 · Poser le monde et le corps',0,4)+group('I.5–9 · Déduire la sélection perceptive',4,9)+group('I.10–12 · Corriger le modèle par l’affection et la mémoire',9,12)+'<h4>Ateliers d’appropriation</h4>'+bergsonPerceptionLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-perception-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Cinéma 1</h4><p>Le champ des images et le rôle du corps fournissent à Deleuze un point de départ pour son premier commentaire de Bergson (chap. IV). L’écart sensori-moteur est réinvesti dans la différenciation des images-perception, affection et action. Le concept cinématographique n’est pas une simple illustration d’une thèse de 1896. Le rapprochement est éditorial, non une nouvelle collation du texte de Deleuze.</p><div class="a1matrix-links">'+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+'</div><p>Source : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre I, édition Alcan 1929</a>, ouverture et passages jusqu’à la réintégration de la mémoire et la contraction. Lecture ciblée, non annotation exhaustive de chaque paragraphe.</p></div>';
+  }
   function bergsonMemoryPanel(){
     const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire';
     const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const frame=r=>'<div class="bodytext" data-a1-bergson-memory-frame><h4>'+safe(r[0])+'</h4><p>'+safe(r[2])+'</p><p>'+link(r[3],'Lire le texte · p. '+r[1])+'</p></div>';
-    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p></div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
+    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
