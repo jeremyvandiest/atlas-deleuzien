@@ -893,7 +893,30 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await entry.locator('[data-a1-bergson-evolution-check] > summary').click();
     assert.ok(await entry.locator('[data-a1-bergson-evolution-check] p').isVisible());
   }
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']]]){
+  // V10.161 : suivre l’argument du premier chapitre sans confondre biologie historique et philosophie.
+  const life=evolution.locator('[data-a1-bergson-life]');
+  assert.equal(await life.locator('[data-a1-bergson-life-unit]').count(),19);
+  assert.equal(await life.locator('[data-a1-bergson-life-group]').count(),4);
+  assert.equal(await life.locator('[data-a1-bergson-life-lab]').count(),5);
+  assert.equal(await life.locator('[data-a1-bergson-life-contrast]').count(),3);
+  for(const [j,n] of [6,5,5,3].entries()){
+    const group=life.locator('[data-a1-bergson-life-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-life-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-life-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre I · Alcan, 1908'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const lifeLab=life.locator('[data-a1-bergson-life-lab]').nth(2);
+  await lifeLab.locator(':scope > summary').click();
+  await lifeLab.locator('details > summary').click();
+  assert.match(await lifeLab.innerText(),/ne prouve pas son interprétation métaphysique/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
