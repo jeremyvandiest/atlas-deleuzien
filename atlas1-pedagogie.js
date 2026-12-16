@@ -6050,7 +6050,7 @@
     "Comment expliquer ensemble perception, action et mémoire ?",
     "Image, corps, perception pure, souvenir pur, reconnaissance, contraction",
     "Le Bergsonisme II–IV ; Cinéma 1–2",
-    "Lecture structurée · chapitres I–III approfondis",
+    "Lecture structurée · quatre chapitres et conclusion approfondis",
     "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire"
   ],
   [
@@ -6880,12 +6880,240 @@
     const cone='<div class="bodytext" data-a1-bergson-past-cone><h4>Le cône SAB · lire le schéma</h4><svg viewBox="0 0 320 252" role="img" aria-label="Cône inversé : base AB, sections intermédiaires, sommet S au contact du plan P" style="display:block;width:100%;max-width:440px;height:auto;margin:1em auto;color:inherit"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M56 35 L160 204 L264 35"/><ellipse cx="160" cy="35" rx="104" ry="17"/><ellipse cx="160" cy="91" rx="70" ry="12"/><ellipse cx="160" cy="145" rx="36" ry="8"/><path d="M45 190 L242 190 L290 219 L93 219 Z" opacity=".65"/></g><g fill="currentColor" font-size="12"><text x="43" y="30">A</text><text x="273" y="30">B</text><text x="81" y="85">A′</text><text x="237" y="85">B′</text><text x="104" y="138">A″</text><text x="201" y="138">B″</text><text x="165" y="199">S</text><text x="274" y="237">P</text><text x="160" y="13" text-anchor="middle">Passé intégral</text><text x="160" y="245" text-anchor="middle">Monde actuel</text></g><circle cx="160" cy="204" r="3" fill="currentColor"/></svg><p><b>AB :</b> la totalité du passé. <b>S :</b> présent sensori-moteur. <b>P :</b> plan mobile de l’univers actuellement représenté. Les sections intermédiaires figurent le même passé entier sous des tensions différentes, et non des périodes chronologiques.</p><p><b>Translation :</b> variation du degré de contraction. <b>Rotation :</b> orientation vers la situation. Le schéma est une reconstruction éditoriale ; il ne décrit pas un emplacement anatomique.</p></div>';
     return '<div data-a1-bergson-past><h4>Suivre les arguments · seize moments</h4><p>Découpage éditorial suivant les déplacements argumentatifs du chapitre, du souvenir pur au rôle du corps. Exemples et distinctions sont des outils de lecture.</p>'+group('III.1–4 · Actualisation et présent vécu',0,4)+group('III.5–9 · Survivance et cône',4,9)+cone+group('III.10–13 · Idées générales et associations',9,13)+group('III.14–16 · Mouvements de la mémoire et attention à la vie',13,16)+'<h4>Ateliers d’appropriation</h4>'+bergsonPastLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-past-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Deleuze</h4><p>Le Bergsonisme III systématise la coexistence virtuelle du passé ; Différence et répétition II reconstruit le passé pur comme seconde synthèse du temps ; Cinéma 2 explore l’actualisation des souvenirs et les nappes de passé (chapitres III et V). Ces prolongements ne sont pas une simple transposition : ils demandent une lecture autonome de Deleuze.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+bergsonLink('work-dr','Différence et répétition · dossier Deleuze')+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+'</div><p>Source primaire : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre III, Alcan 1929, p. 143–196</a>. Lecture des articulations principales, non annotation exhaustive ; distinguer la clinique historique et les connaissances neurologiques actuelles.</p></div>';
   }
+
+  // V10.159 — Chapitre IV et conclusion : mouvement, extension, tension, liberté.
+  const bergsonUnionUnits=[
+  [
+    "IV.1",
+    "Le problème de l'union",
+    "Ouverture : bilan des chapitres I–III",
+    "Bergson réunit ses analyses de la sélection perceptive et de l'actualisation du souvenir pour poser le problème de leur rencontre. Il maintient une distinction réelle entre esprit et matière.",
+    "Reconnaître un visage engage à la fois un objet présent et une histoire personnelle.",
+    "La fonction sélective du cerveau est une thèse de Bergson et non un résultat neuroscientifique acquis."
+  ],
+  [
+    "IV.2",
+    "Deux oppositions à déplacer",
+    "Ouverture : extension et tension",
+    "L'opposition entre conscience et matière paraît insoluble si l'on sépare absolument l'inétendu de l'étendu et la qualité de la quantité. Bergson propose de rechercher des termes intermédiaires dans l'extension concrète et les rythmes de durée.",
+    "Un son est à la fois éprouvé comme qualité et étudié comme phénomène physique.",
+    "Rapprocher des termes ne signifie pas effacer leur différence."
+  ],
+  [
+    "IV.3",
+    "Remonter en deçà du découpage pratique",
+    "Méthode : expérience, empirisme, dogmatisme et critique kantienne",
+    "La pensée pratique isole des éléments puis cherche à les relier. Bergson propose de retrouver la continuité que cette opération présuppose, plutôt que de reconstituer artificiellement ce qui a été séparé.",
+    "Une phrase est comprise dans son mouvement avant d'être analysée mot par mot.",
+    "La critique de Kant vise notamment les conditions et limites de la connaissance, pas toute forme de conceptualisation."
+  ],
+  [
+    "IV.4",
+    "Le mouvement indivisible",
+    "Proposition I : geste de A vers B",
+    "Un mouvement accompli d'un seul élan ne se compose pas des arrêts possibles que l'on peut imaginer sur sa trajectoire. Les divisions du chemin ne sont pas celles de l'acte.",
+    "Déplace ta main sans interruption puis refais le déplacement en t'arrêtant à mi-chemin.",
+    "L'indivisibilité du passage ne nie pas sa durée ni la légitimité des mesures physiques."
+  ],
+  [
+    "IV.5",
+    "Zénon et la reconstruction du devenir",
+    "Proposition I : dichotomie, Achille, flèche, stade",
+    "Les paradoxes font apparaître les difficultés qui résultent de la reconstruction du mouvement à partir de positions immobiles. Bergson privilégie le mouvement effectif dont les positions sont des coupes possibles.",
+    "Une suite de photographies indique les positions d'un coureur sans constituer son effort de courir.",
+    "Cette réponse philosophique ne remplace pas l'analyse mathématique moderne des séries et de la continuité."
+  ],
+  [
+    "IV.6",
+    "Le changement réel",
+    "Proposition II : mouvements réels",
+    "La description relative d'une position n'épuise pas le changement qui a effectivement lieu dans un ensemble. Bergson distingue ainsi la réalité du devenir de la question du référentiel.",
+    "Dans un train, la position relative d'un voyageur reste stable alors que le paysage change.",
+    "Mouvement réel au sens métaphysique ne veut pas dire référentiel absolu au sens physique."
+  ],
+  [
+    "IV.7",
+    "Les frontières des objets",
+    "Proposition III : division de la matière",
+    "Les organismes isolent des unités qui leur offrent des prises pratiques. Bergson remet en cause leur indépendance absolue au sein d'une réalité continue.",
+    "Une rive, l'eau et les plantes sont distinguables, mais leurs échanges ne s'arrêtent pas aux limites de nos catégories.",
+    "Division artificielle ne signifie pas que tous les découpages se valent."
+  ],
+  [
+    "IV.8",
+    "Le mouvement comme modification",
+    "Proposition IV : transport d'un état",
+    "Bergson propose de prendre le changement lui-même pour point de départ, au lieu de supposer des choses parfaitement stables auxquelles le mouvement viendrait s'ajouter.",
+    "Une onde à la surface de l'eau se propage sans qu'une même portion d'eau parcoure nécessairement tout le bassin.",
+    "L'exemple est une analogie et non une validation de la physique spéculative de 1896."
+  ],
+  [
+    "IV.9",
+    "Qualité et quantité",
+    "Après les quatre propositions : hétérogénéité sensible et calcul",
+    "La mesure abstrait des variations quantifiables. Bergson cherche à comprendre leur rapport aux qualités en termes de rythmes et de tension plutôt que de traduction entre deux mondes étrangers.",
+    "La couleur d'une lumière et sa description spectrale sont deux prises sur un phénomène.",
+    "Ne pas déduire une théorie moderne de la vision à partir de cette métaphysique."
+  ],
+  [
+    "IV.10",
+    "La contraction du réel",
+    "Exemple des vibrations lumineuses",
+    "La perception concrète rassemble une multiplicité de moments physiques dans une expérience qualitative. La mémoire intervient ici comme liaison temporelle, distincte du rappel autobiographique.",
+    "Une note soutenue est entendue dans une unité qualitative malgré la multiplicité de ses oscillations.",
+    "La contraction n'est ni un calcul conscient ni un simple souvenir personnel."
+  ],
+  [
+    "IV.11",
+    "Pluralité des rythmes de durée",
+    "Passage sur les durées à élasticité inégale",
+    "Bergson envisage une pluralité de rythmes de devenir plutôt qu'un temps universel vide. Les différences de tension permettent de penser les rapports entre conscience et matière.",
+    "Un geste vécu comme un tout comporte des changements corporels à des échelles temporelles différentes.",
+    "La durée bergsonienne n'est pas la dilatation temporelle de la relativité physique."
+  ],
+  [
+    "IV.12",
+    "L'espace et le temps homogènes",
+    "Schèmes de l'action sur la matière",
+    "Les grilles spatiales et temporelles servent à découper, mesurer et intervenir. Bergson critique leur transformation en structure ultime de toute réalité.",
+    "Le chronomètre permet de coordonner un concert sans épuiser la durée vécue de la musique.",
+    "L'utilité et la rigueur des mesures ne sont pas contestées par principe."
+  ],
+  [
+    "IV.13",
+    "Retrouver l'extension concrète",
+    "Critique de l'idéalisme anglais et du réalisme atomistique",
+    "Bergson cherche à dépasser l'opposition entre sensations sans extension et matière exclusivement géométrique. La perception pure offre, dans son modèle, un contact partiel avec la matière.",
+    "Une forme visuelle est éprouvée comme étendue sans que l'on ait besoin de la reconstruire point par point.",
+    "L'extension concrète ne se confond pas avec l'espace homogène indéfiniment divisible."
+  ],
+  [
+    "IV.14",
+    "Du souvenir à l'action corporelle",
+    "Union de l'âme et du corps : actualisation et extension",
+    "Le souvenir devient efficace en se précisant dans une perception et une disposition corporelle. Ce passage graduel éclaire le point de contact entre les deux dimensions.",
+    "Le souvenir d'un trajet devient une orientation concrète lorsqu'il guide la marche.",
+    "Bergson maintient la différence entre le souvenir pur et son efficacité corporelle."
+  ],
+  [
+    "IV.15",
+    "Liberté et nécessité",
+    "Degrés de mémoire, tension et latitude sensori-motrice",
+    "La contraction du passé rend possible un écart entre excitation et réponse. Bergson relie cet écart à des degrés de liberté et à la capacité de faire intervenir l'histoire dans une situation.",
+    "Une personne peut différer une réaction immédiate pour tenir compte de son expérience.",
+    "Différer une réponse n'est pas à lui seul une démonstration du libre arbitre."
+  ],
+  [
+    "IV.16",
+    "Un dualisme reformulé dans le temps",
+    "Fin du chapitre : distinction et coïncidence partielle",
+    "La différence de nature demeure, mais les rythmes de durée et le contact perceptif permettent de penser une union qui n'est pas la juxtaposition de deux espaces. Le problème est déplacé plutôt que supprimé.",
+    "La perception présente et le souvenir agissent ensemble dans une décision sans que leurs fonctions deviennent identiques.",
+    "Le dualisme bergsonien et la lecture moniste de Deleuze doivent rester distincts."
+  ]
+];
+  const bergsonConclusionUnits=[
+  [
+    "I",
+    "Le corps comme instrument d'action",
+    "Récapitulation de la fonction pratique du corps dans la perception et le rappel.",
+    "Revoir I.5 et II.6."
+  ],
+  [
+    "II",
+    "L'erreur du dédoublement",
+    "Critique du matérialisme, de l'idéalisme et du dualisme qui traitent le physique et le psychique comme des duplications.",
+    "Revoir IV.1–3."
+  ],
+  [
+    "III",
+    "La perception comme sélection",
+    "Le champ perçu est une partie du réel déterminée par les prises possibles du corps.",
+    "Revoir I.1–8."
+  ],
+  [
+    "IV",
+    "Perception, affection et matière",
+    "Réintroduire l'affection corporelle et préciser les conséquences de la perception pure.",
+    "Revoir I.9–12."
+  ],
+  [
+    "V",
+    "La perception concrète et la mémoire",
+    "Distinguer ce que la perception doit au réel actuel et ce qu'elle doit à l'épaisseur temporelle de l'expérience.",
+    "Revoir I.11–12 et IV.10."
+  ],
+  [
+    "VI",
+    "Reconnaissance et cerveau",
+    "Récapituler les habitudes motrices et la thèse des conditions corporelles de l'actualisation.",
+    "Revoir II.1–13."
+  ],
+  [
+    "VII",
+    "Le souvenir pur",
+    "Distinguer par nature souvenir et perception et comprendre le passage du virtuel à l'actuel.",
+    "Revoir III.1–8."
+  ],
+  [
+    "VIII",
+    "Plans de conscience et association",
+    "Expliquer les associations, les idées générales et le choix d'un souvenir à partir des variations de tension.",
+    "Revoir III.9–15."
+  ],
+  [
+    "IX",
+    "Extension, tension, liberté",
+    "Reprendre les trois oppositions : étendu/inétendu, qualité/quantité, liberté/nécessité.",
+    "Revoir IV.2–16."
+  ]
+];
+  const bergsonUnionLabs=[
+  [
+    "Mouvement et trajectoire",
+    "Dessine le chemin d'un geste puis effectue-le avec et sans arrêt. Que mesure le dessin et que laisse-t-il de côté ?",
+    "Le chemin se divise géométriquement. L'acte continu et les actes séparés par un arrêt ne sont pas identiques."
+  ],
+  [
+    "Qualité et contraction",
+    "Compare une note entendue à sa description fréquentielle. En quoi cet exemple éclaire-t-il la contraction ?",
+    "La qualité vécue rassemble une succession de changements. C'est une illustration du modèle bergsonien, pas une explication neuroscientifique exhaustive."
+  ],
+  [
+    "Trois oppositions",
+    "Associe à chacune des oppositions étendu/inétendu, qualité/quantité et liberté/nécessité le déplacement opéré par Bergson.",
+    "Extension concrète, tension temporelle et latitude de l'action sont les trois axes de rapprochement ; les distinctions ne sont pas simplement abolies."
+  ],
+  [
+    "Liberté et mémoire",
+    "Explique pourquoi une réaction différée peut mobiliser davantage le passé. Cette observation suffit-elle à prouver la liberté ?",
+    "Elle éclaire le rôle de la mémoire dans la préparation de l'action, mais ne tranche pas à elle seule le problème métaphysique de la liberté."
+  ],
+  [
+    "De Bergson à Deleuze",
+    "Distingue la proposition sur le mouvement réel de la première thèse de Bergson dans Cinéma 1, puis le dualisme du livre de sa reprise dans Le Bergsonisme.",
+    "Deleuze réinvestit la distinction mouvement/espace parcouru et les degrés de contraction dans ses propres problèmes. Le raccord est une invitation à lire les deux textes, non une identité doctrinale."
+  ]
+];
+  function bergsonUnionPanel(){
+    const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_IV';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-union-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+base+'" target="_blank" rel="noopener noreferrer">Revenir au chapitre IV · Alcan 1929, p. 197–249</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-union-group><summary>'+safe(title)+'</summary>'+bergsonUnionUnits.slice(from,to).map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const props=table('Les quatre propositions originales du chapitre IV',['Proposition','Enjeu','Moments'],[['I. Indivisibilité du mouvement','Acte et trajectoire','IV.4–5'],['II. Réalité du mouvement','Changement et référentiel','IV.6'],['III. Division artificielle','Continuité et découpage','IV.7'],['IV. Transport d’un état','Primat du changement','IV.8']],'data-a1-bergson-union-proposition');
+    const opp=table('Trois oppositions reformulées',['Opposition','Médiation','Limite'],[['Étendu / inétendu','Extension concrète','Ni simple géométrie ni sensation isolée'],['Qualité / quantité','Tension et contraction','Ne remplace pas la physique ni la neurologie'],['Liberté / nécessité','Mémoire et latitude d’action','Ne prouve pas expérimentalement le libre arbitre']],'data-a1-bergson-union-opposition');
+    return '<div data-a1-bergson-union><h4>Suivre les arguments · seize moments</h4><p>Découpage éditorial du chapitre IV ; les quatre propositions numérotées sont celles de Bergson, les exemples et distinctions sont pédagogiques.</p>'+group('IV.1–3 · Problème et méthode',0,3)+props+group('IV.4–8 · Les quatre propositions sur le mouvement',3,8)+group('IV.9–12 · Qualité, quantité et durée',8,12)+opp+group('IV.13–16 · Extension, union et liberté',12,16)+'<h4>Ateliers d’appropriation</h4>'+bergsonUnionLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-union-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Deleuze</h4><p>Cinéma 1, chapitre I, reprend la distinction entre mouvement et espace parcouru ; Le Bergsonisme IV interroge la pluralité et l’unité des durées. Le passage au monisme deleuzien exige une lecture distincte : le dualisme de Matière et mémoire est maintenu dans sa reformulation temporelle.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+'</div><p>Source : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre IV, Alcan 1929, p. 197–249</a>. Lecture des articulations principales, non collation exhaustive.</p></div>';
+  }
+  function bergsonConclusionPanel(){
+    const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/R%C3%A9sum%C3%A9_et_conclusion';
+    return '<div data-a1-bergson-conclusion><h4>Résumé et conclusion · neuf sections originales</h4><p>Relire l’argument entier à partir des sections numérotées par Bergson : la synthèse est éditoriale, les renvois indiquent les moments du guide à reprendre.</p>'+bergsonConclusionUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-conclusion-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>Retour dans le guide :</b> '+safe(r[3])+'</p><p><a href="'+base+'" target="_blank" rel="noopener noreferrer">Lire le résumé et la conclusion · Alcan 1929, p. 251–279</a></p></div></details>').join('')+'<p><b>Question de synthèse :</b> comment le corps rend-il la mémoire efficace sans que Bergson le considère comme sa source ?</p><details class="a1kant-extra" data-a1-bergson-conclusion-check><summary>Proposition de réponse</summary><p>Le corps, tourné vers l’action, prépare le point d’insertion du souvenir dans le présent ; la mémoire contracte aussi les moments de la matière. Bergson reformule leur union par le temps tout en maintenant leur distinction. Cette thèse reste philosophique et ne se substitue pas aux données neuroscientifiques.</p></details></div>';
+  }
   function bergsonMemoryPanel(){
     const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire';
     const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const frame=r=>'<div class="bodytext" data-a1-bergson-memory-frame><h4>'+safe(r[0])+'</h4><p>'+safe(r[2])+'</p><p>'+link(r[3],'Lire le texte · p. '+r[1])+'</p></div>';
-    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():r[0]==='II'?bergsonRecognitionPanel():r[0]==='III'?bergsonPastPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
+    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():r[0]==='II'?bergsonRecognitionPanel():r[0]==='III'?bergsonPastPanel():r[0]==='IV'?bergsonUnionPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+bergsonConclusionPanel()+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
