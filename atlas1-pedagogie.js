@@ -6050,7 +6050,7 @@
     "Comment expliquer ensemble perception, action et mémoire ?",
     "Image, corps, perception pure, souvenir pur, reconnaissance, contraction",
     "Le Bergsonisme II–IV ; Cinéma 1–2",
-    "Lecture structurée · chapitres I–II approfondis",
+    "Lecture structurée · chapitres I–III approfondis",
     "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire"
   ],
   [
@@ -6714,12 +6714,178 @@
     const circuits='<div class="bodytext" data-a1-bergson-recognition-circuits><h4>Deux modes de reconnaissance</h4><p><b>Automatique :</b> objet présent → attitude familière → action possible.</p><p><b>Attentive :</b> objet présent ⇄ essais d’interprétation par la mémoire.</p><div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Circuits de reconnaissance"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Circuits de reconnaissance attentive · reconstruction pédagogique de la figure O, A, B, C, D</caption><thead><tr><th scope="col">Circuit</th><th scope="col">Travail de la mémoire</th><th scope="col">Retour à l’objet</th></tr></thead><tbody><tr><th scope="row">A</th><td>Écho immédiat</td><td>Contours de O</td></tr><tr><th scope="row">B</th><td>Souvenirs proches</td><td>Détails et contexte</td></tr><tr><th scope="row">C–D</th><td>Expansion de l’interprétation</td><td>Relations plus lointaines</td></tr></tbody></table></div><p>Chaque circuit revient à l’objet : le plus vaste reconfigure l’ensemble au lieu de simplement ajouter une information. Ce tableau interprète la figure, il ne la reproduit pas littéralement.</p></div>';
     return '<div data-a1-bergson-recognition><h4>Suivre les arguments · treize moments</h4><p>Découpage éditorial guidé par les trois sections originales ; les exemples et les distinctions sont des outils de lecture.</p>'+group('II.1–4 · Les deux formes de mémoire',0,4)+group('II.5–7 · La reconnaissance en général',4,7)+group('II.8–13 · Reconnaissance attentive et cerveau',7,13)+circuits+'<h4>Ateliers d’appropriation</h4>'+bergsonRecognitionLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-recognition-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Deleuze</h4><p>Le Bergsonisme, chapitre III, approfondit la question de la coexistence et de l’actualisation du passé ; Cinéma 2, chapitre III, réinvestit la reconnaissance attentive et ses circuits. Le rapprochement est éditorial et prépare la lecture du chapitre III de Matière et mémoire : il ne constitue pas une collation de Deleuze.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+'</div><p>Source primaire : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre II, Alcan 1929, p. 73–142</a>. Passages ciblés, non annotation exhaustive ; les conclusions neurologiques de Bergson doivent être historiquement situées.</p></div>';
   }
+
+  // V10.158 — Chapitre III : survivance du passé et plans de mémoire.
+  const bergsonPastUnits=[
+  [
+    "III.1",
+    "Trois termes dans un mouvement continu",
+    "Ouverture : ligne AD, segments AB, BC, CD",
+    "Le souvenir pur, le souvenir-image et la perception se distinguent sans constituer trois états indépendants. L'évocation fait passer le passé virtuel vers une image qui s'insère dans la perception.",
+    "Un visage ancien apparaît d'abord confusément, puis avec des traits précis quand je l'évoque.",
+    "L'image-souvenir est une actualisation ; elle n'est pas le souvenir pur lui-même."
+  ],
+  [
+    "III.2",
+    "Se replacer dans le passé",
+    "Ouverture : analogie de la mise au point photographique",
+    "Pour Bergson, le rappel commence par un changement d'orientation : nous nous situons dans le passé en général, puis dans une région de notre histoire. Le souvenir devient progressivement déterminé.",
+    "Pour retrouver un repas précis, je me replace dans l'époque où je vivais à cet endroit.",
+    "Le virtuel n'est pas une image déjà toute faite mais dissimulée."
+  ],
+  [
+    "III.3",
+    "Pourquoi un souvenir n'est pas une sensation faible",
+    "Critique de l'associationnisme ; douleur remémorée",
+    "Une sensation qui décroît ne devient pas pour autant le souvenir d'une sensation plus forte. La différence ne tient donc pas simplement à l'intensité ; elle concerne le rapport au temps.",
+    "Une douleur légère maintenant n'est pas le souvenir de la douleur intense d'hier.",
+    "Imaginer et se souvenir ne sont pas synonymes : une image vive n'atteste pas son origine passée."
+  ],
+  [
+    "III.4",
+    "Le présent sensori-moteur",
+    "Définition du présent vécu : sensation et mouvement",
+    "Le présent concret a une épaisseur temporelle. Il retient le passé immédiat et prépare une action prochaine, contrairement à l'instant mathématique sans durée.",
+    "Attraper une balle suppose de retenir sa trajectoire récente et d'anticiper son déplacement.",
+    "Le présent vécu n'est pas une frontière ponctuelle entre deux temps."
+  ],
+  [
+    "III.5",
+    "Existence et efficacité",
+    "Impuissance du souvenir pur ; conscience et action",
+    "Bergson distingue exister et agir actuellement. Ce qui ne contribue pas à l'action présente peut demeurer hors de la conscience sans être anéanti.",
+    "Un événement oublié à cet instant peut revenir à la conscience dans une autre situation.",
+    "L'inconscient bergsonien ne se confond pas avec le refoulement freudien ; l'exemple ne prouve pas la survivance intégrale."
+  ],
+  [
+    "III.6",
+    "L'asymétrie entre espace et temps",
+    "Figure des lignes AB et CI ; objets non perçus et souvenirs",
+    "Nous admettons facilement les objets hors de notre champ perceptif, mais traitons volontiers le passé non évoqué comme aboli. Bergson rapporte cette asymétrie aux exigences de l'action.",
+    "Je tiens pour réelle la pièce voisine que je ne vois pas, mais je néglige mille épisodes de mon histoire.",
+    "L'analogie ne rend pas les souvenirs spatialement coexistants comme des objets matériels."
+  ],
+  [
+    "III.7",
+    "Où se conserve le passé ?",
+    "Critique du rapport contenant-contenu ; survivance en soi",
+    "Chercher un lieu de stockage présuppose déjà un modèle spatial de la conservation. Bergson soutient que la durée se prolonge et que le présent désigne ce qui se fait, non tout ce qui existe.",
+    "Situer matériellement une inscription ne suffit pas à définir ce que signifie être passé.",
+    "C'est une argumentation métaphysique, non une réfutation expérimentale des mécanismes cérébraux de la mémoire."
+  ],
+  [
+    "III.8",
+    "Le cône et son point d'insertion",
+    "Figure SAB et plan mobile P",
+    "La base AB figure la totalité des souvenirs ; S, le présent corporel où la mémoire rejoint le plan P de l'univers actuel. L'action appelle des souvenirs qui peuvent l'éclairer.",
+    "Une décision engage notre histoire sans que chaque épisode soit explicitement évoqué.",
+    "Le cône n'est ni une carte anatomique ni une chronologie stratifiée."
+  ],
+  [
+    "III.9",
+    "Entre l'impulsion et le rêve",
+    "Après le cône : adaptation et bon sens",
+    "Le pôle moteur privilégie une réponse utile ; le pôle contemplatif laisse émerger davantage de singularités. L'équilibre pratique exige de varier sa disposition entre ces limites.",
+    "En traversant une rue, je réponds vite ; en écrivant mes mémoires, je peux explorer des détails inutiles à l'action immédiate.",
+    "Ces pôles sont des limites fonctionnelles, non des types humains fixes ou un jugement moral."
+  ],
+  [
+    "III.10",
+    "Le cercle des idées générales",
+    "Nominalisme et conceptualisme",
+    "Nommer plusieurs individus comme appartenant au même genre suppose déjà une ressemblance pertinente ; isoler une qualité commune présuppose aussi cette généralité. Bergson cherche à sortir du cercle.",
+    "Pour classer des tasses, il faut reconnaître ce qui compte comme une ressemblance avant de toutes les appeler tasses.",
+    "La discussion concerne ici surtout les idées générales issues de la perception."
+  ],
+  [
+    "III.11",
+    "Des ressemblances pratiques aux différences singulières",
+    "Critique du postulat de l'individu immédiatement donné",
+    "L'action regroupe d'abord les situations selon leur intérêt pratique ; le souvenir permet de discerner leurs différences. L'idée générale se forme dans la coopération de ces tendances.",
+    "Une enfant reconnaît l'usage de plusieurs récipients avant de décrire leurs différences de forme.",
+    "Ne pas réduire toute pensée conceptuelle à un automatisme moteur."
+  ],
+  [
+    "III.12",
+    "Les plans de mémoire",
+    "Sections A’B’, A’’B’’, etc. ; oscillation de l'idée générale",
+    "Chaque plan représente une reprise de la totalité du passé selon un degré différent de tension. L'idée générale se précise vers le mot ou l'action, et se déploie vers une multiplicité d'images singulières.",
+    "Le mot maison peut appeler une réponse pratique, un genre, ou des souvenirs très personnels selon la disposition de l'esprit.",
+    "Les sections ne répartissent pas les souvenirs par âge, et ne sont pas des copies matérielles du passé."
+  ],
+  [
+    "III.13",
+    "Pourquoi ce souvenir plutôt qu'un autre ?",
+    "Critique des lois d'association par ressemblance et contiguïté",
+    "Constater une ressemblance après coup ne suffit pas à expliquer la sélection. Bergson rapporte la variété des associations à la transformation de la disposition de la mémoire entière.",
+    "Un mot étranger évoque une langue en général ou une voix familière suivant le contexte.",
+    "Ce modèle n'abolit pas les associations ; il interroge leur genèse et leur sélection."
+  ],
+  [
+    "III.14",
+    "Translation et rotation",
+    "Double mouvement de la mémoire intégrale",
+    "La translation correspond à une contraction plus ou moins grande de l'ensemble du passé ; la rotation figure son orientation vers le rapport pertinent à la situation.",
+    "Pour conseiller un ami, je mobilise mon expérience à un degré adapté et privilégie un aspect de celle-ci.",
+    "Il s'agit de deux mouvements simultanés figurés spatialement, pas de déplacements physiques."
+  ],
+  [
+    "III.15",
+    "Localiser un souvenir",
+    "Souvenirs dominants ; expansion et amnésie rétrograde",
+    "Les souvenirs s'organisent autour de repères dominants selon le plan où l'on se situe. Dater un épisode exige souvent d'élargir le contexte jusqu'à retrouver ses relations.",
+    "Pour dater une conversation, je reconstitue progressivement le voyage et les événements qui l'entouraient.",
+    "Une évocation reconstituée peut être inexacte ; les cas d'hypnose et d'amnésie sont des matériaux historiques."
+  ],
+  [
+    "III.16",
+    "L'attention à la vie et le rôle du corps",
+    "Conclusion : équilibre, rêve, troubles et cerveau",
+    "Bergson attribue au corps la fonction d'ancrer la vie mentale dans les circonstances présentes. Il conclut en faveur de l'indépendance de la mémoire pure, tout en attribuant au cerveau un rôle dans son actualisation.",
+    "Un changement de situation peut bouleverser les souvenirs qui deviennent pertinents.",
+    "La conclusion appartient à sa métaphysique. Les théories cliniques de 1896 et les formulations psychiatriques historiques ne constituent pas des connaissances médicales actuelles."
+  ]
+];
+  const bergsonPastLabs=[
+  [
+    "Une image vive est-elle un souvenir pur ?",
+    "Compare une scène inventée très détaillée, un épisode réellement vécu mais difficile à rappeler et son évocation précise. Distingue les trois rapports.",
+    "La vivacité ne garantit pas la relation au passé. Dans le modèle de Bergson, le souvenir pur est virtuel, tandis que son image actualisée appartient au présent."
+  ],
+  [
+    "Lire le cône sans spatialiser le temps",
+    "Explique AB, S, P et une section intermédiaire. Pourquoi une coupe proche de S ne désigne-t-elle pas simplement un passé plus récent ?",
+    "AB figure le passé intégral, S le présent corporel et P le monde actuel ; chaque section intermédiaire représente le passé entier sous une tension différente."
+  ],
+  [
+    "Translation, rotation et sélection",
+    "Un mot familier évoque tantôt une règle de grammaire, tantôt une personne. Explique la variation selon les deux mouvements.",
+    "La mémoire varie son degré de contraction et s'oriente vers ce qui convient à la situation. Le modèle ne décrit pas deux opérations anatomiques."
+  ],
+  [
+    "L'objection du stockage",
+    "Distingue la thèse philosophique de survivance en soi du passé et la question expérimentale de l'encodage neuronal.",
+    "La thèse porte sur le statut temporel du passé ; l'encodage et le rappel relèvent aussi d'études empiriques. Une argumentation contre la spatialisation ne suffit pas à réfuter ces études."
+  ],
+  [
+    "De Bergson à Deleuze",
+    "Pourquoi un passé qui ne serait qu'un ancien présent ne suffit-il pas à expliquer la seconde synthèse du temps chez Deleuze ?",
+    "Deleuze reprend l'idée du passé pur comme condition du passage des présents et la développe en une synthèse passive du temps. C'est une reconstruction conceptuelle à confronter à Différence et répétition II, non une identité entre les doctrines."
+  ]
+];
+  function bergsonPastPanel(){
+    const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-past-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+base+'" target="_blank" rel="noopener noreferrer">Revenir au chapitre III · Alcan 1929, p. 143–196</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-past-group><summary>'+safe(title)+'</summary>'+bergsonPastUnits.slice(from,to).map(detail).join('')+'</details>';
+    const cone='<div class="bodytext" data-a1-bergson-past-cone><h4>Le cône SAB · lire le schéma</h4><svg viewBox="0 0 320 252" role="img" aria-label="Cône inversé : base AB, sections intermédiaires, sommet S au contact du plan P" style="display:block;width:100%;max-width:440px;height:auto;margin:1em auto;color:inherit"><g fill="none" stroke="currentColor" stroke-width="1.5"><path d="M56 35 L160 204 L264 35"/><ellipse cx="160" cy="35" rx="104" ry="17"/><ellipse cx="160" cy="91" rx="70" ry="12"/><ellipse cx="160" cy="145" rx="36" ry="8"/><path d="M45 190 L242 190 L290 219 L93 219 Z" opacity=".65"/></g><g fill="currentColor" font-size="12"><text x="43" y="30">A</text><text x="273" y="30">B</text><text x="81" y="85">A′</text><text x="237" y="85">B′</text><text x="104" y="138">A″</text><text x="201" y="138">B″</text><text x="165" y="199">S</text><text x="274" y="237">P</text><text x="160" y="13" text-anchor="middle">Passé intégral</text><text x="160" y="245" text-anchor="middle">Monde actuel</text></g><circle cx="160" cy="204" r="3" fill="currentColor"/></svg><p><b>AB :</b> la totalité du passé. <b>S :</b> présent sensori-moteur. <b>P :</b> plan mobile de l’univers actuellement représenté. Les sections intermédiaires figurent le même passé entier sous des tensions différentes, et non des périodes chronologiques.</p><p><b>Translation :</b> variation du degré de contraction. <b>Rotation :</b> orientation vers la situation. Le schéma est une reconstruction éditoriale ; il ne décrit pas un emplacement anatomique.</p></div>';
+    return '<div data-a1-bergson-past><h4>Suivre les arguments · seize moments</h4><p>Découpage éditorial suivant les déplacements argumentatifs du chapitre, du souvenir pur au rôle du corps. Exemples et distinctions sont des outils de lecture.</p>'+group('III.1–4 · Actualisation et présent vécu',0,4)+group('III.5–9 · Survivance et cône',4,9)+cone+group('III.10–13 · Idées générales et associations',9,13)+group('III.14–16 · Mouvements de la mémoire et attention à la vie',13,16)+'<h4>Ateliers d’appropriation</h4>'+bergsonPastLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-past-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontation · Bergson et Deleuze</h4><p>Le Bergsonisme III systématise la coexistence virtuelle du passé ; Différence et répétition II reconstruit le passé pur comme seconde synthèse du temps ; Cinéma 2 explore l’actualisation des souvenirs et les nappes de passé (chapitres III et V). Ces prolongements ne sont pas une simple transposition : ils demandent une lecture autonome de Deleuze.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme · dossier Deleuze')+bergsonLink('work-dr','Différence et répétition · dossier Deleuze')+bergsonLink('work-cinema','Cinéma 1–2 · dossier Deleuze')+'</div><p>Source primaire : <a href="'+base+'" target="_blank" rel="noopener noreferrer">chapitre III, Alcan 1929, p. 143–196</a>. Lecture des articulations principales, non annotation exhaustive ; distinguer la clinique historique et les connaissances neurologiques actuelles.</p></div>';
+  }
   function bergsonMemoryPanel(){
     const base='https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire';
     const link=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const frame=r=>'<div class="bodytext" data-a1-bergson-memory-frame><h4>'+safe(r[0])+'</h4><p>'+safe(r[2])+'</p><p>'+link(r[3],'Lire le texte · p. '+r[1])+'</p></div>';
-    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():r[0]==='II'?bergsonRecognitionPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
+    return '<div data-a1-bergson-memory><h4>Carte-mère · perception, mémoire et union du corps à l’esprit</h4><p>Problème directeur : comment la matière et l’esprit peuvent-ils être distincts tout en concourant à notre expérience ? Édition de travail : Alcan 1929, vingt-cinquième édition, numérisée sur Wikisource.</p>'+frame(bergsonMemoryFrames[0])+table('Les quatre chapitres',['Chapitre','Titre original','Pages','Question'],bergsonMemoryChapters.map(r=>r.slice(0,4)),'data-a1-bergson-memory-map')+bergsonMemoryChapters.map(r=>'<details class="a1kant-extra" data-a1-bergson-memory-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccords :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-memory-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+link('Chapitre_'+r[0],'Lire le chapitre original')+'</p>'+(r[0]==='I'?bergsonPerceptionPanel():r[0]==='II'?bergsonRecognitionPanel():r[0]==='III'?bergsonPastPanel():'')+'</div></details>').join('')+table('Cinq articulations',['Passage','Repères','Mouvement','Distinction'],bergsonMemoryChains,'data-a1-bergson-memory-chain')+frame(bergsonMemoryFrames[1])+'<p class="bodytext">Lecture structurée à partir des passages consultés et du sommaire de 1929. Les chaînes sont éditoriales et ne constituent pas une annotation exhaustive. Les analyses cliniques de 1896 demandent une lecture historiquement située.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-dr','Différence et répétition')+bergsonLink('work-cinema','Cinéma 1 et 2')+'</div></div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
