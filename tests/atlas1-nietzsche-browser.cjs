@@ -939,7 +939,31 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await divergenceLab.locator('details > summary').click();
   assert.match(await divergenceLab.innerText(),/expliciter cette méthode/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber']]]){
+  // V10.163 : genèse de la matérialité, ordre et création ; quatre groupes du sommaire.
+  const genesis=evolution.locator('[data-a1-bergson-genesis]');
+  assert.equal(await genesis.locator('[data-a1-bergson-genesis-unit]').count(),30);
+  assert.equal(await genesis.locator('[data-a1-bergson-genesis-group]').count(),4);
+  assert.equal(await genesis.locator('[data-a1-bergson-genesis-lab]').count(),7);
+  assert.equal(await genesis.locator('[data-a1-bergson-genesis-accord]').count(),4);
+  assert.equal(await genesis.locator('[data-a1-bergson-genesis-ordre]').count(),5);
+  for(const [j,n] of [6,8,7,9].entries()){
+    const group=genesis.locator('[data-a1-bergson-genesis-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-genesis-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-genesis-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre III · Alcan, 1908'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const genesisLab=genesis.locator('[data-a1-bergson-genesis-lab]').nth(3);
+  await genesisLab.locator(':scope > summary').click();
+  await genesisLab.locator('details > summary').click();
+  assert.match(await genesisLab.innerText(),/absence absolue/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
