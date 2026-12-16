@@ -816,6 +816,31 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await recLab.getByText('Proposition de réponse',{exact:true}).click();
   assert.match(await recLab.innerText(),/ne constitue pas une preuve/);
   assert.ok(await recognition.getByRole('button',{name:'Cinéma 1–2 · dossier Deleuze'}).isVisible());
+  const past=memory.locator('[data-a1-bergson-past]');
+  assert.equal(await past.locator('[data-a1-bergson-past-unit]').count(),16);
+  assert.equal(await past.locator('[data-a1-bergson-past-group]').count(),4);
+  assert.equal(await past.locator('[data-a1-bergson-past-lab]').count(),5);
+  const pastChapter=memory.locator('[data-a1-bergson-memory-chapter="III"]');
+  if(!(await pastChapter.evaluate(el=>el.open))) await pastChapter.locator(':scope > summary').click();
+  for(const [j,n] of [4,5,4,3].entries()){
+    const group=past.locator('[data-a1-bergson-past-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-past-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-past-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Revenir au chapitre III · Alcan 1929, p. 143–196'}).isVisible());
+  }
+  const cone=past.locator('[data-a1-bergson-past-cone]');
+  assert.ok(await cone.getByRole('img').isVisible());
+  assert.match(await cone.innerText(),/même passé entier/);
+  assert.match(await cone.innerText(),/Translation/);
+  const pastLab=past.locator('[data-a1-bergson-past-lab]').nth(1);
+  await pastLab.locator(':scope > summary').click();
+  await pastLab.getByText('Proposition de réponse',{exact:true}).click();
+  assert.match(await pastLab.innerText(),/tension différente/);
+  assert.ok(await past.getByRole('button',{name:'Différence et répétition · dossier Deleuze'}).isVisible());
   assert.ok(await memory.getByRole('button',{name:'Cinéma 1 et 2'}).isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
