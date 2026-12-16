@@ -721,7 +721,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('author-bergson'));
   await page.locator('[data-a1-bergson-rhizome]').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-author]').count(),11);
-  assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),23);
+  assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),28);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing]').count(),6);
+  assert.match(await page.locator('main').innerText(),/Le rôle du cerveau selon Bergson/);
+  assert.match(await page.locator('main').innerText(),/ne tranche pas les débats neuroscientifiques/);
   const bergsonCorpus=page.locator('#a1-bergson-corpus');
   await bergsonCorpus.waitFor();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-corpus-row]').count(),8);
@@ -872,6 +875,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await conclusion.locator('[data-a1-bergson-conclusion-check]').innerText(),/reformule leur union/);
   assert.ok(await memory.getByRole('button',{name:'Cinéma 1 et 2'}).isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  // V10.160 : carte-mère de L’Évolution créatrice et régimes primaires.
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-orientation]').count(),5);
+  await bergsonCorpus.locator('[data-a1-bergson-original="3"] > summary').click();
+  const evolution=page.locator('[data-a1-bergson-evolution]');
+  assert.equal(await evolution.locator('[data-a1-bergson-evolution-map]').count(),4);
+  assert.equal(await evolution.locator('[data-a1-bergson-evolution-chapter]').count(),4);
+  assert.equal(await evolution.locator('[data-a1-bergson-evolution-repere]').count(),21);
+  assert.equal(await evolution.locator('[data-a1-bergson-evolution-check]').count(),4);
+  for(const ch of ['I','II','III','IV']){
+    const entry=evolution.locator('[data-a1-bergson-evolution-chapter="'+ch+'"]');
+    await entry.locator(':scope > summary').click();
+    assert.match(await entry.innerText(),/Découvrir/);
+    assert.match(await entry.innerText(),/Assimiler/);
+    assert.match(await entry.innerText(),/Approfondir/);
+    assert.ok(await entry.getByRole('link',{name:'Lire le chapitre · Alcan, 1908'}).isVisible());
+    await entry.locator('[data-a1-bergson-evolution-check] > summary').click();
+    assert.ok(await entry.locator('[data-a1-bergson-evolution-check] p').isVisible());
+  }
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']]]){
+    assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
+    for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
+  }
+  await bergsonCorpus.locator('[data-a1-bergson-original="3"] > summary').click();
   for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
     await entry.locator(':scope > summary').click();
     assert.match(await entry.innerText(),/Découvrir/);
@@ -883,6 +909,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-bergson'));
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing]').count(),6);
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
   assert.equal(await page.locator('.a1-reading-stops button').count(),6);
   assert.equal(await page.locator('.a1kant-question').count(),6);
@@ -896,7 +923,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const name of ["Intuition","Durée","Virtuel","Souvenir pur","Image-souvenir","Cône","Temps unique","Actualisation","Élan vital","Émotion créatrice","Fonction fabulatrice","Multiplicité","Différence de nature","Possible","Contraction / détente"]){
     assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.definition,name),name);
   }
-  for(const route of ["author-hume","author-kant","author-nietzsche","author-hegel","author-riemann","work-es","work-kant","work-proust","work-dr","work-cinema","work-foucault","work-cc","work-qlp","route-transc-genesis","route-difference","route-image-thought","route-time","route-being-immanence","interlude-emp-rat","interlude-phenom","interlude-psy","interlude-french-theory","interlude-analytic"]){
+  for(const route of ["author-hume","author-kant","author-nietzsche","author-hegel","author-riemann","work-es","work-kant","work-proust","work-dr","work-cinema","work-foucault","work-cc","work-qlp","route-transc-genesis","route-difference","route-image-thought","route-time","route-being-immanence","interlude-emp-rat","interlude-phenom","interlude-psy","interlude-french-theory","interlude-analytic","author-spinoza","author-leibniz","route-subject","route-history-becoming","interlude-prag"]){
     await page.evaluate(r=>go(r),route);
     const raccord=page.locator('[data-a1-bergson-return="'+route+'"]');
     await raccord.waitFor();
