@@ -841,6 +841,35 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await pastLab.getByText('Proposition de réponse',{exact:true}).click();
   assert.match(await pastLab.innerText(),/tension différente/);
   assert.ok(await past.getByRole('button',{name:'Différence et répétition · dossier Deleuze'}).isVisible());
+  const union=memory.locator('[data-a1-bergson-union]');
+  assert.equal(await union.locator('[data-a1-bergson-union-unit]').count(),16);
+  assert.equal(await union.locator('[data-a1-bergson-union-group]').count(),4);
+  assert.equal(await union.locator('[data-a1-bergson-union-lab]').count(),5);
+  assert.equal(await union.locator('[data-a1-bergson-union-proposition]').count(),4);
+  assert.equal(await union.locator('[data-a1-bergson-union-opposition]').count(),3);
+  const unionChapter=memory.locator('[data-a1-bergson-memory-chapter="IV"]');
+  if(!(await unionChapter.evaluate(el=>el.open))) await unionChapter.locator(':scope > summary').click();
+  for(const [j,n] of [3,5,4,4].entries()){
+    const group=union.locator('[data-a1-bergson-union-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-union-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-union-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Revenir au chapitre IV · Alcan 1929, p. 197–249'}).isVisible());
+  }
+  const unionLab=union.locator('[data-a1-bergson-union-lab]').nth(2);
+  await unionLab.locator(':scope > summary').click();
+  await unionLab.getByText('Proposition de réponse',{exact:true}).click();
+  assert.match(await unionLab.innerText(),/Extension concrète/);
+  const conclusion=memory.locator('[data-a1-bergson-conclusion]');
+  assert.equal(await conclusion.locator('[data-a1-bergson-conclusion-unit]').count(),9);
+  const conclusionUnit=conclusion.locator('[data-a1-bergson-conclusion-unit]').last();
+  await conclusionUnit.locator(':scope > summary').click();
+  assert.ok(await conclusionUnit.getByRole('link',{name:'Lire le résumé et la conclusion · Alcan 1929, p. 251–279'}).isVisible());
+  await conclusion.locator('[data-a1-bergson-conclusion-check] > summary').click();
+  assert.match(await conclusion.locator('[data-a1-bergson-conclusion-check]').innerText(),/reformule leur union/);
   assert.ok(await memory.getByRole('button',{name:'Cinéma 1 et 2'}).isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const entry of await bergsonCorpus.locator('[data-a1-bergson-essay-chapter]').all()){
