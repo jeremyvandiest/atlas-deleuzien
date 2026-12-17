@@ -722,8 +722,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('[data-a1-bergson-rhizome]').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-author]').count(),11);
   assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),28);
-  assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing]').count(),7);
-  assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing-source]').count(),3);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing]').count(),8);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing-source]').count(),4);
   assert.match(await page.locator('main').innerText(),/Le rôle du cerveau selon Bergson/);
   assert.match(await page.locator('main').innerText(),/ne tranche pas les débats neuroscientifiques/);
   const bergsonCorpus=page.locator('#a1-bergson-corpus');
@@ -1308,7 +1308,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await thought.locator('[data-a1-bergson-retro-unit],[data-a1-bergson-method-unit],[data-a1-bergson-possible-unit],[data-a1-bergson-gesture-unit],[data-a1-bergson-change-unit],[data-a1-bergson-metaphysics-unit],[data-a1-bergson-bernard-unit]').count(),270);
   assert.equal(await thought.locator('[data-a1-bergson-retro-lab],[data-a1-bergson-method-lab],[data-a1-bergson-possible-lab],[data-a1-bergson-gesture-lab],[data-a1-bergson-change-lab],[data-a1-bergson-metaphysics-lab],[data-a1-bergson-bernard-lab]').count(),58);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite','Religion dynamique','Religion mixte','Mysticisme complet','Extase','Nuit obscure','Amour créateur','Recoupement','Optimisme empirique','Survie','Dimorphisme psychique','Démocratie','Fraternité','Patriotisme','Loi de dichotomie','Loi de double frénésie','Machinisme','Supplément d’âme','Simplicité','Mécanique et mystique']],['La Pensée et le mouvant',["Durée","Précision philosophique","Temps spatialisé","Possibilité négative","Possibilité positive","Mouvement rétrograde du vrai","Logique de rétrospection","Création","Intuition","Intelligence","Deux espèces de clarté","Idée générale","Généralisation vécue","Position des problèmes","Faux problème","Contrôle réciproque","Homo loquax","Attention à la vie","Possible","Imprévisibilité","Fabrication","Indétermination","Surmontabilité","Création de soi","Virtuel","Intuition génératrice","Image médiatrice","Puissance de négation","Mouvement de pensée","Sympathie philosophique","Sub specie durationis","Conversion de l’attention","Perception artistique","Détachement","Mobilité","Indivisibilité du mouvement","Changement substantiel","Présent épais","Connaissance relative","Connaissance absolue","Analyse","Concept souple","Élément / partie","Empirisme véritable","Différenciation qualitative","Expérience intégrale","Éternité de vie","Hypothèse expérimentale","Observation active","Déterminisme expérimental","Idée organisatrice","Vérité provisoire","Philosophie non systématique"]]]){
+
+  // V10.176 : William James, vérité et réalité, sources et raccord Deleuze.
+  const james=thought.locator('[data-a1-bergson-james]');
+  assert.equal(await james.locator('[data-a1-bergson-james-unit]').count(),36);
+  assert.equal(await james.locator('[data-a1-bergson-james-group]').count(),6);
+  assert.equal(await james.locator('[data-a1-bergson-james-lab]').count(),8);
+  for(const [suffix,rows] of [['architecture',6],['regimes',4],['constraints',3],['readings',4],['differences',3]])assert.equal(await james.locator('[data-a1-bergson-james-'+suffix+']').count(),rows);
+  for(const group of await james.locator('[data-a1-bergson-james-group]').all()){
+    assert.equal(await group.locator('[data-a1-bergson-james-unit]').count(),6);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-james-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire Sur le pragmatisme de William James · PUF, 1938',exact:true}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const jamesLab=james.locator('[data-a1-bergson-james-lab]').nth(4);
+  await jamesLab.locator(':scope > summary').click();
+  await jamesLab.locator('details > summary').click();
+  assert.match(await jamesLab.innerText(),/James l’exclut explicitement/);
+  assert.equal(await james.locator('[data-a1-bergson-james-source]').count(),5);
+  assert.equal(await thought.locator('[data-a1-bergson-retro-unit],[data-a1-bergson-method-unit],[data-a1-bergson-possible-unit],[data-a1-bergson-gesture-unit],[data-a1-bergson-change-unit],[data-a1-bergson-metaphysics-unit],[data-a1-bergson-bernard-unit],[data-a1-bergson-james-unit]').count(),306);
+  assert.equal(await thought.locator('[data-a1-bergson-retro-lab],[data-a1-bergson-method-lab],[data-a1-bergson-possible-lab],[data-a1-bergson-gesture-lab],[data-a1-bergson-change-lab],[data-a1-bergson-metaphysics-lab],[data-a1-bergson-bernard-lab],[data-a1-bergson-james-lab]').count(),66);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite','Religion dynamique','Religion mixte','Mysticisme complet','Extase','Nuit obscure','Amour créateur','Recoupement','Optimisme empirique','Survie','Dimorphisme psychique','Démocratie','Fraternité','Patriotisme','Loi de dichotomie','Loi de double frénésie','Machinisme','Supplément d’âme','Simplicité','Mécanique et mystique']],['La Pensée et le mouvant',["Durée","Précision philosophique","Temps spatialisé","Possibilité négative","Possibilité positive","Mouvement rétrograde du vrai","Logique de rétrospection","Création","Intuition","Intelligence","Deux espèces de clarté","Idée générale","Généralisation vécue","Position des problèmes","Faux problème","Contrôle réciproque","Homo loquax","Attention à la vie","Possible","Imprévisibilité","Fabrication","Indétermination","Surmontabilité","Création de soi","Virtuel","Intuition génératrice","Image médiatrice","Puissance de négation","Mouvement de pensée","Sympathie philosophique","Sub specie durationis","Conversion de l’attention","Perception artistique","Détachement","Mobilité","Indivisibilité du mouvement","Changement substantiel","Présent épais","Connaissance relative","Connaissance absolue","Analyse","Concept souple","Élément / partie","Empirisme véritable","Différenciation qualitative","Expérience intégrale","Éternité de vie","Hypothèse expérimentale","Observation active","Déterminisme expérimental","Idée organisatrice","Vérité provisoire","Philosophie non systématique","Réalité surabondante","Empirisme radical","Pluralisme","Accord avec le réel","Vérité-invention","Vérité de sentiment","Structures historiques de la pensée","Utilité pragmatiste"]]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
@@ -1324,8 +1350,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-bergson'));
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
-  assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing]').count(),7);
-  assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing-source]').count(),3);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing]').count(),8);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing-source]').count(),4);
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
   assert.equal(await page.locator('.a1-reading-stops button').count(),6);
   assert.equal(await page.locator('.a1kant-question').count(),6);
