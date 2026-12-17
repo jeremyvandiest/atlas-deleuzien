@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère · chapitres I–VI approfondis (189 moments, 41 ateliers) ; remarque et appendices à approfondir",
+    "Carte-mère · préface, avant-propos, six chapitres, remarque finale et trois appendices approfondis (229 moments, 49 ateliers)",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -14291,6 +14291,67 @@
     }
   }
   registerBergsonDurationSixGloss();
+  const bergsonDurationEndGloss=[
+  [
+    "Temps propre accumulé",
+    "Temps enregistré le long d’une trajectoire entre deux événements.",
+    "Dans l’espace-temps plat, τ = ∫√(1 − v²/c²) dt dans un référentiel inertiel. La valeur ne dépend pas du choix des coordonnées."
+  ],
+  [
+    "Ligne d’univers inertielle",
+    "Trajectoire spatio-temporelle d’un objet libre en relativité restreinte.",
+    "Entre deux événements temporellement séparés, son temps propre est maximal parmi les trajectoires matérielles les reliant."
+  ],
+  [
+    "Mesure accélérométrique",
+    "Accélération mesurée localement par un accéléromètre.",
+    "Le fait d’adopter un référentiel accéléré n’annule pas la distinction entre la mesure d’accélération propre et une accélération de coordonnées."
+  ],
+  [
+    "Réciprocité descriptive",
+    "Possibilité d’échanger certains points de vue dans la description.",
+    "Bergson étend cette réciprocité au mouvement varié ; cela ne suffit pas à rendre égaux les temps propres de deux trajectoires différentes."
+  ],
+  [
+    "Comparaison à la réunion",
+    "Lecture locale de deux horloges au même événement après des trajets distincts.",
+    "Le désaccord des cadrans ne requiert plus une convention sur la simultanéité éloignée. Il ne disparaît pas lorsque les horloges se rejoignent."
+  ],
+  [
+    "Disque tournant",
+    "Système de rotation dont la vitesse tangentielle dépend du rayon.",
+    "Le centre et le bord peuvent accumuler des temps propres différents. Bergson interprète cette différence comme un effet descriptif ; ne pas confondre avec la physique moderne."
+  ],
+  [
+    "Dilatation gravitationnelle des temps",
+    "Différence de temps propre accumulé dans des situations gravitationnelles distinctes.",
+    "La différence est mesurable : elle n’est pas assimilable à une perception subjective du temps ou à une perspective optique."
+  ],
+  [
+    "Référentiel local en chute libre",
+    "Repère local où les lois prennent approximativement la forme de la relativité restreinte.",
+    "Le principe d’équivalence vaut localement ; il ne rend pas toute la géométrie globale plate ni toutes les horloges synchrones."
+  ],
+  [
+    "Vieillissement et mesure",
+    "Distinction entre le devenir qualitatif et sa mesure physique.",
+    "Bergson défend la spécificité du vécu ; il faut distinguer cette thèse de son refus des différences physiques de vieillissement relativiste."
+  ],
+  [
+    "Controverse du voyageur",
+    "Désaccord sur la portée physique et philosophique du retour d’un voyageur.",
+    "La thèse bergsonienne d’un temps réel identique ne reproduit pas le résultat invariant de comparaison des horloges ; sa question sur la durée reste philosophiquement distincte."
+  ]
+];
+  function registerBergsonDurationEndGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationEndGloss){
+      const sources='Durée et simultanéité · Alcan 1923, remarque finale et appendices I–III ; PUF 1968, numérisation UQAC, p. 113–137 ; Einstein Online, Twins, How time is made, Equivalence principle.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationEndGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17413,9 +17474,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "189",
-    "41",
-    "Chapitres I–VI approfondis ; remarque et appendices à suivre"
+    "229",
+    "49",
+    "Préface, avant-propos, 6 chapitres, remarque finale et 3 appendices"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17431,16 +17492,16 @@
   ],
   [
     "Total",
-    "1 296",
-    "290",
-    "7 ouvrages approfondis sur 8 ; huitième en cours"
+    "1 336",
+    "298",
+    "8 ouvrages approfondis sur 8 ; harmonisation à poursuivre"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 296 moments + 9 sections conclusives ; 290 ateliers",
-    "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
+    "8 ouvrages approfondis sur 8 ; 1 336 moments + 9 sections conclusives ; 298 ateliers",
+    "Harmoniser les entrées, la progression et les renvois ; contrôler les raccords entre les huit ouvrages."
   ],
   [
     "Œuvres",
@@ -17459,7 +17520,7 @@
   ],
   [
     "Glossaire",
-    "375 contextes indexés (329 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "385 contextes indexés (339 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17473,13 +17534,13 @@
     "Avant-propos (1923)",
     "v",
     "Pourquoi compléter le livre ?",
-    "Situer les objections reçues et la fonction des trois appendices."
+    "Situer les objections reçues et la fonction des trois appendices · P.4."
   ],
   [
     "Préface",
     "vii",
     "Quel est le problème de l’ouvrage ?",
-    "Distinguer ce que le philosophe examine de ce que la théorie physique établit."
+    "Distinguer ce que le philosophe examine de ce que la théorie physique établit · P.1–3."
   ],
   [
     "I · La demi-relativité",
@@ -17515,35 +17576,35 @@
     "VI · L’Espace-Temps à quatre dimensions",
     "188",
     "Qu’apporte une représentation où les événements ont quatre coordonnées ?",
-    "Distinguer le temps représenté dans un modèle et le problème philosophique du devenir."
+    "Distinguer le temps représenté dans un modèle et le problème philosophique du devenir · 40 moments et 8 ateliers."
   ],
   [
     "Remarque finale",
     "236",
     "Quel changement de problème avec la relativité générale ?",
-    "Situer la transition et ses limites, sans moderniser artificiellement le texte."
+    "Situer la transition et ses limites · 6 moments."
   ],
   [
     "Appendice I · Le voyage en boulet",
     "243",
     "Pourquoi Bergson revient-il au voyageur ?",
-    "Reprendre l’objection de la comparaison des horloges."
+    "Reprendre l’objection de la comparaison des horloges · 8 moments."
   ],
   [
     "Appendice II · Réciprocité de l’accélération",
     "259",
     "Qu’est-ce qui est réciproque dans le mouvement accéléré ?",
-    "Identifier les situations comparées et les conditions physiques de la comparaison."
+    "Identifier les situations comparées et les conditions physiques de la comparaison · 6 moments."
   ],
   [
     "Appendice III · Le temps propre et la ligne d’Univers",
     "266",
     "Comment distinguer temps propre et durée vécue ?",
-    "Examiner le sens physique des trajectoires dans l’espace-temps et la lecture de Bergson."
+    "Examiner les trajectoires et la lecture de Bergson · 16 moments."
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.194 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.195 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -19708,7 +19769,7 @@
         "PUF 1968, numérisation UQAC, p. 109–110",
         "Bergson oppose la séparation mesurée dans un repère aux nombreuses paires de valeurs spatiales et temporelles que l'on peut obtenir en variant la vitesse relative.",
         "Calculer le même intervalle pour plusieurs valeurs de v.",
-        "Ces descriptions réfèrent à la même paire d'événements ; l'équivalence des calculs n'interdit pas la réalité des autre mesures."
+        "Ces descriptions réfèrent à la même paire d'événements ; l'équivalence des calculs n'interdit pas la réalité des autres mesures."
       ],
       [
         "VI.37",
@@ -19940,12 +20001,549 @@
     const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-six-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
     return "<details class=\"a1kant-extra\" data-a1-bergson-duration-six><summary>VI · L’Espace-Temps à quatre dimensions — lecture suivie (40 moments)</summary><div class=\"bodytext\"><p><b>Découvrir :</b> pensez à une maison achevée et à son chantier. On peut parcourir son plan dans plusieurs ordres ; cela ne restitue pas automatiquement l’acte de construction. Bergson demande ce que la représentation géométrique conserve et ce qu’elle laisse de côté.</p><p><b>Assimiler :</b> la relativité réunit espace et temps dans des relations invariantes. La signature de la métrique distingue cependant la coordonnée temporelle des coordonnées spatiales.</p><p><b>Approfondir :</b> Bergson défend la réalité positive du devenir contre sa réduction à une totalité déjà constituée. Cette thèse ne réfute ni l’invariant de Minkowski ni les différences mesurables de temps propre.</p><p>"+ext(src+'#page=91','PUF 1968, numérisation UQAC · p. 91–112')+'</p>'+table('Architecture argumentative du chapitre VI',['Mouvement','Moments','Opération'],bergsonDurationSixFrame,'data-a1-bergson-duration-six-frame')+'<p>Posons I = Δx² + Δy² + Δz² − c²Δt². Exemples unidimensionnels : β = v/c = 0,6 ; γ = 1,25 ; les couples sont (Δx ; cΔt), en mètres.</p>'+table('Trois paires d’événements : conservation de I',['Paire','S’','S','I commun'],bergsonDurationSixCalc,'data-a1-bergson-duration-six-calc')+table('La structure causale et le signe de I',['Signe','Genre','Interprétation'],bergsonDurationSixCausal,'data-a1-bergson-duration-six-causal')+table('La double inadéquation de la représentation selon Bergson',['Aspect','Problème','Exemple'],bergsonDurationSixDouble,'data-a1-bergson-duration-six-double')+table('Quatre plans à distinguer',['Plan','Objet','Limite'],bergsonDurationSixLayers,'data-a1-bergson-duration-six-layers')+table('Sources et raccords',['Référence','Statut','Problème'],bergsonDurationSixCross,'data-a1-bergson-duration-six-cross')+'<h4>Les huit mouvements de l’argument</h4>'+bergsonDurationSixGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationSixLabs.map(lab).join('')+'<p><b>Repère scientifique :</b> '+ext('https://www.einstein-online.info/en/relativity_space_time/','Relativité de l’espace et du temps · Einstein Online')+'</p>'+"<p>La division en 40 moments, les tables et les ateliers constituent une reconstruction Atlas. Les références à Eddington et Silberstein suivent les indications de Bergson, sans collation indépendante. Le raccord à Deleuze reste à vérifier dans son texte original.</p></div></details>";
   }
+  const bergsonDurationEndGroups=[
+  [
+    "Préface et avant-propos",
+    [
+      [
+        "P.1",
+        "Une confrontation volontaire",
+        "8",
+        "Bergson part de sa propre théorie de la durée pour examiner ce que la relativité change dans les problèmes philosophiques du temps.",
+        "Comparer une expérience de succession à une mesure d’horloge.",
+        "La relativité n’est pas introduite pour être réfutée d’emblée."
+      ],
+      [
+        "P.2",
+        "Temps commun et hypothèse",
+        "8–9",
+        "La durée éprouvée s’accorde, selon lui, avec l’idée d’un temps commun sans l’impliquer logiquement. Il veut interroger les conséquences philosophiques des transformations de Lorentz.",
+        "Deux personnes suivent un même concert sans éprouver nécessairement la même succession.",
+        "Une expérience qualitative commune ne prouve pas une simultanéité absolue."
+      ],
+      [
+        "P.3",
+        "Expliquer les termes du calcul",
+        "9",
+        "Sa méthode consiste à retrouver les opérations concrètes derrière les expressions symboliques. Il restreint explicitement son enquête initiale aux questions temporelles de la relativité restreinte.",
+        "Identifier ce que mesurent les coordonnées et ce qu’elles ne décrivent pas.",
+        "Le périmètre annoncé n’est pas une étude complète de la relativité générale."
+      ],
+      [
+        "P.4",
+        "Le projet des trois appendices",
+        "10",
+        "En 1923, il conserve le corps du livre et ajoute trois réponses aux difficultés du mouvement accéléré et du temps propre.",
+        "Relire les chapitres IV et VI après les objections.",
+        "La thèse de l’identité des temps réels est celle de Bergson, non le résultat empirique actuel."
+      ]
+    ]
+  ],
+  [
+    "Remarque finale · relativité restreinte et généralisée",
+    [
+      [
+        "R.1",
+        "Le choix de la relativité restreinte",
+        "113",
+        "Bergson estime avoir traité les difficultés qu’il juge essentielles sans inclure la gravitation ; il envisage la complication des conventions temporelles en présence d’un champ.",
+        "Comparer une horloge dans un laboratoire local et une datation étendue.",
+        "La vitesse de la lumière mesurée localement dans le vide reste c en relativité générale."
+      ],
+      [
+        "R.2",
+        "La structure locale",
+        "113–114",
+        "Il souligne le lien local entre relativité générale et restreinte. Il en tire une raison de conserver l’essentiel de son enquête sur le temps.",
+        "Une petite région en chute libre où les effets de marée sont négligeables.",
+        "L’approximation locale ne supprime pas les effets gravitationnels sur des comparaisons entre trajets."
+      ],
+      [
+        "R.3",
+        "Deux rôles de la géométrie",
+        "114",
+        "Bergson oppose la puissance de découverte qu’il attribue à la relativité générale au rôle de représentation qu’il donne à la théorie restreinte.",
+        "Comparer un changement de coordonnées et une prédiction nouvelle liée à la courbure.",
+        "Cette appréciation historique est la sienne ; la relativité restreinte a également des conséquences empiriques."
+      ],
+      [
+        "R.4",
+        "Deux degrés de réalité",
+        "114",
+        "Pour lui, la géométrie spatiale peut correspondre à des propriétés accessibles à la mesure ; il traite au contraire les temps attribués à d’autres systèmes comme des représentations.",
+        "Distinguer ce qu’un instrument mesure localement et ce qui est calculé dans un autre repère.",
+        "Les relevés d’autres horloges sont eux aussi accessibles à des comparaisons expérimentales."
+      ],
+      [
+        "R.5",
+        "Qualité et quantité",
+        "115",
+        "Le philosophe distingue le vieillissement et la succession vécue des nombres utilisés pour mesurer le temps. Il refuse de réduire la durée qualitative à la seule grandeur mesurée.",
+        "Une attente de cinq minutes peut paraître longue sans que la montre change de fonctionnement.",
+        "Ne pas confondre variation de durée ressentie et dilatation physique du temps propre."
+      ],
+      [
+        "R.6",
+        "Le rapprochement avec Descartes",
+        "115",
+        "Bergson rapproche la géométrisation de la gravitation du projet cartésien de rendre la matière intelligible par l’étendue.",
+        "Mettre en regard la géométrie de l’espace-temps et la conception cartésienne de la matière.",
+        "C’est un rapprochement historique proposé par Bergson, pas une identité entre les doctrines."
+      ]
+    ]
+  ],
+  [
+    "Appendice I · Le voyage en boulet",
+    [
+      [
+        "A.I.1",
+        "L’analogie de la perspective",
+        "116–117",
+        "Bergson compare les rythmes d’horloge attribués à la réduction apparente de taille d’un objet éloigné. Il veut séparer la réalité d’un objet de la manière de le représenter.",
+        "Une personne paraît plus petite de loin.",
+        "La comparaison est trompeuse pour les écarts de temps propre réunis au même événement : ils subsistent, contrairement à un simple effet de perspective."
+      ],
+      [
+        "A.I.2",
+        "L’objection formulée par un physicien",
+        "117–118",
+        "Il reproduit une objection où deux voyageurs partagent le même départ et la même arrivée. Les relevés divergents mettent sa distinction à l’épreuve.",
+        "Deux horloges initialement synchronisées puis séparées sont comparées à leur réunion.",
+        "Le texte vise un protocole local de vérification, non seulement des dates attribuées à distance."
+      ],
+      [
+        "A.I.3",
+        "Le réseau d’horloges",
+        "118",
+        "L’objection repose sur des horloges terrestres synchronisées et des comparaisons lors du passage de l’horloge mobile.",
+        "Le voyageur lit sa montre et celle qu’il croise.",
+        "Les horloges du réseau sont synchronisées dans leur propre référentiel, pas dans tous les référentiels."
+      ],
+      [
+        "A.I.4",
+        "Le calcul de l’aller",
+        "118–119",
+        "Le choix de vitesse donnant γ = 2 fournit une heure propre mobile pour deux heures coordonnées terrestres ; au point de retournement, les valeurs sont deux et quatre heures.",
+        "Deux heures à bord, quatre dans le repère terrestre.",
+        "Ces valeurs sont celles de l’objection rapportée par Bergson."
+      ],
+      [
+        "A.I.5",
+        "Le changement de repère",
+        "119",
+        "Le retour est traité comme un second segment inertiel, de vitesse opposée. Les lectures accumulées s’additionnent sans remise matérielle à zéro.",
+        "La montre du voyageur progresse de deux à quatre heures.",
+        "Un changement de coordonnées ne remet pas une horloge physique à zéro."
+      ],
+      [
+        "A.I.6",
+        "Les retrouvailles",
+        "119",
+        "Aux retrouvailles, l’objection obtient quatre heures à bord et huit sur Terre. La différence ne demande plus une convention sur la simultanéité à distance.",
+        "Comparer les deux cadrans côte à côte.",
+        "Dans le modèle de relativité restreinte idéal, cet écart de quatre heures est bien physique."
+      ],
+      [
+        "A.I.7",
+        "La réponse par le référant",
+        "120–121",
+        "Bergson considère que le choix du système de référence détermine quel observateur est traité comme sujet actuel de la mesure. Il transforme la réciprocité descriptive en argument pour un temps vécu identique.",
+        "Recalculer une description depuis chacun des observateurs.",
+        "Changer de référentiel ne transforme pas les autres observateurs en images ni leurs horloges en fictions."
+      ],
+      [
+        "A.I.8",
+        "La divergence décisive",
+        "121–123",
+        "Il accepte le calcul mais attribue la durée courte à une représentation du voyageur et nie que ce dernier vieillirait moins une fois revenu.",
+        "Distinguer le calcul accepté de son interprétation par Bergson.",
+        "L’invariance du temps propre et les comparaisons de montres contredisent ici son interprétation physique."
+      ]
+    ]
+  ],
+  [
+    "Appendice II · Réciprocité de l’accélération",
+    [
+      [
+        "A.II.1",
+        "Élargir le problème",
+        "124",
+        "Bergson revient sur l’idéalisation des deux trajets uniformes et veut étendre sa réciprocité au mouvement accéléré.",
+        "Remplacer le retournement instantané par une courbe de vitesse continue.",
+        "Une trajectoire accélérée ne constitue pas un référentiel inertiel global."
+      ],
+      [
+        "A.II.2",
+        "L’objection de la secousse",
+        "124–125",
+        "Un passager subit une secousse lorsque son train change de vitesse, tandis que le sol ne subit pas nécessairement la même expérience. Bergson cherche à neutraliser cette asymétrie.",
+        "Un accéléromètre dans un train en freinage et un autre immobile à quai.",
+        "L’accélération propre mesurée par un accéléromètre n’est pas un simple effet de perspective réciproque."
+      ],
+      [
+        "A.II.3",
+        "Les points matériels",
+        "125",
+        "Il restreint son analyse aux translations de systèmes idéalisés, pour traiter le déplacement relatif comme un rapport entre points.",
+        "Comparer les trajectoires de deux horloges ponctuelles.",
+        "Une inversion de coordonnées spatiales ne garantit pas l’égalité des accélérations propres."
+      ],
+      [
+        "A.II.4",
+        "L’addition des durées",
+        "125",
+        "Bergson envisage une suite de translations uniformes ou des éléments infinitésimaux pour calculer le temps associé au mouvement variable.",
+        "Découper le voyage en segments de vitesse connue.",
+        "L’intégrale du temps propre est bien définie, mais peut différer selon la trajectoire."
+      ],
+      [
+        "A.II.5",
+        "Décomposer la secousse",
+        "126",
+        "Il attribue les déplacements des différentes parties du corps à plusieurs systèmes distincts afin de retrouver des relations réciproques.",
+        "Le corps d’un passager ne suit pas parfaitement le train pendant un freinage.",
+        "Cette décomposition ne rend pas fictif le signal d’un accéléromètre ni ne rétablit une symétrie temporelle globale."
+      ],
+      [
+        "A.II.6",
+        "L’horloge ponctuelle",
+        "126–127",
+        "Bergson revient aux horloges réduites à des points matériels et affirme que son argument vaut indépendamment de la variation du mouvement.",
+        "Distinguer les dimensions d’un dispositif et sa trajectoire.",
+        "Même une horloge idéale ponctuelle accumule un temps propre qui dépend de sa ligne d’univers."
+      ]
+    ]
+  ],
+  [
+    "Appendice III · Temps propre et ligne d’Univers",
+    [
+      [
+        "A.III.1",
+        "Revenir à la géométrie",
+        "128",
+        "Le dernier appendice reprend la distinction entre la mesure et la représentation qui sous-tend les chapitres précédents en l’appliquant aux trajectoires accélérées.",
+        "Relire les invariants du chapitre VI.",
+        "La géométrie n’efface pas la réalité des mesures locales."
+      ],
+      [
+        "A.III.2",
+        "Le texte de Jean Becquerel",
+        "129",
+        "Bergson examine une présentation du temps propre empruntée à Jean Becquerel : l’horloge en mouvement mesure la longueur temporelle de son trajet spatio-temporel.",
+        "Fixer une horloge sur un mobile.",
+        "Le texte de Becquerel est ici connu par la citation de Bergson, sans collation indépendante."
+      ],
+      [
+        "A.III.3",
+        "Deux trajectoires et deux événements",
+        "129",
+        "La démonstration choisit un départ et une arrivée communs à deux mobiles, dont l’un suit un trajet inertiel et l’autre non.",
+        "Deux courbes reliant les mêmes points A et B.",
+        "Les coordonnées des événements peuvent changer, mais leur identité ne change pas."
+      ],
+      [
+        "A.III.4",
+        "L’élément de temps propre",
+        "130",
+        "La métrique donne dτ = dt√(1 − v²/c²) lorsque le calcul est effectué dans un référentiel inertiel, pour une trajectoire matérielle.",
+        "À v = 0,6 c, dτ = 0,8 dt.",
+        "Cette formule exprime un temps propre physique, pas seulement la sensation de durée."
+      ],
+      [
+        "A.III.5",
+        "Intégrer le trajet",
+        "130–131",
+        "La somme continue des éléments fournit la durée accumulée par l’horloge. Les trajectoires peuvent produire des valeurs différentes.",
+        "Quatre heures coordonnées à 0,6 c donnent 3,2 heures propres.",
+        "Il n’est pas nécessaire d’ajouter un effet autonome de l’accélération à la formule de l’horloge idéale en espace-temps plat."
+      ],
+      [
+        "A.III.6",
+        "Le maximum inertiel",
+        "131",
+        "Entre deux événements reliés par une trajectoire temporelle, la ligne inertielle possède le plus grand temps propre en espace-temps de Minkowski.",
+        "Un aller-retour à vitesse élevée accumule moins de temps qu’une horloge restée inertielle.",
+        "Ce maximum concerne la métrique lorentzienne en espace-temps plat, pas la distance euclidienne ordinaire."
+      ],
+      [
+        "A.III.7",
+        "L’asymétrie dans la démonstration",
+        "131",
+        "Becquerel distingue le trajet uniforme du trajet accéléré ; Bergson reconnaît la cohérence du calcul mais conteste sa portée philosophique.",
+        "Repérer les conditions physiques de chaque trajectoire.",
+        "Les deux observateurs peuvent être décrits dans n’importe quelles coordonnées sans devenir physiquement interchangeables."
+      ],
+      [
+        "A.III.8",
+        "Le troisième système",
+        "132",
+        "Bergson introduit un observateur de référence extérieur devant lequel les deux trajectoires seraient décrites. Il veut faire apparaître la différence entre le sujet actuel et les sujets représentés.",
+        "Tracer deux trajets depuis un troisième référentiel.",
+        "Ce référentiel additionnel n’est pas requis pour calculer des temps propres invariants."
+      ],
+      [
+        "A.III.9",
+        "La représentation redoublée",
+        "132–133",
+        "Il qualifie de représentation de second degré les mesures attribuées par un observateur lui-même représenté. Cela fonde son diagnostic d’une dissymétrie seulement symbolique.",
+        "Une description d’une description faite depuis un autre repère.",
+        "Une chaîne de transformations de coordonnées peut correspondre à plusieurs expériences de mesure réelles."
+      ],
+      [
+        "A.III.10",
+        "Intervertir les référants",
+        "133",
+        "Sa réponse consiste à transporter mentalement le sujet actuel d’un système à l’autre et à affirmer l’équivalence du temps vécu.",
+        "Choisir successivement la montre de chaque voyageur comme montre de référence.",
+        "L’identité locale des procédures de mesure n’entraîne pas l’identité des durées accumulées."
+      ],
+      [
+        "A.III.11",
+        "L’invariant et la tentation métaphysique",
+        "133–134",
+        "Bergson redoute que la formule commune à tous les repères soit transformée en réalité supérieure et que la différence entre expérience et représentation soit oubliée.",
+        "Un modèle mathématique peut être formulé indépendamment du choix des coordonnées.",
+        "L’invariance n’est pas en elle-même une thèse platonicienne ; elle permet de relier des mesures physiques."
+      ],
+      [
+        "A.III.12",
+        "La prétendue disparition du retard",
+        "135",
+        "Il affirme que le retard attribué à l’horloge mobile disparaîtrait lorsqu’elle rejoint le système initial. C’est le point où son interprétation se heurte directement au résultat physique.",
+        "Réunir deux horloges sans les réajuster.",
+        "Le temps propre accumulé ne saute pas lorsque l’horloge rejoint un autre système."
+      ],
+      [
+        "A.III.13",
+        "L’extension à la gravitation",
+        "135",
+        "Il applique la même lecture aux horloges dans un champ gravitationnel, en opposant l’expérience du champ et sa description par le mouvement.",
+        "Comparer deux horloges stationnaires à des altitudes différentes.",
+        "La dilatation gravitationnelle des temps est mesurable ; le principe d’équivalence est local."
+      ],
+      [
+        "A.III.14",
+        "Le disque tournant",
+        "135–136",
+        "Le disque d’Einstein lui permet de comparer un observateur entraîné par la rotation et un observateur au centre. Les vitesses tangentielles varient avec le rayon.",
+        "À vitesse angulaire constante, plus le rayon est grand, plus la vitesse tangentielle est élevée.",
+        "Un repère tournant n’est pas inertiel ; le temps propre au bord peut différer de celui du centre."
+      ],
+      [
+        "A.III.15",
+        "L’unité du temps dans le disque",
+        "136–137",
+        "Bergson défend l’unité du temps vécu pour l’observateur qui adopte le disque comme système immobile, par opposition aux temps multiples calculés depuis le centre.",
+        "Un observateur du bord utilise normalement son horloge locale.",
+        "La marche locale normale n’exclut pas les écarts physiques de rythme entre horloges comparées."
+      ],
+      [
+        "A.III.16",
+        "Clore la controverse",
+        "137",
+        "La conclusion réaffirme l’unité du temps réel et le caractère attribué de la pluralité relativiste. Elle révèle la force de la question bergsonienne, mais aussi la limite de la réponse qu’il donne.",
+        "Distinguer la durée comme expérience du temps propre comme mesure le long d’une trajectoire.",
+        "On peut étudier le devenir qualitatif sans nier les résultats expérimentaux de la relativité."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationEndLabs=[
+  [
+    "Atelier 1 · Délimiter le problème",
+    "Pourquoi distinguer le but de la préface des résultats déjà établis de la relativité ?",
+    "Bergson cherche à savoir ce que les formules impliquent pour la durée. L’enquête philosophique ne dispense pas de respecter les résultats physiques."
+  ],
+  [
+    "Atelier 2 · Local et global",
+    "Si la relativité restreinte vaut dans un petit laboratoire en chute libre, peut-on conclure qu’il n’y a pas d’écart entre horloges situées à différentes altitudes ?",
+    "Non. Le principe d’équivalence est local ; des comparaisons entre trajectoires distinctes peuvent manifester des effets gravitationnels."
+  ],
+  [
+    "Atelier 3 · Recalculer le voyage",
+    "Pour γ = 2, l’horloge terrestre mesure 4 h à l’aller et 4 h au retour. Qu’affiche l’horloge du voyageur à son retour ?",
+    "Deux heures par trajet, donc 4 h accumulées à bord contre 8 h sur Terre. L’écart de 4 h est physique dans l’approximation du problème. Aucune remise à zéro n’est nécessaire."
+  ],
+  [
+    "Atelier 4 · Perspective ou mesure ?",
+    "Pourquoi le rapetissement apparent d’une personne est-il une analogie insuffisante pour le retour du voyageur ?",
+    "La taille apparente change quand on revient au même endroit, mais les horloges ont accumulé des temps propres qui peuvent rester différents lorsqu’on les réunit. Le calcul n’est pas une simple illusion visuelle."
+  ],
+  [
+    "Atelier 5 · Accélération et référentiel",
+    "Deux accéléromètres, l’un dans un véhicule en freinage, l’autre sur un sol inertiel, doivent-ils indiquer la même chose ?",
+    "Non. Changer de coordonnées peut inverser la description du déplacement relatif, sans modifier l’accélération propre mesurée par chaque appareil."
+  ],
+  [
+    "Atelier 6 · Intégrer deux segments",
+    "Un modèle de trajet comporte 3 h coordonnées à v = 0,6 c, puis 2 h à v = 0,8 c. Quelle durée propre accumule-t-il ?",
+    "τ = 3 × 0,8 + 2 × 0,6 = 3,6 h. Les changements rapides de vitesse sont idéalisés ; une trajectoire réaliste inclurait leurs durées. Ce calcul n’exige pas un trajet fermé."
+  ],
+  [
+    "Atelier 7 · Centre et bord",
+    "Deux horloges restent respectivement au centre d’un disque et au bord, où la vitesse vaut 0,6 c. Après 10 h dans le repère inertiel du centre, quels temps propres ont-elles accumulés ?",
+    "Centre : 10 h ; bord : 8 h. Comparer les temps propres sur ces segments selon le repère inertiel du centre, sans prétendre qu’il s’agit déjà de deux événements de réunion."
+  ],
+  [
+    "Atelier 8 · Sauver la question, corriger la réponse",
+    "Peut-on défendre l’irréductibilité de la durée vécue tout en acceptant que le voyageur ait accumulé moins de temps propre ?",
+    "Oui : la mesure physique et l’analyse qualitative ne posent pas la même question. Cela ne valide pas la thèse explicite de Bergson selon laquelle l’écart d’horloge disparaîtrait à la réunion."
+  ]
+];
+  const bergsonDurationEndFrame=[
+  [
+    "Préface et avant-propos",
+    "8–10",
+    "4",
+    "Délimiter l’enquête"
+  ],
+  [
+    "Remarque finale · relativité restreinte et généralisée",
+    "113–115",
+    "6",
+    "Distinguer les deux relativités"
+  ],
+  [
+    "Appendice I · Le voyage en boulet",
+    "116–123",
+    "8",
+    "Éprouver le désaccord lors du retour"
+  ],
+  [
+    "Appendice II · Réciprocité de l’accélération",
+    "124–127",
+    "6",
+    "Séparer réciprocité et accélération propre"
+  ],
+  [
+    "Appendice III · Temps propre et ligne d’Univers",
+    "128–137",
+    "16",
+    "Comprendre l’intégrale et les limites de l’interprétation"
+  ]
+];
+  const bergsonDurationEndClock=[
+  [
+    "Départ A",
+    "0 h",
+    "0 h"
+  ],
+  [
+    "Milieu M à l’aller",
+    "2 h",
+    "1 h"
+  ],
+  [
+    "Retournement B",
+    "4 h",
+    "2 h"
+  ],
+  [
+    "Milieu M au retour",
+    "6 h",
+    "3 h"
+  ],
+  [
+    "Réunion A",
+    "8 h",
+    "4 h"
+  ]
+];
+  const bergsonDurationEndCompare=[
+  [
+    "Temps relatif dans deux repères inertiels",
+    "Réciprocité descriptive",
+    "Les transformations sont symétriques si les conditions sont inversées."
+  ],
+  [
+    "Temps propre de deux trajets réunis",
+    "Bergson : écart représenté",
+    "Écart réel des lectures, invariant par changement de coordonnées."
+  ],
+  [
+    "Accélération",
+    "Bergson : réciprocité du mouvement varié",
+    "Accélération propre mesurable ; les trajectoires ne sont pas interchangeables."
+  ],
+  [
+    "Gravitation et rotation",
+    "Bergson : écart attribué à un repère extérieur",
+    "Effets gravitationnels et cinématiques mesurables."
+  ],
+  [
+    "Durée qualitative",
+    "Bergson : genèse vécue, irréductible à la quantité",
+    "Question philosophique distincte de la validation des mesures."
+  ]
+];
+  const bergsonDurationEndConcepts=[
+  [
+    "Horloge idéale",
+    "dτ = √(1 − v²/c²) dt",
+    "Temps propre local en référentiel inertiel plat."
+  ],
+  [
+    "Trajet complet",
+    "τ = ∫ dτ",
+    "Accumuler les durées, sans remise à zéro lors du changement de repère."
+  ],
+  [
+    "Deux trajets A–B",
+    "τ inertiel ≥ τ non inertiel",
+    "Maximum en espace-temps plat."
+  ],
+  [
+    "Disque, vitesse constante v",
+    "τ bord = T√(1 − v²/c²)",
+    "T dans le référentiel inertiel du centre ; pas une comparaison locale à distance."
+  ],
+  [
+    "Gravitation",
+    "Métrique d’espace-temps courbe",
+    "La formule cinématique plate ne suffit pas en général."
+  ]
+];
+  const bergsonDurationEndCross=[
+  [
+    "Essai II–III",
+    "Qualité de la succession et liberté",
+    "La durée vécue ne se réduit pas aux points d’une chronologie."
+  ],
+  [
+    "Matière et mémoire IV",
+    "Rythmes de durée",
+    "Ne pas assimiler tension/contraction mémorielle et dilatation physique."
+  ],
+  [
+    "L’Évolution créatrice IV",
+    "Devenir et représentation achevée",
+    "Ne pas inférer un futur déjà donné de la seule géométrie."
+  ],
+  [
+    "La Pensée et le mouvant",
+    "Méthode et retour à l’expérience",
+    "Raccord à contrôler dans la note de 1934 sur la relativité."
+  ],
+  [
+    "Le Bergsonisme IV",
+    "Pluralité et unité",
+    "Vérifier la reconstruction de Deleuze dans le texte original."
+  ]
+];
+  function bergsonDurationEndPanel(table,ext){
+    const src='https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf';
+    const page=r=>Number(r[2].match(/^\d+/)[0]);
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-end-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> PUF 1968, numérisation UQAC, p. '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src+'#page='+page(r),'Lire le passage original · PUF, numérisation UQAC')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-end-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-end-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return "<details class=\"a1kant-extra\" data-a1-bergson-duration-end><summary>Préface, remarque finale et appendices — lecture suivie (40 moments)</summary><div class=\"bodytext\"><p><b>Découvrir :</b> deux horloges partent ensemble et suivent des trajets distincts. Lorsqu’elles se retrouvent, elles peuvent avoir accumulé des durées différentes. Bergson demande ce que cela signifie pour le temps vécu.</p><p><b>Assimiler :</b> les appendices de 1923 répondent à l’objection du voyageur, développent la réciprocité du mouvement accéléré, puis analysent les lignes d’univers. La remarque finale situe le projet au regard de la relativité générale.</p><p><b>Approfondir :</b> Bergson soutient que seuls les temps vécus sont réels et refuse que des horloges réunies gardent un retard. Cette affirmation est incompatible avec la relativité vérifiée expérimentalement. Préservons sa question sur la durée qualitative sans transformer sa réponse historique en vérité scientifique.</p><p>"+ext(src+'#page=8','Préface et avant-propos · p. 8–10')+' · '+ext(src+'#page=113','Remarque finale et appendices · p. 113–137')+'</p>'+table('Architecture des textes complémentaires',['Passage','Pages UQAC','Moments','Opération'],bergsonDurationEndFrame,'data-a1-bergson-duration-end-frame')+table('Le voyage en boulet : relevés de l’objection (γ = 2)',['Événement','Réseau terrestre','Horloge mobile'],bergsonDurationEndClock,'data-a1-bergson-duration-end-clock')+'<p>Modèle idéal en espace-temps plat, repère terrestre inertiel et retournement instantané. Le réseau est synchronisé dans ce repère ; seuls le départ et le retour comparent deux horloges réunies en A.</p>'+table('Confrontation des arguments',['Question','Bergson','Physique et lecture critique'],bergsonDurationEndCompare,'data-a1-bergson-duration-end-compare')+table('Repères de calcul et conditions',['Notion','Relation','Application'],bergsonDurationEndConcepts,'data-a1-bergson-duration-end-concepts')+table('Raccords à travers le corpus',['Texte','Problème','Articulation'],bergsonDurationEndCross,'data-a1-bergson-duration-end-cross')+'<h4>Les cinq ensembles de lecture</h4>'+bergsonDurationEndGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationEndLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spotlight/Twins/','Le voyage des jumeaux · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/how-time-is-made/','Temps propre et coordonnées')+' · '+ext('https://www.einstein-online.info/en/explandict/equivalence-principle/','Principe d’équivalence')+' · '+ext('https://www.einstein-online.info/en/spotlight/dialectic/','Dilatation gravitationnelle')+'</p>'+"<p>Le découpage est une reconstruction Atlas. Les passages et la préface ont été confrontés à la numérisation UQAC de PUF 1968 ; l’avant-propos de 1923 et sa remarque finale sont inclus. L’avertissement éditorial de 1968, qui distingue la non-réédition de l’interdiction testamentaire, n’est pas un texte de Bergson. Les citations de Becquerel et les références à Painlevé, Einstein et Descartes sont repérées chez Bergson, sans collation indépendante. Après cette lecture, il reste à vérifier les raccords avec Deleuze et à harmoniser les six dimensions d’Atlas 1.</p></div></details>";
+  }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : remarque finale et trois appendices de l’édition de 1923.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+bergsonDurationFivePanel(table,ext)+bergsonDurationSixPanel(table,ext)+'</div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Les six chapitres et les textes complémentaires sont approfondis. Suite : confrontation aux textes de Deleuze et harmonisation transversale.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+bergsonDurationFivePanel(table,ext)+bergsonDurationSixPanel(table,ext)+bergsonDurationEndPanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
