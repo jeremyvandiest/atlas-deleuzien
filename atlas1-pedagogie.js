@@ -6073,7 +6073,7 @@
     "Comment la vie produit-elle de la nouveauté irréductible à un programme ?",
     "Durée, élan vital, divergence, instinct, intelligence",
     "Le Bergsonisme V",
-    "Carte-mère · chapitres I–II approfondis (43 moments)",
+    "Carte-mère · chapitres I–III approfondis (73 moments)",
     "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice"
   ],
   [
@@ -7405,11 +7405,299 @@
     const table='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Comparer instinct et intelligence"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Instinct et intelligence · modèles limites, non classes exclusives</caption><thead><tr><th scope="col">Dimension</th><th scope="col">Instinct</th><th scope="col">Intelligence</th></tr></thead><tbody>'+rows.map(r=>'<tr data-a1-bergson-divergence-contrast><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-bergson-divergence><h4>Suivre les arguments · vingt-quatre moments</h4><p>Une lecture progressive du chapitre II : comment une impulsion commune se différencie-t-elle, et pourquoi notre faculté de connaître porte-t-elle les traces de cette histoire ? Les subdivisions, exemples et exercices sont éditoriaux.</p>'+group('II.1–4 · Croissance, divergence et adaptation',0,4)+group('II.5–9 · Le vivant entre réserve, mouvement et organisation',4,9)+group('II.10–14 · Torpeur, instinct et intelligence',9,14)+table+group('II.15–18 · Fabrication, espace et pensée conceptuelle',14,18)+group('II.19–24 · Instinct, intuition et conscience',18,24)+'<p><b>Point décisif :</b> l’intuition ne constitue pas un troisième type d’instrument au même niveau que les deux autres. Elle désigne un effort de connaissance réfléchie qui prolonge la sympathie de l’instinct en se dégageant de ses intérêts pratiques immédiats, avec l’appui de l’intelligence.</p><h4>Ateliers d’appropriation</h4>'+bergsonEvolutionDivergenceLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-divergence-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Raccords à éprouver</h4><p>Le Bergsonisme I et V reprend la différence de nature, l’intuition comme méthode et la différenciation ; Cinéma 1 reprend les rapports entre perception et possibilité d’action. Ces rapprochements, et non identifications, demandent une collation des textes de Deleuze. Matière et mémoire I et IV éclaire déjà le lien entre indétermination, action et espace.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1908, p. 107–201</a>, passages structurants consultés ; non collation intégrale. Les classifications, théories du comportement et hypothèses physiologiques sont historiques, non des conclusions de la biologie contemporaine.</p></div>';
   }
+  const bergsonEvolutionGenesisUnits=[
+  [
+    "III.1",
+    "Engendrer l’intelligence et la matière",
+    "p. 203 sqq. · problème directeur",
+    "Après avoir distingué les fonctions de l’instinct et de l’intelligence, Bergson cherche à expliquer ensemble la forme de cette dernière et la spatialisation de la matière. Leur accord n’est plus un point de départ à accepter sans explication.",
+    "Une clé et sa serrure s’accordent ; savoir qu’elles s’accordent ne raconte pas encore leur genèse.",
+    "La thèse porte sur l’origine de leurs formes et leur adaptation réciproque, non sur la production subjective du monde."
+  ],
+  [
+    "III.2",
+    "La genèse présupposée",
+    "p. 203 sqq. · psychologie comparée, Spencer et Fichte",
+    "La psychologie suit une direction déjà intelligible ; Spencer part d’objets et de rapports constitués ; Fichte part de la pensée. Selon Bergson, ces procédés supposent sous une forme ou une autre ce qu’ils veulent engendrer.",
+    "Expliquer l’élaboration de concepts à partir d’objets déjà découpés selon nos catégories laisse entier le problème de ce découpage.",
+    "Il s’agit de la lecture critique que Bergson fait des auteurs, et non d’une présentation exhaustive de leurs systèmes."
+  ],
+  [
+    "III.3",
+    "Une philosophie collective et progressive",
+    "p. 203 sqq. · fonction et limites de l’intelligence",
+    "L’intelligence est une spécialisation de l’esprit orientée vers l’action. La philosophie doit étendre sa prise par un travail d’expériences, de confrontation et de rectifications réciproques, et non édifier immédiatement un système achevé.",
+    "Plusieurs lectures confrontées corrigent des perceptions partielles d’une même expérience.",
+    "La mise en commun de descriptions ne garantit pas mécaniquement une vérité intuitive."
+  ],
+  [
+    "III.4",
+    "Le cercle apparent de la méthode",
+    "p. 203 sqq. · objection et apprentissage",
+    "Comment dépasser l’intelligence en s’en servant ? Bergson oppose à l’objection l’apprentissage d’une capacité nouvelle par l’action : elle n’est pas déductible des seules habitudes déjà acquises.",
+    "L’analogie bergsonienne de l’apprentissage de la natation illustre une compétence qui se découvre dans la pratique, pas dans la seule définition préalable.",
+    "L’analogie rend la possibilité intelligible ; elle ne constitue pas une preuve de l’accès métaphysique revendiqué."
+  ],
+  [
+    "III.5",
+    "Le cercle réel de l’intellectualisme",
+    "p. 203–218 · science et métaphysique",
+    "Une philosophie qui abandonne l’examen des faits à des catégories supposées valables partout risque de retrouver après coup la conception du monde qu’elle leur avait implicitement confiée. Le choix du découpage engage déjà une interprétation.",
+    "Découper une action en positions successives puis conclure qu’elle est seulement une somme de positions présuppose cette conclusion.",
+    "Bergson critique une généralisation ontologique, pas la légitimité des procédures de la science dans leurs domaines."
+  ],
+  [
+    "III.6",
+    "Une connaissance en coopération",
+    "p. 203–218 · réalité inerte et vivante",
+    "Pour Bergson, les sciences touchent la réalité matérielle sans l’épuiser. Le traitement scientifique du vivant est légitime, mais une philosophie du devenir doit interroger ce qui résiste à ses schémas. Philosophie, science et théorie de la connaissance se rectifient mutuellement.",
+    "Mesurer des états successifs d’une expérience ne répond pas à toutes les questions sur son changement vécu.",
+    "Cette répartition des modes de connaissance est une thèse de Bergson, non une évaluation des sciences de la vie actuelles."
+  ],
+  [
+    "III.7",
+    "Tension et création",
+    "p. 218 sqq. · retour à la durée",
+    "La durée vécue nous donne accès à un changement où le passé se conserve dans une action qui ouvre un présent nouveau. Dans l’action libre, la contraction du passé ne consiste pas à additionner des souvenirs.",
+    "Une décision mûrie peut exprimer toute une histoire personnelle sans être la somme de raisons séparables.",
+    "Le degré de coïncidence avec soi varie ; la liberté n’est ni un choix gratuit ni une puissance sans contraintes."
+  ],
+  [
+    "III.8",
+    "Détente, extension et inversion",
+    "p. 218 sqq. · deux directions",
+    "Bergson imagine une interruption de la tension créatrice : le passé se disperse, les moments et les composantes s’extériorisent. Il propose d’y reconnaître une direction analogue à celle de la matérialité.",
+    "Une inspiration continue peut se défaire en fragments qui deviennent objets d’attention distincts.",
+    "Le passage de l’expérience de la détente à la genèse de la matière est une hypothèse métaphysique, non une transformation physique constatée."
+  ],
+  [
+    "III.9",
+    "Spatialité et espace homogène",
+    "p. 218 sqq. · extension concrète",
+    "La matière présente des relations réciproques ; elle tend vers la spatialité sans être identique à l’espace abstrait, limite où les parties seraient parfaitement extérieures. L’intelligence accentue ce découpage.",
+    "Une grille aide à isoler des zones dans un paysage dont les composantes interagissent.",
+    "L’espace est un schème utile, non une illusion inexistante ; l’extension concrète admet des degrés."
+  ],
+  [
+    "III.10",
+    "Le problème posé par Kant",
+    "p. 218 sqq. · l’Esthétique transcendantale",
+    "Bergson reconnaît la force de la question kantienne : pourquoi les constructions géométriques de l’esprit s’appliquent-elles à ce que nous percevons ? Il conteste que l’explication doive laisser l’origine de cette forme donnée sans genèse.",
+    "Une propriété géométrique est démontrée indépendamment de la mesure de tel objet, mais son application physique pose un problème distinct.",
+    "Ce désaccord est reconstruit du point de vue de Bergson ; les thèses de Kant ne se réduisent pas à cette objection."
+  ],
+  [
+    "III.11",
+    "Une quatrième possibilité",
+    "p. 218 sqq. · accord de la matière et de l’esprit",
+    "Bergson refuse de faire de l’un des termes le modèle unilatéral de l’autre ou leur accord une prémisse mystérieuse. Il propose leur adaptation progressive, issue selon lui de l’inversion d’un mouvement commun.",
+    "Deux capacités peuvent se définir conjointement au fil d’une activité, sans que leur accord ait été intégralement préparé.",
+    "L’adaptation réciproque décrit la thèse philosophique et la quatrième voie du texte, non une démonstration darwinienne."
+  ],
+  [
+    "III.12",
+    "La science atteint-elle le réel ?",
+    "p. 218 sqq. · approximation et relativité",
+    "Les divisions de la perception et les schémas scientifiques sont selon Bergson provisoires, corrigibles, trop nets par rapport à la matière. Cela n’implique pas que la science de l’inerte ne touche qu’une apparence étrangère au réel.",
+    "Changer la résolution d’un modèle et revoir son découpage n’annule pas nécessairement les connaissances qu’il permet.",
+    "Distinguer approximation, convention pratique et thèse d’une inaccessibilité de principe de la réalité."
+  ],
+  [
+    "III.13",
+    "La géométrie latente et la déduction",
+    "p. 218–239 · fonctions de l’intelligence",
+    "Bergson relie la déduction à l’intuition spatiale : la construction d’une figure rend saisissables des rapports nécessaires. Il oppose à cette nécessité la nouveauté irréductible des situations vécues.",
+    "Dans un triangle euclidien, les propriétés suivent de sa définition et de sa construction ; une situation humaine n’est pas entièrement déterminée par une description initiale.",
+    "Il ne réfute pas la logique ni la mathématisation ; sa généalogie de la logique et ses exemples géométriques sont philosophiques et historiques."
+  ],
+  [
+    "III.14",
+    "L’induction et le même",
+    "p. 218–239 · répétition et causalité",
+    "L’induction intellectuelle suppose que des ensembles puissent être isolés et que des situations semblables reproduisent certains effets. Bergson distingue cette opération de la réaction habituelle du vivant et la rapproche d’une superposition idéale.",
+    "Une expérience répétée sous des conditions contrôlées exige d’identifier ce qui doit rester constant.",
+    "La nécessité géométrique n’est pas l’identité de toutes les situations empiriques ; le modèle de Bergson ne remplace pas l’analyse scientifique de l’induction."
+  ],
+  [
+    "III.15",
+    "Le paradoxe de l’ordre",
+    "p. 239 sqq. · question de la connaissance",
+    "Pourquoi demander comment l’ordre apparaît sur fond de désordre ? Bergson interroge le sens réel de ce dernier terme et la tendance à convertir une négation pratique en état positif.",
+    "Chercher un texte de poésie et rencontrer un texte en prose produit une déception, non la perception d’une absence de forme.",
+    "L’argument porte sur le concept de désordre absolu, pas sur l’impossibilité du désordre relatif."
+  ],
+  [
+    "III.16",
+    "Deux ordres, deux directions",
+    "p. 239 sqq. · automatique et vital",
+    "L’ordre géométrique (automatique) correspond à des déterminations et répétitions ; l’ordre vital (dit aussi voulu) à la création et à la tension. Chacun représente un accord différent de la pensée avec son objet.",
+    "Une démonstration et la création d’un poème présentent l’une et l’autre une cohérence ; elles ne sont pas ordonnées de la même façon.",
+    "L’ordre vital n’exige pas un projet préconçu ni une volonté individuelle derrière chaque phénomène vivant."
+  ],
+  [
+    "III.17",
+    "Genres et lois",
+    "p. 239 sqq. · deux généralités",
+    "La ressemblance entre individus vivants se rapporte à une histoire et à l’hérédité ; la généralité d’une loi exprime des relations reproductibles. Leur intérêt pratique commun conduit à les confondre.",
+    "Reconnaître deux individus apparentés et vérifier une régularité physique sont deux manières de généraliser.",
+    "Bergson distingue des régimes explicatifs ; les faits d’hérédité et les lois biologiques peuvent être étudiés ensemble scientifiquement."
+  ],
+  [
+    "III.18",
+    "Des genres antiques aux lois modernes",
+    "p. 239 sqq. · Aristote et Kant",
+    "Dans sa reconstruction historique, Bergson associe la pensée antique à la généralité des genres et la science moderne à celle des lois. En réduisant un ordre à l’autre, chacune risque de supposer l’unité du savoir qu’elle cherche à expliquer.",
+    "Décrire la chute par la nature d’un type de corps ne revient pas à exprimer des rapports mathématiques entre grandeurs.",
+    "Il s’agit d’un contraste élaboré par Bergson, non d’une histoire exhaustive des sciences antiques et modernes."
+  ],
+  [
+    "III.19",
+    "La répétition dans la vie",
+    "p. 239 sqq. · essence et accident",
+    "La vie crée par des lignées qui se transmettent entre individus relativement semblables. La répétition permet cette transmission, mais dans la lecture bergsonienne elle est seconde par rapport au devenir créateur.",
+    "Une suite de générations peut conserver des caractères tout en se transformant.",
+    "La distinction entre répétition essentielle à l’ordre physique et accidentelle à l’ordre vital est philosophique ; elle n’abolit pas les régularités génétiques."
+  ],
+  [
+    "III.20",
+    "Hasard, désordre et attentes",
+    "p. 239–258 · analyse des idées négatives",
+    "Le désordre signifie généralement la rencontre d’un ordre autre que celui qu’on cherche. Bergson rapporte aussi le hasard à une rencontre entre mécanismes et attentes pratiques, et conteste leur absolutisation.",
+    "Une pile d’objets non rangés selon nos usages obéit néanmoins à des rapports physiques.",
+    "Cette analyse ne supprime ni les probabilités mathématiques ni la stochasticité des modèles scientifiques."
+  ],
+  [
+    "III.21",
+    "Une suppression qui substitue",
+    "p. 239–258 · conséquence ontologique",
+    "Si supprimer un ordre revient à en rencontrer un autre, il devient pensable qu’une détente de l’activité créatrice soit simultanément apparition d’un ordre automatique. Il n’est plus nécessaire de supposer un chaos absolument incoordonné comme substrat.",
+    "Ne plus suivre le sens d’un poème fait ressortir les sons et les divisions qui s’y trouvaient déjà.",
+    "L’exemple prépare la thèse de l’inversion ; il ne démontre pas à lui seul une genèse cosmologique."
+  ],
+  [
+    "III.22",
+    "La création et la confrontation dialectique",
+    "p. 258 sqq. · intuition et conceptualisation",
+    "Pour approcher le principe de la vie, il faut selon Bergson passer du résultat à l’action en train de se faire. La dialectique éprouve et communique l’intuition, et des retours au réel doivent en corriger les écarts.",
+    "Une compréhension saisie dans une expérience doit être reformulée et confrontée à d’autres expériences pour devenir partageable.",
+    "L’intuition n’est pas une garantie automatique de vérité ; la méthode est cumulative et demande des repères extérieurs."
+  ],
+  [
+    "III.23",
+    "La création comme accroissement",
+    "p. 258 sqq. · cosmologie",
+    "Le nouveau est incompréhensible si toute réalité est pensée sur le modèle de choses déjà constituées. Bergson propose une réalité en cours de formation et une création par accroissement.",
+    "Une œuvre en formation produit une réalité que la liste initiale de ses éléments ne contenait pas comme œuvre achevée.",
+    "Le passage de la création vécue à la création de mondes est une construction spéculative de Bergson, non une théorie cosmologique actuelle."
+  ],
+  [
+    "III.24",
+    "Conservation et dégradation de l’énergie",
+    "p. 258 sqq. · thermodynamique",
+    "Bergson distingue, dans la physique de son temps, la conservation de l’énergie et la direction des changements exprimée par le second principe. Il trouve dans cette direction un indice de la matérialité conçue comme relâchement.",
+    "Un système peut conserver une énergie totale alors que celle disponible pour certains travaux diminue.",
+    "La physique ne démontre ni l’inversion métaphysique ni un principe vital ; l’usage de Carnot, Clausius et Boltzmann est historiquement situé."
+  ],
+  [
+    "III.25",
+    "Une action qui remonte un mouvement contraire",
+    "p. 258 sqq. · vie et matérialité",
+    "La vie ne renverse pas les lois physiques : dans le récit bergsonien elle en utilise les conditions pour retarder localement la dissipation et libérer des actions variables. Il compare ensuite le mouvement créateur à un geste qui se défait et lutte contre sa retombée.",
+    "Un organisme capte et transforme des ressources pour rendre possible une action différée.",
+    "Ne pas transformer l’image d’une remontée en force physique qui violerait la thermodynamique."
+  ],
+  [
+    "III.26",
+    "Organiser l’indétermination",
+    "p. 258 sqq. · mécanismes et choix",
+    "Bergson interprète la diversification des mécanismes moteurs comme une multiplication des actions disponibles. L’automatisme peut être une condition de liberté lorsque plusieurs habitudes peuvent être mobilisées ou inhibées.",
+    "Un musicien qui a acquis des gestes automatiques peut les combiner pour improviser.",
+    "Ce modèle sensori-moteur ne prouve pas une conscience indépendante du cerveau ; ce n’est pas une description neurobiologique actuelle."
+  ],
+  [
+    "III.27",
+    "L’essentiel et le contingent",
+    "p. 258 sqq. · directions possibles de la vie",
+    "Bergson distingue le but fonctionnel qu’il attribue à la vie (réserve et dépense variable) des formes, scissions et accidents qui se sont produits sur Terre. Il imagine d’autres organisations possibles.",
+    "Des moyens divers peuvent accomplir une fonction analogue, sans qu’un ensemble unique de formes soit prescrit à l’avance.",
+    "La spéculation sur d’autres mondes ne constitue ni une définition scientifique suffisante de la vie ni une preuve de son existence extraterrestre."
+  ],
+  [
+    "III.28",
+    "Individuation et association",
+    "p. 258 sqq. · virtualité et pluralité",
+    "Une impulsion vitale n’est, pour Bergson, ni une unité numérique ni une multiplicité d’éléments extérieurs. L’individuation résulte de la rencontre des tendances virtuellement distinctes avec la matière, tandis que des tendances associatives maintiennent leur relation.",
+    "Un ensemble de dispositions qui se pénètrent peut s’exprimer en pratiques distinctes et néanmoins liées.",
+    "Ne pas assimiler cette individuation à la théorie de Simondon ou le virtuel bergsonien à toutes les élaborations de Deleuze."
+  ],
+  [
+    "III.29",
+    "L’humanité, sans programme préalable",
+    "p. 258 sqq. · place de l’humain",
+    "Bergson attribue à l’humain une ouverture indéfinie de l’action par le cerveau, le langage et la société. Il refuse pourtant d’en faire une forme entièrement préparée ou l’aboutissement de toutes les lignes de l’évolution.",
+    "Un outil, une parole ou un apprentissage collectif change l’éventail des opérations suivantes.",
+    "Ce privilège métaphysique et la différence radicale qu’il affirme entre les espèces sont des thèses historiques contestables, non un consensus des sciences cognitives."
+  ],
+  [
+    "III.30",
+    "Retrouver l’intuition sans isoler l’esprit",
+    "p. 258–294 · conclusion",
+    "La philosophie doit soutenir les intuitions discontinues, les étendre et les mettre en rapport, au lieu de séparer abstraitement l’âme du corps. Bergson maintient la distinction de la conscience et de son organisation cérébrale et pense leur solidarité dans le mouvement de la vie.",
+    "L’expérience d’un choix ne se réduit pas, dans sa philosophie, à la description des mécanismes qui accompagnent l’action.",
+    "La survivance de la personne est une question métaphysique, non un résultat expérimental établi ; le lien avec Matière et mémoire est explicite."
+  ]
+];
+  const bergsonEvolutionGenesisLabs=[
+  [
+    "1 · Reconnaître la présupposition",
+    "Pourquoi suivre une intelligence déjà orientée vers l’action ne suffit-il pas, pour Bergson, à engendrer sa forme ?",
+    "Parce que l’orientation même et le découpage des objets dont elle dépend sont déjà posés. La genèse recherchée doit expliquer cette orientation, et non la prendre comme donnée."
+  ],
+  [
+    "2 · Apprendre autrement",
+    "Pourquoi l’analogie de la natation répond-elle au cercle apparent ?",
+    "Une pratique peut faire apparaître une capacité qui n’était pas déductible de la pratique antérieure, tout en la prolongeant. Cela motive un effort de recherche sans garantir son résultat métaphysique."
+  ],
+  [
+    "3 · Les quatre solutions",
+    "Comment la quatrième voie bergsonienne se distingue-t-elle d’un accord préétabli ?",
+    "Elle situe l’accord dans une formation réciproque, pensée comme issue d’un processus commun d’inversion. Un accord est alors à expliquer par sa genèse, non à prendre pour point de départ."
+  ],
+  [
+    "4 · Deux formes d’ordre",
+    "Un arrangement non conforme à nos habitudes est-il une absence de tout ordre ?",
+    "Non : l’ordre attendu manque, mais des rapports physiques ou un ordre différent sont présents. Bergson n’élimine pas le désordre pratique ; il critique sa transformation en absence absolue d’ordre."
+  ],
+  [
+    "5 · Déduction et induction",
+    "En quoi un raisonnement géométrique diffère-t-il d’une prévision sur une personne ?",
+    "Dans la construction géométrique, des conséquences suivent des rapports définis. Une vie concrète évolue et conserve son histoire : ses situations ne sont pas intégralement superposables. Cela n’interdit pas toute inférence ou prédiction."
+  ],
+  [
+    "6 · Distinguer thermodynamique et métaphysique",
+    "La vie contredit-elle le second principe, dans l’argument de Bergson ?",
+    "Non. Il la décrit comme utilisant les conditions physiques pour retarder localement la dissipation et ouvrir des actions ; il interprète philosophiquement cette direction. Ce n’est pas une réfutation des lois thermodynamiques."
+  ],
+  [
+    "7 · L’humain était-il prévu ?",
+    "Comment Bergson concilie-t-il l’accent mis sur la liberté humaine et son refus d’un plan de l’évolution ?",
+    "Le privilège qu’il lui attribue se lit rétrospectivement dans l’ouverture de l’action, sans supposer la forme humaine préexistante. Il admet des lignes divergentes et des accidents ; le privilège lui-même reste une thèse métaphysique."
+  ]
+];
+  function bergsonEvolutionGenesisPanel(){
+    const base=bergsonCorpus[3][6]+'/Chapitre_III';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-genesis-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre III · Alcan, 1908</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-genesis-group><summary>'+safe(title)+'</summary>'+bergsonEvolutionGenesisUnits.slice(from,to).map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const accords=table('Quatre voies de l’accord entre intelligence et matière',['Voie','Sens de l’explication','Statut de l’accord'],[['1 · Esprit réglé sur les choses','Les choses précèdent et modèlent la connaissance','Adaptation dans un seul sens'],['2 · Choses réglées sur l’esprit','L’esprit impose les formes de la connaissance','Les formes sont présupposées'],['3 · Concordance préalable','Les deux termes sont distincts et accordés','Harmonie prise comme prémisse'],['4 · Bergson','Formation réciproque par inversion d’un mouvement commun','Accord à engendrer']],'data-a1-bergson-genesis-accord');
+    const ordres=table('Deux formes d’ordre · non deux substances',['Dimension','Vital (dit voulu)','Géométrique (automatique)'],[['Direction','Tension et création','Détente et extériorisation'],['Caractère','Nouveauté en cours de formation','Détermination des rapports'],['Généralité','Genres et continuité des lignées','Lois et répétitions'],['Exemple','Création d’une œuvre','Propriétés d’une figure'],['Désordre relatif','Ordre automatique là où l’on attend le vital','Ordre voulu là où l’on attend le mécanisme']],'data-a1-bergson-genesis-ordre');
+    return '<div data-a1-bergson-genesis><h4>Suivre les arguments · trente moments</h4><p>Le problème de la connaissance devient génétique : comment l’intelligence et la matière ont-elles acquis des formes qui s’accordent ? Les quatre groupes suivent les articulations du sommaire de 1908 ; les moments, exemples et tableaux sont des outils éditoriaux.</p>'+group('III.1–6 · La méthode : théorie de la vie et théorie de la connaissance',0,6)+group('III.7–14 · Genèse de la matérialité et de l’intelligence',6,14)+accords+group('III.15–21 · Deux formes d’ordre et faux problème du désordre',14,21)+ordres+group('III.22–30 · Création, évolution, individuation et liberté',21,30)+'<h4>Ateliers d’appropriation</h4>'+bergsonEvolutionGenesisLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-genesis-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontations à éprouver</h4><p>Bergson revendique une quatrième voie après la critique de Kant : expliquer la forme commune par une genèse. Le Bergsonisme I et V reprend, dans un autre dispositif conceptuel, la critique des faux problèmes et la différenciation. Le rapprochement avec l’individuation de Simondon et la critique de la généralité abstraite est une piste, non une identité doctrinale. Le texte de Matière et mémoire IV permet de revenir sur la tension, l’extension et la solidarité du corps et de l’esprit.</p><div class="a1matrix-links">'+bergsonLink('author-kant','Kant')+bergsonLink('work-kant','La philosophie critique de Kant')+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1908, p. 203–294</a>. Passages structurants des quatre articulations consultés ; pas de collation exhaustive. Les interprétations cosmologiques, biologiques et de la thermodynamique sont historiquement situées ; les raccords avec les autres auteurs ne remplacent pas la confrontation à leurs textes.</p></div>';
+  }
   function bergsonEvolutionPanel(){
     const base=bergsonCorpus[3][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():r[0]==='II'?bergsonEvolutionDivergencePanel():'')+'</div></details>').join('')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Chapitres I–II approfondis en 43 moments ; chapitres III–IV à approfondir, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
+    return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():r[0]==='II'?bergsonEvolutionDivergencePanel():r[0]==='III'?bergsonEvolutionGenesisPanel():'')+'</div></details>').join('')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Chapitres I–III approfondis en 73 moments ; chapitre IV à approfondir, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -7434,7 +7722,14 @@
     ["L’Évolution créatrice","Intelligence","Une puissance de fabrication et de transposition.","La faculté de fabriquer des instruments et de saisir des rapports conduit au privilège du solide, du découpage et des signes mobiles ; cette genèse ne condamne pas la connaissance scientifique.","II"],
     ["L’Évolution créatrice","Intuition","Une sympathie qui devient réfléchie et désintéressée.","Bergson cherche à prolonger le rapport pratique de l’instinct en attention consciente au devenir singulier. L’intelligence aide cette démarche ; elle ne se confond pas avec la systématisation méthodologique du Bergsonisme de Deleuze.","II"],
     ["L’Évolution créatrice","Conscience","L’écart entre une action possible et celle qui s’accomplit.","La conscience de l’action varie avec l’indétermination et peut s’atténuer dans l’automatisme. Il s’agit du schème métaphysique bergsonien, pas d’une équation neurobiologique.","II"],
-    ["L’Évolution créatrice","Homo faber","L’humain envisagé à travers la fabrication.","Le chapitre II met en avant la production d’instruments, notamment d’outils pour fabriquer des outils, qui transforme les possibilités d’action. Ne pas en faire une exclusivité empirique humaine.","II"]
+    ["L’Évolution créatrice","Homo faber","L’humain envisagé à travers la fabrication.","Le chapitre II met en avant la production d’instruments, notamment d’outils pour fabriquer des outils, qui transforme les possibilités d’action. Ne pas en faire une exclusivité empirique humaine.","II"],
+    ["L’Évolution créatrice","Matérialité","Une direction d’extériorisation et de détermination.","Bergson interprète la matérialité comme inversion ou interruption de la tension créatrice ; la matière ne coïncide pas absolument avec l’espace pur. Ce régime est métaphysique, non une définition physique.","III"],
+    ["L’Évolution créatrice","Spatialité","La tendance vers l’extériorité des parties.","L’espace homogène représente une limite de la spatialisation réciproque de l’intelligence et de la matière. La spatialité concrète n’est pas l’indépendance parfaite des parties.","III"],
+    ["L’Évolution créatrice","Ordre vital","Une cohérence qui se forme en créant.","Le premier ordre se caractérise par tension, liberté et création ; la finalité n’en épuise pas le sens, car une œuvre ou une vie peut engendrer sa forme en avançant.","III"],
+    ["L’Évolution créatrice","Ordre géométrique","Une cohérence de rapports déterminés.","Le second ordre, dit automatique, a pour limite la géométrie. Il se manifeste dans la répétition et la détermination des relations ; il n’est pas une absence d’ordre.","III"],
+    ["L’Évolution créatrice","Désordre","L’absence d’un ordre que l’on attendait.","Bergson analyse le désordre relatif comme la rencontre d’un autre ordre que celui attendu. L’absence de tout ordre devient un pseudo-problème dans sa critique, non une réfutation du hasard scientifique.","III"],
+    ["L’Évolution créatrice","Individuation","La distinction effective de tendances virtuellement mêlées.","La matière contribue à séparer ce qui se compénètre dans la vie, dont la tendance complémentaire à l’association maintient la continuité. Ne pas assimiler cette thèse à l’individuation simondonienne.","III"],
+    ["L’Évolution créatrice","Création","L’action qui produit du nouveau au cours de son progrès.","Bergson oppose la création comme accroissement réel dans la durée à la juxtaposition de choses supposées déjà données. Les interprétations cosmologiques restent spéculatives.","III"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
