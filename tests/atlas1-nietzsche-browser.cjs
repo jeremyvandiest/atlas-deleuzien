@@ -1081,8 +1081,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.equal(await energyRecognition.locator('[data-a1-bergson-energy-recognition-'+suffix+']').count(),expected);
   }
   assert.ok(await energyRecognition.getByRole('link',{name:'Lire le texte original · Alcan, 1919, p. 117–161',exact:true}).isVisible());
-  for(const name of ['Le Bergsonisme · coexistence du passé','Différence et répétition · deuxième synthèse du temps','Cinéma 2 · coexistence de l’actuel et du virtuel']){
-    assert.ok(await energyRecognition.getByRole('link',{name,exact:true}).isVisible());
+  for(const [name,target] of [['Le Bergsonisme · coexistence du passé','work-bergson'],['Différence et répétition · deuxième synthèse du temps','work-dr'],['Cinéma 2 · coexistence de l’actuel et du virtuel','work-cinema']]){
+    const button=energyRecognition.getByRole('button',{name,exact:true});
+    assert.ok(await button.isVisible(),name);
+    assert.equal(await button.getAttribute('onclick'),"go('"+target+"')");
   }
   for(const group of await energyRecognition.locator('[data-a1-bergson-energy-recognition-group]').all()){
     assert.equal(await group.locator('[data-a1-bergson-energy-recognition-unit]').count(),6);
