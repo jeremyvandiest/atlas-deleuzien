@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 107/);
-  assert.match(await corpusAudit.innerText(),/249/);
-  assert.match(await corpusAudit.innerText(),/317 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 131/);
+  assert.match(await corpusAudit.innerText(),/255/);
+  assert.match(await corpusAudit.innerText(),/325 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -747,6 +747,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await durationMap.innerText(),/dilatation temporelle est confirmée expérimentalement/);
   assert.ok(await durationMap.getByRole('link',{name:'Texte intégral · PUF, 1968, numérisation UQAC',exact:true}).isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  const durationOne=durationMap.locator('[data-a1-bergson-duration-one]');
+  await durationOne.locator(':scope > summary').click();
+  assert.equal(await durationOne.locator('[data-a1-bergson-duration-one-frame]').count(),6);
+  assert.equal(await durationOne.locator('[data-a1-bergson-duration-one-model]').count(),3);
+  assert.equal(await durationOne.locator('[data-a1-bergson-duration-one-relation]').count(),3);
+  assert.equal(await durationOne.locator('[data-a1-bergson-duration-one-group]').count(),6);
+  assert.equal(await durationOne.locator('[data-a1-bergson-duration-one-unit]').count(),24);
+  assert.equal(await durationOne.locator('[data-a1-bergson-duration-one-lab]').count(),6);
+  for(const [j,g] of (await durationOne.locator('[data-a1-bergson-duration-one-group]').all()).entries()){
+    assert.equal(await g.locator('[data-a1-bergson-duration-one-unit]').count(),4);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-one-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le chapitre I · Alcan, 1923',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  const lastDurationLab=durationOne.locator('[data-a1-bergson-duration-one-lab]').last();
+  await lastDurationLab.locator(':scope > summary').click();
+  await lastDurationLab.locator('details > summary').click();
+  assert.match(await lastDurationLab.innerText(),/0,882c/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Demi-relativité","Expérience de Michelson–Morley","Référentiel inertiel","Contraction des longueurs","Dilatation temporelle","Synchronisation d’Einstein","Temps coordonné","Transformations de Lorentz"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('Alcan 1923')),name),name);
+  }
+  await durationOne.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
