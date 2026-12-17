@@ -1086,7 +1086,36 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await twoSources.locator('[data-a1-bergson-obligation-unit],[data-a1-bergson-static-unit],[data-a1-bergson-dynamic-unit]').count(),111);
   assert.equal(await twoSources.locator('[data-a1-bergson-obligation-lab],[data-a1-bergson-static-lab],[data-a1-bergson-dynamic-lab]').count(),26);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite','Religion dynamique','Religion mixte','Mysticisme complet','Extase','Nuit obscure','Amour créateur','Recoupement','Optimisme empirique','Survie']]]){
+  // V10.168 : chapitre IV et clôture de la lecture argumentative des Deux Sources.
+  const mechanics=twoSources.locator('[data-a1-bergson-mechanics]');
+  assert.equal(await mechanics.locator('[data-a1-bergson-mechanics-unit]').count(),42);
+  assert.equal(await mechanics.locator('[data-a1-bergson-mechanics-group]').count(),7);
+  assert.equal(await mechanics.locator('[data-a1-bergson-mechanics-lab]').count(),9);
+  assert.equal(await mechanics.locator('[data-a1-bergson-mechanics-politics]').count(),4);
+  assert.equal(await mechanics.locator('[data-a1-bergson-mechanics-law]').count(),3);
+  assert.equal(await mechanics.locator('[data-a1-bergson-mechanics-scale]').count(),4);
+  assert.equal(await twoSources.locator('[data-a1-bergson-sources-synthesis]').count(),4);
+  assert.equal(await twoSources.locator('[data-a1-bergson-sources-thread]').count(),4);
+  assert.ok(await twoSources.locator('[data-a1-bergson-sources-bilan]').isVisible());
+  for(const group of await mechanics.locator('[data-a1-bergson-mechanics-group]').all()){
+    assert.equal(await group.locator('[data-a1-bergson-mechanics-unit]').count(),6);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-mechanics-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre IV · Alcan, 1937'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const mechanicsLab=mechanics.locator('[data-a1-bergson-mechanics-lab]').nth(4);
+  await mechanicsLab.locator(':scope > summary').click();
+  await mechanicsLab.locator('details > summary').click();
+  assert.match(await mechanicsLab.innerText(),/calendrier fatal/);
+  assert.equal(await twoSources.locator('[data-a1-bergson-obligation-unit],[data-a1-bergson-static-unit],[data-a1-bergson-dynamic-unit],[data-a1-bergson-mechanics-unit]').count(),153);
+  assert.equal(await twoSources.locator('[data-a1-bergson-obligation-lab],[data-a1-bergson-static-lab],[data-a1-bergson-dynamic-lab],[data-a1-bergson-mechanics-lab]').count(),35);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite','Religion dynamique','Religion mixte','Mysticisme complet','Extase','Nuit obscure','Amour créateur','Recoupement','Optimisme empirique','Survie','Dimorphisme psychique','Démocratie','Fraternité','Patriotisme','Loi de dichotomie','Loi de double frénésie','Machinisme','Supplément d’âme','Simplicité','Mécanique et mystique']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
