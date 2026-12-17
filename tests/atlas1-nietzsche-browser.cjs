@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 296/);
-  assert.match(await corpusAudit.innerText(),/290/);
-  assert.match(await corpusAudit.innerText(),/375 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 336/);
+  assert.match(await corpusAudit.innerText(),/298/);
+  assert.match(await corpusAudit.innerText(),/385 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -919,6 +919,38 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. VI')),name),name);
   }
   await durationSix.locator(':scope > summary').click();
+  const durationEnd=durationMap.locator('[data-a1-bergson-duration-end]');
+  await durationEnd.locator(':scope > summary').click();
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-frame]').count(),5);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-clock]').count(),5);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-compare]').count(),5);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-concepts]').count(),5);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-cross]').count(),5);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-group]').count(),5);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-unit]').count(),40);
+  assert.equal(await durationEnd.locator('[data-a1-bergson-duration-end-lab]').count(),8);
+  const endGroups=durationEnd.locator('[data-a1-bergson-duration-end-group]');
+  for(const [idx,n] of [4,6,8,6,16].entries()){
+    const g=endGroups.nth(idx);
+    assert.equal(await g.locator('[data-a1-bergson-duration-end-unit]').count(),n);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-end-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le passage original · PUF, numérisation UQAC',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  for(const [idx,answer] of [[2,'4 h accumulées à bord contre 8 h sur Terre'],[5,'3,6 h'],[6,'Centre : 10 h ; bord : 8 h']]){
+    const lab=durationEnd.locator('[data-a1-bergson-duration-end-lab]').nth(idx);
+    await lab.locator(':scope > summary').click();
+    await lab.locator('details > summary').click();
+    assert.ok((await lab.innerText()).includes(answer));
+  }
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Temps propre accumulé","Ligne d’univers inertielle","Mesure accélérométrique","Réciprocité descriptive","Comparaison à la réunion","Disque tournant","Dilatation gravitationnelle des temps","Référentiel local en chute libre","Vieillissement et mesure","Controverse du voyageur"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('appendices I–III')),name),name);
+  }
+  await durationEnd.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
