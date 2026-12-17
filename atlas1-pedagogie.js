@@ -6064,7 +6064,7 @@
     "Pourquoi le comique révèle-t-il une rigidité du vivant et une fonction sociale ?",
     "Automatisme, comique, insensibilité, correction sociale",
     "Comparaison avec la création et les automatismes",
-    "Carte-mère · chapitre I approfondi (36 moments)",
+    "Carte-mère · chapitres I–II approfondis (84 moments)",
     "https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique"
   ],
   [
@@ -13796,7 +13796,19 @@
     ["Le Rire","Imitation mécanique","Un geste répété devient reconnaissable par son uniformité.","Le Rire I, § IV : l’imitation met au jour une régularité susceptible de passer inaperçue dans la mobilité d’une personne.","I"],
     ["Le Rire","Expansion du comique","Des effets s’éclairent par leur parenté avec d’autres effets.","Le Rire I, § V : trois directions à partir d’une image mécanique centrale. Les dérivations analogiques ne sont pas une déduction exhaustive à partir d’une définition.","I"],
     ["Le Rire","Formalisme comique","Le moyen ou la lettre se substitue à la finalité vivante.","Le Rire I, § V : une règle ou une cérémonie peut être perçue comme mécanique quand son application ne tient plus compte de sa fonction.","I"],
-    ["Le Rire","Réification comique","La perception suggère une personne comme un objet.","Le Rire I, § V, troisième direction : l’image d’une chose se superpose à celle d’une personne dans la fiction. Distinguer effet esthétique ponctuel et réduction réelle d’une personne à un objet.","I"]
+    ["Le Rire","Réification comique","La perception suggère une personne comme un objet.","Le Rire I, § V, troisième direction : l’image d’une chose se superpose à celle d’une personne dans la fiction. Distinguer effet esthétique ponctuel et réduction réelle d’une personne à un objet.","I"],
+    ["Le Rire","Ressort comique","Une tendance réapparaît après chaque effort pour la comprimer.","Le Rire II, § I : Bergson transpose le modèle du diable à ressort dans la sphère des idées et des dispositions morales. La répétition du mot en manifeste le rythme.","II"],
+    ["Le Rire","Pantin à ficelles","L’action apparemment libre laisse deviner une dépendance mécanique.","Le Rire II, § I : la mécanique se lit dans le comportement du personnage sans abolir son apparence de vie. Image de comédie, non preuve sur la liberté humaine.","II"],
+    ["Le Rire","Boule de neige comique","Une petite cause déclenche un enchaînement croissant d’événements.","Le Rire II, § I : des incidents s’ajoutent les uns aux autres, ou une suite revient au point de départ. La disproportion manifeste parfois le mécanisme ; elle ne suffit pas à définir le comique.","II"],
+    ["Le Rire","Répétition de situation","Une même configuration d’actions revient dans de nouvelles conditions.","Le Rire II, § I : un ensemble de relations est répété entre les mêmes personnages ou dans un autre milieu. Ne pas confondre avec la simple répétition d’un mot.","II"],
+    ["Le Rire","Inversion comique","Les relations ou rôles d’une situation sont retournés.","Le Rire II, § I–II : le dupeur peut devenir dupe ; une phrase peut aussi être retournée. Le procédé esthétique ne constitue pas toujours une réfutation logique.","II"],
+    ["Le Rire","Interférence de séries","Deux enchaînements indépendants coïncident partiellement.","Le Rire II, § I–II : une situation ou une proposition appelle deux interprétations. Le quiproquo n’est qu’une application ; la coexistence des séries est le principe recherché.","II"],
+    ["Le Rire","Quiproquo","Chaque personnage interprète la rencontre depuis une série différente.","Le Rire II, § I : le public connaît les deux séries dont les personnages n’aperçoivent chacun qu’une partie. L’équivoque rend perceptible leur coïncidence.","II"],
+    ["Le Rire","Comique créé par les mots","L'effet naît des ressources particulières d’une expression linguistique.","Le Rire II, § II : distinguer le comique véhiculé par les paroles et celui produit par leur forme. La traduction peut devoir recréer le procédé.","II"],
+    ["Le Rire","Mot d’esprit","Un trait bref suggère une scène comique.","Le Rire II, § II : Bergson propose de déplier le mot en situation théâtrale pour identifier sa structure ; il s'agit d'une méthode d'analyse.","II"],
+    ["Le Rire","Transposition comique","Une même idée change de registre d’expression.","Le Rire II, § II : la transposition correspond à la répétition de situation sur le plan du langage. Le registre habituel reste implicitement perceptible.","II"],
+    ["Le Rire","Ironie chez Bergson","Présenter le souhaitable comme s’il était effectivement réalisé.","Le Rire II, § II : forme satirique qui rend perceptible l’écart entre idéal et réel. Sens défini dans cet argument, non définition universelle du terme.","II"],
+    ["Le Rire","Humour chez Bergson","Décrire le réel minutieusement comme s’il représentait le souhaitable.","Le Rire II, § II : Bergson oppose cette forme satirique à l’ironie et lui prête une allure quasi scientifique. Il précise que c’est une acception restreinte.","II"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -13856,7 +13868,7 @@
     "67–133",
     "Comment le théâtre met-il en évidence des structures mécaniques dans les événements et les phrases ?",
     "Des jeux de l’enfant au vaudeville ; répétition, inversion et interférence ; comique exprimé ou créé par les mots.",
-    "Carte d’orientation · lecture approfondie à venir",
+    "Approfondi · 48 moments et 10 ateliers",
     "Chapitre_II"
   ],
   [
@@ -14231,6 +14243,496 @@
     "Le premier rend perceptible la rigidité au sein d’une activité vivante ; les deux autres transposent l’image vers la personne et vers la société. La parenté n’est pas une identité des phénomènes."
   ]
 ];
+
+  const bergsonRireSituationGroups=[
+  [
+    "§ I · Des jeux de l’enfant au ressort moral",
+    [
+      [
+        "II.1",
+        "Le théâtre comme grossissement",
+        "Ouverture du chapitre",
+        "Les procédés du comique quotidien deviennent plus distincts dans une comédie qui simplifie et amplifie les actions.",
+        "Une scène isole une répétition qui passerait inaperçue dans la vie ordinaire.",
+        "La construction théâtrale sert de dispositif d’analyse, non d’inventaire exhaustif du rire."
+      ],
+      [
+        "II.2",
+        "Une histoire de nos plaisirs",
+        "Retour aux jeux d’enfant",
+        "Bergson propose de rechercher dans les jeux anciens des schèmes que le plaisir adulte peut retrouver dans une forme plus élaborée.",
+        "Le retour périodique d’un personnage rappelle celui d’un jouet mécanique.",
+        "Hypothèse génétique, pas nécessité d’un souvenir conscient du jouet."
+      ],
+      [
+        "II.3",
+        "La boîte à ressort",
+        "Premier modèle de jeu",
+        "La force comprimée réapparaît chaque fois ; son adversaire réitère son action de suppression. La fantaisie comique transpose cette alternance dans une scène humaine.",
+        "Un personnage fictif relance toujours le même sujet de conversation qu’un autre tente d’écarter.",
+        "La répétition seule ne suffit pas : on doit pouvoir percevoir les tendances antagonistes."
+      ],
+      [
+        "II.4",
+        "Du matériel au moral",
+        "Ressort de la parole",
+        "La mécanique extérieure devient schème invisible lorsque la force qui revient est une idée ou une disposition de caractère.",
+        "Un personnage ramène toute discussion à son projet malgré les réponses qui changent.",
+        "Une analogie rend perceptible la structure de l’action, sans transformer la pensée littéralement en ressort."
+      ],
+      [
+        "II.5",
+        "La formule répétée",
+        "Tartuffe et Les Fourberies de Scapin",
+        "Une formule revient parce qu’elle exprime une idée fixe. Le public perçoit à travers les mots la pression et le relâchement d’une disposition.",
+        "Dans une comédie fictive, la question du prix revient chaque fois qu’un personnage évoque un problème différent.",
+        "La répétition d’un mot au théâtre peut exprimer un mécanisme moral, et ne constitue pas toujours un comique créé par les mots."
+      ],
+      [
+        "II.6",
+        "Le conflit intérieur",
+        "Alceste et Oronte, Le Misanthrope",
+        "Le ressort peut apparaître entre deux tendances d’un même personnage : la franchise qui veut éclater et la retenue qui la comprime.",
+        "Un comédien commence plusieurs fois une critique qu’il interrompt par politesse.",
+        "Un conflit de sentiments qui se transforme harmonieusement peut être sérieux ; l’oscillation figée fait ici la différence."
+      ]
+    ]
+  ],
+  [
+    "§ I · Marionnette, boule de neige et retour circulaire",
+    [
+      [
+        "II.7",
+        "Les fils du pantin",
+        "Deuxième modèle de jeu",
+        "Un personnage croit agir librement tandis que le spectateur perçoit l’agencement extérieur qui oriente ses actions.",
+        "Dans une fiction, un personnage pense avoir choisi sa destination alors qu’un partenaire a organisé toutes ses rencontres.",
+        "Le ressort figure le retour d’une tendance ; le pantin rend perceptible la dépendance de l’action."
+      ],
+      [
+        "II.8",
+        "Le point de vue du spectateur",
+        "Théâtre et complicité",
+        "Le public peut partager le regard de celui qui manipule la scène ou simplement percevoir le dispositif dans son ensemble.",
+        "Le public connaît le plan d’un personnage alors que l’autre l’ignore.",
+        "La complicité avec le manipulateur n’est pas indispensable à l’effet et ne légitime pas la manipulation réelle."
+      ],
+      [
+        "II.9",
+        "Liberté visible et nécessité",
+        "Du sérieux au comique",
+        "Bergson oppose ici l’action qui mûrit à l’impression d’une action dirigée comme par des ficelles étrangères à elle.",
+        "Un personnage paraît choisir mais suit toujours le même enchaînement préprogrammé.",
+        "Image de la liberté et de son contraire dans une scène, non preuve métaphysique en faveur ou à l’encontre du libre arbitre."
+      ],
+      [
+        "II.10",
+        "La boule de neige",
+        "Troisième modèle de jeu",
+        "Un événement infime entraîne un autre événement, puis un autre ; chaque étape augmente l’effet de la première.",
+        "Un petit malentendu de calendrier entraîne dans une fiction plusieurs rendez-vous contradictoires.",
+        "Le caractère disproportionné du résultat n’est pas la cause du comique à lui seul."
+      ],
+      [
+        "II.11",
+        "Le circuit qui se referme",
+        "Variantes du modèle",
+        "Une combinaison devient encore plus perceptible lorsque toutes les péripéties ramènent involontairement au point de départ.",
+        "Une quête d’un document conduit un personnage à l’endroit où il l’avait rangé.",
+        "Un déplacement vain peut être tragique ou pénible ; c’est l’agencement mécanique qui doit être reconnu."
+      ],
+      [
+        "II.12",
+        "La limite de la disproportion",
+        "Discussion de Kant",
+        "Bergson observe que l’effet peut être énorme à partir d’une petite cause, ou minime après un grand effort. Il cherche donc une structure commune que la disproportion révèle.",
+        "Comparer une cascade de quiproquos et un long parcours ramenant à son point de départ.",
+        "La discussion de Kant par Bergson n’épuise pas l’esthétique kantienne ; ne pas assimiler cette lecture au texte original."
+      ]
+    ]
+  ],
+  [
+    "§ I · Déduire les procédés de la situation",
+    [
+      [
+        "II.13",
+        "La distraction des événements",
+        "Après les trois images de jeu",
+        "Le déroulement d’événements peut paraître manquer de souplesse comme un personnage distrait : la fantaisie lui prête l'allure d’un circuit rigide.",
+        "Un même rendez-vous manqué se reproduit dans des contextes différents d’une pièce.",
+        "Il s’agit d’une analogie de la vie sociale, non d’une conscience littérale des événements."
+      ],
+      [
+        "II.14",
+        "Trois caractères du vivant",
+        "Passage à la déduction",
+        "Bergson isole trois caractères extérieurs du vivant : changement continu, irréversibilité et individualité d’une série de phénomènes. Le théâtre les prend à contrepied.",
+        "Un parcours singulier s’oppose à une scène que l’on peut reproduire, inverser ou recouper.",
+        "Description extérieure ou apparente, non définition biologique universelle."
+      ],
+      [
+        "II.15",
+        "La répétition de situations",
+        "Premier procédé",
+        "Un ensemble de relations et d’actions revient tout entier alors que les circonstances ou les personnages ont changé.",
+        "Deux groupes de personnages rejouent les mêmes négociations avec des objets différents.",
+        "Répéter une situation est différent de répéter simplement une phrase."
+      ],
+      [
+        "II.16",
+        "La transposition entre groupes",
+        "Variations de la répétition",
+        "Une même relation entre personnages peut être transportée d’un milieu social à un autre, en modifiant le ton qui l’exprime.",
+        "Une scène de rivalité entre cadres est rejouée sous la forme d’un désaccord entre assistants.",
+        "L’effet porte sur la structure conservée et la différence du milieu, non sur la prétendue infériorité d’un groupe."
+      ],
+      [
+        "II.17",
+        "Construction et caractère",
+        "Comparaison de deux comédies",
+        "Bergson distingue des coïncidences préparées par le dramaturge et des situations qui se renouvellent du fait des orientations durables des personnages.",
+        "Un rendez-vous se reproduit par hasard dans une farce, ou parce qu’un personnage ne change jamais d’idée.",
+        "Bergson caractérise des tendances théâtrales ; ne pas transformer la distinction historique en règle absolue."
+      ],
+      [
+        "II.18",
+        "L’inversion des rôles",
+        "Deuxième procédé",
+        "Le développement d’une situation s’obtient en retournant la distribution de ses fonctions, notamment quand un personnage devient la cible de son propre dispositif.",
+        "Un organisateur d’épreuve théâtrale se retrouve soumis à la règle qu’il venait d’inventer.",
+        "Le monde renversé peut être perceptible même si la situation initiale n’est pas jouée."
+      ]
+    ]
+  ],
+  [
+    "§ I · L’interférence de séries indépendantes",
+    [
+      [
+        "II.19",
+        "Le modèle d’inversion reconnue",
+        "Le dupeur dupé",
+        "La répétition culturelle d’un type scénique permet à une nouvelle occurrence de faire écho à d’autres exemples. Le rire se propage par la reconnaissance du modèle.",
+        "Le personnage qui voulait démasquer autrui révèle sa propre erreur.",
+        "Une catégorie de comédie est une construction culturelle, non une catégorie transcendantale au sens kantien."
+      ],
+      [
+        "II.20",
+        "Deux histoires se rencontrent",
+        "Troisième procédé",
+        "Une situation devient lisible à la fois dans deux enchaînements distincts qui se croisent sans fusionner.",
+        "Un colis attendu par deux personnages différents arrive au même endroit et chacun l’interprète depuis son propre récit.",
+        "L’interférence ne suppose pas que les deux chaînes aient la même cause."
+      ],
+      [
+        "II.21",
+        "Le quiproquo",
+        "Différence des savoirs",
+        "Les personnages connaissent chacun une seule série alors que le public a accès aux deux ; une parole peut ainsi prendre deux sens distincts.",
+        "Deux personnes parlent chacune d’un voyage différent tout en pensant se comprendre.",
+        "Le quiproquo n’est pas une simple ignorance du public : il suppose une asymétrie d’information construite."
+      ],
+      [
+        "II.22",
+        "Équivoque et mécanisme",
+        "Le rôle de la fausse menace",
+        "L’équivoque rend l’interférence perceptible quand le dramaturge maintient leur coïncidence malgré les indices susceptibles de les séparer.",
+        "Une série de répliques semble sur le point de révéler le malentendu, mais le détour suivant le prolonge.",
+        "La contradiction intellectuelle est un effet de l’arrangement, pas nécessairement son principe."
+      ],
+      [
+        "II.23",
+        "Au-delà du quiproquo",
+        "Autres intersections de séries",
+        "Des événements éloignés dans le temps ou une scène jouée à l’intérieur d’une autre peuvent interférer sans impliquer toujours un malentendu.",
+        "Un touriste rejoue malgré lui les étapes d’un récit historique connu du public.",
+        "Le quiproquo est un cas particulier du principe plus général, pas sa définition complète."
+      ],
+      [
+        "II.24",
+        "Bilan des situations",
+        "Fin du § I",
+        "Répétition, inversion et interférence sont trois façons de faire apparaître des relations mécaniques dans des formes où l’on attend la continuité d’une vie.",
+        "Comparer les trois opérations sur une même situation théâtrale fictive.",
+        "La comédie de situation prépare la comédie de caractère sans s’y réduire."
+      ]
+    ]
+  ],
+  [
+    "§ II · Faire parler le langage lui-même",
+    [
+      [
+        "II.25",
+        "Deux comiques de mots",
+        "Ouverture du § II",
+        "Bergson distingue l’effet comique dont les mots sont le support de celui qui dépend de la structure singulière des mots ou des tours de langue.",
+        "Un récit drôle peut se traduire ; un jeu sur deux sens d’un mot doit parfois être recréé.",
+        "Possibilité de traduction relative, non critère mécanique de valeur."
+      ],
+      [
+        "II.26",
+        "Comique et spirituel",
+        "Distinction de la cible",
+        "Bergson distingue le mot qui fait rire de celui qui le prononce et celui par lequel on est invité à rire d’une personne ou d’une idée visée.",
+        "Un personnage révèle involontairement sa rigidité ; un interlocuteur invente un trait qui la met en relief.",
+        "Le mot d’esprit peut aussi prendre pour cible des conventions ou le sens commun."
+      ],
+      [
+        "II.27",
+        "Penser dramatiquement",
+        "Les deux sens de l’esprit",
+        "Au sens large, l’esprit anime les idées comme des acteurs ; au sens plus étroit qui intéresse le rire, il esquisse une petite scène comique.",
+        "Dans un dialogue inventé, deux arguments sont traités comme deux personnages qui se répondent.",
+        "Esprit ici signifie disposition à produire des traits, et non une substance immatérielle."
+      ],
+      [
+        "II.28",
+        "Le jeu des idées",
+        "Poète et homme d’esprit",
+        "Bergson distingue l’engagement de la personnalité dans la création dramatique ou poétique et un jeu intellectuel dans lequel les idées conversent librement.",
+        "Un poète compose une scène éprouvée ; un trait d’esprit en suggère seulement le conflit.",
+        "Typologie esthétique du texte, non définition exhaustive du poète."
+      ],
+      [
+        "II.29",
+        "Déplier le trait",
+        "Analyse du mot d’esprit",
+        "Pour retrouver le procédé, Bergson propose de développer le trait en une scène plus ample, puis de reconnaître le modèle comique de cette scène.",
+        "Un jeu sur une comparaison de deux personnes est développé en situation théâtrale.",
+        "Le passage du mot à la scène est une méthode d’analyse et non la condition réelle de production de chaque plaisanterie."
+      ],
+      [
+        "II.30",
+        "Retourner une phrase contre elle-même",
+        "Le piège du langage",
+        "L’homme d’esprit prolonge parfois la formule d’autrui jusqu’à révéler une conséquence contraire à l’intention du locuteur.",
+        "Une formule administrative trop générale est appliquée à l’institution qui l’a émise.",
+        "Ce modèle d’inversion est fréquent, mais Bergson reconnaît d’autres types de mots d’esprit."
+      ]
+    ]
+  ],
+  [
+    "§ II · Formules figées et métaphores",
+    [
+      [
+        "II.31",
+        "La formule toute prête",
+        "Raideur linguistique",
+        "Des expressions consacrées facilitent le discours ; un personnage paraît automatique lorsque ces expressions continuent de fonctionner indépendamment de ce qu’il veut dire.",
+        "Une formule de félicitations est employée par habitude dans un contexte où elle ne convient plus.",
+        "L’existence de locutions usuelles n’est pas en elle-même un défaut."
+      ],
+      [
+        "II.32",
+        "L’insertion absurde",
+        "Moule et contenu",
+        "Une idée incompatible avec une tournure bien connue fait soudain percevoir l’automatisme de cette tournure.",
+        "Un personnage déclare solennellement qu’un parapluie est le plus heureux instant de sa journée.",
+        "L’absurdité manifeste le moule ; une phrase absurde isolée n’est pas nécessairement comique."
+      ],
+      [
+        "II.33",
+        "Contamination entre moules",
+        "Phrases imbriquées",
+        "Deux expressions familières peuvent s’emboîter de façon inadaptée et produire une phrase dont la syntaxe familière masque brièvement l’incohérence.",
+        "Un personnage mélange deux proverbes fictifs qui ne portent pas sur le même sujet.",
+        "Le langage paraît fonctionner d’après des formules antérieures plutôt que selon la pensée présente."
+      ],
+      [
+        "II.34",
+        "Le sens figuré",
+        "Transfert de l’attention",
+        "Bergson étend le déplacement du moral vers le physique à l’usage des mots : donner une présence matérielle à une expression habituellement figurée déplace la perception.",
+        "Un personnage qui traite une idée de lumineuse reçoit une réponse à propos de l’éclairage.",
+        "La présence d’une métaphore n’est pas en soi comique ; son actualisation littérale peut l’être."
+      ],
+      [
+        "II.35",
+        "Faire revivre concrètement une image",
+        "Ressort du trait",
+        "La réponse peut renforcer un élément matériel oublié d’une métaphore par un registre lexical concret.",
+        "Une personne dit qu’un rival court après les idées ; une réplique évoque un classement de course.",
+        "La métaphore n’est pas dévalorisée : elle peut aussi révéler très justement une relation."
+      ],
+      [
+        "II.36",
+        "De la scène au mot",
+        "Transition vers les transformations",
+        "Les opérations mises au jour dans la comédie de situations peuvent agir sur les relations entre mots et idées.",
+        "L’inversion d’une relation dans un dialogue devient l’inversion d’une construction verbale.",
+        "La correspondance est structurale ; les procédés de langue possèdent leurs contraintes propres."
+      ]
+    ]
+  ],
+  [
+    "§ II · Inversion, interférence et transposition verbales",
+    [
+      [
+        "II.37",
+        "Trois opérations de propositions",
+        "Transformation des séries",
+        "Le renversement, le croisement de sens et le transfert de registre prolongent, dans le langage, la mécanique des séries d’événements.",
+        "Une phrase peut être retournée, comprise de deux façons ou transposée dans un autre ton.",
+        "Ne pas confondre répétition scénique et transposition verbale, qui lui correspond dans ce passage."
+      ],
+      [
+        "II.38",
+        "Inverser une proposition",
+        "Retourner les termes",
+        "Une réplique redispose la relation contenue dans une phrase pour renverser sa direction tout en conservant une apparence de sens.",
+        "Un personnage accusé de gêner un visiteur répond comme si le visiteur avait choisi d’être gêné.",
+        "Le retournement peut être un jeu spirituel, pas nécessairement une réfutation valable."
+      ],
+      [
+        "II.39",
+        "Deux sens dans une phrase",
+        "Interférence verbale",
+        "Le même énoncé peut se rapporter à deux ensembles d’idées indépendants, que le dialogue superpose.",
+        "Dans un sketch sur l’informatique et la cuisine, le mot menu peut être lu selon deux contextes.",
+        "La polysémie devient comique quand le croisement des systèmes est mis en évidence."
+      ],
+      [
+        "II.40",
+        "Calembour et jeu de mots",
+        "Sons et significations",
+        "Bergson différencie l’apparente identité phonétique de deux formulations et le véritable recouvrement de sens dans les mêmes mots.",
+        "Une homophonie rapproche deux mots distincts ; un mot polysémique demeure identique.",
+        "Bergson exprime aussi une préférence esthétique ; son classement ne s’impose pas à tous les genres de comédie."
+      ],
+      [
+        "II.41",
+        "Métaphore et jeu verbal",
+        "Accord ou relâchement",
+        "L’image poétique peut faire découvrir une relation précise ; le jeu de mots peut au contraire attirer l’attention sur une combinaison verbale devenue autonome.",
+        "Distinguer une métaphore qui éclaire une expérience d’un rapprochement qui joue de l’ambiguïté d’un signe.",
+        "La frontière peut être nuancée ; beauté d’une image et effet comique ne sont pas des catégories exclusives."
+      ],
+      [
+        "II.42",
+        "La transposition",
+        "Le changement de ton",
+        "Une idée est transportée dans un registre différent de celui auquel l’usage l’associe, tout en conservant une organisation reconnaissable.",
+        "Décrire la perte d’une chaussette dans le ton d’un compte rendu diplomatique.",
+        "L’effet dépend de la différence de registre et de la reconnaissance du premier, pas seulement d’un vocabulaire rare."
+      ]
+    ]
+  ],
+  [
+    "§ II · Du changement de ton à l’ironie et à l’humour",
+    [
+      [
+        "II.43",
+        "La parodie",
+        "Du solennel vers le familier",
+        "Lorsque le langage familier exprime ce qui reçoit normalement un ton élevé, la différence de registre rend visible une convention expressive.",
+        "Une louange de cérémonie est reformulée comme un commentaire très ordinaire.",
+        "La parodie n’est pas nécessairement une attaque de la personne parodiée."
+      ],
+      [
+        "II.44",
+        "La transposition inverse",
+        "Du familier vers le solennel",
+        "Une part insignifiante de la vie ordinaire peut être décrite dans le registre des grandes épopées ou d’une gravité excessive.",
+        "Une panne d'agrafeuse est racontée comme un événement historique majeur.",
+        "L’exagération révèle la transposition ; elle n’explique pas tous les effets comiques."
+      ],
+      [
+        "II.45",
+        "Grandeur et valeur",
+        "Deux axes de transposition",
+        "Le contraste peut concerner l’importance des événements ou la valeur morale attribuée aux actions. Décrire une conduite basse dans un registre distingué rend perceptible l’écart.",
+        "Un récit fictif décrit un acte d’égoïsme comme une procédure de gestion admirable.",
+        "Le changement de ton peut faire apparaître la critique ; il n’implique pas que l’acte décrit soit approuvé."
+      ],
+      [
+        "II.46",
+        "Ironie au sens de Bergson",
+        "Du devoir-être vers le réel",
+        "L’ironie énonce ce qui devrait être comme si c’était effectivement le cas ; elle rend perceptible l’écart avec la situation donnée.",
+        "Face à une attente interminable, un personnage proclame que le service respecte admirablement le temps de chacun.",
+        "Ce sens restreint de l’ironie appartient à la typologie de Bergson et n’épuise pas toutes les définitions de l’ironie."
+      ],
+      [
+        "II.47",
+        "Humour au sens de Bergson",
+        "Du réel vers le devoir-être",
+        "L’humour décrit minutieusement ce qui est comme s’il correspondait à ce qui devrait être, parfois avec un registre pseudo-scientifique ; l’écart peut devenir satirique.",
+        "Un narrateur décrit froidement un système absurde de réunions comme une organisation exemplaire.",
+        "Ne pas identifier tout humour à ce dispositif : Bergson annonce une acception restreinte."
+      ],
+      [
+        "II.48",
+        "Langage, profession et caractère",
+        "Conclusion du chapitre",
+        "Le vocabulaire professionnel peut migrer dans des relations étrangères à sa fonction ; la rigidité du langage évoque alors une disposition plus profonde du locuteur. Le chapitre III prendra ce problème pour objet.",
+        "Un personnage décrit une amitié en termes de bilan comptable.",
+        "Le comique de mots peut traduire un caractère sans que les deux catégories coïncident toujours."
+      ]
+    ]
+  ]
+];
+  const bergsonRireSituationLabs=[
+  [
+    "Identifier un ressort moral",
+    "Un personnage répète une phrase. Quel détail permet de reconnaître le ressort ?",
+    "Elle revient après chaque objection qui devait transformer sa position : le public perçoit une tendance comprimée puis réaffirmée, plutôt qu’une simple récurrence de sons."
+  ],
+  [
+    "Deux façons de voir une scène",
+    "Pourquoi le pantin est-il différent du ressort ?",
+    "Dans le premier, l’impression de liberté coexiste avec la perception d’une dépendance ; dans le second, une force réapparaît après chaque effort pour la comprimer."
+  ],
+  [
+    "Effet disproportionné et mécanisme",
+    "Un incident minuscule déclenche une cascade de péripéties. Qu’est-ce qui peut faire rire ?",
+    "Le dispositif de propagation, perceptible comme mécanique, et non sa seule disproportion. La même disproportion peut exister dans un événement douloureux."
+  ],
+  [
+    "Reconnaître les trois procédés",
+    "Associer répétition, inversion, interférence à trois variations d’une scène de rendez-vous.",
+    "Répétition : la même rencontre manque dans plusieurs circonstances. Inversion : l’organisateur qui faisait attendre les autres doit attendre à son tour. Interférence : deux personnes ayant des rendez-vous différents se croisent et interprètent les répliques de deux manières."
+  ],
+  [
+    "Quiproquo et public",
+    "Pourquoi la coïncidence doit-elle sembler pouvoir disparaître à tout moment ?",
+    "Elle rend simultanément perceptibles les deux séries indépendantes et la fragilité de leur jonction ; ce mécanisme donne au public davantage qu’une simple juxtaposition de deux sens."
+  ],
+  [
+    "Support ou création verbale ?",
+    "Une scène drôle traduite perd-elle nécessairement son effet ?",
+    "Non. Le comique exprimé par les mots peut passer en traduction. Un effet créé par les particularités d’une expression peut demander une transposition inventive."
+  ],
+  [
+    "Déplier un mot d’esprit",
+    "Transformer un trait fondé sur la métaphore du poids d’une idée en petite scène.",
+    "Une idée qui pèse sur un personnage devient une charge dont il tente de se débarrasser. La scène fait apparaître le déplacement du figuré vers le concret ; cela explique le procédé sans épuiser la richesse de la phrase."
+  ],
+  [
+    "Inversion, interférence, transposition",
+    "Quelles opérations verbales correspondent aux trois opérations sur les situations ?",
+    "L’inversion retourne la relation ; l’interférence superpose des systèmes de sens ; la transposition fait passer l’idée dans un autre registre. Bergson rapproche cette dernière de la répétition scénique."
+  ],
+  [
+    "Parodie et amplification",
+    "Pourquoi raconter le déplacement d’une tasse en style épique peut-il être comique ?",
+    "Le registre solennel a été appliqué à une action familière qui semble disproportionnée à ce registre ; c’est la transposition inverse de la parodie du solennel en familier."
+  ],
+  [
+    "Ironie et humour",
+    "Distinguer ces deux orientations dans l’acception particulière de Bergson.",
+    "L’ironie présente le souhaitable comme effectif ; l’humour décrit minutieusement l’effectif comme souhaitable. Les deux rendent sensible l’écart réel-idéal, sans constituer des définitions universelles."
+  ]
+];
+  function bergsonRireSituationPanel(table,ext){
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-rire-situation-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Chapitre_II','Lire le chapitre II · Alcan, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-rire-situation-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const original=table("Les deux sections originales du chapitre II",["Section","Question","Repères Atlas"],[["§ I","Comment des jeux mécaniques donnent-ils leur structure aux situations comiques ?","II.1–24"],["§ II","Comment les opérations passent-elles des événements aux propositions ?","II.25–48"]],"data-a1-bergson-rire-situation-original");
+    const models=table("Trois modèles de jeux",["Modèle","Dynamique","Transfert dans la comédie"],[["Diable à ressort","Retour d’une force que l’on comprime","L’idée fixe se réaffirme malgré l’objection ; un conflit intérieur peut présenter le même rythme."],["Pantin à ficelles","Dépendance invisible","Une action apparemment libre paraît dirigée de l’extérieur."],["Boule de neige","Propagation croissante ou retour circulaire","Les incidents s’entraînent ou ramènent involontairement au point de départ."]],"data-a1-bergson-rire-situation-models");
+    const operations=table("Du caractère extérieur du vivant à son contrepied",["Caractère apparent du vivant","Opération scénique","Exemple fictif"],[["Changement continu","Répétition","La même configuration se reproduit dans des contextes nouveaux."],["Irréversibilité","Inversion","Les rôles du juge et de la personne jugée se retournent dans une scène."],["Individualité d’une série","Interférence de séries indépendantes","Deux rendez-vous distincts coïncident et rendent possibles deux interprétations."]],"data-a1-bergson-rire-situation-operations");
+    const quiproquo=table("Construire un quiproquo sans réduire l’interférence au malentendu",["Plan","Ce qui se passe","Ce que le public sait"],[["Série A","Un personnage vient pour déposer une lettre.","Il connaît le motif A."],["Série B","Un autre vient pour chercher un colis.","Il connaît le motif B."],["Intersection","Les deux personnages interprètent les répliques communes depuis leur propre situation.","Il perçoit les deux chaînes indépendantes et leur coïncidence."],["Tension","Un détail risque de dissocier les deux séries ; la coïncidence se rétablit provisoirement.","Il voit le fonctionnement de la construction, au-delà de l’équivoque."]],"data-a1-bergson-rire-situation-quiproquo");
+    const language=table("Du comique exprimé par des mots au comique créé par les mots",["Effet","Procédé","Question de traduction"],[["Récit d’une scène drôle","Les mots transmettent la situation.","Une autre langue peut conserver le principe du comique."],["Moule verbal devenu apparent","Un contenu inadapté révèle une expression toute prête.","La formule particulière demande parfois une adaptation."],["Passage du figuré au propre","Une métaphore est brusquement rendue matérielle.","Le registre métaphorique doit être reconnaissable."],["Inversion","Les termes d’une proposition échangent leur relation.","Le retournement peut être transposable."],["Interférence","Une phrase se rapporte à deux systèmes d’idées.","La polysémie ou l’homophonie peut rendre la traduction difficile."],["Transposition","Une idée passe dans un autre ton.","Il faut recréer l’écart entre les registres."]],"data-a1-bergson-rire-situation-language");
+    const satire=table("Transpositions du ton et du rapport réel-idéal",["Opération","Direction","Exemple fictif"],[["Parodie","Solennel → familier","Une proclamation est reformulée comme un commentaire domestique."],["Amplification héroï-comique","Familier → solennel","Le récit de la perte d’une tasse prend le ton d’une épopée."],["Ironie (sens restreint)","Ce qui devrait être présenté comme ce qui est","Un personnage loue l’excellence d’un service dont les retards sont visibles."],["Humour (sens restreint)","Ce qui est décrit comme ce qui devrait être","Un narrateur inventorie précisément les absurdités d’un service comme si elles réalisaient la norme."]],"data-a1-bergson-rire-situation-satire");
+    return '<div data-a1-bergson-rire-situation><h4>Découvrir · le mécanisme des événements et des phrases</h4><p>Une scène peut rester vraisemblable tout en laissant percevoir une construction mécanique. Bergson part des jeux de l’enfant, puis recherche les opérations par lesquelles les situations et les propositions prennent cette apparence. Les deux sections sont originales ; les huit groupes, les 48 moments et les exemples fictifs sont élaborés pour Atlas.</p>'+original+models+bergsonRireSituationGroups.slice(0,2).map(group).join('')+operations+bergsonRireSituationGroups.slice(2,3).map(group).join('')+quiproquo+bergsonRireSituationGroups.slice(3,4).map(group).join('')+language+bergsonRireSituationGroups.slice(4,7).map(group).join('')+satire+bergsonRireSituationGroups.slice(7).map(group).join('')+'<h4>Ateliers d’appropriation</h4>'+bergsonRireSituationLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-situation-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext('Chapitre_II','Alcan 1938, p. 67–133')+' ; lecture argumentative des deux sections, non annotation exhaustive de chaque paragraphe. Le rire comme correction sera nuancé au chapitre III. Le débat avec Kant est présenté comme une discussion bergsonienne, non comme une lecture intégrale vérifiée de Kant. Ironie et humour sont définis ici dans l’acception particulière de Bergson. Aucun rapprochement nouveau avec Deleuze n’est déclaré vérifié.</p></div>';
+  }
   function bergsonRirePanel(){
     const base=bergsonCorpus[2][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
@@ -14243,7 +14745,7 @@
     const branches=table("Les trois directions du § V",["Direction","Du modèle aux effets","Exemple"],[["I · Raideur appliquée sur la vie","Mécanisme vivant → cadre rigide, déguisement, cérémonie, règlement.","Une procédure s’applique malgré la disparition de son objet."],["II · Forme prioritaire sur le fond","Physique qui détourne du moral → lettre contre esprit, moyen contre fin.","Un discours solennel est interrompu par un incident de costume."],["III · Personne qui évoque une chose","La mécanique suggérée devient image de l’objet.","Un dessin animé fait agir un personnage comme un ressort."]],"data-a1-bergson-rire-branches");
     const cross=table("Une même question, des problèmes différents",["Texte","Problème de l’automatisme","Ne pas confondre"],[["Ravaisson · De l’habitude","Comment une activité devient-elle une disposition et une spontanéité ?","L’acquis peut accomplir un acte avec aisance."],["Bergson · Matière et mémoire II","Comment le corps constitue-t-il des mécanismes qui répondent aux situations ?","Mémoire-habitude et souvenir singulier sont distingués."],["Bergson · Le Rire I","Quand la rigidité d’une action devient-elle comique pour un regard social ?","L’habitude adaptée n’est pas condamnée ; une théorie du comique ne constitue pas un jugement moral universel."]],"data-a1-bergson-rire-cross");
     const first='<h4>Découvrir · quand l’habitude ne répond plus au présent</h4><p>Un mouvement attendu devient risible dans une scène fictive lorsque le personnage continue à l’accomplir comme si rien n’avait changé. Bergson suit cette impression dans les gestes, les visages, les caractères et les formes sociales. La formule qui rapproche le vivant et le mécanique est un foyer d’analyse, non une définition suffisante de tous les rires.</p>'+original+observations+bergsonRireGroups.slice(0,1).map(group).join('')+process+bergsonRireGroups.slice(1,4).map(group).join('')+branches+bergsonRireGroups.slice(4).map(group).join('')+cross+'<h4>Ateliers d’appropriation</h4>'+bergsonRireLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p><b>Précaution :</b> certains exemples de l’édition portent les préjugés corporels et raciaux de leur époque. Nous ne les reconduisons pas comme des exemples légitimes du rire. Bergson lui-même précise au chapitre III que la correction par le rire peut frapper injustement. Les cas fictifs Atlas éclairent les procédés sans ériger la singularité d’une personne en défaut.</p><p>Sources : '+ext('Chapitre_I','Alcan 1938, p. 1–66')+' ; les cinq sections sont celles de Bergson ; les 36 identifiants sont un découpage éditorial, non des paragraphes originaux.</p>';
-    return '<div data-a1-bergson-rire><h4>Carte-mère · de la raideur du geste à la fonction sociale</h4><p>Les trois articles de 1899 réunis en volume en 1900 étudient le rire suscité par le comique ; la préface de janvier 1924 explicite une méthode attentive aux procédés générateurs des effets plutôt qu’aux seules définitions générales. '+ext('Texte_entier','Lire la préface et le texte intégral · Alcan, 1938')+'.</p>'+table('Les trois chapitres originaux',['Chapitre','Passage','Pages','Question'],bergsonRireMap.map(r=>r.slice(0,4)),'data-a1-bergson-rire-map')+bergsonRireMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[5])+'</p><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Progression :</b> '+safe(r[4])+'</p><p>'+ext(r[6],'Lire le chapitre original · Alcan, 1938')+'</p>'+(r[0]==='I'?first:'')+'</div></details>').join('')+'<p>Le chapitre I est approfondi. Les chapitres II–III et l’appendice méthodologique restent à approfondir. Les rapprochements internes aux textes de Bergson et à Ravaisson sont des confrontations de problèmes, non des filiations nouvelles attribuées à Deleuze.</p></div>';
+    return '<div data-a1-bergson-rire><h4>Carte-mère · de la raideur du geste à la fonction sociale</h4><p>Les trois articles de 1899 réunis en volume en 1900 étudient le rire suscité par le comique ; la préface de janvier 1924 explicite une méthode attentive aux procédés générateurs des effets plutôt qu’aux seules définitions générales. '+ext('Texte_entier','Lire la préface et le texte intégral · Alcan, 1938')+'.</p>'+table('Les trois chapitres originaux',['Chapitre','Passage','Pages','Question'],bergsonRireMap.map(r=>r.slice(0,4)),'data-a1-bergson-rire-map')+bergsonRireMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[5])+'</p><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Progression :</b> '+safe(r[4])+'</p><p>'+ext(r[6],'Lire le chapitre original · Alcan, 1938')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonRireSituationPanel(table,ext):'')+'</div></details>').join('')+'<p>Les chapitres I et II sont approfondis (84 moments et 18 ateliers). Le chapitre III et l’appendice méthodologique restent à approfondir. Les rapprochements internes aux textes de Bergson et à Ravaisson sont des confrontations de problèmes, non des filiations nouvelles attribuées à Deleuze.</p></div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
