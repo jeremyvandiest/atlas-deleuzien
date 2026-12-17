@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère · chapitre I approfondi (24 moments, 6 ateliers) ; cinq chapitres et compléments à approfondir",
+    "Carte-mère · chapitres I–II approfondis (48 moments, 12 ateliers) ; quatre chapitres et compléments à approfondir",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -13986,6 +13986,57 @@
     }
   }
   registerBergsonDurationOneGloss();
+  const bergsonDurationTwoGloss=[
+  [
+    "Relativité complète",
+    "Aucun repos privilégié dans les relations entre systèmes inertiels.",
+    "Bergson désigne le passage à la réciprocité einsteinienne, sans changement des transformations étudiées au chapitre précédent. Sa lecture du temps unique reste une thèse philosophique distincte."
+  ],
+  [
+    "Réciprocité du déplacement",
+    "Attribuer la variation de distance à la relation entre les corps.",
+    "Un déplacement entre deux systèmes ne désigne pas par lui-même un repos absolu. Distinguer cette symétrie de la comparaison des temps propres de trajectoires distinctes."
+  ],
+  [
+    "Mouvement absolu vécu",
+    "Le mouvement ressenti comme acte accompli.",
+    "Chez Bergson, cet absolu qualifie l’accès intérieur à l’action et ne signifie pas une vitesse absolue au sens de la physique. L’extension de la notion à la matière est présentée comme conjecturale."
+  ],
+  [
+    "Accélération propre",
+    "Une grandeur locale mesurée par un accéléromètre idéal.",
+    "Repère physique moderne : un changement de référentiel peut modifier une accélération coordonnée, mais ne transforme pas arbitrairement l’accélération propre d’une trajectoire en zéro. Ne pas surinterpréter la lecture bergsonienne de la relativité générale."
+  ],
+  [
+    "Découpage perceptif",
+    "Délimiter des objets en fonction de l’action possible.",
+    "Bergson reconduit son analyse de la perception : les corps isolés sont en partie délimités selon les besoins et les actions, dans une matière dont les relations excèdent ces frontières."
+  ],
+  [
+    "Propagation et transport",
+    "Distinguer une modification propagée du déplacement d’un corps.",
+    "Bergson distingue ces deux sens du mouvement en vue de penser les phénomènes lumineux et les changements qualitatifs. Cette distinction n’est pas une démonstration des postulats physiques d’Einstein."
+  ],
+  [
+    "Système invariable",
+    "Un ensemble de points supposés conserver leurs positions relatives.",
+    "Dans la terminologie du chapitre, ce support matériel peut servir à établir un repère. Il ne garantit pas à lui seul un système inertiel."
+  ],
+  [
+    "Système de référence",
+    "Une règle pour repérer les événements.",
+    "Chez Bergson, le choix du trièdre fixe conventionnellement le point de vue de description. En relativité on lui associe un dispositif temporel ; ce repérage n’implique pas de repos absolu."
+  ]
+];
+  function registerBergsonDurationTwoGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationTwoGloss){
+      const sources='Durée et simultanéité · Alcan 1923, chap. II (Bergson original) ; distinctions physiques : Einstein Online, principe de relativité, principe d’équivalence et référentiel.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationTwoGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17108,9 +17159,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "24",
-    "6",
-    "Chapitre I approfondi ; II–VI, remarque et appendices à suivre"
+    "48",
+    "12",
+    "Chapitres I–II approfondis ; III–VI, remarque et appendices à suivre"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17126,15 +17177,15 @@
   ],
   [
     "Total",
-    "1 131",
-    "255",
+    "1 155",
+    "261",
     "7 ouvrages approfondis sur 8 ; huitième en cours"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 131 moments + 9 sections conclusives ; 255 ateliers",
+    "7 ouvrages approfondis sur 8 ; 1 155 moments + 9 sections conclusives ; 261 ateliers",
     "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
   ],
   [
@@ -17154,7 +17205,7 @@
   ],
   [
     "Glossaire",
-    "325 contextes indexés (279 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "333 contextes indexés (287 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17186,7 +17237,7 @@
     "II · La relativité complète",
     "32",
     "Que signifie la réciprocité des mouvements ?",
-    "Comparer les hypothèses que Bergson distingue et leur place historique."
+    "Comparer les hypothèses que Bergson distingue et leur place historique · 24 moments et 6 ateliers."
   ],
   [
     "III · De la nature du temps",
@@ -17238,7 +17289,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.189 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.190 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -17513,12 +17564,290 @@
       ['Simultanéité','Δt′ = γ(Δt−vΔx/c²) ; axes alignés.','Δt = 0, Δx = 2 secondes-lumière, v = 0,6c : Δt′ = −1,5 s.']
     ],'data-a1-bergson-duration-one-relation')+'<p>Notations : c désigne la vitesse de la lumière dans le vide ; v la vitesse relative ; γ = 1/√(1−v²/c²), pour |v| &lt; c. Ces exemples numériques sont des constructions pédagogiques d’Atlas, non des citations de Bergson. Ils explicitent la distinction entre la physique de la relativité et la question philosophique de la durée.</p><h4>Les six mouvements de l’argument</h4>'+bergsonDurationOneGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationOneLabs.map(lab).join('')+'<p><b>Raccord :</b> le passage entre durée et représentation symbolique rappelle l’Essai II ; l’argument de ce chapitre relève toutefois d’un problème physique différent. Le raccord à la multiplicité chez Deleuze (Le Bergsonisme IV) reste à collationner dans le texte original. Les 24 unités sont des repères éditoriaux, non les divisions de Bergson.</p></div></details>';
   }
+  const bergsonDurationTwoGroups=[
+  [
+    "1 · Des équations identiques à un autre principe physique",
+    [
+      [
+        "II.1",
+        "Ce que le passage à Einstein conserve",
+        "Ouverture, p. 32–53",
+        "Les trois relations du chapitre I restent valables : changer d’interprétation du référentiel ne change pas les transformations de Lorentz entre référentiels inertiels.",
+        "On peut calculer l’intervalle temporel porté par une horloge en mouvement avec la formule déjà étudiée.",
+        "L’identité des équations ne suffit pas à établir l’identité des modèles physiques."
+      ],
+      [
+        "II.2",
+        "La symétrie des points de vue",
+        "Ouverture",
+        "Chaque observateur inertiel peut se considérer au repos et décrire l’autre comme mobile. Les relations de contraction, de dilatation et de simultanéité sont réciproques lorsque les situations comparées respectent leurs conditions de mesure.",
+        "Deux laboratoires se croisent ; chacun mesure les horloges de l’autre dans son propre système de coordonnées.",
+        "La comparaison réciproque à distance n’est pas une comparaison de deux temps propres entre les mêmes événements de réunion."
+      ],
+      [
+        "II.3",
+        "Le repos introduit par la description",
+        "Système choisi et image du repos",
+        "Bergson relève que choisir des axes revient à les immobiliser relativement à eux-mêmes. Il soupçonne que l’imagination transforme ce choix de description en un privilège ontologique.",
+        "Dans une vidéo filmée depuis un train, le wagon paraît fixe et le paysage défile.",
+        "Le référentiel choisi n’est pas un absolu physique, mais une convention structurée pour effectuer les mesures."
+      ],
+      [
+        "II.4",
+        "Le projet bergsonien sur le temps unique",
+        "Thèse annoncée",
+        "Bergson entend montrer que la distinction entre temps réellement vécu et temps représenté permet de sauver l’unité du temps malgré la pluralité des coordonnées temporelles. Il n’en a pas encore fourni la démonstration.",
+        "Deux récits décrivent un même événement avec des coordonnées différentes ; cette pluralité invite à interroger le statut de ce qui est décrit.",
+        "Il s’agit de la thèse philosophique de Bergson, non d’une conséquence établie par la physique. Les écarts de temps propre mesurables sont réels."
+      ]
+    ]
+  ],
+  [
+    "2 · L’abandon du référentiel privilégié",
+    [
+      [
+        "II.5",
+        "Isoler deux faits et une hypothèse",
+        "Trois affirmations énoncées par Bergson",
+        "Bergson sépare l’observation des mouvements relatifs et la constance de la vitesse de la lumière de la supposition d’un milieu immobile privilégié. Il conserve les deux premières dans son raisonnement.",
+        "Un déplacement entre véhicules est mesurable sans qu’il soit nécessaire d’attribuer l’immobilité à l’univers entier.",
+        "La constance de c dans le vide s’énonce pour les référentiels inertiels ; une vitesse coordonnée en référentiel arbitraire peut différer."
+      ],
+      [
+        "II.6",
+        "Écarter l’éther fixe",
+        "Rejet de la troisième prémisse ; note 1",
+        "Le terme éther visé désigne un milieu qui fournirait un repère de repos absolu. Le supprimer permet de traiter symétriquement le mouvement des systèmes.",
+        "Les mêmes expériences de mécanique et d’électromagnétisme sont réalisables dans deux laboratoires inertiels.",
+        "Le rejet de ce repère n’exclut pas les champs ni les propriétés physiques de l’espace-temps ; Bergson précise lui-même la restriction dans sa note."
+      ],
+      [
+        "II.7",
+        "Formuler une relation à deux termes",
+        "Exemple des points A et B",
+        "Une variation de distance entre deux points ne permet pas, par elle seule, de désigner l’un comme le mobile absolu. Le mouvement spatial ainsi décrit appartient à leur relation.",
+        "Deux patineurs s’éloignent ; leur séparation augmente, quel que soit celui auprès duquel on place l’origine.",
+        "Une distance variable est un indice de mouvement relatif ; elle n’épuise pas toutes les informations physiques sur les trajectoires."
+      ],
+      [
+        "II.8",
+        "L’exigence méthodologique de mesure",
+        "Réciprocité et mesure",
+        "Bergson rattache cette symétrie à la manière dont la science établit des relations mesurables. La question métaphysique d’un changement intérieur ne trouve pas sa réponse dans la seule variation spatiale.",
+        "Connaître l'écart de deux mobiles à chaque date ne révèle pas, à soi seul, leur expérience intérieure.",
+        "Les sciences mesurent aussi des durées, des accélérations et des invariants : la caractérisation bergsonienne de la science ne constitue pas un inventaire exhaustif."
+      ]
+    ]
+  ],
+  [
+    "3 · L’effort vécu et la limite de l’analogie",
+    [
+      [
+        "II.9",
+        "L’objection de Henry More à Descartes",
+        "Discussion de Morus ; notes 4–5",
+        "Le philosophe anglais oppose l’effort ressenti par celui qui marche au repos vécu par celui qui demeure assis. Bergson reconnaît ainsi une autre question que celle des positions relatives.",
+        "Celui qui court assure un effort que l’observateur assis n’accomplit pas, même s’ils s’éloignent l’un de l’autre.",
+        "L’expérience d’un effort n’établit pas l’existence d’une vitesse absolue."
+      ],
+      [
+        "II.10",
+        "Le mouvement saisi de l’intérieur",
+        "Évocation de l’Introduction à la métaphysique",
+        "Bergson soutient que l’acte volontaire est donné aussi comme vécu, et non seulement comme succession de positions visibles. Il appelle absolu ce changement connu du dedans.",
+        "Lever intentionnellement le bras : distinguer la trajectoire observée et le déploiement de l’action ressentie.",
+        "L’absolu métaphysique désigne ici une manière de connaître le changement, pas un référentiel privilégié."
+      ],
+      [
+        "II.11",
+        "Une analogie progressivement plus incertaine",
+        "Trois degrés d’accès",
+        "Il distingue la connaissance directe de ses propres actes, l’attribution analogique d’une intériorité à d’autres êtres vivants et la conjecture d’un changement interne dans la matière non vivante.",
+        "Je ressens mon effort ; je reconnais analogiquement celui d’un autre ; je n’éprouve pas l’intérieur d’un cristal qui se transforme.",
+        "Le texte échelonne les garanties ; il ne démontre ni que toute matière ressent, ni que tout mouvement extérieur cache un effort conscient."
+      ],
+      [
+        "II.12",
+        "La frontière entre physique et métaphysique",
+        "Conclusion sur le mouvement absolu ; note 7",
+        "La mesure spatiale relève de la physique ; l’accès intérieur au changement relève, pour Bergson, d’une psychologie prolongée en métaphysique. Le mouvement vécu peut coexister avec une description relative de sa trace.",
+        "Une caméra et le coureur ne livrent pas le même type d’information sur la course.",
+        "La distinction des objets de recherche n’autorise pas à faire de l’expérience subjective une preuve contre les théories physiques."
+      ]
+    ]
+  ],
+  [
+    "4 · Une généalogie de la relativité du mouvement",
+    [
+      [
+        "II.13",
+        "Descartes et l’idéal relationnel",
+        "Retour sur l’histoire de la science",
+        "Bergson interprète la conception cartésienne comme une anticipation de l’exigence de rendre les déplacements matériels relatifs. More exprimerait plutôt le point de vue métaphysique.",
+        "L’un décrit la modification de situation mutuelle de corps, l’autre demande ce que signifie accomplir l’acte.",
+        "C’est une lecture historique de Bergson ; Descartes ne possédait pas les lois de l’espace-temps d’Einstein."
+      ],
+      [
+        "II.14",
+        "Le détour du dynamisme newtonien",
+        "Mécanisme, force et découpage",
+        "Bergson voit dans l’introduction des forces un moyen de résoudre des problèmes locaux sans saisir toutes les relations du monde en une seule fois. Une théorie intermédiaire peut apporter des résultats réels tout en laissant un principe général à repenser.",
+        "Isoler un système et représenter l’effet de son environnement par des forces rend possible un calcul.",
+        "Cette reconstruction méthodologique n’invalide pas la force comme grandeur physique ni l’efficacité de la mécanique newtonienne dans son domaine."
+      ],
+      [
+        "II.15",
+        "Le problème du mouvement accéléré",
+        "Newton et critique de Mach, note 6",
+        "Le cas de la rotation et des effets inertiels soulève une difficulté que Bergson jugeait moins visible dans les translations uniformes : peut-on maintenir l’absence de repère privilégié tout en expliquant les accélérations ?",
+        "On ne détecte pas localement une translation inertielle uniforme par une expérience interne, mais un virage produit des effets mesurables.",
+        "Ne pas déduire qu’une accélération propre est indétectable. Une accélération non nulle peut être mesurée localement."
+      ],
+      [
+        "II.16",
+        "Le passage à la relativité générale",
+        "Appréciation d’Einstein",
+        "Bergson considère la généralisation d’Einstein comme une étape favorable à l’extension de son exigence relationnelle, tout en restant historiquement prudent sur son destin scientifique.",
+        "En chute libre, un observateur local retrouve approximativement les lois de la relativité restreinte.",
+        "La relativité générale ne rend pas tous les états physiques équivalents : l’accélération propre et la courbure sont des grandeurs pertinentes, et l’équivalence locale a des limites de taille et de durée."
+      ]
+    ]
+  ],
+  [
+    "5 · Du champ sensible aux objets délimités",
+    [
+      [
+        "II.17",
+        "Choisir un cadre sans créer un absolu",
+        "Du choix du système à la perception",
+        "Bergson distingue l’acte méthodique de prendre un système comme référence de l’hypothèse ancienne qui ferait du repos une propriété attachée à un lieu privilégié.",
+        "On peut décrire un déplacement depuis la gare ou depuis le train en annonçant son choix.",
+        "Distinguer ce choix de coordonnées de l’état inertiel ou non inertiel du cadre."
+      ],
+      [
+        "II.18",
+        "La continuité qualitative",
+        "Retour à l’analyse perceptive",
+        "Bergson part d’une étendue sensible continue et modifiée. Il soutient qu’il n’y a pas lieu de déclarer illusoire cette dimension qualitative simplement parce qu’on peut en proposer une analyse physique.",
+        "Une transition de couleurs peut être perçue comme continue avant qu’on y distingue des régions.",
+        "Le réalisme perceptif de Bergson n’implique pas que la couleur perçue corresponde à une propriété identique dans tous les organismes."
+      ],
+      [
+        "II.19",
+        "Le découpage relatif à l’action",
+        "Confrontation à L’Évolution créatrice et Matière et mémoire ; notes 8–9",
+        "Selon Bergson, les frontières d’un corps isolé dépendent en partie de la sélection perceptive et des actions possibles. L’étude physique révèle aussi la multiplicité interne et les échanges entre les corps.",
+        "Une branche est un objet pour une action de préhension ; le biologiste peut la replacer dans un réseau de transformations et d’échanges.",
+        "Le découpage dépendant des usages n’implique pas que toutes les frontières soient arbitraires ni que les objets physiques n’existent pas."
+      ],
+      [
+        "II.20",
+        "Changement interne et déplacement visible",
+        "Propagation et transport",
+        "Bergson oppose la propagation d’une modification dans un champ à la translation d’un corps délimité. Il met ainsi en question l’assimilation de toutes les formes de mouvement à un seul transport de choses.",
+        "Une perturbation peut se propager dans un milieu sans que chaque élément matériel parcoure toute la distance.",
+        "La distinction pédagogique ne démontre pas à elle seule la constance de c ; la lumière est décrite par l’électromagnétisme et la physique quantique, non par la seule opposition philosophique."
+      ]
+    ]
+  ],
+  [
+    "6 · Définir les instruments de la description",
+    [
+      [
+        "II.21",
+        "Les axes comme convention de repérage",
+        "Définition du système de référence",
+        "Bergson définit d’abord le cadre spatial à partir d’axes orthogonaux ; l’observateur peut ordonner les positions par rapport à eux. Leur repos signifie qu’on les prend pour base du repérage.",
+        "Repérer un point sur trois axes dont l’origine est choisie dans le laboratoire.",
+        "En physique moderne, un référentiel contient aussi une prescription temporelle ; trois axes à eux seuls ne suffisent pas à dater les événements."
+      ],
+      [
+        "II.22",
+        "Distinguer système et référentiel",
+        "Définition du système invariable",
+        "Un système regroupe idéalement des points conservant leur disposition relative ; il peut servir de support à un référentiel. Cette distinction permet de passer d’une collection matérielle à une opération de description.",
+        "Un ensemble de bornes fixes dans un laboratoire peut soutenir les axes et les horloges utilisés pour les mesures.",
+        "Une configuration matérielle qui conserve certaines distances n’est pas nécessairement un référentiel inertiel ; la Terre n’en constitue qu’une approximation locale."
+      ],
+      [
+        "II.23",
+        "Horloges distribuées et observateurs idéaux",
+        "Du système aux événements distants",
+        "Le référentiel relativiste requiert en général des horloges distribuées et une règle pour dater les événements. Bergson distingue la fonction idéale d’enregistrement de la présence éventuelle d’un sujet conscient.",
+        "Attribuer une date à un éclair distant en utilisant une horloge synchronisée située au voisinage de l’éclair.",
+        "Une horloge physique n’a pas besoin d’être lue par une conscience pour mesurer son temps propre ; l’expérience vécue est une autre question."
+      ],
+      [
+        "II.24",
+        "La question encore ouverte : la nature du temps",
+        "Fin du chapitre, transition à III",
+        "Bergson estime avoir préparé le problème en distinguant les modèles et les actes de mesure. Il annonce alors l’examen de la durée, du temps et de leur mesure avant de reprendre l’interprétation philosophique d’Einstein.",
+        "Revenir à la question : en quoi une durée qui s’écoule diffère-t-elle du réseau de dates que nous utilisons pour la repérer ?",
+        "La promesse du temps unique demeure à examiner dans III et IV ; elle n’est ni démontrée ici ni présupposée comme résultat scientifique."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationTwoLabs=[
+  [
+    "Atelier 1 · Même calcul, deux interprétations",
+    "Pourquoi les équations de Lorentz peuvent-elles être conservées alors que le repos absolu est rejeté ?",
+    "Elles traduisent les relations entre coordonnées de deux référentiels inertiels. Le modèle historique les interprétait depuis un repos privilégié ; la relativité restreinte affirme l’équivalence des référentiels inertiels."
+  ],
+  [
+    "Atelier 2 · Deux sortes de réciprocité",
+    "S et S′ se déplacent l’un par rapport à l’autre à vitesse constante. Chacun décrit les horloges distantes de l’autre comme ralenties. Pourquoi cela ne prouve-t-il pas que deux horloges réunies après des trajets différents ont toujours enregistré la même durée ?",
+    "Les deux descriptions réciproques reposent sur des synchronisations différentes à distance. Une comparaison lors d’une réunion examine les temps propres des trajets entre deux événements communs. Selon les trajets, les durées accumulées peuvent être différentes."
+  ],
+  [
+    "Atelier 3 · Expérience de l’effort",
+    "Pourquoi l’effort du coureur n’est-il pas réfuté par la relativité de son déplacement ?",
+    "La mesure des positions entre corps ne prétend pas rendre compte du vécu de l’acte. Le coureur ressent l’effort ; cela ne lui donne toutefois aucun accès à un repère spatial absolument immobile."
+  ],
+  [
+    "Atelier 4 · L’accélération",
+    "Dans un véhicule roulant en ligne droite à vitesse constante, puis dans un virage, que peut déterminer un accéléromètre idéal ?",
+    "En l’absence d’autres effets, la translation inertielle uniforme n’entraîne pas d’accélération propre ; un virage imposant une modification de la direction de la vitesse en produit une. Le fait de pouvoir choisir des coordonnées quelconques ne supprime pas cette différence physique."
+  ],
+  [
+    "Atelier 5 · Objet et relation perceptive",
+    "Comparer la délimitation d’une branche pour un animal qui grimpe et pour un botaniste étudiant le fonctionnement de l’arbre. Quel problème bergsonien apparaît ?",
+    "Le contour retenu dépend en partie du projet pratique ou explicatif. Bergson distingue la continuité matérielle et ses découpages utiles, sans faire d’une construction perceptive un néant physique."
+  ],
+  [
+    "Atelier 6 · Système, référence et conscience",
+    "Pourquoi faut-il distinguer un ensemble de points fixes, la règle de repérage choisie, les horloges synchronisées et l’expérience des observateurs ?",
+    "Le premier est un support matériel possible, le second organise la description, les horloges datent des événements selon une règle, la conscience éprouve du changement. Leur articulation est la question philosophique de l’ouvrage ; ne pas assimiler a priori ces quatre niveaux."
+  ]
+];
+  function bergsonDurationTwoPanel(table,ext){
+    const src='https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_II';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-two-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire le chapitre II · Alcan, 1923')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-two-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-two-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-duration-two><summary>II · La relativité complète — lecture suivie (24 moments)</summary><div class="bodytext"><p><b>Entrée :</b> Depuis un train en translation uniforme, on voit le quai se déplacer ; depuis le quai, on voit le train. Mais le coureur qui fournit un effort en fait aussi l’expérience intérieure. Comment penser conjointement ces descriptions sans confondre l’absolu comme vécu avec un repos physique absolu ?</p><p>'+ext(src,'Lire le chapitre II · Alcan, 1923')+' (p. 32–53) · '+ext('https://www.einstein-online.info/en/explandict/relativity-principle/','Principe de relativité · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/explandict/equivalence-principle/','Principe d’équivalence · Einstein Online')+'</p>'+table('Architecture argumentative du chapitre II',['Groupe','Moments','Opération'],[
+      ['1','II.1–4','Conserver les relations, changer leur interprétation.'],['2','II.5–8','Écarter le repos privilégié et construire une relation réciproque.'],['3','II.9–12','Distinguer déplacement et effort connu du dedans.'],['4','II.13–16','Suivre le problème historique de l’accélération.'],['5','II.17–20','Relier perception, découpage et propagation.'],['6','II.21–24','Définir systèmes, référentiels et opérations temporelles.']
+    ],'data-a1-bergson-duration-two-frame')+table('Trois degrés de garantie dans le raisonnement bergsonien',['Objet','Mode d’accès','Statut'],[
+      ['Mon mouvement accompli','Conscience directe de l’effort.','Point de départ phénoménologique de Bergson.'],
+      ['Actes des autres vivants','Reconnaissance par analogie.','Attribution, non expérience directe.'],
+      ['Mouvements de la matière','Conjecture d’un changement interne.','Hypothèse métaphysique non démontrée par les déplacements observables.']
+    ],'data-a1-bergson-duration-two-access')+table('Les distinctions à préserver',['Problème','Bergson','Garde-fou physique'],[
+      ['Repos et déplacement','Le repos du système choisi est relatif au repérage.','Les référentiels inertiels sont équivalents, mais le fait d’accélérer peut être mesurable.'],
+      ['Unité du temps','Thèse d’une durée réelle commune annoncée.','Les temps propres de trajets distincts peuvent différer effectivement, indépendamment du vécu.'],
+      ['Mesure et expérience','L’effort s’appréhende du dedans, en plus de ses positions.','Ce vécu ne permet pas de mesurer une vitesse absolue et n’annule pas une mesure d’horloge.'],
+      ['Relativité générale','Bergson y voit une extension de son exigence relationnelle.','L’équivalence est locale ; accélération propre et courbure ne sont pas de simples conventions.']
+    ],'data-a1-bergson-duration-two-guard')+table('Raccords explicitement indiqués dans les notes du chapitre II',['Texte de Bergson','Notes','Raison du renvoi'],[
+      ['Matière et mémoire, I et IV','2, 3, 7, 8, 9','Perception, réciprocité du déplacement, changement interne et découpage des corps.'],
+      ['Introduction à la métaphysique (1903)','2, 7','Accès intérieur au changement et effort.'],
+      ['L’Évolution créatrice (1907)','9','Délimitation des objets selon la perception et l’action.']
+    ],'data-a1-bergson-duration-two-cross')+'<p>Ces renvois appartiennent au texte original du chapitre II ; leurs formulations pédagogiques sont des reconstructions Atlas. Le raccord à Deleuze, notamment au problème de la multiplicité et de la durée dans Le Bergsonisme IV, requiert encore une collation primaire.</p><h4>Les six mouvements de l’argument</h4>'+bergsonDurationTwoGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationTwoLabs.map(lab).join('')+'<p><b>Pour approfondir :</b> '+ext('https://www.einstein-online.info/en/spotlight/twins/','Comparaison des temps propres · Einstein Online')+' ; '+ext('https://www.einstein-online.info/en/explandict/reference-frame-1/','Définition physique du référentiel')+'. La question philosophique annoncée par Bergson sera examinée dans les chapitres III et IV. Les 24 moments constituent un découpage éditorial, non des sections originales.</p></div></details>';
+  }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre II, la réciprocité du mouvement et la relativité complète.</p>'+bergsonDurationOnePanel(table,ext)+'</div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre III, la nature du temps et sa mesure.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
