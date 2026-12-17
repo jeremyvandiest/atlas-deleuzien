@@ -6082,7 +6082,7 @@
     "Comment articuler conscience, mémoire, effort et activité spirituelle ?",
     "Conscience, effort intellectuel, rêve, faux souvenir",
     "Le Bergsonisme II–III",
-    "Carte-mère · textes I–II approfondis (72 moments)",
+    "Carte-mère · textes I–III approfondis (102 moments)",
     "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle"
   ],
   [
@@ -13848,7 +13848,16 @@
     ["L’Énergie spirituelle","Attention à la vie","Orienter l’activité mentale vers les exigences présentes.","La conscience adapte son rapport au passé à l’action en cours ; Bergson attribue au cerveau une fonction de sélection. Cette attribution ne constitue pas une description neuroscientifique établie.","II"],
     ["L’Énergie spirituelle","Conservation et rappel","Un souvenir inaccessible n’est pas forcément détruit.","Bergson utilise la distinction pour défendre la conservation du passé dans l’esprit ; la distinction elle-même ne démontre pas sa conception de la mémoire.","II"],
     ["L’Énergie spirituelle","Mimabilité du mot","L’aisance de l’esquisse motrice serait variable selon les mots.","Bergson interprète historiquement des difficultés verbales selon la possibilité de mimer une action. Cette théorie ne doit pas servir de règle clinique.","II"],
-    ["L’Énergie spirituelle","Survivance et immortalité","Continuer d’exister un temps n’est pas exister éternellement.","Bergson distingue ces deux hypothèses ; la conférence ne prouve ni l’une ni l’autre.","II"]
+    ["L’Énergie spirituelle","Survivance et immortalité","Continuer d’exister un temps n’est pas exister éternellement.","Bergson distingue ces deux hypothèses ; la conférence ne prouve ni l’une ni l’autre.","II"],
+    ["L’Énergie spirituelle","Métaphysique implicite","Une méthode peut présupposer une conception non discutée de son objet.","Dans cette conférence Bergson soumet les présupposés du parallélisme à examen ; les critiquer ne prouve pas les phénomènes allégués.","III"],
+    ["L’Énergie spirituelle","Témoignage et expérimentation","Un récit documenté et une expérience contrôlée n’établissent pas les mêmes choses.","Pour Bergson, le témoignage peut initier l’enquête ; l’inférence à une loi ou à un mécanisme requiert des contrôles supplémentaires.","III"],
+    ["L’Énergie spirituelle","Coïncidence et sélection des cas","Les correspondances frappantes peuvent être retenues en négligeant les erreurs.","L’objection rapportée par Bergson demande de comparer les cas. La critique Atlas préserve le dénominateur et le contrôle de critères fixés avant l’observation.","III"],
+    ["L’Énergie spirituelle","Singularité concrète","Le détail d’une situation ne se réduit pas à son classement binaire.","L’auteur insiste sur le contenu singulier des témoignages ; la précision doit rester couplée à la vérification documentaire et statistique.","III"],
+    ["L’Énergie spirituelle","Mesure et méthode","La restriction vers des grandeurs mesurables a historiquement rendu les sciences puissantes.","Bergson interroge la généralisation des modèles de la physique au vécu ; il ne récuse pas l’exigence de précision.","III"],
+    ["L’Énergie spirituelle","Attention de l’espèce","Bergson postule une orientation constante du vivant vers l’action.","Il la distingue de l’attention volontaire ponctuelle. Cette notion historique soutient son hypothèse de filtrage, non un fait neurologique démontré.","III"],
+    ["L’Énergie spirituelle","Perceptions virtuelles","Bergson envisage un champ perceptif plus vaste que la perception actuellement sélectionnée.","La distinction ne prouve pas les perceptions extra-sensorielles ; ne pas confondre sélection ordinaire, extrapolation et virtuel deleuzien.","III"],
+    ["L’Énergie spirituelle","Recherche psychique","Nom historique d’enquêtes sur des phénomènes psychiques controversés.","Bergson expose son adhésion aux récits de la société londonienne, sans observation directe personnelle. Télépathie et survivance ne sont pas établies par la conférence.","III"],
+    ["L’Énergie spirituelle","Science contrefactuelle","Imaginer un autre ordre de développement des disciplines.","Bergson inverse le parcours de la physique et de la psychologie, puis reconnaît la valeur irremplaçable du souci de preuve acquis par les sciences de la matière.","III"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -15436,7 +15445,7 @@
     "65",
     "Comment Bergson défend-il l’examen de phénomènes alors étudiés par la recherche psychique ?",
     "Reconstituer la controverse historique, sans présenter la télépathie comme établie.",
-    "Orientation · à approfondir",
+    "Lecture suivie · 30 moments",
     "Chapitre_III"
   ],
   [
@@ -16361,6 +16370,391 @@
     return '<div data-a1-bergson-energy-body><h4>Découvrir · être lié n’est pas être identique</h4><p>Quand vous cherchez un mot familier et qu’il vous échappe momentanément, il importe de distinguer difficulté de rappel et disparition définitive. Bergson déplace ainsi la question du rapport entre mémoire et cerveau. En revanche, la différence entre perdre et ne pas pouvoir rappeler ne démontre pas que le souvenir soit indépendant du cerveau.</p><p><b>Source :</b> conférence donnée à Foi et Vie le 28 avril 1912, publiée dans le volume collectif Le Matérialisme actuel, reprise dans Alcan 1919, p. 31–63. '+ext('Chapitre_II','Lire le texte original · Alcan, 1919, p. 31–63')+'</p>'+table('Les 12 repères du sommaire de Bergson · reformulés',['Thème','Moments Atlas'],bergsonEnergyBodyRepers,'data-a1-bergson-energy-body-repers')+relations+history+'<h4>Assimiler · 36 moments argumentatifs</h4>'+bergsonEnergyBodyGroups.map(group).join('')+metaphors+memory+status+'<h4>Approfondir · 8 ateliers corrigés</h4>'+bergsonEnergyBodyLabs.map(lab).join('')+'<p><b>Raccords internes :</b> '+bergsonLink('author-spinoza','Spinoza · Éthique et relation corps-esprit')+' · '+bergsonLink('author-leibniz','Leibniz · coordination et expression')+' · '+bergsonLink('work-bergson','Le Bergsonisme · mémoire et actualisation')+'. Le rapprochement avec Spinoza s’appuie sur le dossier déjà travaillé. Les doctrines originales de Descartes et Leibniz et les textes de Deleuze devront être confrontés à ces formulations lors de la passe transversale. Le texte II renvoie lui-même aux chapitres I–III de Matière et mémoire et annonce le problème du dernier essai du recueil.</p><p>Les divisions II.1–36 et exemples Atlas sont éditoriaux ; les 12 repères suivent le sommaire original sans constituer des sections numérotées. Lecture argumentative, non collation exhaustive. Les affirmations sur les mécanismes cérébraux, les aphasies, l’énergie physique et la survivance appartiennent à leur contexte philosophique et historique ; elles ne sont ni des preuves cliniques actuelles ni une démonstration de la survie de l’esprit.</p></div>';
   }
 
+
+  // V10.183 — Fantômes de vivants et recherche psychique, conférence III.
+  const bergsonEnergyPsychicGroups=[
+  [
+    "1 · Les conditions d’une enquête ouverte",
+    [
+      [
+        "III.1",
+        "Une intervention située",
+        "Ouverture, présidence de la Society for Psychical Research.",
+        "Bergson remercie la société et reconnaît n’avoir lui-même observé aucun des phénomènes concernés ; il connaît ses travaux par les publications.",
+        "Un philosophe peut examiner des rapports d’enquête sans être témoin direct.",
+        "Son autorité et son intérêt ne valent pas confirmation expérimentale."
+      ],
+      [
+        "III.2",
+        "Les préventions collectives",
+        "Du ridicule public aux objections savantes.",
+        "Il distingue la résistance sociale à un sujet controversé et les raisons de rejeter ses conclusions. Il veut dégager les présupposés des secondes.",
+        "Une hypothèse inhabituelle peut être rejetée trop vite ou pour de bonnes raisons.",
+        "La critique méthodologique n’est pas assimilable à un préjugé."
+      ],
+      [
+        "III.3",
+        "Affirmation positive plutôt que polémique",
+        "Critique de la réfutation stérile.",
+        "Pour Bergson, le progrès tient davantage à l’établissement d’une proposition vraie qu’à la seule destruction de positions adverses.",
+        "Une nouvelle observation bien contrôlée fait avancer une question plus qu’une querelle sans données nouvelles.",
+        "La réfutation, notamment expérimentale, garde un rôle dans le contrôle des hypothèses."
+      ],
+      [
+        "III.4",
+        "La métaphysique non examinée",
+        "Objet philosophique de la conférence.",
+        "Une méthode peut emporter implicitement des présupposés sur la nature de l’objet ; Bergson encourage à les rendre explicites et révisables.",
+        "Une enquête limitée aux variables mesurables ne suffit pas à démontrer que l’expérience se réduit à elles.",
+        "Le rejet d’un présupposé ne prouve pas sa propre alternative."
+      ],
+      [
+        "III.5",
+        "Résultats et procédures",
+        "Rapprochement avec William James.",
+        "Bergson examine la différence entre le souci du résultat et celui de la procédure ; l’attachement aux instruments de travail peut rendre difficile l’accueil d’une autre méthode.",
+        "Un témoignage et une expérience de laboratoire ne sont pas évalués de la même façon.",
+        "L’adaptation des méthodes n’autorise pas à relâcher les exigences de vérification."
+      ]
+    ]
+  ],
+  [
+    "2 · Témoignage, répétition et statut de la preuve",
+    [
+      [
+        "III.6",
+        "Événement singulier et loi",
+        "Contraste entre histoire et sciences de la nature.",
+        "Bergson distingue l’établissement d’un événement non reproductible et la recherche d’un rapport régulier entre conditions et effets.",
+        "Une archive confirme un événement singulier ; une expérience répétée teste une relation.",
+        "Les deux pratiques peuvent s’aider ; leurs conclusions ne sont pas du même ordre."
+      ],
+      [
+        "III.7",
+        "La télépathie comme conditionnelle",
+        "Hypothèse d’une communication sans médiation connue.",
+        "Il suppose un instant que les récits expriment un phénomène réel ; s’il est réel, il pourrait relever de régularités naturelles et non d’un miracle.",
+        "Un phénomène encore mal compris peut être posé comme objet éventuel d’enquête.",
+        "Une possibilité logique ne garantit pas la réalité ni la répétabilité du phénomène allégué."
+      ],
+      [
+        "III.8",
+        "L’analogie électrique",
+        "Comparaison avec un phénomène autrefois méconnu.",
+        "L’histoire de l’électricité sert à Bergson pour montrer que l’absence de connaissance d’un mécanisme ne suffit pas à exclure son existence.",
+        "Une cause ignorée peut devenir objet de connaissance.",
+        "Une analogie avec une découverte établie n’apporte aucune preuve pour un phénomène distinct."
+      ],
+      [
+        "III.9",
+        "Enquête documentaire et témoignages",
+        "Méthode de la société savante.",
+        "Il souligne l’intérêt des écrits antérieurs à la vérification, de la confrontation des témoins et de la recherche d’une concordance indépendante.",
+        "Un récit daté avant l’événement est plus informatif qu’un souvenir reconstruit après lui.",
+        "Les datations, l’indépendance, l’exhaustivité, les biais et les accès ordinaires à l’information doivent encore être contrôlés."
+      ],
+      [
+        "III.10",
+        "Différents niveaux de confiance",
+        "Bergson exprime sa propre adhésion.",
+        "Il affirme être convaincu par les enquêtes, mais distingue cette conviction de la démonstration mathématique et de la vérification physique.",
+        "Une déposition crédible peut établir une expérience rapportée sans en expliquer l’origine.",
+        "La confiance personnelle ou l’accumulation de récits ne constitue pas une preuve reproductible d’un transfert d’information anormal."
+      ]
+    ]
+  ],
+  [
+    "3 · Coïncidence et précision : reprendre l’objection",
+    [
+      [
+        "III.11",
+        "L’objection du dénominateur",
+        "Discussion du cas présenté par un médecin.",
+        "Le médecin rappelle que les correspondances apparemment remarquables sont plus visibles que les nombreuses prédictions non réalisées ; il invoque le hasard.",
+        "On retient l’unique rêve qui ressemble à un événement ultérieur, mais on oublie tous ceux qui n’y ressemblent pas.",
+        "Le comptage des cas négatifs est un contrôle pertinent."
+      ],
+      [
+        "III.12",
+        "La critique bergsonienne de l’abstraction",
+        "La singularité du contenu rapporté.",
+        "Bergson objecte que coder un récit par vrai ou faux peut effacer la richesse des détails susceptibles d’être confrontés à la réalité.",
+        "Une prédiction précise enregistrée à l’avance et une impression vague ne sont pas également informatives.",
+        "La précision ne dispense pas de mesurer les erreurs, les occasions de coïncidence ni les choix effectués après coup."
+      ],
+      [
+        "III.13",
+        "Peinture imaginaire et scène concrète",
+        "Comparaison utilisée par Bergson.",
+        "Il juge extraordinairement improbable qu’une scène complexe créée par imagination corresponde exactement à des personnes et éléments singuliers.",
+        "Un dessin décrit à l’avance un lieu inconnu avec des détails vérifiables.",
+        "Les éléments d’une scène ne sont pas nécessairement indépendants ; aucune probabilité ne peut être fixée sans modèle et sans protocole."
+      ],
+      [
+        "III.14",
+        "La limite de la prétendue impossibilité",
+        "Bergson déclare impossible une coïncidence parfaite sous certaines prémisses.",
+        "Il conditionne sa conclusion à l’authenticité du récit et à l’absence d’un autre accès perceptif. Il ne dispose pas ici de cette vérification.",
+        "La ressemblance d’un récit à un événement peut avoir plusieurs sources, notamment des informations ordinaires ou une reconstruction.",
+        "On ne peut pas inférer une impossibilité mathématique à partir du seul nombre apparent de détails."
+      ],
+      [
+        "III.15",
+        "Double exigence de l’enquête",
+        "Bilan critique Atlas.",
+        "L’attention à la configuration singulière et la mesure des coïncidences ne s’excluent pas : il est possible de fixer des critères détaillés et de compter toutes les tentatives.",
+        "Coder avant l’enquête des éléments précis, puis les évaluer indépendamment avec les échecs et les témoins pertinents.",
+        "Commentaire méthodologique Atlas, non une proposition expérimentale de Bergson ; aucun phénomène paranormal n’est établi."
+      ]
+    ]
+  ],
+  [
+    "4 · La science moderne et le modèle cérébral",
+    [
+      [
+        "III.16",
+        "La puissance de la mesure",
+        "Généalogie de la méthode moderne.",
+        "Bergson attribue la force des sciences modernes à leur restriction féconde vers des relations mesurables entre grandeurs variables.",
+        "Une relation entre durée et distance permet une prévision contrôlable.",
+        "Cette description historique ne résume pas toutes les méthodes scientifiques."
+      ],
+      [
+        "III.17",
+        "Le choix de l’objet mesurable",
+        "De la mécanique aux sciences du vivant.",
+        "Il décrit la tendance à mathématiser la réalité et à privilégier les aspects susceptibles d’être mesurés.",
+        "Un instrument mesure un aspect du phénomène sans nécessairement décrire son intégralité.",
+        "Une méthode quantitative n’implique pas que les qualités subjectives soient exclues de toute étude rigoureuse."
+      ],
+      [
+        "III.18",
+        "De la mesure au parallélisme",
+        "Le cerveau comme substitut mesurable de la conscience.",
+        "Bergson rattache cette substitution à la difficulté de quantifier directement le vécu ; la recherche pourrait glisser de l’étude de corrélations à l’affirmation de leur équivalence.",
+        "Étudier les corrélats cérébraux du vécu ne dispense pas de définir précisément les phénomènes étudiés.",
+        "La neuroscience contemporaine ne se réduit pas aux modèles mécaniques du XVIIe siècle."
+      ],
+      [
+        "III.19",
+        "L’activité ou l’inutilité de la conscience",
+        "Discussion de l’épiphénoménisme.",
+        "Bergson invoque la diminution de vigilance lorsqu’une conduite devient automatique pour contester l’idée d’une conscience qui serait un doublon sans fonction.",
+        "Un geste familier peut ne plus attirer toute l’attention.",
+        "Cette observation ne démontre ni l’indépendance de la conscience ni une théorie évolutionnaire complète."
+      ],
+      [
+        "III.20",
+        "Reprise des aphasies et de la pantomime",
+        "Retour aux chapitres précédents.",
+        "Il interprète les difficultés de mémoire verbale comme trouble de l’accès et le cérébral comme préparation de l’action, plutôt que transcription complète du vécu.",
+        "Un mot peut réapparaître après avoir échappé temporairement.",
+        "L’accès et la conservation peuvent aussi relever de processus cérébraux distincts ; les hypothèses historiques ne constituent pas une preuve actuelle."
+      ]
+    ]
+  ],
+  [
+    "5 · Perception, mémoire et conjectures de communication",
+    [
+      [
+        "III.21",
+        "Une conscience orientée par l’action",
+        "Reprise de l’attention à la vie.",
+        "Bergson attribue à l’activité cérébrale une canalisation pratique qui sélectionne les conduites et souvenirs pertinents.",
+        "Durant une tâche exigeante, de nombreux souvenirs restent hors de l’attention.",
+        "La sélection pratique est distincte de l’hypothèse d’une conscience indépendante du cerveau."
+      ],
+      [
+        "III.22",
+        "Le récit d’une mémoire panoramique",
+        "Rapports d’expériences extrêmes.",
+        "Il évoque des récits de reviviscence du passé et les interprète comme relâchement de l’attention pratique imposée au vivant.",
+        "Une personne peut rapporter des souvenirs très vifs et nombreux dans une situation éprouvante.",
+        "Un récit subjectif ne prouve pas une revue exhaustive de la vie ni une séparation corps-esprit."
+      ],
+      [
+        "III.23",
+        "Perceptions virtuelles et comparaison à Leibniz",
+        "Le passage de la mémoire à la perception.",
+        "Il propose que le corps sélectionne les perceptions utiles plutôt qu’il ne produise tout le champ perceptif. Bergson se démarque explicitement de la représentation monadique intégrale du réel.",
+        "Une situation comporte des informations auxquelles nous ne prêtons pas attention.",
+        "Ne pas assimiler cette sélection ordinaire à une perception extra-sensorielle. Raccord Leibniz à vérifier dans les textes originaux."
+      ],
+      [
+        "III.24",
+        "La frange hypothétique des perceptions",
+        "Extrapolation vers des perceptions exceptionnelles.",
+        "Bergson envisage que des perceptions normalement écartées pourraient devenir conscientes lorsque la sélection faiblit.",
+        "Distinguer ce qui est détectable mais négligé de ce qui serait supposé inaccessible aux sens.",
+        "Le premier phénomène n’implique pas l’existence du second."
+      ],
+      [
+        "III.25",
+        "Intercommunication et survivance",
+        "Conjectures finales sur des consciences débordant leur corps.",
+        "Il suppose conditionnellement des échanges entre consciences et une possible persistance après la mort ; sa théorie du filtrage lui fournit un cadre explicatif proposé.",
+        "Un modèle peut rendre une conjecture intelligible sans établir que son objet existe.",
+        "Aucune preuve de télépathie ou de survivance n’est apportée ; la charge de la preuve demeure attachée à ces affirmations positives."
+      ]
+    ]
+  ],
+  [
+    "6 · Science contrefactuelle et rigueur",
+    [
+      [
+        "III.26",
+        "Une histoire alternative des sciences",
+        "Expérience de pensée historique.",
+        "Bergson imagine une modernité où l’étude de l’esprit aurait précédé la mécanique. Il interroge la dépendance de nos catégories aux chemins historiques de recherche.",
+        "Une discipline fondée sur d’autres problèmes aurait d’autres outils.",
+        "Un scénario contrefactuel n’établit ni réalité historique ni vérité d’une hypothèse."
+      ],
+      [
+        "III.27",
+        "Vitalisme et médecine imaginés",
+        "Prolongement spéculatif de cette histoire.",
+        "L’auteur suppose des disciplines du vivant et de la médecine centrées sur une force intérieure et sur l’influence psychique. Il reconnaît les limites pratiques du vitalisme de son époque.",
+        "Imaginer une autre histoire de la médecine met en lumière le statut des présupposés.",
+        "Cette spéculation n’est ni une thérapeutique efficace ni un conseil médical ; ne pas substituer une hypothèse historique aux soins établis."
+      ],
+      [
+        "III.28",
+        "Le bateau à vapeur dans une science inversée",
+        "Récit de l’observation d’une technique inconnue.",
+        "L’inversion imaginaire sert à montrer comment un phénomène pourrait paraître impossible à une communauté dont les catégories ne permettent pas de l’expliquer.",
+        "Des observateurs voient un véhicule inconnu sans connaître sa technologie.",
+        "Le scénario compare des attitudes d’enquête ; il ne rend pas les phénomènes paranormaux équivalents à des technologies établies."
+      ],
+      [
+        "III.29",
+        "Renoncer à l’inversion historique",
+        "Retour critique sur le scénario.",
+        "Bergson conclut que le détour par les sciences mathématiques était nécessaire et fécond : il a formé un souci de précision, de rigueur et de preuve.",
+        "Une recherche sur l’expérience subjective peut gagner à expliciter ses critères et à rendre ses résultats vérifiables.",
+        "La rigueur ne dépend pas exclusivement de la mesure ; elle demeure indispensable quelle que soit la méthode."
+      ],
+      [
+        "III.30",
+        "Ouvrir sans confondre possible et certain",
+        "Conclusion de la conférence.",
+        "Bergson souhaite une exploration de l’esprit libérée des présupposés qu’il critique mais instruite par les exigences de la connaissance scientifique. Sa propre conviction télépathique doit être soumise à cette exigence.",
+        "Recevoir une question intrigante, définir les critères qui permettraient d’y répondre, puis juger les preuves.",
+        "Une méthode ouverte doit aussi accepter une absence de confirmation ; les conjectures ne doivent pas être présentées comme des faits."
+      ]
+    ]
+  ]
+];
+  const bergsonEnergyPsychicLabs=[
+  [
+    "Témoignage et explication",
+    "Un récit daté précédant un événement est retrouvé. Que permet d’établir le document ?",
+    "Il permet d’examiner l’antériorité et le contenu du récit, pas à lui seul d’établir l’origine de l’information. Il faut contrôler la datation, les critères, les occasions et les sources ordinaires possibles."
+  ],
+  [
+    "Cas positifs et négatifs",
+    "Pourquoi faut-il conserver les récits qui ne correspondent pas aux événements ?",
+    "Ils contribuent au dénominateur et empêchent de surestimer les réussites sélectionnées après coup."
+  ],
+  [
+    "Singularité et mesure",
+    "Comment respecter la précision revendiquée par Bergson tout en évaluant le hasard ?",
+    "Définir à l’avance des critères détaillés, enregistrer toutes les tentatives, vérifier à l’aveugle et analyser les erreurs et les coïncidences. La précision et la mesure ne sont pas contradictoires."
+  ],
+  [
+    "Analogie électrique",
+    "Le fait que l’électricité ait longtemps été mal comprise rend-il vraie l’hypothèse de la télépathie ?",
+    "Non. Il montre qu’un phénomène peut être méconnu ; chaque hypothèse exige des observations et des vérifications qui lui sont propres."
+  ],
+  [
+    "Méthode et ontologie",
+    "Mesurer un corrélat cérébral implique-t-il que tout le vécu se réduise à la mesure ?",
+    "Non ; l’étude d’une relation n’est pas une preuve d’équivalence intégrale. Elle ne prouve pas non plus que le vécu soit indépendant du cerveau."
+  ],
+  [
+    "Perception virtuelle",
+    "Si je remarque un bruit jusque-là ignoré, est-ce un exemple de télépathie ?",
+    "Non ; il s’agit d’une information accessible par les sens dont l’attention change. Cela ne valide pas une hypothèse de communication extra-sensorielle."
+  ],
+  [
+    "Contrefactuel historique",
+    "L’histoire alternative de la médecine prouve-t-elle l’existence d’une force vitale guérissable par suggestion ?",
+    "Non. C’est une expérience de pensée sur les chemins des sciences, et non une démonstration d’efficacité d’un traitement."
+  ],
+  [
+    "Possible, probable, établi",
+    "Une hypothèse nous paraît cohérente et un auteur en est convaincu. Quel statut lui attribuer ?",
+    "Une conjecture reste une conjecture tant que des preuves fiables ne permettent pas de lui donner un autre statut. La cohérence ou l’adhésion de l’auteur ne remplace pas l’examen."
+  ]
+];
+  const bergsonEnergyPsychicRepers=[
+  [
+    "Préventions et objet de la critique",
+    "III.1–5"
+  ],
+  [
+    "Méthodes de la recherche psychique",
+    "III.6–10"
+  ],
+  [
+    "Coïncidence et objection statistique",
+    "III.11–15"
+  ],
+  [
+    "Orientation de la science moderne",
+    "III.16–17"
+  ],
+  [
+    "Objections fondées sur la science",
+    "III.18–20"
+  ],
+  [
+    "Métaphysique implicite",
+    "III.4, III.18–20"
+  ],
+  [
+    "Étude directe de l’activité spirituelle",
+    "III.21–24, III.26–29"
+  ],
+  [
+    "Conscience et matérialité",
+    "III.21–25"
+  ],
+  [
+    "Avenir de la recherche",
+    "III.26–30"
+  ]
+];
+  function bergsonEnergyPsychicPanel(ext,table){
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-energy-psychic-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Chapitre_III','Lire la conférence III · Alcan, 1919')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-energy-psychic-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-energy-psychic-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    const methods=table('Un objet, des méthodes et des preuves différentes',['Méthode','Ce qu’elle peut établir','Ce qu’elle n’établit pas seule'],[
+      ['Témoignage','L’expérience telle que rapportée par le témoin.','L’origine du phénomène rapporté.'],
+      ['Enquête documentaire','Datation, contenu, concordance et indépendance à vérifier.','La cause ou la loi d’un événement.'],
+      ['Expérience contrôlée','Évaluation d’une hypothèse dans des conditions définies.','Une conclusion universelle au-delà des conditions étudiées.'],
+      ['Argument philosophique','Distinctions et examen des présupposés.','La réalité empirique d’une conjecture.']
+    ],'data-a1-bergson-energy-psychic-methods');
+    const coincidence=table('Coïncidences : objection et contrôle critique',['Question','Bergson et son interlocuteur','Contrôle Atlas'],[
+      ['Que compte-t-on ?','Le médecin demande le relevé des visions justes et fausses.','Conserver le dénominateur, les échecs et les cas ambigus.'],
+      ['Que compte-t-on comme juste ?','Bergson souligne la spécificité du tableau concret.','Fixer des critères détaillés avant l’évaluation et tester à l’aveugle.'],
+      ['Comment les détails sont-ils liés ?','Bergson assimile leur concordance à une multiplication de coïncidences indépendantes.','Ne pas supposer l’indépendance sans modèle ni données ; contrôler les sources ordinaires.'],
+      ['Qu’en déduit-on ?','Bergson affirme une impossibilité du hasard sous des prémisses non vérifiées ici.','Ne pas confondre rareté estimée, certitude d’une cause et preuve de télépathie.']
+    ],'data-a1-bergson-energy-psychic-coincidence');
+    const hypothesis=table('Perception et mémoire : distinguer les pas',['Niveau','Ce qui est proposé','Statut'],[
+      ['Attention ordinaire','Nous ne traitons pas consciemment toutes les informations disponibles.','Point de départ phénoménologique.'],
+      ['Filtrage bergsonien','Le cerveau masquerait un passé conservé et limiterait les perceptions virtuelles.','Hypothèse philosophique historique.'],
+      ['Communication entre esprits','Des échanges seraient possibles au-delà des limites corporelles.','Extrapolation conjecturale ; non établie.'],
+      ['Survivance','L’esprit pourrait continuer après la mort du corps.','Conjecture non démontrée ; non déductible de la sélection attentionnelle.']
+    ],'data-a1-bergson-energy-psychic-hypothesis');
+    const status=table('La rigueur revendiquée en fin de conférence',['Geste','Exigence'],[
+      ['Ne pas exclure une question a priori','Examiner les raisons d’une hypothèse et les limites des modèles.'],
+      ['Prendre le concret au sérieux','Décrire les modalités et différences des observations.'],
+      ['Faire place à la vérification','Distinguer ce qui est possible, probable ou effectivement démontré.'],
+      ['Corriger les conclusions','Conserver la possibilité de résultats négatifs et réviser les hypothèses.']
+    ],'data-a1-bergson-energy-psychic-status');
+    return '<div data-a1-bergson-energy-psychic><h4>Découvrir · la singularité ne dispense pas de la preuve</h4><p>Un témoignage inhabituel peut soulever une question authentique. Mais la réalité du témoignage ne garantit pas la réalité de son interprétation. L’intérêt philosophique du texte est de penser le rapport entre méthode, objet, précision et préjugés métaphysiques, en soumettant aussi les convictions de Bergson aux exigences dont il se réclame.</p><p><b>Source :</b> conférence du 28 mai 1913 à la Society for Psychical Research de Londres, reprise dans Alcan 1919, p. 65–89. Bergson déclare ne pas avoir directement observé les phénomènes. '+ext('Chapitre_III','Lire le texte original · Alcan, 1919, p. 65–89')+'</p>'+table('Les 9 repères du sommaire de Bergson · reformulés',['Thème','Moments Atlas'],bergsonEnergyPsychicRepers,'data-a1-bergson-energy-psychic-repers')+methods+coincidence+'<h4>Assimiler · 30 moments argumentatifs</h4>'+bergsonEnergyPsychicGroups.map(group).join('')+hypothesis+status+'<h4>Approfondir · 8 ateliers corrigés</h4>'+bergsonEnergyPsychicLabs.map(lab).join('')+'<p><b>Contraste documentaire :</b> le National Research Council, Enhancing Human Performance (1988), chapitre 9, a conclu que les preuves évaluées ne justifiaient pas d’admettre les phénomènes paranormaux examinés. <a href="https://www.nationalacademies.org/read/1025/chapter/13" target="_blank" rel="noopener noreferrer">Lire cette évaluation (1988)</a>. Ce repère daté n’est pas une revue exhaustive de la recherche ultérieure ; il distingue une évaluation de données de l’adhésion historique de Bergson.</p><p><b>Raccords :</b> '+bergsonLink('author-leibniz','Leibniz · représentation et expression')+' · '+bergsonLink('interlude-prag','Pragmatisme américain · William James')+' · '+bergsonLink('work-bergson','Le Bergsonisme · perception et mémoire')+'. Les raccords reposent sur les questions explicitement soulevées ; leur collation primaire dans Leibniz, James et Deleuze reste ouverte. La pensée bergsonienne de l’attention et du passé rejoint les textes I–II et prépare Le Rêve.</p><p>Les divisions III.1–30 et les exemples Atlas sont éditoriaux ; les neuf repères correspondent aux thèmes du sommaire, non à des sections numérotées. Lecture argumentative, non collation exhaustive. Les interprétations paranormales, médicales et neurologiques sont replacées dans le contexte de 1913. Les rapprochements méthodologiques critiques sont des commentaires Atlas et non des affirmations ajoutées au texte de Bergson.</p></div>';
+  }
+
   function bergsonEnergyPanel(){
     const base=bergsonCorpus[4][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
@@ -16392,7 +16786,7 @@
       ['Conjecture finale','Continuation possible de la personnalité après la mort.','Simple possibilité chez Bergson ; aucun fait de survivance démontré.']
     ],'data-a1-bergson-energy-life-status');
     const first='<div data-a1-bergson-energy-life><h4>Découvrir · un présent qui prépare l’avenir</h4><p>Lorsque vous improvisez, votre conscience ne fabrique pas une réponse à partir d’un instant vide : l’expérience de ce que vous avez vécu se prolonge dans votre attention à ce qui peut arriver. La conférence essaie de comprendre ce rapport entre mémoire, choix et création, puis le prolonge vers la vie, la morale et la société.</p><p><b>Source :</b> conférence Huxley du 29 mai 1911, reprise et développée en français dans l’édition Alcan 1919, p. 1–29. '+ext('Chapitre_I','Lire le texte original · Alcan, 1919, p. 1–29')+'</p>'+table('Les 17 repères du sommaire de Bergson · reformulés',['Thème','Moments Atlas'],bergsonEnergyLifeRepers,'data-a1-bergson-energy-life-repers')+convergence+choices+'<h4>Assimiler · 36 moments argumentatifs</h4>'+bergsonEnergyLifeGroups.map(group).join('')+matter+status+'<h4>Approfondir · 8 ateliers corrigés</h4>'+bergsonEnergyLifeLabs.map(lab).join('')+'<p>Les divisions I.1–36 et les exemples pédagogiques sont des reconstructions Atlas. Les 17 repères suivent le sommaire original ; ils ne sont pas 17 sections numérotées par Bergson. Lecture des passages structurants, non annotation exhaustive. Les formulations sur le cerveau, la biologie et la survivance sont historiques ou hypothétiques, non des conclusions scientifiques actuelles.</p></div>';
-    return '<div data-a1-bergson-energy><h4>Carte-mère · sept essais et conférences</h4><p>L’avant-propos présente ce premier volume comme un recueil de recherches sur des problèmes psychologiques et philosophiques déterminés, distinct du volume de méthode. C’est une constellation de problèmes, non sept étapes d’une démonstration unique. '+ext('Avant-propos','Lire l’avant-propos · Alcan, 1919')+'</p>'+table('Architecture du recueil · pagination de l’édition Alcan 1919',['Texte','Titre','Page initiale','Question','État'],bergsonEnergyMap.map(r=>[r[0],r[1],r[2],r[3],r[5]]),'data-a1-bergson-energy-map')+bergsonEnergyMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-energy-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Orientation :</b> '+safe(r[4])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Lire le texte · Alcan, 1919')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonEnergyBodyPanel(ext,table):'')+'</div></details>').join('')+'</div>';
+    return '<div data-a1-bergson-energy><h4>Carte-mère · sept essais et conférences</h4><p>L’avant-propos présente ce premier volume comme un recueil de recherches sur des problèmes psychologiques et philosophiques déterminés, distinct du volume de méthode. C’est une constellation de problèmes, non sept étapes d’une démonstration unique. '+ext('Avant-propos','Lire l’avant-propos · Alcan, 1919')+'</p>'+table('Architecture du recueil · pagination de l’édition Alcan 1919',['Texte','Titre','Page initiale','Question','État'],bergsonEnergyMap.map(r=>[r[0],r[1],r[2],r[3],r[5]]),'data-a1-bergson-energy-map')+bergsonEnergyMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-energy-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Orientation :</b> '+safe(r[4])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Lire le texte · Alcan, 1919')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonEnergyBodyPanel(ext,table):r[0]==='III'?bergsonEnergyPsychicPanel(ext,table):'')+'</div></details>').join('')+'</div>';
   }
 
   function bergsonOriginalPanel(){
