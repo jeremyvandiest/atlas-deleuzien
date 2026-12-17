@@ -202,3 +202,13 @@ Huit régimes primaires : Réalité surabondante, Empirisme radical, Pluralisme,
 - Sources principales : https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Chapitre_I ; https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Texte_entier ; pour les cartes d’orientation, /Chapitre_II et /Chapitre_III. Lecture de l’architecture, pas collation exhaustive.
 - Préserver l’écart entre fonction sociale supposée du rire et justice effective (chapitre III) ; ne pas naturaliser les préjugés historiquement présents dans les exemples. Exemples pédagogiques fictifs. Distinguer les automatismes corporels de Matière et mémoire, l’habitude de Ravaisson et leur manifestation comique. Aucun raccord direct à Deleuze déclaré vérifié.
 - Tests navigateur enrichis et cache mis à jour. V10.179 : chapitre II et procédés des situations et des mots ; ensuite III et appendice. Ne pas clôturer Le Rire avant ces lectures.
+
+
+## V10.179 — Le Rire : chapitre II (17 décembre 2026)
+
+- V10.178 : 4/4 contrôles réussis, PR #118 fusionnée.
+- Chapitre II, Alcan 1938, pp. 67–133 : deux sections originales, huit ensembles, 48 moments éditoriaux, 10 ateliers corrigés, six tableaux, 12 contextualisations nouvelles du glossaire. Total Le Rire I–II : 84 moments, 18 ateliers.
+- § I : trois schémas issus des jeux (diable à ressort, pantin à ficelles, boule de neige), puis trois opérations (répétition, inversion et interférence de séries indépendantes). Le quiproquo est un cas particulier ; distinguer la disproportion et la mécanique qu’elle manifeste. § II : comique exprimé par les mots et créé par les mots, méthode de dépliement du mot d’esprit, formules et sens figuré, inversion, interférence et transposition verbales. Ironie et humour distingués dans leur acception particulière chez Bergson.
+- Source primaire : https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Chapitre_II ; lecture argumentative des passages structurants, non annotation exhaustive de chaque paragraphe. Discussion de Kant selon Bergson, non collation de l’original kantien ; aucun raccord nouveau à Deleuze déclaré vérifié.
+- Ne pas présenter la fonction de correction comme une légitimation de la moquerie, ni la description externe des différences vivant/mécanique comme une loi biologique. Exemples Atlas fictifs.
+- Tests enrichis, cache incrémenté ; validation de cette version à constater séparément. V10.180 : chapitre III puis appendice ; ne pas clôturer l’œuvre avant cette lecture.
