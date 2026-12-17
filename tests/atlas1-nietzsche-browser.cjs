@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 256/);
-  assert.match(await corpusAudit.innerText(),/282/);
-  assert.match(await corpusAudit.innerText(),/363 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 296/);
+  assert.match(await corpusAudit.innerText(),/290/);
+  assert.match(await corpusAudit.innerText(),/375 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -888,6 +888,37 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. V')),name),name);
   }
   await durationFive.locator(':scope > summary').click();
+  const durationSix=durationMap.locator('[data-a1-bergson-duration-six]');
+  await durationSix.locator(':scope > summary').click();
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-frame]').count(),8);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-calc]').count(),3);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-causal]').count(),3);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-double]').count(),4);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-layers]').count(),4);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-cross]').count(),4);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-group]').count(),8);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-unit]').count(),40);
+  assert.equal(await durationSix.locator('[data-a1-bergson-duration-six-lab]').count(),8);
+  for(const g of await durationSix.locator('[data-a1-bergson-duration-six-group]').all()){
+    assert.equal(await g.locator('[data-a1-bergson-duration-six-unit]').count(),5);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-six-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le chapitre VI · PUF, numérisation UQAC',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  for(const [idx,answer] of [[1,'3,75² − 2,25² = 9 m²'],[2,'56,25 − 72,25 = −16 m²']]){
+    const lab=durationSix.locator('[data-a1-bergson-duration-six-lab]').nth(idx);
+    await lab.locator(':scope > summary').click();
+    await lab.locator('details > summary').click();
+    assert.ok((await lab.innerText()).includes(answer));
+  }
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Événement spatio-temporel","Intervalle de Minkowski","Signature lorentzienne","Coordonnée ct","Notation ict","Séparation de genre espace","Séparation de genre temps","Séparation de genre lumière","Projection de la trajectoire","Bloc et devenir","Double inadéquation de la représentation","Espace-temps virtuel chez Bergson"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. VI')),name),name);
+  }
+  await durationSix.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
