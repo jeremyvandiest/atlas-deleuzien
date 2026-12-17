@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère · chapitres I–II approfondis (48 moments, 12 ateliers) ; quatre chapitres et compléments à approfondir",
+    "Carte-mère · chapitres I–III approfondis (88 moments, 20 ateliers) ; trois chapitres et compléments à approfondir",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -14037,6 +14037,77 @@
     }
   }
   registerBergsonDurationTwoGloss();
+  const bergsonDurationThreeGloss=[
+  [
+    "Mémoire élémentaire",
+    "La continuité minimale de l’avant dans l’après.",
+    "Chez Bergson, la liaison qui rend possible la succession comme expérience ne suppose pas de souvenir autobiographique, ni de représentation mentale de tout le passé."
+  ],
+  [
+    "Durée impersonnelle",
+    "L’hypothèse d’une durée qui ne serait la vie intérieure de personne en particulier.",
+    "Bergson construit son idée de temps matériel commun par prolongement analogique de champs perceptifs recouvrants. Il la déclare hypothétique."
+  ],
+  [
+    "Chaîne des consciences",
+    "Un relais imaginaire d’expériences recouvrantes.",
+    "Expérience de pensée par laquelle Bergson étend la durée du voisinage à l’univers. Elle ne constitue pas un protocole physique de synchronisation universelle."
+  ],
+  [
+    "Simultanéité de flux",
+    "Contemporanéité de processus continus dans l’attention.",
+    "La conscience peut distinguer des flux et les réunir dans une même perception. Cette relation vécue ne se confond pas avec la simultanéité physique des événements distants."
+  ],
+  [
+    "Simultanéité dans l’instant",
+    "Un repérage ponctuel conjoint.",
+    "Chez Bergson, elle associe des moments sur des flux, et permet aussi d’articuler les indications du compteur à la durée intérieure. Le repère ponctuel est dérivé de la spatialisation."
+  ],
+  [
+    "Coïncidence locale",
+    "Deux occurrences réunies au même événement spatio-temporel.",
+    "Un événement local peut être daté par l’indication d’une horloge située au même endroit et au même instant. Cette coïncidence est invariante ; la simultanéité à distance dépend du référentiel."
+  ],
+  [
+    "Temps spatialisé",
+    "La représentation du passage sur une ligne ordonnée.",
+    "La division de la trace et les repères mathématiques permettent de mesurer. Bergson distingue cette figuration indispensable du passage vécu qu’elle représente."
+  ],
+  [
+    "Instant virtuel",
+    "Une limite ponctuelle introduite dans la représentation d’une continuité.",
+    "Bergson interprète l’instant comme une coupe possible de la durée symbolisée. Cela ne supprime pas l’usage valide des instants mathématiques dans les descriptions physiques."
+  ],
+  [
+    "Mouvement modèle",
+    "Un processus choisi comme compteur temporel.",
+    "Le mouvement public sert à faire correspondre des repères réguliers en vue de la mesure. La validité d’un étalon physique ne découle pas uniquement de son caractère perceptible."
+  ],
+  [
+    "Déroulement et déroulé",
+    "Le passage et la représentation qui juxtapose ses résultats.",
+    "La trajectoire ou l’ensemble mathématique des états permet leur comparaison ; il ne doit pas être identifié sans argument à une succession réellement éprouvée."
+  ],
+  [
+    "Espace-temps et devenir",
+    "Une description géométrique et l’interprétation du passage.",
+    "Bergson estime possible d’admettre l’espace-temps relativiste sans renoncer à la durée créatrice. La coordonnée temporelle a un rôle métrique et causal spécial, et sa représentation ne tranche pas à elle seule l’ontologie du devenir."
+  ],
+  [
+    "Perceptibilité du temps",
+    "Le critère philosophique de réalité temporelle proposé par Bergson.",
+    "Il demande si une succession pourrait devenir consciente, et annonce l’examen de temps qu’il nomme fictifs. Distinguer ce critère métaphysique de la validité d’un intervalle physique ou d’une mesure de temps propre."
+  ]
+];
+  function registerBergsonDurationThreeGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationThreeGloss){
+      const sources='Durée et simultanéité · Alcan 1923, chap. III (Bergson original) ; distinctions physiques : Einstein Online, espace-temps, et BIPM, seconde.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationThreeGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17159,9 +17230,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "48",
-    "12",
-    "Chapitres I–II approfondis ; III–VI, remarque et appendices à suivre"
+    "88",
+    "20",
+    "Chapitres I–III approfondis ; IV–VI, remarque et appendices à suivre"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17177,15 +17248,15 @@
   ],
   [
     "Total",
-    "1 155",
-    "261",
+    "1 195",
+    "269",
     "7 ouvrages approfondis sur 8 ; huitième en cours"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 155 moments + 9 sections conclusives ; 261 ateliers",
+    "7 ouvrages approfondis sur 8 ; 1 195 moments + 9 sections conclusives ; 269 ateliers",
     "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
   ],
   [
@@ -17205,7 +17276,7 @@
   ],
   [
     "Glossaire",
-    "333 contextes indexés (287 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "345 contextes indexés (299 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17243,7 +17314,7 @@
     "III · De la nature du temps",
     "54",
     "Comment passer du temps éprouvé au temps mesuré ?",
-    "Partir de la succession vécue, puis de la coexistence des flux et de la synchronisation."
+    "Partir de la succession vécue, puis de la coexistence des flux et de la synchronisation · 40 moments et 8 ateliers."
   ],
   [
     "IV · De la pluralité des Temps",
@@ -17289,7 +17360,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.190 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.191 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -17842,12 +17913,448 @@
       ['L’Évolution créatrice (1907)','9','Délimitation des objets selon la perception et l’action.']
     ],'data-a1-bergson-duration-two-cross')+'<p>Ces renvois appartiennent au texte original du chapitre II ; leurs formulations pédagogiques sont des reconstructions Atlas. Le raccord à Deleuze, notamment au problème de la multiplicité et de la durée dans Le Bergsonisme IV, requiert encore une collation primaire.</p><h4>Les six mouvements de l’argument</h4>'+bergsonDurationTwoGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationTwoLabs.map(lab).join('')+'<p><b>Pour approfondir :</b> '+ext('https://www.einstein-online.info/en/spotlight/twins/','Comparaison des temps propres · Einstein Online')+' ; '+ext('https://www.einstein-online.info/en/explandict/reference-frame-1/','Définition physique du référentiel')+'. La question philosophique annoncée par Bergson sera examinée dans les chapitres III et IV. Les 24 moments constituent un découpage éditorial, non des sections originales.</p></div></details>';
   }
+  const bergsonDurationThreeGroups=[
+  [
+    "1 · La donnée de départ : la durée intérieure",
+    [
+      [
+        "III.1",
+        "Une continuité plutôt qu’une succession de choses",
+        "Ouverture, p. 54–90",
+        "Bergson part du passage éprouvé et considère les états séparés comme des découpages effectués sur ce passage. Le problème est d’expliquer comment nous formons des états à partir de la transition, non de recomposer la transition à partir de pièces immobiles.",
+        "Lorsqu’une inquiétude devient progressivement apaisement, la transition vécue ne se présente pas comme une permutation instantanée de deux objets.",
+        "La distinction entre durée et états n’interdit pas toute analyse des phases ; elle conteste qu’une succession d’états séparés constitue à elle seule le changement."
+      ],
+      [
+        "III.2",
+        "Une mémoire du changement lui-même",
+        "Premier développement",
+        "La continuité implique que ce qui précède ne soit pas entièrement éliminé lorsque ce qui suit apparaît. Bergson distingue cette conservation immanente de la faculté personnelle de rappeler des souvenirs.",
+        "La dernière note modifie la signification des précédentes encore retenues, même sans les évoquer volontairement.",
+        "Ne pas assimiler cette mémoire minimale à un souvenir représenté ni à une théorie neurologique de la mémoire."
+      ],
+      [
+        "III.3",
+        "L’expérience mélodique",
+        "Exemple de la mélodie",
+        "La mélodie comprise dans sa continuité montre une pluralité dont les phases prennent sens ensemble. Bergson propose même d’abstraire ses qualités sonores pour isoler la transition.",
+        "Entendre une phrase chantée n’est pas entendre une collection de sons indépendants.",
+        "L’exemple rend intelligible le concept ; il ne constitue pas la preuve que toute réalité extérieure possède une conscience personnelle."
+      ],
+      [
+        "III.4",
+        "Le rapport entre perception et matière",
+        "Passage du temps intérieur aux choses",
+        "La perception relève de notre vie consciente tout en nous mettant, selon Bergson, au contact du monde matériel. Cette double appartenance autorise à poser la question d’une durée qui dépasse notre intériorité.",
+        "En suivant une vague qui change de forme, je saisis à la fois un événement du champ perceptif et mon expérience de son changement.",
+        "Le statut précis de la participation du monde à notre durée reste à établir ; ne pas passer sans argument de la perception à une théorie cosmologique."
+      ],
+      [
+        "III.5",
+        "La participation éprouvée",
+        "Distinction entre expérience et hypothèse, notes 1–4",
+        "Il tient pour donnée notre durée et une certaine participation de l’environnement à cette expérience. Mais il ne prétend pas encore connaître la nature intrinsèque de cette participation.",
+        "Le changement de lumière accompagne mon expérience sans me révéler à lui seul comment le temps appartient aux choses.",
+        "L’existence de l’expérience ne suffit pas à démontrer l’identité de toutes les durées."
+      ]
+    ]
+  ],
+  [
+    "2 · De l’expérience locale à l’hypothèse d’un temps universel",
+    [
+      [
+        "III.6",
+        "L’extension progressive",
+        "Élargissement du voisinage matériel",
+        "À partir du monde immédiatement perçu, l’imagination prolonge la contemporanéité vers d’autres régions de la matière. Une durée du monde devient pensable par continuité.",
+        "L’expérience du paysage s’étend par relais imaginés aux régions que je ne perçois pas directement.",
+        "Ce passage est une extension analogique, non une observation de la totalité de l’univers."
+      ],
+      [
+        "III.7",
+        "Des rythmes de durée différents",
+        "Hypothèse antérieure sur les vivants",
+        "Bergson rappelle avoir envisagé des tensions de durée différentes pour diverses formes de conscience. Il laisse ouverte la question de leur extension à la totalité matérielle.",
+        "Le rythme d’intégration de changements pourrait différer entre organismes, sans que nous éprouvions directement leur expérience.",
+        "Ne pas identifier cette distribution philosophique des rythmes à la dilatation physique mesurée par des horloges."
+      ],
+      [
+        "III.8",
+        "L’hypothèse provisoire d’un temps matériel commun",
+        "Choix annoncé",
+        "Bergson préfère, en l’état de son raisonnement, une unité du temps matériel. Il indique explicitement que cette préférence possède le statut d’hypothèse.",
+        "Préférer provisoirement une explication unitaire n’équivaut pas à l’avoir déduite des observations.",
+        "Un temps coordonné global unique n’est pas une conséquence générale de la relativité ; le choix bergsonien doit être examiné séparément."
+      ],
+      [
+        "III.9",
+        "La chaîne des consciences",
+        "Expérience de pensée par relais",
+        "Il imagine des consciences ayant un rythme analogue et des champs perceptifs qui se recouvrent successivement. Ces recouvrements servent à construire, par analogie, l’unité d’une expérience étendue.",
+        "Des observateurs répartis le long d’une rivière partagent avec leurs voisins une portion du paysage.",
+        "Le partage de régions perceptives n’établit pas par lui-même une synchronisation relativiste universelle pour des événements distants."
+      ],
+      [
+        "III.10",
+        "Le temps impersonnel et la portée de l’analogie",
+        "Conclusion provisoire",
+        "Une fois les relais imaginaires utilisés, Bergson les retire pour concevoir un temps qui ne soit la durée individuelle de personne. Il annonce sa compatibilité avec Einstein, à démontrer plus tard.",
+        "Une chaîne de témoins peut servir à former l’idée d’un monde commun, sans qu’un seul témoin le perçoive entièrement.",
+        "L’unité ainsi construite est l’hypothèse philosophique de Bergson ; elle est suspendue pour examiner la succession avant la confrontation du chapitre IV."
+      ]
+    ]
+  ],
+  [
+    "3 · Mémoire minimale, conscience et réalité du passage",
+    [
+      [
+        "III.11",
+        "Pourquoi suspendre l’hypothèse universelle",
+        "Transition vers le problème de la succession",
+        "Bergson met provisoirement de côté la question d’un temps unique, et se concentre sur le minimum nécessaire pour comprendre l’idée d’une réalité qui dure.",
+        "Avant de décider si toutes les durées sont une, demander ce qui constitue une succession.",
+        "Ne pas présenter la suite comme si l’unité temporelle était déjà acquise."
+      ],
+      [
+        "III.12",
+        "La liaison de l’avant et de l’après",
+        "Argument de la mémoire élémentaire",
+        "Deux apparitions totalement isolées ne fourniraient pas à la conscience une succession. Il faut une liaison qui donne la relation avant-après comme une continuité.",
+        "Deux sons sans aucune rétention du premier ne seraient pas éprouvés ensemble comme un enchaînement.",
+        "L’argument concerne les conditions de l’expérience ou de la conception de la succession ; sa portée ontologique demeure discutée."
+      ],
+      [
+        "III.13",
+        "Retirer les propriétés personnelles de la mémoire",
+        "Expérience de pensée minimale",
+        "Au lieu de projeter une mémoire humaine dans la matière, Bergson tente de réduire la mémoire au minimum : la liaison du moment précédent au moment présent.",
+        "Il ne s’agit pas de me rappeler une journée entière mais de ne pas perdre complètement la note qui vient de retentir.",
+        "La mémoire élémentaire ne suppose ni autobiographie, ni réflexion, ni une personne dissimulée dans chaque objet."
+      ],
+      [
+        "III.14",
+        "Le statut de cette conscience minimale",
+        "Conséquence bergsonienne",
+        "Bergson conclut que parler d’une durée réelle implique, selon le sens qu’il donne à la succession, au moins une conscience possible ou élémentaire. Le chapitre en fera un critère du temps réel.",
+        "Demander si un changement pourrait être éprouvé comme passage, plutôt que seulement énuméré sous forme d’états.",
+        "Ce critère appartient à sa philosophie ; la physique n’exige pas de conscience pour définir et mesurer un temps propre."
+      ],
+      [
+        "III.15",
+        "Pourquoi on ne superpose pas deux durées vécues",
+        "Critique de la mesure directe",
+        "La durée vécue et révolue ne peut être placée à côté d’une durée suivante comme on juxtapose deux longueurs pour en vérifier l’identité. La mesure exige donc une médiation symbolique.",
+        "Deux attentes de même longueur chronométrique peuvent être vécues très différemment.",
+        "Cela n’abolit pas la comparabilité des temps physiques ni la capacité scientifique de mesurer des intervalles."
+      ]
+    ]
+  ],
+  [
+    "4 · Du mouvement éprouvé au temps mesurable",
+    [
+      [
+        "III.16",
+        "Diviser la trace plutôt que le passage",
+        "Mélodie, flamme, étoile filante",
+        "Bergson distingue l’unité du mouvement vécu et la ligne qu’on peut décomposer à volonté. Il applique cette distinction au rapport de la durée à sa figuration.",
+        "On peut couper le dessin d’une trajectoire en dix segments ; ces dix portions de ligne ne sont pas dix arrêts obligatoires du mobile.",
+        "Le mouvement physique est analysable à l’aide de positions et de vitesses ; l’objection concerne la réduction du devenir à une juxtaposition."
+      ],
+      [
+        "III.17",
+        "Le geste et la trace",
+        "Exemple du doigt sur une feuille",
+        "Un acte exécuté possède une continuité éprouvée, tandis que son produit est une trace spatialement conservée. Cette correspondance permet à la trace de symboliser la durée du geste.",
+        "Tracer une ligne les yeux fermés, puis la regarder : le tracé demeure après le geste.",
+        "La longueur de la trace ne constitue pas automatiquement une horloge : elle doit être rapportée à un régime de mouvement et à une règle de mesure."
+      ],
+      [
+        "III.18",
+        "Les deux aspects d’un mouvement",
+        "Sensation intérieure et perception extérieure",
+        "Le même geste permet de passer du flux éprouvé à la trajectoire visible. Bergson y voit une médiation privilégiée dans la constitution du temps mesurable.",
+        "Déplacer lentement sa main : distinguer la continuité vécue de l’ensemble des points occupés.",
+        "Ces deux descriptions ne forment pas deux mouvements séparés et ne démontrent pas un dualisme de substances."
+      ],
+      [
+        "III.19",
+        "Le cas d’une mobilité extérieure",
+        "Contre-exemple de l’observateur uniquement visuel",
+        "Bergson envisage une conscience qui ne disposerait que de la perception d’un mouvement extérieur continu. Elle pourrait distinguer sa mobilité éprouvée de la ligne qu’il laisse.",
+        "Observer un objet parcourir une ligne lumineuse plutôt qu’exécuter soi-même le déplacement.",
+        "Le geste propre est privilégié pour comprendre la mesure, mais il n’en constitue pas une condition nécessaire."
+      ],
+      [
+        "III.20",
+        "Substituer un mouvement public à mon geste",
+        "Le voyage virtuel et le mouvement modèle",
+        "Un mouvement extérieur régulier peut devenir le compteur commun des durées. Bergson mentionne la rotation terrestre comme choix social et cosmique ; l’horloge moderne repose sur des étalons dont la régularité est définie et vérifiée.",
+        "Comparer la durée d’une lecture à l’évolution d’un compteur de secondes.",
+        "La rotation terrestre est ici un exemple historique ; le système international de mesure ne définit plus la seconde par une rotation terrestre supposée parfaitement uniforme."
+      ]
+    ]
+  ],
+  [
+    "5 · Les différentes simultanéités",
+    [
+      [
+        "III.21",
+        "Une attention capable de réunir des flux",
+        "Exemple au bord de la rivière",
+        "Bergson décrit une attention qui saisit des processus continus comme séparés et pourtant coprésents. Cette articulation précède la construction de dates ponctuelles.",
+        "Suivre à la fois le courant de l’eau, le mouvement d’un bateau et la durée de sa propre perception.",
+        "La coprésence vécue de flux ne signifie pas que tous leurs événements à distance aient le même temps coordonné."
+      ],
+      [
+        "III.22",
+        "La contemporanéité de deux flux",
+        "Définition en amont de l’exemple",
+        "Deux déroulements peuvent être distingués continûment ou réunis dans un même acte d’attention. Cette possibilité fournit à Bergson le sens premier de leur contemporanéité.",
+        "Écouter deux instruments jouant ensemble et passer d’une écoute globale à une attention portée à chacun.",
+        "Il s’agit d’une structure de l’expérience ; elle ne se substitue pas aux procédures de synchronisation des horloges."
+      ],
+      [
+        "III.23",
+        "La production d’un instant",
+        "Passage du point spatial à l’instant",
+        "L’instant naît, dans cette analyse, de l’interruption virtuelle que la pensée associe à un point de la ligne symbolisant le temps. Il présuppose une durée mais n’est pas une portion de durée.",
+        "Inscrire un repère à mi-chemin d’un tracé revient à fixer un point de la représentation.",
+        "Les instants mathématiques ont un usage légitime ; l’objection porte sur leur érection en éléments dont la durée serait exclusivement composée."
+      ],
+      [
+        "III.24",
+        "La coïncidence locale avec l’horloge",
+        "Les deux simultanéités instantanées",
+        "Bergson distingue le repérage conjoint d’un événement extérieur et d’une indication d’horloge, et le rapprochement de ces indications avec notre propre durée.",
+        "Une lampe s’allume près de l’horloge lorsque son compteur affiche 12:00 ; la perception en fait un repère de notre expérience.",
+        "La coïncidence d’événements au même lieu est invariante en relativité ; un sujet conscient n’est pas requis pour enregistrer physiquement cette coïncidence."
+      ],
+      [
+        "III.25",
+        "La simultanéité à distance réglée",
+        "Parenthèse sur les deux horloges",
+        "À ces formes, Bergson ajoute la simultanéité établie entre indications d’horloges éloignées, discutée dans la théorie relativiste. Il reconnaît que cette relation dépend du mode de synchronisation et du référentiel.",
+        "Deux horloges immobiles dans un même référentiel sont synchronisées par signaux ; un autre référentiel peut ne pas attribuer la même date à leurs indications correspondantes.",
+        "Ne pas confondre une coïncidence spatio-temporelle locale, la perception de signaux reçus au même moment et la simultanéité des événements d’émission distants."
+      ]
+    ]
+  ],
+  [
+    "6 · Ce que mesurer le temps veut dire",
+    [
+      [
+        "III.26",
+        "Le piège du changement d’échelle",
+        "La fiction du microbe et des horloges voisines",
+        "Bergson examine pourquoi l’esprit assimile facilement la simultanéité d’événements éloignés à celle d’événements considérés comme voisins. La distance que nous jugeons négligeable dépend de l’échelle utilisée.",
+        "Dans une maquette, deux sites éloignés sont représentés par des points très proches.",
+        "La réduction graphique des distances ne préserve pas à elle seule les relations temporelles physiques ; seule la coïncidence au même événement est indépendante du référentiel."
+      ],
+      [
+        "III.27",
+        "Dater avec un mouvement modèle",
+        "Retour aux deux opérations de mesure",
+        "Bergson construit la mesure en faisant correspondre des repères successifs d’un compteur à des événements du phénomène étudié. Il interprète le nombre obtenu comme un intervalle temporel par convention de mesure.",
+        "Un chronomètre part au début d’une expérience et ses indications jalonnent ensuite l’événement observé.",
+        "Cette reconstruction concerne la signification des repères ; dans la physique moderne, on mesure effectivement des intervalles de temps propre et coordonné selon des procédures définies."
+      ],
+      [
+        "III.28",
+        "Relier le compteur à la durée vécue",
+        "Second acte de pointage",
+        "Pour Bergson, les indications extérieures deviennent des indications temporelles au sens vécu parce qu’elles peuvent également jalonner l’expérience de succession.",
+        "Le nombre de secondes indiqué à la fin de la lecture est associé à ce que j’ai éprouvé pendant cette lecture.",
+        "Ne pas conclure que la validité d’un résultat chronométrique dépend du jugement subjectif de durée."
+      ],
+      [
+        "III.29",
+        "L’expérience de pensée de l’accélération générale",
+        "Tous les mouvements et leur compteur accélérés",
+        "Si tous les processus et l’étalon qui les compare changent proportionnellement, les rapports internes restent identiques. Bergson suppose hypothétiquement une conscience non solidaire de ce changement qui pourrait l’éprouver.",
+        "Multiplier par deux la cadence de chaque séquence d’une simulation ainsi que celle de son compteur ne modifie aucun rapport des compteurs internes.",
+        "La vitesse du temps pris en lui-même n’est pas une grandeur standard mesurable ; la conscience extérieure à ces mouvements est une hypothèse, explicitée aussi en note 6."
+      ],
+      [
+        "III.30",
+        "L’intervalle et ses extrémités",
+        "Limite de la représentation quantitative selon Bergson",
+        "Bergson soutient que compter des repères, même de plus en plus proches, ne donne pas par soi-même la qualité du passage entre eux. Il en tire une distinction entre mesure et expérience du devenir.",
+        "Un enregistrement à fréquence croissante précise la trajectoire et ses variations, mais ne livre pas à lui seul ce que l’acte est pour son agent.",
+        "Il serait inexact d’en déduire que les sciences ne peuvent étudier aucun processus continu ou aucun intervalle ; elles le font avec des modèles et des mesures."
+      ]
+    ]
+  ],
+  [
+    "7 · Le temps représenté et la dimension supplémentaire",
+    [
+      [
+        "III.31",
+        "L’univers donné d’un seul coup",
+        "Limite idéale du déroulement infiniment rapide",
+        "Bergson imagine la substitution d’une représentation de tous les événements au déroulement de ceux-ci. Si les correspondances entre les états demeurent, certaines relations mathématiques sont conservées.",
+        "Disposer sur une table les photographies d’une animation au lieu de la faire défiler.",
+        "Il s’agit d’une expérience de pensée sur la représentation et non d’un scénario cosmologique validé."
+      ],
+      [
+        "III.32",
+        "Ajouter une dimension",
+        "Série des univers de zéro à trois dimensions",
+        "Pour juxtaposer les états successifs d’un univers de n dimensions comme un tableau global, Bergson ajoute une dimension à la représentation. Une suite de points devient une ligne, une suite d’images planes un empilement.",
+        "Un album d’images planes ordonnées sur un axe supplémentaire conserve leur ordre.",
+        "Cette construction ne doit pas être identifiée à l’espace-temps relativiste, où la coordonnée temporelle joue un rôle métrique et causal spécifique."
+      ],
+      [
+        "III.33",
+        "Refaire à l’envers le chemin symbolique",
+        "Retour des points à la durée",
+        "La ligne temporelle reçoit son sens de ce qu’elle représente. Bergson propose de remonter des repères à un mouvement continu puis à l’expérience de succession.",
+        "Suivre une partition jusqu’à entendre la phrase musicale qu’elle représente.",
+        "Reconstituer la signification vécue d’un symbole ne nie pas l’autonomie ni la précision de la description mathématique."
+      ],
+      [
+        "III.34",
+        "La tentation du temps déjà donné",
+        "Objection de l’univers entièrement représenté",
+        "Une objection consiste à lire la représentation complète de l’histoire comme une réalité achevée où la nouveauté serait seulement l’ignorance d’un avenir déjà fixé. Bergson reconnaît la force de cette métaphysique mais la distingue des résultats scientifiques.",
+        "Une pellicule de film contient toutes ses images ; il ne s’ensuit pas que toute évolution réelle ait la même structure qu’un film terminé.",
+        "L’image du déroulement déjà donné ne découle pas sans prémisse philosophique du formalisme relativiste ; distinguer géométrie, déterminisme et éternisme."
+      ],
+      [
+        "III.35",
+        "Compatibilité possible de la durée avec l’espace-temps",
+        "Minkowski, Einstein et renvoi à Whitehead, note 8",
+        "Bergson soutient que l’on peut accepter la représentation relativiste tout en considérant la durée comme réelle et créatrice. Il mentionne Whitehead comme interlocuteur qui pense le passage de la nature.",
+        "Une carte des événements peut être admise comme description sans décider par elle-même pourquoi le devenir est éprouvé.",
+        "La compatibilité est une proposition philosophique à examiner ; l’espace-temps n’est pas une ligne d’instants empilés comme de simples points spatiaux."
+      ]
+    ]
+  ],
+  [
+    "8 · Le critère bergsonien et ses limites",
+    [
+      [
+        "III.36",
+        "Distinguer ce qui est éprouvé de ce qui est supposé",
+        "Retour à l’expérience",
+        "Bergson oppose la succession éprouvée aux constructions métaphysiques que suscite son expression géométrique. Il choisit de ne sacrifier aucun terme de l’expérience au départ de l’enquête.",
+        "On peut reconnaître le passage du temps sans décider immédiatement si le futur est déjà réel de la même façon que le passé.",
+        "L’appel à l’expérience n’est pas une réfutation expérimentale des ontologies rivales."
+      ],
+      [
+        "III.37",
+        "Deux excès d’interprétation du temps d’Einstein",
+        "Transition vers la question du réel",
+        "Bergson juge hâtifs à la fois le rejet de tous les temps relativistes comme inventions dépourvues de rapport au réel et l’identification totale du réel au schéma mathématique.",
+        "Une mesure de durée expérimentale est réelle comme opération et résultat, même si sa signification métaphysique reste discutée.",
+        "Ne pas transformer le débat en opposition simpliste entre un philosophe du vécu et des physiciens qui n’étudieraient que des fictions."
+      ],
+      [
+        "III.38",
+        "Un critère limité au temps",
+        "Restriction explicite de la réalité étudiée",
+        "Bergson n’entend pas donner une définition générale du réel. Pour le problème du temps, il propose de demander si une succession pourrait être perçue ou vécue par une conscience réelle ou possible.",
+        "La notion d’un avant et d’un après est interrogée sous le rapport de leur liaison possible dans l’expérience.",
+        "C’est une définition de travail choisie par Bergson, non un critère universel accepté indistinctement par tous les savants."
+      ],
+      [
+        "III.39",
+        "Perceptibilité et temps fictif",
+        "Application annoncée aux temps relativistes",
+        "Bergson nomme fictif un temps dont les conditions de définition excluraient, selon lui, le fait de pouvoir être vécu à la grandeur qui lui est assignée. Il annonce que de tels cas apparaîtront dans son interprétation d’Einstein.",
+        "Comparer une mesure faite par une horloge qui accompagne un processus à une date assignée à distance, en demandant à quoi chaque nombre se rapporte.",
+        "Un temps coordonné distant n’est pas un temps propre local ; cette différence n’implique pas que les durées mesurées physiquement par des horloges soient fictives."
+      ],
+      [
+        "III.40",
+        "Ce qui reste à établir",
+        "Derniers paragraphes ; préparation de IV",
+        "Le chapitre a construit les distinctions entre passage, représentation, mesure et perceptibilité. Il ne leur a pas encore fait subir l’épreuve détaillée des diverses situations relativistes.",
+        "Lire le chapitre suivant en repérant chaque fois l’événement, l’horloge, le référentiel et l’interprétation proposée.",
+        "Ne pas conclure déjà à l’unité prouvée du temps ni attribuer à Deleuze une simple reprise du critère de Bergson sans lecture de son texte."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationThreeLabs=[
+  [
+    "Atelier 1 · De la note à la mélodie",
+    "Écouter les premières notes d’une phrase musicale, puis essayer de les comprendre indépendamment les unes des autres. Quelle différence Bergson cherche-t-il à dégager ?",
+    "La mélodie n’est pas une somme de notes isolées : leur sens dépend de la continuité et de la liaison de ce qui précède avec ce qui suit. La mémoire élémentaire désigne ce maintien minimal, pas le rappel volontaire."
+  ],
+  [
+    "Atelier 2 · Trois statuts de connaissance",
+    "Classer : j’éprouve une succession ; le champ matériel perçu participe à cette expérience ; toutes les choses durent dans un temps commun.",
+    "Le premier énonce une expérience intérieure ; le deuxième une participation perceptive dont la nature est à déterminer ; le troisième une hypothèse analogique. Bergson la privilégie, mais ne la considère pas comme démontrée."
+  ],
+  [
+    "Atelier 3 · Le geste et le compteur",
+    "Tracer une ligne en deux secondes, puis la même ligne en six secondes. Pourquoi sa longueur seule ne mesure-t-elle pas la durée du tracé ?",
+    "Deux mouvements peuvent laisser une trace de même longueur et avoir des durées physiques différentes. Leur mouvement doit être rapporté à une procédure de mesure temporelle. Le passage vécu n’est pas identique à la trace spatiale."
+  ],
+  [
+    "Atelier 4 · Quatre régimes de simultanéité",
+    "Distinguer les flux perçus ensemble, l’événement daté par une horloge voisine, l’association de cette date avec la durée interne et deux dates assignées à distance.",
+    "La coprésence de flux est première dans la genèse bergsonienne ; la coïncidence événement–horloge permet le repérage local ; la liaison à la durée intérieure constitue le sens vécu de la mesure ; la synchronisation à distance relève d’une règle physique dépendant du référentiel."
+  ],
+  [
+    "Atelier 5 · Réception et émission",
+    "Un observateur reçoit deux éclairs au même instant de son existence. Peut-il déduire que les émissions des deux signaux étaient simultanées ?",
+    "Non. Il faut connaître la propagation et le référentiel retenu. La réception conjointe au même événement ne suffit pas à fixer la simultanéité de deux événements distants."
+  ],
+  [
+    "Atelier 6 · L’étalon accéléré",
+    "On modifie proportionnellement tous les processus d’une simulation et les cadences de ses compteurs internes. Que peuvent constater les compteurs ?",
+    "Les rapports restent inchangés si la modification est strictement uniforme. L’hypothèse d’un observateur qui n’est pas solidaire de cette modification introduit un autre terme de comparaison : elle n’est pas une mesure interne du temps absolu."
+  ],
+  [
+    "Atelier 7 · Le film et le futur",
+    "Une animation peut être représentée par un fichier contenant chaque image. Cela prouve-t-il que l’avenir du monde existe déjà intégralement ?",
+    "Non. La structure du fichier et la manière dont un modèle géométrique représente les événements n’impliquent pas sans prémisses supplémentaires une ontologie du futur. Bergson distinguera représentation du devenir et question de sa réalité."
+  ],
+  [
+    "Atelier 8 · Temps propre et critère philosophique",
+    "Une horloge enregistre une durée pendant un trajet sans être lue par une conscience. Comment distinguer la validité physique de cette mesure du critère philosophique bergsonien ?",
+    "L’horloge accumule un temps propre réel et mesurable le long de sa trajectoire. Bergson demande, pour sa définition du temps réel en tant que succession, une possibilité d’expérience. Il faut examiner cette thèse dans son cadre sans déduire que les temps propres physiquement mesurés sont fictifs."
+  ]
+];
+  function bergsonDurationThreePanel(table,ext){
+    const src='https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_III';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-three-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire le chapitre III · Alcan, 1923')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-three-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-three-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-duration-three><summary>III · De la nature du temps — lecture suivie (40 moments)</summary><div class="bodytext"><p><b>Découvrir :</b> écouter une mélodie qui se déploie, puis regarder sa partition. La partition donne un ensemble de repères juxtaposés ; l’écoute fait éprouver un passage où les notes antérieures continuent de donner sens aux suivantes. Comment ce passage devient-il un objet de mesure ?</p><p><b>Assimiler :</b> Bergson distingue la durée éprouvée, son extension hypothétique au monde, la substitution d’un mouvement compteur, le relevé des simultanéités et le temps représenté.</p><p><b>Approfondir :</b> il propose un critère philosophique du temps réel lié à la possibilité d’une succession éprouvée. Cela ne démontre ni l’unité d’un temps physique absolu, ni l’irréalité des temps propres de trajectoires distinctes.</p><p>'+ext(src,'Lire le chapitre III · Alcan, 1923')+' (p. 54–90)</p>'+table('Architecture argumentative du chapitre III',['Groupe','Moments','Opération'],[
+      ['1','III.1–5','Partir de la durée intérieure.'],['2','III.6–10','Dégager l’hypothèse d’un temps impersonnel commun.'],['3','III.11–15','Examiner mémoire, conscience et mesure directe.'],['4','III.16–20','Passer du geste à la trace puis au compteur.'],['5','III.21–25','Distinguer les différents sens de la simultanéité.'],['6','III.26–30','Comprendre le repérage temporel et ses limites.'],['7','III.31–35','Distinguer représentation spatiale et devenir.'],['8','III.36–40','Formuler le critère bergsonien et préparer IV.']
+    ],'data-a1-bergson-duration-three-frame')+table('Expérience, analogie et construction',['Statut','Ce que Bergson avance','Limite'],[
+      ['Donnée immédiate','Succession vécue et rétention de ce qui précède.','Ne prouve pas l’identité de toutes les durées.'],
+      ['Participation perceptive','Des changements matériels accompagnent la durée intérieure.','Nature intrinsèque de la participation à déterminer.'],
+      ['Hypothèse analogique','Étendre la durée commune par une chaîne imaginaire de consciences.','Ni mesure ni preuve d’un temps physique universel.'],
+      ['Critère philosophique','Un temps réel doit pouvoir être éprouvé comme succession.','À tester dans IV ; ne pas assimiler aux conditions physiques d’une mesure.']
+    ],'data-a1-bergson-duration-three-status')+table('Quatre régimes de simultanéité',['Régime','Ce qui est relié','Exemple et garde-fou'],[
+      ['Contemporanéité de flux','Des processus continus appréhendés ensemble.','Entendre deux mélodies ensemble ; ne définit pas la simultanéité de leurs événements distants.'],
+      ['Coïncidence locale','Un événement et une indication d’horloge au même lieu et au même temps.','Un éclair devant le compteur ; la coïncidence est invariante.'],
+      ['Liaison à la durée intérieure','Des repères et les moments dégagés dans une expérience de succession.','Relier l’indication à une attente vécue ; ne conditionne pas la validité physique du résultat.'],
+      ['Simultanéité à distance','Des événements datés par des horloges synchronisées dans un référentiel.','Deux indications de 12 h dans le même référentiel ; autre synchronisation possible en mouvement relatif.']
+    ],'data-a1-bergson-duration-three-sim')+table('Du déroulement à sa représentation — et retour',['Étape','Opération','Exemple'],[
+      ['1','Éprouver le passage.','Accomplir un geste continu.'],
+      ['2','Associer le mouvement à une trace divisible.','Observer le tracé du geste.'],
+      ['3','Choisir un étalon régulier et des repères.','Utiliser un compteur de secondes.'],
+      ['4','Dater les événements et les rapporter à des coordonnées.','Représenter leur ordre et leurs relations.'],
+      ['5','Remonter du symbole vers la succession qu’il représente.','Distinguer la représentation d’une histoire de son passage vécu.']
+    ],'data-a1-bergson-duration-three-chain')+table('Renvois explicites dans le texte de Bergson',['Texte','Note','Problème'],[
+      ['Essai sur les données immédiates de la conscience (1889), II–III','1, 4, 7','Multiplicité qualitative, durée et symbolisation.'],
+      ['Matière et mémoire (1896), I–III','1, 3, 6','Perception, mémoire, conscience et critique de l’épiphénoménisme.'],
+      ['L’Évolution créatrice (1907)','1','Durée et nouveauté.'],
+      ['Introduction à la métaphysique (1903) et La Perception du changement (1911)','1','Accès à la continuité et critique de sa reconstruction par des états.'],
+      ['L’Énergie spirituelle (1919), notamment texte VII','6','Critique du parallélisme psychophysiologique ; ne pas transposer comme théorie neuroscientifique établie.'],
+      ['Whitehead, The Concept of Nature (1920)','8','Le passage de la nature et sa distinction du temps mesurable.']
+    ],'data-a1-bergson-duration-three-cross')+'<p>Le rapprochement de Whitehead est confronté au passage de '+ext('https://en.wikisource.org/wiki/Page%3AThe_Concept_of_Nature.djvu/67','The Concept of Nature · texte original, p. 54')+' où il reconnaît l’accord de son idée de passage avec Bergson ; cette proximité ne suffit pas à établir une identité de doctrines. Le raccord à Le Bergsonisme IV nécessite toujours la lecture du texte de Deleuze.</p><h4>Les huit mouvements de l’argument</h4>'+bergsonDurationThreeGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationThreeLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spacetime/','Géométrie de l’espace-temps · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/twins/','Comparaison des temps propres')+' · '+ext('https://www.bipm.org/fr/si-base-units/second','Définition actuelle de la seconde · BIPM')+'. La distinction philosophique entre passage et mesure ne remet pas en cause la validité des mesures physiques. Les 40 moments et les exemples sont des constructions éditoriales d’Atlas, non des divisions originales.</p></div></details>';
+  }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre III, la nature du temps et sa mesure.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+'</div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre IV, la pluralité des Temps et l’épreuve du critère bergsonien.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
