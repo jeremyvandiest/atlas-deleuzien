@@ -5812,7 +5812,7 @@
     ],
     "10": [
       "Une distinction de plans",
-      "Le Temps unique est une thèse philosophique de coexistence virtuelle, non l’affirmation que toutes les horloges doivent indiquer la même durée ni une réfutation des résultats physiques de la relativité.",
+      "Deleuze lit le Temps unique comme coexistence virtuelle et défend la critique bergsonienne de la pluralité des temps vivables. Atlas distingue cette position historique de sa propre précaution : les temps propres mesurables peuvent différer réellement.",
       "IV"
     ],
     "11": [
@@ -5859,7 +5859,7 @@
     ],
     "6": [
       "Deux chapitres à ne pas confondre",
-      "Le chapitre III porte sur le passé virtuel et l’actualisation du souvenir. Le chapitre IV étend la question à la coexistence des rythmes et à l’unité du Temps. Le cône ne représente pas des cases de souvenirs dans le cerveau ; les niveaux sont des degrés de contraction du passé.",
+      "Le chapitre III porte sur le passé virtuel et l’actualisation du souvenir. Le chapitre IV étend la question à la coexistence des rythmes et à l’unité du Temps ; il reconstruit les trois hypothèses de Bergson et défend sa critique de la relativité. Le cône ne représente pas des cases de souvenirs dans le cerveau. Le contraste entre temps vécu et temps propre physique doit rester explicite.",
       "III–IV"
     ],
     "7": [
@@ -5894,7 +5894,7 @@
     "author-leibniz": ["Contraste","L’Essai III interroge la prévision d’un acte libre ; L’Évolution créatrice IV confronte les métaphysiques modernes au devenir. Le monde de Leibniz et la production temporelle du nouveau ne relèvent pas d’un même régime du possible."],
     "author-riemann": [
       "Transformation",
-      "Le concept mathématique de multiplicité fournit un repère pour distinguer des types de diversité. Bergson en déplace la portée vers la durée qualitative. L’analogie n’autorise pas à identifier durée vécue et variété mathématique."
+      "Le concept mathématique de multiplicité fournit un repère pour distinguer des types de diversité. Bergson en déplace la portée vers la durée qualitative. Le Bergsonisme IV (trad. anglaise p. 79–80) reconstruit ce contraste ; le sens mathématique chez Riemann demande une vérification indépendante. L’analogie n’autorise pas à identifier durée vécue et variété mathématique."
     ],
     "work-es": [
       "Comparaison",
@@ -5944,11 +5944,11 @@
     ],
     "route-time": [
       "Transformation",
-      "Mettre en regard la contraction humienne de la répétition et la coexistence bergsonienne du passé. Deleuze construit deux synthèses distinctes dans Différence et répétition ; le passé pur ne doit pas être confondu avec la troisième synthèse ou le retour du même."
+      "Mettre en regard la contraction humienne de la répétition et la coexistence bergsonienne du passé. Deleuze construit deux synthèses distinctes dans Différence et répétition ; le passé pur ne doit pas être confondu avec la troisième synthèse. Le chapitre IV du Bergsonisme pose en outre la coexistence des flux dans un Temps unique : cette thèse ne rend pas fictifs les écarts de temps propre."
     ],
     "route-being-immanence": [
       "Comparaison",
-      "Le monisme bergsonien pense les degrés virtuels d’une Nature commune et leurs lignes divergentes. C’est un voisinage fécond avec l’immanence deleuzienne, mais non une démonstration de la thèse scotiste de l’univocité."
+      "Le monisme bergsonien pense les degrés virtuels d’une Nature commune et leurs lignes divergentes. Le Bergsonisme IV réarticule monisme et pluralisme, sans annuler les différences actuelles ; la genèse de ces différences est reprise au chapitre V. C’est un voisinage fécond avec l’immanence deleuzienne, mais non une démonstration de la thèse scotiste de l’univocité."
     ],
     "interlude-emp-rat": [
       "Déplacement",
@@ -5956,7 +5956,7 @@
     ],
     "interlude-phenom": [
       "Comparaison",
-      "La description de la durée vécue permet un rapprochement avec les analyses phénoménologiques du temps, mais le passé en soi et le monisme virtuel de la lecture deleuzienne dépassent la seule description d’une conscience."
+      "La description de la durée vécue permet un rapprochement avec les analyses phénoménologiques du temps, mais le passé en soi et le monisme virtuel de la lecture deleuzienne dépassent la seule description d’une conscience. Le chapitre IV distingue coexistence vécue et simultanéité coordonnée ; la comparaison phénoménologique ne prouve pas une simultanéité absolue."
     ],
     "interlude-psy": [
       "Comparaison",
@@ -14357,13 +14357,253 @@
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","La distinction entre action et survivance engage une lecture ontologique, pas une négation scientifique des mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
-    ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le monisme du Temps est un résultat de la lecture de Deleuze, à distinguer du dualisme revendiqué par Bergson."],
+    ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le chapitre IV articule la distinction matière/mémoire et les degrés virtuels de la contraction ; Deleuze systématise aussi l’unité du temps explicitement défendue par Bergson dans Durée et simultanéité."],
     ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
     ["Intuition, différence et degrés de durée","Introduction à la métaphysique · L’Évolution créatrice III","L’intuition vise la réalité en mouvement ; Bergson distingue l’analyse stabilisante, des concepts ajustés au réel et une pluralité de tensions de durée.","Le Bergsonisme I–V · cours de Saint-Cloud, 9 mai 1960","Dans le manuscrit publié en 2004 (p. 186–188), Deleuze reconstruit trois dimensions : division des phénomènes mixtes en directions qualitativement distinctes, dissymétrie de la différence et genèse à partir des degrés virtuels de la durée. La difficulté entre différences de nature et de degré est également posée p. 178. Il s’agit du cours, non d’une collation du texte de 1966 ni d’une identification des doctrines."],
     ["Vérité, expérience et création","Sur le pragmatisme de William James · Introduction I","Bergson interprète la vérité comme création de voies dans la réalité mobile sans confondre création et arbitraire ; la note 5 précise le statut de sa formule. James distingue vérification, croyance et contraintes de l’expérience.","Cinéma 2 · cours sur vérité et temps, 13 décembre 1983","Deleuze rapproche James de nouveaux modes de perception et Bergson du nouveau découpage du monde par les concepts. Il élabore ensuite sa propre articulation concept, affect, percept et création du vrai dans la crise temporelle de la forme du vrai. Ce rapprochement primaire n’identifie pas la vérification pragmatiste et les puissances du faux."]
   ];
+  const bergsonDeleuzeFourUnits=[
+  [
+    "D.IV.1",
+    "Deux distinctions, deux opérations",
+    "73–74",
+    "Matière et mémoire IV",
+    "Deleuze distingue l’analyse des mixtes de leur unité ontologique.",
+    "Lorsque l’odeur d’un lieu déclenche un souvenir, l’expérience associe perception et mémoire. On peut les distinguer sans supposer qu’elles appartiennent à deux mondes étrangers.",
+    "Le passage d’une distinction analytique à une genèse commune exige un argument, pas seulement la constatation d’un mélange."
+  ],
+  [
+    "D.IV.2",
+    "Présent et passé",
+    "74",
+    "Matière et mémoire III–IV",
+    "Le présent devient un degré extrême de la mémoire-contraction.",
+    "Une personne mobilise toute son expérience dans un geste rapide. La question ontologique porte sur ce que ce geste présuppose, et non uniquement sur le souvenir qu’elle se représente.",
+    "Ne pas confondre l’image-souvenir psychologique, le passé pur et la contraction qui rend compte de la présence."
+  ],
+  [
+    "D.IV.3",
+    "De la quantité à la qualité",
+    "74–76",
+    "Matière et mémoire IV",
+    "La contraction doit rendre intelligible le rapport entre vibration et qualité.",
+    "Une fréquence physique est chiffrable, mais le timbre entendu possède une organisation qualitative. Une correspondance ne suffit pas à épuiser la description de l’écoute.",
+    "La contraction bergsonienne n’est ni le facteur γ de Lorentz ni un modèle neuroscientifique validé."
+  ],
+  [
+    "D.IV.4",
+    "Trois hypothèses ontologiques",
+    "76–78",
+    "Essai II ; Matière et mémoire IV ; L’Évolution créatrice I ; Durée et simultanéité III",
+    "Deleuze situe les textes entre pluralisme généralisé, restreint et monisme.",
+    "Demander si chaque chose a sa propre durée, si seules certaines unités vivantes durent ou si leurs durées relèvent d’un horizon commun. Ces questions n’ont pas le même objet.",
+    "Ce tableau reconstruit les hypothèses comparées par Deleuze ; ce n’est pas une périodisation rigide de Bergson."
+  ],
+  [
+    "D.IV.5",
+    "Quel type de multiplicité ?",
+    "79–80",
+    "Essai II ; Durée et simultanéité III",
+    "L’alternative numérique un/multiple est déplacée vers une différence de multiplicité.",
+    "Trois objets sur une table et trois phases d’un morceau de musique n’ont pas les mêmes rapports ; les phases se modifient selon l’écoute et la coupe.",
+    "L’exemple illustre deux régimes philosophiques ; il n’interdit pas aux mathématiques de décrire des continuums."
+  ],
+  [
+    "D.IV.6",
+    "Le troisième flux",
+    "80–82",
+    "Durée et simultanéité III",
+    "Un vécu englobe des flux sans les réduire à des instants juxtaposés.",
+    "Pendant un trajet, écouter le bruit régulier des roues, une conversation et sa propre attente. Les trois processus diffèrent ; ils peuvent néanmoins appartenir à une même expérience.",
+    "Cette coexistence justifie une interrogation phénoménologique, pas la synchronisation absolue d’horloges lointaines."
+  ],
+  [
+    "D.IV.7",
+    "Unité et pluralité",
+    "82–83",
+    "Durée et simultanéité III–IV ; Matière et mémoire IV",
+    "Deleuze réconcilie les hypothèses en distinguant tout virtuel et flux actuels.",
+    "Une composition n’est pas un son homogène : plusieurs lignes peuvent être entendues ensemble tout en conservant leur caractère distinct. La comparaison aide à interroger l’unité sans uniformité.",
+    "Il s’agit d’une analogie pédagogique, non d’une preuve cosmologique du monisme."
+  ],
+  [
+    "D.IV.8",
+    "L’épreuve relativiste",
+    "83–85",
+    "Durée et simultanéité IV et appendices",
+    "Deleuze reprend la défense bergsonienne contre la pluralité des temps vivables.",
+    "Deux montres identiques suivent des trajets différents puis se retrouvent : leurs relevés restent comparables et peuvent différer, même si les porteurs ont tous vécu normalement.",
+    "L’interprétation du temps symbolique défendue par Deleuze ne rend pas fictif le temps propre expérimental."
+  ],
+  [
+    "D.IV.9",
+    "Les simultanéités",
+    "84–85",
+    "Durée et simultanéité III–IV",
+    "Deleuze distingue les synchronisations à distance, les coïncidences et la coexistence des flux.",
+    "Une sonnerie près d’une horloge, son observation dans une conscience et la datation de sonneries séparées par une distance doivent être analysées séparément.",
+    "Une coïncidence locale est invariante ; la simultanéité distante en général ne l’est pas."
+  ],
+  [
+    "D.IV.10",
+    "Le mixte espace-temps",
+    "85–86",
+    "Durée et simultanéité VI ; La Pensée et le mouvant, introduction II, note 2",
+    "Deleuze reconnaît l’originalité scientifique de Minkowski tout en contestant sa portée ontologique.",
+    "Une carte de trajets datés autorise des calculs que l’expérience directe seule ne saurait faire. Il reste pertinent de demander si une carte décrit l’activité de création.",
+    "La métrique distingue les directions temporelles et spatiales : parler de spatialisation est une thèse de lecture, pas une description complète de la physique."
+  ],
+  [
+    "D.IV.11",
+    "Matière, étendue et espace",
+    "86–88",
+    "Matière et mémoire IV ; L’Évolution créatrice III",
+    "L’espace homogène est distingué de l’étendue concrète.",
+    "Le plan d’une pièce rend ses dimensions interchangeables en unités ; l’expérience de son sol, de ses matières et de ses contours conserve des différences qualitatives.",
+    "Ne pas prendre ce schème de genèse comme une théorie géométrique ou physique de la matière."
+  ],
+  [
+    "D.IV.12",
+    "La suite du problème",
+    "88–89 ; ouverture de V, 91",
+    "L’Évolution créatrice III ; Le Bergsonisme V",
+    "La genèse conjointe de matière et intelligence ouvre sur la différenciation.",
+    "Une technique se développe en fonction de contraintes matérielles qu’elle transforme aussi : l’analogie invite à penser une genèse réciproque plutôt qu’une forme déjà donnée.",
+    "La question de la compatibilité des degrés virtuels et des différences actuelles n’est pleinement reprise qu’au chapitre V."
+  ]
+];
+  const bergsonDeleuzeFourLabs=[
+  [
+    "Atelier 1 · Distinguer et réunir",
+    "Une expérience mêle perception, passé et action. Pourquoi l’unité vécue ne suffit-elle pas à expliquer leur rapport ?",
+    "Parce que l’expérience mêlée ne montre pas à elle seule les fonctions qui la constituent. Séparer ces fonctions puis expliquer leur coopération donne un ordre d’analyse ; ne pas prendre la séparation pour une preuve de substances isolées."
+  ],
+  [
+    "Atelier 2 · Unité sans homogénéité",
+    "Une mélodie polyphonique offre-t-elle un simple exemple de multiplicité numérique ?",
+    "On peut compter les voix, mais ce comptage ne rend pas compte de leur co-présence ni de leurs relations évolutives. C’est une analogie du problème philosophique d’unité et de diversité, pas une démonstration du Temps universel."
+  ],
+  [
+    "Atelier 3 · Les deux observateurs",
+    "Deux voyageurs mesurent des durées différentes après avoir suivi des trajectoires distinctes. Faut-il conclure que l’un n’est qu’imaginé ?",
+    "Non. Les horloges peuvent être réellement réunies et leurs temps propres comparés. La question de l’expérience vécue n’autorise pas à nier cet écart physique, contrairement à la défense bergsonienne reprise par Deleuze."
+  ],
+  [
+    "Atelier 4 · Du flux à la mesure",
+    "Deux musiciens jouent ensemble. Pourquoi la coexistence vécue ne donne-t-elle pas automatiquement une datation de deux événements distants ?",
+    "Elle exprime la relation de processus dans l’expérience. Une synchronisation distante suppose un protocole, un référentiel et des signaux. Une coïncidence locale n’est pas la simultanéité distante."
+  ],
+  [
+    "Atelier 5 · Vers le chapitre V",
+    "Reconnaître une unité virtuelle suffit-il à expliquer l’apparition des différences actuelles ?",
+    "Non. Il faut encore expliquer la différenciation, c’est-à-dire la production de directions véritablement distinctes. Deleuze ouvre explicitement ce problème au chapitre V ; ne pas assimiler l’unité à un modèle préformé."
+  ]
+];
+  const bergsonDeleuzeFourHypotheses=[
+  [
+    "Pluralisme généralisé",
+    "Pluralité radicale de durées",
+    "Diversité des flux actuels",
+    "Matière et mémoire IV"
+  ],
+  [
+    "Pluralisme restreint",
+    "Durées rapportées au tout de l’univers",
+    "Participation au même tout virtuel",
+    "L’Évolution créatrice I ; Durée et simultanéité III"
+  ],
+  [
+    "Monisme",
+    "Unité du Temps",
+    "Condition commune, non homogénéisation des flux",
+    "Durée et simultanéité III–IV"
+  ]
+];
+  const bergsonDeleuzeFourSimultaneities=[
+  [
+    "Horloges éloignées",
+    "Synchronisation en coordonnées",
+    "Dépend du référentiel ; mesurable par protocole."
+  ],
+  [
+    "Événement et horloge proche",
+    "Coïncidence locale",
+    "Deux occurrences au même événement ; invariante."
+  ],
+  [
+    "Coïncidence et durée vécue",
+    "Inscription dans une expérience",
+    "Rapport phénoménologique ; ne suffit pas à une mesure distante."
+  ],
+  [
+    "Flux simultanés",
+    "Coexistence de processus",
+    "Thèse philosophique ; à distinguer d’un temps coordonné global."
+  ]
+];
+  const bergsonDeleuzeFourLevels=[
+  [
+    "Bergson 1896",
+    "Matière et mémoire IV",
+    "Rythmes, contraction, extension concrète."
+  ],
+  [
+    "Bergson 1907",
+    "L’Évolution créatrice I–III",
+    "Devenir du tout, genèse de la matière et de l’intelligence."
+  ],
+  [
+    "Bergson 1922–1923",
+    "Durée et simultanéité III–IV, VI, appendices",
+    "Temps vécu, mesure, défense du Temps unique."
+  ],
+  [
+    "Bergson 1934",
+    "La Pensée et le mouvant, introduction II, note 2",
+    "Maintien de la distinction entre réalité mathématique et expérience."
+  ],
+  [
+    "Deleuze 1966",
+    "Le Bergsonisme IV",
+    "Reconstruction de la coexistence virtuelle ; défense de la critique bergsonienne."
+  ],
+  [
+    "Lecture critique Atlas",
+    "Relativité actuelle",
+    "Temps propres invariants et écarts mesurables : ne pas confondre la philosophie du vécu et les résultats physiques."
+  ]
+];
+  const bergsonDeleuzeFourNote=[
+  [
+    "L’équivoque du terme relativité",
+    "La dépendance de coordonnées envers un repère n’est pas le relativisme de la connaissance.",
+    "Distinguer ce que la théorie rend invariant des coordonnées servant à le décrire."
+  ],
+  [
+    "Science et métaphysique",
+    "Bergson ne tient pas la connaissance scientifique pour une pure apparence. Il sépare toutefois représentation et expérience.",
+    "Reconnaître la portée empirique de la relativité sans prétendre en déduire toute métaphysique."
+  ],
+  [
+    "Le physicien représenté",
+    "La note maintient l’argument que le choix du référentiel ferait des autres sujets des représentations.",
+    "Un choix de coordonnées n’abolit ni les sujets ni les mesures d’autres horloges."
+  ],
+  [
+    "La continuité de la thèse",
+    "La note publiée en 1934 revient au désaccord de 1922–1923.",
+    "Il serait inexact de présenter Bergson comme ayant simplement abandonné son interprétation."
+  ]
+];
+  function bergsonDeleuzeFourPanel(kind){
+    const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    const units=bergsonDeleuzeFourUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-four-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Le Bergsonisme, trad. anglaise, p. '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
+    const labs=bergsonDeleuzeFourLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-four-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
+    return "<section class=\"section-card\" data-a1-bergson-deleuze-four><h3>Le Bergsonisme IV · confronter les textes</h3><div class=\"bodytext\"><p><b>Découvrir :</b> vivre ensemble plusieurs processus ne revient ni à les rendre identiques, ni à les compter comme des objets séparés. Le problème est la nature de leur coexistence.</p><p><b>Assimiler :</b> Deleuze distingue les différences actuelles et leur rapport à une unité virtuelle. Il relit ainsi la tension entre Matière et mémoire, L’Évolution créatrice et Durée et simultanéité.</p><p><b>Approfondir :</b> Deleuze défend aussi l’interprétation bergsonienne de la relativité. Atlas en expose le geste sans valider sa négation des écarts de temps propre mesurables. Le dernier problème, la genèse des différences de nature à partir des degrés virtuels, appelle le chapitre V.</p><p>"+ext('https://catalogue.bnf.fr/ark:/12148/cb32977747x','Deleuze · notice de l’édition originale, PUF 1966')+' · '+ext('https://www.bnfa.fr/livre?biblionumber=7852','Sommaire de l’édition française')+' · '+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_III','Bergson · Durée et simultanéité III')+' · '+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_IV','Bergson · Durée et simultanéité IV')+'</p><details class="a1kant-extra" data-a1-bergson-deleuze-four-guide><summary>Concordance des textes · 12 repères et 5 ateliers</summary>'+table('Trois hypothèses que Deleuze réarticule',['Hypothèse','Question','Réarticulation','Repère Bergson'],bergsonDeleuzeFourHypotheses,'data-a1-bergson-deleuze-four-hypothesis')+table('Quatre rapports de simultanéité',['Rapport','Opération','Précaution'],bergsonDeleuzeFourSimultaneities,'data-a1-bergson-deleuze-four-sim')+table('Des textes de Bergson à la lecture de Deleuze',['Auteur et date','Texte','Niveau de lecture'],bergsonDeleuzeFourLevels,'data-a1-bergson-deleuze-four-level')+'<h4>Les douze repères critiques</h4>'+units+'<h4>Le retour de 1934 : la note sur la relativité</h4>'+table('La Pensée et le mouvant, introduction II, note 2',['Problème','Position de Bergson','Distinction Atlas'],bergsonDeleuzeFourNote,'data-a1-bergson-deleuze-four-note')+'<p>'+ext('https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/Introduction_(deuxi%C3%A8me_partie)','Lire la note 2 · PUF 1938')+' · '+ext('https://www.classiques.uqam.ca/classiques/bergson_henri/pensee_mouvant/bergson_pensee_mouvant.pdf#page=24','Version UQAC, p. 24–26')+' · '+ext('https://www.einstein-online.info/en/spotlight/Twins/','Repère physique · comparaison des voyageurs')+'</p><h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Œuvre · Le Bergsonisme':'Auteur · textes originaux de Bergson')+'</div>'+"<p>Le découpage comparatif en douze repères et les cinq ateliers sont des créations pédagogiques Atlas : ce n’est ni le sommaire de Deleuze ni une substitution à son texte. Repères du chapitre IV vérifiés dans la traduction Tomlinson–Habberjam (Zone Books, 1988, p. 73–89), contrôlés sur des passages du texte français numérisé (OCR imparfait, pas de collation philologique exhaustive). Les pages des repères sont celles de la traduction anglaise. L’édition française PUF 1966 est identifiée dans la BnF. La note 2 de l’introduction II de La Pensée et le mouvant a été vérifiée sur l’édition de 1938 numérisée et la version UQAC p. 24–26. Les positions de Riemann, Langevin et Becquerel ne sont pas ici collationnées indépendamment.</p></div></section>";
+  }
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Le chapitre IV du Bergsonisme et la note 2 de 1934 sont également confrontés dans le panneau suivant. Les autres œuvres publiées restent à collationner.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
@@ -17506,7 +17746,7 @@
   [
     "Œuvres",
     "Le Bergsonisme : 46 contextes de glossaire ; liens de retour sur 8 autres dossiers œuvres",
-    "Relire le commentaire de Deleuze dans son texte original ; contrôler les transformations, notamment dans Cinéma et Différence et répétition."
+    "Chapitre IV confronté aux textes et à la note de 1934 : 12 repères et 5 ateliers distincts du corpus original. Vérifier les autres chapitres et les transformations dans Cinéma et Différence et répétition."
   ],
   [
     "Routes",
@@ -17604,7 +17844,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.195 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.196 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -20522,7 +20762,7 @@
   [
     "La Pensée et le mouvant",
     "Méthode et retour à l’expérience",
-    "Raccord à contrôler dans la note de 1934 sur la relativité."
+    "Note 2 de l’introduction II : maintien de la distinction mathématique/expérience ; confronter au panneau Le Bergsonisme IV."
   ],
   [
     "Le Bergsonisme IV",
@@ -20556,7 +20796,7 @@
       if(kind==='author'){
         html=html.replace('8. Le cerveau ne stocke pas le passé','8. Le rôle du cerveau selon Bergson').replace('Il ne produit ni le monde perçu ni le passé.','Dans cette hypothèse philosophique, il ne produit ni le monde perçu ni le passé pur.').replace(/Sa fonction est plus intéressante :[\s\S]*?<\/p>/,'La sélection corporelle permet, dans ce modèle, l’insertion du souvenir dans l’action. Bergson interprète certaines pathologies comme des troubles de l’actualisation ; cette lecture historique ne tranche pas les débats neuroscientifiques actuels.</p>').replace('9. Du dualisme méthodique au monisme du Temps','9. Du dualisme bergsonien au monisme du Temps chez Deleuze').replace('Le Temps unique n’est donc pas homogène : il est la coexistence virtuelle d’une infinité de niveaux et de flux.','Dans la reconstruction de Deleuze, le Temps unique n’est donc pas homogène : il désigne une coexistence virtuelle des niveaux et des flux.');
       }
-      html=html.replace('</main>',bergsonCrossingPanel(kind)+'</main>');
+      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeFourPanel(kind)+'</main>');
       html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
         const n=Number(strip(h).match(/^(\d+)\./)?.[1]),r=bergsonEditorial[kind][n];
         return r?m+'<div class="bodytext" data-a1-bergson-'+kind+'="'+n+'"><p><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="source-note">Repère éditorial · Guide Bergsonisme, chap. '+safe(r[2])+'</div></div>':m;
@@ -20589,6 +20829,22 @@
         }[name];
         addGlossContext(name,bergsonTitle,{...previous,hook,definition:previous.definition+(guard?' '+guard:'')});
       }
+    }
+  }
+
+  // V10.196 — précisions du chapitre IV, sans création de doublons de contextes.
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const clarifications={
+      'Temps unique':'Chez Bergson, DS III–IV, et chez Deleuze, Le Bergsonisme IV, cette unité est défendue contre la pluralité des temps vivables. Le chapitre IV réarticule unité virtuelle et diversité actuelle. Atlas ne valide pas la négation des temps propres distincts.',
+      'Durée':'Le Bergsonisme IV élargit la question du vécu vers la coexistence des flux : ne pas confondre expérience qualitative et temps propre mesuré.',
+      'Multiplicité':'Le Bergsonisme IV déplace la question de l’un ou du multiple vers le type de multiplicité. La catégorie philosophique ne se confond pas avec la variété mathématique.',
+      'Virtuel':'Dans Le Bergsonisme IV, le tout virtuel commun ne signifie pas que les flux actuels sont imaginaires. Le symbole attribué à un autre observateur constitue une autre question.',
+      'Contraction / détente':'Le Bergsonisme IV relie les degrés virtuels aux rapports de matière et de mémoire ; leur différenciation est reprise en V. Ne pas identifier la contraction à la dilatation relativiste.',
+      'Différence de nature':'La question encore ouverte à la fin du Bergsonisme IV est celle de l’accord entre les degrés virtuels et les différences actuelles de nature : le chapitre V la reprend.'
+    };
+    for(const [name,extra] of Object.entries(clarifications)){
+      const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
+      if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Le Bergsonisme IV, traduction Tomlinson–Habberjam 1988, p. 73–89 ; confrontation DS III–IV et PM introduction II, note 2.'});
     }
   }
 
