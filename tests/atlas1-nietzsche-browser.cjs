@@ -726,6 +726,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing-source]').count(),4);
   assert.equal(await page.locator('[data-a1-bergson-deleuze-four]').count(),1);
   assert.equal(await page.locator('[data-a1-bergson-deleuze-four-unit]').count(),12);
+  assert.equal(await page.locator('[data-a1-bergson-deleuze-five]').count(),1);
+  assert.equal(await page.locator('[data-a1-bergson-deleuze-five-unit]').count(),16);
   assert.match(await page.locator('main').innerText(),/Le rôle du cerveau selon Bergson/);
   assert.match(await page.locator('main').innerText(),/ne tranche pas les débats neuroscientifiques/);
   const bergsonCorpus=page.locator('#a1-bergson-corpus');
@@ -1897,6 +1899,31 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.sources?.includes('Tomlinson–Habberjam'),name),name);
   }
   await deleuzeGuide.locator(':scope > summary').click();
+  const deleuzeFive=page.locator('[data-a1-bergson-deleuze-five]');
+  assert.equal(await deleuzeFive.count(),1);
+  const fiveGuide=deleuzeFive.locator('[data-a1-bergson-deleuze-five-guide]');
+  await fiveGuide.locator(':scope > summary').click();
+  for(const name of ["moment","contrast","divergence","ethics"]){
+    assert.equal(await fiveGuide.locator('[data-a1-bergson-deleuze-five-'+name+']').count(),4,name);
+  }
+  assert.equal(await fiveGuide.locator('[data-a1-bergson-deleuze-five-unit]').count(),16);
+  assert.equal(await fiveGuide.locator('[data-a1-bergson-deleuze-five-lab]').count(),6);
+  const fiveCritical=fiveGuide.locator('[data-a1-bergson-deleuze-five-unit="D.V.6"]');
+  await fiveCritical.locator(':scope > summary').click();
+  assert.match(await fiveCritical.innerText(),/ni un menu de choix/);
+  const fiveLab=fiveGuide.locator('[data-a1-bergson-deleuze-five-lab]').nth(3);
+  await fiveLab.locator(':scope > summary').click();
+  await fiveLab.locator('details > summary').click();
+  assert.match(await fiveLab.innerText(),/ne prouve pas une force vitale/);
+  assert.ok(await deleuzeFive.getByRole('link',{name:'Bergson · Le Possible et le réel',exact:true}).isVisible());
+  assert.ok(await fiveGuide.getByRole('link',{name:'Repère biologique · évolution convergente et génomique',exact:true}).isVisible());
+  for(const name of ["Virtuel","Actualisation","Possible","Élan vital","Émotion créatrice","Fonction fabulatrice","Différence de nature","Intuition"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.sources?.includes('Le Bergsonisme V, traduction'),name),name);
+  }
+  await page.setViewportSize({width:390,height:900});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await fiveGuide.locator(':scope > summary').click();
+  await page.setViewportSize({width:1280,height:900});
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
   assert.equal(await page.locator('.a1-reading-stops button').count(),6);
   assert.equal(await page.locator('.a1kant-question').count(),6);
