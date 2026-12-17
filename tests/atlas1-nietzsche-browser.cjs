@@ -877,7 +877,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await memory.getByRole('button',{name:'Cinéma 1 et 2'}).isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   // V10.160 : carte-mère de L’Évolution créatrice et régimes primaires.
-  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-orientation]').count(),5);
+  assert.equal(await bergsonCorpus.locator('[data-a1-bergson-orientation]').count(),4);
   await bergsonCorpus.locator('[data-a1-bergson-original="3"] > summary').click();
   const evolution=page.locator('[data-a1-bergson-evolution]');
   assert.equal(await evolution.locator('[data-a1-bergson-evolution-map]').count(),4);
@@ -993,7 +993,46 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await evolution.locator('[data-a1-bergson-life-unit],[data-a1-bergson-divergence-unit],[data-a1-bergson-genesis-unit],[data-a1-bergson-cinema-unit]').count(),110);
   assert.equal(await evolution.locator('[data-a1-bergson-life-lab],[data-a1-bergson-divergence-lab],[data-a1-bergson-genesis-lab],[data-a1-bergson-cinema-lab]').count(),26);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']]]){
+  // V10.165 : architecture des Deux Sources et argumentation de l’obligation morale.
+  await bergsonCorpus.locator('[data-a1-bergson-original="6"] > summary').click();
+  const twoSources=page.locator('[data-a1-bergson-sources]');
+  assert.equal(await twoSources.locator('[data-a1-bergson-sources-map]').count(),4);
+  assert.equal(await twoSources.locator('[data-a1-bergson-sources-chapter]').count(),4);
+  assert.equal(await twoSources.locator('[data-a1-bergson-sources-repere]').count(),18);
+  assert.equal(await twoSources.locator('[data-a1-bergson-sources-check]').count(),4);
+  for(const entry of await twoSources.locator('[data-a1-bergson-sources-chapter]').all()){
+    await entry.locator(':scope > summary').click();
+    assert.match(await entry.innerText(),/Découvrir/);
+    assert.match(await entry.innerText(),/Assimiler/);
+    assert.match(await entry.innerText(),/Approfondir/);
+    assert.ok(await entry.getByRole('link',{name:'Lire le chapitre · Alcan, 1937',exact:true}).isVisible());
+    await entry.locator('[data-a1-bergson-sources-check] > summary').click();
+    await entry.locator('[data-a1-bergson-sources-check] > summary').click();
+  }
+  const obligation=twoSources.locator('[data-a1-bergson-obligation]');
+  assert.equal(await obligation.locator('[data-a1-bergson-obligation-unit]').count(),33);
+  assert.equal(await obligation.locator('[data-a1-bergson-obligation-group]').count(),6);
+  assert.equal(await obligation.locator('[data-a1-bergson-obligation-lab]').count(),8);
+  assert.equal(await obligation.locator('[data-a1-bergson-obligation-contrast]').count(),5);
+  assert.equal(await obligation.locator('[data-a1-bergson-obligation-emotion]').count(),2);
+  for(const [j,n] of [6,5,6,5,6,5].entries()){
+    const group=obligation.locator('[data-a1-bergson-obligation-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-obligation-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-obligation-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre I · Alcan, 1937'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const obligationLab=obligation.locator('[data-a1-bergson-obligation-lab]').nth(2);
+  await obligationLab.locator(':scope > summary').click();
+  await obligationLab.locator('details > summary').click();
+  assert.match(await obligationLab.innerText(),/nombre de membres/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
