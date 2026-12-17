@@ -1032,7 +1032,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await obligationLab.locator('details > summary').click();
   assert.match(await obligationLab.innerText(),/nombre de membres/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice']]]){
+  // V10.166 : religion statique, les trois assurances et la genèse de la fabulation.
+  const staticReligion=twoSources.locator('[data-a1-bergson-static]');
+  assert.equal(await staticReligion.locator('[data-a1-bergson-static-unit]').count(),42);
+  assert.equal(await staticReligion.locator('[data-a1-bergson-static-group]').count(),7);
+  assert.equal(await staticReligion.locator('[data-a1-bergson-static-lab]').count(),9);
+  assert.equal(await staticReligion.locator('[data-a1-bergson-static-assurance]').count(),3);
+  assert.equal(await staticReligion.locator('[data-a1-bergson-static-form]').count(),4);
+  assert.equal(await staticReligion.locator('[data-a1-bergson-static-method]').count(),3);
+  for(const group of await staticReligion.locator('[data-a1-bergson-static-group]').all()){
+    assert.equal(await group.locator('[data-a1-bergson-static-unit]').count(),6);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-static-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre II · Alcan, 1937'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const staticLab=staticReligion.locator('[data-a1-bergson-static-lab]').nth(7);
+  await staticLab.locator(':scope > summary').click();
+  await staticLab.locator('details > summary').click();
+  assert.match(await staticLab.innerText(),/preuve indépendante/);
+  assert.equal(await twoSources.locator('[data-a1-bergson-obligation-unit],[data-a1-bergson-static-unit]').count(),75);
+  assert.equal(await twoSources.locator('[data-a1-bergson-obligation-lab],[data-a1-bergson-static-lab]').count(),17);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }

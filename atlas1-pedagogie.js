@@ -6100,7 +6100,7 @@
     "Comment une société close peut-elle s’ouvrir à une création morale ?",
     "Obligation, société close, ouverture, fabulation, mystique",
     "Le Bergsonisme V ; Critique et clinique",
-    "Carte-mère · chapitre I approfondi (33 moments)",
+    "Carte-mère · chapitres I–II approfondis (75 moments)",
     "https://fr.wikisource.org/wiki/Les_Deux_Sources_de_la_morale_et_de_la_religion"
   ],
   [
@@ -8069,12 +8069,12 @@
     "105–222",
     "Pourquoi la croyance soutient-elle la vie sociale malgré les risques de l’intelligence ?",
     "Envisager les croyances à partir de leur fonction dans la vie individuelle et collective.",
-    "Repères à approfondir : fabulation, protection de la cohésion, prévision de la mort et incertitude, magie et représentation des dieux.",
+    "Suivre la fabulation, l’instinct virtuel, les trois assurances, la personnification, la magie, la mythologie et la boucle entre croyance et rites.",
     "Distinguer les hypothèses philosophiques de l’ethnologie historique et les questions de vérité de la fonction pratique d’une croyance.",
     "L’Évolution créatrice II–III ; fabulation dans les textes de Deleuze, à vérifier.",
     "Une croyance utile est-elle nécessairement vraie ?",
     "Non. L’étude de sa fonction et l’examen de sa vérité sont distincts.",
-    "Orientation · lecture suivie à venir"
+    "42 moments · 9 ateliers"
   ],
   [
     "III",
@@ -8512,11 +8512,443 @@
     const emotion=table('Émotion et représentation',['Direction','Genèse','Distinction'],[['Infra-intellectuelle','Une représentation constituée suscite une émotion','Réaction liée à un objet déjà saisi'],['Supra-intellectuelle','Une émotion donne naissance à de nouvelles représentations','Création, non intensité affective suffisante']],'data-a1-bergson-obligation-emotion');
     return '<div data-a1-bergson-obligation><h4>Suivre les arguments · trente-trois moments</h4><p>Le chapitre interroge la force qui fait agir moralement. Les groupes et moments sont une lecture éditoriale suivant le sommaire thématique, non des subdivisions originales numérotées.</p>'+group('I.1–6 · Nature, société et moi social',0,6)+group('I.7–11 · L’obligation, l’habitude et la clôture',6,11)+contrasts+group('I.12–17 · Le passage du clos à l’ouvert',11,17)+group('I.18–22 · Émotion, création et représentation',17,22)+emotion+group('I.23–28 · Ouverture, respect de soi et justice',22,28)+group('I.29–33 · Invention morale, raison et éducation',28,33)+'<p><b>Distinction essentielle :</b> les sources sont analytiquement distinctes, mais les conduites et institutions concrètes peuvent mêler pression, aspiration et réflexion. L’émotion n’est pas à elle seule une garantie morale, et l’obligation sociale ne justifie pas automatiquement la règle qu’elle soutient.</p><h4>Ateliers d’appropriation</h4>'+bergsonObligationLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-obligation-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontations dans Atlas</h4><p>Kant : distinguer la critique bergsonienne de l’origine de la force obligatoire et l’interrogation kantienne sur la validité et l’autonomie de la loi morale. Spinoza : Bergson signale explicitement qu’il détourne les expressions Nature naturante et Nature naturée pour évoquer l’ouverture de ce qui était clos. Deleuze : la création et la différenciation dans Le Bergsonisme V offrent des raccords à éprouver, sans faire de son livre une lecture suivie des Deux Sources. Les textes de ces auteurs restent à confronter sur ces points.</p><div class="a1matrix-links">'+bergsonLink('author-kant','Kant')+bergsonLink('author-spinoza','Spinoza')+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 1–103</a>, passages structurants consultés ; pas de collation exhaustive. Les analogies biologiques, les reconstructions anthropologiques, les distinctions historiques de Bergson entre civilisations et ses généralisations sur les sexes n’ont pas valeur de connaissances scientifiques ou de normes actuelles.</p></div>';
   }
+
+  const bergsonStaticGroups=[
+  [
+    "II.1–6 · Le problème et la méthode",
+    [
+      [
+        "II.1",
+        "Le paradoxe de l’intelligence",
+        "Ouverture du chapitre",
+        "L’aptitude qui permet de confronter une hypothèse aux faits n’empêche pas d’adopter des convictions qui résistent à cette confrontation. Bergson fait de cette coexistence un problème positif : qu’est-ce qui, en nous, donne une force à de telles représentations ?",
+        "Une personne experte dans un domaine scientifique peut avoir des superstitions dans la vie quotidienne.",
+        "Expliquer une croyance n’est ni la ridiculiser ni la tenir pour vraie."
+      ],
+      [
+        "II.2",
+        "La critique de la mentalité primitive",
+        "Discussion de Lévy-Bruhl",
+        "Bergson refuse de faire de l’étrangeté de certaines croyances la preuve d’une logique humaine originairement différente. L’expérience sociale accumulée peut modifier profondément le contenu de la pensée sans qu’il faille supposer une autre nature de l’esprit.",
+        "Deux cultures interprètent autrement un phénomène sans que cela suffise à établir une différence de capacité logique.",
+        "Les catégories hiérarchiques du début du XXe siècle et ses hypothèses ne constituent pas une anthropologie contemporaine."
+      ],
+      [
+        "II.3",
+        "Représentations collectives",
+        "Discussion de Durkheim",
+        "L’existence de représentations transmises par des institutions ne dispense pas de comprendre leur efficacité sur les individus. Bergson présuppose une disposition à la vie sociale, qui permet de ne pas traiter le collectif comme un esprit étranger aux individus.",
+        "Une coutume apprise dès l’enfance paraît spontanément aller de soi.",
+        "Cette critique est reconstruite du point de vue de Bergson ; elle ne résume pas à elle seule Durkheim."
+      ],
+      [
+        "II.4",
+        "Le sens social",
+        "Psychologie et destination sociale",
+        "Bergson invite à distinguer le savoir des choses de la compréhension pratique des relations humaines. Une grande aptitude au raisonnement abstrait ne rend pas automatiquement habile à saisir les mouvements d’une situation sociale.",
+        "Savoir résoudre une équation ne garantit pas de comprendre une tension entre collègues.",
+        "Le texte mobilise des conceptions psychiatriques datées ; ne pas en faire des diagnostics."
+      ],
+      [
+        "II.5",
+        "Isoler la fabulation",
+        "Critique de la catégorie d’imagination",
+        "Le même mot imagination recouvre des opérations dont les fonctions sont différentes. Bergson isole la production de représentations fictives capables d’intervenir dans l’action pour étudier leur activité spécifique.",
+        "Inventer une démonstration mathématique n’est pas identique à imaginer une présence protectrice.",
+        "Ne pas ramener toutes les inventions de l’esprit à une même faculté indifférenciée."
+      ],
+      [
+        "II.6",
+        "Genèse par la fonction",
+        "Psychologie et exigences de la vie",
+        "Pour comprendre une opération mentale, Bergson part de ce qu’elle fait dans la conduite. La fabulation religieuse pourrait être une activité originaire, dont des formes artistiques se seraient ensuite affranchies.",
+        "Une disposition qui sert d’abord à soutenir une conduite peut être réutilisée dans un récit.",
+        "Il s’agit d’une hypothèse génétique, pas d’une chronologie archéologique établie."
+      ]
+    ]
+  ],
+  [
+    "II.7–12 · Vie, divergence et instinct virtuel",
+    [
+      [
+        "II.7",
+        "La fiction quasi perceptive",
+        "Efficacité de la représentation",
+        "Une image fortement investie peut interrompre ou réorienter un raisonnement, comme une perception qui s’impose. La fabulation agirait donc avec les moyens mêmes de l’intelligence plutôt que par une simple suppression de celle-ci.",
+        "Un scénario imaginé peut modifier une décision même si rien de semblable ne s’est produit.",
+        "Le pouvoir d’une représentation sur l’action ne garantit pas son rapport aux faits."
+      ],
+      [
+        "II.8",
+        "L’instinct virtuel",
+        "Comparaison avec les sociétés d’insectes",
+        "La conduite directement réglée par l’instinct et celle guidée par une représentation ne sont pas identiques. Bergson appelle virtuel le caractère instinctif d’une tendance qui ne déclenche plus directement la conduite mais agit indirectement par des images.",
+        "Une interdiction peut être éprouvée comme une présence qui retient un geste, sans réflexe imposé.",
+        "L’instinct virtuel n’est ni un instinct pleinement actuel ni le virtuel dans tous ses usages chez Deleuze."
+      ],
+      [
+        "II.9",
+        "L’élan vital comme image directrice",
+        "Reprise de L’Évolution créatrice",
+        "Le concept vise à penser une transformation qui ne soit ni simple déploiement d’un programme ni exécution d’une fin déjà connue. Le chapitre rattache l’organisation psychique à ce problème plus général de la vie.",
+        "Le résultat d’un processus de création ne se laisse pas épuiser par une liste préalable de ses étapes.",
+        "La métaphysique et la biologie bergsoniennes ne remplacent pas les sciences évolutives actuelles."
+      ],
+      [
+        "II.10",
+        "Analyse et genèse de la forme",
+        "Coordination des variations",
+        "Bergson reprend le contraste entre la complication observable d’un ensemble organisé et la simplicité du mouvement qui le produit. Ce point prépare l’idée d’une solidarité originelle entre intelligence et contrepoids.",
+        "Une action coordonnée peut être décrite par ses très nombreux éléments sans être vécue comme leur addition.",
+        "La simplicité intuitive n’est pas à elle seule une preuve d’un mécanisme biologique."
+      ],
+      [
+        "II.11",
+        "Sociabilités divergentes",
+        "Ordre et initiative",
+        "Dans le modèle bergsonien, les sociétés humaines laissent davantage de marge à l’initiative individuelle que les sociétés instinctives exemplaires. La même ouverture qui permet l’invention rend possible une désorganisation.",
+        "Une équipe peut améliorer une procédure grâce à un membre qui la conteste, mais peut aussi perdre sa coordination.",
+        "L’opposition est un modèle philosophique, non une hiérarchie universelle des espèces."
+      ],
+      [
+        "II.12",
+        "Le contrepoids représentatif",
+        "Intelligence et cohésion",
+        "Puisque l’action humaine n’est pas entièrement préformée, une tendance favorable au groupe doit composer avec la pensée. La fonction fabulatrice serait donc l’une des conditions de l’équilibre recherché par Bergson.",
+        "Une représentation d’une conséquence collective peut freiner un choix seulement avantageux pour soi.",
+        "La fonction est expliquée par son rôle supposé ; cela ne justifie pas les règles qu’elle fait suivre."
+      ]
+    ]
+  ],
+  [
+    "II.13–18 · La cohésion collective et l’interdiction",
+    [
+      [
+        "II.13",
+        "Une représentation qui interrompt un acte",
+        "Récit de l’ascenseur dans le texte",
+        "Bergson rapporte un récit où une image d’intervention semble arrêter une action entreprise sur une inférence trompeuse. Il s’en sert pour proposer une figure du frein représentatif qui s’oppose à l’intelligence.",
+        "Une attente tirée d’une habitude peut être corrigée au dernier moment par un autre signal.",
+        "Un récit rapporté n’est pas une preuve expérimentale du mécanisme ni du paranormal."
+      ],
+      [
+        "II.14",
+        "La coutume avant la loi",
+        "Diversification des normes",
+        "Quand les usages et les obligations ne sont pas nettement distingués, la pression peut se diffuser dans l’ensemble de la vie collective. Une codification ultérieure rend certains intérêts explicites et en sépare d’autres.",
+        "Dans un groupe, des manières de faire ordinaires peuvent acquérir la force d’obligations.",
+        "La régularité d’un usage n’en constitue pas la justification morale."
+      ],
+      [
+        "II.15",
+        "Responsabilité et contamination",
+        "Solidarité des conséquences",
+        "Bergson oppose la responsabilité individuellement attribuée à une représentation où la transgression menace le groupe entier. Cette solidarité supposée donne une force particulière aux interdictions.",
+        "Une collectivité peut craindre que la faute d’un de ses membres porte atteinte à sa réputation entière.",
+        "Décrire la responsabilité collective ne revient pas à approuver la sanction collective."
+      ],
+      [
+        "II.16",
+        "La résistance avant la personne",
+        "Personnification de l’interdiction",
+        "Le vécu d’une résistance intentionnelle ne suppose pas nécessairement un agent constitué. L’opération de fabulation peut d’abord donner une direction à l’événement, puis lui attribuer une personnalité.",
+        "Une pancarte d’interdiction est immédiatement éprouvée comme une limite, avant qu’on imagine celui qui l’a posée.",
+        "Une force éprouvée n’est pas encore un individu surnaturel identifié."
+      ],
+      [
+        "II.17",
+        "Le tabou",
+        "Inhibition et objet",
+        "Bergson propose de comprendre le tabou comme une résistance à certains actes qui finit par paraître inhérente à l’objet lui-même. Une tendance initiale peut se multiplier dans des usages qui n’ont plus la même fonction.",
+        "Une chose peut sembler défendue en elle-même alors que son statut résulte d’une convention.",
+        "Cette lecture historique n’épuise pas la diversité des pratiques appelées tabous."
+      ],
+      [
+        "II.18",
+        "Première assurance : conserver le groupe",
+        "Bilan de la première fonction",
+        "La religion statique intervient, selon Bergson, contre les effets déliants d’une réflexion qui pourrait privilégier l’intérêt individuel. Elle renforce le lien concret du groupe plutôt qu’une morale universelle.",
+        "Un récit commun peut renforcer la fidélité à une communauté.",
+        "La cohésion sociale peut accompagner des injustices ; elle n’équivaut donc pas à la morale ouverte."
+      ]
+    ]
+  ],
+  [
+    "II.19–24 · Mort, survie et incertitude",
+    [
+      [
+        "II.19",
+        "La prévision de la mort",
+        "Généralisation intellectuelle",
+        "La réflexion permet de dépasser les cas particuliers et de se représenter sa fin. Ce savoir peut entrer en tension avec le mouvement ordinaire par lequel un vivant se projette vers l’avenir.",
+        "Penser un avenir lointain peut rendre présente une limite qui ne l’est pas dans l’activité immédiate.",
+        "Les affirmations du texte sur les animaux doivent être distinguées de la cognition animale actuelle."
+      ],
+      [
+        "II.20",
+        "Deuxième assurance : maintenir l’élan d’agir",
+        "Contrepoids à la dépression",
+        "Bergson interprète des représentations de survie comme un soutien face au pouvoir démobilisant de l’anticipation de la mort. Les vivants et les morts demeurent ainsi reliés dans un monde social représenté.",
+        "Le souvenir d’un proche peut conserver une place active dans une communauté.",
+        "Une fonction de consolation n’est pas une preuve d’une existence après la mort."
+      ],
+      [
+        "II.21",
+        "Thèmes et variations",
+        "Méthode de reconstruction",
+        "Bergson distingue des motifs qu’il suppose élémentaires des multiples élaborations historiques. On ne doit pas traiter une forme complexe observée comme la reproduction intacte d’un commencement.",
+        "Un même motif narratif peut prendre des formes très différentes selon les milieux.",
+        "Le thème élémentaire est une reconstruction philosophique, non un fossile culturel observable."
+      ],
+      [
+        "II.22",
+        "L’image du double",
+        "Image visuelle et image tactile",
+        "L’expérience du reflet permet à Bergson de comprendre comment un corps visuellement représenté peut sembler détachable de sa présence tangible. La croyance en une survie combine cette image à d’autres tendances.",
+        "Un reflet demeure distinct de la surface que l’on peut toucher.",
+        "Ne pas confondre une image perceptive, la théorie bergsonienne du souvenir pur et la preuve d’une âme séparée."
+      ],
+      [
+        "II.23",
+        "Force diffuse, âme et esprits",
+        "Mana et représentations composées",
+        "Le texte décrit comment une idée de puissance répartie et une image de survivance peuvent s’associer pour former la représentation d’une âme agissante. Des figures spirituelles enrichissent ensuite cette composition.",
+        "Un récit attribue une capacité d’intervention à une présence invisible.",
+        "Les notions autochtones mobilisées par Bergson ne doivent pas être considérées comme synonymes universels."
+      ],
+      [
+        "II.24",
+        "Troisième assurance : l’imprévisible",
+        "Marge de l’action",
+        "Une intelligence qui prévoit des résultats aperçoit en même temps les circonstances qu’elle ne contrôle pas. Une représentation favorable ou défavorable de l’avenir peut agir sur la persévérance de l’agent.",
+        "On prépare un projet avec soin, sans pouvoir maîtriser toutes les circonstances.",
+        "Le besoin de confiance ne permet pas de déduire qu’une puissance cachée contrôle le résultat."
+      ]
+    ]
+  ],
+  [
+    "II.25–30 · Hasard, intention et méthode",
+    [
+      [
+        "II.25",
+        "L’intérêt humain et le hasard",
+        "Signification de la coïncidence",
+        "Bergson distingue la série physique des causes et la manière dont un événement devient remarquable pour quelqu’un. Sa réflexion porte sur la coloration intentionnelle que peut prendre une coïncidence significative.",
+        "Un retard inattendu paraît personnellement lourd de sens quand il nous fait manquer un rendez-vous.",
+        "Il ne réfute pas la théorie mathématique des probabilités par son analyse du vécu."
+      ],
+      [
+        "II.26",
+        "Le même mécanisme dans deux registres",
+        "Retour à Lévy-Bruhl",
+        "Une personne peut admettre une explication causale et ajouter spontanément une attribution de chance ou de malchance. Bergson s’appuie sur cette superposition pour contester une coupure absolue entre mentalités.",
+        "Quelqu’un sait pourquoi son train a été annulé tout en disant qu’il joue de malchance.",
+        "L’attribution affective d’une signification n’est pas une seconde causalité démontrée."
+      ],
+      [
+        "II.27",
+        "La tendance qui déborde son usage",
+        "Prolifération de la superstition",
+        "Une représentation qui détourne d’une inquiétude peut s’étendre à des situations où elle devient inhibitrice ou nuisible. Le moyen d’abord utile n’est pas nécessairement ajusté à chaque objet futur.",
+        "Une habitude rassurante devient une contrainte que l’on suit même lorsqu’elle gêne une activité.",
+        "Une hypothèse sur l’utilité initiale ne dispense pas de juger les conséquences présentes."
+      ],
+      [
+        "II.28",
+        "Le témoignage de William James",
+        "Épisode du tremblement de terre",
+        "Bergson lit le récit de James comme un exemple de perception immédiate d’un événement animé d’une direction, sans qu’un dieu entièrement constitué soit posé derrière lui.",
+        "Un incident naturel est spontanément éprouvé comme s’il s’adressait à nous.",
+        "L’exemple décrit un vécu rapporté, non la cause effective du phénomène."
+      ],
+      [
+        "II.29",
+        "Personnalité partielle",
+        "L’acte avant son agent",
+        "Entre la chose neutre et la personne complètement représentée, Bergson isole l’impression d’une action orientée. Cette direction peut être agrandie jusqu’à devenir esprit ou dieu, ou appauvrie en simple chance.",
+        "On s’exclame qu’un objet récalcitrant refuse de fonctionner, sans lui attribuer une véritable conscience.",
+        "Ne pas confondre l’intention vécue dans la situation et l’intention réelle d’un agent."
+      ],
+      [
+        "II.30",
+        "Deux méthodes à croiser",
+        "Introspection et observations historiques",
+        "Bergson veut rapprocher des expériences vécues exceptionnelles et des descriptions de croyances pour repérer des tendances. Il refuse de retourner aux origines par simple projection d’un vocabulaire.",
+        "Comparer son propre rapport à l’incertitude avec un récit d’une autre époque peut faire surgir une hypothèse.",
+        "Le passage d’une expérience individuelle à une origine universelle demeure conjectural."
+      ]
+    ]
+  ],
+  [
+    "II.31–36 · Magie, religion et formes de l’animisme",
+    [
+      [
+        "II.31",
+        "La logique corporelle du désir",
+        "Genèse de la magie",
+        "Bergson part du geste qui voudrait se prolonger lorsque l’effet échappe à l’action maîtrisable. La magie traduit ce prolongement en représentation d’une coopération de la matière.",
+        "Certains gestes spontanés accompagnent une attente alors même qu’ils ne peuvent pas produire le résultat voulu.",
+        "Cette description n’attribue aucune efficacité démontrée à la magie."
+      ],
+      [
+        "II.32",
+        "Règles magiques et répétition",
+        "Ressemblance et partie/tout",
+        "Les maximes servent, selon Bergson, à classer des pratiques déjà constituées. Le geste premier, chargé de désir, peut être détaché de son contexte et reproduit comme procédure prescrite.",
+        "Une routine symbolique peut être répétée bien après que sa motivation initiale a changé.",
+        "Une classification des opérations n’est pas nécessairement leur explication génétique."
+      ],
+      [
+        "II.33",
+        "Science et magie",
+        "Coexistence des tendances",
+        "Le texte récuse un récit linéaire selon lequel l’humanité aurait simplement remplacé la magie par la science. La fabrication technique et l’attente magique peuvent coexister, sans fonctionner selon les mêmes exigences.",
+        "Un agent utilise un outil fiable mais accompagne son action d’un rite porte-bonheur.",
+        "La validation scientifique repose sur des preuves contrôlables, pas sur l’efficacité symbolique."
+      ],
+      [
+        "II.34",
+        "Le mot religion et la réalité",
+        "Méthode des différences",
+        "Bergson ne part pas d’une définition moyenne du terme religion. Il cherche d’abord des opérations et leurs fonctions, puis examine comment les usages du mot correspondent ou non à celles-ci.",
+        "Deux activités portant le même nom peuvent répondre à des besoins différents.",
+        "L’identité du mot ne prouve pas l’identité de nature."
+      ],
+      [
+        "II.35",
+        "Esprits et présence efficace",
+        "Du phénomène à l’esprit",
+        "Une action naturelle significative peut être représentée comme durable et localisée, avant de recevoir les traits d’un personnage. Bergson explique ainsi une différence entre l’esprit lié à un lieu et le dieu de la mythologie.",
+        "Une source bienfaisante devient, dans un récit, le lieu d’une présence protectrice.",
+        "La reconstruction des figures est une hypothèse de Bergson, non une chronologie universelle des cultes."
+      ],
+      [
+        "II.36",
+        "Animaux et totémisme",
+        "Une hypothèse explicitement prudente",
+        "Bergson tente de rattacher certains rapports religieux aux animaux et à l’appartenance collective à des fonctions vitales. Il marque lui-même le caractère possible ou probable, non certain, de sa proposition.",
+        "Un groupe se reconnaît dans une figure animale qui symbolise son unité.",
+        "Ce modèle ne suffit pas à expliquer les traditions singulières ni à définir le totémisme actuel."
+      ]
+    ]
+  ],
+  [
+    "II.37–42 · Mythologie, rites et bilan",
+    [
+      [
+        "II.37",
+        "Le passage aux dieux",
+        "Enrichissement de la personnalité",
+        "À partir des figures partiellement individualisées, Bergson examine la construction de personnages plus distincts, aux fonctions et domaines multiples. Les formes tardives peuvent nous faire relire rétroactivement les premières.",
+        "Un personnage récurrent d’un récit s’enrichit progressivement d’attributs et d’une histoire.",
+        "Une personnification plus riche n’est pas encore le dynamisme religieux du chapitre III."
+      ],
+      [
+        "II.38",
+        "Mythologie et littérature",
+        "Libération des variations",
+        "Le récit développe les figures religieuses bien au-delà des besoins auxquels Bergson rapporte leur apparition. La capacité de faire des histoires devient disponible pour une création artistique moins directement liée à ces besoins.",
+        "Un récit collectif inspire des épisodes nouveaux qui n’ont plus de rôle rituel.",
+        "Littérature et religion ne se confondent pas par le seul fait de mobiliser des fictions."
+      ],
+      [
+        "II.39",
+        "L’adhésion collective",
+        "Effet de confirmation sociale",
+        "La croyance individuelle est renforcée par sa reconnaissance commune et par les traces institutionnelles qui l’entourent. Bergson relie aussi à cette dépendance la tentation de faire taire le désaccord.",
+        "Une histoire reçue de tous les membres d’un groupe semble plus difficile à remettre en question.",
+        "Le consentement collectif peut expliquer une certitude mais ne garantit pas la vérité factuelle."
+      ],
+      [
+        "II.40",
+        "Le rite et la croyance",
+        "Boucle représentation-conduite",
+        "L’action régulière issue d’une croyance lui redonne en retour une présence et une force pratique. Bergson retrouve ici la solidarité des représentations avec les habitudes corporelles étudiée dans Matière et mémoire.",
+        "Une cérémonie répétée donne du poids à un récit partagé par ceux qui y participent.",
+        "L’objectivité pratique ressentie ne constitue pas un critère indépendant de vérité."
+      ],
+      [
+        "II.41",
+        "Morale et religion statique",
+        "Les deux remarques finales",
+        "La conservation d’un groupe concret et la genèse de règles morales généralisables ne coïncident pas nécessairement. Bergson fait de la religion statique un principe de cohésion qui peut rester étranger à la moralité ouverte.",
+        "Des membres peuvent être très solidaires entre eux tout en excluant les étrangers.",
+        "La foi, la cohésion et la justice doivent être évaluées séparément."
+      ],
+      [
+        "II.42",
+        "Le bilan génétique et l’ouverture",
+        "Fin du chapitre, annonce du III",
+        "Du point de vue de sa genèse, l’intelligence et la compensation de certains de ses effets appartiennent au même mouvement d’organisation. Bergson annonce une autre source : la religion dynamique, qui ne se déduit pas d’un perfectionnement continu des mêmes mécanismes.",
+        "Se rassurer pour conserver une pratique n’est pas la même chose que découvrir une nouvelle orientation de vie.",
+        "Conservation et transformation sont deux directions ; leurs manifestations historiques peuvent être mélangées."
+      ]
+    ]
+  ]
+];
+  const bergsonStaticLabs=[
+  [
+    "1 · Vérité et efficacité",
+    "Une hypothèse rassurante qui nous aide à agir est-elle vraie pour cette seule raison ?",
+    "Non. Il faut distinguer ce qu’une représentation fait dans l’action et la justification indépendante de ce qu’elle affirme."
+  ],
+  [
+    "2 · Distinguer instinct et instinct virtuel",
+    "Pourquoi Bergson ne se contente-t-il pas d’un instinct qui ordonnerait directement une conduite ?",
+    "Parce que l’intelligence a introduit de l’indétermination dans la conduite. La compensation doit passer par les représentations, sans réduire l’être intelligent à un automatisme."
+  ],
+  [
+    "3 · Les trois assurances",
+    "Quel problème propre à l’intelligence correspond à chacune des trois fonctions repérées ?",
+    "La possibilité de préférer son intérêt au lien collectif, l’anticipation de la mort, et l’incertitude inhérente à l’action. La fonction fabulatrice soutiendrait respectivement la cohésion, l’élan vital individuel et la confiance dans la conduite."
+  ],
+  [
+    "4 · Une interdiction située",
+    "Pourquoi une résistance éprouvée à l’égard d’un objet ne suffit-elle pas à établir que celui-ci est dangereux par nature ?",
+    "Bergson propose une genèse où l’interdiction peut être projetée sur l’objet. Une prescription sociale et une propriété physique ne se confondent pas."
+  ],
+  [
+    "5 · Le hasard et son sens",
+    "Une série causale entièrement intelligible peut-elle malgré tout être éprouvée comme un hasard significatif ?",
+    "Oui. La signification pour l’agent ne se déduit pas de l’explication physique, et elle ne constitue pas non plus une intention réelle cachée."
+  ],
+  [
+    "6 · Science et magie",
+    "Pourquoi l’analyse de la coexistence de ces attitudes ne légitime-t-elle pas la magie comme science ?",
+    "Elle décrit des tendances qui peuvent se rencontrer chez une même personne. Elle ne dispense jamais de l’exigence de preuves contrôlables concernant les effets physiques."
+  ],
+  [
+    "7 · L’art et la fonction fabulatrice",
+    "Un roman et une croyance religieuse qui commande une conduite ont-ils nécessairement la même fonction ?",
+    "Non. Bergson propose une parenté génétique entre ces activités mais distingue la libre variation fictionnelle de sa fonction religieuse supposée originaire."
+  ],
+  [
+    "8 · Les rites",
+    "En quoi un acte répété peut-il renforcer une croyance sans la démontrer ?",
+    "Sa répétition rend la représentation plus présente, plus partagée et plus étroitement liée à l’action. Cette confirmation vécue ou sociale n’est pas une preuve indépendante."
+  ],
+  [
+    "9 · Cohésion ou ouverture",
+    "Pourquoi le soutien apporté par une religion statique à un groupe ne suffit-il pas pour parler d’ouverture au sens du chapitre I ?",
+    "Un groupe peut renforcer sa cohésion tout en protégeant ses frontières. L’ouverture suppose une transformation qualitative de la relation aux autres, et non le simple renforcement des liens existants."
+  ]
+];
+  function bergsonStaticPanel(){
+    const base=bergsonCorpus[6][6]+'/Chapitre_II';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-static-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre II · Alcan, 1937</a></p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-static-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const assurances=table('Les trois assurances · risques et compensations selon Bergson',['Risque','Compensation représentative','Fonction supposée','Limite'],[['Désorganisation','Interdictions et présences protectrices','Soutenir la cohésion','Cohésion ≠ justice'],['Démobilisation face à la mort','Représentations de survivance','Entretenir la force d’agir','Consolation ≠ preuve'],['Imprévisibilité','Présences favorables ou hostiles','Soutenir la confiance dans l’action','Confiance ≠ efficacité causale']],'data-a1-bergson-static-assurance');
+    const forms=table('Quatre degrés de personnification · reconstruction pédagogique, non chronologie universelle',['Type','Ce qui est représenté','Distinction'],[['Action orientée','Un événement semble nous concerner intentionnellement','Pas encore de personne complète'],['Présence ou esprit','L’efficacité est représentée comme durable ou locale','Personnalité encore limitée'],['Dieu mythologique','Une figure individualisée et enrichie de fonctions','Les récits étendent et organisent cette figure'],['Rite et récit','La représentation est mise en acte et partagée','Le renforcement vécu n’est pas preuve factuelle']],'data-a1-bergson-static-form');
+    const methods=table('Trois questions à ne pas confondre',['Question','Ce qu’on examine','Ce qui ne s’en déduit pas'],[['Genèse','Les conditions d’apparition et de transmission d’une croyance','Sa vérité'],['Fonction','Son rôle dans une conduite ou une collectivité','Sa légitimité'],['Validité','Les raisons de tenir une proposition pour vraie ou une règle pour juste','Son pouvoir affectif effectif']],'data-a1-bergson-static-method');
+    return '<div data-a1-bergson-static><h4>Suivre les arguments · quarante-deux moments</h4><p>Le chapitre propose une genèse de la croyance religieuse à partir des exigences de la vie. Les sept groupes et les moments constituent une lecture éditoriale suivant le sommaire thématique, non des subdivisions numérotées par Bergson.</p>'+bergsonStaticGroups.map(group).join('')+assurances+forms+methods+'<h4>Ateliers d’appropriation</h4>'+bergsonStaticLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-static-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 105–222</a>, passages structurants consultés. L’analyse fonctionnelle est une hypothèse philosophique ; les catégories ethnologiques, la psychologie et les thèses évolutionnistes historiques du texte ne sont pas présentées comme des connaissances scientifiques actuelles. Les lectures originales de Lévy-Bruhl, Durkheim et James, et le déplacement deleuzien de la fabulation, restent à confronter.</p></div>';
+  }
+
   function bergsonSourcesPanel(){
     const base=bergsonCorpus[6][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():'')+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Chapitre I approfondi en 33 moments ; chapitres II–IV à approfondir. La carte et les repères thématiques sont éditoriaux.</p></div>';
+    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():r[0]==='II'?bergsonStaticPanel():'')+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Chapitres I–II approfondis en 75 moments et 17 ateliers ; chapitres III–IV à approfondir. La carte et les repères thématiques sont éditoriaux.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -8565,7 +8997,16 @@
     ["Les Deux Sources de la morale et de la religion","Émotion créatrice","Une émotion susceptible de faire naître des représentations et des actes nouveaux.","L’émotion supra-intellectuelle n’est pas simplement l’effet d’une idée constituée : elle anime une invention. Elle ne vaut pas comme preuve ni comme garantie morale.","I"],
     ["Les Deux Sources de la morale et de la religion","Société close","Un groupe dont la solidarité interne implique une frontière.","La fermeture tient à la structure du rapport aux autres et non à la dimension de la collectivité. Bergson explique la cohésion et son revers possible, sans justifier l’exclusion.","I"],
     ["Les Deux Sources de la morale et de la religion","Société ouverte","L’horizon d’une société dont le principe ne se borne pas aux siens.","L’ouverture est une transformation qualitative de la solidarité plutôt qu’un agrandissement continu ; elle se réalise partiellement par des créations morales.","I"],
-    ["Les Deux Sources de la morale et de la religion","Justice","De la compensation à l’affirmation du droit de la personne.","Bergson distingue une justice relative aux échanges et intérêts du groupe d’une justice qui affirme des droits ne dépendant pas de ces échanges. Les nouvelles formes se créent historiquement.","I"]
+    ["Les Deux Sources de la morale et de la religion","Justice","De la compensation à l’affirmation du droit de la personne.","Bergson distingue une justice relative aux échanges et intérêts du groupe d’une justice qui affirme des droits ne dépendant pas de ces échanges. Les nouvelles formes se créent historiquement.","I"],
+    ["Les Deux Sources de la morale et de la religion","Fonction fabulatrice","Produire des représentations capables de soutenir ou de retenir l’action.","Bergson isole cette activité au sein de l’imagination ; elle compenserait certains effets dissolvants ou démobilisants de l’intelligence. Ce régime conservateur n’est pas la fabulation créatrice chez Deleuze.","II"],
+    ["Les Deux Sources de la morale et de la religion","Religion statique","Un ensemble de croyances et de rites rattachés à la conservation.","Elle est interprétée comme compensation indirecte des risques de l’intelligence pour le groupe et l’individu. L’utilité pratique de cette religion n’atteste ni la vérité de ses croyances ni la légitimité de ses normes.","II"],
+    ["Les Deux Sources de la morale et de la religion","Instinct virtuel","Une orientation instinctive agissant indirectement.","Dans les représentations imaginatives, une tendance prolonge indirectement certains effets de l’instinct sans déterminer immédiatement les actes. Ne pas l’assimiler à tous les sens de virtuel dans l’œuvre de Bergson.","II"],
+    ["Les Deux Sources de la morale et de la religion","Tabou","Une interdiction éprouvée comme une résistance attachée à un objet.","Bergson propose une genèse de cette résistance sociale et semi-personnelle, qui peut se figer dans la représentation d’une propriété de la chose. Son hypothèse historique ne suffit pas à définir toutes les traditions.","II"],
+    ["Les Deux Sources de la morale et de la religion","Hasard","Une coïncidence significative pour un intérêt humain.","Le chapitre II interroge la superposition spontanée d’une apparence d’intention à un enchaînement causal. Cette analyse de la signification vécue ne se substitue ni à la science des causes ni au calcul des probabilités.","II"],
+    ["Les Deux Sources de la morale et de la religion","Personnalisation partielle","Une action éprouvée comme orientée, sans sujet complet.","Une présence peut être saisie dans son efficacité avant d’être figurée en personne autonome : Bergson s’en sert pour reconstruire le passage aux esprits puis aux dieux.","II"],
+    ["Les Deux Sources de la morale et de la religion","Magie","Le désir qui se représente un prolongement de son action au-delà de sa prise effective.","Bergson propose une genèse pratique et corporelle de la magie. Le fait de vivre un geste comme efficace n’établit pas son action causale à distance.","II"],
+    ["Les Deux Sources de la morale et de la religion","Mythologie","L’enrichissement narratif des figures religieuses.","La fonction fabulatrice développe des figures et des histoires au-delà de leurs premiers rôles pratiques supposés ; ces variations peuvent nourrir l’art. Une complexification mythologique n’est pas en elle-même une religion dynamique.","II"],
+    ["Les Deux Sources de la morale et de la religion","Rite","Une conduite codifiée qui soutient la croyance et la communauté.","Bergson insiste sur la boucle entre représentation et action : la croyance suscite des actes, dont la répétition renforce son poids vécu. La force pratique ne garantit pas la vérité.","II"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
