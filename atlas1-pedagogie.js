@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · six textes approfondis (246 moments)",
+    "Carte-mère · sept textes approfondis (270 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9859,12 +9859,12 @@
     "229–237",
     "Comment l’idée et l’expérience collaborent-elles dans une recherche ?",
     "Comprendre qu’une hypothèse doit pouvoir être corrigée par ce qu’elle rencontre.",
-    "Repères à approfondir : méthode expérimentale, découverte, faits, idées et déterminisme de la recherche.",
-    "Confronter l’interprétation de Bergson à l’Introduction à l’étude de la médecine expérimentale ; ne pas assimiler intuition philosophique et preuve de laboratoire.",
+    "Suivre quatre articulations : dialogue expérimental, observation et synthèse, autonomie de la physiologie et critique de l’esprit de système.",
+    "Confronter l’interprétation de Bergson aux passages de l’Introduction à l’étude de la médecine expérimentale (1865) sur les hypothèses, la contre-épreuve, le déterminisme, l’organisation et les systèmes ; distinguer la portée des deux projets.",
     "L’Évolution créatrice ; Deux Sources III (recoupement).",
     "Faut-il conserver une hypothèse parce qu’elle était élégante ?",
     "Non. La recherche doit pouvoir la remodeler ou l’abandonner face aux faits.",
-    "Orientation · lecture suivie à venir",
+    "24 moments · 6 ateliers",
     "La_philosophie_de_Claude_Bernard"
   ],
   [
@@ -12512,11 +12512,270 @@
     const deleuze=table('Trois plans de la lecture de Deleuze · cours du 9 mai 1960',['Niveau','Reconstruction par Deleuze','Précaution'],[['Méthodologique','Distinguer les directions qualitativement différentes au sein des phénomènes mixtes','Ne pas confondre l’intuition avec la seule introspection ni avec un découpage arbitraire.'],['Différence','La durée se différencie ; l’espace homogène n’offre pas le même type de variation','Cette dissymétrie relève du commentaire deleuzien de L’Évolution créatrice.'],['Degrés et genèse','Deleuze cherche à rendre compatibles cette différence qualitative et la multiplicité virtuelle des tensions de durée','Ne pas convertir les degrés en grandeur numérique ni attribuer directement le monisme deleuzien à toutes les formulations de Bergson.']],'data-a1-bergson-metaphysics-deleuze');
     return '<div data-a1-bergson-metaphysics><h4>Suivre les arguments · soixante moments</h4><p>Essai rédigé en 1902 et publié en 1903 dans la Revue de métaphysique et de morale ; repris avec des notes explicatives dans La Pensée et le mouvant. Les soixante moments Atlas ne sont pas des sections originales. Les neuf propositions numérotées par Bergson sont, en revanche, conservées comme telles dans un tableau distinct, avec leurs repères.</p>'+architecture+operations+bergsonMetaphysicsGroups.slice(0,3).map(group).join('')+images+bergsonMetaphysicsGroups.slice(3,4).map(group).join('')+personality+bergsonMetaphysicsGroups.slice(4,6).map(group).join('')+principles+bergsonMetaphysicsGroups.slice(6).map(group).join('')+deleuze+'<div data-a1-bergson-metaphysics-sources><h4>Confrontation primaire ciblée avec Deleuze</h4><p>Dans les cours de Saint-Cloud des 14 mars au 9 mai 1960, Deleuze explicite une méthode de division des phénomènes mixtes, le rapport entre durée et différences qualitatives et la difficulté de penser la genèse de la matière par détente sans ramener toutes les différences à des degrés. Les pages 178 et 186–188 éclairent particulièrement cette articulation. Il s’agit du manuscrit publié dans Annales bergsoniennes II (PUF, 2004), pas du texte de son Bergsonisme de 1966.</p><p><a data-a1-bergson-metaphysics-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=14" target="_blank" rel="noopener noreferrer">Deleuze · cours sur L’Évolution créatrice III, p. 178</a></p><p><a data-a1-bergson-metaphysics-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Deleuze · cours du 9 mai 1960, p. 186–188</a></p><div class="a1matrix-links">'+bergsonLink('work-bergson','Lire Le Bergsonisme de Deleuze')+bergsonLink('author-kant','Relire le dossier Kant')+'</div><p>La confrontation porte sur ces passages des cours, non sur la totalité des œuvres de Deleuze ni sur l’ensemble de la critique kantienne.</p></div><h4>Ateliers d’appropriation</h4>'+bergsonMetaphysicsLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-metaphysics-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 177–227')+' ; lecture argumentative, non collation exhaustive. Les neuf principes sont paraphrasés ; les images de l’auteur et les exemples éditoriaux sont distingués. Les notes 1, 2, 4, 7 et 8 rappellent notamment le caractère métaphysique du mouvement absolu, la persistance des existences et la clarification ultérieure des termes science et intuition. Les lectures historiques de Kant, Platon, Plotin et des sciences réclament leur propre confrontation primaire.</p></div>';
   }
+
+  const bergsonBernardGroups=[
+  [
+    "VII.1–6 · La recherche comme dialogue",
+    [
+      [
+        "VII.1",
+        "Une philosophie de la recherche",
+        "Ouverture : dette envers Claude Bernard",
+        "Bergson met au premier plan la théorie de la méthode expérimentale, plutôt qu’une doctrine métaphysique que le physiologiste aurait voulu imposer.",
+        "Comparer un manuel de recherche à une théorie de ce qu’est la vie.",
+        "Le discours est un hommage interprétatif de 1913, non une exposition exhaustive du physiologiste."
+      ],
+      [
+        "VII.2",
+        "Des mathématiques au laboratoire",
+        "Comparaison historique avec les sciences de la matière",
+        "Bergson oppose la vérification à l’arrivée d’une déduction au contact répété avec l’expérience qu’exigent certains phénomènes complexes.",
+        "Réviser une hypothèse chaque fois qu’une observation nouvelle déplace le problème.",
+        "Le contraste est un schéma historique de Bergson ; il ne signifie pas que les sciences antérieures ignoraient l’expérimentation."
+      ],
+      [
+        "VII.3",
+        "Descartes et Claude Bernard",
+        "Rapprochement des deux discours de méthode",
+        "La méthode est réfléchie à partir d’une pratique qui a déjà produit des découvertes : les règles sont dégagées de l’invention effective.",
+        "Analyser comment un enquêteur a réussi à isoler une difficulté, plutôt que commencer par un protocole censé tout produire.",
+        "La comparaison ne rend pas cartésianisme et méthode bernardienne identiques."
+      ],
+      [
+        "VII.4",
+        "Le fait suggère une idée",
+        "Collaboration de l’observation et de l’hypothèse",
+        "Un fait perçu comme significatif invite à formuler une explication dont les conséquences peuvent être examinées.",
+        "Constater que la condensation varie selon la température d’un objet et proposer une relation à vérifier.",
+        "L’hypothèse n’est ni le fait lui-même ni sa vérité déjà établie."
+      ],
+      [
+        "VII.5",
+        "La réponse peut déplacer la question",
+        "Le dialogue expérimental",
+        "L’expérience est organisée à partir de l’hypothèse, mais peut la confirmer partiellement, l’infirmer ou en faire émerger une autre.",
+        "Observer qu’un matériau se comporte différemment selon des conditions initialement négligées et revoir l’enquête.",
+        "On ne doit pas sauvegarder une idée à tout prix ; l'expérience ne parle pas indépendamment de toute question."
+      ],
+      [
+        "VII.6",
+        "La simplicité rétrospective",
+        "Portrait et impression de familiarité",
+        "La description réussie d’une invention peut faire croire qu’on en possédait déjà la méthode ; reconnaître sa clarté n’est pas encore savoir la pratiquer.",
+        "Une démonstration élégante semble évidente après lecture, contrairement au chemin de sa découverte.",
+        "Comprendre une règle et pouvoir la mettre à l’épreuve sont deux tâches."
+      ]
+    ]
+  ],
+  [
+    "VII.7–12 · Observer, généraliser et apprendre",
+    [
+      [
+        "VII.7",
+        "Le fait brut comme illusion méthodologique",
+        "Observation et généralisation",
+        "Bergson conteste l’image selon laquelle l’esprit recevrait d’abord des faits sans orientation puis les transformerait en lois uniquement après coup.",
+        "Relever la longueur de nombreuses ombres : sans question, ces mesures peuvent rester sans rapport intelligible.",
+        "Une observation des phénomènes reste essentielle ; la critique vise son traitement comme réception totalement passive."
+      ],
+      [
+        "VII.8",
+        "L’observation comme réponse",
+        "Le fait en rapport avec la question",
+        "La valeur d’une observation scientifique dépend de sa relation à une recherche ; celle-ci peut pourtant transformer sa question initiale.",
+        "Une mesure de température devient significative pour expliquer un changement constaté.",
+        "Une observation orientée n’autorise pas à éliminer artificiellement les données qui gênent la théorie."
+      ],
+      [
+        "VII.9",
+        "Le sens révisable",
+        "Données et signification",
+        "Une recherche commence avec une orientation intelligible, mais l’approfondissement des faits peut en réorganiser la signification.",
+        "Reprendre la classification de plusieurs matériaux après avoir découvert une propriété commune inattendue.",
+        "L’orientation initiale n’est pas un cadre définitif ni une garantie de succès."
+      ],
+      [
+        "VII.10",
+        "La synthèse au travail dans l’analyse",
+        "Le fait significatif",
+        "Bergson pense la généralisation comme capacité de comprendre dans un cas des rapports qui éclaireront d’autres cas, plutôt que comme simple condensation de données.",
+        "Étudier une anomalie dans un assemblage pour comprendre ce qu’elle révèle du fonctionnement d’une série.",
+        "Une compréhension structurale féconde doit être éprouvée ; elle ne permet pas de généraliser automatiquement à tous les objets."
+      ],
+      [
+        "VII.11",
+        "Le maître et l’apprenti",
+        "Conséquence pédagogique",
+        "Bergson refuse de réserver l’invention aux seuls chefs de recherche : une tâche d’observation elle-même demande jugement, attention et initiative.",
+        "Un débutant explique ce qu’il a observé, pourquoi c’est pertinent et ce qui pourrait faire changer son interprétation.",
+        "La participation personnelle n’abolit pas la nécessité d’apprendre des méthodes et de travailler avec les autres."
+      ],
+      [
+        "VII.12",
+        "La méthode comme philosophie",
+        "Passage vers la vérité",
+        "Le rapport vivant entre faits et idées entraîne une conception de la connaissance : les théories doivent rester ouvertes à des découvertes.",
+        "Un étudiant ne se contente pas de conserver sa première interprétation quand le texte la dément.",
+        "Une transposition pédagogique ne transforme pas toute interprétation philosophique en expérience de laboratoire."
+      ]
+    ]
+  ],
+  [
+    "VII.13–18 · L’autonomie de la physiologie et le problème de la vie",
+    [
+      [
+        "VII.13",
+        "Une controverse d’interprétation",
+        "Principe vital et idée organisatrice",
+        "Bergson présente deux lectures de Bernard, l’une réductionniste, l’autre vitaliste, et demande si leur opposition ne masque pas les fonctions distinctes de ses affirmations.",
+        "Comparer deux descriptions d’un organisme dont l’une insiste sur ses composants et l’autre sur sa coordination.",
+        "L’auteur du discours propose une lecture ; l’ensemble de la doctrine historique doit être vérifié dans Bernard."
+      ],
+      [
+        "VII.14",
+        "La critique du vitalisme",
+        "Contre une force qui contrarierait les lois physiques et chimiques",
+        "Selon la reconstruction de Bergson, Bernard combat l’hypothèse d’une spontanéité qui rendrait impossible la recherche de conditions constantes des phénomènes vivants.",
+        "Ne pas expliquer une variation seulement par le caractère supposé mystérieux du vivant.",
+        "Refuser cette explication n’équivaut pas à réduire toute question biologique à la seule composition chimique."
+      ],
+      [
+        "VII.15",
+        "Le déterminisme des phénomènes",
+        "La possibilité d'expérimenter sur le vivant",
+        "Bernard pose la détermination des conditions d’existence des phénomènes comme exigence de la méthode ; Bergson qualifie cette recherche de rigoureuse.",
+        "Étudier une variation de croissance en tenant compte des conditions d’un milieu.",
+        "Le déterminisme expérimental de Bernard est une position historique sur les conditions ; il ne prouve pas un fatalisme universel ni une prévision parfaite."
+      ],
+      [
+        "VII.16",
+        "Le sens de l’organisation",
+        "L’idée directrice",
+        "La physiologie étudie les rapports entre les parties et l’organisme entier. Bergson lit l’idée organisatrice comme un principe explicatif, non une force qui contredirait la physico-chimie.",
+        "La fonction d’une partie végétale s’éclaire par son rapport à l’ensemble de la plante.",
+        "Bernard emploie aussi un vocabulaire de force vitale créatrice ; signaler cette tension, non l’effacer."
+      ],
+      [
+        "VII.17",
+        "Formation et fonctionnement",
+        "Construction de la machine et phénomènes déjà organisés",
+        "Bergson distingue d’après Bernard la formation d’un organisme, qui soulève un problème particulier, et les phénomènes qui s’accomplissent dans l’organisme constitué.",
+        "Distinguer ce qui rend possible la formation d’une structure de ce que cette structure permet ensuite de faire.",
+        "Ce n’est ni une théorie biologique actuelle du développement ni l’identification de l’idée directrice à l’élan vital."
+      ],
+      [
+        "VII.18",
+        "Deux conditions d’autonomie",
+        "Rigueur et spécificité de la physiologie",
+        "Bergson rend complémentaires deux exigences : chercher des conditions déterminées et reconnaître les questions propres à l’organisation vitale.",
+        "Pour étudier une plante, tenir compte des conditions matérielles et des rapports de ses parties au tout.",
+        "L’autonomie d’une discipline n’implique pas l’indépendance causale des phénomènes qu’elle étudie."
+      ]
+    ]
+  ],
+  [
+    "VII.19–24 · Vérité progressive et philosophie non systématique",
+    [
+      [
+        "VII.19",
+        "Le modèle d’un édifice déjà fait",
+        "Critique des lois supposées préconstituées pour notre logique",
+        "Bergson oppose à l’image d’une science qui découvrirait une architecture parfaitement adaptée à nos catégories la capacité des faits à nous faire inventer des concepts nouveaux.",
+        "Un classement admis devient insuffisant lorsqu’apparaissent des cas qu'il ne permet pas d’expliquer.",
+        "La critique vise l’adéquation présupposée de nos cadres et du réel ; elle ne prouve pas l'absence de régularités naturelles."
+      ],
+      [
+        "VII.20",
+        "Audace et prudence",
+        "Invention et vérification",
+        "Une idée qui semble étrange dans le cadre actuel mérite parfois examen, tandis que sa validation exige un contrôle rigoureux.",
+        "Proposer une hypothèse inattendue, puis préciser ce qui compterait contre elle.",
+        "La liberté d’inventer n’autorise ni une affirmation arbitraire ni le mépris des preuves contraires."
+      ],
+      [
+        "VII.21",
+        "La clarté acquise",
+        "La familiarisation avec une idée nouvelle",
+        "Quand les observations contraignent à changer de théorie, la compréhension peut progresser en reformant les notions auxquelles nous sommes habitués.",
+        "Une règle inattendue devient compréhensible après une série d’exemples et de corrections.",
+        "Le fait qu’une théorie puisse devenir claire ne suffit pas à la rendre vraie."
+      ],
+      [
+        "VII.22",
+        "Les théories comme instruments révocables",
+        "Les citations de Bernard mobilisées par Bergson",
+        "Bergson met en valeur une connaissance partielle et perfectible : les interprétations doivent pouvoir être remplacées par d’autres qui répondent mieux aux faits.",
+        "Un modèle de comportement explique plusieurs cas mais doit être repris quand de nouveaux résultats le contredisent.",
+        "La révision des théories ne signifie pas que toutes les propositions ont la même valeur."
+      ],
+      [
+        "VII.23",
+        "L’esprit philosophique et l’esprit de système",
+        "Référence à la fin de l’Introduction de Bernard",
+        "Bergson approuve le refus d’enfermer la recherche scientifique et philosophique dans une doctrine qui immuniserait ses conclusions contre l’expérience.",
+        "Une cartographie conceptuelle est conçue pour être révisée si elle contredit les textes qu’elle résume.",
+        "L’antisystématisme refuse la clôture dogmatique ; il ne condamne pas l’exigence de cohérence."
+      ],
+      [
+        "VII.24",
+        "Une entreprise commune et progressive",
+        "Fin du discours",
+        "Bergson prolonge la leçon de Bernard en proposant une philosophie qui accroît progressivement ses concepts et coopère avec les sciences, au lieu de choisir un système préconstitué.",
+        "Une enquête collective améliore ses catégories à chaque confrontation documentaire et argumentée.",
+        "C’est la proposition philosophique de Bergson, non une doctrine complète de la philosophie expérimentale de Bernard."
+      ]
+    ]
+  ]
+];
+  const bergsonBernardLabs=[
+  [
+    "Du fait à la question",
+    "Un dossier rassemble mille observations exactes : est-ce nécessairement une recherche aboutie ?",
+    "Non. Il faut relier les observations à un problème intelligible, sans les déformer pour faire confirmer une hypothèse. La question et la sélection des faits peuvent évoluer."
+  ],
+  [
+    "Hypothèse et rectification",
+    "Une conséquence attendue ne se produit pas. Comment distinguer conviction et démarche expérimentale ?",
+    "Rechercher les conditions de l’essai, vérifier les observations, puis réviser ou abandonner l'hypothèse si le résultat l'exige. Il ne faut pas la sauver par principe."
+  ],
+  [
+    "La contre-épreuve",
+    "Deux événements surviennent toujours ensemble dans nos observations. Est-ce suffisant pour déclarer que l’un est la cause de l’autre ?",
+    "Non. Dans sa méthode, Bernard recommande notamment d’examiner si le retrait de la condition supposée fait disparaître l’effet et distingue cette contre-épreuve de la comparaison. Les méthodes causales actuelles doivent aussi considérer les facteurs multiples et les limites des interventions."
+  ],
+  [
+    "Une science du vivant",
+    "Pourquoi l’autonomie de la physiologie ne revient-elle pas à postuler une force qui contredit les phénomènes physiques et chimiques ?",
+    "Le problème propre à la physiologie concerne l’organisation des phénomènes. Elle peut étudier leurs conditions physico-chimiques tout en ayant des procédures et des questions spécifiques."
+  ],
+  [
+    "Les deux textes sur l’idée directrice",
+    "Peut-on attribuer à Bernard l’affirmation que l’idée organisatrice n’est absolument pas une force ?",
+    "Non sans qualification : c’est la lecture de Bergson dans son discours. Bernard, en II, II, §I, emploie un vocabulaire de force vitale créatrice tout en maintenant la détermination physico-chimique des phénomènes. Cette tension reste à interpréter."
+  ],
+  [
+    "Une philosophie révisable",
+    "Atlas doit-il transformer l’architecture d’un livre en système définitif qu’on ne modifiera plus ?",
+    "Non. Une architecture sert à rendre les arguments visibles et à orienter les lectures ; elle doit rester corrigible à partir des textes, tout en préservant leur cohérence et les différences doctrinales. C’est une transposition éditoriale de la leçon, non un protocole scientifique."
+  ]
+];
+  function bergsonBernardPanel(table,ext){
+    const src='La_philosophie_de_Claude_Bernard';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-bernard-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire La philosophie de Claude Bernard · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-bernard-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const method=table('Le dialogue expérimental · reconstruction pédagogique',['Moment','Opération','Exigence'],[['Observation','Repérer un fait qui pose question','Expliciter le problème et les conditions.'],['Hypothèse','Proposer une explication à éprouver','Distinguer ce que la question suppose et ce que les faits établissent.'],['Expérience','Examiner des conséquences et les comparer aux observations','Ne pas forcer les résultats à convenir aux attentes.'],['Contrôle','Chercher des conditions de réfutation et des explications concurrentes','La contre-épreuve est spécifiée par Bernard dans I, II, §VIII.'],['Rectification','Remodeler ou abandonner l’idée, préciser les conditions','Les découvertes peuvent faire apparaître de nouvelles questions.']],'data-a1-bergson-bernard-method');
+    const logic=table('Trois conceptions de la recherche à ne pas confondre',['Conception','Rapport des faits et des idées','Limite ou enjeu'],[['Accumulation passive','Les faits seraient rassemblés sans question préalable','Ils ne donnent pas à eux seuls une synthèse.'],['Déduction fermée','Un système préalable détermine définitivement l’interprétation','Il risque de neutraliser les résultats inattendus.'],['Investigation progressive','Les questions organisent l’enquête ; les faits la réorientent','L’intuition féconde et le contrôle rigoureux jouent des rôles distincts.']],'data-a1-bergson-bernard-logic');
+    const life=table('Le statut de la physiologie selon la lecture de Bergson',['Problème','Position dégagée','Précaution'],[['Régularité','Détermination des conditions matérielles des phénomènes','Ne pas l’assimiler à un fatalisme métaphysique.'],['Organisation','La science du vivant considère la coordination des parties au tout','Bergson y voit un principe explicatif ; Bernard emploie aussi un vocabulaire de force créatrice.'],['Formation','La création de la structure doit être distinguée de son fonctionnement','Le vocabulaire historique ne remplace pas la biologie contemporaine.'],['Autonomie','Les problèmes et procédures de la physiologie sont spécifiques','Ne pas identifier autonomie méthodologique et indépendance causale.']],'data-a1-bergson-bernard-life');
+    const distinction=table('Deux fonctions de l’intuition dans deux projets distincts',['Auteur et texte','Fonction recherchée','Contrôle ou limite'],[['Claude Bernard, Introduction (1865), I, II §II','Une anticipation inventive propose une hypothèse ancrée dans l’observation','Sa valeur doit être déterminée par l’expérience.'],['Bergson, Introduction à la métaphysique (1903)','L’intuition cherche à saisir une réalité singulière dans sa mobilité','Elle suppose une enquête préparatoire ; elle n’est pas assimilable à une preuve expérimentale.'],['Bergson, hommage à Claude Bernard (1913)','Retenir de l’expérimentation le dialogue des faits et des idées, et la liberté de réviser','La transposition philosophique vise la pensée progressive ; elle ne confond pas les deux disciplines.']],'data-a1-bergson-bernard-intuition');
+    const source='https://fr.wikisource.org/wiki/Introduction_%C3%A0_l%E2%80%99%C3%A9tude_de_la_m%C3%A9decine_exp%C3%A9rimentale/';
+    const ref=(slug,label)=>'<p><a data-a1-bergson-bernard-source href="'+safe(source+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a></p>';
+    return '<div data-a1-bergson-bernard><h4>Suivre les arguments · vingt-quatre moments</h4><p>Discours au centenaire de Claude Bernard au Collège de France, 30 décembre 1913 ; PUF 1938, p. 229–237. Les quatre groupes et les vingt-quatre moments sont des repères éditoriaux. La confrontation distingue le texte de Bernard (1865), sa lecture par Bergson et les transpositions pédagogiques d’Atlas.</p>'+bergsonBernardGroups.slice(0,1).map(group).join('')+method+bergsonBernardGroups.slice(1,2).map(group).join('')+logic+bergsonBernardGroups.slice(2,3).map(group).join('')+life+bergsonBernardGroups.slice(3).map(group).join('')+distinction+'<div data-a1-bergson-bernard-sources><h4>Confronter la lecture de Bergson au texte de Claude Bernard</h4><p><b>Hypothèses et contrôle.</b> Dans I, II, §§II–III, Bernard rattache l’invention d’une hypothèse à une occasion observée et exige son contrôle. Au §VIII, il distingue la contre-épreuve, qui interroge la condition causale proposée, de l’expérience comparative. Ces précisions étayent le dialogue bergsonien sans identifier la théorie philosophique et la méthode expérimentale. La contre-épreuve de 1865 ne remplace pas les méthodes contemporaines d’inférence causale.</p>'+ref('Premi%C3%A8re_partie/Chapitre_II','Bernard · partie I, chapitre II, §§II–III et VIII (Baillière, 1865)')+'<p><b>Déterminisme.</b> Dans II, I, notamment §§IV–V, Bernard définit le but scientifique par les conditions des phénomènes, sans exiger la connaissance des causes premières. Ce principe méthodologique historique ne permet pas de trancher à lui seul la question de la liberté discutée par Bergson.</p>'+ref('Deuxi%C3%A8me_partie/Chapitre_I','Bernard · partie II, chapitre I, §§IV–V (Baillière, 1865)')+'<p><b>Organisation.</b> Dans II, II, §§I–II, Bernard affirme la solidarité des phénomènes du vivant, la spécificité du problème biologique et l’importance de la formation de l’organisme. Il utilise aussi les termes de force vitale créatrice et d’idée directrice. Là où Bergson met l’accent sur une fonction explicative qui ne contrarie pas les forces physico-chimiques, le vocabulaire de Bernard demande une analyse supplémentaire : le discours ne supprime pas cette difficulté. L’idée directrice n’est pas simplement l’élan vital.</p>'+ref('Deuxi%C3%A8me_partie/Chapitre_II','Bernard · partie II, chapitre II, §§I–II (Baillière, 1865)')+'<p><b>Antidogmatisme.</b> Dans III, IV, §IV, Bernard critique les doctrines médicales et philosophiques devenues immuables, y compris un positivisme érigé en système. Il préconise aussi l’entraide des sciences et de la philosophie. Le prolongement bergsonien vers une philosophie progressivement construite a donc un appui textuel ; ses ambitions métaphysiques lui restent propres.</p>'+ref('Troisi%C3%A8me_partie/Chapitre_IV','Bernard · partie III, chapitre IV, §IV (Baillière, 1865)')+'<div class="a1matrix-links">'+bergsonLink('author-descartes','Comparer avec le dossier Descartes')+'</div><p>Lire aussi L’Évolution créatrice (organisation du vivant) et les Deux Sources III (recoupement) dans la carte-mère. Ce sont des raccords internes, non des identifications doctrinales.</p></div><h4>Ateliers d’appropriation</h4>'+bergsonBernardLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-bernard-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 229–237')+' ; lecture argumentative du discours entier, non annotation exhaustive. Contrôles ciblés du texte de Bernard en quatre chapitres, non collation de l’ensemble de son œuvre. Les exemples sont éditoriaux ; ne pas transformer ces positions historiques sur la physiologie en conseils médicaux ni en résultats scientifiques contemporains.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les six premiers textes sont approfondis (246 moments et 52 ateliers). Les trois autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):r[0]==='VII'?bergsonBernardPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les sept premiers textes sont approfondis (270 moments et 58 ateliers). Les deux autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -12640,7 +12899,13 @@
     ["La Pensée et le mouvant","Empirisme véritable","Une investigation qui adapte sa méthode à la singularité de son objet.","Dans l’essai de 1903, Bergson réclame des concepts produits sur mesure, plutôt qu’une recomposition à partir de catégories préexistantes. Ce n’est pas sans examen l’empirisme transcendantal deleuzien.","VI"],
     ["La Pensée et le mouvant","Différenciation qualitative","Suivre les variations selon leurs directions propres.","La proposition VII propose d’étendre l’idée génératrice du calcul à l’investigation du qualitatif en distinguant sa méthode de la quantification universelle. Ne pas assimiler cette formule à un procédé mathématique.","VI"],
     ["La Pensée et le mouvant","Expérience intégrale","Une enquête visant le réel dans son mouvement propre.","La conclusion demande un travail de collecte et de confrontation des connaissances qui prépare une intuition irréductible à leur résumé. Intégrale ne signifie pas exhaustive ni infaillible.","VI"],
-    ["La Pensée et le mouvant","Éternité de vie","La limite de concentration de durée, non celle d’une immobilité intemporelle.","Bergson oppose la concentration maximale du devenir à la dispersion de la matérialité et à l’éternité abstraite. C’est une ouverture métaphysique qui ne constitue pas un résultat empirique.","VI"]
+    ["La Pensée et le mouvant","Éternité de vie","La limite de concentration de durée, non celle d’une immobilité intemporelle.","Bergson oppose la concentration maximale du devenir à la dispersion de la matérialité et à l’éternité abstraite. C’est une ouverture métaphysique qui ne constitue pas un résultat empirique.","VI"],
+    ["La Pensée et le mouvant","Hypothèse expérimentale","Une explication proposée que l’expérience peut obliger à modifier.","Dans l’hommage à Claude Bernard, Bergson décrit la collaboration continue du fait et de l’idée. L’hypothèse reste distincte d’une vérité établie ; Bernard précise les règles de contrôle dans son propre texte.","VII"],
+    ["La Pensée et le mouvant","Observation active","L’observation scientifique se forme en rapport avec une question.","Le discours critique la juxtaposition passive de faits, mais ne permet pas de soumettre arbitrairement l’observation à l’idée ; l’expérience doit pouvoir réorienter la recherche.","VII"],
+    ["La Pensée et le mouvant","Déterminisme expérimental","L’exigence de déterminer les conditions d’existence des phénomènes.","Bergson met en évidence le rôle de ce principe chez Bernard pour fonder la rigueur de la physiologie. Il ne faut pas en inférer sans argument une conception unique de la causalité, du temps et de la liberté.","VII"],
+    ["La Pensée et le mouvant","Idée organisatrice","Un principe permettant d’étudier la coordination spécifique des parties et du tout vivants.","Dans sa lecture de Bernard, Bergson distingue cette fonction explicative d’une force qui contrarierait la physico-chimie. Le vocabulaire de force créatrice présent chez Bernard (II, II, §I) exige toutefois une confrontation ; ne pas identifier l’idée à l’élan vital.","VII"],
+    ["La Pensée et le mouvant","Vérité provisoire","Une connaissance est susceptible d’être reprise par une recherche plus précise.","Bergson s’appuie sur la critique bernardienne des théories définitives. Le caractère révisable d’une théorie ne supprime ni sa portée explicative ni le contrôle rationnel.","VII"],
+    ["La Pensée et le mouvant","Philosophie non systématique","Une recherche qui ne laisse pas un cadre doctrinal fixe limiter d’avance la réalité.","Bergson prolonge la critique bernardienne des systèmes clos vers une philosophie progressive et collective. Refuser la fermeture d’un système ne revient pas à refuser des arguments cohérents.","VII"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
