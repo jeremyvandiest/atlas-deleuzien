@@ -212,3 +212,13 @@ Huit régimes primaires : Réalité surabondante, Empirisme radical, Pluralisme,
 - Source primaire : https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Chapitre_II ; lecture argumentative des passages structurants, non annotation exhaustive de chaque paragraphe. Discussion de Kant selon Bergson, non collation de l’original kantien ; aucun raccord nouveau à Deleuze déclaré vérifié.
 - Ne pas présenter la fonction de correction comme une légitimation de la moquerie, ni la description externe des différences vivant/mécanique comme une loi biologique. Exemples Atlas fictifs.
 - Tests enrichis, cache incrémenté ; validation de cette version à constater séparément. V10.180 : chapitre III puis appendice ; ne pas clôturer l’œuvre avant cette lecture.
+
+
+## V10.180 — Le Rire : chapitre III et appendice (17 décembre 2026)
+
+- V10.179 : 4/4 contrôles réussis, PR #119 fusionnée.
+- Chapitre III, Alcan 1938, pp. 134–203 : cinq sections originales, neuf ensembles, 54 moments éditoriaux, 12 ateliers et sept tableaux. § I : caractère, insociabilité, distance, gestes/actions ; art, sélection pratique, langage, individualité, vérité de l’effet, comédie et drame. § II : vanité ; § III : cadres professionnels ; § IV : inversion du sens commun et analogie onirique ; § V : détente, correction, injustice, ambivalence.
+- Appendice de la 23e édition, pp. 205–208 : 6 moments, 2 ateliers et un tableau. Réponse à Yves Delage de novembre 1919 : conditions nécessaires/suffisantes, règles de construction et variations, distinction entre procédés du risible et réaction sociale. Delage est étudié à travers la réponse de Bergson, pas par collation intégrale de l’article de Delage.
+- Total Le Rire : 3/3 chapitres, appendice, 144 moments, 32 ateliers, 19 tableaux, 37 contextes du glossaire (16 nouveaux). Préface de janvier 1924 présentée en ouverture. Les numéros éditoriaux ne constituent pas une annotation exhaustive de chaque paragraphe.
+- Sources : https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Chapitre_III ; https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Appendice . Conserver la distinction entre la fonction attribuée au rire et la justice effective, entre art et perception utile, entre généralité de l'objet et universalité de l'effet. Ne pas traiter les modèles du rêve comme des données cliniques actuelles ; le virtuel poétique n'est pas assimilé à Deleuze.
+- Contrôles enrichis, cache incrémenté. Validation à constater séparément. Poursuivre L’Énergie spirituelle (sept textes), Durée et simultanéité, puis approfondir au besoin Essai et superviser les six dimensions Atlas ; ne pas clôturer l'ensemble Bergson sans confrontation primaire des raccords deleuziens.

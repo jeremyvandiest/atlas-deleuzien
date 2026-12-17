@@ -6064,7 +6064,7 @@
     "Pourquoi le comique révèle-t-il une rigidité du vivant et une fonction sociale ?",
     "Automatisme, comique, insensibilité, correction sociale",
     "Comparaison avec la création et les automatismes",
-    "Carte-mère · chapitres I–II approfondis (84 moments)",
+    "Carte-mère · 3 chapitres et appendice approfondis (144 moments)",
     "https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique"
   ],
   [
@@ -13808,7 +13808,23 @@
     ["Le Rire","Mot d’esprit","Un trait bref suggère une scène comique.","Le Rire II, § II : Bergson propose de déplier le mot en situation théâtrale pour identifier sa structure ; il s'agit d'une méthode d'analyse.","II"],
     ["Le Rire","Transposition comique","Une même idée change de registre d’expression.","Le Rire II, § II : la transposition correspond à la répétition de situation sur le plan du langage. Le registre habituel reste implicitement perceptible.","II"],
     ["Le Rire","Ironie chez Bergson","Présenter le souhaitable comme s’il était effectivement réalisé.","Le Rire II, § II : forme satirique qui rend perceptible l’écart entre idéal et réel. Sens défini dans cet argument, non définition universelle du terme.","II"],
-    ["Le Rire","Humour chez Bergson","Décrire le réel minutieusement comme s’il représentait le souhaitable.","Le Rire II, § II : Bergson oppose cette forme satirique à l’ironie et lui prête une allure quasi scientifique. Il précise que c’est une acception restreinte.","II"]
+    ["Le Rire","Humour chez Bergson","Décrire le réel minutieusement comme s’il représentait le souhaitable.","Le Rire II, § II : Bergson oppose cette forme satirique à l’ironie et lui prête une allure quasi scientifique. Il précise que c’est une acception restreinte.","II"],
+    ["Le Rire","Insociabilité comique","Une disposition se maintient sans ajustement à la vie commune.","Le Rire III, § I : Bergson distingue insociabilité et faute morale ; un comportement peut être ridiculisé du fait de normes ou de préjugés.","III"],
+    ["Le Rire","Geste et action","Une tendance partielle se manifeste indépendamment de l'engagement de la personne entière.","Le Rire III, § I : sens technique esthétique du geste, opposé à l’action intégrée. Ne pas généraliser cette opposition à tout mouvement corporel.","III"],
+    ["Le Rire","Type comique","Un caractère devient un cadre répétable à travers plusieurs situations.","Le Rire III, § I : l'observation comique construit des types en rapprochant des traits communs. Ne pas réduire une personne réelle à un type.","III"],
+    ["Le Rire","Perception utile","La perception sélectionne les caractères nécessaires à l'action.","Le Rire III, § I : la sélection pratique laisse fréquemment dans l'ombre la singularité. Rapprocher de Matière et mémoire sans confondre les analyses.","III"],
+    ["Le Rire","Désintéressement artistique","Un sens ou la conscience se détache partiellement des intérêts immédiats.","Le Rire III, § I : Bergson présente ce détachement comme une ouverture à l'individualité. Il le distingue de la réflexion philosophique ; il n'est pas indifférence morale.","III"],
+    ["Le Rire","Individualité artistique","L'œuvre révèle une expérience singulière plutôt qu'un modèle général.","Le Rire III, § I : l'individu, sa nuance ou son devenir constituent l'objet de l'art au sens privilégié de Bergson ; la comédie de type occupe une position particulière.","III"],
+    ["Le Rire","Universalité de l'effet artistique","Une œuvre singulière peut être reconnue par des publics divers.","Le Rire III, § I : la généralité d'un jugement de vérité n'est pas la généralité de l'objet représenté. Le public renouvelle son attention sans reproduire exactement la perception de l'artiste.","III"],
+    ["Le Rire","Virtualités poétiques","L'imagination prolonge des directions de personnalité qui n'ont pas été réalisées.","Le Rire III, § I : Bergson attribue à l'observation intérieure la puissance de saisir des virtualités. Le raccord au concept deleuzien exige une lecture distincte.","III"],
+    ["Le Rire","Vanité","L'admiration de soi est médiatisée par l'admiration présumée d'autrui.","Le Rire III, § II : cette disposition sociale constitue un modèle privilégié de caractère comique ; ne pas assimiler toute estime de soi à la vanité.","III"],
+    ["Le Rire","Endurcissement professionnel","Le rôle devient un cadre qui ne laisse plus place à la pluralité des situations.","Le Rire III, § III : la spécialisation utile se rigidifie si elle isole la pensée et l'affect du reste de la vie sociale.","III"],
+    ["Le Rire","Inversion du sens commun","Une représentation s'impose à ce qui est perçu au lieu de s'ajuster aux indices.","Le Rire III, § IV : Don Quichotte illustre cette logique particulière de l'absurde ; ne pas en faire un diagnostic.","III"],
+    ["Le Rire","Logique du rêve chez Bergson","Des impressions servent à matérialiser des images ou souvenirs privilégiés.","Le Rire III, § IV : Bergson rapproche la répétition, le crescendo et le dédoublement de la logique onirique. Modèle historique, non état actuel de la neuroscience.","III"],
+    ["Le Rire","Détente comique","Le public accompagne momentanément une logique relâchée.","Le Rire III, § V : la détente prépare le rire, tandis que le retour sur soi peut avoir une fonction corrective. L'adhésion est fugitive.","III"],
+    ["Le Rire","Ambivalence du rire social","Une réaction peut contribuer à l'ajustement collectif et être injuste dans un cas particulier.","Le Rire III, § V : Bergson reconnaît les limites de la correction automatique, qui n'est pas une délibération morale. Ne pas légitimer la moquerie.","III"],
+    ["Le Rire","Règle de construction du comique","Reconstruire les opérations productrices plutôt que classer les effets par propriétés visibles.","Appendice : Bergson oppose les procédés et leurs variations à des définitions générales trop larges. La recomposition éprouve l'analyse ; elle ne valide pas toute la théorie.","Appendice"],
+    ["Le Rire","Risible et réaction de rire","La genèse de l'effet et la manifestation sociale du rire posent deux problèmes distincts.","Appendice : Bergson associe la recherche des procédés à une interrogation sur la réaction de la société ; l'existence d'une fonction ne démontre pas la justice du rire.","Appendice"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -13821,7 +13837,7 @@
       GLOSS_CONTEXT_AUTHORS['Le Rire']='Bergson';
     }
     for(const [work,name,hook,definition,ch] of bergsonPrimaryRegimes){
-      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':work==='Le Rire'?'Alcan 1938':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
+      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':work==='Le Rire'?'Alcan 1938':'Alcan 1908')+(ch==='Appendice'?', appendice':', chap. '+ch)+' (Bergson original).';
       if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
       addGlossContext(name,work,{hook,definition,sources});
     }
@@ -13877,7 +13893,7 @@
     "134–203",
     "Comment la rigidité d’un caractère se détache-t-elle, et quel est le rôle du rire ?",
     "Inadaptation, types de comédie, rapports entre art et perception, vanité ; tension sociale et limites de la correction.",
-    "Carte d’orientation · lecture approfondie à venir",
+    "Approfondi · 54 moments et 12 ateliers",
     "Chapitre_III"
   ]
 ];
@@ -14733,6 +14749,627 @@
     const satire=table("Transpositions du ton et du rapport réel-idéal",["Opération","Direction","Exemple fictif"],[["Parodie","Solennel → familier","Une proclamation est reformulée comme un commentaire domestique."],["Amplification héroï-comique","Familier → solennel","Le récit de la perte d’une tasse prend le ton d’une épopée."],["Ironie (sens restreint)","Ce qui devrait être présenté comme ce qui est","Un personnage loue l’excellence d’un service dont les retards sont visibles."],["Humour (sens restreint)","Ce qui est décrit comme ce qui devrait être","Un narrateur inventorie précisément les absurdités d’un service comme si elles réalisaient la norme."]],"data-a1-bergson-rire-situation-satire");
     return '<div data-a1-bergson-rire-situation><h4>Découvrir · le mécanisme des événements et des phrases</h4><p>Une scène peut rester vraisemblable tout en laissant percevoir une construction mécanique. Bergson part des jeux de l’enfant, puis recherche les opérations par lesquelles les situations et les propositions prennent cette apparence. Les deux sections sont originales ; les huit groupes, les 48 moments et les exemples fictifs sont élaborés pour Atlas.</p>'+original+models+bergsonRireSituationGroups.slice(0,2).map(group).join('')+operations+bergsonRireSituationGroups.slice(2,3).map(group).join('')+quiproquo+bergsonRireSituationGroups.slice(3,4).map(group).join('')+language+bergsonRireSituationGroups.slice(4,7).map(group).join('')+satire+bergsonRireSituationGroups.slice(7).map(group).join('')+'<h4>Ateliers d’appropriation</h4>'+bergsonRireSituationLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-situation-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext('Chapitre_II','Alcan 1938, p. 67–133')+' ; lecture argumentative des deux sections, non annotation exhaustive de chaque paragraphe. Le rire comme correction sera nuancé au chapitre III. Le débat avec Kant est présenté comme une discussion bergsonienne, non comme une lecture intégrale vérifiée de Kant. Ironie et humour sont définis ici dans l’acception particulière de Bergson. Aucun rapprochement nouveau avec Deleuze n’est déclaré vérifié.</p></div>';
   }
+
+  const bergsonRireCharacterGroups=[
+  [
+    "§ I · Le social, le moral et le comique",
+    [
+      [
+        "III.1",
+        "Pourquoi revenir au caractère ?",
+        "Ouverture du chapitre",
+        "Le personnage constitue le foyer de la théorie : les formes, les gestes et les mots étudiés précédemment permettent de remonter à une manière d'être socialement inadaptée.",
+        "Revenir du geste répétitif à la disposition que le public croit discerner derrière lui.",
+        "Les procédés des chapitres I–II ne sont pas annulés : ils préparent cette enquête."
+      ],
+      [
+        "III.2",
+        "L'insociabilité",
+        "Raideur contre la vie commune",
+        "Le comique de caractère manifeste chez Bergson un défaut d'ajustement entre une personne et ses interlocuteurs. Une activité suit sa pente sans accueillir les changements de situation.",
+        "Un personnage fictif transforme chaque discussion en discours interminable sur un sujet unique.",
+        "Le refus d'une convention peut être légitime : l'inadaptation sociale ne prouve pas une faute."
+      ],
+      [
+        "III.3",
+        "Une sanction informelle",
+        "La fonction corrective",
+        "Bergson interprète la crainte du ridicule comme pression vers la souplesse collective, distincte des sanctions formelles.",
+        "Une comédie rend visible le caractère automatique d'une procédure de réunion.",
+        "Décrire la pression sociale ne revient pas à justifier l'intimidation ou le bizutage."
+      ],
+      [
+        "III.4",
+        "Entre vie et art",
+        "Ambiguïté du comique",
+        "Dans la vie, il faut pouvoir regarder une conduite comme un spectacle ; au théâtre, le rire conserve une finalité sociale qui excède le seul plaisir esthétique.",
+        "Une scène empruntée à une situation familière détache un trait de conduite pour qu'il devienne visible.",
+        "La comédie n'est ni pur art désintéressé ni simple instrument de discipline."
+      ],
+      [
+        "III.5",
+        "Le ridicule n'est pas le vice",
+        "Alceste et Harpagon",
+        "Une qualité moralement estimable peut prendre une forme rigide, et un vice grave peut être mis en scène sans susciter l'émotion qui empêcherait le rire.",
+        "Un personnage honnête refuse de moduler sa franchise selon les situations.",
+        "La gravité morale d'un trait ne permet pas de prédire son effet comique."
+      ],
+      [
+        "III.6",
+        "La relativité sociale",
+        "Mœurs et préjugés",
+        "Le comique dépend de normes partagées. Bergson reconnaît que des préjugés peuvent faire passer une singularité pour une inadaptation ridicule.",
+        "Un groupe fictif tourne en dérision une façon de s'habiller qui n'a rien de nuisible.",
+        "La norme sociale, même largement partagée, n'est pas un critère suffisant de justice."
+      ]
+    ]
+  ],
+  [
+    "§ I · Les procédés qui suspendent la sympathie",
+    [
+      [
+        "III.7",
+        "L'émotion et le regard comique",
+        "Reprise du chapitre I",
+        "Un trait sérieux peut être rendu comique si le dramaturge neutralise provisoirement la participation affective du public.",
+        "Le même incident est raconté comme une maladresse dans une farce et comme une blessure dans un drame.",
+        "Cette suspension est une condition d'apparition du comique chez Bergson, pas une vertu."
+      ],
+      [
+        "III.8",
+        "Le sentiment isolé",
+        "Premier procédé",
+        "Un sentiment dramatique colore les autres dimensions de la vie intérieure. Le comique peut isoler une disposition qui demeure étrangère à l'évolution de la personnalité.",
+        "Dans une fiction, l'avarice d'un personnage se manifeste puis disparaît sans changer sa relation affective à ses proches.",
+        "L'intensité d'un sentiment ne suffit pas à définir son caractère dramatique."
+      ],
+      [
+        "III.9",
+        "Harpagon : coexistence sans transformation",
+        "L'Avare",
+        "Bergson oppose la combinaison vivante de l'affection paternelle et de l'avarice à leur juxtaposition, qui rend perceptible une rigidité.",
+        "Une personne fictive passe brusquement d'un problème familial à un calcul dérisoire sans intégrer le premier.",
+        "Ne pas confondre coexistence de sentiments et organisation dynamique de la personnalité."
+      ],
+      [
+        "III.10",
+        "L'action et le geste",
+        "Second procédé",
+        "L'action exprime la personne engagée dans un mouvement orienté ; le geste, au sens technique ici, laisse apparaître une tendance partielle qui se manifeste d'elle-même.",
+        "Une réplique machinale surgit alors que le projet conscient du personnage est différent.",
+        "Le geste au sens ordinaire peut être volontaire et expressif : Bergson construit une distinction esthétique particulière."
+      ],
+      [
+        "III.11",
+        "Tartuffe : l'hypocrisie devenue habitude",
+        "L'automatisme du rôle",
+        "Une conduite voulue peut se prolonger en attitudes et paroles acquises, jusqu'à se manifester indépendamment d'un calcul ponctuel.",
+        "Un acteur joue un personnage qui continue son discours affecté même quand son interlocuteur a quitté la pièce.",
+        "Le mécanisme acquis n'abolit pas la responsabilité d'une action délibérée."
+      ],
+      [
+        "III.12",
+        "Personnage et situation",
+        "Contraste avec le drame",
+        "Dans la comédie de type, un caractère pourrait conserver sa structure à travers plusieurs situations. Dans le drame, l'histoire constitue intimement la singularité du personnage.",
+        "Une disposition à tout comptabiliser réapparaît dans des scènes différentes ; un personnage dramatique se transforme avec son histoire.",
+        "Il s'agit de pôles esthétiques, pas d'une classification sans exceptions."
+      ]
+    ]
+  ],
+  [
+    "§ I · Automatisme et type comique",
+    [
+      [
+        "III.13",
+        "L'inconscience de la disposition",
+        "Troisième condition du caractère",
+        "Le personnage comique peut ne pas percevoir la pente qui oriente son comportement, alors que le public en saisit la régularité.",
+        "Un personnage se croit adaptable mais applique toujours la même réponse.",
+        "Le défaut peut être conscient par ailleurs ; l'automatisme désigne ici ce qui échappe à l'attention effective."
+      ],
+      [
+        "III.14",
+        "La distraction systématique",
+        "Don Quichotte",
+        "Une idée fixe peut organiser un ensemble de conduites et rendre visible un principe mécanique plus profond qu'une distraction passagère.",
+        "Un personnage interprète chaque incident comme la confirmation d'un même scénario.",
+        "Une conviction n'est pas comique par sa seule permanence ; le rapport au présent compte."
+      ],
+      [
+        "III.15",
+        "Le caractère comme cadre",
+        "Définition du type",
+        "Le mot caractère vise ici la part déjà organisée, répétable et susceptible de fonctionner sans nouvelle invention dans une personne.",
+        "Le même mode de réaction apparaît chez plusieurs personnages fictifs.",
+        "Le caractère comme type ne se confond pas avec la totalité singulière d'une personne réelle."
+      ],
+      [
+        "III.16",
+        "Nommer un type",
+        "Le pouvoir des titres",
+        "La comédie de caractère peut faire d'un nom de personnage un modèle reconnaissable dans plusieurs individus.",
+        "Un titre tel que l'avare désigne une disposition générale plutôt qu'une biographie unique.",
+        "L'utilisation d'un type est une opération esthétique, non une autorisation à réduire les personnes à des étiquettes."
+      ],
+      [
+        "III.17",
+        "Les trois conditions articulées",
+        "Inadaptation, distance, automatisme",
+        "Un trait peut rendre risible un personnage si sa rigidité est perceptible, si la sympathie ne domine pas le regard et si la réaction prend sens dans la vie commune.",
+        "Une comédie fictive montre une disposition rigide sans faire du personnage un objet de haine.",
+        "Les conditions sont celles du modèle bergsonien, pas un test automatique de tout rire possible."
+      ],
+      [
+        "III.18",
+        "La singularité comme problème esthétique",
+        "Transition vers l'art",
+        "Pour expliquer la généralité de la comédie, Bergson doit déterminer ce qui distingue cette opération de la visée singulière qu'il attribue aux autres arts.",
+        "Comparer une silhouette de type avec le portrait minutieux d'un individu.",
+        "Le détour par les arts n'est pas une digression : il résout le problème de la comédie."
+      ]
+    ]
+  ],
+  [
+    "§ I · Perception utile et dévoilement artistique",
+    [
+      [
+        "III.19",
+        "Pourquoi l'art est-il nécessaire ?",
+        "Question du voile",
+        "Bergson suppose que notre accès ordinaire aux choses et à nous-mêmes est limité par ce qui sert l'action ; l'art peut atténuer ce filtrage.",
+        "Un regard pressé ne retient d'une pièce que le chemin pour traverser ; un regard contemplatif découvre ses couleurs et ses rythmes.",
+        "Le voile est une image du filtrage de la perception, non un obstacle physique."
+      ],
+      [
+        "III.20",
+        "La sélection pratique",
+        "Besoins et perception",
+        "Pour agir, nous retenons les différences qui permettent une réponse efficace et regroupons ce qui peut recevoir une conduite semblable.",
+        "Reconnaître immédiatement une porte plutôt que percevoir toutes ses irrégularités singulières.",
+        "La perception utile n'est pas fausse : elle est sélective. Rapprochement avec Matière et mémoire I."
+      ],
+      [
+        "III.21",
+        "Le langage des généralités",
+        "Étiquettes des choses",
+        "Le nom commun stabilise les ressemblances et facilite la communication, mais peut détourner l'attention de la forme ou du sentiment singulier.",
+        "Le mot tristesse ne distingue pas toutes les tonalités d'une expérience particulière.",
+        "La critique ne condamne pas le langage : l'art peut en transformer les usages."
+      ],
+      [
+        "III.22",
+        "Le détachement artistique",
+        "Désintéressement local",
+        "Bergson prête à l'artiste une disponibilité dans une direction particulière : un sens ou la conscience se trouve moins entièrement soumis aux besoins pratiques.",
+        "Une personne attentive aux couleurs perçoit des variations que l'usage quotidien néglige.",
+        "Il distingue ce détachement naturel du travail volontaire et réfléchi du philosophe."
+      ],
+      [
+        "III.23",
+        "Les arts visuels et la poésie",
+        "Diversité des accès",
+        "Le peintre attire l'attention vers formes et couleurs ; le poète agit par une composition verbale qui suggère des nuances singulières au-delà des mots isolés.",
+        "Un tableau modifie notre façon de voir une rue ; un poème nous rend attentifs à une nuance de joie.",
+        "L'œuvre n'est pas une simple copie ni la définition d'un sentiment."
+      ],
+      [
+        "III.24",
+        "Les rythmes de la musique",
+        "Au-delà des mots",
+        "La musique peut rendre sensibles des rythmes intérieurs que les catégories habituelles de sentiment ne décrivent pas ; elle entraîne l'attention dans leur mouvement.",
+        "Un motif musical transforme progressivement l'organisation d'une attente.",
+        "Ne pas réduire cette proposition à un code associant mécaniquement chaque son à une émotion."
+      ]
+    ]
+  ],
+  [
+    "§ I · Drame, individualité et vérité de l'art",
+    [
+      [
+        "III.25",
+        "Le drame comme révélation",
+        "Nature et couche sociale",
+        "Bergson décrit le drame comme dévoilement de tendances intérieures que la nécessité de la vie sociale maintient souvent à l'arrière-plan.",
+        "Une fiction fait affleurer une tension entre une conduite attendue et une aspiration singulière.",
+        "Révéler une tendance dans une œuvre ne prescrit pas de la réaliser matériellement."
+      ],
+      [
+        "III.26",
+        "Une histoire singulière",
+        "L'individuel dans l'art",
+        "La vérité d'une œuvre tient à l'organisation irremplaçable d'une expérience, et non à la seule conformité à un type commun.",
+        "Deux personnages appelés jaloux ne vivent pas nécessairement la même relation au monde.",
+        "Un nom commun de sentiment ne restitue pas son devenir concret."
+      ],
+      [
+        "III.27",
+        "Universalité de l'effet",
+        "Distinction de la généralité",
+        "Une œuvre singulière peut être reconnue par des publics divers parce qu'elle incite à une attention renouvelée, sans peindre un objet général.",
+        "Une scène très particulière touche des lecteurs qui n'ont jamais vécu précisément cet épisode.",
+        "La généralité du jugement n'est pas la généralité de l'objet ; l'universalité n'est pas garantie par la célébrité."
+      ],
+      [
+        "III.28",
+        "Les virtualités du poète",
+        "Personnalités non réalisées",
+        "L'imagination dramatique prolonge selon Bergson des directions de vie intérieure entrevues sans avoir été effectivement accomplies.",
+        "Un auteur explore une décision qu'il aurait pu prendre, sans en avoir vécu les conséquences.",
+        "Le virtuel dans ce passage n'est pas automatiquement le concept deleuzien de virtuel ; le raccord devra être vérifié."
+      ],
+      [
+        "III.29",
+        "Observation extérieure et type",
+        "L'art de la comédie",
+        "Le dramaturge comique rapproche des comportements reconnaissables chez plusieurs personnes pour construire un type. Cette opération diffère de l'exploration intérieure du drame.",
+        "Plusieurs manières de transformer toute rencontre en transaction inspirent un personnage générique.",
+        "Les pôles d'observation peuvent se mêler dans les œuvres réelles."
+      ],
+      [
+        "III.30",
+        "La place paradoxale de la comédie",
+        "Bilan du § I",
+        "La comédie appartient à l'art par sa construction destinée à plaire, mais se rapproche de la vie sociale par la généralité des caractères et sa fonction corrective.",
+        "Une pièce donne forme à une habitude collective pour rendre sa rigidité perceptible.",
+        "Ne pas réduire toutes les comédies à un service d'ordre social."
+      ]
+    ]
+  ],
+  [
+    "§ II · Vanité et amour-propre",
+    [
+      [
+        "III.31",
+        "Une disposition idéalement comique",
+        "Ouverture du § II",
+        "Bergson recherche un trait assez profond pour se renouveler dans plusieurs scènes, assez superficiel pour ne pas devenir tragique, visible aux autres mais peu visible à celui qui l'éprouve.",
+        "Un personnage cherche continuellement à obtenir l'admiration de son entourage.",
+        "Ces conditions construisent un type de comédie, pas une évaluation psychologique générale."
+      ],
+      [
+        "III.32",
+        "La vanité",
+        "Admiration de soi et regard d'autrui",
+        "Il définit la vanité par la médiation de l'admiration que l'on suppose inspirer aux autres, ce qui en fait une disposition intrinsèquement sociale.",
+        "Un personnage apprécie sa propre conduite surtout parce qu'il imagine l'admiration du public.",
+        "La vanité ne se confond pas avec toute estime de soi ni avec la joie d'être reconnu."
+      ],
+      [
+        "III.33",
+        "Vanité et égoïsme",
+        "Deux dispositions différentes",
+        "Bergson attribue à la vanité une dépendance particulière envers autrui, même lorsque celui-ci n'est considéré que comme miroir de soi.",
+        "Dans une fiction, la recherche d'une approbation peut s'opposer à l'intérêt matériel immédiat.",
+        "L'opposition est celle du récit bergsonien, non une taxonomie clinique."
+      ],
+      [
+        "III.34",
+        "La modestie acquise",
+        "Genèse sociale",
+        "Bergson présente la modestie authentique comme une disposition qui se forme progressivement, en rapport avec la crainte initiale du ridicule.",
+        "Un personnage apprend à ne pas faire de chaque échange une occasion de se mettre en valeur.",
+        "Ce récit n'établit pas que la moquerie soit la meilleure manière d'apprendre."
+      ],
+      [
+        "III.35",
+        "La fonction de rappel",
+        "Éveiller l'amour-propre distrait",
+        "Selon Bergson, le rire peut rappeler à quelqu'un la manière dont sa vanité l'a séparé de son entourage.",
+        "Une pièce montre un personnage si occupé de son image qu'il ne comprend plus les autres.",
+        "La correction est une fonction attribuée au rire ; son effet réel peut aussi être injuste ou destructeur."
+      ],
+      [
+        "III.36",
+        "L'expansion de la vanité",
+        "Du type aux apparences",
+        "L'imagination peut projeter le modèle de la vanité sur des situations qui ne l'impliquent pas réellement ; c'est un nouvel exemple de propagation analogique.",
+        "Un narrateur prête à un objet décoratif une prétention humaine.",
+        "L'inférence depuis une forme corporelle vers un trait moral ne permet pas de juger les personnes réelles."
+      ]
+    ]
+  ],
+  [
+    "§ III · Les cadres professionnels",
+    [
+      [
+        "III.37",
+        "Les métiers comme cadres",
+        "Division du travail",
+        "La société institue des pratiques spécialisées nécessaires à son fonctionnement, qui peuvent toutefois former des habitudes d'esprit isolées.",
+        "Une équipe emploie des conventions efficaces dans son travail quotidien.",
+        "Le comique ne vient pas de la spécialisation elle-même, mais de son autonomisation."
+      ],
+      [
+        "III.38",
+        "La fermeture du milieu",
+        "Détachement de la finalité commune",
+        "Une pratique peut perdre de vue sa fonction sociale lorsqu'elle devient un monde qui ne répond plus qu'à ses propres critères.",
+        "Une instance fictive conserve un rapport inutile uniquement parce qu'il est prévu au règlement.",
+        "Une norme professionnelle utile ne constitue pas de ce seul fait une rigidité."
+      ],
+      [
+        "III.39",
+        "Vanité et solennité",
+        "Hiérarchie des pratiques",
+        "Bergson montre comment un personnage peut accorder à son métier une valeur absolue, jusqu'à traiter les autres fonctions comme négligeables.",
+        "Dans une satire, chaque spécialiste prétend que son seul domaine justifie l'existence de l'institution.",
+        "Ne pas tirer de sa satire historique de conclusions sur la valeur réelle des professions."
+      ],
+      [
+        "III.40",
+        "L'endurcissement",
+        "La fonction rend insensible",
+        "Le personnage s'identifie au rôle au point de ne plus reconnaître les émotions et les situations humaines qui débordent sa fonction.",
+        "Un personnage de fiction ne perçoit un différend familial que comme une case dans une procédure.",
+        "La discipline professionnelle n'est pas équivalente à une perte nécessaire d'empathie."
+      ],
+      [
+        "III.41",
+        "Langage professionnel",
+        "Reprise du chapitre II",
+        "Un lexique spécialisé devient une rigidité comique quand son usage se généralise à des situations étrangères au domaine.",
+        "Un comptable de fiction décrit une amitié en termes exclusivement financiers.",
+        "La présence d'un jargon n'est pas comique en toute circonstance."
+      ],
+      [
+        "III.42",
+        "Logique professionnelle",
+        "Du vocabulaire au raisonnement",
+        "La manière de raisonner forgée pour un contexte peut être maintenue dans un autre où ses présupposés cessent de convenir.",
+        "Un gestionnaire de comédie traite une fête d'enfants comme une procédure de contrôle qualité.",
+        "Le contraste ouvre l'étude de la logique singulière du comique, non une condamnation de l'expertise."
+      ]
+    ]
+  ],
+  [
+    "§ IV · Logique comique, illusion et rêve",
+    [
+      [
+        "III.43",
+        "L'absurdité ne suffit pas",
+        "Critique des définitions",
+        "Certaines contradictions font rire, d'autres non ; Bergson recherche la genèse de l'absurdité qui caractérise le personnage comique.",
+        "Comparer une erreur de calcul inquiétante et une conclusion absurde produite par une idée fixe dans une scène.",
+        "Une propriété logique commune n'est pas le procédé générateur de l'effet."
+      ],
+      [
+        "III.44",
+        "L'ajustement des souvenirs à la perception",
+        "Le modèle du bon sens",
+        "Bergson décrit le jugement ordinaire comme un effort où les souvenirs disponibles se réorganisent selon les indices de la situation présente.",
+        "Une forme entrevue provoque plusieurs hypothèses que l'observation permet de rectifier.",
+        "Rapprochement avec la reconnaissance dans Matière et mémoire, sans assimiler complètement les deux analyses."
+      ],
+      [
+        "III.45",
+        "L'inversion du sens commun",
+        "Don Quichotte et les moulins",
+        "Un souvenir privilégié ne se règle plus sur ce qui est perçu ; il cherche au contraire à se matérialiser dans les choses, et l'interprétation se développe ensuite selon sa logique propre.",
+        "Un personnage de roman voit dans chaque coïncidence la confirmation de son scénario préféré.",
+        "La fiction illustre une rigidité d'interprétation, pas un diagnostic psychiatrique."
+      ],
+      [
+        "III.46",
+        "Le rêve comme analogie",
+        "Perception au service du souvenir",
+        "Dans son modèle du rêve, Bergson décrit un esprit qui utilise certaines impressions pour donner corps à une image privilégiée plutôt que pour s'ajuster au monde.",
+        "Un bruit extérieur trouve sa place dans le récit d'un rêve.",
+        "Il s'agit d'une hypothèse psychologique historique et d'une analogie avec le comique ; ne pas assimiler le rire aux maladies mentales."
+      ],
+      [
+        "III.47",
+        "Association, refrain et crescendo",
+        "Les jeux de l'absurde",
+        "La logique comique peut reproduire des enchaînements relâchés, une image qui revient sous différents sens ou des concessions successives qui conduisent à une absurdité croissante.",
+        "Une scène part d'une convention presque ordinaire et poursuit sa logique jusqu'à l'extravagance.",
+        "Le jeu d'idées devient comique par son mode de construction, pas parce que tout raisonnement faux est risible."
+      ],
+      [
+        "III.48",
+        "Dédoublement du point de vue",
+        "Confusion de l'identité dans le rêve",
+        "Bergson rapproche certains récits comiques de la possibilité onirique de se vivre simultanément comme soi et comme autre.",
+        "Un narrateur fictif raconte sa propre aventure comme s'il était un témoin extérieur qui ne se reconnaît pas.",
+        "Distinguer ce procédé de l'interférence de deux séries et d'une théorie clinique de l'identité."
+      ]
+    ]
+  ],
+  [
+    "§ V · La détente et les limites de la correction",
+    [
+      [
+        "III.49",
+        "La détente précédant le rire",
+        "Reprise finale",
+        "Le rieur peut commencer par suivre brièvement les gestes ou la logique du personnage : la suspension de l'effort adaptatif donne à la scène son attrait.",
+        "Le public se laisse un instant entraîner par un raisonnement manifestement extravagant.",
+        "Bergson distingue cette participation brève de la sympathie émotionnelle durable."
+      ],
+      [
+        "III.50",
+        "Adhésion fugitive et retour",
+        "Les deux moments",
+        "Après cette participation momentanée, le spectateur reprend sa propre position et le rire peut devenir un rappel de la norme collective.",
+        "Le public s'amuse un instant de la logique d'un personnage, puis en aperçoit la raideur.",
+        "La détente n'est pas toute l'explication du rire ; elle peut précéder une réaction corrective."
+      ],
+      [
+        "III.51",
+        "Une fonction sans bienveillance garantie",
+        "Le rire humiliant",
+        "Bergson soutient que le rire social exerce une pression qui peut être pénible pour son objet ; il ne le décrit pas comme une intention nécessairement bienveillante.",
+        "Une communauté fictive tourne un nouveau venu en ridicule pour son écart à ses habitudes.",
+        "Comprendre la pression n'autorise pas à humilier ; les pratiques de harcèlement sont à distinguer d'un jeu scénique."
+      ],
+      [
+        "III.52",
+        "L'injustice de la correction",
+        "Limite explicite",
+        "Le rire peut atteindre quelqu'un qui n'a commis aucune faute et épargner un comportement réellement dommageable, parce qu'il ne résulte pas toujours d'un examen réfléchi.",
+        "Un groupe rit d'un accent tout en ignorant le fond d'un argument valable.",
+        "Bergson reconnaît que l'utilité générale supposée n'implique pas l'équité de chaque réaction."
+      ],
+      [
+        "III.53",
+        "Ce que le rire révèle du rieur",
+        "Présomption et égoïsme",
+        "Le rieur peut lui-même se réaffirmer orgueilleusement à travers la position qu'il prend sur autrui. L'analyse de la correction devient critique de celui qui rit.",
+        "Un personnage se montre satisfait de lui-même en ridiculisant un interlocuteur.",
+        "Le rire peut lui aussi être un automatisme ; la sociabilité ne suffit pas à garantir la générosité."
+      ],
+      [
+        "III.54",
+        "L'image finale de l'écume",
+        "Un résultat ambivalent",
+        "Bergson compare le rire à un phénomène de surface produit par les mouvements d'équilibrage collectifs, léger en apparence et porteur d'amertume. Il maintient l'hypothèse d'une fonction générale sans supprimer son coût.",
+        "Comparer une satire qui dévoile un automatisme institutionnel et une raillerie qui vise une différence humaine innocente.",
+        "Le texte propose une interprétation philosophique de la fonction sociale ; ce n'est pas une prescription morale universelle."
+      ]
+    ]
+  ]
+];
+  const bergsonRireCharacterLabs=[
+  [
+    "Moral et social",
+    "Un personnage moralement admirable peut-il devenir comique chez Bergson ?",
+    "Oui, si une qualité prend une forme automatique inadaptée à un contexte social et si la sympathie ne domine pas le regard. Le ridicule ne prouve pas que cette qualité soit une faute."
+  ],
+  [
+    "Geste et action",
+    "Pourquoi Bergson distingue-t-il le geste de l'action au théâtre ?",
+    "Le geste technique manifeste une part isolée de la personne, parfois malgré le reste de sa conduite ; l'action implique une orientation de la personne entière. Cette distinction permet de comprendre le retrait de sympathie."
+  ],
+  [
+    "Perception pratique et art",
+    "Pourquoi une connaissance utile d'un objet peut-elle laisser sa singularité dans l'ombre ?",
+    "Elle sélectionne les caractères nécessaires à l'action. L'art peut déplacer l'attention vers ce que cette sélection omet, sans que la perception pratique soit nécessairement fausse."
+  ],
+  [
+    "Singularité et universalité",
+    "Une œuvre peut-elle être universellement reconnue tout en présentant un cas singulier ?",
+    "Oui. Bergson distingue la généralité de l'objet et celle du jugement : l'œuvre peut modifier une attention commune par une expérience irremplaçable."
+  ],
+  [
+    "Comédie et drame",
+    "Comparer deux manières de construire un personnage jaloux.",
+    "Le drame organise le devenir singulier d'une personnalité à travers des événements qui la transforment ; la comédie peut faire apparaître une disposition répétable qui demeure visible dans des contextes divers."
+  ],
+  [
+    "La vanité",
+    "Pourquoi la vanité est-elle chez lui intrinsèquement sociale ?",
+    "Elle suppose que la satisfaction à l'égard de soi passe par l'admiration qu'on croit inspirer aux autres. Le rappel collectif devient ainsi un ressort comique ; il n'est pas forcément juste."
+  ],
+  [
+    "Le cadre d'un métier",
+    "Un lexique spécialisé est-il forcément comique ?",
+    "Non. Il répond à des besoins réels. Le comique de caractère peut se manifester quand les catégories d'un métier sont appliquées automatiquement à des situations qui leur échappent."
+  ],
+  [
+    "Don Quichotte",
+    "Qu'est-ce que renverser le sens commun selon ce chapitre ?",
+    "Au lieu de modifier une hypothèse à partir des indices, le personnage impose à la situation une idée privilégiée qui lui dicte la lecture de ce qu'il perçoit."
+  ],
+  [
+    "Le rêve",
+    "Pourquoi le rapprochement avec le rêve ne constitue-t-il pas une explication médicale ?",
+    "Bergson compare des structures d'association, de répétition et d'interprétation. Le rêve sert de modèle philosophique historique d'une pensée moins ajustée à l'action."
+  ],
+  [
+    "La limite de la fonction sociale",
+    "Peut-on déduire qu'un rire est juste du fait qu'il réunit un groupe ?",
+    "Non. Bergson précise que la correction peut viser un innocent et épargner un coupable. Une fonction sociale supposée ne garantit pas la justice d'une réaction."
+  ],
+  [
+    "Les deux temps du rire",
+    "Comment distinguer la détente et la correction ?",
+    "Le public peut se laisser entraîner un instant par le jeu des idées, puis revenir à une position où il aperçoit la raideur et la sanctionne. Ces deux moments répondent à deux questions, plaisir et fonction."
+  ],
+  [
+    "Bilan de l'œuvre",
+    "Quel lien unit formes, situations, mots et caractères ?",
+    "Dans la lecture de Bergson, chacun rend perceptible un mécanisme dans une vie qui devrait pouvoir se modifier. Les procédés se diversifient par analogie et ne se ramènent pas à un seul signe observable."
+  ]
+];
+  const bergsonRireAppendUnits=[
+  [
+    "A.1",
+    "La discussion de Delage",
+    "Appendice de la 23e édition ; échange de 1919",
+    "Delage oppose une définition par la discordance entre effet et cause à celle de Bergson ; la réponse porte surtout sur la méthode de recherche.",
+    "Un effet imprévu peut produire de la peur plutôt que du rire.",
+    "Bergson rapporte la proposition de Delage : son article entier n'est pas ici collationné."
+  ],
+  [
+    "A.2",
+    "Conditions nécessaires et suffisantes",
+    "Le cercle des exemples",
+    "Recueillir des propriétés communes à des exemples comiques ne garantit pas qu'elles permettent d'isoler le comique des phénomènes non comiques.",
+    "La disproportion est présente dans des péripéties drôles et dans des accidents sérieux.",
+    "Une propriété nécessaire selon une recherche n'est pas ipso facto une condition suffisante."
+  ],
+  [
+    "A.3",
+    "La construction de l'effet",
+    "Procédés de comédie",
+    "Bergson cherche les opérations qui permettent de recomposer un effet comique : répétition, inversion, interférence ou transposition sont des exemples de ce geste méthodique.",
+    "Construire une scène dans laquelle des rôles s'inversent, puis modifier le contexte pour comprendre l'effet.",
+    "Une règle de construction sert à éprouver une analyse, non à prédire mécaniquement tous les rires."
+  ],
+  [
+    "A.4",
+    "Le thème et ses variations",
+    "Pourquoi la formule semble étroite",
+    "Le schème central n'épuise pas les effets dérivés ; un nouvel exemple peut emprunter son caractère comique à la ressemblance avec un autre déjà reconnu.",
+    "Une expression évoque une scène de ressort moral par une analogie très discrète.",
+    "Les chaînes associatives ne dispensent pas de montrer les intermédiaires."
+  ],
+  [
+    "A.5",
+    "Analyser en recomposant",
+    "Méthode et précision",
+    "La réussite de l'analyse tient à la possibilité de reconstruire le fonctionnement étudié, plutôt qu'à l'attribution d'une épithète générale.",
+    "Déplier un mot d'esprit en scène puis retrouver le procédé qui permet de le produire.",
+    "L'ambition de rigueur est celle de Bergson ; elle ne vaut pas validation empirique de sa théorie entière."
+  ],
+  [
+    "A.6",
+    "Pourquoi le rire ?",
+    "Deux problèmes de recherche",
+    "Aux procédés de production du risible, Bergson joint la question de la manifestation corporelle et sociale du rire. La réaction sociale donnerait à l'effet son caractère spécifique.",
+    "Une réunion fictive rit d'une rigidité collective et le public reconnaît l'attente commune sous ce rire.",
+    "La réponse sociale est une hypothèse explicative distincte de la fabrication d'une scène et ne légitime pas chaque sanction."
+  ]
+];
+  const bergsonRireAppendLabs=[
+  [
+    "Une définition ne fait pas une construction",
+    "L'absurde et le disproportionné suffisent-ils à produire un effet comique ?",
+    "Non. L'appendice oppose l'énumération de caractères généraux à la mise au jour de procédés permettant de recomposer un effet. Des disproportions existent aussi dans des situations non comiques."
+  ],
+  [
+    "Deux questions complémentaires",
+    "Pourquoi l'appendice distingue-t-il le risible et l'acte de rire ?",
+    "La construction d'une situation comique explique son agencement ; la fonction sociale supposée cherche à expliquer pourquoi une réaction spécifique la suit. La portée explicative de ces thèses doit être examinée séparément."
+  ]
+];
+  function bergsonRireCharacterPanel(table,ext){
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-rire-character-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Chapitre_III','Lire le chapitre III · Alcan, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-rire-character-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const original=table("Les cinq sections originales du chapitre III",["Section","Question","Repères Atlas"],[["§ I","Qu'est-ce qu'un caractère comique et comment distinguer la comédie des autres arts ?","III.1–30"],["§ II","Pourquoi la vanité constitue-t-elle une disposition particulièrement risible ?","III.31–36"],["§ III","Comment les cadres professionnels peuvent-ils se rigidifier ?","III.37–42"],["§ IV","Quelle logique propre au comique et quel rapport avec le rêve ?","III.43–48"],["§ V","Comment articuler détente et correction ? Quelles limites ?","III.49–54"]],"data-a1-bergson-rire-character-original");
+    const conditions=table("Les conditions du caractère comique et leur limite",["Condition","Ce que perçoit le spectateur","Ce qu'elle n'établit pas"],[["Inadaptation sociale","Le personnage demeure enfermé dans une disposition.","Il n'est pas nécessairement fautif moralement."],["Distance affective","La présentation ne laisse pas dominer la sympathie.","L'indifférence n'est pas une vertu."],["Automatisme","La disposition répète ses effets sans s'ajuster au contexte.","La personne ne se réduit pas à son habitude."]],"data-a1-bergson-rire-character-conditions");
+    const veil=table("De la perception utile à la perception artistique",["Opération","Rôle","Exemple fictif"],[["Sélection pratique","Retenir ce qui oriente une réponse utile.","Reconnaître immédiatement un objet pour s'en servir."],["Généralisation linguistique","Stabiliser les ressemblances et faciliter l'action collective.","Nommer une émotion sans restituer toutes ses nuances."],["Détachement local","Réduire la dépendance de l'attention aux intérêts immédiats.","Observer les couleurs et les rythmes d'un lieu familier."],["Composition artistique","Rendre perceptible une individuation singulière et susciter chez autrui un nouvel effort de vision.","Une œuvre transforme notre façon de voir."]],"data-a1-bergson-rire-character-veil");
+    const arts=table("Comédie, drame et arts : deux pôles dans l'analyse de Bergson",["Axe","Drame et autres arts","Comédie de caractère"],[["Objet","Singularité irremplaçable d’une expérience.","Type reconnaissable à travers plusieurs situations."],["Genèse","Observation intérieure et exploration de directions non réalisées.","Observation extérieure et généralisation."],["Universalité","Reconnaissance possible d’une expérience singulière.","Généralité de la disposition représentée."],["Rapport à la société","Détachement de certains cadres pratiques et conventionnels.","Distance esthétique associée à une fonction sociale."]],"data-a1-bergson-rire-character-arts");
+    const vanity=table("De la fonction à la rigidité",["Registre","Possibilité utile","Dérive comique dans le texte"],[["Image de soi","Reconnaissance réciproque.","Vanité fixée sur l’admiration présumée."],["Métier","Coordination du travail spécialisé.","Solennité ou logique d’un milieu devenue absolue."],["Langage","Communication et précision.","Lexique qui envahit des situations étrangères à sa fonction."]],"data-a1-bergson-rire-character-vanity");
+    const dream=table("Deux directions du rapport entre idées et perception",["Rapport","Fonction","Précaution"],[["Ajuster l'interprétation aux indices","Modifier l'hypothèse au contact de la situation.","Le modèle du bon sens de Bergson n'est pas une théorie cognitive contemporaine."],["Imposer un souvenir privilégié aux indices","Faire entrer ce qui apparaît dans une idée fixe ; logique comique illustrée par Don Quichotte.","Il s'agit d'une construction philosophique et littéraire."],["Analogie avec le rêve","Les impressions peuvent servir à matérialiser une image ; répétition, crescendo, dédoublement.","Ne pas assimiler le rêve, la psychiatrie et la production du comique."]],"data-a1-bergson-rire-character-dream");
+    const limits=table("Deux moments et trois niveaux de la correction",["Niveau","Analyse de Bergson","Limite"],[["Détente","Adhésion brève au jeu du personnage.","N'explique pas à elle seule la pression sociale."],["Retour du rieur","Prise de distance et visibilité de la raideur.","La position du rieur peut être elle-même rigide."],["Fonction générale","Le rire peut contribuer à la vitalité des relations sociales.","Une fonction hypothétique ne vaut pas légitimation."],["Cas particulier","Le rire peut être injuste et humiliant.","Une norme collective n'est pas une garantie de justice."]],"data-a1-bergson-rire-character-limits");
+    return '<div data-a1-bergson-rire-character><h4>Découvrir · la puissance du type et les limites du rire social</h4><p>Une disposition moralement estimable peut devenir comique si sa forme se rigidifie. Pourquoi ? Bergson relie la distance affective, la répétition du caractère et les exigences sociales, puis confronte la généralité de la comédie à la perception singulière des autres arts. Les cinq sections sont celles de Bergson ; les 54 moments et les exemples fictifs sont éditoriaux.</p>'+original+conditions+bergsonRireCharacterGroups.slice(0,3).map(group).join('')+veil+bergsonRireCharacterGroups.slice(3,4).map(group).join('')+arts+bergsonRireCharacterGroups.slice(4,5).map(group).join('')+vanity+bergsonRireCharacterGroups.slice(5,7).map(group).join('')+dream+bergsonRireCharacterGroups.slice(7,8).map(group).join('')+limits+bergsonRireCharacterGroups.slice(8).map(group).join('')+'<h4>Ateliers d’appropriation</h4>'+bergsonRireCharacterLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-character-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext('Chapitre_III','Alcan 1938, p. 134–203')+' ; lecture argumentative des cinq sections, non annotation exhaustive de chaque paragraphe. Les comparaisons avec Matière et mémoire et l’Essai sont des rapprochements internes. Toute assimilation au virtuel deleuzien ou à une théorie contemporaine du rêve reste à contrôler. Les jugements de valeur et stéréotypes historiques ne doivent pas être reconduits comme des faits ou des normes.</p></div>';
+  }
+  function bergsonRireAppendPanel(table,ext){
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-rire-append-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Appendice','Lire l’appendice · Alcan, 1938')+'</p></div></details>';
+    const methods=table('Deux méthodes distinguées par Bergson',['Méthode','Opération','Limite ou ambition'],[['Définir à partir d’exemples','Identifier des caractères généraux observés.','Risque de définition trop large : les mêmes caractères peuvent être présents ailleurs.'],['Reconstruire les procédés','Isoler le fonctionnement puis produire des variations.','Risque d’une formule apparemment étroite ; les analogies doivent être reconstruites une par une.'],['Expliquer la réaction','Interroger la fonction sociale supposée du rire.','Une hypothèse sur le rire ne remplace ni la reconstruction de l’effet ni le jugement moral.']],'data-a1-bergson-rire-append-methods');
+    return '<details class="a1kant-extra" data-a1-bergson-rire-append><summary>Appendice · Sur les définitions du comique et sur la méthode suivie dans ce livre</summary><div class="bodytext"><p>Dans cet appendice de la vingt-troisième édition, Bergson reprend sa réponse à Yves Delage, publiée en novembre 1919. Source : '+ext('Appendice','Lire le texte original · Alcan, 1938, p. 205–208')+'. L’appendice précise les enjeux de sa méthode et les deux problèmes distincts de la construction du risible et de la manifestation du rire.</p>'+methods+bergsonRireAppendUnits.map(detail).join('')+'<h4>Ateliers d’appropriation</h4>'+bergsonRireAppendLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-append-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Les six repères sont éditoriaux. La définition de Delage est étudiée telle que Bergson la rapporte, sans prétendre avoir contrôlé l’article complet de Delage.</p></div></details>';
+  }
   function bergsonRirePanel(){
     const base=bergsonCorpus[2][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
@@ -14745,7 +15382,7 @@
     const branches=table("Les trois directions du § V",["Direction","Du modèle aux effets","Exemple"],[["I · Raideur appliquée sur la vie","Mécanisme vivant → cadre rigide, déguisement, cérémonie, règlement.","Une procédure s’applique malgré la disparition de son objet."],["II · Forme prioritaire sur le fond","Physique qui détourne du moral → lettre contre esprit, moyen contre fin.","Un discours solennel est interrompu par un incident de costume."],["III · Personne qui évoque une chose","La mécanique suggérée devient image de l’objet.","Un dessin animé fait agir un personnage comme un ressort."]],"data-a1-bergson-rire-branches");
     const cross=table("Une même question, des problèmes différents",["Texte","Problème de l’automatisme","Ne pas confondre"],[["Ravaisson · De l’habitude","Comment une activité devient-elle une disposition et une spontanéité ?","L’acquis peut accomplir un acte avec aisance."],["Bergson · Matière et mémoire II","Comment le corps constitue-t-il des mécanismes qui répondent aux situations ?","Mémoire-habitude et souvenir singulier sont distingués."],["Bergson · Le Rire I","Quand la rigidité d’une action devient-elle comique pour un regard social ?","L’habitude adaptée n’est pas condamnée ; une théorie du comique ne constitue pas un jugement moral universel."]],"data-a1-bergson-rire-cross");
     const first='<h4>Découvrir · quand l’habitude ne répond plus au présent</h4><p>Un mouvement attendu devient risible dans une scène fictive lorsque le personnage continue à l’accomplir comme si rien n’avait changé. Bergson suit cette impression dans les gestes, les visages, les caractères et les formes sociales. La formule qui rapproche le vivant et le mécanique est un foyer d’analyse, non une définition suffisante de tous les rires.</p>'+original+observations+bergsonRireGroups.slice(0,1).map(group).join('')+process+bergsonRireGroups.slice(1,4).map(group).join('')+branches+bergsonRireGroups.slice(4).map(group).join('')+cross+'<h4>Ateliers d’appropriation</h4>'+bergsonRireLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p><b>Précaution :</b> certains exemples de l’édition portent les préjugés corporels et raciaux de leur époque. Nous ne les reconduisons pas comme des exemples légitimes du rire. Bergson lui-même précise au chapitre III que la correction par le rire peut frapper injustement. Les cas fictifs Atlas éclairent les procédés sans ériger la singularité d’une personne en défaut.</p><p>Sources : '+ext('Chapitre_I','Alcan 1938, p. 1–66')+' ; les cinq sections sont celles de Bergson ; les 36 identifiants sont un découpage éditorial, non des paragraphes originaux.</p>';
-    return '<div data-a1-bergson-rire><h4>Carte-mère · de la raideur du geste à la fonction sociale</h4><p>Les trois articles de 1899 réunis en volume en 1900 étudient le rire suscité par le comique ; la préface de janvier 1924 explicite une méthode attentive aux procédés générateurs des effets plutôt qu’aux seules définitions générales. '+ext('Texte_entier','Lire la préface et le texte intégral · Alcan, 1938')+'.</p>'+table('Les trois chapitres originaux',['Chapitre','Passage','Pages','Question'],bergsonRireMap.map(r=>r.slice(0,4)),'data-a1-bergson-rire-map')+bergsonRireMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[5])+'</p><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Progression :</b> '+safe(r[4])+'</p><p>'+ext(r[6],'Lire le chapitre original · Alcan, 1938')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonRireSituationPanel(table,ext):'')+'</div></details>').join('')+'<p>Les chapitres I et II sont approfondis (84 moments et 18 ateliers). Le chapitre III et l’appendice méthodologique restent à approfondir. Les rapprochements internes aux textes de Bergson et à Ravaisson sont des confrontations de problèmes, non des filiations nouvelles attribuées à Deleuze.</p></div>';
+    return '<div data-a1-bergson-rire><h4>Carte-mère · de la raideur du geste à la fonction sociale</h4><p>Les trois articles de 1899 réunis en volume en 1900 étudient le rire suscité par le comique ; la préface de janvier 1924 explicite une méthode attentive aux procédés générateurs des effets plutôt qu’aux seules définitions générales. '+ext('Texte_entier','Lire la préface et le texte intégral · Alcan, 1938')+'.</p>'+table('Les trois chapitres originaux',['Chapitre','Passage','Pages','Question'],bergsonRireMap.map(r=>r.slice(0,4)),'data-a1-bergson-rire-map')+bergsonRireMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[5])+'</p><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Progression :</b> '+safe(r[4])+'</p><p>'+ext(r[6],'Lire le chapitre original · Alcan, 1938')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonRireSituationPanel(table,ext):r[0]==='III'?bergsonRireCharacterPanel(table,ext):'')+'</div></details>').join('')+bergsonRireAppendPanel(table,ext)+'<p>Les trois chapitres et l’appendice sont approfondis (144 moments et 32 ateliers). La préface de 1924 est présentée en ouverture. Il s’agit d’une couverture argumentative, non d’une annotation exhaustive de chaque paragraphe. Les rapprochements internes aux textes de Bergson et à Ravaisson sont des confrontations de problèmes, non des filiations nouvelles attribuées à Deleuze.</p></div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
