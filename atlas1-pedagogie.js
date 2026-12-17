@@ -6100,7 +6100,7 @@
     "Comment une société close peut-elle s’ouvrir à une création morale ?",
     "Obligation, société close, ouverture, fabulation, mystique",
     "Le Bergsonisme V ; Critique et clinique",
-    "Lecture à développer",
+    "Carte-mère · chapitre I approfondi (33 moments)",
     "https://fr.wikisource.org/wiki/Les_Deux_Sources_de_la_morale_et_de_la_religion"
   ],
   [
@@ -8049,6 +8049,475 @@
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():r[0]==='II'?bergsonEvolutionDivergencePanel():r[0]==='III'?bergsonEvolutionGenesisPanel():r[0]==='IV'?bergsonEvolutionCinemaPanel():'')+'</div></details>').join('')+table('Relire le mouvement de l’œuvre',['Chapitre','Moments','Ateliers','Acquis argumentatif'],[['I','19','5','La durée et la production du nouveau'],['II','24','6','Des directions divergentes de la vie à l’intuition'],['III','30','7','La genèse de la matière, de la connaissance et des deux ordres'],['IV','37','8','La critique du néant et de la recomposition du devenir']],'data-a1-bergson-evolution-synthesis')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Quatre chapitres approfondis en 110 moments et 26 ateliers, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
   }
+  const bergsonSourcesMap=[
+  [
+    "I",
+    "L’obligation morale",
+    "1–103",
+    "D’où une prescription et un appel moral tirent-ils leur force ?",
+    "Distinguer ce qui maintient les habitudes du groupe et ce qui peut transformer notre manière de vivre.",
+    "Suivre le tout de l’obligation, le moi social, la différence clos/ouvert et la genèse de l’émotion créatrice.",
+    "Examiner la critique de l’intellectualisme, la justice en création et les deux méthodes d’éducation ; ne pas confondre pression et justification.",
+    "Essai III ; L’Évolution créatrice II–IV ; Kant et Spinoza (confrontations à vérifier dans leurs textes).",
+    "Un groupe très vaste est-il nécessairement ouvert ?",
+    "Non. Il peut conserver un principe d’exclusion. Le passage à l’ouverture suppose un changement de nature de la solidarité.",
+    "33 moments · 8 ateliers"
+  ],
+  [
+    "II",
+    "La religion statique",
+    "105–222",
+    "Pourquoi la croyance soutient-elle la vie sociale malgré les risques de l’intelligence ?",
+    "Envisager les croyances à partir de leur fonction dans la vie individuelle et collective.",
+    "Repères à approfondir : fabulation, protection de la cohésion, prévision de la mort et incertitude, magie et représentation des dieux.",
+    "Distinguer les hypothèses philosophiques de l’ethnologie historique et les questions de vérité de la fonction pratique d’une croyance.",
+    "L’Évolution créatrice II–III ; fabulation dans les textes de Deleuze, à vérifier.",
+    "Une croyance utile est-elle nécessairement vraie ?",
+    "Non. L’étude de sa fonction et l’examen de sa vérité sont distincts.",
+    "Orientation · lecture suivie à venir"
+  ],
+  [
+    "III",
+    "La religion dynamique",
+    "223–285",
+    "Quel rapport Bergson établit-il entre expérience mystique, création et amour ?",
+    "Distinguer la religion issue de mécanismes protecteurs et les expériences que Bergson relie à une transformation de la volonté.",
+    "Repères à approfondir : comparaisons entre mystiques, rénovation, expérience, création et amour.",
+    "Examiner les critères de l’expérience métaphysique, les conjectures sur Dieu, le mal et la survie, en distinguant témoignage et démonstration.",
+    "Émotion créatrice et aspiration du chapitre I ; L’Évolution créatrice III.",
+    "Les expériences mystiques suffisent-elles à démontrer leur interprétation métaphysique ?",
+    "Non. Il faudra étudier la manière dont Bergson en évalue la convergence et la portée sans confondre expérience et preuve.",
+    "Orientation · lecture suivie à venir"
+  ],
+  [
+    "IV",
+    "Remarques finales · mécanique et mystique",
+    "287–343",
+    "Comment articuler l’ouverture à l’humanité, les institutions, la technique et la transformation de la vie ?",
+    "Revenir aux sociétés closes et ouvertes à travers des expériences sociales et historiques.",
+    "Repères à approfondir : nature et démocratie, guerre, industrie, divergence des tendances, mécanique et mystique.",
+    "Ne pas réduire l’ouverture à une technique institutionnelle ; examiner aussi le contexte historique de 1932.",
+    "Les chapitres I–III ; L’Évolution créatrice et ses tendances divergentes.",
+    "Une société plus développée techniquement est-elle nécessairement plus ouverte ?",
+    "Non. Les instruments et la transformation de l’orientation morale sont des dimensions distinctes.",
+    "Orientation · lecture suivie à venir"
+  ]
+];
+  const bergsonSourcesRepers=[
+  [
+    "I",
+    "Nature et société",
+    "Autorité, habitudes, intériorisation"
+  ],
+  [
+    "I",
+    "Obligation et vie",
+    "Spontanéité, effort, nécessité générale de la règle"
+  ],
+  [
+    "I",
+    "Clôture et appel",
+    "Différence de nature, exemple, aspiration"
+  ],
+  [
+    "I",
+    "Émotion et création",
+    "Genèse des idées et conduite"
+  ],
+  [
+    "I",
+    "Morale et justice",
+    "Respect, ouverture, invention de droits"
+  ],
+  [
+    "I",
+    "Éducation morale",
+    "Intelligence, habitude et expérience mystique"
+  ],
+  [
+    "II",
+    "Fonction fabulatrice",
+    "Vie et rôle social des croyances"
+  ],
+  [
+    "II",
+    "Assurances vitales",
+    "Désorganisation, dépression, imprévisibilité"
+  ],
+  [
+    "II",
+    "Magie et hasard",
+    "Personnification, magie et connaissance"
+  ],
+  [
+    "II",
+    "Dieux et récits",
+    "Croyances, mythologie et littérature"
+  ],
+  [
+    "II",
+    "Religion statique",
+    "Fonction générale, conclusion"
+  ],
+  [
+    "III",
+    "Deux régimes religieux",
+    "Sens du terme religion"
+  ],
+  [
+    "III",
+    "Mystiques et prophètes",
+    "Comparaisons historiques et rénovation"
+  ],
+  [
+    "III",
+    "Valeur philosophique",
+    "Existence et nature de Dieu, création"
+  ],
+  [
+    "III",
+    "Questions métaphysiques",
+    "Amour, mal, survie, expérience et probabilité"
+  ],
+  [
+    "IV",
+    "Nature et sociétés",
+    "Clôture, démocratie et guerre"
+  ],
+  [
+    "IV",
+    "Évolution des tendances",
+    "Âge industriel, dichotomie et double frénésie"
+  ],
+  [
+    "IV",
+    "Technique et aspiration",
+    "Vie simple, mécanique et mystique"
+  ]
+];
+  const bergsonObligationUnits=[
+  [
+    "I.1",
+    "L’autorité sociale derrière l’interdiction",
+    "Nature et société",
+    "Le souvenir de l’interdiction montre que le commandement parental ou scolaire tire une part de son efficacité de la place que son auteur occupe dans un ensemble social. L’autorité ne se réduit pas à sa personnalité.",
+    "Une consigne donnée par un enseignant a un poids lié à son rôle et aux habitudes déjà formées.",
+    "Il s’agit de comprendre l’origine de la pression, non de justifier moralement toute autorité."
+  ],
+  [
+    "I.2",
+    "Nécessité naturelle et obligation sociale",
+    "Nature et société",
+    "Bergson compare la société à un organisme, mais une société humaine rassemble des êtres capables de choisir. L’habitude y imite la nécessité naturelle sans supprimer la possibilité d’enfreindre la règle.",
+    "Une régularité physique décrit ce qui se produit ; un règlement peut être transgressé.",
+    "Une loi physique et une norme morale ne sont pas du même ordre. La comparaison organique ne justifie pas le sacrifice de l’individu."
+  ],
+  [
+    "I.3",
+    "Le tout de l’obligation",
+    "Nature et société",
+    "Une obligation particulière est soutenue par la solidarité de l’ensemble des habitudes sociales. Sa force excède celle d’une habitude isolée parce que remettre en cause la règle peut affecter cet ensemble.",
+    "Rendre un objet prêté engage non seulement un geste mais un système de confiance, de promesses et d’usages.",
+    "Le tout de l’obligation est la force générale du système, non une liste de prescriptions universelles identiques dans toutes les sociétés."
+  ],
+  [
+    "I.4",
+    "Le moi social",
+    "L’individu dans la société ; la société dans l’individu",
+    "Le groupe n’exerce pas uniquement une influence extérieure : le langage, la mémoire, les habitudes et l’image de soi en conservent les exigences. La société est donc présente même dans la solitude.",
+    "Une personne isolée peut conserver les pratiques apprises dans sa communauté.",
+    "Le moi social ne se confond pas avec tout le moi, ni avec le moi profond de l’Essai ; leur opposition requiert une lecture de l’œuvre entière."
+  ],
+  [
+    "I.5",
+    "Remords et lien avec autrui",
+    "La société dans l’individu",
+    "Bergson distingue la peur d’une sanction de la souffrance liée à une rupture de l’accord entre le moi individuel et le moi social. Il reconnaît aussi des scrupules d’un autre ordre que le seul jugement social.",
+    "Une personne peut regretter de n’avoir pas tenu sa parole même si personne ne le sait.",
+    "Cette analyse philosophique ne fournit pas une psychologie universelle du remords et ne réduit pas toute conscience morale à la honte sociale."
+  ],
+  [
+    "I.6",
+    "Les cercles de la vie quotidienne",
+    "Obéissance spontanée",
+    "Les obligations deviennent concrètes à travers les groupements auxquels on appartient : famille, métier, cité. Cette médiation fait que l’on suit souvent une règle sans se représenter explicitement sa pression.",
+    "Les attentes envers un collègue ou un voisin dépendent de relations concrètes.",
+    "La proximité des obligations ne démontre pas qu’elles sont plus justes que les devoirs envers des inconnus."
+  ],
+  [
+    "I.7",
+    "L’obéissance spontanée et l’effort",
+    "Obéissance spontanée ; résistance à la résistance",
+    "Le plus souvent, les habitudes soutiennent l’action sans délibération. Lorsque le devoir rencontre une tendance contraire, l’effort devient sensible. Le caractère laborieux de certains devoirs ne définit pas la source de tous les devoirs.",
+    "Tenir un engagement ordinaire peut être spontané, tandis qu’un autre engagement exige de surmonter une envie opposée.",
+    "Bergson distingue une maxime pratique qui recommande la vigilance et une explication théorique de l’obligation."
+  ],
+  [
+    "I.8",
+    "La résistance à la résistance",
+    "Résistance à la résistance",
+    "Un être intelligent peut raisonner pour empêcher un intérêt momentané de contrarier une habitude morale. Cette opération rationnelle rétablit une force qui n’a pas forcément sa source dans le raisonnement.",
+    "Se rappeler les conséquences d’une promesse rompue peut aider à la tenir.",
+    "La raison joue un rôle de régulation et de critique ; elle n’est ni inutile ni, pour Bergson, le seul principe moteur."
+  ],
+  [
+    "I.9",
+    "L’impératif catégorique relu par Bergson",
+    "L’obligation et la vie",
+    "Bergson imagine un être instinctif doté d’une réflexion momentanée pour éclairer le caractère apparemment absolu du commandement. Il rapporte sa force au tout de l’obligation, plutôt qu’à une nécessité logique pure.",
+    "Une habitude incorporée peut prendre la forme d’un ordre intérieur lorsqu’on commence à la contester.",
+    "C’est une critique bergsonienne de l’explication de l’obligation. L’autonomie et l’impératif catégorique de Kant ont leur propre justification, à étudier dans ses textes."
+  ],
+  [
+    "I.10",
+    "La nécessité d’avoir des règles",
+    "L’obligation et la vie",
+    "Le parallèle entre sociétés d’insectes et sociétés humaines fait apparaître une distinction : selon Bergson, les règles particulières humaines sont variables, tandis que le besoin d’une régulation collective joue un rôle fondamental.",
+    "Des communautés différentes peuvent organiser de manières très différentes les mêmes activités.",
+    "Les analogies biologiques de 1932 sont historiques ; elles ne rendent pas chaque norme naturelle ou moralement obligatoire en droit."
+  ],
+  [
+    "I.11",
+    "La société close",
+    "La société close",
+    "L’attachement au groupe assure sa cohésion, mais présuppose une frontière entre les siens et les autres. Bergson souligne le rôle de cette fermeture dans la disponibilité au conflit.",
+    "Un groupe peut renforcer la solidarité interne tout en rejetant certaines personnes étrangères au groupe.",
+    "Expliquer la fermeture ou la guerre par une tendance sociale ne revient pas à les justifier ; ce modèle n’est pas une loi anthropologique incontestable."
+  ],
+  [
+    "I.12",
+    "La différence de nature entre le clos et l’ouvert",
+    "La société close ; l’appel du héros",
+    "On peut augmenter la taille d'un groupe sans changer la structure de son attachement. Pour Bergson, l’amour de l’humanité ne consiste pas simplement à agrandir le cercle des proches : il transforme le rapport même à la communauté.",
+    "Une communauté très vaste peut conserver un principe d’exclusion, tandis qu’un geste envers un inconnu peut manifester une autre orientation.",
+    "L’ouverture n’est ni une mesure du nombre d’individus aimés ni une disparition nécessaire des liens particuliers."
+  ],
+  [
+    "I.13",
+    "L’appel d’une personne exemplaire",
+    "L’appel du héros",
+    "La morale d’aspiration se transmet autrement que par la seule prescription impersonnelle. Une existence exemplaire peut rendre désirable une manière d’agir qui dépassait jusque-là nos habitudes.",
+    "Le récit d’un acte généreux peut faire concevoir une conduite qu’aucun règlement n’exigeait auparavant.",
+    "Le héros moral n’est ni un chef à suivre aveuglément ni une autorité infaillible."
+  ],
+  [
+    "I.14",
+    "Deux manières de rendre une morale générale",
+    "L’appel du héros",
+    "Bergson oppose la généralité obtenue par l’acceptation d’une loi à celle liée au partage d’une impulsion exemplaire. L'appel peut aussi venir d’une personnalité rencontrée en imagination ou d’une possibilité de soi qui se dessine.",
+    "Une règle commune harmonise les comportements ; un exemple suscite des inventions différentes chez ceux qu’il touche.",
+    "La diffusion d’une aspiration ne requiert pas une imitation littérale du modèle."
+  ],
+  [
+    "I.15",
+    "L’attitude de l’âme ouverte",
+    "Force propulsive de l’émotion",
+    "L’amour ouvert ne se définit pas par un objet de plus en plus grand : il exprime une disposition qui ne se forme pas par exclusion, et qui peut s’étendre au-delà des seuls humains.",
+    "Une aide apportée sans vérifier l’appartenance de son bénéficiaire illustre le changement de direction.",
+    "Il ne s’agit pas de ressentir en permanence la même affection pour tout être ni de nier les limites concrètes de l’action."
+  ],
+  [
+    "I.16",
+    "Pression et aspiration",
+    "Force propulsive de l’émotion",
+    "La force de la première morale maintient les habitudes du groupe ; celle de la seconde attire la volonté et peut la déplacer. L’intensité affective est un mode possible de propulsion de l’action.",
+    "On peut respecter une conduite parce qu’elle est exigée ou parce qu’une nouvelle manière de vivre nous attire.",
+    "Une émotion impérieuse peut aussi imiter le devoir sans ouvrir moralement : son intensité seule n’est pas un critère du bien."
+  ],
+  [
+    "I.17",
+    "La musique comme expérience éclairante",
+    "Force propulsive de l’émotion ; émotion et création",
+    "L’émotion musicale montre comment une disposition affective singulière peut être communiquée sans passer d’abord par une argumentation ou une prescription. Bergson propose de comprendre analogiquement la propagation de l’aspiration morale.",
+    "Une pièce musicale peut nous faire éprouver une nuance qui n’existait pas pour nous auparavant.",
+    "Le rapprochement est pédagogique : l’émotion esthétique ne garantit pas une conduite éthique."
+  ],
+  [
+    "I.18",
+    "Deux formes d’émotion",
+    "Émotion et représentation",
+    "Il faut distinguer l’émotion liée à une représentation déjà constituée et l’émotion créatrice qui fait naître des représentations nouvelles. Bergson oppose schématiquement l’émotion infra-intellectuelle et l’émotion supra-intellectuelle.",
+    "Voir un résultat inquiétant peut susciter la peur ; une émotion de création peut rendre pensable une œuvre encore indéfinie.",
+    "La distinction ne classe pas toutes les émotions en catégories rigides ni ne valide les généralisations historiques de Bergson sur les sexes."
+  ],
+  [
+    "I.19",
+    "L’émotion féconde l’intelligence",
+    "Émotion et création",
+    "Lorsque l’émotion créatrice oriente une recherche ou une composition, elle ne se contente pas d’ajouter de l’énergie à des idées existantes : elle contribue à les transformer et à leur donner une cohérence nouvelle.",
+    "Un auteur peut reformuler ses concepts parce qu’une intuition du problème transforme la façon dont ils s’organisent.",
+    "L’émotion ne remplace ni les preuves scientifiques ni la révision critique des idées ; elle désigne un ressort possible de la création."
+  ],
+  [
+    "I.20",
+    "L’émotion, la doctrine et la conduite",
+    "Émotion et représentation",
+    "Une doctrine morale peut exprimer une expérience affective qui prépare aussi une conduite. Dans ce cas, on ne doit pas faire de la doctrine la cause suffisante de la conversion de la volonté, ni déduire mécaniquement la doctrine des règles.",
+    "Comprendre une règle d’entraide n’équivaut pas à vouloir la pratiquer ; une expérience peut animer les deux.",
+    "Bergson ne propose pas une morale de sentiment arbitraire : l’émotion peut s’expliciter et se discuter dans des représentations."
+  ],
+  [
+    "I.21",
+    "Les deux forces dans la morale actuelle",
+    "Émotion et représentation ; morale close et morale ouverte",
+    "Les deux sources ne se rencontrent jamais à l’état parfaitement pur dans une morale constituée. Une invention passée peut se déposer en maximes impersonnelles et recevoir la force de l’habitude sociale ; les obligations peuvent en retour s’ouvrir.",
+    "Une pratique d’abord inventée par des personnes peut devenir une norme enseignée à tous.",
+    "Les deux sources sont des limites d’analyse, non deux camps sociaux ou deux types humains exclusifs."
+  ],
+  [
+    "I.22",
+    "Libération et marche en avant",
+    "Libération de l’âme ; marche en avant",
+    "Bergson distingue la satisfaction liée à la stabilité des habitudes de la joie qui accompagne un mouvement créateur. La libération dont parlent les grands mystiques désigne pour lui une orientation nouvelle de l’action.",
+    "Une action motivée par une découverte peut modifier les priorités plutôt que viser seulement une récompense connue.",
+    "Il ne s’agit ni de valoriser le manque matériel pour lui-même ni de prescrire un abandon des besoins ordinaires."
+  ],
+  [
+    "I.23",
+    "Rouvrir ce que la vie a clos",
+    "Morale close et morale ouverte",
+    "La vie sociale constituée stabilise des formes ; certaines inventions morales recommenceraient, à travers elles, le mouvement créateur qui les a rendues possibles. Bergson relie cette opposition à L’Évolution créatrice.",
+    "Une institution peut d’abord protéger une communauté, puis voir ses propres règles transformées par une exigence d’ouverture.",
+    "La référence à l’élan vital est une hypothèse métaphysique. Bergson détourne explicitement les termes Nature naturante et Nature naturée de Spinoza."
+  ],
+  [
+    "I.24",
+    "Exprimer le mouvement par des règles",
+    "Morale close et morale ouverte",
+    "Les formules sont fixées dans le langage alors que l’aspiration ouverte est une orientation en devenir. Les formules paradoxales peuvent chercher à faire sentir cette conversion plutôt qu’à fournir un programme entièrement déterminé.",
+    "Une injonction généreuse peut avoir des sens pratiques différents selon la situation.",
+    "L’aspiration ne rend pas les règles inutiles ; toute formule spirituelle ne saurait être appliquée sans discernement."
+  ],
+  [
+    "I.25",
+    "Socrate, les stoïciens et l’intelligence",
+    "Morale close et morale ouverte ; marche en avant",
+    "Bergson rapproche l’influence de Socrate de sa personnalité autant que de sa méthode rationnelle, tout en questionnant l’idéal contemplatif de certaines morales antiques. Il distingue l’activité conceptuelle et l’élan qui l’anime.",
+    "Une discussion peut transmettre une manière de chercher et de vivre, pas seulement des définitions.",
+    "Ce portrait de Socrate et des écoles grecques est une reconstruction philosophique ; il faut revenir aux sources pour les comparer."
+  ],
+  [
+    "I.26",
+    "Le respect de soi",
+    "Le respect de soi",
+    "Le respect de soi peut traduire la présence du moi social, mais aussi l’attrait d’une personnalité plus ouverte. Les deux forces s’interpénètrent et deviennent parfois difficiles à distinguer dans une même notion.",
+    "Une personne peut tenir à sa dignité en raison de la norme du groupe et parce qu’elle aspire à ne pas traiter autrui comme un simple moyen.",
+    "Le respect ne se réduit ni à la conformité sociale ni au prestige, et l’obligation selon Kant n’est pas identique à cette analyse."
+  ],
+  [
+    "I.27",
+    "Justice relative et justice absolue",
+    "La justice",
+    "Bergson distingue une justice de l’échange, de la compensation et de la proportion, inscrite dans le groupe, et l’affirmation du droit de la personne qui dépasse le calcul des services rendus.",
+    "Une règle de partage équitable et la reconnaissance d’un droit qui ne dépend pas de la contribution économique répondent à deux problèmes différents.",
+    "La distinction est un contraste philosophique, non une histoire juridique exhaustive ni une opposition entre tout droit existant et toute justice ouverte."
+  ],
+  [
+    "I.28",
+    "L’invention de formes nouvelles de justice",
+    "La justice",
+    "Une réforme crée parfois les conditions sociales qui permettront ultérieurement de la comprendre et de la recevoir. Bergson refuse d'en faire la simple réalisation progressive d’un idéal déjà constitué.",
+    "Une reconnaissance effective de droits peut modifier les habitudes et les attentes à partir desquelles on les juge.",
+    "La réussite historique ne suffit pas à prouver la valeur morale d’une invention ; la description ne garantit pas un progrès automatique."
+  ],
+  [
+    "I.29",
+    "L’illusion rétrospective du progrès moral",
+    "La justice",
+    "Une innovation réussie conduit à relire les événements passés comme des étapes vers elle. Mais cette trajectoire reconstituée ne prouve pas que le terme était déterminé à l’avance.",
+    "Une notion de justice transformée organise après coup la lecture de réformes différentes.",
+    "Le progrès reste contingent ; la continuité d’un mot ne garantit pas l’identité de toutes les pratiques qu’il désigne."
+  ],
+  [
+    "I.30",
+    "Liberté et égalité selon les circonstances",
+    "La justice",
+    "Les nouvelles formes de liberté et d’égalité se définissent dans des situations changeantes. Une réforme peut modifier la qualité même des relations par lesquelles ces concepts prennent sens ; ils ne sont pas de simples quantités à opposer.",
+    "Une règle commune consentie peut limiter certaines possibilités individuelles tout en ouvrant des possibilités de participation auparavant inaccessibles.",
+    "Le raisonnement ne fournit pas une solution générale à chaque conflit politique ni une justification de l’autoritarisme."
+  ],
+  [
+    "I.31",
+    "La critique de l’intellectualisme",
+    "De l’intellectualisme en morale",
+    "Bergson demande si la cohérence rationnelle suffit à engendrer la force obligatoire. Il montre qu’on suppose souvent des conventions et valeurs déjà morales pour déduire une règle ; la raison coordonne des forces qui la dépassent.",
+    "Démontrer que trahir un dépôt contredit l’idée de dépôt présuppose la confiance attachée à celui-ci.",
+    "La nécessité logique et la motivation morale sont distinguées ; cela n’écarte pas le rôle de l’argumentation ou de la raison dans l’évaluation d’une norme."
+  ],
+  [
+    "I.32",
+    "Deux méthodes d’éducation morale",
+    "L’éducation morale ; dressage et mysticité",
+    "Former des habitudes peut rendre la coopération naturelle ; susciter une aspiration transforme la façon dont on veut vivre. Bergson propose deux modes éducatifs, susceptibles de converger mais distincts à leur source.",
+    "Une règle collective donne des repères ; un exemple discuté peut réveiller l’initiative et redéfinir la règle.",
+    "Le terme historique de dressage décrit une méthode de formation par habitude, non une recommandation de contrainte humiliante."
+  ],
+  [
+    "I.33",
+    "L’expérience mystique et les deux sources",
+    "Dressage et mysticité · conclusion",
+    "Bergson rapporte la seconde méthode à une expérience de l’amour qui cherche à se communiquer, distincte du dogme et de la sanction. L’obligation sociale et l’aspiration sont rapportées à la vie, préparant l’étude des deux régimes religieux.",
+    "Une transformation de l’attention et des actes peut être étudiée séparément de la doctrine qui l’exprime.",
+    "La caractérisation de l’expérience mystique reste une thèse philosophique et historique ; elle ne prouve pas la réalité d’un principe surnaturel."
+  ]
+];
+  const bergsonObligationLabs=[
+  [
+    "1 · Reconnaître la règle et sa force",
+    "Pourquoi l’autorité d’une règle ne dépend-elle pas seulement de celui qui l’énonce ?",
+    "Le commandement s’inscrit dans un réseau d’habitudes et d’attentes collectives. C’est le poids de l’ensemble qui soutient la règle ; cette explication ne garantit pas sa justice."
+  ],
+  [
+    "2 · Habitude ou effort ?",
+    "Pourquoi Bergson ne définit-il pas toute obligation par l’effort contre soi ?",
+    "Beaucoup de devoirs sont accomplis spontanément grâce aux habitudes ; l’effort révèle une résistance occasionnelle. L’analyse de cette résistance ne suffit pas à expliquer la force de l’obligation."
+  ],
+  [
+    "3 · Un groupe plus vaste est-il ouvert ?",
+    "Une communauté qui accueille beaucoup de membres mais distingue fortement les siens des autres relève-t-elle nécessairement de la morale ouverte ?",
+    "Non. Le nombre de membres ne change pas nécessairement la structure de l’appartenance. L’ouverture transforme le principe de la solidarité, plutôt qu’elle n’agrandit seulement le cercle."
+  ],
+  [
+    "4 · Deux sources de motivation",
+    "En quoi la pression et l’aspiration peuvent-elles coexister dans une même pratique ?",
+    "Une conduite peut être soutenue par une norme collective et par une aspiration à transformer les rapports avec autrui. Une invention morale peut également devenir, après coup, une habitude sociale."
+  ],
+  [
+    "5 · Émotion et création",
+    "Quelle différence y a-t-il entre une émotion liée à une idée déjà formée et une émotion créatrice ?",
+    "La première accompagne une représentation constituée. La seconde contribue à faire naître ou transformer des représentations. L’intensité de l’émotion ne suffit pas à établir la vérité ou la valeur de ce qu’elle produit."
+  ],
+  [
+    "6 · Pourquoi la raison n’est-elle pas écartée ?",
+    "Bergson critique-t-il la cohérence rationnelle dans la morale ?",
+    "Non. La raison formule, coordonne, discute et éclaire les conduites. Il conteste qu’une relation logique engendre à elle seule la force de la volonté de respecter une règle."
+  ],
+  [
+    "7 · L’histoire de la justice",
+    "Pourquoi une conception nouvelle de la justice ne se déduit-elle pas simplement des étapes antérieures ?",
+    "Les normes antérieures ne contenaient pas d’avance toutes les significations nouvelles. La création peut transformer les conditions de réception d’une réforme ; le chemin est recomposé après coup."
+  ],
+  [
+    "8 · Éduquer à l’ouverture",
+    "En quoi susciter une aspiration diffère-t-il de former une habitude ?",
+    "La formation d’habitudes stabilise une conduite commune ; l’aspiration peut réorienter la volonté et ouvrir de nouvelles conduites. La distinction n’autorise pas à opposer toute règle à toute invention."
+  ]
+];
+  function bergsonObligationPanel(){
+    const base=bergsonCorpus[6][6]+'/Chapitre_I';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-obligation-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre I · Alcan, 1937</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-obligation-group><summary>'+safe(title)+'</summary>'+bergsonObligationUnits.slice(from,to).map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const contrasts=table('Deux sources de la moralité · modèles limites',['Dimension','Morale close','Morale ouverte'],[['Force','Pression et habitudes','Aspiration et attraction'],['Relation','Cohésion des membres du groupe','Changement qualitatif du rapport à autrui'],['Transmission','Règles impersonnelles','Appel exemplaire'],['Direction','Conservation','Création'],['Éducation','Formation d’habitudes','Mobilisation d’une aspiration']],'data-a1-bergson-obligation-contrast');
+    const emotion=table('Émotion et représentation',['Direction','Genèse','Distinction'],[['Infra-intellectuelle','Une représentation constituée suscite une émotion','Réaction liée à un objet déjà saisi'],['Supra-intellectuelle','Une émotion donne naissance à de nouvelles représentations','Création, non intensité affective suffisante']],'data-a1-bergson-obligation-emotion');
+    return '<div data-a1-bergson-obligation><h4>Suivre les arguments · trente-trois moments</h4><p>Le chapitre interroge la force qui fait agir moralement. Les groupes et moments sont une lecture éditoriale suivant le sommaire thématique, non des subdivisions originales numérotées.</p>'+group('I.1–6 · Nature, société et moi social',0,6)+group('I.7–11 · L’obligation, l’habitude et la clôture',6,11)+contrasts+group('I.12–17 · Le passage du clos à l’ouvert',11,17)+group('I.18–22 · Émotion, création et représentation',17,22)+emotion+group('I.23–28 · Ouverture, respect de soi et justice',22,28)+group('I.29–33 · Invention morale, raison et éducation',28,33)+'<p><b>Distinction essentielle :</b> les sources sont analytiquement distinctes, mais les conduites et institutions concrètes peuvent mêler pression, aspiration et réflexion. L’émotion n’est pas à elle seule une garantie morale, et l’obligation sociale ne justifie pas automatiquement la règle qu’elle soutient.</p><h4>Ateliers d’appropriation</h4>'+bergsonObligationLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-obligation-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontations dans Atlas</h4><p>Kant : distinguer la critique bergsonienne de l’origine de la force obligatoire et l’interrogation kantienne sur la validité et l’autonomie de la loi morale. Spinoza : Bergson signale explicitement qu’il détourne les expressions Nature naturante et Nature naturée pour évoquer l’ouverture de ce qui était clos. Deleuze : la création et la différenciation dans Le Bergsonisme V offrent des raccords à éprouver, sans faire de son livre une lecture suivie des Deux Sources. Les textes de ces auteurs restent à confronter sur ces points.</p><div class="a1matrix-links">'+bergsonLink('author-kant','Kant')+bergsonLink('author-spinoza','Spinoza')+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 1–103</a>, passages structurants consultés ; pas de collation exhaustive. Les analogies biologiques, les reconstructions anthropologiques, les distinctions historiques de Bergson entre civilisations et ses généralisations sur les sexes n’ont pas valeur de connaissances scientifiques ou de normes actuelles.</p></div>';
+  }
+  function bergsonSourcesPanel(){
+    const base=bergsonCorpus[6][6];
+    const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():'')+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Chapitre I approfondi en 33 moments ; chapitres II–IV à approfondir. La carte et les repères thématiques sont éditoriaux.</p></div>';
+  }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
     ["Essai sur les données immédiates de la conscience","Multiplicité","Être plusieurs sans être une collection d’unités juxtaposées.","Le nombre suppose une séparation et une homogénéisation ; les états vécus forment une pluralité dont la division modifie le caractère.","II"],
@@ -8086,7 +8555,17 @@
     ["L’Évolution créatrice","Devenir","La transition concrète dont les états sont des coupes.","Le devenir est une réalité singulière et productive ; les états et positions peuvent en être distingués, mais leur addition ne le reconstitue pas comme acte.","IV"],
     ["L’Évolution créatrice","Instant quelconque","Un repère de mesure sans privilège qualitatif préalable.","Bergson distingue la science moderne, qui rapporte les mouvements à des instants quelconques, des moments privilégiés de sa reconstruction de la science antique. Deleuze reprend et transforme ce contraste dans ses cours de cinéma.","IV"],
     ["L’Évolution créatrice","Faux problème","Une question dont la présupposition mérite d’être dissoute.","L’analyse du néant montre que certaines questions métaphysiques s’appuient sur une pseudo-idée issue des habitudes pratiques. La méthode deleuzienne de critique des problèmes est à distinguer de cette formulation originale.","IV"],
-    ["L’Évolution créatrice","Genèse","Suivre le mouvement qui produit ses termes.","La critique de Spencer oppose la formation concrète de la matière et de la connaissance à la recomposition de résultats déjà découpés. La genèse ne se réduit pas à une reconstruction logique du produit.","IV"]
+    ["L’Évolution créatrice","Genèse","Suivre le mouvement qui produit ses termes.","La critique de Spencer oppose la formation concrète de la matière et de la connaissance à la recomposition de résultats déjà découpés. La genèse ne se réduit pas à une reconstruction logique du produit.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Obligation morale","Une pression sociale rendue sensible à une volonté capable de choisir.","La force obligatoire d’une habitude particulière se nourrit de l’ensemble des habitudes sociales. Bergson refuse de déduire cette force de la seule cohérence logique ; une explication génétique ne justifie pas en droit toute règle.","I"],
+    ["Les Deux Sources de la morale et de la religion","Tout de l’obligation","La solidarité des obligations particulières.","La nécessité générale d’une régulation collective est distinguée de la contingence des règles effectivement adoptées. L’ensemble exerce une pression à travers chaque règle.","I"],
+    ["Les Deux Sources de la morale et de la religion","Moi social","La société intériorisée dans la personnalité.","Le langage, les souvenirs et les habitudes maintiennent en l’individu la présence du groupe. Ce moi ne se confond pas avec toute la conscience ni avec le moi profond de l’Essai.","I"],
+    ["Les Deux Sources de la morale et de la religion","Morale close","Le système d’habitudes qui maintient la cohésion du groupe.","La pression sociale relie les siens et préserve le groupe, éventuellement contre les autres. Le clos n’est pas défini par la taille du groupe.","I"],
+    ["Les Deux Sources de la morale et de la religion","Morale ouverte","L’aspiration qui transforme la direction de la vie morale.","L’appel d’une personnalité exemplaire et l’émotion créatrice ouvrent un rapport qui ne dépend pas du seul agrandissement du groupe. Les pratiques effectives mêlent les deux sources.","I"],
+    ["Les Deux Sources de la morale et de la religion","Aspiration","Une attraction qui mobilise la volonté.","Au contraste de la pression conservatrice, l’aspiration peut mettre en mouvement et engendrer de nouvelles manières d’agir. Ce n’est ni une consigne extérieure ni un simple désir.","I"],
+    ["Les Deux Sources de la morale et de la religion","Émotion créatrice","Une émotion susceptible de faire naître des représentations et des actes nouveaux.","L’émotion supra-intellectuelle n’est pas simplement l’effet d’une idée constituée : elle anime une invention. Elle ne vaut pas comme preuve ni comme garantie morale.","I"],
+    ["Les Deux Sources de la morale et de la religion","Société close","Un groupe dont la solidarité interne implique une frontière.","La fermeture tient à la structure du rapport aux autres et non à la dimension de la collectivité. Bergson explique la cohésion et son revers possible, sans justifier l’exclusion.","I"],
+    ["Les Deux Sources de la morale et de la religion","Société ouverte","L’horizon d’une société dont le principe ne se borne pas aux siens.","L’ouverture est une transformation qualitative de la solidarité plutôt qu’un agrandissement continu ; elle se réalise partiellement par des créations morales.","I"],
+    ["Les Deux Sources de la morale et de la religion","Justice","De la compensation à l’affirmation du droit de la personne.","Bergson distingue une justice relative aux échanges et intérêts du groupe d’une justice qui affirme des droits ne dépendant pas de ces échanges. Les nouvelles formes se créent historiquement.","I"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -8094,9 +8573,10 @@
       GLOSS_CONTEXT_AUTHORS['Essai sur les données immédiates de la conscience']='Bergson';
       GLOSS_CONTEXT_AUTHORS['Matière et mémoire']='Bergson';
       GLOSS_CONTEXT_AUTHORS['L’Évolution créatrice']='Bergson';
+      GLOSS_CONTEXT_AUTHORS['Les Deux Sources de la morale et de la religion']='Bergson';
     }
     for(const [work,name,hook,definition,ch] of bergsonPrimaryRegimes){
-      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
+      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
       if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
       addGlossContext(name,work,{hook,definition,sources});
     }
@@ -8127,7 +8607,7 @@
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===3?bergsonEvolutionPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===3?bergsonEvolutionPanel():i===6?bergsonSourcesPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
