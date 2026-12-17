@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · cinq textes approfondis (186 moments)",
+    "Carte-mère · six textes approfondis (246 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9845,12 +9845,12 @@
     "177–227",
     "Que signifie connaître une réalité de l’intérieur plutôt que par ses expressions symboliques ?",
     "Comparer le mouvement vécu à une série de coordonnées qui en donne une description externe.",
-    "Repères à approfondir : relatif et absolu, analyse et intuition, durée, multiplicité et concepts souples.",
-    "Étudier les conditions et limites de cette opposition, en distinguant les formes de savoir et en tenant compte de la date de l’essai de 1903.",
+    "Suivre le mouvement de l’essai : connaissance relative et absolue, durée intérieure, critique des écoles, inversion de la méthode, degrés de durée, neuf principes, science et métaphysique.",
+    "Mettre en rapport les neuf principes de 1903, les notes rétrospectives et le cours de Deleuze de 1960 sur la méthode et les degrés de durée.",
     "Essai II ; Le Bergsonisme I ; rapport avec Kant à vérifier.",
     "Une description exacte de l’extérieur est-elle nécessairement une connaissance qui coïncide avec l’objet ?",
     "Non. Bergson distingue représentation relative et saisie intuitive.",
-    "Orientation · lecture suivie à venir",
+    "60 moments · 12 ateliers · 9 principes originaux",
     "Introduction_%C3%A0_la_m%C3%A9taphysique"
   ],
   [
@@ -11905,11 +11905,618 @@
     const raccords=table('Lire en continuité avec les autres œuvres de Bergson',['Texte','Problème commun','Ce que la conférence déplace'],[['Essai II–III','Multiplicité qualitative et acte libre','La succession vécue éclaire la consistance du changement.'],['Matière et mémoire I, III–IV','Sélection pour l’action, survivance du passé, mouvement','La conversion de l’attention et le présent étendu en reprennent le problème.'],['L’Évolution créatrice IV','Reconstruction cinématographique du devenir','La vision directe de la mobilité précède sa reconstruction par des états.'],['L’Intuition philosophique','Revenir à la perception et au geste de pensée','Les deux conférences mettent ce programme à l’épreuve du changement.']],'data-a1-bergson-change-raccords');
     return '<div data-a1-bergson-change><h4>Suivre les arguments · quarante-deux moments</h4><p>Deux conférences données à Oxford les 26 et 27 mai 1911. Le découpage Atlas suit leur ordre et les trois points annoncés dans la seconde conférence ; les quarante-deux moments et les exemples sont des repères éditoriaux.</p>'+architecture+'<h4>Première conférence · élargir la perception</h4>'+bergsonChangeGroups.slice(0,3).map(group).join('')+attention+'<h4>Deuxième conférence · percevoir la mobilité et la durée</h4>'+bergsonChangeGroups.slice(3).map(group).join('')+contrasts+raccords+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au Bergsonisme de Deleuze')+bergsonLink('work-cinema','Comparer avec Cinéma 1')+'</div><p>Ces deux liens sont des pistes de comparaison, non des identifications doctrinales. La critique bergsonienne de la reconstruction cinématographique du devenir ne suffit pas à définir le statut deleuzien de l’image-mouvement.</p><h4>Ateliers d’appropriation</h4>'+bergsonChangeLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-change-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 143–176')+' ; lecture argumentative des deux conférences et de la note finale, non collation exhaustive. Les reconstructions historiques, la conception cérébrale et les ouvertures métaphysiques sont situées dans l’argumentation de Bergson, non données comme des résultats scientifiques actuels. Les rapprochements avec Deleuze demandent une validation primaire ciblée.</p></div>';
   }
+
+  const bergsonMetaphysicsGroups=[
+  [
+    "VI.1–6 · Relatif, absolu et intuition",
+    [
+      [
+        "VI.1",
+        "Deux modes de connaissance",
+        "Ouverture : connaître du dehors ou du dedans",
+        "Une description dépend de points de vue et de signes ; Bergson demande si une autre connaissance peut épouser la réalité singulière qu’ils expriment.",
+        "Connaître un quartier par des cartes ou parcourir effectivement ses rues.",
+        "La différence n’oppose pas vérité et erreur, mais deux modes de connaissance."
+      ],
+      [
+        "VI.2",
+        "Le mouvement absolu",
+        "Exemple du mobile ; note 2",
+        "L’expérience interne d’un mouvement ne se réduit pas aux coordonnées choisies pour le décrire ; Bergson définit ici un sens métaphysique de l’absolu.",
+        "Lever le bras et comparer le geste vécu à son relevé spatial.",
+        "Le passage ne fournit pas un critère physique du mouvement absolu."
+      ],
+      [
+        "VI.3",
+        "La singularité d’un personnage",
+        "Le personnage de roman",
+        "Une multitude de traits peut suggérer la direction d’un personnage sans équivaloir à la coïncidence avec sa vie propre.",
+        "Interpréter les décisions d’un personnage à partir de leur cohérence interne.",
+        "La coïncidence est une comparaison méthodologique, non une certitude psychologique sur autrui."
+      ],
+      [
+        "VI.4",
+        "Absolu et perfection",
+        "La ville et la traduction",
+        "La perfection de l’absolu signifie ici la singularité de ce qui est lui-même, face aux représentations qui ne peuvent en épuiser le caractère propre.",
+        "Multiplier les photographies d’une ville sans retrouver l’expérience du lieu.",
+        "Le mot perfection ne désigne ni perfection morale ni omniscience."
+      ],
+      [
+        "VI.5",
+        "Simple et inépuisable",
+        "Le geste, le vers et l’infini",
+        "Un acte éprouvé dans son unité peut recevoir indéfiniment de nouvelles descriptions ; c’est ce rapport qui permet à Bergson de lier absolu et infini.",
+        "Une unique phrase musicale autorise d’innombrables analyses.",
+        "Simplicité de l’acte et infinité de son expression ne se contredisent pas."
+      ],
+      [
+        "VI.6",
+        "Intuition et analyse",
+        "Définitions initiales et rôle des sciences",
+        "L’intuition vise la singularité par sympathie active ; l’analyse traduit une réalité en aspects comparables et communicables. Bergson donne à la métaphysique la première tâche.",
+        "Comprendre une activité en l’exerçant et en analysant ensuite ses opérations.",
+        "Le contraste initial est précisé dans les notes rétrospectives ; l’analyse demeure indispensable."
+      ]
+    ]
+  ],
+  [
+    "VI.7–12 · Une première épreuve : le moi qui dure",
+    [
+      [
+        "VI.7",
+        "Le moi comme point d’appui",
+        "Première réalité accessible intérieurement",
+        "Bergson choisit la continuité vécue de notre propre personne comme cas privilégié d’accès intuitif, avant d’envisager l’extension de la méthode.",
+        "Percevoir comment le sens de sa journée change au cours de celle-ci.",
+        "La certitude de ce point de départ ne garantit pas la transparence de toute notre psychologie."
+      ],
+      [
+        "VI.8",
+        "La périphérie de la personne",
+        "Perceptions, souvenirs et habitudes",
+        "L’expérience quotidienne distingue des perceptions, des souvenirs utiles et des tendances motrices liées au monde extérieur.",
+        "Reconnaître un lieu familier et s’y déplacer presque automatiquement.",
+        "Les aspects périphériques ont une fonction ; ils ne sont ni irréels ni condamnables."
+      ],
+      [
+        "VI.9",
+        "La vie intérieure continue",
+        "Revenir vers le centre",
+        "Les traits distingués rétrospectivement se prolongent en réalité les uns dans les autres dans une même transformation de la personne.",
+        "Une attente se transforme en inquiétude puis en soulagement sans frontière nette.",
+        "Une succession qualitative n’est pas une simultanéité ni une collection d’états séparés."
+      ],
+      [
+        "VI.10",
+        "Le rouleau et la pelote",
+        "Images du vieillissement et de l’accumulation",
+        "Le devenir de la personne s’achemine vers sa fin tandis que son passé ne cesse d’accroître sa portée ; les deux images se corrigent mutuellement.",
+        "Chaque étape d’un apprentissage transforme le sens de ce qui précède.",
+        "L’accumulation temporelle n’est pas l’ajout de morceaux homogènes."
+      ],
+      [
+        "VI.11",
+        "La mémoire rend impossible la répétition exacte",
+        "Deux moments de conscience",
+        "Même une sensation apparemment constante est vécue autrement lorsque l’instant précédent s’y prolonge. La durée n’est donc pas une succession d’instants identiques.",
+        "Un son maintenu est d’abord entendu, puis attendu, puis remarqué comme persistant.",
+        "Distinguer la répétition d’un stimulus de l’identité de l’expérience vécue."
+      ],
+      [
+        "VI.12",
+        "Le spectre et l’élastique",
+        "Gradation des nuances et geste qui trace",
+        "Le spectre suggère la diversité, l’élastique étiré la continuité d’une action ; ni l’un ni l’autre ne livre seul la totalité de la durée.",
+        "Comparer une transition colorée au geste qui l’effectue.",
+        "La couleur étalée est une chose faite ; la durée se constitue en se transformant."
+      ]
+    ]
+  ],
+  [
+    "VI.13–18 · Images, concepts et multiplicité",
+    [
+      [
+        "VI.13",
+        "Faire converger des images",
+        "Fonction pédagogique des images diverses",
+        "Plusieurs comparaisons hétérogènes peuvent orienter l’attention vers une même difficulté, à condition de se corriger les unes les autres.",
+        "Une musique, un geste continu et un récit éclairent différents rapports à la durée.",
+        "Une image aide à effectuer le geste de pensée ; elle n’est ni la réalité ni sa démonstration."
+      ],
+      [
+        "VI.14",
+        "L’effort du lecteur",
+        "L'attitude à produire",
+        "Une exposition ne peut effectuer pour autrui le travail intellectuel qui donne accès à l’intuition ; elle peut en préparer les conditions.",
+        "Lire une description de la concentration et tenter de reconnaître son propre effort.",
+        "L’intuition n’est pas une transmission instantanée du contenu d’esprit de l’auteur."
+      ],
+      [
+        "VI.15",
+        "Propriétés et parties",
+        "Le piège de l’abstraction",
+        "Isoler une ressemblance entre des objets ne livre pas nécessairement une partie constitutive de chacun ; le concept général déplace les contours singuliers.",
+        "Désigner une voix comme grave et hésitante ne reconstitue pas son timbre et sa situation.",
+        "Distinguer caractère attribué, élément d'analyse et fraction réelle."
+      ],
+      [
+        "VI.16",
+        "Les systèmes concurrents",
+        "Cercles conceptuels et poids des abstractions",
+        "Une métaphysique qui assemble des vues générales doit choisir arbitrairement leur importance relative ; chacune peut ainsi devenir le centre d’un système différent.",
+        "Expliquer une personne uniquement par l’unité ou uniquement par la multiplicité.",
+        "Le problème n’est pas l’existence de concepts mais la prétention à reconstruire leur objet avec eux seuls."
+      ],
+      [
+        "VI.17",
+        "Les concepts mobiles",
+        "Dépassement du concept tout fait",
+        "Bergson ne préconise pas l’abolition des concepts : il réclame des expressions ajustables au mouvement singulier qu’elles cherchent à éclairer.",
+        "Affiner la notion de reconnaissance après l’étude de cas différents.",
+        "Souplesse ne signifie pas imprécision, absence de distinctions ou licence interprétative."
+      ],
+      [
+        "VI.18",
+        "Unité multiple de la durée",
+        "Critique de la combinaison de l’un et du multiple",
+        "L’unité d’une continuité qualitative et sa multiplicité interne ne sont pas obtenues en mélangeant une unité vide à des unités juxtaposées.",
+        "Une phrase est une et plusieurs sans que chaque syllabe fournisse un vécu indépendant.",
+        "La durée a une unité et une pluralité propres ; leurs termes abstraits ne suffisent pas à les définir."
+      ]
+    ]
+  ],
+  [
+    "VI.19–24 · La personnalité et les deux écoles",
+    [
+      [
+        "VI.19",
+        "Le travail de la psychologie",
+        "Analyse des faits psychologiques",
+        "La psychologie peut détacher des états d’un ensemble personnel pour mieux les étudier ; cette opération méthodique n’atteste pas leur existence comme fragments indépendants.",
+        "Comparer des expériences de désir en faisant abstraction de leur histoire singulière.",
+        "L’intérêt de la psychologie analytique est reconnu ; la difficulté concerne son extrapolation métaphysique."
+      ],
+      [
+        "VI.20",
+        "Croquis et fragments",
+        "Notre-Dame et les lettres d’un poème",
+        "Les éléments analytiques sont des expressions partielles prises sur un ensemble ; leur réunion ne restitue pas par elle-même l’intuition de cet ensemble.",
+        "Rapprocher plusieurs esquisses d’un édifice au plan de l’édifice.",
+        "Un croquis peut être exact tout en omettant l’organisation qui produit la silhouette."
+      ],
+      [
+        "VI.21",
+        "La critique de l’empirisme",
+        "Taine et Stuart Mill selon Bergson",
+        "Si l’on cherche le moi dans l’intervalle entre des états isolés, on risque de conclure à son inexistence parce que l’analyse l’a d’emblée dissous en aspects.",
+        "Rechercher le sens d’un récit dans les espaces entre ses mots.",
+        "Bergson critique une méthode philosophique déterminée ; il ne rend pas compte de tous les empirismes."
+      ],
+      [
+        "VI.22",
+        "La critique du rationalisme",
+        "Unité formelle et états",
+        "Le rationalisme décrit ici ajoute aux états une unité désormais privée de toute détermination propre ; elle ne permet donc pas de singulariser la vie d’une personne.",
+        "Un même récipient vide ne distingue pas deux biographies.",
+        "Cette critique vise une reconstruction bergsonienne du rationalisme ; elle n’est pas une lecture complète de Kant ou des idéalistes."
+      ],
+      [
+        "VI.23",
+        "Le zéro et l’infini",
+        "Convergence des deux erreurs",
+        "Le moi réduit à des états s’efface à mesure que l’analyse les décompose ; le moi pensé comme forme vide peut s’étendre sans limite. Les deux méthodes confondent description et constitution.",
+        "Comparer une liste de traits à une case vide qui les contiendrait.",
+        "Les limites sont des images philosophiques, non des quantités psychologiques."
+      ],
+      [
+        "VI.24",
+        "Le véritable empirisme",
+        "Adapter les concepts à l’objet",
+        "Bergson oppose aux abstractions préexistantes une enquête qui exige chaque fois des concepts spécialement adaptés à la réalité étudiée.",
+        "Reprendre la définition de l’attention à partir d’une manière singulière de se concentrer.",
+        "Ce véritable empirisme est la méthode proposée ici ; il ne doit pas être identifié sans preuve à l’empirisme transcendantal de Deleuze."
+      ]
+    ]
+  ],
+  [
+    "VI.25–30 · Inverser le sens habituel de la pensée",
+    [
+      [
+        "VI.25",
+        "Sortir des oppositions toutes faites",
+        "Thèse et antithèse",
+        "À partir du phénomène concret, il devient possible de saisir pourquoi des concepts opposés en expriment chacun un côté et pourquoi leur juxtaposition ne le reconstitue pas.",
+        "Une situation mêlant continuité et transformation ne se comprend pas en choisissant simplement l’un des deux mots.",
+        "Bergson ne propose pas que toute contradiction logique soit vraie."
+      ],
+      [
+        "VI.26",
+        "La direction pratique du concept",
+        "Connaître pour agir",
+        "Les catégories ordinaires anticipent ce que nous pouvons faire d’une chose ; leur usage est fondé dans l’orientation pratique de l’attention.",
+        "Reconnaître un siège comme quelque chose où s’asseoir sans étudier son histoire.",
+        "La pertinence fonctionnelle d’un concept ne fournit pas à elle seule une connaissance de la singularité."
+      ],
+      [
+        "VI.27",
+        "Immobiles pour l’analyse",
+        "Le schéma de l’état psychologique",
+        "L’analyse suppose relativement stables les éléments sur lesquels elle travaille. Bergson distingue cette exigence de la variabilité concrète de l’état vécu.",
+        "Mesurer l’évolution d’un sentiment en fixant des catégories de comparaison.",
+        "Le schéma est une méthode, non une preuve que l’expérience cesse de changer."
+      ],
+      [
+        "VI.28",
+        "Temps homogène et mesure",
+        "Minutes, secondes et comparaison",
+        "Attribuer une durée mesurée à un état permet de comparer des écoulements, mais ne rend pas à l’état schématique sa transformation qualitative.",
+        "Noter que deux écoutes durent cinq minutes sans supposer qu’elles soient vécues identiquement.",
+        "La critique de l’homogénéité métaphysique ne conteste pas l’utilité des horloges."
+      ],
+      [
+        "VI.29",
+        "Positions et passage",
+        "La reconstruction spatiale du mouvement",
+        "Les positions sont les repères où l’on pourrait arrêter un mouvement ; même une densité indéfinie de repères ne constitue pas l’expérience du passage.",
+        "Marquer les points d’une ligne avant de la tracer.",
+        "Bergson distingue description mathématique et constitution réelle du mouvement ; ce n’est pas un rejet du calcul."
+      ],
+      [
+        "VI.30",
+        "De la réalité aux concepts",
+        "Remonter la pente habituelle",
+        "Il faut partir du devenir et en produire les expressions adéquates plutôt que composer le devenir à partir d’éléments d’emblée stabilisés.",
+        "Observer une relation qui se transforme, puis réviser les mots qui la décrivaient.",
+        "Ce renversement ne dispense jamais du travail conceptuel ni de l’examen des faits."
+      ]
+    ]
+  ],
+  [
+    "VI.31–36 · Les degrés de durée et l’objet de la métaphysique",
+    [
+      [
+        "VI.31",
+        "Intuition active et non repli intérieur",
+        "Objection de l’introspection exclusive",
+        "L’étude de notre durée doit ouvrir une enquête sur le réel qui ne se restreint pas au spectacle de notre vie privée ; l’intuition demande des efforts de déplacement et de différenciation.",
+        "Interroger d’autres rythmes de transformation plutôt que prendre le sien pour seul modèle.",
+        "L’extension à d’autres réalités est un programme, non une prétention à connaître directement toute chose."
+      ],
+      [
+        "VI.32",
+        "L’obstacle de la synthèse abstraite",
+        "Pourquoi l’un et le multiple ne suffisent pas",
+        "Si la durée est définie par une même combinaison abstraite de moments et de lien, ses différentes tensions deviennent impensables.",
+        "Comparer un collier de perles à une variation continue de rythme.",
+        "La diversité des durées n’est pas une différence de nombre de perles."
+      ],
+      [
+        "VI.33",
+        "Une tension déterminée",
+        "Intuition de notre propre durée",
+        "Notre durée a un certain caractère et une certaine tension ; sa singularité permet de poser la question d’autres manières de durer.",
+        "Une seconde vécue d’une manière particulière ne définit pas la temporalité de toute réalité.",
+        "La comparaison ne prouve pas automatiquement l’existence d’une pluralité cosmique."
+      ],
+      [
+        "VI.34",
+        "Les fausses limites de l’analyse",
+        "Poussière d’instants et éternité vide",
+        "La réduction du temps soit aux instants isolés soit à une unité intemporelle écarte dans les deux cas la continuité qui doit être comprise.",
+        "Une collection de photographies ou un album vide n’est pas l’histoire de leurs sujets.",
+        "Une éternité conçue comme immobilité n’est pas celle que Bergson propose."
+      ],
+      [
+        "VI.35",
+        "Le spectre des durées",
+        "L’orangé et ses voisines",
+        "Bergson compare l’intuition d’un rythme de durée à une nuance qui suggère un continuum d’autres tensions ; l’enquête s’oriente dans plusieurs directions.",
+        "Une couleur peut suggérer des relations avec d’autres nuances sans les contenir comme des objets.",
+        "C’est une analogie programmatique, pas une mesure de durées physiques."
+      ],
+      [
+        "VI.36",
+        "Détente et intensification",
+        "Les deux limites et l’éternité vivante",
+        "Du côté de la dispersion, Bergson place à la limite la répétition homogène et la matérialité ; de l’autre, une concentration maximale qu’il interprète comme éternité de vie.",
+        "Opposer une succession extérieure de repères à une totalité qui maintient ses transformations.",
+        "Limites métaphysiques, non échelle empirique chiffrée ni justification religieuse indépendante."
+      ]
+    ]
+  ],
+  [
+    "VI.37–42 · Six premiers principes (I–VI)",
+    [
+      [
+        "VI.37",
+        "Principe I : réalité et accès",
+        "Proposition I originale",
+        "Bergson affirme une réalité extérieure qui peut pourtant être directement donnée à l’esprit ; il refuse l’alternative telle qu’il la reconstruit entre réalisme et idéalisme.",
+        "L’expérience du monde ne doit pas être présupposée comme image enfermée dans un sujet.",
+        "La thèse demande à être comprise avec Matière et mémoire, non comme négation de toute médiation."
+      ],
+      [
+        "VI.38",
+        "Principe II : mobilité",
+        "Proposition II originale et note 4",
+        "La réalité se caractérise par son devenir et ses tendances ; Bergson réaffirme dans la note qu’il ne nie pas la persistance des existences.",
+        "Une habitude se forme et se transforme au fil des situations.",
+        "Substantialité du changement ne signifie pas volatilité absolue."
+      ],
+      [
+        "VI.39",
+        "Principe III : stabilisation",
+        "Proposition III originale",
+        "Pour l’action, l’esprit prélève des aspects relativement fixes sur un devenir continu ; sensations et concepts en rendent l’usage possible.",
+        "Reconnaître rapidement un objet pour le prendre sans reconstruire toute son histoire.",
+        "La stabilisation est nécessaire au langage et souvent à la science."
+      ],
+      [
+        "VI.40",
+        "Principe IV : antinomies",
+        "Proposition IV originale",
+        "Des conflits métaphysiques surgissent quand on exige des instruments de l’action qu’ils recomposent la mobilité dont ils sont abstraits.",
+        "Discuter indéfiniment le lien entre des instants conçus comme séparés.",
+        "La critique porte sur la manière de poser certaines questions, non sur la suppression de toute difficulté."
+      ],
+      [
+        "VI.41",
+        "Principe V : limite du scepticisme",
+        "Proposition V originale",
+        "L’échec des concepts rigides à produire la mobilité ne prouve pas l’impossibilité de toute connaissance de la réalité ; critique et dogmatisme partagent selon Bergson un point de départ.",
+        "Si des cartes ne remplacent pas un lieu, il ne s’ensuit pas que le lieu soit inconnaissable.",
+        "La critique du scepticisme ne constitue pas encore la validation de chaque intuition."
+      ],
+      [
+        "VI.42",
+        "Principe VI : refondre les catégories",
+        "Proposition VI originale",
+        "La pensée peut renverser son opération ordinaire, suivre les directions de la réalité mobile et transformer ses concepts en conséquence.",
+        "Réviser nos catégories de perception quand l’étude montre qu’elles découpaient autrement l’expérience.",
+        "Une philosophie progressive exige argumentation et révision, pas une adhésion immédiate."
+      ]
+    ]
+  ],
+  [
+    "VI.43–48 · Les trois derniers principes (VII–IX) et les sciences",
+    [
+      [
+        "VI.43",
+        "Principe VII : genèse et analyse infinitésimale",
+        "Proposition VII originale ; note 5",
+        "Le calcul infinitésimal inspire Bergson par son attention aux processus générateurs des grandeurs ; il y reconnaît un exemple de l'inversion méthodologique recherchée.",
+        "Étudier comment varie une grandeur plutôt que seulement son résultat final.",
+        "Analogie historique et épistémologique, non définition mathématique du calcul."
+      ],
+      [
+        "VI.44",
+        "Différenciations et intégrations qualitatives",
+        "Suite du principe VII",
+        "Bergson envisage une investigation qui suivrait les transformations qualitatives dans leur genèse et retrouverait leur unité concrète.",
+        "Distinguer les directions prises par une expérience et saisir ce qui les relie.",
+        "La distinction ne demande pas de quantifier les qualités ou de construire une mathématique universelle."
+      ],
+      [
+        "VI.45",
+        "Principe VIII : expression symbolique",
+        "Proposition VIII originale",
+        "Une intuition génératrice doit souvent recevoir des expressions stabilisées pour devenir rigoureuse et prolongeable, notamment dans les sciences.",
+        "Une idée nouvelle se précise par une notation, des preuves et des applications.",
+        "Il faut distinguer l’invention conceptuelle et son appareil de formulation sans discréditer celui-ci."
+      ],
+      [
+        "VI.46",
+        "Science et métaphysique",
+        "Suite du principe VIII ; notes rétrospectives",
+        "Bergson envisage une coopération continue des investigations de la réalité et distingue ensuite plus strictement leurs orientations privilégiées.",
+        "Une explication expérimentale précise les phénomènes sur lesquels une question métaphysique peut porter.",
+        "Coopération ne signifie pas identité des deux méthodes ni subordination de la science."
+      ],
+      [
+        "VI.47",
+        "Principe IX : le primat du mouvement",
+        "Proposition IX originale",
+        "Bergson s’oppose à la primauté de l’immuable qu’il attribue aux philosophes de Platon à Plotin et voit dans certains gestes scientifiques la reconnaissance du mouvement lui-même.",
+        "Étudier la variation d’un phénomène au lieu de l’expliquer seulement par ses états extrêmes.",
+        "La périodisation des sciences et des philosophies est la lecture historique de Bergson."
+      ],
+      [
+        "VI.48",
+        "Galilée et la découverte",
+        "Suite du principe IX",
+        "Bergson oppose l'étude du mouvement lui-même aux catégories immobiles censées l’expliquer et compare les découvertes à des prises de contact avec le réel.",
+        "Observer comment une bille roule sur un plan plutôt que seulement nommer ses positions.",
+        "Exemple historique dans l’argumentation bergsonienne ; il ne remplace pas l’histoire précise de la mécanique."
+      ]
+    ]
+  ],
+  [
+    "VI.49–54 · Kant, symbolisme et antinomies",
+    [
+      [
+        "VI.49",
+        "La genèse oubliée",
+        "Science, philosophie moderne et symboles",
+        "Les résultats stabilisés peuvent masquer la démarche qui les a rendus possibles. Une science réduite à des relations et une métaphysique réduite à des entités perdent alors le contact qui les a inspirées.",
+        "Comparer le plan achevé d’une recherche et les problèmes qui ont obligé à le modifier.",
+        "Il ne s’agit pas de nier la valeur formelle des relations scientifiques."
+      ],
+      [
+        "VI.50",
+        "L’Âme et l’Idée",
+        "La lecture bergsonienne des modernes",
+        "Bergson voit chez certains penseurs un mouvement vers la reconnaissance d’une continuité vivante au-delà de l’intelligibilité déjà formée.",
+        "Comparer la fécondité d’une idée en train de s’élaborer à sa définition finale.",
+        "Les termes sont ici déplacés par Bergson ; ils ne décrivent pas littéralement toutes les écoles."
+      ],
+      [
+        "VI.51",
+        "La critique kantienne",
+        "Pourquoi le symbolisme est relatif",
+        "Bergson soutient que Kant a montré les limites d’une science et d’une métaphysique conçues comme des systèmes de symboles détachés de l’intuition.",
+        "Une théorie purement formelle ne permet pas de décider seule ce qu’est une expérience vécue.",
+        "Il faut confronter cette lecture à la Critique de la raison pure, qui ne se confond pas avec le symbolisme abstrait."
+      ],
+      [
+        "VI.52",
+        "Mathématique universelle",
+        "Le postulat attribué à Kant",
+        "Bergson conteste l’idée que l’expérience doive toujours s’inscrire dans des cadres conceptuels déjà constitués ; il insiste sur la nouveauté des découvertes.",
+        "Une expérience inattendue oblige les chercheurs à modifier les concepts dont ils partaient.",
+        "Cette objection est celle de Bergson ; elle ne suffit pas à réfuter la distinction kantienne des conditions et contenus empiriques."
+      ],
+      [
+        "VI.53",
+        "La clarté acquise",
+        "Le travail réel des sciences",
+        "Certaines idées scientifiques deviennent intelligibles progressivement par les faits, les applications et leurs rapports aux autres idées, plutôt que d’être claires d’avance.",
+        "Un concept technique nouveau reçoit sa précision par des essais et des corrections.",
+        "La fécondité et la justification ne sont pas identiques ; l’argument concerne la genèse de la clarté."
+      ],
+      [
+        "VI.54",
+        "Sortir des antinomies",
+        "Le gris, le blanc et le noir",
+        "Un phénomène concret peut éclairer le rapport de deux descriptions qui semblent incompatibles lorsqu’on les fixe comme concepts séparés.",
+        "Une nuance de gris ne se déduit pas de deux noms de couleurs si l’on ignore leur rapport sensible.",
+        "L’image ne démontre ni que tous les contraires se réconcilient ni que la logique doit être abandonnée."
+      ]
+    ]
+  ],
+  [
+    "VI.55–60 · Enquête, expérience intégrale et clarification rétrospective",
+    [
+      [
+        "VI.55",
+        "Les systèmes et leurs maîtres",
+        "De la formulation à l’impulsion",
+        "Bergson distingue les formulations systématiques du geste qui a inspiré le travail philosophique et que ses successeurs peuvent perdre de vue.",
+        "Un lecteur reproduit les définitions d’un auteur sans comprendre le problème qui les a rendues nécessaires.",
+        "Retrouver un geste ne dispense pas de contrôler les arguments et les divergences."
+      ],
+      [
+        "VI.56",
+        "La composition littéraire",
+        "Travail des documents et invention",
+        "Le travail de rédaction ne se réduit pas à empiler des notes : une nouvelle organisation est recherchée à partir d’elles, par un effort qui ne se confond pas avec leur somme.",
+        "Étudier un sujet puis découvrir comment articuler les données recueillies.",
+        "L’image éclaire la démarche de recherche ; elle ne garantit pas la validité de l’intuition obtenue."
+      ],
+      [
+        "VI.57",
+        "L’accumulation et la confrontation",
+        "Condition de l’intuition distincte",
+        "L’enquête bergsonienne suppose une connaissance étendue des faits et la confrontation des observations afin de réduire le poids des anticipations arbitraires.",
+        "Comparer plusieurs analyses psychologiques avant de formuler une intuition mieux déterminée.",
+        "L’intuition exige du travail et des connaissances ; elle n’est pas un raccourci vers la vérité."
+      ],
+      [
+        "VI.58",
+        "Expérience intégrale",
+        "Conclusion de l’essai",
+        "Bergson refuse de limiter la métaphysique à une généralisation des données ; il veut rejoindre leur mouvement concret par une investigation appuyée sur ces données.",
+        "Faire ressortir le principe de transformation d’une expérience sans confondre ce principe avec l’addition de ses descriptions.",
+        "Le terme exprime un projet méthodologique, non une connaissance exhaustive de l’univers."
+      ],
+      [
+        "VI.59",
+        "Les notes : préciser le vocabulaire",
+        "Notes 1, 7 et 8 ; essai de 1903",
+        "Bergson reconnaît avoir ensuite mieux distingué intelligence et intuition, science et métaphysique. Le partage dépend de l’orientation de la méthode, sans cloisonnement des domaines.",
+        "Comparer le devenir mesuré par une étude et le devenir en tant que transformation qualitative.",
+        "Il faut éviter de lire la première formulation comme une doctrine terminologique immuable."
+      ],
+      [
+        "VI.60",
+        "Exigences pour la reprise deleuzienne",
+        "Retour à l’architecture de l’essai",
+        "La méthode lie singularité, durée, concepts adaptés et travail préparatoire. La pluralité des tensions prépare une difficulté : comment articuler différences qualitatives et degrés de durée ?",
+        "Comparer une distinction entre directions de changement à la variation d’intensité d’une même durée.",
+        "Question à confronter à Deleuze ; elle ne constitue pas un dixième principe original de Bergson."
+      ]
+    ]
+  ]
+];
+  const bergsonMetaphysicsLabs=[
+  [
+    "Carte, terrain et absolu",
+    "Une série de cartes exactes d’un lieu est-elle déjà l’expérience vécue de ce lieu ?",
+    "Non. Le relatif est susceptible de précision et de vérité ; il ne rend pas identique la description externe et le contact avec son objet."
+  ],
+  [
+    "La simplicité de l’acte",
+    "Un geste indivis peut être décrit par des milliers de coordonnées. Quelle contradiction en résulte ?",
+    "Aucune. Une appréhension simple est compatible avec une quantité indéfinie d’expressions symboliques."
+  ],
+  [
+    "Trois images et leurs limites",
+    "Que suggèrent la pelote, le spectre et l’élastique ? Que faut-il éviter ?",
+    "La croissance du passé, les nuances qualitatives et la continuité de l’action. Aucune image ne doit prendre la place de l’intuition ; leurs limites réciproques importent."
+  ],
+  [
+    "Propriétés ou parties",
+    "La description d’une personnalité par des sentiments indépendants permet-elle de reconstituer sa continuité ?",
+    "Pas à elle seule. Un sentiment isolé par l’analyse est un aspect de l’ensemble et non nécessairement une partie dont il serait constitué."
+  ],
+  [
+    "Empirisme et rationalisme",
+    "Quel présupposé les deux écoles partagent-elles selon Bergson ?",
+    "Elles traitent les états isolés comme des fragments réels. L’une réduit le moi à leur multiplicité, l’autre y ajoute une unité désormais vidée de contenu."
+  ],
+  [
+    "La mesure du temps",
+    "Deux vécus égaux en durée mesurée sont-ils pour autant qualitativement identiques ?",
+    "Non. Leur égalité mesurable est légitime, mais elle ne détermine pas leur rythme vécu ni la manière dont le passé s’y prolonge."
+  ],
+  [
+    "Le mouvement et l’analyse",
+    "Pourquoi une quantité infinie de positions n’explique-t-elle pas, pour Bergson, le passage ?",
+    "Les positions sont des descriptions possibles du trajet ; elles ne sont pas les parties qui composeraient un passage. La question ontologique reste distincte de la représentation mathématique."
+  ],
+  [
+    "Échelle des durées",
+    "La continuité des tensions de durée se déduit-elle logiquement de notre expérience subjective ?",
+    "Non. Notre durée fournit un point d’appui à une recherche nouvelle. Les autres degrés et les limites métaphysiques ne sont pas une simple déduction ni une échelle chiffrée."
+  ],
+  [
+    "Les neuf propositions",
+    "Pourquoi la proposition V ne suffit-elle pas à établir la vérité de l’intuition ?",
+    "Elle montre selon Bergson qu’une critique de la reconstruction conceptuelle ne ferme pas la voie à une autre méthode ; il faut encore éprouver l’accès intuitif et ses formulations."
+  ],
+  [
+    "Science et philosophie",
+    "L’intuition philosophique doit-elle ignorer les résultats scientifiques pour ne pas devenir relative ?",
+    "Non. L’essai se termine par une exigence de collecte, de confrontation et d’assimilation des observations. Les notes précisent ensuite le partage et l’entraide des méthodes."
+  ],
+  [
+    "Kant et les antinomies",
+    "La comparaison du gris et des couleurs opposées réfute-t-elle toutes les antinomies kantiennes ?",
+    "Non. Elle illustre la possibilité de remonter d’une opposition conceptuelle à une réalité concrète ; les arguments kantiens doivent encore être examinés dans leur construction propre."
+  ],
+  [
+    "De Bergson à Deleuze",
+    "Décrire l’intuition comme un contact avec le singulier suffit-il à rendre compte de la méthode selon Deleuze ?",
+    "Non. Dans ses notes de cours sur L’Évolution créatrice en mai 1960, Deleuze insiste sur la décomposition des expériences mixtes et sur les tendances qualitativement distinctes, puis sur la relation entre différence et degrés de durée. Ce déplacement ne doit pas être attribué tel quel à chaque phrase de l’essai de Bergson."
+  ]
+];
+  function bergsonMetaphysicsPanel(table,ext){
+    const src='Introduction_%C3%A0_la_m%C3%A9taphysique';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-metaphysics-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire Introduction à la métaphysique · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-metaphysics-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const architecture=table('Architecture argumentative de l’essai',['Repères Atlas','Question','Résultat à éprouver'],[['VI.1–12','Quel accès à la singularité ?','Distinguer le relatif de l’absolu ; éprouver la continuité vécue du moi.'],['VI.13–24','Pourquoi la représentation ne suffit-elle pas ?','Éclairer les limites des images, les abstractions et les deux reconstructions de la personnalité.'],['VI.25–36','Quel renversement de méthode ?','Passer du devenir aux concepts et envisager des degrés de durée.'],['VI.37–48','Quelles propositions soutiennent la méthode ?','Reprendre les neuf principes numérotés par Bergson et leur prolongement scientifique.'],['VI.49–60','Que devient la métaphysique ?','Confronter la critique de Kant, les conditions d’enquête et les précisions rétrospectives.']],'data-a1-bergson-metaphysics-architecture');
+    const operations=table('Connaissance extérieure et intérieure',['Question','Analyse','Intuition'],[['Relation à l’objet','Points de vue comparables','Cherche à suivre la singularité'],['Mode d’expression','Symboles, concepts et repères','Effort de coïncidence, puis expressions ajustées'],['Temporalité','Stabilise les aspects pour les étudier','Suit la continuité et la variabilité'],['Fonction','Mesure, comparaison, formulation et action','Investigation métaphysique du devenir'],['Limite','La somme des vues ne reconstitue pas le mouvement vécu','Ne garantit pas d’emblée la justesse des formulations ; requiert une longue enquête']],'data-a1-bergson-metaphysics-operations');
+    const images=table('Images de la durée : les comprendre ensemble',['Image de Bergson','Ce qu’elle rend saisissable','Ce qu’elle laisse échapper'],[['Rouleau','Progression et vieillissement','Hétérogénéité des moments'],['Pelote','Croissance de l’histoire qui accompagne le présent','Fusion qualitative du passé et du présent'],['Spectre','Variété et transition des nuances','La durée se fait ; le spectre est étalé'],['Élastique','Unité et continuité du geste d’extension','Richesse qualitative de la vie intérieure']],'data-a1-bergson-metaphysics-images');
+    const personality=table('Pourquoi le problème de la personnalité est déplacé',['Démarche','Point de départ','Difficulté selon Bergson'],[['Empirisme critiqué','Les états isolés sont tenus pour les constituants du moi','L’unité vécue disparaît dans la multiplicité de leurs descriptions'],['Rationalisme critiqué','Une unité est ajoutée aux états','L’unité vide ne singularise aucune personne'],['Empirisme véritable','Le moi est une continuité vécue, à étudier en sa singularité','Il faut inventer des expressions adaptées à cette réalité, puis les confronter aux faits']],'data-a1-bergson-metaphysics-personality');
+    const principles=table('Les neuf principes originaux formulés par Bergson',['Proposition','Enjeu (reformulation Atlas)','Moment'],[['I','Accès à une réalité extérieure sans la réduire à une représentation close en nous','VI.37'],['II','Mobilité constitutive et persistance non immuable des existences','VI.38'],['III','Stabilisation des aspects du réel en vue de l’action','VI.39'],['IV','Origine de certaines antinomies dans la reconstruction du devenir','VI.40'],['V','Critiquer cette reconstruction ne prouve pas l’impossibilité de tout accès au réel','VI.41'],['VI','Inversion du sens de la pensée et refonte des concepts','VI.42'],['VII','Développement d’une investigation génétique, dont le calcul fournit un analogue','VI.43–44'],['VIII','Expression symbolique de l’intuition et rapprochement des investigations','VI.45–46'],['IX','Critique de la primauté de l’immuable ; découverte, symbolisme et confrontation à Kant','VI.47–54']],'data-a1-bergson-metaphysics-principles');
+    const deleuze=table('Trois plans de la lecture de Deleuze · cours du 9 mai 1960',['Niveau','Reconstruction par Deleuze','Précaution'],[['Méthodologique','Distinguer les directions qualitativement différentes au sein des phénomènes mixtes','Ne pas confondre l’intuition avec la seule introspection ni avec un découpage arbitraire.'],['Différence','La durée se différencie ; l’espace homogène n’offre pas le même type de variation','Cette dissymétrie relève du commentaire deleuzien de L’Évolution créatrice.'],['Degrés et genèse','Deleuze cherche à rendre compatibles cette différence qualitative et la multiplicité virtuelle des tensions de durée','Ne pas convertir les degrés en grandeur numérique ni attribuer directement le monisme deleuzien à toutes les formulations de Bergson.']],'data-a1-bergson-metaphysics-deleuze');
+    return '<div data-a1-bergson-metaphysics><h4>Suivre les arguments · soixante moments</h4><p>Essai rédigé en 1902 et publié en 1903 dans la Revue de métaphysique et de morale ; repris avec des notes explicatives dans La Pensée et le mouvant. Les soixante moments Atlas ne sont pas des sections originales. Les neuf propositions numérotées par Bergson sont, en revanche, conservées comme telles dans un tableau distinct, avec leurs repères.</p>'+architecture+operations+bergsonMetaphysicsGroups.slice(0,3).map(group).join('')+images+bergsonMetaphysicsGroups.slice(3,4).map(group).join('')+personality+bergsonMetaphysicsGroups.slice(4,6).map(group).join('')+principles+bergsonMetaphysicsGroups.slice(6).map(group).join('')+deleuze+'<div data-a1-bergson-metaphysics-sources><h4>Confrontation primaire ciblée avec Deleuze</h4><p>Dans les cours de Saint-Cloud des 14 mars au 9 mai 1960, Deleuze explicite une méthode de division des phénomènes mixtes, le rapport entre durée et différences qualitatives et la difficulté de penser la genèse de la matière par détente sans ramener toutes les différences à des degrés. Les pages 178 et 186–188 éclairent particulièrement cette articulation. Il s’agit du manuscrit publié dans Annales bergsoniennes II (PUF, 2004), pas du texte de son Bergsonisme de 1966.</p><p><a data-a1-bergson-metaphysics-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=14" target="_blank" rel="noopener noreferrer">Deleuze · cours sur L’Évolution créatrice III, p. 178</a></p><p><a data-a1-bergson-metaphysics-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Deleuze · cours du 9 mai 1960, p. 186–188</a></p><div class="a1matrix-links">'+bergsonLink('work-bergson','Lire Le Bergsonisme de Deleuze')+bergsonLink('author-kant','Relire le dossier Kant')+'</div><p>La confrontation porte sur ces passages des cours, non sur la totalité des œuvres de Deleuze ni sur l’ensemble de la critique kantienne.</p></div><h4>Ateliers d’appropriation</h4>'+bergsonMetaphysicsLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-metaphysics-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 177–227')+' ; lecture argumentative, non collation exhaustive. Les neuf principes sont paraphrasés ; les images de l’auteur et les exemples éditoriaux sont distingués. Les notes 1, 2, 4, 7 et 8 rappellent notamment le caractère métaphysique du mouvement absolu, la persistance des existences et la clarification ultérieure des termes science et intuition. Les lectures historiques de Kant, Platon, Plotin et des sciences réclament leur propre confrontation primaire.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les cinq premiers textes sont approfondis (186 moments et 40 ateliers). Les quatre autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les six premiers textes sont approfondis (246 moments et 52 ateliers). Les trois autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -12024,7 +12631,16 @@
     ["La Pensée et le mouvant","Mobilité","Le devenir n’est pas un simple accident ajouté à un état immobile.","La seconde conférence prend la mobilité au sérieux comme réalité et explique des apparences fixes par des changements relativement accordés. La mobilité n’est pas une somme de repos.","V"],
     ["La Pensée et le mouvant","Indivisibilité du mouvement","La division du trajet n’est pas la division effective de l’acte qui le parcourt.","Le mouvement peut durer et être mesuré sans être composé de positions de repos. Un arrêt effectif modifie le mouvement accompli.","V"],
     ["La Pensée et le mouvant","Changement substantiel","La continuité du changement a sa propre consistance.","Bergson conteste l’exigence d’un support immuable de tout changement. La stabilité relative reste possible ; la substantialité ne signifie pas immobilité.","V"],
-    ["La Pensée et le mouvant","Présent épais","Le présent vécu n’est pas un point sans durée.","L’attention peut embrasser des étendues variables de succession. La persistance du passé dans le présent ne l’identifie pas à un ensemble simultané de souvenirs actualisés.","V"]
+    ["La Pensée et le mouvant","Présent épais","Le présent vécu n’est pas un point sans durée.","L’attention peut embrasser des étendues variables de succession. La persistance du passé dans le présent ne l’identifie pas à un ensemble simultané de souvenirs actualisés.","V"],
+    ["La Pensée et le mouvant","Connaissance relative","Une connaissance exprimée selon un point de vue et des symboles.","Elle peut être précise et pertinente sans coïncider avec la singularité de ce qu’elle décrit. Le relatif n’est pas défini par la fausseté.","VI"],
+    ["La Pensée et le mouvant","Connaissance absolue","L’accès par l’intérieur à une réalité dans sa singularité.","L’absolu désigne ici ce qui est appréhendé dans son mouvement propre, là où un tel accès est possible. Il n’implique ni omniscience ni référentiel physique absolu.","VI"],
+    ["La Pensée et le mouvant","Analyse","Dégager des aspects comparables d’un objet.","L’analyse les stabilise et les exprime symboliquement ; ces éléments ne sont pas nécessairement des parties constituant l’objet. Elle demeure essentielle aux sciences et à l’enquête.","VI"],
+    ["La Pensée et le mouvant","Concept souple","Une expression qui se transforme pour épouser la réalité étudiée.","Bergson propose de dépasser les concepts préfabriqués, non d’abandonner toute conceptualisation ; la pertinence exige une connaissance du cas et des corrections possibles.","VI"],
+    ["La Pensée et le mouvant","Élément / partie","Un aspect isolé pour l’analyse n’est pas forcément un fragment du tout.","Le croquis d’un ensemble ou le schéma d’un sentiment ne constituent pas les parties qui l’auraient produit. La distinction gouverne la critique des reconstructions de la personnalité.","VI"],
+    ["La Pensée et le mouvant","Empirisme véritable","Une investigation qui adapte sa méthode à la singularité de son objet.","Dans l’essai de 1903, Bergson réclame des concepts produits sur mesure, plutôt qu’une recomposition à partir de catégories préexistantes. Ce n’est pas sans examen l’empirisme transcendantal deleuzien.","VI"],
+    ["La Pensée et le mouvant","Différenciation qualitative","Suivre les variations selon leurs directions propres.","La proposition VII propose d’étendre l’idée génératrice du calcul à l’investigation du qualitatif en distinguant sa méthode de la quantification universelle. Ne pas assimiler cette formule à un procédé mathématique.","VI"],
+    ["La Pensée et le mouvant","Expérience intégrale","Une enquête visant le réel dans son mouvement propre.","La conclusion demande un travail de collecte et de confrontation des connaissances qui prépare une intuition irréductible à leur résumé. Intégrale ne signifie pas exhaustive ni infaillible.","VI"],
+    ["La Pensée et le mouvant","Éternité de vie","La limite de concentration de durée, non celle d’une immobilité intemporelle.","Bergson oppose la concentration maximale du devenir à la dispersion de la matérialité et à l’éternité abstraite. C’est une ouverture métaphysique qui ne constitue pas un résultat empirique.","VI"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -12048,10 +12664,11 @@
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","La distinction entre action et survivance engage une lecture ontologique, pas une négation scientifique des mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le monisme du Temps est un résultat de la lecture de Deleuze, à distinguer du dualisme revendiqué par Bergson."],
-    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."]
+    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
+    ["Intuition, différence et degrés de durée","Introduction à la métaphysique · L’Évolution créatrice III","L’intuition vise la réalité en mouvement ; Bergson distingue l’analyse stabilisante, des concepts ajustés au réel et une pluralité de tensions de durée.","Le Bergsonisme I–V · cours de Saint-Cloud, 9 mai 1960","Dans le manuscrit publié en 2004 (p. 186–188), Deleuze reconstruit trois dimensions : division des phénomènes mixtes en directions qualitativement distinctes, dissymétrie de la différence et genèse à partir des degrés virtuels de la durée. La difficulté entre différences de nature et de degré est également posée p. 178. Il s’agit du cours, non d’une collation du texte de 1966 ni d’une identification des doctrines."]
   ];
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; deux passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981, et Foucault, 28 janvier 1986 (possible et virtuel). La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; trois ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée). La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
