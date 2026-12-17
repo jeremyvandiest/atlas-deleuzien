@@ -5864,7 +5864,7 @@
     ],
     "7": [
       "Le résultat ne préexiste pas comme modèle",
-      "La réalisation d’un possible est pensée sur le modèle de la ressemblance ; l’actualisation produit des directions différentes. Le dernier chapitre relie ainsi vie, divergence, intelligence et ouverture créatrice. L’élan vital ne doit pas être pris pour un mécanisme biologique mesurable.",
+      "La réalisation d’un possible est pensée sur le modèle de la ressemblance ; l’actualisation produit des directions différentes. Le dernier chapitre reprend la distinction analytique comme une question de genèse, puis relie vie, divergence, intelligence et ouverture créatrice. Le panneau comparatif V donne les repères vérifiés. L’élan vital ne doit pas être pris pour un mécanisme biologique mesurable.",
       "V"
     ],
     "8": [
@@ -5910,7 +5910,7 @@
     ],
     "work-dr": [
       "Transformation",
-      "Le passé pur bergsonien éclaire la deuxième synthèse du temps. Le virtuel et son actualisation sont réélaborés par Deleuze à travers l’Idée-problème, les rapports différentiels et l’intensité : il ne s’agit pas de répéter simplement Le Bergsonisme."
+      "Le passé pur bergsonien éclaire la deuxième synthèse du temps. Le virtuel et son actualisation sont réélaborés par Deleuze à travers l’Idée-problème, les rapports différentiels et l’intensité : il ne s’agit pas de répéter simplement Le Bergsonisme. Le chapitre V du Bergsonisme est désormais confronté ; la réélaboration dans Différence et répétition reste à contrôler dans le texte."
     ],
     "work-cinema": [
       "Transformation",
@@ -5922,7 +5922,7 @@
     ],
     "work-cc": [
       "Transformation",
-      "La fabulation littéraire et le peuple qui manque déplacent le problème bergsonien de l’ouverture créatrice. Distinguer la fonction fabulatrice qui stabilise la société close de l’usage créateur et politique du terme chez Deleuze."
+      "La fabulation littéraire et le peuple qui manque déplacent le problème bergsonien de l’ouverture créatrice. Distinguer la fonction fabulatrice qui stabilise la société close de l’usage créateur et politique du terme chez Deleuze. Le Bergsonisme V relie fabulation et ouverture à la genèse de l’intuition ; la transformation littéraire ultérieure reste à vérifier."
     ],
     "work-qlp": [
       "Transformation",
@@ -5933,10 +5933,10 @@
       "Après les conditions kantiennes de possibilité, Bergson ouvre le problème des conditions de l’expérience réelle. La division et le recoupement des tendances sont des opérations de genèse, non la recherche d’un sujet universel déjà constitué."
     ],
     "route-subject": ["Déplacement","Dans l’Essai, le moi qui dure n’est pas une collection d’états séparés ; dans Matière et mémoire I, notre corps appartient d’abord au champ des images. Cela déplace le point de départ du sujet percevant, sans faire de Bergson un théoricien du préindividuel au sens de Simondon ou de Deleuze."],
-    "route-history-becoming": ["Comparaison","Dans L’Évolution créatrice I et IV, la durée rend la nouveauté irréductible à la répétition d’un plan préétabli. Ce problème aide à distinguer devenir et simple succession historique ; il n’établit pas à lui seul la notion deleuzienne de devenir."],
+    "route-history-becoming": ["Comparaison","Dans L’Évolution créatrice I et IV, la durée rend la nouveauté irréductible à la répétition d’un plan préétabli. Ce problème aide à distinguer devenir et simple succession historique ; Le Bergsonisme V confronte le modèle de réalisation au modèle de différenciation. Il n’établit pas à lui seul la notion deleuzienne de devenir."],
     "route-difference": [
       "Transformation",
-      "La différence de nature devient une question de multiplicité et de durée ; l’actualisation produit ensuite de nouvelles différences. Cette différenciation est distincte de la généalogie nietzschéenne des valeurs et sera remaniée dans la théorie deleuzienne de l’intensité."
+      "La différence de nature devient une question de multiplicité et de durée ; l’actualisation produit ensuite de nouvelles différences. Le Bergsonisme V distingue l’analyse du mixte de la genèse des lignes divergentes. Cette différenciation est distincte de la généalogie nietzschéenne des valeurs et sera remaniée dans la théorie deleuzienne de l’intensité."
     ],
     "route-image-thought": [
       "Déplacement",
@@ -14358,7 +14358,7 @@
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","La distinction entre action et survivance engage une lecture ontologique, pas une négation scientifique des mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le chapitre IV articule la distinction matière/mémoire et les degrés virtuels de la contraction ; Deleuze systématise aussi l’unité du temps explicitement défendue par Bergson dans Durée et simultanéité."],
-    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
+    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V (p. 96–103, trad. anglaise) · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
     ["Intuition, différence et degrés de durée","Introduction à la métaphysique · L’Évolution créatrice III","L’intuition vise la réalité en mouvement ; Bergson distingue l’analyse stabilisante, des concepts ajustés au réel et une pluralité de tensions de durée.","Le Bergsonisme I–V · cours de Saint-Cloud, 9 mai 1960","Dans le manuscrit publié en 2004 (p. 186–188), Deleuze reconstruit trois dimensions : division des phénomènes mixtes en directions qualitativement distinctes, dissymétrie de la différence et genèse à partir des degrés virtuels de la durée. La difficulté entre différences de nature et de degré est également posée p. 178. Il s’agit du cours, non d’une collation du texte de 1966 ni d’une identification des doctrines."],
     ["Vérité, expérience et création","Sur le pragmatisme de William James · Introduction I","Bergson interprète la vérité comme création de voies dans la réalité mobile sans confondre création et arbitraire ; la note 5 précise le statut de sa formule. James distingue vérification, croyance et contraintes de l’expérience.","Cinéma 2 · cours sur vérité et temps, 13 décembre 1983","Deleuze rapproche James de nouveaux modes de perception et Bergson du nouveau découpage du monde par les concepts. Il élabore ensuite sa propre articulation concept, affect, percept et création du vrai dans la crise temporelle de la forme du vrai. Ce rapprochement primaire n’identifie pas la vérification pragmatiste et les puissances du faux."]
   ];
@@ -14602,8 +14602,281 @@
     const labs=bergsonDeleuzeFourLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-four-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
     return "<section class=\"section-card\" data-a1-bergson-deleuze-four><h3>Le Bergsonisme IV · confronter les textes</h3><div class=\"bodytext\"><p><b>Découvrir :</b> vivre ensemble plusieurs processus ne revient ni à les rendre identiques, ni à les compter comme des objets séparés. Le problème est la nature de leur coexistence.</p><p><b>Assimiler :</b> Deleuze distingue les différences actuelles et leur rapport à une unité virtuelle. Il relit ainsi la tension entre Matière et mémoire, L’Évolution créatrice et Durée et simultanéité.</p><p><b>Approfondir :</b> Deleuze défend aussi l’interprétation bergsonienne de la relativité. Atlas en expose le geste sans valider sa négation des écarts de temps propre mesurables. Le dernier problème, la genèse des différences de nature à partir des degrés virtuels, appelle le chapitre V.</p><p>"+ext('https://catalogue.bnf.fr/ark:/12148/cb32977747x','Deleuze · notice de l’édition originale, PUF 1966')+' · '+ext('https://www.bnfa.fr/livre?biblionumber=7852','Sommaire de l’édition française')+' · '+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_III','Bergson · Durée et simultanéité III')+' · '+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_IV','Bergson · Durée et simultanéité IV')+'</p><details class="a1kant-extra" data-a1-bergson-deleuze-four-guide><summary>Concordance des textes · 12 repères et 5 ateliers</summary>'+table('Trois hypothèses que Deleuze réarticule',['Hypothèse','Question','Réarticulation','Repère Bergson'],bergsonDeleuzeFourHypotheses,'data-a1-bergson-deleuze-four-hypothesis')+table('Quatre rapports de simultanéité',['Rapport','Opération','Précaution'],bergsonDeleuzeFourSimultaneities,'data-a1-bergson-deleuze-four-sim')+table('Des textes de Bergson à la lecture de Deleuze',['Auteur et date','Texte','Niveau de lecture'],bergsonDeleuzeFourLevels,'data-a1-bergson-deleuze-four-level')+'<h4>Les douze repères critiques</h4>'+units+'<h4>Le retour de 1934 : la note sur la relativité</h4>'+table('La Pensée et le mouvant, introduction II, note 2',['Problème','Position de Bergson','Distinction Atlas'],bergsonDeleuzeFourNote,'data-a1-bergson-deleuze-four-note')+'<p>'+ext('https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/Introduction_(deuxi%C3%A8me_partie)','Lire la note 2 · PUF 1938')+' · '+ext('https://www.classiques.uqam.ca/classiques/bergson_henri/pensee_mouvant/bergson_pensee_mouvant.pdf#page=24','Version UQAC, p. 24–26')+' · '+ext('https://www.einstein-online.info/en/spotlight/Twins/','Repère physique · comparaison des voyageurs')+'</p><h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Œuvre · Le Bergsonisme':'Auteur · textes originaux de Bergson')+'</div>'+"<p>Le découpage comparatif en douze repères et les cinq ateliers sont des créations pédagogiques Atlas : ce n’est ni le sommaire de Deleuze ni une substitution à son texte. Repères du chapitre IV vérifiés dans la traduction Tomlinson–Habberjam (Zone Books, 1988, p. 73–89), contrôlés sur des passages du texte français numérisé (OCR imparfait, pas de collation philologique exhaustive). Les pages des repères sont celles de la traduction anglaise. L’édition française PUF 1966 est identifiée dans la BnF. La note 2 de l’introduction II de La Pensée et le mouvant a été vérifiée sur l’édition de 1938 numérisée et la version UQAC p. 24–26. Les positions de Riemann, Langevin et Becquerel ne sont pas ici collationnées indépendamment.</p></div></section>";
   }
+  const bergsonDeleuzeFiveUnits=[
+  [
+    "D.V.1",
+    "Distinguer ce qui est mêlé",
+    "91–92",
+    "Matière et mémoire IV",
+    "Point de départ : la distinction de nature exige une analyse du mixte.",
+    "Comparer la mesure d'une scène et sa durée vécue.",
+    "Deux descriptions ne sont pas forcément deux substances indépendantes."
+  ],
+  [
+    "D.V.2",
+    "L’asymétrie des différences",
+    "91–92",
+    "Matière et mémoire IV",
+    "Deleuze interroge la portée respective de l’espace et de la durée.",
+    "Un ralentissement mesuré et un changement de rythme dramatique ne se décrivent pas de la même façon.",
+    "Un degré quantitatif ne suffit pas à définir une différence qualitative."
+  ],
+  [
+    "D.V.3",
+    "L’unité virtuelle",
+    "92–93",
+    "Matière et mémoire IV · Durée et simultanéité III–IV",
+    "La diversité des tensions reçoit une formulation ontologique commune.",
+    "Dans un souvenir d'enfance, une scène peut compter différemment selon la totalité de la vie envisagée.",
+    "Coexistence virtuelle n’est ni simultanéité des horloges ni inventaire spatial."
+  ],
+  [
+    "D.V.4",
+    "Le dualisme engendré",
+    "93–95",
+    "L’Évolution créatrice II–III",
+    "La séparation devient un problème de production.",
+    "Une même recherche artistique aboutit à une pièce sonore et à un film qui répondent différemment à son problème.",
+    "Unité de recherche n’implique pas identité des résultats."
+  ],
+  [
+    "D.V.5",
+    "Deux manières de diviser",
+    "95–96",
+    "La Pensée et le mouvant · Introduction à la métaphysique",
+    "La différenciation génétique complète le geste analytique de l’intuition.",
+    "Distinguer le son et l’image d'un film déjà monté, puis demander comment leur relation s’est inventée pendant la création.",
+    "Analyser une œuvre achevée n’explique pas encore sa genèse."
+  ],
+  [
+    "D.V.6",
+    "Le virtuel et le possible",
+    "96–97",
+    "La Pensée et le mouvant · Le Possible et le réel",
+    "Deleuze sépare deux statuts ontologiques : virtualité réelle et possibilité projetée.",
+    "Une séquence de montage inédite paraît évidente après visionnage alors qu'elle n'était pas conçue ainsi avant.",
+    "Le virtuel ne désigne ni un menu de choix ni une image incomplète du résultat."
+  ],
+  [
+    "D.V.7",
+    "Réalisation et actualisation",
+    "97–98",
+    "La Pensée et le mouvant · Le Possible et le réel",
+    "Le modèle de la copie ne rend pas compte de l’invention.",
+    "Exécuter un plan de tournage fixé n’est pas résoudre un problème esthétique nouveau pendant le tournage.",
+    "La prévision pratique reste légitime ; le problème est d’en faire une métaphysique générale."
+  ],
+  [
+    "D.V.8",
+    "L’épreuve de la divergence",
+    "98–100",
+    "L’Évolution créatrice II, ouverture",
+    "La différenciation est envisagée comme positive et interne, avec des résistances matérielles.",
+    "Deux groupes disposent des mêmes ressources et inventent des pratiques différentes pour un enjeu commun.",
+    "Une analogie de création humaine n’établit pas un mécanisme d’évolution biologique."
+  ],
+  [
+    "D.V.9",
+    "Le débat évolutionniste historique",
+    "98–100",
+    "L’Évolution créatrice I–II",
+    "Deleuze reprend les objections bergsoniennes à des modèles de nouveauté préformée ou purement externe.",
+    "Identifier le statut d'une hypothèse de 1907 puis comparer les objets de la biologie contemporaine.",
+    "Ni la génétique des populations ni la sélection naturelle ne se réduisent à ces modèles historiques."
+  ],
+  [
+    "D.V.10",
+    "Du cône à la différenciation",
+    "100–103",
+    "Matière et mémoire III · L’Évolution créatrice II",
+    "Le cône aide Deleuze à articuler degrés virtuels et actualités qualitativement distinctes.",
+    "Un projet peut être abordé à plusieurs niveaux de détail ; passer à une solution réelle transforme toutefois la situation.",
+    "Le cône n’est pas un arbre phylogénétique ni un catalogue d’espèces préexistantes."
+  ],
+  [
+    "D.V.11",
+    "Poser un problème vivant",
+    "103–106",
+    "L’Évolution créatrice I, exemple de l’œil",
+    "Deleuze rapproche différenciation et invention de solutions.",
+    "Deux équipes conçoivent indépendamment une fonction comparable, avec des architectures différentes.",
+    "La convergence biologique est étudiée par les sciences de l'évolution ; elle ne prouve pas l’existence de l’élan vital."
+  ],
+  [
+    "D.V.12",
+    "Une totalité qui reste ouverte",
+    "105–107",
+    "L’Évolution créatrice I et III",
+    "Une totalité créatrice ne doit pas être conçue comme un résultat intégralement disponible à l’avance.",
+    "La réalisation d’un film modifie la portée du projet initial ; son parcours n’est pas déductible du seul synopsis.",
+    "Critiquer le finalisme radical ne revient pas à nier les buts locaux ou les contraintes matérielles."
+  ],
+  [
+    "D.V.13",
+    "L’intervalle entre excitation et action",
+    "107–108",
+    "Matière et mémoire I–IV · L’Évolution créatrice III",
+    "L’intervalle de l’action humaine devient un lieu philosophique de liberté et de mémoire.",
+    "Face à un imprévu, plusieurs manières de répondre s’ouvrent ; un souvenir peut en infléchir le choix.",
+    "La lecture de Deleuze sur l’exception humaine n’est ni un résultat neuroscientifique ni une hiérarchie biologique moderne."
+  ],
+  [
+    "D.V.14",
+    "Intelligence, obligation et fabulation",
+    "108–110",
+    "Les Deux Sources I–II",
+    "Le problème devient celui d’une ouverture au-delà de la conservation du groupe.",
+    "Une règle de solidarité interne n’entraîne pas mécaniquement la solidarité envers ceux que le groupe exclut.",
+    "La fonction fabulatrice chez Bergson n’est pas simplement la création littéraire chez Deleuze."
+  ],
+  [
+    "D.V.15",
+    "L’émotion créatrice",
+    "110–111",
+    "Les Deux Sources I, III",
+    "Deleuze voit dans l’émotion créatrice une voie de genèse de l’intuition dans l’intelligence.",
+    "Une expérience esthétique peut rendre formulable une question qui n’avait jusque-là pas de mots.",
+    "Ni intensité émotionnelle ni spontanéité ne garantissent créativité, vérité ou justice."
+  ],
+  [
+    "D.V.16",
+    "L’ouverture par l’action",
+    "111–113",
+    "Les Deux Sources III–IV",
+    "L’art, la mystique et la création active mettent à l’épreuve la portée de l’intuition.",
+    "Une œuvre peut transmettre une invitation à inventer plutôt qu’un comportement à reproduire.",
+    "La mystique est ici un problème philosophique situé, non une certitude que le lecteur doit partager."
+  ]
+];
+  const bergsonDeleuzeFiveLabs=[
+  [
+    "Atelier 1 · De l’analyse à la genèse",
+    "Vous démontez un spectacle en éclairage, texte et gestes. Avez-vous expliqué son invention ?",
+    "Non. Vous avez identifié des dimensions du résultat. Expliquer sa genèse requiert de suivre comment elles sont devenues différentes et interdépendantes pendant la création."
+  ],
+  [
+    "Atelier 2 · Le possible après coup",
+    "Une idée de film surgit au montage. Une fois le film terminé, vous dites qu'il était possible depuis le début. Qu’ajoutez-vous ?",
+    "Vous projetez son résultat dans le passé. Cette reconstruction ne restitue pas les opérations qui l’ont rendu pensable. La possibilité logique et l’invention réelle doivent être distinguées."
+  ],
+  [
+    "Atelier 3 · Diverger sans recopier",
+    "Deux adaptations d'un récit deviennent l'une un jeu sonore et l'autre un film muet. S'agit-il d'une réalisation identique ?",
+    "Non : une question commune peut produire des réponses hétérogènes. L'exemple rend intelligible la différenciation ; il ne démontre ni une ontologie du virtuel ni un processus biologique."
+  ],
+  [
+    "Atelier 4 · Convergence et preuve",
+    "Des lignées distinctes acquièrent des caractéristiques analogues. Cela prouve-t-il une force vitale ?",
+    "Non. Il faut distinguer la question philosophique que Bergson pose de son traitement scientifique. La convergence est étudiée par la génétique, les contraintes du développement et la sélection ; elle ne prouve pas une force vitale."
+  ],
+  [
+    "Atelier 5 · Société et ouverture",
+    "Un club étend de dix à cent le nombre de ses membres, tout en maintenant ses exclusions. Est-il ouvert au sens bergsonien ?",
+    "Pas nécessairement : accroître le nombre des membres laisse intacte la logique de clôture. L’ouverture morale concerne un changement de rapport à autrui, pas simplement un agrandissement."
+  ],
+  [
+    "Atelier 6 · De l’émotion à la pensée",
+    "Une représentation vous émeut, puis vous inspire une nouvelle manière d’écrire. Comment distinguer les deux moments ?",
+    "Distinguez l’affect suscité par le contenu déjà donné et l’affect qui contribue à inventer un nouveau contenu. L’œuvre créée ne garantit pas que toute émotion soit créatrice ou qu'une intuition soit vraie."
+  ]
+];
+  const bergsonDeleuzeFiveMoments=[
+  [
+    "1 · Division",
+    "Dégager les tendances du mixte",
+    "Quelles différences ne suivent pas une même échelle ?"
+  ],
+  [
+    "2 · Asymétrie",
+    "Interroger la portée de la durée",
+    "Pourquoi ne sont-elles pas interchangeables ?"
+  ],
+  [
+    "3 · Coexistence",
+    "Penser l’unité des niveaux virtuels",
+    "Comment penser ensemble une pluralité sans la totaliser comme des objets ?"
+  ],
+  [
+    "4 · Genèse",
+    "Retrouver les différences dans l’actuel",
+    "Comment se produisent-elles au lieu de préexister comme modèles ?"
+  ]
+];
+  const bergsonDeleuzeFiveContrast=[
+  [
+    "Statut",
+    "Possibilité représentée",
+    "Virtualité réelle, non actuelle"
+  ],
+  [
+    "Passage",
+    "Réalisation d’une option représentée",
+    "Production d'actualités différentes"
+  ],
+  [
+    "Rapport au résultat",
+    "Ressemblance, choix restrictif",
+    "Différence, invention"
+  ],
+  [
+    "Exemple Atlas",
+    "Appliquer un plan déjà arrêté",
+    "Modifier le problème et inventer sa réponse"
+  ]
+];
+  const bergsonDeleuzeFiveDivergences=[
+  [
+    "Matière / vie",
+    "Conditions matérielles et organisation vivante",
+    "Pas deux forces physiques mesurées."
+  ],
+  [
+    "Végétal / animal",
+    "Directions distinguées dans l'analyse de Bergson",
+    "Ne pas en faire une classification évolutive actuelle."
+  ],
+  [
+    "Instinct / intelligence",
+    "Modes distincts, non absolument séparés, d'action et de connaissance",
+    "Pas une échelle linéaire de perfection."
+  ],
+  [
+    "Lignées et solutions",
+    "Problème philosophique des formes nouvelles",
+    "La convergence biologique ne confirme pas le vitalisme."
+  ]
+];
+  const bergsonDeleuzeFiveEthics=[
+  [
+    "Obligation",
+    "Maintenir les règles et la cohésion",
+    "Ne pas assimiler toute obligation à une oppression."
+  ],
+  [
+    "Fabulation",
+    "Soutenir des représentations liées à la conservation",
+    "Ne pas confondre avec la fiction artistique en général."
+  ],
+  [
+    "Émotion créatrice",
+    "Faire émerger une pensée ou une orientation nouvelle",
+    "Ne pas réduire à l'intensité ou à l'impulsion."
+  ],
+  [
+    "Ouverture",
+    "Déplacer le rapport aux autres et à la création",
+    "Ne pas confondre ouverture et extension du groupe."
+  ]
+];
+  function bergsonDeleuzeFivePanel(kind){
+    const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    const units=bergsonDeleuzeFiveUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-five-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Le Bergsonisme, trad. anglaise, p. '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
+    const labs=bergsonDeleuzeFiveLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-five-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
+    return "<section class=\"section-card\" data-a1-bergson-deleuze-five><h3>Le Bergsonisme V · la différenciation et la création</h3><div class=\"bodytext\"><p><b>Découvrir :</b> une invention ne consiste pas toujours à choisir une solution déjà connue. Elle peut transformer la question elle-même.</p><p><b>Assimiler :</b> l’analyse du mixte et l’explication de la genèse ne posent pas la même question. Deleuze relie ces opérations à la durée, la mémoire et l’élan vital, en confrontant plusieurs œuvres de Bergson.</p><p><b>Approfondir :</b> le passage à l’ouverture morale et à l’émotion créatrice prolonge le problème de la différenciation. L’exposé ne valide ni une force vitale mesurable, ni une finalité de l’évolution, ni une hiérarchie des êtres vivants.</p><p>"+ext("https://catalogue.bnf.fr/ark:/12148/cb32977747x","Deleuze · notice PUF 1966")+' · '+ext("https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_I","Bergson · Évolution créatrice I")+' · '+ext("https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_II","Bergson · Évolution créatrice II")+' · '+ext("https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_III","Bergson · Évolution créatrice III")+' · '+ext("https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/Le_Possible_et_le_r%C3%A9el","Bergson · Le Possible et le réel")+' · '+ext("https://fr.wikisource.org/wiki/Les_Deux_Sources_de_la_morale_et_de_la_religion","Bergson · Les Deux Sources")+'</p><details class="a1kant-extra" data-a1-bergson-deleuze-five-guide><summary>Concordance des textes · 16 repères et 6 ateliers</summary>'+table("Quatre moments du problème",["Moment","Opération","Question"],bergsonDeleuzeFiveMoments,'data-a1-bergson-deleuze-five-moment')+table("Deux modèles du passage à l’acte",["Problème","Possible et réalisation","Virtuel et actualisation"],bergsonDeleuzeFiveContrast,'data-a1-bergson-deleuze-five-contrast')+table("Les divergences et leurs limites",["Rapport","Lecture philosophique","Précaution scientifique"],bergsonDeleuzeFiveDivergences,'data-a1-bergson-deleuze-five-divergence')+table("De la conservation à la création",["Notion","Question morale","Précaution"],bergsonDeleuzeFiveEthics,'data-a1-bergson-deleuze-five-ethics')+'<p>'+ext('https://pmc.ncbi.nlm.nih.gov/articles/PMC6560275/','Repère biologique · évolution convergente et génomique')+'</p><h4>Les seize repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Œuvre · Le Bergsonisme':'Auteur · textes originaux de Bergson')+'</div>'+"<p>Les quatre tableaux, les seize repères et les six ateliers sont des créations pédagogiques Atlas, non le découpage original de Deleuze. Repères du chapitre V vérifiés dans la traduction Tomlinson–Habberjam (Zone Books, 1988, p. 91–113) et sur des passages du texte français numérisé (OCR imparfait, pas de collation philologique exhaustive). Les pages indiquées appartiennent à la traduction anglaise. Les applications aux œuvres ultérieures de Deleuze doivent encore être confrontées à leurs textes.</p></div></section>";
+  }
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Le chapitre IV du Bergsonisme et la note 2 de 1934 sont également confrontés dans le panneau suivant. Les autres œuvres publiées restent à collationner.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les chapitres IV et V du Bergsonisme et la note 2 de 1934 sont également confrontés dans les panneaux suivants. Les chapitres I–III et les autres œuvres publiées de Deleuze restent à collationner.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
@@ -17746,7 +18019,7 @@
   [
     "Œuvres",
     "Le Bergsonisme : 46 contextes de glossaire ; liens de retour sur 8 autres dossiers œuvres",
-    "Chapitre IV confronté aux textes et à la note de 1934 : 12 repères et 5 ateliers distincts du corpus original. Vérifier les autres chapitres et les transformations dans Cinéma et Différence et répétition."
+    "Chapitres IV–V confrontés aux textes : 28 repères et 11 ateliers distincts du corpus original, dont la note de 1934. Vérifier les chapitres I–III et les transformations dans Cinéma et Différence et répétition."
   ],
   [
     "Routes",
@@ -17844,7 +18117,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.196 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.197 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -20796,7 +21069,7 @@
       if(kind==='author'){
         html=html.replace('8. Le cerveau ne stocke pas le passé','8. Le rôle du cerveau selon Bergson').replace('Il ne produit ni le monde perçu ni le passé.','Dans cette hypothèse philosophique, il ne produit ni le monde perçu ni le passé pur.').replace(/Sa fonction est plus intéressante :[\s\S]*?<\/p>/,'La sélection corporelle permet, dans ce modèle, l’insertion du souvenir dans l’action. Bergson interprète certaines pathologies comme des troubles de l’actualisation ; cette lecture historique ne tranche pas les débats neuroscientifiques actuels.</p>').replace('9. Du dualisme méthodique au monisme du Temps','9. Du dualisme bergsonien au monisme du Temps chez Deleuze').replace('Le Temps unique n’est donc pas homogène : il est la coexistence virtuelle d’une infinité de niveaux et de flux.','Dans la reconstruction de Deleuze, le Temps unique n’est donc pas homogène : il désigne une coexistence virtuelle des niveaux et des flux.');
       }
-      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeFourPanel(kind)+'</main>');
+      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+'</main>');
       html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
         const n=Number(strip(h).match(/^(\d+)\./)?.[1]),r=bergsonEditorial[kind][n];
         return r?m+'<div class="bodytext" data-a1-bergson-'+kind+'="'+n+'"><p><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="source-note">Repère éditorial · Guide Bergsonisme, chap. '+safe(r[2])+'</div></div>':m;
@@ -20845,6 +21118,24 @@
     for(const [name,extra] of Object.entries(clarifications)){
       const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
       if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Le Bergsonisme IV, traduction Tomlinson–Habberjam 1988, p. 73–89 ; confrontation DS III–IV et PM introduction II, note 2.'});
+    }
+  }
+
+  // V10.197 — chapitre V : enrichissement des contextes existants.
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const clarifications={
+  "Virtuel": "Le chapitre V distingue explicitement le statut du virtuel de celui du possible : la question est celle de la genèse des différences, non du choix entre des résultats déjà représentés.",
+  "Actualisation": "Le chapitre V oppose deux modèles du passage au réel ; la genèse ne se limite pas à sélectionner un résultat déjà formé.",
+  "Possible": "Le chapitre V prolonge Le Possible et le réel : ne pas confondre possibilité logique ou pratique et projection rétrospective du résultat.",
+  "Élan vital": "Le chapitre V reprend la divergence des tendances chez Bergson. Atlas sépare cette proposition ontologique des mécanismes de l’évolution biologique.",
+  "Émotion créatrice": "Le chapitre V relie cette notion à la genèse de l’intuition dans l’intelligence ; une émotion intense n’est pas à elle seule une création.",
+  "Fonction fabulatrice": "Le chapitre V la situe dans le problème de la conservation du groupe ; distinguer cet usage de ses transformations ultérieures dans les écrits de Deleuze.",
+  "Différence de nature": "Le chapitre V interroge la genèse de différences actuelles à partir du virtuel : la distinction d’un mixte déjà donné et la production des différences sont deux opérations.",
+  "Intuition": "Le chapitre V ne se limite pas aux règles de méthode du chapitre I ; il interroge aussi la genèse de l’intuition dans l’intelligence, à partir de l’émotion créatrice."
+};
+    for(const [name,extra] of Object.entries(clarifications)){
+      const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
+      if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Le Bergsonisme V, traduction Tomlinson–Habberjam 1988, p. 91–113 ; confrontation EC I–III, PM Le Possible et le réel, Deux Sources I–III.'});
     }
   }
 
