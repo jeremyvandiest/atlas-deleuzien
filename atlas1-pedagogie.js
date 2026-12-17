@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère · chapitres I–IV approfondis (124 moments, 27 ateliers) ; deux chapitres et compléments à approfondir",
+    "Carte-mère · chapitres I–V approfondis (149 moments, 33 ateliers) ; dernier chapitre et compléments à approfondir",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -14169,6 +14169,57 @@
     }
   }
   registerBergsonDurationFourGloss();
+  const bergsonDurationFiveGloss=[
+  [
+    "Ligne rigide",
+    "Le segment matériel qui relie les points de l'appareil.",
+    "Bergson le distingue du chemin parcouru par le signal lumineux. Sa longueur dépend du protocole et du référentiel ; la longueur propre est mesurée dans le repère du dispositif."
+  ],
+  [
+    "Ligne de lumière",
+    "Le parcours d'un signal lumineux entre les points du dispositif.",
+    "Dans le chapitre V, le temps mesuré est représenté par une longueur parcourue à la vitesse c. Un trajet total n'est ni une tige matérielle ni la durée vécue elle-même."
+  ],
+  [
+    "Figure de lumière",
+    "L'ensemble des chemins optiques de l'appareil.",
+    "Bergson compare les figures associées à divers mouvements relatifs. Ces figures réunissent des événements successifs, elles ne sont pas un instantané de la structure."
+  ],
+  [
+    "Horloge lumineuse",
+    "Un compteur fondé sur les allers-retours d'un signal entre deux miroirs.",
+    "En relativité restreinte, la construction transversale permet de déduire Δt = γΔτ ; l'horloge fournit le temps propre sur sa trajectoire."
+  ],
+  [
+    "Facteur de Lorentz",
+    "Le facteur γ = 1/√(1 − v²/c²).",
+    "Il intervient dans la dilatation temporelle et la contraction longitudinale. Pour v = 0,6 c, γ = 1,25 ; le facteur est 1 au repos."
+  ],
+  [
+    "Effet longitudinal optique",
+    "L'inégalité des temps aller-retour d'un rayon parallèle au mouvement, dans le référentiel extérieur.",
+    "Le signal a toujours la vitesse c dans un repère inertiel ; c − v et c + v figurent les vitesses de rapprochement avec les extrémités mobiles."
+  ],
+  [
+    "Longueur propre",
+    "La longueur d'un objet mesurée dans son référentiel de repos.",
+    "Dans le cas d'une barre orientée parallèlement au mouvement, L = l/γ dans le référentiel où elle se déplace uniformément. La mesure exige des positions prises au même temps de ce référentiel."
+  ],
+  [
+    "Mesure et étalon",
+    "Le rapport entre un processus de référence et une opération de quantification.",
+    "Bergson invoque l'histoire des étalons : les connaissances produites par une horloge peuvent conduire à la réviser. La seconde SI est fondée sur une transition du césium ; la valeur de c définit le mètre."
+  ]
+];
+  function registerBergsonDurationFiveGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationFiveGloss){
+      const sources='Durée et simultanéité · Alcan 1923, chap. V ; PUF 1968, numérisation UQAC, p. 81–90 ; Einstein Online, light clocks et Now ; BIPM, seconde et mètre.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationFiveGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17291,9 +17342,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "124",
-    "27",
-    "Chapitres I–IV approfondis ; V–VI, remarque et appendices à suivre"
+    "149",
+    "33",
+    "Chapitres I–V approfondis ; VI, remarque et appendices à suivre"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17309,15 +17360,15 @@
   ],
   [
     "Total",
-    "1 231",
-    "276",
+    "1 256",
+    "282",
     "7 ouvrages approfondis sur 8 ; huitième en cours"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 231 moments + 9 sections conclusives ; 276 ateliers",
+    "7 ouvrages approfondis sur 8 ; 1 256 moments + 9 sections conclusives ; 282 ateliers",
     "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
   ],
   [
@@ -17337,7 +17388,7 @@
   ],
   [
     "Glossaire",
-    "355 contextes indexés (309 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "363 contextes indexés (317 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17387,7 +17438,7 @@
     "V · Les figures de lumière",
     "166",
     "Comment Bergson représente-t-il les effets relativistes ?",
-    "Suivre ses constructions géométriques avant d’en examiner l’interprétation."
+    "Suivre les trois effets géométriques et en contrôler l’interprétation · 25 moments et 6 ateliers."
   ],
   [
     "VI · L’Espace-Temps à quatre dimensions",
@@ -17421,7 +17472,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.192 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.193 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -18862,12 +18913,411 @@
     const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-four-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
     return '<details class="a1kant-extra" data-a1-bergson-duration-four><summary>IV · De la pluralité des Temps — lecture suivie (36 moments)</summary><div class="bodytext"><p><b>Découvrir :</b> deux horloges partent ensemble, empruntent des trajectoires différentes et se retrouvent. Peuvent-elles indiquer des durées différentes sans que les lois de la physique changent ? Bergson examine ce problème à partir de la durée vécue.</p><p><b>Assimiler :</b> séparer la perspective de coordonnées, le temps propre d’une trajectoire et l’expérience du passage. Bergson défend une unité du temps réel en distinguant les observateurs vécus des observateurs représentés.</p><p><b>Approfondir :</b> sa déduction de l’égalité des durées du voyageur et du sédentaire ne correspond pas à la relativité restreinte. Il faut préserver la question philosophique sans transformer son interprétation historique en résultat physique.</p><p>'+ext(wiki,'Alcan 1923, p. 91–165 (transcription partielle)')+' · '+ext(src+'#page=50','PUF 1968, numérisation UQAC · chapitre complet, p. 50–80')+'</p>'+table('Architecture argumentative du chapitre IV',['Groupe','Moments','Opération'],bergsonDurationFourFrame,'data-a1-bergson-duration-four-frame')+table('Bergson et les distinctions physiques actuelles',['Problème','Position de Bergson','Point de contrôle'],bergsonDurationFourPhysics,'data-a1-bergson-duration-four-physics')+table('Comparer deux horloges qui se retrouvent',['Trajectoire','Temps dans le repère du laboratoire','Temps propre'],[['A · immobile','10 ans','10 ans'],['B · aller à 0,6 c','5 ans','4 ans'],['B · retour à 0,6 c','5 ans','4 ans'],['B · total','10 ans','8 ans']],'data-a1-bergson-duration-four-compare')+'<p>Exemple Atlas, en espace-temps plat, demi-tour instantané idéalisé ; le temps propre de B est calculé par √(1 − 0,6²) = 0,8. Les deux valeurs sont comparables au même événement de retrouvailles.</p>'+table('Références et prolongements signalés',['Texte','Repère','Dépendance'],bergsonDurationFourCross,'data-a1-bergson-duration-four-cross')+'<h4>Les six mouvements de l’argument</h4>'+bergsonDurationFourGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationFourLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spotlight/Twins/','Comparaison des temps propres · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/Now/','Simultanéité et synchronisation')+' · '+ext('https://www.einstein-online.info/en/spacetime/','Géométrie et causalité')+'. Les 36 moments, les tables et exercices sont des reconstructions Atlas ; ni collation de chaque paragraphe ni validation de la thèse physique de Bergson. Le raccord à Deleuze reste à vérifier dans son texte.</p></div></details>';
   }
+  const bergsonDurationFiveGroups=[
+  [
+    "1 · La dissociation des figures",
+    [
+      [
+        "V.1",
+        "Le programme du chapitre",
+        "PUF 1968, numérisation UQAC, p. 81–82",
+        "Après le chapitre IV, Bergson veut rendre sensible la variation des descriptions relativistes d'un même dispositif, tout en préservant les relations physiques.",
+        "Dessiner le même appareil à deux vitesses relatives.",
+        "Les transformations de coordonnées sont physiques et mathématiques ; leur interprétation métaphysique constitue une autre question."
+      ],
+      [
+        "V.2",
+        "Deux bras et deux rayons",
+        "PUF 1968, numérisation UQAC, p. 82",
+        "Dans le référentiel propre de l'interféromètre, deux bras de même longueur sont disposés perpendiculairement ; les signaux lumineux effectuent chacun un aller-retour.",
+        "Une source O envoie deux signaux vers les miroirs A et B.",
+        "Il s'agit d'un appareil idéalisé, en l'absence de milieu dispersif."
+      ],
+      [
+        "V.3",
+        "La ligne matérielle et le chemin parcouru",
+        "PUF 1968, numérisation UQAC, p. 82",
+        "Bergson distingue le bras de l'appareil et l'aller-retour optique qui le parcourt. Dans le repère au repos relatif de l'appareil, ils se superposent spatialement.",
+        "Un bras de longueur l correspond à deux parcours de longueur l.",
+        "La longueur du matériel et la longueur totale du trajet de la lumière ne sont pas la même grandeur."
+      ],
+      [
+        "V.4",
+        "Le déplacement de l'appareil",
+        "PUF 1968, numérisation UQAC, p. 82–83",
+        "Dans un référentiel où l'appareil avance, le trajet transversal est brisé et le trajet longitudinal a des branches de longueurs inégales.",
+        "Le miroir transversal se déplace pendant le trajet du rayon.",
+        "Le tracé spatial des rayons représente des événements successifs : ce n'est pas une image instantanée du dispositif."
+      ],
+      [
+        "V.5",
+        "Le renversement du rapport",
+        "PUF 1968, numérisation UQAC, p. 83",
+        "Bergson insiste sur le fait que la propagation lumineuse, et non une géométrie rigide présupposée pour tous les repères, règle la reconstruction des mesures.",
+        "L'égalité des temps aller-retour des deux bras homologues est conservée.",
+        "C'est sa reconstruction historique ; l'invariance de c et le principe de relativité, et non le seul résultat Michelson-Morley, structurent la théorie."
+      ]
+    ]
+  ],
+  [
+    "2 · L'effet transversal et la dilatation",
+    [
+      [
+        "V.6",
+        "La famille des figures",
+        "PUF 1968, numérisation UQAC, p. 83–84",
+        "Bergson demande de faire varier le mouvement relatif et de comparer les figures qui en résultent, comme les états emboîtés d'un instrument télescopique.",
+        "Comparer les valeurs pour v = 0, 0,6 c et 0,8 c.",
+        "Un changement de référentiel peut être envisagé sans imposer physiquement une accélération au matériel."
+      ],
+      [
+        "V.7",
+        "Le triangle de l'horloge lumineuse",
+        "PUF 1968, numérisation UQAC, p. 84",
+        "Si le bras transversal a une longueur propre l, le mouvement latéral rend le trajet optique oblique dans le repère où l'appareil avance.",
+        "À l'aller, le signal parcourt cΔt/2 tandis que le miroir avance de vΔt/2.",
+        "La hauteur transverse est l ; Pythagore donne (cΔt/2)² = l² + (vΔt/2)²."
+      ],
+      [
+        "V.8",
+        "L'allongement du trajet",
+        "PUF 1968, numérisation UQAC, p. 84",
+        "L'aller-retour mesure 2l dans le repère propre et 2γl dans l'autre repère, avec γ = 1/√(1 − v²/c²).",
+        "À v = 0,6 c, γ = 1,25 ; le trajet est 25 % plus long dans le second repère.",
+        "Le résultat concerne les mêmes événements de départ et de retour, non une multiplication de la vitesse de la lumière."
+      ],
+      [
+        "V.9",
+        "Le compteur et la durée",
+        "PUF 1968, numérisation UQAC, p. 84–85",
+        "Bergson rapporte la mesure de l'horloge locale à la durée que l'observateur éprouve. Il distingue le temps ainsi vécu de celui que le calcul attribue à la figure en mouvement.",
+        "Suivre l'attente entre deux impulsions d'une horloge située à côté de soi.",
+        "Le temps propre est un intervalle physique ; aucune perception consciente n'est exigée de l'horloge."
+      ],
+      [
+        "V.10",
+        "L'argument de l'unité",
+        "PUF 1968, numérisation UQAC, p. 85",
+        "La multiplicité des représentations est, pour Bergson, pensée par un observateur dans un même passage vécu ; il qualifie les temps allongés de fictifs au sens philosophique.",
+        "Imaginer successivement plusieurs descriptions sans quitter sa situation.",
+        "L'unité de l'acte de comparaison ne prouve pas l'égalité des durées mesurées le long de trajectoires distinctes."
+      ]
+    ]
+  ],
+  [
+    "3 · L'effet longitudinal et la simultanéité",
+    [
+      [
+        "V.11",
+        "L'asymétrie aller-retour",
+        "PUF 1968, numérisation UQAC, p. 85",
+        "Le rayon longitudinal poursuit un miroir qui s'éloigne, puis revient vers l'origine qui avance à sa rencontre, dans le référentiel extérieur.",
+        "Pour une longueur mesurée L, les durées sont L/(c − v) et L/(c + v).",
+        "c − v et c + v décrivent les vitesses de rapprochement dans le calcul, pas des vitesses lumineuses différentes de c."
+      ],
+      [
+        "V.12",
+        "La réflexion n'est plus au milieu",
+        "PUF 1968, numérisation UQAC, p. 85",
+        "Bergson observe que l'événement de réflexion ne se situe plus à mi-temps entre l'émission et la réception quand les temps sont exprimés dans le repère extérieur.",
+        "À v = 0,6 c, la branche aller prend quatre fois la durée de la branche retour.",
+        "Dans le repère propre les deux branches ont la même durée ; la symétrie dépend des coordonnées."
+      ],
+      [
+        "V.13",
+        "Le décalage entre horloges",
+        "PUF 1968, numérisation UQAC, p. 85–86",
+        "Bergson relie cette inégalité à la datation relative de deux horloges synchronisées dans leur propre système.",
+        "Deux événements simultanés dans S’ séparés de l dans le sens positif de x’ sont séparés de γvl/c² dans S.",
+        "Il faut préciser la paire d'événements et le sens des axes ; pour v positif, le second événement est plus tardif dans S."
+      ],
+      [
+        "V.14",
+        "La permanence des processus locaux",
+        "PUF 1968, numérisation UQAC, p. 86",
+        "Le changement de description ne dérègle pas mécaniquement les deux horloges d'un même appareil. Bergson traite leur désaccord extérieur comme une modification de la représentation.",
+        "Les horloges embarquées restent synchronisées dans le repère de l'appareil.",
+        "La synchronisation à distance est relative au repère ; cela ne signifie pas que les données de l'autre repère soient erronées."
+      ],
+      [
+        "V.15",
+        "Le statut de la simultanéité",
+        "PUF 1968, numérisation UQAC, p. 86",
+        "Bergson attribue la réalité à la coprésence vécue et traite les successions de coordonnées comme des variantes possibles de représentation.",
+        "Revenir alternativement à la description propre et à une description extérieure.",
+        "Une coïncidence locale est invariante, alors que la simultanéité distante ne l'est pas. Le primat métaphysique du vécu ne restaure pas une simultanéité physique absolue."
+      ]
+    ]
+  ],
+  [
+    "4 · L'étalon du temps et l'interprétation de la mesure",
+    [
+      [
+        "V.16",
+        "La proposition d'Édouard Guillaume",
+        "PUF 1968, numérisation UQAC, p. 86–87",
+        "Bergson discute la lecture qui donne une place centrale à la propagation lumineuse dans la détermination du temps physique ; il ne réduit pas toute la relativité à ce choix.",
+        "Utiliser un aller-retour lumineux pour définir un intervalle.",
+        "Une horloge lumineuse est un dispositif théorique ; des horloges atomiques réalisent aujourd'hui des étalons de durée."
+      ],
+      [
+        "V.17",
+        "L'apport d'Édouard Le Roy",
+        "PUF 1968, numérisation UQAC, p. 87",
+        "Les méthodes de mesure permettent d'établir des lois qui, en retour, révèlent parfois les limites des étalons employés.",
+        "Le ralentissement de la rotation terrestre par les marées remet en cause sa parfaite régularité.",
+        "Ce passage est un exemple de révision scientifique des étalons, pas une preuve d'arbitraire de toutes les mesures."
+      ],
+      [
+        "V.18",
+        "De l'horloge sidérale à l'optique",
+        "PUF 1968, numérisation UQAC, p. 87",
+        "Bergson situe la mesure lumineuse dans une histoire de correction des instruments plutôt que dans une simple convention isolée.",
+        "Comparer un cycle astronomique et un phénomène physique de référence.",
+        "La définition moderne de la seconde repose sur une transition du césium ; la vitesse de la lumière intervient dans la définition du mètre."
+      ],
+      [
+        "V.19",
+        "Temps mathématique et durée psychologique",
+        "PUF 1968, numérisation UQAC, p. 87–88",
+        "Bergson précise son vocabulaire pour éviter d'appeler indistinctement physique le passage vécu et les grandeurs obtenues par le calcul.",
+        "Distinguer ce que donne un compteur, la coordination entre compteurs et l'expérience de succession.",
+        "Ce sont des distinctions épistémologiques et philosophiques ; elles ne rendent pas non physiques les durées calculées."
+      ],
+      [
+        "V.20",
+        "La composition des effets",
+        "PUF 1968, numérisation UQAC, p. 88",
+        "Bergson passe de la dilatation et de la désynchronisation étudiées séparément à leur effet sur la mesure de l'étendue.",
+        "Comparer la longueur d'un trajet lumineux et la longueur de l'objet au même instant du référentiel.",
+        "Définir une longueur coordonnée exige des positions contemporaines dans le référentiel de mesure."
+      ]
+    ]
+  ],
+  [
+    "5 · La contraction et le passage vers l'espace-temps",
+    [
+      [
+        "V.21",
+        "Des tiges aux signaux",
+        "PUF 1968, numérisation UQAC, p. 88–89",
+        "Au lieu de présupposer des liens spatiaux instantanés, Bergson imagine les points reliés par des trajets lumineux. Cette opération fait intervenir le temps dans la construction de l'espace mesuré.",
+        "Mesurer indirectement un intervalle spatial en chronométrant un aller-retour.",
+        "Un signal n'est pas une tige matérielle ; la reconstruction dépend de la géométrie et du protocole."
+      ],
+      [
+        "V.22",
+        "Les événements non simultanés",
+        "PUF 1968, numérisation UQAC, p. 89",
+        "La position du miroir longitudinal lors de la réflexion et celle de l'origine au milieu du trajet ne sont pas datées au même instant dans le repère extérieur.",
+        "Tracer les deux événements puis corriger le déplacement survenu entre eux.",
+        "La distance entre deux positions relevées à des dates différentes n'est pas la longueur instantanée du bras."
+      ],
+      [
+        "V.23",
+        "La soustraction du déplacement",
+        "PUF 1968, numérisation UQAC, p. 89",
+        "Bergson reconstruit la longueur longitudinale comme γl moins γlv²/c², soit l/γ.",
+        "Si l = 3 m et v = 0,6 c, γl vaut 3,75 m et le déplacement à soustraire vaut 1,35 m ; L = 2,4 m.",
+        "Le résultat correspond à la longueur mesurée à temps coordonné égal dans le repère extérieur."
+      ],
+      [
+        "V.24",
+        "L'égalité des trajets complets",
+        "PUF 1968, numérisation UQAC, p. 89–90",
+        "La contraction du bras longitudinal assure que son temps aller-retour égale celui du bras transversal, pour cet appareil idéalisé.",
+        "Avec l = 3 m et v = 0,6 c, les trajets longitudinaux durent 6/c et 1,5/c secondes ; total 7,5/c, comme le transversal.",
+        "Le c de cette notation est exprimé en m/s ; il n'y a pas de compression mécanique intrinsèque de l'appareil."
+      ],
+      [
+        "V.25",
+        "La transition vers Minkowski",
+        "PUF 1968, numérisation UQAC, p. 90",
+        "Bergson réunit les effets temporels et spatiaux, puis annonce l'examen du sens philosophique de leur représentation commune dans quatre dimensions.",
+        "Lier une position, une horloge et l'événement qu'elles repèrent.",
+        "Ne pas déduire d'un diagramme géométrique une ontologie du devenir sans argument supplémentaire."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationFiveLabs=[
+  [
+    "Atelier 1 · Identifier les deux figures",
+    "Dans un bras immobile de longueur 3 m, un rayon part du centre et revient. Quelle est la longueur du bras ? Quelle est la longueur totale du trajet ?",
+    "Le bras mesure 3 m ; le trajet aller-retour mesure 6 m. Dans ce repère le temps total est 6/c s si c est exprimé en m/s. La ligne parcourue est distincte du segment matériel."
+  ],
+  [
+    "Atelier 2 · Construire l'horloge transversale",
+    "Un bras transverse de longueur propre l = 3 m avance à 0,6 c. Calculer γ, la longueur de chaque branche du rayon et le temps total extérieur.",
+    "γ = 1/√(1 − 0,36) = 1,25. Chaque trajet oblique mesure γl = 3,75 m, soit 7,5 m au total ; Δt = 7,5/c s. Le temps propre de l'horloge est 6/c s ; Δt = 1,25Δτ."
+  ],
+  [
+    "Atelier 3 · Les deux branches longitudinales",
+    "Dans le référentiel extérieur, le bras parallèle mesure L = 2,4 m et avance à 0,6 c. Calculer les temps d'aller et de retour du signal.",
+    "Aller : L/(c − v) = 6/c s. Retour : L/(c + v) = 1,5/c s. Total : 7,5/c s, comme pour le bras transverse. Le rayon se propage à c dans ce référentiel."
+  ],
+  [
+    "Atelier 4 · La désynchronisation",
+    "Deux événements en S’ sont simultanés (Δt’ = 0) et séparés de l = 3 m vers x’ positif. S’ se déplace à 0,6 c. Calculer Δt dans S.",
+    "La transformation inverse donne Δt = γ(Δt’ + vΔx’/c²) = γvl/c² = 2,25/c s, soit environ 7,5 ns. Ces événements restent la même paire ; seul leur temps coordonné dépend du repère."
+  ],
+  [
+    "Atelier 5 · Retrouver la longueur",
+    "Bergson soustrait à γl la distance γlv²/c². Simplifier puis vérifier l'exemple l = 3 m et v = 0,6 c.",
+    "γl(1 − v²/c²) = l√(1 − v²/c²) = l/γ. Numériquement, 3,75 − 1,35 = 2,4 m. La longueur doit être évaluée entre les positions des deux extrémités simultanées dans le repère extérieur."
+  ],
+  [
+    "Atelier 6 · Le temps réel et le calcul",
+    "L'identité mathématique des lois et l'unité de l'expérience qui compare les descriptions prouvent-elles que toute horloge mesure partout la même durée ?",
+    "Non. Le premier point relève de l'invariance des lois ; le second de l'expérience de pensée chez Bergson. Le temps propre varie avec la trajectoire, tandis que le problème du devenir ne se réduit pas à ce calcul. Ne pas confondre les deux thèses."
+  ]
+];
+  const bergsonDurationFiveFrame=[
+  [
+    "1 · La dissociation des figures",
+    "V.1–5",
+    "Distinguer chemin lumineux et dispositif matériel."
+  ],
+  [
+    "2 · L'effet transversal et la dilatation",
+    "V.6–10",
+    "Déduire la dilatation du temps à l'aide du triangle transverse."
+  ],
+  [
+    "3 · L'effet longitudinal et la simultanéité",
+    "V.11–15",
+    "Comprendre la relativité de la simultanéité par le trajet longitudinal."
+  ],
+  [
+    "4 · L'étalon du temps et l'interprétation de la mesure",
+    "V.16–20",
+    "Distinguer horloge, convention de mesure et durée vécue."
+  ],
+  [
+    "5 · La contraction et le passage vers l'espace-temps",
+    "V.21–25",
+    "Reconstruire la longueur instantanée puis interroger la géométrie à quatre dimensions."
+  ]
+];
+  const bergsonDurationFiveEffects=[
+  [
+    "Transversal",
+    "Δτ = 2l/c ; Δt = γΔτ",
+    "Avec l transversal propre et γ = 1/√(1 − v²/c²). On compare les mêmes événements émission–retour."
+  ],
+  [
+    "Longitudinal",
+    "Δt = γvl/c²",
+    "Pour deux événements simultanés dans S’, séparés de l vers x’ positif, v orientée vers x positif ; décalage coordonné dans S."
+  ],
+  [
+    "Longitudinal et transversal",
+    "L = l/γ",
+    "La mesure longitudinale L suppose des positions simultanées dans S. La longueur transverse reste l."
+  ]
+];
+  const bergsonDurationFiveCalc=[
+  [
+    "Facteur γ",
+    "1/√(1 − 0,6²)",
+    "1,25"
+  ],
+  [
+    "Horloge dans son repère",
+    "2l/c",
+    "6/c secondes"
+  ],
+  [
+    "Horloge transverse dans S",
+    "2γl/c",
+    "7,5/c secondes"
+  ],
+  [
+    "Longueur longitudinale dans S",
+    "l/γ",
+    "2,4 m"
+  ],
+  [
+    "Aller longitudinal",
+    "L/(c − v)",
+    "6/c secondes"
+  ],
+  [
+    "Retour longitudinal",
+    "L/(c + v)",
+    "1,5/c secondes"
+  ],
+  [
+    "Total longitudinal",
+    "6/c + 1,5/c",
+    "7,5/c secondes"
+  ]
+];
+  const bergsonDurationFiveGuard=[
+  [
+    "Trajet optique",
+    "Grandeur spatiale parcourue au cours d'un temps.",
+    "Ne pas identifier avec une forme matérielle instantanée."
+  ],
+  [
+    "Temps coordonné",
+    "Date ou intervalle calculé dans un référentiel.",
+    "Définir les événements comparés et le repère."
+  ],
+  [
+    "Temps propre",
+    "Mesure accumulée par une horloge sur sa trajectoire.",
+    "Invariant pour cette trajectoire ; les trajectoires distinctes peuvent accumuler des durées différentes."
+  ],
+  [
+    "Durée vécue",
+    "Passage éprouvé au sens philosophique de Bergson.",
+    "Le lien entre devenir et mesure reste à discuter ; ne pas en déduire une réfutation des mesures relativistes."
+  ]
+];
+  const bergsonDurationFiveCross=[
+  [
+    "Édouard Guillaume",
+    "Revue de métaphysique, 1918 et 1920 ; La Théorie de la Relativité, 1921 (note du chapitre V).",
+    "Bergson retient la place de l'étalon optique sans réduire la théorie à ce seul choix."
+  ],
+  [
+    "Édouard Le Roy",
+    "Bulletin de la Société française de philosophie, février 1905 (note du chapitre V).",
+    "Boucle entre mesure, loi découverte et révision de l'étalon."
+  ],
+  [
+    "Émile Borel",
+    "L'Espace et le temps, p. 25 (renvoi de Bergson).",
+    "Exemple de la rotation terrestre et des limites de l'horloge sidérale."
+  ],
+  [
+    "Durée et simultanéité, chapitre VI",
+    "Annonce finale du chapitre.",
+    "La construction d'un espace-temps à quatre dimensions devient la question suivante."
+  ]
+];
+  function bergsonLightClockFigure(){
+    const base='position:relative;width:164px;height:128px;border:1px solid currentColor;border-radius:8px;max-width:100%;';
+    const line=(left,top,width,angle)=>'<span style="position:absolute;left:'+left+'px;top:'+top+'px;width:'+width+'px;height:2px;background:currentColor;transform-origin:0 50%;transform:rotate('+angle+'deg);"></span>';
+    const label=(left,top,t)=>'<span style="position:absolute;left:'+left+'px;top:'+top+'px;font-size:12px;line-height:1;">'+safe(t)+'</span>';
+    return '<figure data-a1-bergson-duration-five-figure style="margin:1rem 0;"><div role="img" aria-label="Horloge lumineuse : au repos, aller-retour vertical de trois mètres par branche ; en mouvement uniforme à 0,6 c, deux branches obliques de 3,75 mètres, déplacement horizontal de 2,25 mètres par branche." style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;text-align:center;"><div style="width:166px;max-width:100%;"><b>Repère propre</b><div style="'+base+'" aria-hidden="true">'+line(82,104,80,-90)+label(91,13,'B')+label(90,103,'O')+label(25,60,'3 m')+'</div><small>Trajet : 6 m</small></div><div style="width:166px;max-width:100%;"><b>Repère extérieur</b><div style="'+base+'" aria-hidden="true">'+line(22,104,100,-53.130102)+line(82,24,100,53.130102)+label(10,110,'O')+label(76,8,'B')+label(137,110,'O′')+label(21,51,'3,75 m')+label(109,51,'3,75 m')+'</div><small>Trajet : 7,5 m</small></div></div><figcaption>Schéma Atlas du trajet transversal dans deux repères, pour une hauteur de 3 m et v = 0,6 c ; les deux segments obliques sont à l’échelle 3–4–5. Chaque rayon effectue un aller-retour, à c dans les deux repères.</figcaption></figure>';
+  }
+  function bergsonDurationFivePanel(table,ext){
+    const src='https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf';
+    const scan='https://philo-labo.fr/fichiers/Bergson%20%28Henri%29%20-%20Dur%C3%A9e%20et%20simultan%C3%A9it%C3%A9%20%281923%29.pdf#page=174';
+    const page=r=>Number(r[2].match(/p\. (\d+)/)[1]);
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-five-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src+'#page='+page(r),'Lire le chapitre V · PUF, numérisation UQAC')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-five-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-five-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-duration-five><summary>V · Les figures de lumière — lecture suivie (25 moments)</summary><div class="bodytext"><p><b>Découvrir :</b> imaginez un rayon lumineux rebondissant entre deux miroirs. Si l’appareil se déplace latéralement, son chemin est oblique dans un autre repère. Il faut distinguer le trajet réellement parcouru dans chaque repère, le compteur de l’appareil et l’expérience du passage du temps.</p><p><b>Assimiler :</b> Bergson reconstruit successivement trois effets. La branche transversale rend visible la dilatation temporelle ; l’inégalité longitudinale conduit à la relativité de la simultanéité ; leur composition conduit à la mesure de la longueur.</p><p><b>Approfondir :</b> la distinction de Bergson entre temps représenté et temps vécu n’implique pas que les écarts de temps propre soient imaginaires. Séparons le résultat géométrique de sa lecture métaphysique.</p><p>'+ext(scan,'Alcan 1923 · scan du chapitre V, p. 166–187')+' · '+ext(src+'#page=81','PUF 1968, numérisation UQAC · p. 81–90')+'</p>'+table('Architecture argumentative du chapitre V',['Groupe','Moments','Opération'],bergsonDurationFiveFrame,'data-a1-bergson-duration-five-frame')+bergsonLightClockFigure()+table('Les trois effets et leurs conditions',['Effet','Relation','Protocole'],bergsonDurationFiveEffects,'data-a1-bergson-duration-five-effects')+table('Exemple chiffré commun : l = 3 m, v = 0,6 c',['Grandeur','Calcul','Résultat'],bergsonDurationFiveCalc,'data-a1-bergson-duration-five-calc')+'<p>Dans les formules numériques c est la valeur de la vitesse de la lumière en m/s. Le temps propre du trajet local est 6/c s ; la durée coordonnée du même aller-retour dans S est 7,5/c s. Les bras sont égaux dans leur repère propre.</p>'+table('Quatre plans à distinguer',['Plan','Objet','Limite'],bergsonDurationFiveGuard,'data-a1-bergson-duration-five-guard')+table('Sources et renvois dans le chapitre',['Auteur ou texte','Référence signalée','Problème'],bergsonDurationFiveCross,'data-a1-bergson-duration-five-cross')+'<p>Ces références externes sont signalées d’après les notes de Bergson ; les textes de Guillaume, Le Roy et Borel n’ont pas été collationnés indépendamment.</p><h4>Les cinq mouvements de l’argument</h4>'+bergsonDurationFiveGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationFiveLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/','Horloges lumineuses et dilatation · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/Now/','Synchronisation')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Relativité de l’espace et du temps')+' · '+ext('https://www.bipm.org/fr/si-base-units/second','Seconde SI')+' · '+ext('https://www.bipm.org/fr/si-base-units/metre','Mètre SI')+'. Les 25 moments, le schéma et les ateliers constituent une reconstruction Atlas. Le raccord à Deleuze reste à vérifier dans son texte original.</p></div></details>';
+  }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre V, les figures de lumière et la construction géométrique des effets relativistes.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+'</div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre VI, la représentation à quatre dimensions et son interprétation philosophique.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+bergsonDurationFivePanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
