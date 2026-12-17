@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 155/);
-  assert.match(await corpusAudit.innerText(),/261/);
-  assert.match(await corpusAudit.innerText(),/333 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 195/);
+  assert.match(await corpusAudit.innerText(),/269/);
+  assert.match(await corpusAudit.innerText(),/345 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -800,6 +800,34 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. II')),name),name);
   }
   await durationTwo.locator(':scope > summary').click();
+  const durationThree=durationMap.locator('[data-a1-bergson-duration-three]');
+  await durationThree.locator(':scope > summary').click();
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-frame]').count(),8);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-status]').count(),4);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-sim]').count(),4);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-chain]').count(),5);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-cross]').count(),6);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-group]').count(),8);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-unit]').count(),40);
+  assert.equal(await durationThree.locator('[data-a1-bergson-duration-three-lab]').count(),8);
+  for(const g of await durationThree.locator('[data-a1-bergson-duration-three-group]').all()){
+    assert.equal(await g.locator('[data-a1-bergson-duration-three-unit]').count(),5);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-three-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le chapitre III · Alcan, 1923',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  const lastDurationThreeLab=durationThree.locator('[data-a1-bergson-duration-three-lab]').last();
+  await lastDurationThreeLab.locator(':scope > summary').click();
+  await lastDurationThreeLab.locator('details > summary').click();
+  assert.match(await lastDurationThreeLab.innerText(),/temps propre réel et mesurable/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Mémoire élémentaire","Durée impersonnelle","Chaîne des consciences","Simultanéité de flux","Simultanéité dans l’instant","Coïncidence locale","Temps spatialisé","Instant virtuel","Mouvement modèle","Déroulement et déroulé","Espace-temps et devenir","Perceptibilité du temps"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. III')),name),name);
+  }
+  await durationThree.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
