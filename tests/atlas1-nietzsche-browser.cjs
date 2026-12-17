@@ -723,6 +723,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-bergson-author]').count(),11);
   assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),28);
   assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing]').count(),6);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing-source]').count(),1);
   assert.match(await page.locator('main').innerText(),/Le rôle du cerveau selon Bergson/);
   assert.match(await page.locator('main').innerText(),/ne tranche pas les débats neuroscientifiques/);
   const bergsonCorpus=page.locator('#a1-bergson-corpus');
@@ -963,7 +964,36 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await genesisLab.locator('details > summary').click();
   assert.match(await genesisLab.innerText(),/absence absolue/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création']]]){
+  // V10.164 : les sept articulations du chapitre IV, bilan complet et source primaire Deleuze.
+  const finalEvolution=evolution.locator('[data-a1-bergson-cinema]');
+  assert.equal(await finalEvolution.locator('[data-a1-bergson-cinema-unit]').count(),37);
+  assert.equal(await finalEvolution.locator('[data-a1-bergson-cinema-group]').count(),7);
+  assert.equal(await finalEvolution.locator('[data-a1-bergson-cinema-lab]').count(),8);
+  assert.equal(await finalEvolution.locator('[data-a1-bergson-cinema-illusion]').count(),2);
+  assert.equal(await finalEvolution.locator('[data-a1-bergson-cinema-science]').count(),4);
+  assert.equal(await evolution.locator('[data-a1-bergson-evolution-synthesis]').count(),4);
+  for(const [j,n] of [7,7,5,5,5,4,4].entries()){
+    const group=finalEvolution.locator('[data-a1-bergson-cinema-group]').nth(j);
+    assert.equal(await group.locator('[data-a1-bergson-cinema-unit]').count(),n);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-cinema-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire le chapitre IV · Alcan, 1908'}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  assert.equal(await finalEvolution.locator('[data-a1-bergson-cinema-source] a[href*="deleuze.cla.purdue.edu"]').count(),2);
+  assert.ok(await finalEvolution.locator('[data-a1-bergson-cinema-source] a[href*="page=11"]').isVisible());
+  const finalLab=finalEvolution.locator('[data-a1-bergson-cinema-lab]').nth(7);
+  await finalLab.locator(':scope > summary').click();
+  await finalLab.locator('details > summary').click();
+  assert.match(await finalLab.innerText(),/10 novembre 1981/);
+  assert.equal(await evolution.locator('[data-a1-bergson-life-unit],[data-a1-bergson-divergence-unit],[data-a1-bergson-genesis-unit],[data-a1-bergson-cinema-unit]').count(),110);
+  assert.equal(await evolution.locator('[data-a1-bergson-life-lab],[data-a1-bergson-divergence-lab],[data-a1-bergson-genesis-lab],[data-a1-bergson-cinema-lab]').count(),26);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
@@ -980,6 +1010,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
   assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing]').count(),6);
+  assert.equal(await page.locator('[data-a1-bergson-crossings="work"] [data-a1-bergson-crossing-source]').count(),1);
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
   assert.equal(await page.locator('.a1-reading-stops button').count(),6);
   assert.equal(await page.locator('.a1kant-question').count(),6);
