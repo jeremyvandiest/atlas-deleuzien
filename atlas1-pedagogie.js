@@ -6091,8 +6091,8 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Lecture à développer · source partielle",
-    "https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9"
+    "Carte-mère sourcée · six chapitres, remarque finale et trois appendices ; lecture suivie à réaliser",
+    "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
     "1932",
@@ -17023,10 +17023,182 @@
     ],'data-a1-bergson-energy-synthesis')+'<p><b>Bilan de lecture :</b> 7 textes sur 7, 270 moments argumentatifs et 60 ateliers corrigés. Les rapprochements proposés n’effacent ni l’autonomie des essais ni le caractère conjectural de certains prolongements. La collation des textes de Deleuze et l’harmonisation globale des six dimensions d’Atlas restent à poursuivre.</p>'+bergsonEnergyMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-energy-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Orientation :</b> '+safe(r[4])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Lire le texte · Alcan, 1919')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonEnergyBodyPanel(ext,table):r[0]==='III'?bergsonEnergyPsychicPanel(ext,table):r[0]==='IV'?bergsonEnergyDreamPanel(ext,table):r[0]==='V'?bergsonEnergyRecognitionPanel(ext,table):r[0]==='VI'?bergsonEnergyEffortPanel(ext,table):r[0]==='VII'?bergsonEnergyBrainPanel(ext,table):'')+'</div></details>').join('')+'</div>';
   }
 
+  const bergsonAuditCoverage=[
+  [
+    "1889 · Essai",
+    "19",
+    "3",
+    "3 chapitres"
+  ],
+  [
+    "1896 · Matière et mémoire",
+    "57",
+    "17",
+    "4 chapitres + 9 sections conclusives"
+  ],
+  [
+    "1900 · Le Rire",
+    "144",
+    "32",
+    "3 chapitres et appendice"
+  ],
+  [
+    "1907 · L’Évolution créatrice",
+    "110",
+    "26",
+    "4 chapitres"
+  ],
+  [
+    "1919 · L’Énergie spirituelle",
+    "270",
+    "60",
+    "7 textes"
+  ],
+  [
+    "1922 · Durée et simultanéité",
+    "—",
+    "—",
+    "Carte-mère sourcée ; lecture suivie à réaliser"
+  ],
+  [
+    "1932 · Les Deux Sources",
+    "153",
+    "35",
+    "4 chapitres"
+  ],
+  [
+    "1934 · La Pensée et le mouvant",
+    "354",
+    "76",
+    "9 textes"
+  ],
+  [
+    "Total",
+    "1 107",
+    "249",
+    "7 ouvrages approfondis sur 8"
+  ]
+];
+  const bergsonAuditDimensions=[
+  [
+    "Auteur",
+    "7 ouvrages approfondis sur 8 ; 1 107 moments + 9 sections conclusives ; 249 ateliers",
+    "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
+  ],
+  [
+    "Œuvres",
+    "Le Bergsonisme : 46 contextes de glossaire ; liens de retour sur 8 autres dossiers œuvres",
+    "Relire le commentaire de Deleuze dans son texte original ; contrôler les transformations, notamment dans Cinéma et Différence et répétition."
+  ],
+  [
+    "Routes",
+    "7/10 routes comportent un retour explicite vers Bergson",
+    "Vérifier la pertinence de tous les raccords et ne pas imposer Bergson aux routes sans rapport."
+  ],
+  [
+    "Interludes",
+    "6/7 interludes comportent un retour explicite vers Bergson",
+    "Relire les confrontations dans leur contexte ; distinguer filiation, objection et analogie."
+  ],
+  [
+    "Glossaire",
+    "317 contextes indexés (271 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
+  ],
+  [
+    "Rhizome",
+    "28 dossiers tiers comportent un retour explicite (7 auteurs, 8 œuvres, 7 routes, 6 interludes)",
+    "Contrôler la réciprocité et le sens des relations ; ne pas assimiler un renvoi local à un audit du graphe entier."
+  ]
+];
+  const bergsonDurationMap=[
+  [
+    "Avant-propos (1923)",
+    "v",
+    "Pourquoi compléter le livre ?",
+    "Situer les objections reçues et la fonction des trois appendices."
+  ],
+  [
+    "Préface",
+    "vii",
+    "Quel est le problème de l’ouvrage ?",
+    "Distinguer ce que le philosophe examine de ce que la théorie physique établit."
+  ],
+  [
+    "I · La demi-relativité",
+    "1",
+    "Que changent les transformations entre référentiels ?",
+    "Expérience de Michelson et Morley, transformations de Lorentz et leurs effets."
+  ],
+  [
+    "II · La relativité complète",
+    "32",
+    "Que signifie la réciprocité des mouvements ?",
+    "Comparer les hypothèses que Bergson distingue et leur place historique."
+  ],
+  [
+    "III · De la nature du temps",
+    "54",
+    "Comment passer du temps éprouvé au temps mesuré ?",
+    "Partir de la succession vécue, puis de la coexistence des flux et de la synchronisation."
+  ],
+  [
+    "IV · De la pluralité des Temps",
+    "91",
+    "Comment Bergson défend-il l’idée d’un temps commun ?",
+    "Examiner ses interprétations des temps multiples et du voyageur ; les confronter à la physique."
+  ],
+  [
+    "V · Les figures de lumière",
+    "166",
+    "Comment Bergson représente-t-il les effets relativistes ?",
+    "Suivre ses constructions géométriques avant d’en examiner l’interprétation."
+  ],
+  [
+    "VI · L’Espace-Temps à quatre dimensions",
+    "188",
+    "Qu’apporte une représentation où les événements ont quatre coordonnées ?",
+    "Distinguer le temps représenté dans un modèle et le problème philosophique du devenir."
+  ],
+  [
+    "Remarque finale",
+    "236",
+    "Quel changement de problème avec la relativité générale ?",
+    "Situer la transition et ses limites, sans moderniser artificiellement le texte."
+  ],
+  [
+    "Appendice I · Le voyage en boulet",
+    "243",
+    "Pourquoi Bergson revient-il au voyageur ?",
+    "Reprendre l’objection de la comparaison des horloges."
+  ],
+  [
+    "Appendice II · Réciprocité de l’accélération",
+    "259",
+    "Qu’est-ce qui est réciproque dans le mouvement accéléré ?",
+    "Identifier les situations comparées et les conditions physiques de la comparaison."
+  ],
+  [
+    "Appendice III · Le temps propre et la ligne d’Univers",
+    "266",
+    "Comment distinguer temps propre et durée vécue ?",
+    "Examiner le sens physique des trajectoires dans l’espace-temps et la lecture de Bergson."
+  ]
+];
+  function bergsonAuditPanel(table){
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.188 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+  }
+  function bergsonDurationPanel(table,ext){
+    return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
+    ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
+    ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
+    ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : lecture suivie du chapitre I, sans confondre explication pédagogique des notions physiques et lecture de l’argument bergsonien.</p></div>';
+  }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===2?bergsonRirePanel():i===3?bergsonEvolutionPanel():i===4?bergsonEnergyPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonAuditPanel(table)+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===2?bergsonRirePanel():i===3?bergsonEvolutionPanel():i===4?bergsonEnergyPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():i===5?bergsonDurationPanel(table,ext):bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
