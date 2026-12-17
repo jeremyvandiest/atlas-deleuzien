@@ -6064,8 +6064,8 @@
     "Pourquoi le comique révèle-t-il une rigidité du vivant et une fonction sociale ?",
     "Automatisme, comique, insensibilité, correction sociale",
     "Comparaison avec la création et les automatismes",
-    "Lecture à développer",
-    "https://fr.wikisource.org/wiki/Le_Rire"
+    "Carte-mère · chapitre I approfondi (36 moments)",
+    "https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique"
   ],
   [
     "1907",
@@ -13787,7 +13787,16 @@
     ["La Pensée et le mouvant","Spiritualisme de Ravaisson","Chercher la direction active d’un être vivant plutôt que réduire le tout à ses éléments.","Le Rapport de 1867 oppose une explication par analyse à une explication par l’organisation. Le terme a ici un sens historique déterminé ; ne pas en faire une classification universelle.","IX"],
     ["La Pensée et le mouvant","Grâce chez Ravaisson","Du mouvement gracieux à la générosité originaire.","Bergson rapporte que Ravaisson rapproche la beauté, la grâce expressive et la bonté divine. La transition est métaphysique et théologique, non une démonstration expérimentale.","IX"],
     ["La Pensée et le mouvant","Tout expressif","Les parties deviennent intelligibles à partir d’une organisation globale.","Le projet de réforme du dessin de Ravaisson privilégie les formes vivantes plutôt qu’une progression exclusivement géométrique ; le geste pédagogique ne supprime pas toute mesure.","IX"],
-    ["La Pensée et le mouvant","Générosité originaire","Une puissance se manifeste en se communiquant.","Le portrait restitue la philosophie héroïque et l’éducation selon Ravaisson. Distinguer sa conception de l’amour originaire des analyses bergsoniennes propres de la morale ouverte.","IX"]
+    ["La Pensée et le mouvant","Générosité originaire","Une puissance se manifeste en se communiquant.","Le portrait restitue la philosophie héroïque et l’éducation selon Ravaisson. Distinguer sa conception de l’amour originaire des analyses bergsoniennes propres de la morale ouverte.","IX"],
+    ["Le Rire","Comique","Le vivant paraît soumis à une forme mécanique.","Dans Le Rire I, Bergson suit plusieurs procédés qui rendent sensible une raideur. L’automatisme seul ne suffit pas : la situation, le regard et le partage social interviennent. Étude spécifique du rire comique.","I"],
+    ["Le Rire","Distance affective","Le regard comique suspend momentanément la participation affective.","Bergson souligne en I, § I que la sympathie peut interrompre l’effet comique. Cette distance n’est pas une prescription d’indifférence morale.","I"],
+    ["Le Rire","Raideur","Une activité ne se modifie pas alors que le contexte change.","Le Rire I, § II : un automatisme peut devenir visible à travers une maladresse ou une idée fixe. Ne pas confondre régularité utile et persistance inadaptée.","I"],
+    ["Le Rire","Correction sociale par le rire","Le groupe sanctionne certaines rigidités par le ridicule.","Thèse de Le Rire I, § II, nuancée dans le chapitre III : le rire n’est pas toujours équitable. Une fonction sociale ne garantit pas la légitimité morale d’une sanction.","I"],
+    ["Le Rire","Caricature","Un dessin accentue une orientation à peine perceptible.","Le Rire I, § III : le portrait comique exagère une tendance expressive. Cette analyse ne justifie pas des stéréotypes corporels ou raciaux ni l’attribution de caractères moraux à un visage.","I"],
+    ["Le Rire","Imitation mécanique","Un geste répété devient reconnaissable par son uniformité.","Le Rire I, § IV : l’imitation met au jour une régularité susceptible de passer inaperçue dans la mobilité d’une personne.","I"],
+    ["Le Rire","Expansion du comique","Des effets s’éclairent par leur parenté avec d’autres effets.","Le Rire I, § V : trois directions à partir d’une image mécanique centrale. Les dérivations analogiques ne sont pas une déduction exhaustive à partir d’une définition.","I"],
+    ["Le Rire","Formalisme comique","Le moyen ou la lettre se substitue à la finalité vivante.","Le Rire I, § V : une règle ou une cérémonie peut être perçue comme mécanique quand son application ne tient plus compte de sa fonction.","I"],
+    ["Le Rire","Réification comique","La perception suggère une personne comme un objet.","Le Rire I, § V, troisième direction : l’image d’une chose se superpose à celle d’une personne dans la fiction. Distinguer effet esthétique ponctuel et réduction réelle d’une personne à un objet.","I"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -13797,9 +13806,10 @@
       GLOSS_CONTEXT_AUTHORS['L’Évolution créatrice']='Bergson';
       GLOSS_CONTEXT_AUTHORS['Les Deux Sources de la morale et de la religion']='Bergson';
       GLOSS_CONTEXT_AUTHORS['La Pensée et le mouvant']='Bergson';
+      GLOSS_CONTEXT_AUTHORS['Le Rire']='Bergson';
     }
     for(const [work,name,hook,definition,ch] of bergsonPrimaryRegimes){
-      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
+      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':work==='Le Rire'?'Alcan 1938':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
       if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
       addGlossContext(name,work,{hook,definition,sources});
     }
@@ -13829,10 +13839,416 @@
     const r=bergsonOrientation[i];
     return r?'<div class="bodytext" data-a1-bergson-orientation><p><b>'+safe(r[0])+'</b></p><p>'+safe(r[1])+'</p><p><a href="'+safe(r[2])+'" target="_blank" rel="noopener noreferrer">Sommaire de l’édition numérisée</a></p><p>Orientation documentaire ; lecture suivie à développer.</p></div>':'';
   }
+
+  const bergsonRireMap=[
+  [
+    "I",
+    "Le comique en général, formes et mouvements ; expansion du comique",
+    "1–66",
+    "Comment un automatisme devient-il visible dans une conduite vivante ?",
+    "Trois observations, puis rigidité, formes, gestes et expansion analogique.",
+    "Approfondi · 36 moments et 8 ateliers",
+    "Chapitre_I"
+  ],
+  [
+    "II",
+    "Le comique de situation et le comique des mots",
+    "67–133",
+    "Comment le théâtre met-il en évidence des structures mécaniques dans les événements et les phrases ?",
+    "Des jeux de l’enfant au vaudeville ; répétition, inversion et interférence ; comique exprimé ou créé par les mots.",
+    "Carte d’orientation · lecture approfondie à venir",
+    "Chapitre_II"
+  ],
+  [
+    "III",
+    "Le comique de caractère",
+    "134–203",
+    "Comment la rigidité d’un caractère se détache-t-elle, et quel est le rôle du rire ?",
+    "Inadaptation, types de comédie, rapports entre art et perception, vanité ; tension sociale et limites de la correction.",
+    "Carte d’orientation · lecture approfondie à venir",
+    "Chapitre_III"
+  ]
+];
+  const bergsonRireGroups=[
+  [
+    "§ I · Le champ du comique",
+    [
+      [
+        "I.1",
+        "Une méthode génétique",
+        "Ouverture du chapitre",
+        "Bergson préfère suivre la formation et la diversification des effets comiques à les enfermer dans une définition abstraite. Il recherche leurs procédés de production et leurs parentés.",
+        "Observer comment un geste, un mot et une scène deviennent comiques, puis comparer leurs mécanismes.",
+        "Une formule générale ne dispense pas de retrouver la genèse des cas."
+      ],
+      [
+        "I.2",
+        "La référence à l’humain",
+        "Première observation",
+        "Le comique est recherché dans les conduites humaines ou dans les objets et êtres auxquels nous prêtons une signification humaine.",
+        "Un chapeau suscite le rire par ce que sa forme évoque d’une mode, non par sa composition physique.",
+        "Le champ du comique chez Bergson n’est pas celui de tout phénomène de rire."
+      ],
+      [
+        "I.3",
+        "La suspension de la sympathie",
+        "Deuxième observation",
+        "Pour que la conduite d’une personne apparaisse comique, il faut selon Bergson que le spectateur puisse suspendre momentanément sa participation affective à ce qui lui arrive.",
+        "Une maladresse paraîtra différente si l’on apprend qu’elle a causé une blessure.",
+        "Détachement local et provisoire, pas idéal moral d’insensibilité."
+      ],
+      [
+        "I.4",
+        "Changer le régime d’attention",
+        "Scène de danse",
+        "Un même mouvement peut changer de signification quand il est séparé du contexte qui l’oriente et le rend intelligible.",
+        "Une vidéo de danse sans musique rend certains mouvements soudain étranges.",
+        "L’effet comique dépend du regard autant que du mouvement observé."
+      ],
+      [
+        "I.5",
+        "Le rire comme phénomène de groupe",
+        "Troisième observation",
+        "Le rire suppose chez Bergson un partage réel ou imaginé d’idées, de conventions et d’attentes avec d’autres rieurs.",
+        "Une allusion fait rire des personnes qui connaissent le même milieu mais pas un lecteur extérieur.",
+        "Communauté implicite ne signifie pas que chaque rire exige une foule présente."
+      ],
+      [
+        "I.6",
+        "Pourquoi une signification sociale ?",
+        "Convergence des trois observations",
+        "Une relation logique découverte dans une phrase ne suffit pas à expliquer pourquoi elle fait rire. Il faut relier cette perception particulière aux conditions de la vie commune.",
+        "Deux idées incompatibles peuvent être graves, anodines ou comiques selon leur enjeu.",
+        "Explication du contraste et explication de la fonction du rire sont deux questions distinctes."
+      ]
+    ]
+  ],
+  [
+    "§ II · De la maladresse au caractère",
+    [
+      [
+        "I.7",
+        "Le mouvement qui persiste",
+        "Exemple du coureur",
+        "Quand les circonstances changent, l’automatisme peut poursuivre une action qui devrait être modifiée ; c’est cette persistance inadaptée qui fournit un cas élémentaire du comique.",
+        "Dans une fiction sans danger, un personnage continue à pousser une porte que l’on vient d’ouvrir.",
+        "La surprise seule ne suffit pas à rendre compte de l’effet."
+      ],
+      [
+        "I.8",
+        "Transformer artificiellement la situation",
+        "Mystification",
+        "Une farce peut mettre un automatisme en évidence en modifiant à l’insu du personnage les conditions dans lesquelles il agit d’ordinaire.",
+        "Un acteur cherche ses lunettes à leur place habituelle alors qu’un partenaire les a déplacées pour une scène.",
+        "Expliquer un procédé de comédie ne revient pas à recommander les humiliations réelles."
+      ],
+      [
+        "I.9",
+        "De la distraction passagère à l’idée fixe",
+        "Don Quichotte",
+        "Bergson passe de la rigidité ponctuelle du geste à l’orientation durable d’un esprit qui rapporte des situations différentes à une seule représentation.",
+        "Un héros interprète chaque incident comme un épisode chevaleresque malgré les indices contraires.",
+        "L’imagination n’est pas en elle-même comique : la rigidité de son application est en cause."
+      ],
+      [
+        "I.10",
+        "Le vice comme cadre",
+        "Comédie et drame",
+        "Dans la comédie, un caractère devient risible quand une disposition générale paraît commander la personne comme une structure fixe. Le drame individualise davantage les passions.",
+        "L’avarice d’un personnage de comédie organise des situations diverses de façon prévisible.",
+        "Un défaut moral, pris isolément, n’est pas nécessairement drôle."
+      ],
+      [
+        "I.11",
+        "Le personnage s’ignore",
+        "Connaissance du spectateur",
+        "Le public comprend la logique du comportement que le personnage ne perçoit pas clairement en lui-même. Le comique tient souvent à cet écart.",
+        "Un personnage vante sa modération dans une scène où il ne cesse d’accaparer les ressources.",
+        "Inconscience de sa rigidité ne désigne pas nécessairement l’inconscient au sens psychanalytique."
+      ],
+      [
+        "I.12",
+        "Attention, souplesse et correction",
+        "Fonction sociale du rire",
+        "Bergson interprète la crainte du ridicule comme un moyen de pression sur les rigidités qui compromettent une adaptation réciproque sans provoquer directement une catastrophe.",
+        "Un rituel de groupe devenu absurde est mis en évidence par une caricature.",
+        "Fonction sociale supposée ne signifie pas justice garantie : le chapitre III explicitera les limites."
+      ]
+    ]
+  ],
+  [
+    "§ III · Formes, physionomie et caricature",
+    [
+      [
+        "I.13",
+        "Grossir pour distinguer",
+        "Méthode d’analyse",
+        "Pour repérer une cause difficile à isoler, Bergson observe les cas où elle semble accentuée, puis revient aux phénomènes moins marqués.",
+        "Un portrait dessiné exagère une expression passagère pour la rendre reconnaissable.",
+        "Grossissement analytique et définition exhaustive ne se confondent pas."
+      ],
+      [
+        "I.14",
+        "Comique et laideur",
+        "Distinction initiale",
+        "Le texte cherche ce qui, dans une apparence, fait imaginer un geste figé plutôt qu’une forme seulement jugée disgracieuse.",
+        "Un masque de théâtre représente un étonnement qui semble ne jamais cesser.",
+        "Les jugements esthétiques et corporels du texte sont historiques ; aucune particularité physique n’est intrinsèquement risible."
+      ],
+      [
+        "I.15",
+        "Le pli qui demeure",
+        "Expression du visage",
+        "Une expression semble comique quand le regard lui attribue la permanence d’un mouvement qui aurait dû rester mobile.",
+        "Une marionnette garde un air de surprise quelle que soit la situation.",
+        "L’interprétation du spectateur ne permet pas de déduire la personnalité réelle d’un visage."
+      ],
+      [
+        "I.16",
+        "La souplesse dans la forme",
+        "Expression et vie",
+        "Bergson distingue l’immobilité d’une forme susceptible d’évoquer des transformations et une expression qui donne l’impression d’en être incapable.",
+        "Un portrait suggère plusieurs états affectifs possibles, tandis qu’un masque fige une seule attitude.",
+        "Une image immobile peut manifester du mouvement sans bouger matériellement."
+      ],
+      [
+        "I.17",
+        "Caricaturer une tendance",
+        "Dessin comique",
+        "La caricature accentue une orientation à peine perceptible dans une physionomie au lieu d’inventer de toutes pièces une monstruosité.",
+        "Un dessinateur prolonge volontairement un léger froncement des sourcils dans un personnage fictif.",
+        "La ressemblance caricaturale n’autorise pas des inférences morales sur un corps."
+      ],
+      [
+        "I.18",
+        "La grâce contrariée",
+        "Imagination et matérialité",
+        "Bergson décrit une imagination qui perçoit la mobilité expressive comme une activité entravée lorsqu’une forme paraît se rigidifier.",
+        "Une figure sculptée peut sembler particulièrement vivante ou au contraire contrainte dans une attitude.",
+        "Modèle de perception du comique, distinct d’une démonstration du dualisme de Matière et mémoire."
+      ]
+    ]
+  ],
+  [
+    "§ IV · Gestes, mouvements et imitation",
+    [
+      [
+        "I.19",
+        "La mécanique perceptible",
+        "Loi du geste comique",
+        "Le geste devient comique quand une mécanique paraît se manifester à travers la mobilité d’un corps humain.",
+        "Un acteur répète une révérence strictement identique malgré des interlocuteurs différents.",
+        "Ce qui importe est l’impression produite : le corps vivant ne devient pas littéralement une machine."
+      ],
+      [
+        "I.20",
+        "Deux images insérées",
+        "Art du dessinateur",
+        "L’effet suppose que l’on reconnaisse simultanément l’humain et l’agencement mécanique, plutôt qu’une transformation intégrale en objet.",
+        "Un dessin représente une personne dont le bras paraît fonctionner comme un levier.",
+        "Le comique naît de leur coexistence perceptive."
+      ],
+      [
+        "I.21",
+        "Le geste qui se détache de la parole",
+        "Exemple de l’orateur",
+        "Un mouvement expressif peut devenir périodique et indépendant des variations du discours ; il attire alors l’attention sur son automatisme.",
+        "Un acteur souligne des idées opposées par le même mouvement du bras.",
+        "Répéter volontairement un geste pour rythmer une explication n’est pas nécessairement comique."
+      ],
+      [
+        "I.22",
+        "Imiter l’uniformité",
+        "Imitation gestuelle",
+        "L’imitation révèle la part régulière et reconnaissable des gestes qui pouvait passer inaperçue dans la variabilité de la personne.",
+        "Deux comédiens mettent en relief un salut machinal fictif.",
+        "L’imitation sélective n’est pas la reproduction totale d’une individualité."
+      ],
+      [
+        "I.23",
+        "Ressemblance et synchronisation",
+        "Figures répétées",
+        "Une stricte correspondance entre plusieurs êtres vivants peut suggérer une fabrication en série ou un mécanisme commun.",
+        "Des interprètes répètent avec une exactitude excessive une même séquence de signes.",
+        "La similitude n’explique pas tout rire ; elle agit ici par suggestion mécanique."
+      ],
+      [
+        "I.24",
+        "Vers les situations",
+        "Fin du § IV",
+        "La répétition, la symétrie et le déplacement de structures préparent le passage au niveau des événements théâtraux du chapitre II.",
+        "Un geste récurrent devient le principe d’une scène entière répétée.",
+        "Les procédés du vaudeville ne sont pas encore la théorie du caractère."
+      ]
+    ]
+  ],
+  [
+    "§ V · Expansion du comique : rigidité des cadres",
+    [
+      [
+        "I.25",
+        "Une méthode par bifurcations",
+        "Ouverture du § V",
+        "Les effets ne se déduisent pas tous d’une seule formule : les cas dominants rendent intelligibles des familles qui se prolongent analogiquement.",
+        "Un schéma d’analyse peut comporter plusieurs branches issues d’un même cas.",
+        "Parenté de production et identité logique de tous les exemples."
+      ],
+      [
+        "I.26",
+        "Vêtement et déguisement",
+        "Première direction",
+        "L’habitude rend le vêtement ordinaire transparent ; un décalage peut détacher son artificialité de la personne qui le porte.",
+        "Une pièce de théâtre met en scène un costume manifestement inadapté au décor.",
+        "Le contexte social rend certains contrastes saillants ; la différence vestimentaire n’est pas en soi fautive."
+      ],
+      [
+        "I.27",
+        "Surprise et dévoilement",
+        "Première direction",
+        "Le changement soudain d’attention peut dévoiler une rigidité déjà présente. Il ne faut donc pas confondre la condition qui la fait remarquer avec sa cause.",
+        "Une coutume familière devient étrange quand un metteur en scène en accentue les détails.",
+        "La surprise peut révéler le comique sans être une explication suffisante du rire."
+      ],
+      [
+        "I.28",
+        "La nature comme décor fabriqué",
+        "Première direction",
+        "L’imagination comique transporte le déguisement à la nature lorsqu’elle fait apparaître un dispositif artificiel sous un aspect spontané.",
+        "Une fiction montre un personnage persuadé que la météo est réglée par une horloge administrative.",
+        "Image comique, non thèse selon laquelle le monde naturel serait factice."
+      ],
+      [
+        "I.29",
+        "La cérémonie devenue forme vide",
+        "Première direction",
+        "Les signes collectifs peuvent se détacher de la fonction qu’ils remplissent et prendre une apparence mécanique.",
+        "Une scène montre un protocole de réunion continuant alors que son motif a disparu.",
+        "Les conventions ont une fonction ; ce n’est pas leur existence mais leur autonomisation qui est interrogée."
+      ],
+      [
+        "I.30",
+        "Le règlement contre la situation",
+        "Première direction",
+        "Le comique administratif apparaît quand les procédures sont appliquées avec indifférence à la situation particulière qui devrait orienter leur usage.",
+        "Un personnage exige un formulaire devenu manifestement sans objet dans le récit.",
+        "Critique du formalisme aveugle, pas de toute règle commune."
+      ]
+    ]
+  ],
+  [
+    "§ V · Expansion du comique : corps, forme et chose",
+    [
+      [
+        "I.31",
+        "Le corps qui interrompt le moral",
+        "Deuxième direction",
+        "L’attention bascule du sens d’une action solennelle vers un incident physique sans rapport apparent avec son enjeu.",
+        "Une chaussure grince à chaque pause d’un discours fictif particulièrement sérieux.",
+        "Le corps n’est pas inférieur moralement ; l’effet provient du déplacement d’attention."
+      ],
+      [
+        "I.32",
+        "De la lettre à l’esprit",
+        "Deuxième direction",
+        "L’analogie se prolonge vers les situations où une forme ou un moyen se substitue à la fin qu’il devrait servir.",
+        "Un personnage défend la correction grammaticale d’un règlement contradictoire plutôt que sa raison d’être.",
+        "Critique d’une inversion des moyens et des fins."
+      ],
+      [
+        "I.33",
+        "Harmoniques du comique",
+        "Deuxième direction",
+        "Une image comique en appelle d’autres qui lui sont analogues ; le dramaturge peut renforcer un thème professionnel par un rythme scénique.",
+        "La répétition sèche des répliques d’un personnage rend sensible son formalisme.",
+        "Le renforcement esthétique n’est pas un diagnostic psychologique à partir de la manière de parler."
+      ],
+      [
+        "I.34",
+        "L’impression momentanée d’une chose",
+        "Troisième direction",
+        "La suggestion mécanique se généralise jusqu’à la perception d’une personne sous les traits d’un objet inerte ou manipulable.",
+        "Une animation fait évoluer un personnage comme un ressort sans perdre son apparence humaine.",
+        "Effet de fiction ; aucune personne ne se réduit en réalité à une chose."
+      ],
+      [
+        "I.35",
+        "Du spectacle grossi au mot discret",
+        "Troisième direction",
+        "Des procédés scéniques exagérés peuvent produire une image mécanique nette ; de simples expressions verbales la suggèrent plus indirectement.",
+        "Une troupe fictive joue la synchronisation d’automates ; un narrateur décrit ensuite leurs gestes dans un vocabulaire d’horlogerie.",
+        "Ce sont des degrés de suggestion, non un mode d’emploi d’actions physiques risquées."
+      ],
+      [
+        "I.36",
+        "Le réseau des analogies",
+        "Conclusion du chapitre",
+        "Les effets éloignés de la rigidité initiale restent intelligibles par les étapes qui les relient à leurs modèles. Bergson ouvre ainsi l’enquête vers les artifices du vaudeville.",
+        "Reconstituer la chaîne entre geste mécanique, situation prévisible et formule automatique.",
+        "L’explication implique des transitions ; les formes comiques ne sont pas déduites d’une définition unique."
+      ]
+    ]
+  ]
+];
+  const bergsonRireLabs=[
+  [
+    "Délimiter l’objet",
+    "Le rire de joie et le rire devant une scène comique relèvent-ils nécessairement de la même enquête ?",
+    "Non. La préface délimite le phénomène étudié : le rire suscité par le comique. Les autres formes de rire demanderaient une enquête propre."
+  ],
+  [
+    "Trois conditions, une question",
+    "Pourquoi un incident peut-il devenir comique pour les uns et grave pour les autres ?",
+    "Bergson enquête sur la signification humaine, la suspension momentanée de l’implication affective et l’entente sociale des rieurs. Ces trois observations ne constituent pas trois lois expérimentales universelles."
+  ],
+  [
+    "Automatisme et adaptation",
+    "Pourquoi le geste habituel n’est-il pas toujours comique ?",
+    "Il peut être parfaitement adapté. Le comique apparaît lorsque l’attention met en relief sa rigidité, par exemple si le geste se poursuit malgré un changement des circonstances."
+  ],
+  [
+    "Séparer la fonction du jugement moral",
+    "Si une communauté rit d’une singularité, cette réaction est-elle justifiée ?",
+    "Non. Bergson attribue au rire une fonction sociale de correction, mais le chapitre III précise qu’elle ne frappe pas toujours juste. Décrire une pression collective ne la légitime pas."
+  ],
+  [
+    "Une image expressive immobile",
+    "Une photographie immobile équivaut-elle à la rigidité comique ?",
+    "Non. Une forme fixe peut suggérer une mobilité et devenir expressive ; l’impression d’un mouvement pétrifié est une autre chose. Le rapport est perceptif."
+  ],
+  [
+    "De la surprise à la cause",
+    "Dans une scène, le personnage change de costume et la salle rit. La surprise suffit-elle ?",
+    "Pas nécessairement : elle peut attirer l’attention sur le décalage entre le vêtement et son contexte. Il faut reconstruire le procédé particulier."
+  ],
+  [
+    "Le règlement et sa finalité",
+    "Comment distinguer une règle utile et son usage comique ?",
+    "La première organise une action ; le second apparaît quand le moyen se détache de la fin et se perpétue machinalement alors que les circonstances appellent une adaptation."
+  ],
+  [
+    "Reconstituer une famille",
+    "Comment passe-t-on du geste figé au personnage décrit comme une machine, puis au règlement absurde ?",
+    "Le premier rend perceptible la rigidité au sein d’une activité vivante ; les deux autres transposent l’image vers la personne et vers la société. La parenté n’est pas une identité des phénomènes."
+  ]
+];
+  function bergsonRirePanel(){
+    const base=bergsonCorpus[2][6];
+    const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-rire-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Chapitre_I','Lire le chapitre I · Alcan, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-rire-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const original=table("Les cinq sections originales du chapitre I",["Section","Question","Repères Atlas"],[["§ I","Quelles conditions pour le comique ?","I.1–6"],["§ II","Comment se manifeste et s’étend une raideur ?","I.7–12"],["§ III","Comment les formes et la caricature suggèrent-elles le figement ?","I.13–18"],["§ IV","Comment les gestes font-ils apparaître une mécanique ?","I.19–24"],["§ V","Comment le comique se propage-t-il par analogie ?","I.25–36"]],"data-a1-bergson-rire-original");
+    const observations=table("Trois observations préliminaires · chapitre I, § I",["Observation","Ce que Bergson cherche","Limite"],[["Dimension humaine","Reconnaître une conduite ou une marque humaine.","Étude du comique, non de toute forme physiologique de rire."],["Distance affective","Suspendre momentanément la sympathie qui donne à un événement son poids propre.","Ce n’est ni une vertu morale ni une absence permanente d’empathie."],["Écho social","Comprendre les attentes et usages partagés qui rendent l’effet intelligible.","Une communauté implicite suffit dans le modèle ; la pression du groupe peut être injuste."]],"data-a1-bergson-rire-observations");
+    const process=table("Quand l’automatisme devient perceptible",["Moment","Exemple fictif","Enjeu"],[["Activité adaptée","Un personnage suit une habitude utile.","La régularité ne suffit pas à rendre une action comique."],["Le contexte change","Le cadre n’est plus celui auquel l’habitude répond.","La vie exige une adaptation à la situation."],["Persistance automatique","Le geste ou l’idée continue comme avant.","Une rigidité se manifeste dans l’activité."],["Regard comique","Le public voit le mécanisme que le personnage ignore.","Le détachement et la communauté de regard comptent."],["Correction sociale","Le rire rend visible l’inadaptation.","Interpréter cette fonction ne justifie pas toute moquerie (voir III)."]],"data-a1-bergson-rire-process");
+    const branches=table("Les trois directions du § V",["Direction","Du modèle aux effets","Exemple"],[["I · Raideur appliquée sur la vie","Mécanisme vivant → cadre rigide, déguisement, cérémonie, règlement.","Une procédure s’applique malgré la disparition de son objet."],["II · Forme prioritaire sur le fond","Physique qui détourne du moral → lettre contre esprit, moyen contre fin.","Un discours solennel est interrompu par un incident de costume."],["III · Personne qui évoque une chose","La mécanique suggérée devient image de l’objet.","Un dessin animé fait agir un personnage comme un ressort."]],"data-a1-bergson-rire-branches");
+    const cross=table("Une même question, des problèmes différents",["Texte","Problème de l’automatisme","Ne pas confondre"],[["Ravaisson · De l’habitude","Comment une activité devient-elle une disposition et une spontanéité ?","L’acquis peut accomplir un acte avec aisance."],["Bergson · Matière et mémoire II","Comment le corps constitue-t-il des mécanismes qui répondent aux situations ?","Mémoire-habitude et souvenir singulier sont distingués."],["Bergson · Le Rire I","Quand la rigidité d’une action devient-elle comique pour un regard social ?","L’habitude adaptée n’est pas condamnée ; une théorie du comique ne constitue pas un jugement moral universel."]],"data-a1-bergson-rire-cross");
+    const first='<h4>Découvrir · quand l’habitude ne répond plus au présent</h4><p>Un mouvement attendu devient risible dans une scène fictive lorsque le personnage continue à l’accomplir comme si rien n’avait changé. Bergson suit cette impression dans les gestes, les visages, les caractères et les formes sociales. La formule qui rapproche le vivant et le mécanique est un foyer d’analyse, non une définition suffisante de tous les rires.</p>'+original+observations+bergsonRireGroups.slice(0,1).map(group).join('')+process+bergsonRireGroups.slice(1,4).map(group).join('')+branches+bergsonRireGroups.slice(4).map(group).join('')+cross+'<h4>Ateliers d’appropriation</h4>'+bergsonRireLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p><b>Précaution :</b> certains exemples de l’édition portent les préjugés corporels et raciaux de leur époque. Nous ne les reconduisons pas comme des exemples légitimes du rire. Bergson lui-même précise au chapitre III que la correction par le rire peut frapper injustement. Les cas fictifs Atlas éclairent les procédés sans ériger la singularité d’une personne en défaut.</p><p>Sources : '+ext('Chapitre_I','Alcan 1938, p. 1–66')+' ; les cinq sections sont celles de Bergson ; les 36 identifiants sont un découpage éditorial, non des paragraphes originaux.</p>';
+    return '<div data-a1-bergson-rire><h4>Carte-mère · de la raideur du geste à la fonction sociale</h4><p>Les trois articles de 1899 réunis en volume en 1900 étudient le rire suscité par le comique ; la préface de janvier 1924 explicite une méthode attentive aux procédés générateurs des effets plutôt qu’aux seules définitions générales. '+ext('Texte_entier','Lire la préface et le texte intégral · Alcan, 1938')+'.</p>'+table('Les trois chapitres originaux',['Chapitre','Passage','Pages','Question'],bergsonRireMap.map(r=>r.slice(0,4)),'data-a1-bergson-rire-map')+bergsonRireMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[5])+'</p><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Progression :</b> '+safe(r[4])+'</p><p>'+ext(r[6],'Lire le chapitre original · Alcan, 1938')+'</p>'+(r[0]==='I'?first:'')+'</div></details>').join('')+'<p>Le chapitre I est approfondi. Les chapitres II–III et l’appendice méthodologique restent à approfondir. Les rapprochements internes aux textes de Bergson et à Ravaisson sont des confrontations de problèmes, non des filiations nouvelles attribuées à Deleuze.</p></div>';
+  }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===3?bergsonEvolutionPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===2?bergsonRirePanel():i===3?bergsonEvolutionPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
