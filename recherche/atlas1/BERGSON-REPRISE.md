@@ -260,3 +260,12 @@ Huit régimes primaires : Réalité surabondante, Empirisme radical, Pluralisme,
 - 12 nouveaux contextes de glossaire propres à L’Énergie spirituelle IV. Raccords vers Matière et mémoire et Le Bergsonisme (collation des transformations chez Deleuze à poursuivre).
 - Bilan de L’Énergie spirituelle : 4/7 textes approfondis, 138 moments, 32 ateliers. V, VI et VII restent à approfondir, puis harmonisation transversale du corpus Bergson. Aucun contenu antérieur supprimé.
 - Contrôles navigateur enrichis (groupes, moments, ateliers, liens, tableaux, glossaire, débordement mobile) et cache actualisé. CI et fusion V10.184 à confirmer sur GitHub.
+
+
+## V10.185 — L’Énergie spirituelle V : Le Souvenir du présent et la fausse reconnaissance — 17 décembre 2026
+
+- V10.184 : PR #124 fusionnée, quatre workflows réussis. Base : 8d358acf7012d76ff76e692e4c99c4fbf0c5b235.
+- Source primaire : [texte V](https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_V), Revue philosophique décembre 1908, Alcan 1919, p. 117–161 ; les 12 thèmes du sommaire reformulés, 48 moments éditoriaux dans huit groupes, 10 ateliers corrigés, six tableaux complémentaires.
+- Distinction entre familiarité, rappel personnel et déjà-vécu ; théories rivales (représentation, sentiment, volonté) ; méthodes des fonctions antagonistes ; contemporanéité du souvenir et de la perception, scission du présent, critique de l'affaiblissement ; passé sans date, anticipation sans prédiction, automatisme apparent ; sélection pratique et insuffisance d'élan. Distinguer témoignages, argument philosophique, schéma provisoire et conjecture protectrice finale : aucune conclusion clinique ou neuroscientifique contemporaine. Lecture argumentative et non annotation exhaustive.
+- 14 nouveaux contextes de glossaire propres au texte V. Raccords vers Matière et mémoire, Le Bergsonisme, Différence et répétition et Cinéma 2 ; ne pas assimiler immédiatement souvenir du présent, passé pur, deuxième synthèse et cristal. Collation des passages deleuziens à poursuivre.
+- Bilan de L’Énergie spirituelle : 5/7 textes approfondis, 186 moments, 42 ateliers, 59 contextes de glossaire. VI et VII restent à approfondir, puis harmonisation transversale du corpus Bergson. Contrôles navigateur renforcés et cache actualisé ; CI et fusion V10.185 à confirmer.
