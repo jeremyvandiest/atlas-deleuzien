@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère sourcée · six chapitres, remarque finale et trois appendices ; lecture suivie à réaliser",
+    "Carte-mère · chapitre I approfondi (24 moments, 6 ateliers) ; cinq chapitres et compléments à approfondir",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -13926,6 +13926,7 @@
       GLOSS_CONTEXT_AUTHORS['La Pensée et le mouvant']='Bergson';
       GLOSS_CONTEXT_AUTHORS['Le Rire']='Bergson';
       GLOSS_CONTEXT_AUTHORS['L’Énergie spirituelle']='Bergson';
+      GLOSS_CONTEXT_AUTHORS['Durée et simultanéité']='Bergson';
     }
     for(const [work,name,hook,definition,ch] of bergsonPrimaryRegimes){
       const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':work==='Le Rire'?'Alcan 1938':work==='L’Énergie spirituelle'?'Alcan 1919':'Alcan 1908')+(ch==='Appendice'?', appendice':', chap. '+ch)+' (Bergson original).';
@@ -13934,6 +13935,57 @@
     }
   }
   registerBergsonPrimaryRegimes();
+  const bergsonDurationOneGloss=[
+  [
+    "Demi-relativité",
+    "Un modèle de transition, avec un repos encore privilégié.",
+    "Nom donné par Bergson à la reconstruction de l’interprétation asymétrique des transformations. Il s’agit d’un détour historique et méthodologique, non du principe de relativité complète."
+  ],
+  [
+    "Expérience de Michelson–Morley",
+    "Un test d’une différence attendue entre deux parcours lumineux.",
+    "La rotation d’un interféromètre à bras perpendiculaires devait modifier le motif d’interférence dans le modèle classique d’éther considéré. Le résultat nul contraint ce modèle ; il ne suffit pas à lui seul à établir toute la relativité restreinte."
+  ],
+  [
+    "Référentiel inertiel",
+    "Un cadre de mesure où le mouvement libre est rectiligne et uniforme.",
+    "Dans le cadre moderne de la relativité restreinte, les lois de la physique sont les mêmes dans tous les référentiels inertiels. Bergson introduit d’abord un modèle historique qui en privilégie un."
+  ],
+  [
+    "Contraction des longueurs",
+    "Comparer la longueur propre et la longueur mesurée en mouvement.",
+    "En relativité restreinte, L = L₀/γ dans le sens du mouvement, aux mêmes coordonnées temporelles du référentiel mesurant. Bergson reconstruit l’hypothèse historique de contraction dans l’éther."
+  ],
+  [
+    "Dilatation temporelle",
+    "Différence entre temps propre et durée coordonnée.",
+    "Entre deux événements d’une même horloge inertielle, Δt = γΔτ dans le référentiel où elle se déplace. Distinguer cette relation physique d’un changement du vécu et des interprétations de Bergson."
+  ],
+  [
+    "Synchronisation d’Einstein",
+    "Accorder des horloges à distance selon une procédure.",
+    "Pour des horloges au repos dans un même référentiel, le temps de réflexion d’un signal est défini comme la moyenne de ses dates d’envoi et de retour. La synchronie à distance dépend du référentiel."
+  ],
+  [
+    "Temps coordonné",
+    "Dater les événements à l’aide d’horloges accordées.",
+    "Le temps t d’un référentiel inertiel est associé à un ensemble d’horloges synchronisées. Le temps propre τ est celui d’une horloge le long de sa trajectoire ; ni l’un ni l’autre n’équivaut directement à la durée vécue."
+  ],
+  [
+    "Transformations de Lorentz",
+    "Traduire les coordonnées d’un même événement.",
+    "Pour un mouvement relatif uniforme le long de x, t′ = γ(t−vx/c²), x′ = γ(x−vt), y′ = y, z′ = z. La transformation respecte la structure relativiste de l’espace-temps ; l’interprétation historique en éther n’est pas exigée."
+  ]
+];
+  function registerBergsonDurationOneGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationOneGloss){
+      const sources='Durée et simultanéité · Alcan 1923, chap. I (Bergson original) ; distinctions physiques : Einstein 1905, §§ 1–5 et Einstein Online.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationOneGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17056,9 +17108,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "—",
-    "—",
-    "Carte-mère sourcée ; lecture suivie à réaliser"
+    "24",
+    "6",
+    "Chapitre I approfondi ; II–VI, remarque et appendices à suivre"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17074,15 +17126,15 @@
   ],
   [
     "Total",
-    "1 107",
-    "249",
-    "7 ouvrages approfondis sur 8"
+    "1 131",
+    "255",
+    "7 ouvrages approfondis sur 8 ; huitième en cours"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 107 moments + 9 sections conclusives ; 249 ateliers",
+    "7 ouvrages approfondis sur 8 ; 1 131 moments + 9 sections conclusives ; 255 ateliers",
     "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
   ],
   [
@@ -17102,7 +17154,7 @@
   ],
   [
     "Glossaire",
-    "317 contextes indexés (271 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "325 contextes indexés (279 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17128,7 +17180,7 @@
     "I · La demi-relativité",
     "1",
     "Que changent les transformations entre référentiels ?",
-    "Expérience de Michelson et Morley, transformations de Lorentz et leurs effets."
+    "Expérience de Michelson et Morley, transformations de Lorentz et leurs effets · 24 moments et 6 ateliers."
   ],
   [
     "II · La relativité complète",
@@ -17186,14 +17238,287 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.188 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.189 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+  }
+  const bergsonDurationOneGroups=[
+  [
+    "1 · La construction historique du problème",
+    [
+      [
+        "I.1",
+        "Une expérience concrétise le problème",
+        "Ouverture, p. 1–2",
+        "Bergson part d’une difficulté expérimentale pour rendre intelligibles les modifications des mesures d’espace et de temps. La relativité restreinte ne se déduit pas de cette seule expérience : elle impose une structure commune aux lois électromagnétiques entre référentiels inertiels.",
+        "Comparer une mesure faite au laboratoire et sa description depuis un laboratoire en mouvement.",
+        "Partir d’une expérience exemplaire ne revient pas à réduire toute la théorie physique à cette expérience."
+      ],
+      [
+        "I.2",
+        "Une étape intermédiaire",
+        "Ouverture",
+        "Il reconstruit un modèle dans lequel on suppose encore un repos absolu. Ce détour vise à isoler les représentations intuitives qui, selon lui, peuvent survivre après le changement de théorie.",
+        "On peut expliquer une équation dans un modèle historique puis la réinterpréter dans un cadre différent.",
+        "La demi-relativité est le nom bergsonien de ce modèle intermédiaire, pas une troisième théorie physique actuelle."
+      ],
+      [
+        "I.3",
+        "Du phénomène à son interprétation",
+        "Ouverture",
+        "L’enjeu annoncé consiste à examiner la portée philosophique des résultats physiques. Bergson soupçonne un décalage entre la généralité conceptuelle des relations et les images d’un mouvement asymétrique qui servent à les présenter.",
+        "Imaginer deux trains, puis demander pourquoi l’un devrait être déclaré réellement immobile.",
+        "Le soupçon d’équivoque est un programme de recherche, non une démonstration déjà acquise."
+      ],
+      [
+        "I.4",
+        "Le dispositif de Michelson et Morley",
+        "Deux bras lumineux",
+        "Un faisceau partagé suit deux bras perpendiculaires puis se recombine. Le motif d’interférence est sensible à une différence de phase accumulée sur les trajets aller-retour.",
+        "Une rotation de l’appareil échange l’orientation des deux bras.",
+        "Il s’agit de comparer des parcours fermés, et non de chronométrer directement une vitesse lumineuse dans un seul sens."
+      ]
+    ]
+  ],
+  [
+    "2 · Trajets lumineux et échec d’une attente classique",
+    [
+      [
+        "I.5",
+        "L’appareil supposé immobile",
+        "Première figure",
+        "Si la lumière se propage à la même vitesse dans toutes les directions d’un milieu supposé immobile et si les bras sont égaux, les temps de retour sont égaux.",
+        "Deux distances identiques, même célérité, même temps de vol.",
+        "Cette symétrie sert de référence pour une hypothèse historique."
+      ],
+      [
+        "I.6",
+        "Le trajet longitudinal selon l’éther",
+        "Calcul parallèle",
+        "Dans le modèle classique considéré, l’appareil avance pendant que la lumière poursuit le miroir, puis revient vers le séparateur. Les vitesses relatives d’aller et de retour sont c − v et c + v, d’où T∥ = l/(c−v) + l/(c+v).",
+        "Avec v = 0, on retrouve 2l/c.",
+        "Les deux vitesses relatives appartiennent au modèle de l’éther ici reconstruit, pas à la loi de propagation d’Einstein."
+      ],
+      [
+        "I.7",
+        "Le trajet transversal",
+        "Deuxième figure",
+        "Dans ce même modèle, le déplacement de l’appareil impose un trajet oblique à la lumière vu depuis l’éther ; la construction triangulaire donne T⊥ = 2l/√(c²−v²).",
+        "Comme un triangle rectangle, le parcours total associe un déplacement latéral et une traversée.",
+        "L’obliquité dans un référentiel ne signifie pas la disparition de la perpendicularité des bras dans leur référentiel propre."
+      ],
+      [
+        "I.8",
+        "L’absence du déplacement attendu",
+        "Résultat de l’expérience",
+        "Le modèle classique prévoit des durées différentes dans les deux orientations ; l’expérience ne décèle pas le déplacement de franges attendu. C’est cette difficulté qui motive la reconstruction de Bergson.",
+        "Tourner l’interféromètre devait inverser le rôle des deux bras.",
+        "Un résultat nul dans la précision expérimentale contraint des hypothèses ; il ne valide pas à lui seul une ontologie du temps."
+      ]
+    ]
+  ],
+  [
+    "3 · La contraction et le ralentissement des processus",
+    [
+      [
+        "I.9",
+        "L’hypothèse Lorentz–FitzGerald",
+        "Réponse à l’expérience",
+        "Une contraction dans la direction du mouvement, de facteur √(1−v²/c²), permet au modèle d’éther de retrouver l’égalité des allers-retours.",
+        "À v = 0,6c, le facteur vaut 0,8 : une longueur propre de 100 m correspond à 80 m dans le référentiel où elle se déplace.",
+        "L’interprétation historique de la contraction comme effet du mouvement absolu diffère de la mesure de longueur en relativité restreinte."
+      ],
+      [
+        "I.10",
+        "La règle se contracte également",
+        "Conséquence de l’hypothèse",
+        "Le modèle suppose que l’instrument de mesure participe à la modification du système. La comparaison locale avec les règles solidaires du mobile ne révèle donc pas un mouvement absolu.",
+        "Un passager mesure sa cabine avec un mètre au repos par rapport à lui.",
+        "Dans la relativité moderne, la longueur propre est la longueur mesurée dans le référentiel de repos de l’objet."
+      ],
+      [
+        "I.11",
+        "Pourquoi la contraction ne suffit pas",
+        "Mesure terrestre de c",
+        "Pour rendre compte dans le modèle de la mesure du temps d’un aller-retour lumineux, Bergson introduit aussi le ralentissement des horloges. La longueur corrigée et la mesure de durée doivent être compatibles.",
+        "Une horloge à l’origine suffit pour dater départ et retour, contrairement à un trajet simple.",
+        "La constance de la célérité ne s’explique pas en relativité restreinte par un mécanisme d’éther qui ralentirait les instruments."
+      ],
+      [
+        "I.12",
+        "Une modification générale des processus",
+        "Dilatation du temps",
+        "Bergson souligne que le ralentissement, tel que le modèle le décrit, ne serait pas une panne mécanique ; tous les processus susceptibles de servir d’horloge sont concernés.",
+        "À v = 0,6c, dix secondes de temps propre d’une horloge inertielle correspondent à 12,5 secondes coordonnées dans l’autre référentiel.",
+        "La dilatation physique est mesurable ; ce n’est ni le sentiment de lenteur ni une simple défaillance du cadran."
+      ]
+    ]
+  ],
+  [
+    "4 · Synchroniser des horloges éloignées",
+    [
+      [
+        "I.13",
+        "Deux événements au même lieu ou à distance",
+        "Introduction aux deux horloges",
+        "Il faut distinguer dater départ et retour avec une seule horloge, et dater départ et arrivée sur deux horloges différentes. Le second cas demande un accord entre les instruments.",
+        "Pour mesurer un trajet simple de lumière, l’émission et la réception sont relevées à deux endroits.",
+        "La lecture d’une horloge locale et l’attribution d’un temps coordonné à un événement distant sont deux opérations distinctes."
+      ],
+      [
+        "I.14",
+        "Le réglage par signaux",
+        "Synchronisation optique",
+        "On envoie un signal et on repère son retour ; on attribue à la réflexion la date médiane entre l’envoi et la réception, pour des horloges immobiles dans un même référentiel.",
+        "Envoi à 0 s, retour à 8 s : le signal réfléchi fixe la date de 4 s à distance.",
+        "La convention d’Einstein définit la synchronie dans un référentiel inertiel ; elle n’exige pas un repos absolu."
+      ],
+      [
+        "I.15",
+        "Le décalage dans le modèle privilégié",
+        "Calcul du décalage",
+        "L’observateur supposé immobile dans l’éther attribue des temps d’aller et retour inégaux. Il interprète le réglage symétrique du système mobile comme un décalage des zéros ; Bergson obtient le terme lv/c² pour une séparation propre l.",
+        "Avec l = deux secondes-lumière et v = 0,6c, le terme lv/c² vaut 1,2 s sur l’échelle utilisée dans cette construction.",
+        "C’est la description de l’observateur privilégié dans l’hypothèse reconstruite, pas la preuve d’une erreur des horloges mobiles."
+      ],
+      [
+        "I.16",
+        "Une rangée d’horloges",
+        "Dislocation des simultanéités",
+        "Le raisonnement devient systématique : le décalage croît selon la séparation longitudinale, de sorte que l’égalité des indications d’horloge n’a pas le même sens lorsqu’on change de cadre temporel.",
+        "Deux événements simultanés dans S et séparés de deux secondes-lumière donnent Δt′ = −1,5 s si S′ se déplace à 0,6c dans le sens positif.",
+        "La relativité de la simultanéité à distance ne renverse pas l’ordre causal des événements reliés par un signal subluminal."
+      ]
+    ]
+  ],
+  [
+    "5 · Les trois effets et le statut du modèle",
+    [
+      [
+        "I.17",
+        "Deux mesures complémentaires",
+        "Un seul cadran ou deux cadrans",
+        "Bergson fait converger le calcul sur un aller-retour et celui sur un trajet simple en utilisant les horloges réglées ensemble. L’hypothèse historique interprète leur accord comme la compensation de plusieurs effets.",
+        "Comparer la mesure de c par l’aller-retour à celle obtenue avec deux horloges synchronisées.",
+        "Cette compensation est une reconstruction dans le modèle d’éther ; elle ne prive pas les mesures locales de leur validité physique."
+      ],
+      [
+        "I.18",
+        "Les trois modifications récapitulées",
+        "Résumé numéroté",
+        "Le texte réunit contraction longitudinale, dilatation temporelle et décalage de synchronisation. Les trois sont nécessaires à son interprétation des transformations, non trois anomalies indépendantes.",
+        "Un même changement de référentiel affecte les mesures de longueur, de temps et de coïncidence à distance.",
+        "Ne pas confondre dilatation temporelle et désaccord de synchronisation : la première compare des durées, le second des dates assignées à distance."
+      ],
+      [
+        "I.19",
+        "Pierre et Paul",
+        "Dialogue de deux observateurs",
+        "Bergson distribue les points de vue dans le modèle : Pierre occupe par hypothèse le référentiel privilégié et Paul se déplace. Paul constate cependant que ses lois électromagnétiques conservent leur forme.",
+        "Un expérimentateur dans une cabine inertielle refait les expériences de son laboratoire sans avoir besoin d’un repos absolu.",
+        "La dissymétrie du récit est provisoire ; le chapitre II doit la confronter à la réciprocité einsteinienne."
+      ],
+      [
+        "I.20",
+        "Coordonnées et représentation du monde",
+        "Passage aux axes",
+        "La question devient mathématique : comment traduire les coordonnées d’un événement entre deux systèmes et construire une représentation cohérente ? Le modèle historique privilégie les axes de Pierre, alors que la formule elle-même ne l’exige pas.",
+        "Un même éclair peut être décrit par deux quadruplets (x,y,z,t).",
+        "Un événement ne se dédouble pas parce que ses coordonnées diffèrent."
+      ]
+    ]
+  ],
+  [
+    "6 · Transformations et transition vers Einstein",
+    [
+      [
+        "I.21",
+        "Les transformations de Lorentz",
+        "Équations (1)",
+        "Bergson rassemble la contraction, la dilatation et le réglage des horloges dans les équations x = γ(x′+vt′) et t = γ(t′+vx′/c²), pour des axes parallèles et des origines coïncidentes au départ ; y et z sont inchangés.",
+        "La présence de x′ dans la transformation de t montre que le temps coordonné dépend aussi de la position.",
+        "Ces équations sont les transformations inverses de la convention moderne S vers S′, et ne désignent pas un référentiel absolument immobile."
+      ],
+      [
+        "I.22",
+        "Composer des vitesses",
+        "Calcul suivant les équations (1)",
+        "Le rapport x/t d’un mouvement uniforme parallèle à l’axe devient (v+u′)/(1+vu′/c²). La composition galiléenne est retrouvée approximativement lorsque les deux vitesses sont petites devant c.",
+        "Deux vitesses de 0,6c dans le même sens donnent environ 0,882c, pas 1,2c.",
+        "La formule vaut ici pour des vitesses colinéaires ; le cas de la lumière conserve c."
+      ],
+      [
+        "I.23",
+        "Deux sens de transformation",
+        "Équations (2)",
+        "Résoudre les équations en sens inverse change le signe de v. Le même ensemble de relations permet ainsi de décrire le passage d’un référentiel à l’autre dans les deux directions.",
+        "En passant de S à S′, t′ = γ(t−vx/c²).",
+        "L’inversibilité est algébrique ; l’abandon d’un repos absolu requiert en plus le principe physique d’équivalence des référentiels inertiels."
+      ],
+      [
+        "I.24",
+        "Ce que le chapitre a réellement établi",
+        "Dernier paragraphe et note 7",
+        "Bergson a explicité les termes de la transformation dans un récit où des observateurs comparent leurs mesures. Il en prépare l’usage dans une discussion philosophique ultérieure ; il rappelle leur fonction générale dans les équations électromagnétiques.",
+        "Reformuler les calculs en se demandant lesquels nécessitent l’éther et lesquels demeurent dans le cadre relativiste.",
+        "N’attribuer ni son interprétation du temps aux résultats d’Einstein, ni la conclusion du chapitre III au premier chapitre."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationOneLabs=[
+  [
+    "Atelier 1 · Un résultat nul n’est pas une théorie",
+    "Pourquoi le résultat de Michelson–Morley met-il en difficulté le modèle classique, sans prouver seul toute la relativité ?",
+    "Les durées longitudinales et transversales prévues diffèrent pour v non nul, donc on attend une variation des franges. Ne pas l’observer met en cause ce faisceau d’hypothèses. La relativité restreinte établit plus généralement l’équivalence des référentiels inertiels et la constance de c."
+  ],
+  [
+    "Atelier 2 · Longueur propre et longueur mesurée",
+    "Une règle de longueur propre 100 m se déplace à 0,6c par rapport à S. Quelle est sa longueur dans S, et comment l’obtient-on ?",
+    "γ = 1,25 ; L = L₀/γ = 80 m. Mesurer les deux extrémités au même temps de S est indispensable. La règle au repos par rapport à son propre observateur conserve 100 m."
+  ],
+  [
+    "Atelier 3 · Temps propre",
+    "Une horloge inertielle se déplace à 0,6c dans S. Elle enregistre 10 s entre deux événements sur sa trajectoire. Quel intervalle temporel S leur attribue-t-il ?",
+    "Δt = γΔτ = 12,5 s. Δτ est le temps propre sur le trajet de l’horloge et Δt un temps coordonné du référentiel S. Rien n’impose à son porteur un sentiment subjectif de lenteur."
+  ],
+  [
+    "Atelier 4 · La date distante",
+    "Un signal part de A à 0 s et y revient à 8 s après réflexion sur B, immobile dans le même référentiel. Quelle date de réflexion associe-t-on à B ?",
+    "4 s avec la synchronisation d’Einstein. Cette attribution définit un temps coordonné entre points éloignés ; elle ne suppose pas une synchronisation valable dans tous les référentiels."
+  ],
+  [
+    "Atelier 5 · Simultanéité et causalité",
+    "Dans S, deux éclairs simultanés sont distants de deux secondes-lumière sur l’axe x. S′ se déplace à +0,6c. Calculer Δt′ et interpréter le résultat.",
+    "Δt′ = −γvΔx/c² = −1,5 s pour la différence second événement moins premier. Ce décalage concerne des événements séparés spatialement : il ne signifie pas qu’un effet précède sa cause."
+  ],
+  [
+    "Atelier 6 · Passer à la relativité complète",
+    "Que change le passage du récit Pierre–Paul à la théorie de 1905 ? À 0,6c, ajoutons une vitesse relative 0,6c dans le même sens.",
+    "Les référentiels inertiels sont équivalents ; aucun n’est physiquement au repos absolu. La composition donne 1,2c/1,36 ≈ 0,882c. La conservation de la forme des équations ne tranche pas à elle seule une question métaphysique sur la durée."
+  ]
+];
+  function bergsonDurationOnePanel(table,ext){
+    const src='https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_I';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-one-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire le chapitre I · Alcan, 1923')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-one-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-one-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-duration-one><summary>I · La demi-relativité — lecture suivie (24 moments)</summary><div class="bodytext"><p><b>Entrée :</b> Deux laboratoires en mouvement relatif décrivent les mêmes événements. Qu’est-ce qui demeure commun à leurs mesures, et qu’est-ce qui dépend du cadre choisi ? Bergson reconstruit tout d’abord une hypothèse historique, avant la relativité complète. Le présent chapitre prépare sa philosophie du temps ; il ne formule pas encore la théorie de la durée du chapitre III.</p><p>'+ext(src,'Lire le chapitre I · Alcan, 1923')+' (p. 1–31) · '+ext('https://sites.pitt.edu/~jdnorton/teaching/Einstein_graduate/pdfs/Einstein_STR_1905_English_reset.pdf','Einstein, 1905 · texte primaire, traduction anglaise, §§ 1–5')+'</p>'+table('Architecture argumentative du chapitre I',['Groupe','Moments','Opération'],[
+      ['1','I.1–4','Situer le problème et le détour historique.'],['2','I.5–8','Comprendre les trajets et le résultat expérimental.'],['3','I.9–12','Examiner la longueur et les horloges.'],['4','I.13–16','Construire la simultanéité à distance.'],['5','I.17–20','Relier les effets et les points de vue.'],['6','I.21–24','Lire les transformations et préparer le chapitre II.']
+    ],'data-a1-bergson-duration-one-frame')+table('Deux interprétations à distinguer',['Question','Modèle historique reconstruit','Relativité restreinte'],[
+      ['Repos','Éther et référentiel privilégié supposés.','Aucun référentiel inertiel privilégié.'],
+      ['Horloges','Décalage interprété à partir du temps privilégié.','Synchronisation relative au référentiel ; temps propre le long des trajectoires.'],
+      ['Transformations','Corrections interprétées depuis le repos absolu.','Relations entre coordonnées d’événements pour des référentiels inertiels équivalents.']
+    ],'data-a1-bergson-duration-one-model')+table('Les trois relations · repères physiques modernes',['Relation','Formule et conditions','Exemple'],[
+      ['Longueur','L = L₀/γ ; extrémités datées au même t dans S.','L₀ = 100 m, v = 0,6c : L = 80 m.'],
+      ['Temps','Δt = γΔτ ; deux événements sur une horloge inertielle.','Δτ = 10 s, v = 0,6c : Δt = 12,5 s.'],
+      ['Simultanéité','Δt′ = γ(Δt−vΔx/c²) ; axes alignés.','Δt = 0, Δx = 2 secondes-lumière, v = 0,6c : Δt′ = −1,5 s.']
+    ],'data-a1-bergson-duration-one-relation')+'<p>Notations : c désigne la vitesse de la lumière dans le vide ; v la vitesse relative ; γ = 1/√(1−v²/c²), pour |v| &lt; c. Ces exemples numériques sont des constructions pédagogiques d’Atlas, non des citations de Bergson. Ils explicitent la distinction entre la physique de la relativité et la question philosophique de la durée.</p><h4>Les six mouvements de l’argument</h4>'+bergsonDurationOneGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationOneLabs.map(lab).join('')+'<p><b>Raccord :</b> le passage entre durée et représentation symbolique rappelle l’Essai II ; l’argument de ce chapitre relève toutefois d’un problème physique différent. Le raccord à la multiplicité chez Deleuze (Le Bergsonisme IV) reste à collationner dans le texte original. Les 24 unités sont des repères éditoriaux, non les divisions de Bergson.</p></div></details>';
   }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : lecture suivie du chapitre I, sans confondre explication pédagogique des notions physiques et lecture de l’argument bergsonien.</p></div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre II, la réciprocité du mouvement et la relativité complète.</p>'+bergsonDurationOnePanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
