@@ -6082,7 +6082,7 @@
     "Comment articuler conscience, mémoire, effort et activité spirituelle ?",
     "Conscience, effort intellectuel, rêve, faux souvenir",
     "Le Bergsonisme II–III",
-    "Carte-mère · texte I approfondi (36 moments)",
+    "Carte-mère · textes I–II approfondis (72 moments)",
     "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle"
   ],
   [
@@ -13836,7 +13836,19 @@
     ["L’Énergie spirituelle","Matière et effort","La résistance du matériau peut stimuler la création.","La matérialisation d’une pensée la rend distincte et demande un travail qui peut transformer son auteur. Ne pas idéaliser la peine ou la souffrance.","I"],
     ["L’Énergie spirituelle","Joie et création","Bergson distingue la joie créatrice du plaisir conservateur.","La joie est un indice philosophique de réalisation créatrice dans cette conférence ; ce n’est ni un diagnostic émotionnel ni une garantie de valeur.","I"],
     ["L’Énergie spirituelle","Création de soi par soi","L’acte inventif peut transformer son auteur.","La personnalité s’enrichit dans l’effort effectif et l’action peut susciter chez autrui de nouvelles initiatives. Ne pas identifier d’emblée ce concept à la joie spinoziste ou au devenir deleuzien.","I"],
-    ["L’Énergie spirituelle","Probable et possible","Une hypothèse ouverte ne vaut pas démonstration.","Le dernier prolongement vers un éventuel au-delà est présenté comme simplement possible. La distinction marque une limite épistémique de l’argument.","I"]
+    ["L’Énergie spirituelle","Probable et possible","Une hypothèse ouverte ne vaut pas démonstration.","Le dernier prolongement vers un éventuel au-delà est présenté comme simplement possible. La distinction marque une limite épistémique de l’argument.","I"],
+    ["L’Énergie spirituelle","Solidarité psychophysiologique","Deux activités peuvent se modifier réciproquement sans que leur identité soit établie.","Bergson distingue les données de dépendance entre cerveau et conscience de l’équivalence intégrale qu’une doctrine peut leur attribuer.","II"],
+    ["L’Énergie spirituelle","Équivalence cérébral-mental","L’hypothèse d’une traduction complète de la pensée par le cérébral.","Le parallélisme rigoureux visé suppose une correspondance intégrale ; Bergson en critique la généralisation et en proposera l’examen logique au texte VII.","II"],
+    ["L’Énergie spirituelle","Parallélisme psychophysiologique","La correspondance systématique de deux séries psychique et corporelle.","Le terme est discuté historiquement chez Descartes, Spinoza et Leibniz dans la conférence ; ne pas attribuer une doctrine unique à ces philosophes.","II"],
+    ["L’Énergie spirituelle","Épiphénoménisme","La conscience serait un effet sans efficacité propre.","Bergson expose cette version matérialiste afin de la critiquer ; elle ne représente pas toutes les formes de matérialisme.","II"],
+    ["L’Énergie spirituelle","Double observation","Confronter l’expérience intérieure aux observations extérieures.","Les hypothèses doivent être corrigées par les faits psychologiques et physiologiques ; l’observation interne n’est pas une preuve indépendante de l’organisation du cerveau.","II"],
+    ["L’Énergie spirituelle","Pantomime cérébrale","Les mouvements esquissés traduiraient une partie de la pensée.","Le cerveau est pensé comme accompagnement moteur et moyen d’extériorisation ; cette formule appartient à l’hypothèse bergsonienne historique.","II"],
+    ["L’Énergie spirituelle","Direction de pensée","Penser n’est pas additionner des idées fixes.","Bergson décrit une dynamique intérieure que les états isolés ne reconstituent pas. Les directions peuvent correspondre selon lui à des gestes en préparation.","II"],
+    ["L’Énergie spirituelle","Rythme de la pensée","La manière dont une phrase fait avancer le sens.","Le rythme articule le mouvement intellectuel selon Bergson ; il ne se réduit pas aux sonorités. Ne pas assimiler d’emblée cette notion à la logique de la sensation de Deleuze.","II"],
+    ["L’Énergie spirituelle","Attention à la vie","Orienter l’activité mentale vers les exigences présentes.","La conscience adapte son rapport au passé à l’action en cours ; Bergson attribue au cerveau une fonction de sélection. Cette attribution ne constitue pas une description neuroscientifique établie.","II"],
+    ["L’Énergie spirituelle","Conservation et rappel","Un souvenir inaccessible n’est pas forcément détruit.","Bergson utilise la distinction pour défendre la conservation du passé dans l’esprit ; la distinction elle-même ne démontre pas sa conception de la mémoire.","II"],
+    ["L’Énergie spirituelle","Mimabilité du mot","L’aisance de l’esquisse motrice serait variable selon les mots.","Bergson interprète historiquement des difficultés verbales selon la possibilité de mimer une action. Cette théorie ne doit pas servir de règle clinique.","II"],
+    ["L’Énergie spirituelle","Survivance et immortalité","Continuer d’exister un temps n’est pas exister éternellement.","Bergson distingue ces deux hypothèses ; la conférence ne prouve ni l’une ni l’autre.","II"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -15415,7 +15427,7 @@
     "31",
     "La dépendance du psychique à l’égard du cerveau suffit-elle à établir leur équivalence ?",
     "Distinguer ce que montre l’expérience de ce que présupposent les doctrines.",
-    "Orientation · à approfondir",
+    "Lecture suivie · 36 moments",
     "Chapitre_II"
   ],
   [
@@ -15896,6 +15908,459 @@
     "I.36"
   ]
 ];
+
+  // V10.182 — L’Âme et le corps, conférence II.
+  const bergsonEnergyBodyGroups=[
+  [
+    "1 · Les apparences et les deux thèses",
+    [
+      [
+        "II.1",
+        "Étudier le rapport avant les essences",
+        "Ouverture, deux rapports à distinguer.",
+        "Bergson délimite son objet : examiner ce que l’expérience révèle de la relation entre le corps et la conscience, sans prétendre définir exhaustivement la nature de l’un et de l’autre.",
+        "On peut étudier comment une inscription rend une pensée communicable sans définir la nature entière de la pensée.",
+        "Dissocier l’enquête sur une relation d’une déduction à partir de deux substances."
+      ],
+      [
+        "II.2",
+        "Mouvements subis et mouvements voulus",
+        "Le témoignage de l’expérience ordinaire.",
+        "Au mouvement mécanique que le corps reçoit, Bergson oppose l’expérience d’un geste volontaire dont la direction paraît pouvoir être inventée.",
+        "Être poussé malgré soi n’est pas choisir de se déplacer.",
+        "Le sentiment d’initiative est un phénomène à expliquer, non une démonstration immédiate du libre arbitre."
+      ],
+      [
+        "II.3",
+        "Débordement spatial apparent",
+        "La perception à distance.",
+        "Notre pouvoir perceptif atteint des objets situés hors des limites corporelles ; le corps et son champ perceptif n’ont donc pas la même extension dans l’expérience.",
+        "Voir un arbre éloigné et saisir un chemin possible vers lui.",
+        "La distance de l’objet perçu ne prouve pas une conscience spatialement indépendante du cerveau."
+      ],
+      [
+        "II.4",
+        "Débordement temporel apparent",
+        "Le passé conservé dans la conscience.",
+        "Bergson distingue la trace présente, qui doit être interprétée, de la continuité vécue du passé avec le présent.",
+        "Une lettre ancienne n’est un souvenir de son auteur que pour quelqu’un qui en comprend la signification.",
+        "Ne pas assimiler toute trace physique à un souvenir conscient ; ne pas en conclure que les traces neurales sont inexistantes."
+      ],
+      [
+        "II.5",
+        "Création de soi dans l’acte",
+        "La volonté transforme aussi la personne.",
+        "L’action volontaire réorganise des capacités acquises dans une direction inédite ; ses effets modifient à leur tour la personnalité de l’agent.",
+        "Une décision difficile change progressivement nos façons d’agir.",
+        "L’indétermination de l’action reste une thèse bergsonienne, non la simple ignorance d’une cause."
+      ],
+      [
+        "II.6",
+        "Le défi matérialiste",
+        "Discours adverse reconstruit par Bergson.",
+        "Les altérations corporelles, les lésions et les localisations fonctionnelles montrent une dépendance ; le matérialiste décrit ensuite la conscience comme un résultat du fonctionnement cérébral.",
+        "Un changement cérébral peut affecter le langage ou le souvenir.",
+        "La dépendance fonctionnelle est une donnée distincte de l’ensemble des interprétations matérialistes possibles."
+      ]
+    ]
+  ],
+  [
+    "2 · Solidarité, équivalence et méthode",
+    [
+      [
+        "II.7",
+        "Le cerveau intégralement lisible ?",
+        "Le dictionnaire cérébral hypothétique.",
+        "Bergson expose la prétention à traduire intégralement une configuration cérébrale en état mental. La conscience pourrait alors être tenue pour un effet sans efficacité propre.",
+        "Une description parfaite des mouvements du corps serait supposée restituer tout ce qui est vécu.",
+        "L’épiphénoménisme et l’équivalence sont des thèses particulières ; ne pas les attribuer à toute neuroscience."
+      ],
+      [
+        "II.8",
+        "L’épreuve de vérification",
+        "Distinction science et construction métaphysique.",
+        "Bergson demande si le dictionnaire intégral invoqué est effectivement établi par les observations dont on dispose à son époque.",
+        "Un programme d’enquête ne signifie pas que son résultat est déjà obtenu.",
+        "L’absence de démonstration en 1912 ne garantit ni la vérité de l’alternative bergsonienne ni l’impossibilité de progrès scientifique."
+      ],
+      [
+        "II.9",
+        "La conservation de l’énergie",
+        "Parenthèse sur le mouvement volontaire.",
+        "Il conteste l’usage de la conservation de l’énergie comme preuve préalable contre la liberté et reprend le modèle d’une énergie matérielle mobilisée par l’action.",
+        "Une action mobilise une énergie disponible ; son orientation constitue le problème philosophique.",
+        "Ni violation de la conservation de l’énergie, ni énergie immatérielle mesurable ne sont établies par cet argument."
+      ],
+      [
+        "II.10",
+        "Solidarité n’est pas équivalence",
+        "Analogie du vêtement et de son support.",
+        "L’altération d’un terme peut affecter un autre sans que leurs caractéristiques correspondent point par point ; l’analogie illustre la distinction logique entre dépendance et identité.",
+        "Un document affiché dépend du dispositif qui le rend lisible ; l’effet d’une panne ne suffit pas à définir le contenu.",
+        "L’analogie ne prouve pas que le cerveau soit seulement un support de la conscience."
+      ],
+      [
+        "II.11",
+        "L’aller-retour entre expérience intérieure et extérieure",
+        "Programme de recherche.",
+        "L’observation de l’expérience vécue suggère une hypothèse ; les données psychologiques et pathologiques doivent la corriger, permettant de reprendre l’observation intérieure.",
+        "Une description du rappel d’un mot est révisée au contact d’observations de troubles du langage.",
+        "L’introspection seule ne tranche pas un mécanisme neural ; elle peut orienter une question."
+      ],
+      [
+        "II.12",
+        "La règle de recherche et la thèse sur l’être",
+        "Critique de la généralisation des méthodes.",
+        "Pour Bergson, le physiologiste peut chercher des relations cérébrales aussi étendues que possible sans avoir pour autant démontré que le mental se réduit à ces relations.",
+        "Explorer systématiquement les corrélats d’une perception est légitime indépendamment d’une position métaphysique.",
+        "Une hypothèse de travail féconde n’est pas une ontologie définitivement établie."
+      ]
+    ]
+  ],
+  [
+    "3 · Généalogie du parallélisme et proposition alternative",
+    [
+      [
+        "II.13",
+        "La mécanique comme horizon historique",
+        "Retour aux sciences modernes.",
+        "Bergson relie la formation du parallélisme au succès des modèles mécaniques du XVIIe siècle qui ont proposé une image mathématisable de la nature.",
+        "Une loi de mouvement peut rendre un phénomène prévisible ; l’étendre à toute pensée est une autre démarche.",
+        "Généalogie de Bergson, pas histoire exhaustive des sciences ou de la philosophie."
+      ],
+      [
+        "II.14",
+        "Descartes, Spinoza et Leibniz",
+        "Différentes formes du problème âme-corps.",
+        "Bergson attribue à Descartes une place pour la volonté et décrit chez Spinoza et Leibniz des correspondances systématiques entre corps et esprit, sans simple subordination de l’un à l’autre.",
+        "Comparer une articulation entre deux attributs chez Spinoza à la coordination de séries chez Leibniz en posant la question de leurs principes propres.",
+        "Ne pas identifier leurs doctrines entre elles ni à l’épiphénoménisme. Raccords originaux déjà étudiés pour Spinoza ; Leibniz et Descartes restent à confronter précisément."
+      ],
+      [
+        "II.15",
+        "La reprise matérialiste",
+        "Transformation historique selon Bergson.",
+        "Il décrit comment certains héritiers de la métaphysique cartésienne ramènent la vie mentale à un aspect du fonctionnement corporel et comment ce modèle nourrit des enquêtes physiologiques.",
+        "Une relation réciproque peut être réinterprétée comme dépendance à sens unique.",
+        "La généalogie d’une hypothèse n’est pas à elle seule une réfutation de sa vérité."
+      ],
+      [
+        "II.16",
+        "La proposition provisoire",
+        "Du débat d’origine à l’expérience.",
+        "Bergson propose de rechercher ce que le cérébral exprime du mental : les tendances à l’action plutôt qu’une traduction de tout le vécu.",
+        "Une même attitude corporelle peut accompagner plusieurs intentions différentes.",
+        "Cette observation n’établit pas à elle seule que deux états cérébraux complets puissent correspondre à deux états mentaux."
+      ],
+      [
+        "II.17",
+        "La scène muette",
+        "Analogie entre gestes et texte joué.",
+        "Le mouvement visible des acteurs traduit certaines articulations d’une pièce sans en expliciter toute la teneur. L’analogie fait comprendre l’asymétrie postulée.",
+        "Un spectateur qui ne connaît pas la langue peut lire des gestes mais manquer l’argument du dialogue.",
+        "Une illustration de l’hypothèse, non la preuve expérimentale de l’insuffisance cérébrale."
+      ],
+      [
+        "II.18",
+        "Le cadre et les tableaux possibles",
+        "La correspondance partielle contraint sans épuiser.",
+        "Dans le modèle bergsonien, l’état cérébral circonscrit des attitudes et des conduites compatibles avec plusieurs pensées ; il ne signifie donc pas arbitrairement n’importe quel vécu.",
+        "Un cadre impose une dimension à la peinture sans imposer son sujet.",
+        "L’indépendance déduite par Bergson dépend de cette prémisse contestable ; l’analogie ne démontre pas la sous-détermination cérébrale."
+      ]
+    ]
+  ],
+  [
+    "4 · Pensée en mouvement et attention à la vie",
+    [
+      [
+        "II.19",
+        "Préparer une conduite",
+        "Percevoir et vouloir.",
+        "Bergson attribue au système nerveux la préparation et la sélection de conduites possibles, sans réduire la perception vécue ou le choix à leur réalisation motrice.",
+        "Un contact avec un objet offre plusieurs conduites envisageables avant la réponse.",
+        "Les descriptions cérébrales de 1912 sont historiques, non un modèle complet des fonctions neurales."
+      ],
+      [
+        "II.20",
+        "Parole intérieure et pensée",
+        "Articulation esquissée.",
+        "Même sans parler effectivement, nous pouvons être disposés à articuler des mots ; Bergson distingue cet accompagnement moteur de la pensée dans son développement.",
+        "Préparer une réplique silencieusement et parfois renoncer à la formuler.",
+        "La pensée n’est pas toujours verbale ; ne pas traiter le mouvement esquissé comme sa seule composante."
+      ],
+      [
+        "II.21",
+        "L’idée séparée et le mouvement de pensée",
+        "Critique de la reconstruction par états.",
+        "Des idées élémentaires juxtaposées ne restituent pas, selon Bergson, le mouvement qui les organise et transforme leur sens dans une phrase.",
+        "Connaître les mots d’une proposition ne suffit pas à reconstruire sa signification dans le contexte.",
+        "Ne pas nier la valeur de l’analyse conceptuelle ; distinguer analyse et processus analysé."
+      ],
+      [
+        "II.22",
+        "Rythme et direction du discours",
+        "L’art d’écrire comme exemple.",
+        "Les articulations d’une phrase rendent sensibles les inflexions d’une pensée ; sa composition fait plus que transmettre des définitions séparées.",
+        "Une virgule ou une transition transforme la manière dont le lecteur comprend le développement.",
+        "Rythme du sens et agrément sonore ne sont pas la même chose."
+      ],
+      [
+        "II.23",
+        "Pantomime cérébrale",
+        "Métaphore du chef d’orchestre.",
+        "Bergson comprend le cerveau comme préparation des mouvements dans lesquels la pensée pourrait s’exprimer ; le geste directeur ne reproduit pas tout le contenu auquel il contribue.",
+        "Le geste qui organise un ensemble musical ne contient pas à lui seul ce que jouent les musiciens.",
+        "Il s’agit d’une métaphore philosophique et d’une thèse historique, non d’une négation des contributions cérébrales à la pensée."
+      ],
+      [
+        "II.24",
+        "Attention à la vie et désajustement",
+        "Lien entre sélection motrice et réalité pratique.",
+        "Le cerveau, dans ce modèle, ajuste l’esprit aux circonstances concrètes ; Bergson lit certaines atteintes psychiatriques comme un trouble de cet ajustement.",
+        "Une pensée cohérente en elle-même peut être mal adaptée à la situation.",
+        "L’analogie ne constitue pas un diagnostic ni une explication clinique actuelle des troubles psychiques."
+      ]
+    ]
+  ],
+  [
+    "5 · L’épreuve de la mémoire des mots",
+    [
+      [
+        "II.25",
+        "Choisir un cas qui semble contredire l’hypothèse",
+        "Passage de la critique à une épreuve empirique.",
+        "La mémoire verbale et les localisations associées aux aphasies forment, pour Bergson, un terrain privilégié car elles semblent favoriser la thèse qu’il critique.",
+        "Une théorie doit affronter les observations qui paraissent lui être le moins favorables.",
+        "Ce choix méthodologique ne remplace ni une revue clinique complète ni un protocole expérimental contemporain."
+      ],
+      [
+        "II.26",
+        "La limite de l’image de l’enregistrement",
+        "Variabilité perceptive et reconnaissance.",
+        "Bergson remarque que les perceptions successives d’un objet ou d’un même mot diffèrent physiquement, alors que nous les reconnaissons comme relativement stables.",
+        "On reconnaît un prénom prononcé à différentes vitesses et avec différents accents.",
+        "Cela met en difficulté un modèle de copie brute, pas toutes les théories de la mémoire cérébrale distribuée ou reconstructive."
+      ],
+      [
+        "II.27",
+        "Perte ou impossibilité de rappel",
+        "Réapparition de mots après une difficulté.",
+        "Le retour occasionnel d’un mot apparemment perdu motive chez Bergson la distinction entre la conservation du souvenir et l’accès à celui-ci.",
+        "Un mot vient spontanément après avoir été longuement cherché.",
+        "La récupération d’un souvenir indique la complexité de l’accès ; elle ne prouve pas un lieu de conservation extracérébral."
+      ],
+      [
+        "II.28",
+        "Précision et mouvement préparatoire",
+        "L’effort pour retrouver un nom.",
+        "Bergson décrit une recherche qui passe par des esquisses articulatoires susceptibles d’aider un rappel ; le corps prépare l’insertion du souvenir dans la situation.",
+        "Essayer silencieusement plusieurs débuts d’un nom que l’on ne retrouve pas.",
+        "Le phénomène du mot sur le bout de la langue ne valide pas à lui seul sa théorie de la mémoire."
+      ],
+      [
+        "II.29",
+        "L’ordre historique de disparition des mots",
+        "Hypothèse dégagée de l’aphasie progressive.",
+        "Le texte rapporte une hiérarchie de difficulté entre catégories grammaticales et rejette une interprétation en couches de souvenirs détruites successivement.",
+        "Le rappel d’un nom singulier et celui d’un verbe familier peuvent présenter des difficultés différentes.",
+        "La séquence alléguée par Bergson n’est pas une règle actuelle universelle des aphasies."
+      ],
+      [
+        "II.30",
+        "La mimabilité des verbes",
+        "Interprétation du contraste grammatical.",
+        "Il propose que l’acte désigné par un verbe puisse être esquissé plus directement que les attributs ou les noms, ce qui ferait varier les exigences motrices du rappel.",
+        "Mimer marcher est en général plus direct que mimer une personne singulière.",
+        "La mimabilité n’explique pas toutes les difficultés linguistiques ; cette interprétation historique n’est pas un diagnostic."
+      ]
+    ]
+  ],
+  [
+    "6 · Conservation, sélection et hypothèse de survivance",
+    [
+      [
+        "II.31",
+        "Le mauvais usage du lieu",
+        "Question de la conservation des souvenirs.",
+        "Bergson conteste que tout ce qui dure doive être assimilé à un objet placé dans un contenant. La question de la localisation lui paraît transporter indûment une catégorie spatiale dans l’ordre du vécu.",
+        "Le sens d’une phrase ne se trouve pas comme une feuille dans un tiroir.",
+        "La critique du contenant imaginaire ne réfute pas la possibilité d’un substrat ou de mécanismes neuraux."
+      ],
+      [
+        "II.32",
+        "La phrase comme durée",
+        "Conservation des éléments déjà prononcés.",
+        "Pour comprendre une phrase, les éléments précédents doivent encore contribuer au sens présent. Une succession de points indépendants ne rendrait pas compte de cette unité.",
+        "Entendre la fin d’une phrase sans perdre ce que son début annonçait.",
+        "La rétention immédiate qui rend le sens possible n’équivaut pas à une mémoire exhaustive de tous les événements vécus."
+      ],
+      [
+        "II.33",
+        "L’extrapolation vers la survivance du passé",
+        "Élargissement du présent vécu.",
+        "Bergson prolonge l’exemple de la phrase vers l’hypothèse selon laquelle le passé de la personne demeure intégralement dans la continuité de la conscience.",
+        "Une histoire vécue peut transformer la manière d’aborder une situation sans être explicitement récitée.",
+        "La conservation intégrale du passé constitue une thèse métaphysique, non une conséquence démontrée de la rétention des syllabes."
+      ],
+      [
+        "II.34",
+        "Sélection et oubli utile",
+        "Le dispositif de l’attention pratique.",
+        "Le cerveau, selon Bergson, limite le champ de la mémoire à ce qui peut aider l’action. L’oubli apparent et la sélection efficace cessent alors d’être une simple suppression de contenus.",
+        "Préparer une intervention exige de ne retenir qu’une partie des souvenirs pertinents.",
+        "La sélection pratique est une idée féconde ; son identification à un filtrage d’une mémoire intégralement indépendante du cerveau demeure hypothétique."
+      ],
+      [
+        "II.35",
+        "Survivance et immortalité",
+        "La dernière question de la conférence.",
+        "Bergson distingue la continuation de la conscience pendant une durée finie, qu’il voudrait considérer empiriquement, de l’immortalité qui excède toute expérience temporellement limitée.",
+        "Une durée prolongée, même observée, ne suffirait jamais à établir une durée sans fin.",
+        "Aucune survivance après la mort n’est démontrée par le texte."
+      ],
+      [
+        "II.36",
+        "Le choix d’une philosophie perfectible",
+        "Conclusion et statut des inférences.",
+        "L’auteur estime que son hypothèse rendrait la survivance plus vraisemblable, puis privilégie l’enquête corrigible face aux constructions définitives. Il faut cependant distinguer son argument conditionnel et sa conclusion souhaitée.",
+        "Une proposition ne peut être rendue vraie en transférant simplement l’obligation de preuve à son contradicteur.",
+        "La charge de la preuve demeure attachée aux affirmations positives ; les prémisses bergsoniennes ne sont pas établies par la conférence."
+      ]
+    ]
+  ]
+];
+  const bergsonEnergyBodyLabs=[
+  [
+    "Dépendance, correspondance et identité",
+    "Si une atteinte d’un organe modifie une fonction, quelles conclusions sont déjà légitimes et lesquelles demandent un argument supplémentaire ?",
+    "Une relation de dépendance est établie dans les conditions considérées. Une identité, une équivalence complète ou l’indépendance du reste ne s’ensuivent pas logiquement."
+  ],
+  [
+    "Méthode et métaphysique",
+    "Pourquoi une recherche systématique des corrélats cérébraux n’est-elle pas identique à une preuve du parallélisme intégral ?",
+    "La recherche emploie une méthode extérieure pour découvrir les relations ; le parallélisme intégral affirme que la totalité de chaque état mental correspond au cérébral. Ce résultat demande des arguments et des observations."
+  ],
+  [
+    "La scène muette",
+    "Que permet de comprendre l’image des gestes des acteurs sans leur dialogue ? Que ne permet-elle pas de conclure ?",
+    "Elle illustre l’idée d’une traduction expressive partielle. Elle ne démontre pas que l’activité du cerveau est effectivement limitée de cette façon."
+  ],
+  [
+    "Parallélisme et Spinoza",
+    "Pourquoi ne faut-il pas traduire la relation des attributs spinozistes en une simple production de l’esprit par le cerveau ?",
+    "Dans la lecture déjà établie de l’Éthique II, pensée et étendue s’expriment selon leur ordre propre ; l’idée n’est pas un effet ajouté au corps. Bergson propose une autre relation. La confrontation ne vaut pas identité des doctrines."
+  ],
+  [
+    "Les mots et le rythme",
+    "Pourquoi connaître les définitions de chaque mot ne restitue-t-il pas nécessairement le sens d’une phrase ?",
+    "La position, la syntaxe, les attentes et les inflexions de l’ensemble transforment la portée des termes ; Bergson y lit une pensée en mouvement. Il n’en résulte pas que l’analyse soit inutile."
+  ],
+  [
+    "Aphasie et mémoire",
+    "Le retour d’un mot qu’une personne ne parvenait plus à prononcer démontre-t-il qu’il ne peut pas être conservé par le cerveau ?",
+    "Non. Il oblige à distinguer disponibilité et accès, mais des processus cérébraux complexes peuvent également rendre compte de cette distinction. L’interprétation du texte reste une hypothèse."
+  ],
+  [
+    "Le présent et la totalité du passé",
+    "Pourquoi la continuité d’une phrase n’établit-elle pas logiquement la conservation de tout ce qu’une personne a vécu ?",
+    "La première relève d’une expérience immédiate ; la seconde étend cette structure à toute la vie. Cette extrapolation doit être identifiée et discutée."
+  ],
+  [
+    "Survie ou immortalité",
+    "Une preuve de survivance pour une durée limitée établirait-elle l’immortalité ? Et la conférence en apporte-t-elle une ?",
+    "Non dans les deux cas. Une durée limitée ne prouve pas une durée infinie, et la conférence ne contient pas de démonstration expérimentale d’une survivance."
+  ]
+];
+  const bergsonEnergyBodyRepers=[
+  [
+    "Témoignage ordinaire sur corps et esprit",
+    "II.1–5"
+  ],
+  [
+    "Position matérialiste exposée",
+    "II.6–7"
+  ],
+  [
+    "Insuffisance des déductions",
+    "II.8–9"
+  ],
+  [
+    "Origines philosophiques du parallélisme",
+    "II.12–15"
+  ],
+  [
+    "Portée de l’expérience et méthode",
+    "II.10–12, II.25"
+  ],
+  [
+    "Hypothèse d’une fonction sélective",
+    "II.16–19"
+  ],
+  [
+    "Pensée et accompagnement moteur",
+    "II.20–23"
+  ],
+  [
+    "Ajustement pratique de l’esprit",
+    "II.24, II.34"
+  ],
+  [
+    "Désajustement et troubles",
+    "II.24"
+  ],
+  [
+    "Mémoire du langage",
+    "II.25–30"
+  ],
+  [
+    "Conservation et continuité temporelle",
+    "II.31–34"
+  ],
+  [
+    "Question de la survivance",
+    "II.35–36"
+  ]
+];
+  function bergsonEnergyBodyPanel(ext,table){
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-energy-body-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Chapitre_II','Lire la conférence II · Alcan, 1919')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-energy-body-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-energy-body-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    const relations=table('Dépendance, équivalence, identité : trois niveaux distincts',['Thèse','Ce qu’elle implique','Statut dans l’argument'],[
+      ['Solidarité','Le fonctionnement corporel et la vie mentale sont liés.','Point de départ commun ; les relations cérébrales et mentales sont réelles.'],
+      ['Équivalence intégrale','Une description cérébrale complète déterminerait intégralement le vécu correspondant.','Thèse visée par la critique ; la solidarité seule ne la démontre pas.'],
+      ['Identité / réduction','Le mental serait identique au cérébral ou intégralement explicable par lui.','Autre thèse métaphysique, à distinguer du parallélisme non réducteur.'],
+      ['Hypothèse bergsonienne','L’activité cérébrale exprimerait surtout ce qui peut se prolonger en action.','Proposition à discuter, non équivalent d’une preuve d’indépendance.']
+    ],'data-a1-bergson-energy-body-relations');
+    const history=table('Les rapprochements historiques à contrôler',['Penseur ou ensemble','Position rapportée ou comparaison','Précaution'],[
+      ['Descartes','Bergson lui attribue une place réservée à la volonté.','Vérifier Méditations et Passions de l’âme : ne pas réduire son dualisme à un parallélisme strict.'],
+      ['Spinoza','La relation des attributs ne fait pas de la pensée un reflet produit par le corps.','Raccord Éthique II, propositions 6–7, et III, proposition 2 : distinguer l’immanence spinoziste et le modèle bergsonien.'],
+      ['Leibniz','Bergson évoque la coordination de l’âme et du corps sans réduction à un effet.','À approfondir dans les textes de Leibniz ; ne pas assimiler harmonie préétablie et identité des attributs.'],
+      ['Héritiers matérialistes','Bergson reconstruit une transformation des postulats mécanistes vers l’épiphénoménisme.','La généalogie de Bergson reste à confronter à l’histoire des sciences ; elle ne réfute pas toutes les positions matérialistes.']
+    ],'data-a1-bergson-energy-body-history');
+    const metaphors=table('Les analogies : à quoi servent-elles ?',['Image chez Bergson','Idée illustrée','Ce qu’elle ne démontre pas'],[
+      ['Vêtement et support','La solidarité ne signifie pas l’identité.','Que le cerveau ne soit qu’un support.'],
+      ['Scène vue sans dialogue','Une expression motrice pourrait traduire seulement une partie du vécu.','Qu’un état cérébral complet ne détermine pas une pensée.'],
+      ['Cadre et peinture','Correspondance partielle et pluralité de contenus possibles.','Que l’indépendance cérébrale soit mesurée.'],
+      ['Chef d’orchestre et symphonie','Le geste règle et exprime sans contenir toute la richesse de la musique.','Que le cerveau n’ait aucun rôle dans la production de la pensée.'],
+      ['Phrase dans la durée','Le passé immédiat contribue à l’unité vécue du présent.','La conservation intégrale du passé ou la survivance après la mort.']
+    ],'data-a1-bergson-energy-body-metaphors');
+    const memory=table('Mémoire des mots : de l’observation à l’interprétation',['Phénomène','Interprétation bergsonienne','Autres possibilités / limite'],[
+      ['Reconnaissance malgré la variation des sons','Le souvenir n’est pas une copie brute de la sensation.','Cela ne contredit pas une mémoire cérébrale reconstructive.'],
+      ['Réapparition d’un mot difficile à retrouver','La difficulté peut concerner le rappel plutôt que la perte définitive.','La disponibilité et l’accès peuvent relever de processus neuraux distincts.'],
+      ['Esquisses articulatoires','Des mouvements peuvent préparer le rappel.','Hypothèse à distinguer d’un mécanisme prouvé en tous les cas.'],
+      ['Difficultés différentielles selon les catégories de mots','La mimabilité de l’action expliquerait leur résistance.','Schéma historique ; pas d’ordre universel ni de règle clinique.']
+    ],'data-a1-bergson-energy-body-memory');
+    const status=table('De la mémoire à la question de la survivance',['Pas argumentatif','Degré de justification'],[
+      ['Continuité du sens dans la phrase','Point de départ phénoménologique : le passé immédiat contribue au sens présent.'],
+      ['Conservation du passé entier','Généralisation métaphysique de Bergson, à distinguer du constat de départ.'],
+      ['Cerveau comme filtre pratique','Hypothèse interprétative du rôle du cerveau, non vérité neuroscientifique acquise.'],
+      ['Survivance après la mort','Conjecture non établie, dont la plausibilité est conditionnelle à des prémisses contestées.'],
+      ['Immortalité','Une expérience finie ne démontre pas une durée sans fin ; aucune preuve n’est apportée.']
+    ],'data-a1-bergson-energy-body-status');
+    return '<div data-a1-bergson-energy-body><h4>Découvrir · être lié n’est pas être identique</h4><p>Quand vous cherchez un mot familier et qu’il vous échappe momentanément, il importe de distinguer difficulté de rappel et disparition définitive. Bergson déplace ainsi la question du rapport entre mémoire et cerveau. En revanche, la différence entre perdre et ne pas pouvoir rappeler ne démontre pas que le souvenir soit indépendant du cerveau.</p><p><b>Source :</b> conférence donnée à Foi et Vie le 28 avril 1912, publiée dans le volume collectif Le Matérialisme actuel, reprise dans Alcan 1919, p. 31–63. '+ext('Chapitre_II','Lire le texte original · Alcan, 1919, p. 31–63')+'</p>'+table('Les 12 repères du sommaire de Bergson · reformulés',['Thème','Moments Atlas'],bergsonEnergyBodyRepers,'data-a1-bergson-energy-body-repers')+relations+history+'<h4>Assimiler · 36 moments argumentatifs</h4>'+bergsonEnergyBodyGroups.map(group).join('')+metaphors+memory+status+'<h4>Approfondir · 8 ateliers corrigés</h4>'+bergsonEnergyBodyLabs.map(lab).join('')+'<p><b>Raccords internes :</b> '+bergsonLink('author-spinoza','Spinoza · Éthique et relation corps-esprit')+' · '+bergsonLink('author-leibniz','Leibniz · coordination et expression')+' · '+bergsonLink('work-bergson','Le Bergsonisme · mémoire et actualisation')+'. Le rapprochement avec Spinoza s’appuie sur le dossier déjà travaillé. Les doctrines originales de Descartes et Leibniz et les textes de Deleuze devront être confrontés à ces formulations lors de la passe transversale. Le texte II renvoie lui-même aux chapitres I–III de Matière et mémoire et annonce le problème du dernier essai du recueil.</p><p>Les divisions II.1–36 et exemples Atlas sont éditoriaux ; les 12 repères suivent le sommaire original sans constituer des sections numérotées. Lecture argumentative, non collation exhaustive. Les affirmations sur les mécanismes cérébraux, les aphasies, l’énergie physique et la survivance appartiennent à leur contexte philosophique et historique ; elles ne sont ni des preuves cliniques actuelles ni une démonstration de la survie de l’esprit.</p></div>';
+  }
+
   function bergsonEnergyPanel(){
     const base=bergsonCorpus[4][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
@@ -15927,7 +16392,7 @@
       ['Conjecture finale','Continuation possible de la personnalité après la mort.','Simple possibilité chez Bergson ; aucun fait de survivance démontré.']
     ],'data-a1-bergson-energy-life-status');
     const first='<div data-a1-bergson-energy-life><h4>Découvrir · un présent qui prépare l’avenir</h4><p>Lorsque vous improvisez, votre conscience ne fabrique pas une réponse à partir d’un instant vide : l’expérience de ce que vous avez vécu se prolonge dans votre attention à ce qui peut arriver. La conférence essaie de comprendre ce rapport entre mémoire, choix et création, puis le prolonge vers la vie, la morale et la société.</p><p><b>Source :</b> conférence Huxley du 29 mai 1911, reprise et développée en français dans l’édition Alcan 1919, p. 1–29. '+ext('Chapitre_I','Lire le texte original · Alcan, 1919, p. 1–29')+'</p>'+table('Les 17 repères du sommaire de Bergson · reformulés',['Thème','Moments Atlas'],bergsonEnergyLifeRepers,'data-a1-bergson-energy-life-repers')+convergence+choices+'<h4>Assimiler · 36 moments argumentatifs</h4>'+bergsonEnergyLifeGroups.map(group).join('')+matter+status+'<h4>Approfondir · 8 ateliers corrigés</h4>'+bergsonEnergyLifeLabs.map(lab).join('')+'<p>Les divisions I.1–36 et les exemples pédagogiques sont des reconstructions Atlas. Les 17 repères suivent le sommaire original ; ils ne sont pas 17 sections numérotées par Bergson. Lecture des passages structurants, non annotation exhaustive. Les formulations sur le cerveau, la biologie et la survivance sont historiques ou hypothétiques, non des conclusions scientifiques actuelles.</p></div>';
-    return '<div data-a1-bergson-energy><h4>Carte-mère · sept essais et conférences</h4><p>L’avant-propos présente ce premier volume comme un recueil de recherches sur des problèmes psychologiques et philosophiques déterminés, distinct du volume de méthode. C’est une constellation de problèmes, non sept étapes d’une démonstration unique. '+ext('Avant-propos','Lire l’avant-propos · Alcan, 1919')+'</p>'+table('Architecture du recueil · pagination de l’édition Alcan 1919',['Texte','Titre','Page initiale','Question','État'],bergsonEnergyMap.map(r=>[r[0],r[1],r[2],r[3],r[5]]),'data-a1-bergson-energy-map')+bergsonEnergyMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-energy-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Orientation :</b> '+safe(r[4])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Lire le texte · Alcan, 1919')+'</p>'+(r[0]==='I'?first:'')+'</div></details>').join('')+'</div>';
+    return '<div data-a1-bergson-energy><h4>Carte-mère · sept essais et conférences</h4><p>L’avant-propos présente ce premier volume comme un recueil de recherches sur des problèmes psychologiques et philosophiques déterminés, distinct du volume de méthode. C’est une constellation de problèmes, non sept étapes d’une démonstration unique. '+ext('Avant-propos','Lire l’avant-propos · Alcan, 1919')+'</p>'+table('Architecture du recueil · pagination de l’édition Alcan 1919',['Texte','Titre','Page initiale','Question','État'],bergsonEnergyMap.map(r=>[r[0],r[1],r[2],r[3],r[5]]),'data-a1-bergson-energy-map')+bergsonEnergyMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-energy-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Orientation :</b> '+safe(r[4])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Lire le texte · Alcan, 1919')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonEnergyBodyPanel(ext,table):'')+'</div></details>').join('')+'</div>';
   }
 
   function bergsonOriginalPanel(){
