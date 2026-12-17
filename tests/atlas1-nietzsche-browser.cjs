@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 131/);
-  assert.match(await corpusAudit.innerText(),/255/);
-  assert.match(await corpusAudit.innerText(),/325 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 155/);
+  assert.match(await corpusAudit.innerText(),/261/);
+  assert.match(await corpusAudit.innerText(),/333 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -773,6 +773,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('Alcan 1923')),name),name);
   }
   await durationOne.locator(':scope > summary').click();
+  const durationTwo=durationMap.locator('[data-a1-bergson-duration-two]');
+  await durationTwo.locator(':scope > summary').click();
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-frame]').count(),6);
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-access]').count(),3);
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-guard]').count(),4);
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-cross]').count(),3);
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-group]').count(),6);
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-unit]').count(),24);
+  assert.equal(await durationTwo.locator('[data-a1-bergson-duration-two-lab]').count(),6);
+  for(const g of await durationTwo.locator('[data-a1-bergson-duration-two-group]').all()){
+    assert.equal(await g.locator('[data-a1-bergson-duration-two-unit]').count(),4);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-two-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le chapitre II · Alcan, 1923',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  const lastDurationTwoLab=durationTwo.locator('[data-a1-bergson-duration-two-lab]').last();
+  await lastDurationTwoLab.locator(':scope > summary').click();
+  await lastDurationTwoLab.locator('details > summary').click();
+  assert.match(await lastDurationTwoLab.innerText(),/quatre niveaux/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Relativité complète","Réciprocité du déplacement","Mouvement absolu vécu","Accélération propre","Découpage perceptif","Propagation et transport","Système invariable","Système de référence"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. II')),name),name);
+  }
+  await durationTwo.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
