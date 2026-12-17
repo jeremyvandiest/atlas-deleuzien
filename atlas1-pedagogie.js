@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · huit textes approfondis (306 moments)",
+    "Carte-mère · neuf textes approfondis (354 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9887,12 +9887,12 @@
     "253–291",
     "Comment une trajectoire philosophique singulière et son rapport à l’art peuvent-ils éclairer la méthode ?",
     "Suivre le passage d’un parcours biographique à une manière de philosopher.",
-    "Repères à approfondir : rapport à Aristote, habitude, art et spiritualité, originalité de la pensée de Ravaisson.",
+    "Comprendre la progression : reconstruction d’Aristote, méthode de l’individuel, art, habitude, spiritualisme, grâce et générosité.",
     "Distinguer le témoignage et l’interprétation de Bergson des thèses propres de Ravaisson, dont De l’habitude.",
     "Essai ; Matière et mémoire ; L’Évolution créatrice ; L’intuition philosophique.",
     "Un portrait philosophique remplace-t-il les textes de l’auteur présenté ?",
     "Non. Il ouvre un parcours qui doit revenir aux œuvres originales.",
-    "Orientation · lecture suivie à venir",
+    "48 moments · 10 ateliers",
     "La_vie_et_l%E2%80%99%C5%93uvre_de_Ravaisson"
   ]
 ];
@@ -13146,11 +13146,502 @@
     const ref=(url,label)=>'<p><a data-a1-bergson-james-source href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a></p>';
     return '<div data-a1-bergson-james><h4>Suivre les arguments · trente-six moments</h4><p>Préface à la traduction française du Pragmatisme par E. Le Brun (Flammarion, 1911), reprise dans PUF 1938, p. 239–251. Les six groupes et les trente-six moments relèvent d’Atlas ; les deux derniers moments ajoutent une confrontation externe au cours de Deleuze.</p>'+architecture+bergsonJamesGroups.slice(0,1).map(group).join('')+regimes+bergsonJamesGroups.slice(1,3).map(group).join('')+constraints+bergsonJamesGroups.slice(3,5).map(group).join('')+readings+bergsonJamesGroups.slice(5).map(group).join('')+differences+'<div data-a1-bergson-james-sources><h4>Contrôler la préface dans les textes de James</h4><p><b>Pragmatism (1907), préface et conférences II, V–VII.</b> James distingue son pragmatisme, comme méthode des conséquences et théorie du vrai, de son empirisme radical, dont l’acceptation n’est pas une condition logique du pragmatisme. En VI, l’accord relève de la conduite et de la vérification, directe ou indirecte, y compris pour le passé. En VII, les sensations, leurs relations et les vérités acquises contraignent la formation des nouvelles croyances. En VII, James fait aussi place à la créativité humaine ; en V, il parle des découvertes des catégories du sens commun. La formule et le dispositif mécanique que Bergson propose en 1911 relèvent d’une interprétation explicitement signalée dans sa note 5, qui ne contredit pas pour autant l’importance de la production du vrai chez James.</p>'+ref('https://www.gutenberg.org/cache/epub/5116/pg5116-images.html','James · Pragmatism, préface et conférences II, V, VI, VII (anglais)')+'<p><b>A World of Pure Experience (1904).</b> James affirme que l’empirisme doit reconnaître les relations éprouvées, conjonctives ou disjonctives, aussi bien que les éléments de l’expérience. Il se distingue explicitement sur ce point de sa lecture de Hume. Ne pas confondre l’expérience pure de James avec la perception pure de Matière et mémoire.</p>'+ref('https://www.gutenberg.org/cache/epub/32547/pg32547-images.html','James · Essays in Radical Empiricism, II, §I (anglais, 1912)')+'<p><b>A Pluralistic Universe (1909), II et IV.</b> James défend la possibilité d’un monde non unifié dans une totalité absolue et explore l’hypothèse fechnérienne d’une conscience terrestre en sa qualité de spéculation philosophique. La note 2 de Bergson renvoie à ce livre ; cette hypothèse ne devient pas pour autant un fait scientifique.</p>'+ref('https://www.gutenberg.org/cache/epub/11984/pg11984-images.html','James · A Pluralistic Universe, conférences II et IV (anglais)')+'<p><b>The Varieties of Religious Experience (1902), XVI–XVII.</b> James distingue l’autorité personnelle des expériences mystiques de leur autorité pour autrui, qui ne saurait être imposée sans examen. Il conteste le monopole de la conscience rationaliste sans établir que chaque interprétation religieuse soit vraie.</p>'+ref('https://ccel.org/ccel/james/varieties.xiv.html','James · Varieties, conférences XVI–XVII, Mysticism (anglais)')+'<h4>Confrontation primaire avec Deleuze</h4><p><b>13 décembre 1983.</b> Dans son cours sur vérité et temps, Deleuze évoque James à propos de la découverte de nouveaux percepts, puis Bergson à propos des nouveaux découpages que produisent les concepts. Il déplace leur lecture vers une articulation du concept, de l’affect et du percept ; la fin du cours remet en cause le primat d’une vérité préalable au profit de la constitution du nouveau. Ce contrôle concerne le cours et non une équivalence avec l’ensemble de la doctrine du pragmatisme ou une collation de Cinéma 2 et de Qu’est-ce que la philosophie ?.</p>'+ref('https://www.webdeleuze.com/textes/214','Deleuze · Vérité et temps, le faussaire (cours du 13 décembre 1983)')+'<div class="a1matrix-links">'+bergsonLink('author-hume','Comparer avec Hume et l’empirisme')+bergsonLink('author-kant','Relire le dossier Kant')+bergsonLink('work-cinema','Relire les problèmes philosophiques du cinéma')+'</div></div><h4>Ateliers d’appropriation</h4>'+bergsonJamesLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-james-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 239–251')+' ; lecture argumentative de la préface et de ses notes, non collation exhaustive des ouvrages de James. Le statut des expériences religieuses est distingué de la validation de leurs interprétations. La comparaison à Kant, le jugement sur les vérités de sentiment et les prolongements deleuziens demeurent des lectures à éprouver, non des identifications doctrinales.</p></div>';
   }
+
+  const bergsonRavaissonGroups=[
+  [
+    "I · Formation d’une pensée et lecture d’Aristote",
+    [
+      [
+        "IX.1",
+        "Une vocation non programmée",
+        "Ouverture biographique",
+        "Bergson présente une personnalité en formation : les travaux scolaires ne contiennent pas encore la singularité philosophique qui se manifestera par la suite.",
+        "Un étudiant peut réussir ses dissertations avant de découvrir son propre problème.",
+        "Biographie rétrospective n’est pas destin écrit à l’avance."
+      ],
+      [
+        "IX.2",
+        "Le concours de 1835",
+        "Prix de l’Académie",
+        "Une demande d’histoire de la métaphysique suscite une recherche sur la cohérence interne de la pensée aristotélicienne.",
+        "Relier les analyses de la matière, du mouvement et de la causalité.",
+        "L’occasion institutionnelle n’est pas le contenu philosophique."
+      ],
+      [
+        "IX.3",
+        "Des analyses sans système achevé",
+        "Essai sur la métaphysique d’Aristote",
+        "Aristote explore de nombreux concepts et revient sur ses problèmes ; leur parenté n’équivaut pas à une synthèse explicitement achevée.",
+        "Comparer plusieurs enquêtes sur le mouvement plutôt que les traiter comme des chapitres d’un traité unique.",
+        "Systématicité de la recherche et système clos."
+      ],
+      [
+        "IX.4",
+        "Reconstruire l’aristotélisme",
+        "Premier volume de 1837",
+        "Ravaisson s’efforce de réunir les recherches d’Aristote dans une construction cohérente qui rende perceptible la pensée qui les anime.",
+        "Reconstituer les liens entre plusieurs démonstrations dispersées.",
+        "Reconstruction philosophique et restitution philologique."
+      ],
+      [
+        "IX.5",
+        "Le risque de l’unification",
+        "Réserves de Bergson",
+        "La cohérence obtenue peut excéder ce qu’Aristote a lui-même formulé ; Bergson reconnaît les objections historiques tout en valorisant la fécondité de la lecture.",
+        "Une carte peut éclairer un ensemble sans être le plan tracé par son auteur.",
+        "Interpréter ne dispense pas de contrôler les sources."
+      ],
+      [
+        "IX.6",
+        "Le second volume de 1846",
+        "Histoire et portée philosophique",
+        "Ravaisson cherche la direction propre de l’aristotélisme dans son opposition aux doctrines qui réduisent le réel à des éléments matériels ou à des abstractions.",
+        "Comparer la description physique d’un vivant et sa manière de s’organiser.",
+        "Cette opposition est la lecture de Ravaisson rapportée par Bergson, non la division incontestée de toute la pensée grecque."
+      ]
+    ]
+  ],
+  [
+    "II · Du général à l’individuel",
+    [
+      [
+        "IX.7",
+        "Le piège de la généralité",
+        "Critique de l’abstraction",
+        "Plus un concept est obtenu par effacement des différences, moins il nous renseigne sur la singularité concrète des êtres.",
+        "Le mot couleur ne permet pas de retrouver une nuance précise.",
+        "L’abstraction peut être utile sans constituer le principe générateur du réel."
+      ],
+      [
+        "IX.8",
+        "Une intuition qui approfondit",
+        "De la sensation à l’esprit",
+        "Ravaisson oppose à la raréfaction de l’expérience une vision qui prolonge la perception vers le principe interne des choses.",
+        "Observer comment une forme végétale se développe plutôt que classer seulement ses caractères.",
+        "Intuition n’est pas simple impression sensible."
+      ],
+      [
+        "IX.9",
+        "Unité par appauvrissement",
+        "Exemple des couleurs",
+        "Dégager une propriété commune par élimination des déterminations laisse de côté leur richesse.",
+        "Rouge, bleu et vert restent distincts malgré leur nom commun.",
+        "Une catégorie commune n’explique pas la diversité qu’elle regroupe."
+      ],
+      [
+        "IX.10",
+        "Unité par concentration",
+        "Analogie de la lumière",
+        "Bergson oppose à l’abstraction une unité capable de porter la différenciation et d’éclairer les nuances singulières.",
+        "La lumière et sa dispersion servent de modèle pédagogique, non de preuve optique de la métaphysique.",
+        "Le principe commun est cherché dans la production des différences, pas seulement après elles."
+      ],
+      [
+        "IX.11",
+        "Le singulier comme voie",
+        "Objet de la métaphysique",
+        "Une existence concrète peut manifester une direction spirituelle que des généralités ne suffisent pas à exprimer.",
+        "Une sculpture révèle un geste propre que le concept de statue ne donne pas.",
+        "Individuel ne signifie pas fragment isolé du reste du réel."
+      ],
+      [
+        "IX.12",
+        "Interpréter la genèse",
+        "Manuscrit et volumes publiés",
+        "Bergson compare le mémoire initial aux livres pour montrer une pensée qui devient originale à mesure qu’elle se concentre.",
+        "Passer d’une analyse scolaire des textes à une question propre.",
+        "Le récit de cette maturation reste une reconstruction biographique."
+      ]
+    ]
+  ],
+  [
+    "III · Art, personnalité et intuition de la forme",
+    [
+      [
+        "IX.13",
+        "Les influences et leurs limites",
+        "Schelling et les milieux intellectuels",
+        "Bergson évoque les rencontres et les affinités de Ravaisson mais ne réduit pas son originalité à leurs influences.",
+        "Deux chercheurs peuvent converger sans que l’un copie l’autre.",
+        "Affinité et dépendance documentée."
+      ],
+      [
+        "IX.14",
+        "Se trouver dans un maître",
+        "Aristote et la personnalité",
+        "L’étude prolongée d’un autre philosophe peut organiser les virtualités propres du lecteur plutôt que l’absorber dans une doctrine.",
+        "Un problème emprunté devient le foyer d’une recherche originale.",
+        "Fidélité active et imitation."
+      ],
+      [
+        "IX.15",
+        "Une expérience artistique réelle",
+        "Peinture et dessin",
+        "La pensée de Ravaisson se nourrit d’une pratique effective des arts, surtout du dessin et de la peinture.",
+        "Dessiner régulièrement oblige à observer ce qui échappe à une définition générale.",
+        "La pratique est une source de problèmes, pas un décor biographique."
+      ],
+      [
+        "IX.16",
+        "La ligne génératrice",
+        "Léonard de Vinci",
+        "L’artiste cherche la direction singulière que les contours manifestent sans que cette direction soit forcément un trait matériel identifiable.",
+        "Saisir l’inflexion d’une posture entière avant d’en tracer les détails.",
+        "Axe dynamique et ligne géométrique visible."
+      ],
+      [
+        "IX.17",
+        "De la forme au geste",
+        "Analyse du portrait",
+        "Bergson décrit une remontée des caractères visibles vers l’impulsion expressive qui les organise.",
+        "Une expression du visage se propage à plusieurs traits sans se réduire à l’un d’eux.",
+        "Ni reproduction mécanique ni idéalisation impersonnelle."
+      ],
+      [
+        "IX.18",
+        "Convergence de deux recherches",
+        "Aristote et Léonard",
+        "La métaphysique de l’individuel et l’art qui retrouve un mouvement générateur deviennent chez Ravaisson deux méthodes solidaires.",
+        "Chercher la cohérence vivante que manifeste une forme.",
+        "Analogie structurelle, non identité entre philosophie et peinture."
+      ]
+    ]
+  ],
+  [
+    "IV · L’habitude comme expérience de la nature",
+    [
+      [
+        "IX.19",
+        "Une question métaphysique concrète",
+        "De l’habitude, 1838",
+        "Au lieu de partir d’une définition universelle de la nature, Ravaisson s’appuie sur l’expérience intérieure d’une activité qui devient régulière.",
+        "Apprendre un enchaînement de gestes puis l’effectuer sans le décomposer.",
+        "Une expérience située sert d’accès à un problème général."
+      ],
+      [
+        "IX.20",
+        "Du vouloir à l’automatisme",
+        "Habitude motrice",
+        "La répétition transforme une activité contrôlée en une manière d’agir plus spontanée ; l’exécution acquise prend l’apparence d’un mécanisme.",
+        "Nouer un lacet sans penser à chaque mouvement.",
+        "Automatisation acquise ne signifie pas activité initialement mécanique."
+      ],
+      [
+        "IX.21",
+        "Passivité et activité",
+        "Confrontation : De l’habitude, II",
+        "Le texte de 1838 distingue les effets de la répétition sur la sensibilité et sur la motilité : l’impression s’atténue tandis que le geste devient plus aisé.",
+        "Le bruit familier devient moins saillant tandis qu’un mouvement pratiqué se fluidifie.",
+        "La double variation est une thèse de Ravaisson, non une loi clinique universelle."
+      ],
+      [
+        "IX.22",
+        "L’habitude comme disposition",
+        "Confrontation : De l’habitude, ouverture",
+        "Ravaisson distingue la disposition acquise dans un être exposé au changement d’une simple persistance inerte.",
+        "Savoir rejouer un morceau même entre deux exécutions.",
+        "Une capacité durable ne se confond pas avec sa réalisation actuelle."
+      ],
+      [
+        "IX.23",
+        "L’activité sous le mécanisme",
+        "Portrait de Bergson",
+        "Bergson interprète la régularité acquise comme la trace d’une activité dont la conscience explicite s’est atténuée ; elle rend pensable une nature qui ne serait pas pure juxtaposition mécanique.",
+        "Le geste habile garde une orientation sans délibération étape par étape.",
+        "L’expérience du geste ne démontre pas à elle seule une cosmologie spiritualiste."
+      ],
+      [
+        "IX.24",
+        "Désir et spontanéité",
+        "Confrontation : conclusion de De l’habitude",
+        "Ravaisson remonte du mouvement volontaire à une tendance qui l’engendre, où le but n’a pas à être posé par une réflexion séparée.",
+        "La main entraînée s’oriente immédiatement vers l’acte appris.",
+        "Spontanéité n’est ni arbitraire ni souveraineté absolue de la volonté."
+      ]
+    ]
+  ],
+  [
+    "V · Le Rapport de 1867 et le renversement du mécanisme",
+    [
+      [
+        "IX.25",
+        "Deux manières d’enseigner",
+        "Ravaisson et Cousin",
+        "Bergson oppose l’organisation institutionnelle d’une doctrine à une pensée attachée à la recherche intérieure, en retraçant un éloignement personnel.",
+        "Une école influente et une recherche hors des cadres peuvent avoir des fécondités différentes.",
+        "Portrait contrasté, non jugement exhaustif sur Cousin."
+      ],
+      [
+        "IX.26",
+        "Une autre carrière",
+        "Érudition et institutions",
+        "Les travaux d’antiquité et les fonctions publiques déplacent les conditions dans lesquelles Ravaisson écrit ; le Rapport de 1867 offre une nouvelle occasion de formulation.",
+        "Une commande de synthèse devient l’occasion d’énoncer une thèse propre.",
+        "Rareté des publications et absence de recherche ne s’équivalent pas."
+      ],
+      [
+        "IX.27",
+        "Lire une direction",
+        "Rapport sur la philosophie en France",
+        "Au lieu d’aligner les doctrines, Ravaisson cherche la tendance qu’il croit reconnaître dans les recherches du siècle.",
+        "Repérer un déplacement de problème à travers des auteurs qui ne s’accordent pas.",
+        "Histoire orientée et inventaire neutre des opinions."
+      ],
+      [
+        "IX.28",
+        "Deux sens de l’explication",
+        "Analyse et organisation",
+        "Ravaisson appelle spiritualiste une méthode qui tient compte de l’unité et de l’orientation active du vivant, au lieu de le réduire à ses composants isolés.",
+        "Les opérations d’un organisme ne se comprennent pas par la seule énumération de ses parties.",
+        "La classification du Rapport ne se confond pas avec toutes les acceptions contemporaines du matérialisme."
+      ],
+      [
+        "IX.29",
+        "Comte et Claude Bernard",
+        "Sciences de la vie",
+        "Selon Ravaisson, leur travail sur l’organisé fait apparaître des exigences qui excèdent l’explication mécanique simple ; Bergson restitue cette lecture historique.",
+        "Une fonction physiologique exige l’étude de relations organisées.",
+        "Ne pas transformer cette lecture du XIXe siècle en consensus scientifique actuel."
+      ],
+      [
+        "IX.30",
+        "Création et persuasion",
+        "Analogie de la création artistique",
+        "L’organisation du vivant est comparée à la composition d’une œuvre dont les matériaux prennent leur sens dans une direction commune.",
+        "Les notes d’une phrase musicale sont solidaires d’une orientation expressive.",
+        "Analogie explicative et mécanisme biologique causal sont deux registres distincts."
+      ]
+    ]
+  ],
+  [
+    "VI · Métaphysique et pédagogie du dessin",
+    [
+      [
+        "IX.31",
+        "Une double direction",
+        "Matière et organisation",
+        "Le Rapport conçoit la matérialisation comme relâchement de l’activité spirituelle, et l’organisation comme un retour vers elle.",
+        "L’analogie d’une activité qui perd son intensité éclaire l’hypothèse.",
+        "Thèse métaphysique de Ravaisson, non résultat expérimental ni identité avec L’Évolution créatrice."
+      ],
+      [
+        "IX.32",
+        "Le monde comme donation",
+        "Conclusion du Rapport",
+        "À l’origine de la nature, Ravaisson place un principe de générosité qui se communique au lieu de conserver sa plénitude pour lui-même.",
+        "Distinguer produire par contrainte et donner sans calcul de retour.",
+        "La libéralité cosmologique relève de sa métaphysique et de sa théologie."
+      ],
+      [
+        "IX.33",
+        "La philosophie éprouvée par un métier",
+        "Réforme du dessin, 1853",
+        "La pratique du dessin conduit Ravaisson à contester un enseignement des formes vivantes qui partirait uniquement d’éléments géométriques.",
+        "Dessiner la direction d’un corps avant de mesurer ses segments.",
+        "La technique artistique éprouve une manière de voir, elle ne valide pas toute une cosmologie."
+      ],
+      [
+        "IX.34",
+        "Le jugement de l’œil",
+        "Articles Art et Dessin, 1882",
+        "Le repérage géométrique peut aider la construction mais ne suffit pas à apprendre à percevoir la cohérence expressive d’une forme.",
+        "Relier mécaniquement des points produit parfois un contour juste mais rigide.",
+        "Exactitude locale et justesse de l’ensemble."
+      ],
+      [
+        "IX.35",
+        "Le tout avant les éléments",
+        "Pédagogie de Ravaisson",
+        "Ravaisson propose d’entrer dans le dessin par les formes les plus expressives, dont les parties deviennent intelligibles à partir du mouvement global.",
+        "Esquisser d’abord une posture d’ensemble puis préciser les contours.",
+        "Proposition historique sur l’éducation artistique, pas méthode universelle démontrée."
+      ],
+      [
+        "IX.36",
+        "Le simple et le facile",
+        "Figures vivantes et géométrie",
+        "Ce qui est géométriquement élémentaire n’est pas toujours ce qui devient le plus directement intelligible pour l’œil entraîné.",
+        "Une silhouette familière peut être saisie globalement avant qu’on en analyse les angles.",
+        "Simplicité expressive et simplicité de composition."
+      ]
+    ]
+  ],
+  [
+    "VII · De la grâce à la sculpture antique",
+    [
+      [
+        "IX.37",
+        "La forme comme trace",
+        "Beauté et mouvement",
+        "Pour Ravaisson, l’aspect visible peut être lu à partir du mouvement qui lui a donné sa figure.",
+        "Lire l’orientation d’un corps sculpté dans son drapé.",
+        "La matière visible n’est pas niée : elle est interrogée comme manifestation."
+      ],
+      [
+        "IX.38",
+        "Les deux sens de la grâce",
+        "Esthétique et métaphysique",
+        "Ravaisson rapproche l’aisance expressive du mouvement et la générosité d’un principe qui se communique.",
+        "Le caractère accueillant d’un geste peut évoquer une disponibilité sans effort apparent.",
+        "Le passage esthétique à la théologie est un geste interprétatif, pas une déduction nécessaire."
+      ],
+      [
+        "IX.39",
+        "Pascal et la tradition antique",
+        "Étude de 1887",
+        "Ravaisson cherche des continuités entre pensée antique et christianisme tout en reconnaissant la nouveauté historique de ce dernier.",
+        "Comparer des conceptions de la bonté sans supposer qu’elles appartiennent à une même doctrine.",
+        "Continuité philosophique proposée et identité historique."
+      ],
+      [
+        "IX.40",
+        "Pratiquer la sculpture",
+        "Louvre et modelage",
+        "La pratique du modelage et la conservation des antiques fournissent au philosophe de nouveaux problèmes concrets de reconstitution de formes.",
+        "Replacer deux morceaux d’une statue en tenant compte de la dynamique globale.",
+        "Intervention matérielle et interprétation symbolique."
+      ],
+      [
+        "IX.41",
+        "Vénus de Milo",
+        "Hypothèses de Ravaisson",
+        "Il cherche à restituer un groupe sculpté dont la déesse aurait fait partie, en rapportant sa figure à une conception de la puissance bienveillante.",
+        "Tester la cohérence d’une posture avec des hypothèses de bras manquants.",
+        "Bergson réserve explicitement l’évaluation archéologique ; ne pas présenter cette reconstruction comme acquise."
+      ],
+      [
+        "IX.42",
+        "La Victoire de Samothrace",
+        "Restauration et expression",
+        "Bergson voit dans la restauration l’occasion de percevoir une force expressive distribuée dans les draperies et les ailes.",
+        "Un tissu sculpté peut donner à sentir un élan sans visage visible.",
+        "Observation artistique racontée par Bergson, non vérification des états de restauration actuels."
+      ]
+    ]
+  ],
+  [
+    "VIII · Philosophie héroïque, morale et bilan",
+    [
+      [
+        "IX.43",
+        "De la force à la persuasion",
+        "Lecture symbolique de la Vénus",
+        "Ravaisson interprète le groupe supposé comme la victoire d’une puissance qui attire sur la contrainte brutale.",
+        "Aider par une force qui ne cherche pas à assujettir.",
+        "Le symbole qu’il propose ne prouve pas l’intention historique du sculpteur."
+      ],
+      [
+        "IX.44",
+        "Philosophie héroïque",
+        "Testament philosophique",
+        "La générosité devient à ses yeux une disposition centrale de l’existence, dont il retrouve des expressions dans des traditions diverses.",
+        "Déployer une capacité au service d’autrui plutôt que de sa seule conservation.",
+        "Générosité n’est pas domination ni héroïsme guerrier."
+      ],
+      [
+        "IX.45",
+        "Une générosité naturelle",
+        "Morale et amour",
+        "L’amour n’est pas conçu seulement comme une règle imposée à la volonté : il exprime une direction originaire que l’égocentrisme entrave.",
+        "Une conduite solidaire peut devenir un désir plutôt qu’une obligation extérieure.",
+        "Thèse spirituelle de Ravaisson, non affirmation empirique que toute conduite spontanée est bonne."
+      ],
+      [
+        "IX.46",
+        "Éduquer la disposition",
+        "Éducation et rapports sociaux",
+        "Le projet éducatif devient libération de la générosité ; Ravaisson en tire une critique de l’égoïsme des possédants dans leurs rapports aux autres classes.",
+        "Apprendre à partager une capacité plutôt que simplement rivaliser.",
+        "Cette perspective morale ne constitue pas un programme politique complet."
+      ],
+      [
+        "IX.47",
+        "Une philosophie adressée au sentiment",
+        "Conclusion de Bergson",
+        "Bergson reconnaît que la pensée de Ravaisson peut manquer de précision explicite tout en donnant une orientation philosophique originale.",
+        "Distinguer la force suggestive d’une image et la précision d’un enchaînement démonstratif.",
+        "Admiration n’exclut pas les réserves argumentatives."
+      ],
+      [
+        "IX.48",
+        "Lire l’éloge avec discernement",
+        "Note éditoriale de 1932",
+        "La notice de 1904 fut republiée avec mention du reproche d’avoir rapproché Ravaisson de Bergson. Il faut relire les originaux pour distinguer leurs gestes propres.",
+        "Comparer la théorie de l’habitude de 1838 à son interprétation de 1904.",
+        "Le portrait bergsonien est une source primaire pour Bergson, mais une lecture située de Ravaisson."
+      ]
+    ]
+  ]
+];
+  const bergsonRavaissonLabs=[
+  [
+    "Retrouver un principe sans effacer les différences",
+    "Pourquoi le concept de couleur n’équivaut-il pas à la lumière qui se différencie ?",
+    "Le premier s’obtient en écartant les différences ; la seconde sert à penser une unité dont elles procèdent. L’analogie ne démontre pas le spiritualisme."
+  ],
+  [
+    "Reconstruction ou philologie ?",
+    "Le système aristotélicien reconstruit par Ravaisson est-il directement celui qu’Aristote a écrit ?",
+    "Pas nécessairement : la construction unifie des recherches dispersées. Elle doit être confrontée aux énoncés originaux."
+  ],
+  [
+    "Dessiner un geste",
+    "Qu’est-ce qu’une esquisse de mouvement rend visible que des points reliés ne suffisent pas à donner ?",
+    "La direction expressive qui organise les parties ; les repères géométriques peuvent compléter cette saisie sans la remplacer."
+  ],
+  [
+    "Reconnaître les deux effets de l’habitude",
+    "Une impression familière s’atténue et un geste exercé se facilite. Pourquoi les distinguer ?",
+    "La première concerne l’affection reçue, le second l’activité motrice. Ravaisson les rattache à une spontanéité acquise ; cela ne signifie pas que tout stimulus ou tout geste obéit toujours à cette description."
+  ],
+  [
+    "Éprouver le passage à la métaphysique",
+    "Puis-je conclure de ma capacité acquise à écrire que la nature entière est spirituelle ?",
+    "Non à partir du seul exemple. Ravaisson propose une extension métaphysique par analogie ; expliciter son hypothèse et ses limites."
+  ],
+  [
+    "Comparer deux sens de l’habitude",
+    "La mémoire-habitude de Matière et mémoire est-elle identique à la nature selon Ravaisson ?",
+    "Non : Bergson distingue la restitution d’un passé singulier et des mécanismes corporels acquis ; Ravaisson interroge la spontanéité qui devient nature. Le rapprochement est fécond mais les problèmes et les portées diffèrent."
+  ],
+  [
+    "Distinguer simple et élémentaire",
+    "Pourquoi commencer par une forme expressive plutôt que par une série de figures élémentaires ?",
+    "Pour Ravaisson, le mouvement global organise l’intelligibilité des éléments. Cette priorité pédagogique ne suffit pas à éliminer toutes les techniques géométriques."
+  ],
+  [
+    "Interroger les deux grâces",
+    "Un mouvement gracieux prouve-t-il une bonté divine ?",
+    "Non. Ravaisson relie esthétique et théologie par sa conception de la générosité originaire ; le passage est une proposition métaphysique à discuter."
+  ],
+  [
+    "Délimiter l’interprétation archéologique",
+    "Que peut-on retenir de l’hypothèse du groupe de Milo sans l’ériger en fait ?",
+    "Sa fonction dans le raisonnement : symboliser une puissance persuasive et bienveillante. La restitution historique doit être vérifiée par d’autres moyens."
+  ],
+  [
+    "Lire le portrait en philosophe",
+    "Comment l’éloge final devient-il un exercice critique ?",
+    "Identifier les intuitions de Ravaisson, les réserves de Bergson, les hypothèses historiques et les points contrôlés dans les originaux. Préserver la singularité de chacun."
+  ]
+];
+  function bergsonRavaissonPanel(table,ext){
+    const src='La_vie_et_l%E2%80%99%C5%93uvre_de_Ravaisson';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-ravaisson-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire La vie et l’œuvre de Ravaisson · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-ravaisson-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const ref=(url,label)=>'<p><a data-a1-bergson-ravaisson-source href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a></p>';
+    const architecture=table("Architecture argumentative · repères éditoriaux",["Moments","Problème","Progression"],[["IX.1–6","Formation d’une pensée et lecture d’Aristote","La lecture d’Aristote devient une manière propre de philosopher."],["IX.7–12","Du général à l’individuel","L’unité concrète éclaire les différences au lieu de les effacer."],["IX.13–18","Art, personnalité et intuition de la forme","L’art et la philosophie cherchent la direction qui engendre la forme."],["IX.19–24","L’habitude comme expérience de la nature","La spontanéité acquise appelle une enquête sur la nature."],["IX.25–30","Le Rapport de 1867 et le renversement du mécanisme","La philosophie des sciences du vivant met à l’épreuve les catégories explicatives."],["IX.31–36","Métaphysique et pédagogie du dessin","Le dessin rend sensible une priorité du tout expressif."],["IX.37–42","De la grâce à la sculpture antique","La forme et la grâce s’articulent dans une lecture esthétique et métaphysique."],["IX.43–48","Philosophie héroïque, morale et bilan","Le principe de générosité conduit à la morale ; l’éloge reste une interprétation."]],"data-a1-bergson-ravaisson-architecture");
+    const method=table("Deux manières de rechercher une unité",["Opération","Résultat","Limite"],[["Généraliser","Isoler un trait commun en laissant de côté les différences.","Ne donne pas la production des différences."],["Concentrer l’intuition","Chercher une direction concrète qui se manifeste diversement.","Exige une attention et un contrôle des interprétations."],["Reconstruire l’histoire","Mettre en cohérence des textes dispersés.","Distinguer ce que le philosophe affirme et ce que son interprète construit."]],"data-a1-bergson-ravaisson-method");
+    const habit=table("La double transformation de l’habitude · Ravaisson, 1838",["Registre","Transformation","Distinction"],[["Réceptivité","L’impression répétée s’affaiblit ; son absence peut être ressentie.","Distinguer sensation, jugement et besoin."],["Motilité","L’effort explicite décroît ; l’action devient plus aisée et peut anticiper le vouloir.","Le geste acquis ne se confond pas avec l’inertie."],["Spontanéité","Ravaisson propose une activité irréfléchie commune aux deux transformations.","Hypothèse philosophique ; ne pas en faire une loi physiologique universelle."],["Nature","Le passage du volontaire à l’automatique donne un accès analogique à la nature.","L’extrapolation métaphysique ne découle pas mécaniquement de l’observation."]],"data-a1-bergson-ravaisson-habit");
+    const art=table("De la forme visible à l’interprétation du principe",["Niveau","Question","Statut"],[["Forme","Quelles lignes et quelles orientations apparaissent ?","Observation artistique."],["Mouvement","Quel geste organise la figure ?","Saisie expressive, interprétation."],["Grâce esthétique","Quelle aisance se manifeste dans le mouvement ?","Jugement esthétique."],["Grâce métaphysique","Pourquoi rattacher cette aisance à la générosité originaire ?","Thèse spiritualiste et théologique de Ravaisson."]],"data-a1-bergson-ravaisson-art");
+    const comparisons=table("Confrontations à maintenir distinctes",["Texte","Problème","Limite du rapprochement"],[["Ravaisson · De l’habitude (1838)","Comment une modification laisse-t-elle une disposition et devient-elle nature ?","Lire la double transformation de la réceptivité et de l’activité."],["Bergson · Matière et mémoire, II","Comment distinguer mécanismes acquis et souvenirs du passé ?","L’habitude corporelle n’est pas le souvenir pur."],["Bergson · Portrait de Ravaisson (1904)","Comment une expérience intérieure et une technique artistique éclairent-elles la métaphysique ?","L’éloge rend une direction de pensée perceptible, sans garantir l’identité doctrinale."],["Bergson · L’Évolution créatrice","Comment penser l’organisation et la matérialité en termes de mouvements ?","La comparaison ne rend pas équivalentes la création bergsonienne et la donation divine de Ravaisson."]],"data-a1-bergson-ravaisson-comparisons");
+    return '<div data-a1-bergson-ravaisson><h4>Découvrir · comment une activité devient nature</h4><p>Un geste appris paraît parfois s’effectuer de lui-même. En partant de ce changement éprouvé de l’intérieur, Ravaisson cherche à comprendre la nature. Bergson suit cette même manière de penser de l’étude d’Aristote vers l’art et la morale. Notice parue en 1904, reprise dans le recueil de 1934. Les 48 repères Atlas comprennent des confrontations explicites avec De l’habitude ; les exemples et les ateliers constituent une reconstruction pédagogique.</p>'+architecture+bergsonRavaissonGroups.slice(0,2).map(group).join('')+method+bergsonRavaissonGroups.slice(2,4).map(group).join('')+habit+bergsonRavaissonGroups.slice(4,6).map(group).join('')+art+bergsonRavaissonGroups.slice(6).map(group).join('')+comparisons+'<h4>Retour au texte de Ravaisson et contrôle de l’interprétation</h4><p>De l’habitude (1838) : dans le texte original, la disposition durable acquise dans le changement se distingue de la persistance du même état. La répétition du mouvement et de l’impression modifie différemment la motilité et la sensibilité ; Ravaisson explique ces effets par l’établissement d’une spontanéité irréfléchie. Il étend cette analyse au désir et à la morale, puis à une métaphysique où nature et grâce sont liées. Cette doctrine ne constitue pas un résultat établi par la seule observation du comportement.</p>'+ref('https://fr.wikisource.org/wiki/De_l%E2%80%99habitude_(Ravaisson,_1838)','Ravaisson · De l’habitude, original de 1838')+'<p>Note 1 du portrait : Bergson rappelle la publication de la notice en 1904 ; sa réédition en 1932 évoque l’objection d’une lecture trop bergsonienne. Les hypothèses archéologiques et le Tableau de la philosophie française sont ici étudiés à travers le portrait ; leurs originaux ne sont pas déclarés intégralement contrôlés.</p>'+ext(src,'Bergson · La vie et l’œuvre de Ravaisson et notes, PUF 1938')+'<div class="a1matrix-links">'+bergsonLink('author-hume','Comparer le problème de l’habitude chez Hume')+bergsonLink('author-bergson','Revenir au dossier Bergson et aux œuvres')+'</div><h4>Ateliers d’appropriation</h4>'+bergsonRavaissonLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-ravaisson-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 253–291')+' ; lecture argumentative de la notice, non annotation exhaustive de chaque paragraphe. Aucun raccord direct à Deleuze n’est déclaré vérifié pour ce texte.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):r[0]==='VII'?bergsonBernardPanel(table,ext):r[0]==='VIII'?bergsonJamesPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les huit premiers textes sont approfondis (306 moments et 66 ateliers). Le dernier texte reste à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):r[0]==='VII'?bergsonBernardPanel(table,ext):r[0]==='VIII'?bergsonJamesPanel(table,ext):r[0]==='IX'?bergsonRavaissonPanel(table,ext):'')+'</div></details>').join('')+'<p>Les neuf textes du recueil ont fait l’objet d’une lecture argumentative dans l’édition PUF 1938 (354 moments et 76 ateliers). Ce maillage ne constitue pas une annotation exhaustive de chaque paragraphe ; les confrontations à d’autres auteurs demeurent délimitées par leurs sources.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -13288,7 +13779,15 @@
     ["La Pensée et le mouvant","Vérité-invention","Le vrai se constitue dans une activité de formulation et de validation, plutôt que d’être une proposition toute faite.","Bergson propose cette formule pour comprendre James et en précise le statut dans la note 5. L’invention du vrai ne signifie ni création arbitraire des faits ni identité avec la puissance du faux de Deleuze.","VIII"],
     ["La Pensée et le mouvant","Vérité de sentiment","Une vérité qui naît, dans la lecture bergsonienne de James, d’un contact éprouvé avec certains aspects du réel.","Bergson souligne la portée du vécu affectif, mais le fait de vivre une expérience n’établit pas à lui seul toutes les propositions qui l’interprètent, notamment religieuses.","VIII"],
     ["La Pensée et le mouvant","Structures historiques de la pensée","Les opérations et catégories du sens commun intègrent des inventions et des habitudes transmises.","Bergson dégage de James un prolongement du kantisme dont il souligne le caractère peu explicite. Distinguer cette lecture d’une attribution sans réserve à Kant ou James.","VIII"],
-    ["La Pensée et le mouvant","Utilité pragmatiste","L’intérêt d’une idée réside dans les effets qu’elle rend possibles dans l’expérience.","Bergson refuse de réduire cette utilité à un avantage matériel individuel. Chez James la validation exige notamment de tenir compte des expériences, des relations et des vérités antérieures.","VIII"]
+    ["La Pensée et le mouvant","Utilité pragmatiste","L’intérêt d’une idée réside dans les effets qu’elle rend possibles dans l’expérience.","Bergson refuse de réduire cette utilité à un avantage matériel individuel. Chez James la validation exige notamment de tenir compte des expériences, des relations et des vérités antérieures.","VIII"],
+    ["La Pensée et le mouvant","Unité par concentration","Chercher un principe dans les différences concrètes.","Bergson oppose, dans son portrait de Ravaisson, la recherche d’une unité génératrice à l’abstraction qui efface les nuances. L’analogie lumineuse n’est pas une preuve physique de la métaphysique.","IX"],
+    ["La Pensée et le mouvant","Ligne génératrice","Comprendre une forme par la direction expressive qui l’organise.","Dans la lecture de Léonard de Vinci rapportée par Bergson, Ravaisson s’attache au mouvement individualisant que les contours manifestent. Ce n’est pas nécessairement un trait matériel.","IX"],
+    ["La Pensée et le mouvant","Disposition acquise","Une modification passée change la manière d’agir ultérieurement.","De l’habitude (1838) ouvre sur cette différence avec la simple persistance inerte. Le portrait de Bergson privilégie l’habitude motrice ; distinguer la portée des deux textes.","IX"],
+    ["La Pensée et le mouvant","Spontanéité acquise","L’effort explicite peut diminuer au cours de l’apprentissage.","Ravaisson articule les effets distincts de la répétition sur la réceptivité et la motilité par une spontanéité irréfléchie. Bergson en propose une lecture métaphysique ; ne pas confondre avec l’ensemble de la mémoire bergsonienne.","IX"],
+    ["La Pensée et le mouvant","Spiritualisme de Ravaisson","Chercher la direction active d’un être vivant plutôt que réduire le tout à ses éléments.","Le Rapport de 1867 oppose une explication par analyse à une explication par l’organisation. Le terme a ici un sens historique déterminé ; ne pas en faire une classification universelle.","IX"],
+    ["La Pensée et le mouvant","Grâce chez Ravaisson","Du mouvement gracieux à la générosité originaire.","Bergson rapporte que Ravaisson rapproche la beauté, la grâce expressive et la bonté divine. La transition est métaphysique et théologique, non une démonstration expérimentale.","IX"],
+    ["La Pensée et le mouvant","Tout expressif","Les parties deviennent intelligibles à partir d’une organisation globale.","Le projet de réforme du dessin de Ravaisson privilégie les formes vivantes plutôt qu’une progression exclusivement géométrique ; le geste pédagogique ne supprime pas toute mesure.","IX"],
+    ["La Pensée et le mouvant","Générosité originaire","Une puissance se manifeste en se communiquant.","Le portrait restitue la philosophie héroïque et l’éducation selon Ravaisson. Distinguer sa conception de l’amour originaire des analyses bergsoniennes propres de la morale ouverte.","IX"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
