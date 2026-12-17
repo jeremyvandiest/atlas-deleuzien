@@ -5890,7 +5890,7 @@
       "Contraste",
       "Le contraste porte sur l’explication de la différence : Deleuze lit Bergson comme cherchant une différenciation positive, non une contradiction qui gouvernerait le devenir. Il ne s’ensuit pas que toute différence chez Hegel soit réductible à une opposition abstraite."
     ],
-    "author-spinoza": ["Comparaison","L’Essai III et Matière et mémoire IV posent la liberté depuis la durée et la mémoire ; Spinoza pense la liberté comme activité par la compréhension de la nécessité. Ne pas les réunir sous une liberté identique."],
+    "author-spinoza": ["Comparaison","L’Essai III et Matière et mémoire IV posent la liberté depuis la durée et la mémoire ; Spinoza pense la liberté comme activité par la compréhension de la nécessité. Dans L’Intuition philosophique, Bergson conjecture une direction commune à l’acte de connaître et à l’activité divine chez Spinoza ; le rapprochement a un appui ciblé en Éthique V, 36, mais ne permet pas de confondre éternité spinoziste et durée bergsonienne."],
     "author-leibniz": ["Contraste","L’Essai III interroge la prévision d’un acte libre ; L’Évolution créatrice IV confronte les métaphysiques modernes au devenir. Le monde de Leibniz et la production temporelle du nouveau ne relèvent pas d’un même régime du possible."],
     "author-riemann": [
       "Transformation",
@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · trois textes approfondis (108 moments)",
+    "Carte-mère · quatre textes approfondis (144 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9817,12 +9817,12 @@
     "117–142",
     "Comment remonter d’une doctrine formulée à son geste générateur ?",
     "Distinguer une liste de thèses et la direction singulière qui les fait naître.",
-    "Repères à approfondir : simplicité de l’intuition, image, expression conceptuelle, lectures de Berkeley et autres philosophes.",
+    "Suivre la direction génératrice d’une pensée, le rôle de l’image médiatrice, les quatre thèses de Berkeley, le rapprochement avec Spinoza et le contrôle de l’intuition par les faits.",
     "Éviter de réduire une pensée à ses influences ou à un résumé de ses conclusions ; vérifier les reconstructions d’auteurs.",
     "Dossier Auteur et Œuvres d’Atlas ; Le Bergsonisme I.",
     "Une doctrine complexe provient-elle nécessairement d’une addition de doctrines antérieures ?",
     "Non. Bergson invite à retrouver son impulsion propre.",
-    "Orientation · lecture suivie à venir",
+    "36 moments · 8 ateliers",
     "L%E2%80%99Intuition_philosophique"
   ],
   [
@@ -11101,11 +11101,384 @@
     const comparison=table('Bergson et Deleuze : trois problèmes à ne pas confondre',['Terme','Fonction philosophique','Erreur à éviter'],[['Possible rétroprojeté · Bergson','Le résultat réel devient représentable comme possible après sa création','Faire de cette image un principe qui préexistait à l’événement'],['Virtuel · Deleuze','Dimension réelle non actuelle dont la différenciation produit des formes actuelles','En faire une option imaginaire ou un simple réel incomplet'],['Actualisation · Deleuze','Processus de différenciation, non copie conforme d’un modèle préétabli','Identifier la genèse à la sélection de possibilités déjà constituées']],'data-a1-bergson-possible-compare');
     return '<div data-a1-bergson-possible><h4>Suivre les arguments · trente moments</h4><p>Essai publié en suédois en novembre 1930, à partir de vues présentées à Oxford en 1920 (note de Bergson). La lecture approfondit cinq articulations éditoriales et les trois notes, sans traiter l’essai comme un exposé systématique du vocabulaire deleuzien.</p>'+bergsonPossibleGroups.map(group).join('')+craft+neg+modal+'<div data-a1-bergson-possible-deleuze><h4>Raccord primaire · possible, virtuel et actualisation</h4>'+comparison+'<p>Dans son cours sur Foucault du 28 janvier 1986, Deleuze oppose explicitement les deux processus : le possible reçoit la réalité qu’il n’a pas encore, tandis que le virtuel est déjà réel et produit de l’actuel en se différenciant. Il prend ensuite l’élan vital comme exemple d’une virtualité qui trace des directions divergentes, avant de revenir aux rapports de forces chez Foucault. L’élan vital, le diagramme foucaldien et le possible bergsonien ne constituent pas trois noms de la même chose.</p><p><a data-a1-bergson-possible-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Lire le cours de Deleuze · 28 janvier 1986</a> · transcription, passage sur actualisation et différenciation. Rapprochement ciblé ; la collation des ouvrages publiés (Le Bergsonisme V, Différence et répétition IV, Foucault) reste à poursuivre.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au Bergsonisme')+bergsonLink('work-foucault','Prolonger avec Foucault')+'</div></div><h4>Ateliers d’appropriation</h4>'+bergsonPossibleLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-possible-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 99–116')+' ; lecture argumentative des passages structurants et de la note sur les obstacles. Les rapprochements avec l’art sont philosophiques ; ils ne démontrent ni une théorie biologique ni une thèse de physique. L’essai distingue lui-même l’espace homogène de l’espace-temps relativiste (note 2). Les reconstructions historiques des philosophies anciennes et modernes restent à vérifier chez les auteurs concernés.</p></div>';
   }
+
+  const bergsonGestureGroups=[
+  [
+    "Lire une philosophie de l’intérieur",
+    [
+      [
+        "IV.1",
+        "Rapprocher la philosophie de la vie",
+        "Ouverture du congrès de Bologne",
+        "Bergson souhaite une pratique philosophique plus proche de ce qui se transforme et se vit. Sa simplicité relève de son activité d’origine, non du nombre de propositions qu’elle énonce.",
+        "Une œuvre complexe peut avoir une orientation reconnaissable sans se résumer à un slogan.",
+        "Simplifier la présentation n’est pas supprimer les étapes de la démonstration."
+      ],
+      [
+        "IV.2",
+        "Le système comme édifice",
+        "Première lecture de l’histoire des idées",
+        "On peut d’abord repérer les questions, emprunts et articulations d’une doctrine achevée. Cette carte extérieure fournit une connaissance utile mais ne suffit pas à saisir ce que la pensée invente.",
+        "Un plan de lecture identifie les notions et leurs antécédents ; il ne rend pas encore compte de leur fonction singulière.",
+        "L’architecture conceptuelle est un niveau de lecture, pas un obstacle à éliminer."
+      ],
+      [
+        "IV.3",
+        "L’utilité de la comparaison",
+        "Travail préalable de l’historien",
+        "Rapprocher les textes aide à situer des différences qui ne seraient pas perceptibles sans ce travail. Bergson ne veut pas supprimer l’érudition mais la dépasser par une attention renouvelée à l’œuvre.",
+        "Confronter deux usages d’un même mot permet de voir ce qui change avec le problème nouveau.",
+        "Ne pas inventer une intuition d'auteur en ignorant son contexte ou ses sources."
+      ],
+      [
+        "IV.4",
+        "L’interpénétration des thèses",
+        "Deuxième lecture de la doctrine",
+        "En étudiant les arguments dans leurs relations, des propositions jusque-là séparées apparaissent comme les expressions solidaires d’une même démarche.",
+        "Relire une définition après une démonstration éclaire rétroactivement son rôle dans le raisonnement.",
+        "Cohérence reconstruite et compatibilité logique doivent être éprouvées, non présumées."
+      ],
+      [
+        "IV.5",
+        "La simplicité d’origine",
+        "L’intuition irréductible à la formule",
+        "Selon Bergson, le développement d’une pensée est un effort renouvelé pour exprimer une expérience ou une direction plus simple que les concepts disponibles. L’intuition ne devient pas pour autant un énoncé privilégié.",
+        "Une recherche longue modifie plusieurs formulations afin de rester fidèle à un problème central qu’aucune phrase n’épuise.",
+        "L’unité de l’œuvre est une hypothèse de lecture, pas une clé psychologique certaine."
+      ],
+      [
+        "IV.6",
+        "L’image médiatrice",
+        "Entre intuition et exposition",
+        "L’image reconstruite par l’interprète peut suggérer une attitude de pensée et rapprocher des thèses dispersées plus efficacement qu’une définition très générale.",
+        "La mélodie peut aider à sentir la continuité d’une durée sans en tenir lieu de démonstration.",
+        "L’image n’est pas l’intuition ; elle n’a pas à avoir été littéralement présente chez l’auteur."
+      ]
+    ]
+  ],
+  [
+    "Négation, contexte et mouvement propre",
+    [
+      [
+        "IV.7",
+        "Le refus comme indice",
+        "Le démon de Socrate",
+        "L’intuition peut se manifester d’abord en interdisant une manière d’aborder un problème. Bergson compare ce rôle à celui du signe intérieur de Socrate qui détourne d’une action.",
+        "Un philosophe peut refuser qu’on assimile une expérience qualitative à une quantité avant d’avoir toute sa théorie.",
+        "Un sentiment de refus n’est pas une preuve : il doit orienter une enquête argumentée."
+      ],
+      [
+        "IV.8",
+        "L’autocorrection",
+        "Les détours d’une philosophie",
+        "La direction intuitive peut faire repérer au philosophe que ses propres déductions l’ont conduit à une proposition mal ajustée à son problème. Le système est donc aussi l’histoire de ses corrections.",
+        "Un concept repris dans un livre plus tardif peut changer de fonction plutôt que simplement recevoir une définition supplémentaire.",
+        "Il faut vérifier les transformations effectives dans les textes, pas imaginer une cohérence où il y a rupture."
+      ],
+      [
+        "IV.9",
+        "La courbe et la tangente",
+        "Image du mouvement intellectuel",
+        "Un raisonnement prolongé selon une direction locale peut s’écarter du geste qui l’avait motivé. La reprise du problème initial modifie alors le développement de la thèse.",
+        "L’extension d’une analyse du souvenir à toute la vie doit être réexaminée si elle dépasse les faits étudiés.",
+        "La rigueur logique et le retour à l’intuition ne sont pas des ennemis."
+      ],
+      [
+        "IV.10",
+        "Le contexte comme matériau",
+        "Historicité de l’expression",
+        "Les sciences, les débats et les concepts de l’époque fournissent au philosophe des moyens d’expression et des problèmes. Bergson demande de distinguer ces moyens de la nouveauté produite dans leur usage.",
+        "Un vocabulaire hérité peut servir à formuler un problème inédit.",
+        "Contexte ne signifie pas décor interchangeable : les transformations historiques doivent rester étudiées."
+      ],
+      [
+        "IV.11",
+        "Mosaïque ou organisme",
+        "Deux modèles de reconstruction",
+        "Comparer une philosophie à une construction aide à repérer des éléments ; la comparer à un organisme rend mieux compte de leur dépendance mutuelle. Pourtant, même ce second modèle ne suffit pas à atteindre l’impulsion originale.",
+        "Deux systèmes peuvent employer un terme commun selon des architectures très différentes.",
+        "Ces modèles sont des images interprétatives, non des explications biologiques de la philosophie."
+      ],
+      [
+        "IV.12",
+        "Une direction à travers ses matériaux",
+        "L’image du tourbillon",
+        "Bergson représente le mouvement propre d’une pensée par une forme dynamique qui entraîne les matériaux rencontrés sur son parcours. Il imagine qu’elle aurait pu s’exprimer autrement en un autre temps.",
+        "Une même difficulté peut recevoir des formulations différentes sans que toutes les thèses historiques soient identiques.",
+        "Le contrefactuel bergsonien est une proposition méthodologique ; il ne prouve pas qu’une philosophie puisse exister indépendamment de toute histoire."
+      ]
+    ]
+  ],
+  [
+    "Berkeley : mettre à l’épreuve les parties de la doctrine",
+    [
+      [
+        "IV.13",
+        "Le détour par Spinoza",
+        "Exemple préparatoire",
+        "Bergson oppose la complexité démonstrative de l’Éthique à ce qu’il conjecture être son impulsion : un rapport entre l’acte de connaître et l’activité divine. Il passe ensuite à Berkeley.",
+        "La dernière partie de l’Éthique invite à relire le rapport entre connaissance, activité et béatitude.",
+        "C’est une approximation bergsonienne ; la science intuitive et l’éternité spinozistes ne sont pas la durée bergsonienne."
+      ],
+      [
+        "IV.14",
+        "Les quatre thèses de Berkeley",
+        "Architecture initiale",
+        "Bergson distingue d’abord idéalisme de la matière, critique des idées générales abstraites, activité des esprits et théisme. Ces catégories sont des repères dont il faut étudier les rapports.",
+        "Un tableau de quatre thèses sert de point de départ à une enquête sur leur solidarité.",
+        "Cette carte est celle de Bergson, non le sommaire officiel du Traité de Berkeley."
+      ],
+      [
+        "IV.15",
+        "La limite de l’inventaire des influences",
+        "Descartes, Hobbes et autres",
+        "L’identification de ressemblances avec des auteurs précédents ne permet pas de reconstruire le fonctionnement concret de la philosophie de Berkeley. Les catégories changent de sens dans leurs relations.",
+        "Deux penseurs peuvent critiquer les abstractions sans défendre la même conception de la perception.",
+        "Les filiations mentionnées par Bergson appellent des vérifications historiques propres."
+      ],
+      [
+        "IV.16",
+        "La matière selon Berkeley lu par Bergson",
+        "Idéalisme et réalité sensible",
+        "Bergson comprend le refus d'une substance matérielle indépendante comme le refus d’un dessous caché derrière les qualités perçues. Le monde sensible n’est pas annulé au profit d’un rêve individuel.",
+        "La couleur et la résistance sont saisies selon des modes déterminés, sans postuler un substrat invisible auquel elles ressembleraient.",
+        "Chez Berkeley, le sensible implique des esprits qui perçoivent ; ne pas assimiler cette position aux images existant en elles-mêmes chez Bergson."
+      ],
+      [
+        "IV.17",
+        "De l’idéalisme à la critique de l’abstraction",
+        "Lien interne de deux thèses",
+        "Si le sensible ne dissimule pas une essence matérielle sous ses qualités, on ne peut simplement en extraire une extension commune indifférente aux perceptions. Bergson montre la fonction de cette critique dans la théorie de la vision.",
+        "Une étendue vue et une étendue tactile ne sont pas d’abord une seule sensation abstraite.",
+        "Berkeley n’abolit pas la généralité : l’introduction du Traité §12 permet à une idée particulière de représenter d’autres idées particulières."
+      ],
+      [
+        "IV.18",
+        "La substance hypostasiée",
+        "Langage et existence",
+        "La répétition d’un terme comme existence peut suggérer qu’un substrat commun se cache derrière des perceptions différentes. Bergson rattache cette illusion à la critique berkeleyenne des abstractions.",
+        "Employer le même verbe exister pour plusieurs qualités n’établit pas à lui seul une substance matérielle indépendante.",
+        "Il s’agit d’un argument philosophique, non d’une règle générale qui interdirait tout concept de substance."
+      ]
+    ]
+  ],
+  [
+    "Les images qui reconduisent à l’impulsion",
+    [
+      [
+        "IV.19",
+        "Passivité et cause active",
+        "De la matière aux esprits",
+        "Si une idée sensible est passive, Berkeley refuse de lui attribuer le pouvoir de produire une autre idée. Il place la causalité du côté de l’activité spirituelle.",
+        "Le fait que deux perceptions se succèdent régulièrement ne suffit pas, selon Berkeley, à faire de la première un agent.",
+        "Distinguer ce raisonnement métaphysique de la causalité étudiée par les sciences."
+      ],
+      [
+        "IV.20",
+        "L’ordre sensible et Dieu",
+        "Deux volontés dans la lecture de Bergson",
+        "Berkeley distingue les idées imaginées à volonté des perceptions sensorielles non choisies ; Bergson interprète la matière comme un rapport de passivité entre activité humaine et divine.",
+        "On ne choisit pas à volonté toutes les qualités sensibles que l’on rencontre lorsqu’on ouvre les yeux.",
+        "Ne pas confondre ce théisme avec l’immanence spinoziste ou avec l'ontologie bergsonienne de la matière."
+      ],
+      [
+        "IV.21",
+        "Siris et la généralité divine",
+        "Une articulation discutée",
+        "Bergson explique la présence d’éléments platoniciens dans Siris en distinguant les abstractions liées aux corps des intentions divines qui, selon sa lecture, donnent leur sens aux phénomènes.",
+        "Une classification commode des apparences diffère d’une thèse métaphysique sur leur ordre.",
+        "Cette explication de Siris est attribuée à Bergson et reste à vérifier dans le texte de Siris."
+      ],
+      [
+        "IV.22",
+        "Le corps et l’âme de la doctrine",
+        "Interdépendance et limite",
+        "La circulation des raisons entre les quatre thèses fournit une connaissance de l’organisation interne de la philosophie. Bergson veut encore retrouver le mouvement qui fait apparaître cette organisation.",
+        "Une carte des dépendances indique comment des propositions se soutiennent ; une lecture suivie fait apparaître le problème qui commande ces liens.",
+        "Chercher le geste générateur ne dispense jamais de contrôler les arguments."
+      ],
+      [
+        "IV.23",
+        "Deux images de Berkeley",
+        "Pellicule et langage",
+        "Bergson propose l’image visuelle d’une pellicule transparente entre la personne et Dieu, rendue opaque par les abstractions. Il la rapproche d’une image linguistique présente chez Berkeley : les signes sensibles orientent l’action.",
+        "Traiter les signes d’une phrase comme des êtres isolés peut détourner de leur rôle dans la signification.",
+        "La pellicule est une reconstruction explicite de Bergson ; le langage de la nature est attesté chez Berkeley, notamment dans Nouvelle théorie de la vision §147."
+      ],
+      [
+        "IV.24",
+        "L’image n'est pas la clé finale",
+        "Retour de l’interprétation au texte",
+        "L’image peut rapprocher l’interprète de l’impulsion d’une philosophie ; mais prétendre la dépasser en une seule formule risque de la transformer en généralité vide. Les thèses doivent enrichir et vérifier l’image.",
+        "Une formule comme relation entre esprit et Dieu est trop générale pour identifier la singularité de Berkeley ; il faut revenir aux perceptions, à la volonté et aux signes.",
+        "Ne pas attribuer automatiquement l’image reconstruite ou le résumé à l’auteur étudié."
+      ]
+    ]
+  ],
+  [
+    "De l’impulsion aux concepts, et de la philosophie aux sciences",
+    [
+      [
+        "IV.25",
+        "Une pensée qui s’articule",
+        "Le sens et la parole",
+        "Bergson compare la formation d’un système à la parole : une direction de pensée s’exprime grâce aux relations entre les mots, plutôt que par leur simple juxtaposition.",
+        "Une phrase peut être traduite avec d’autres mots à condition de conserver le mouvement de son sens.",
+        "L’analogie ne nie pas que le langage contribue lui-même au travail de pensée."
+      ],
+      [
+        "IV.26",
+        "Les concepts transformés par leur usage",
+        "Du geste à la formulation",
+        "Les idées héritées reçoivent une fonction nouvelle lorsqu'elles sont engagées dans une démarche différente. Leur sens doit être lu dans la structure où elles travaillent.",
+        "Le mot liberté ne joue pas le même rôle selon que la question porte sur la connaissance de la nécessité ou sur une décision qui mûrit.",
+        "Ne pas attribuer automatiquement des concepts identiques à deux auteurs qui emploient le même terme."
+      ],
+      [
+        "IV.27",
+        "La philosophie n’est pas l’encyclopédie des sciences",
+        "Unification et compétences",
+        "Bergson conteste l’idée selon laquelle le philosophe, parce qu’il serait philosophe, pourrait extrapoler les conclusions du savant au-delà de leurs limites. Il doit apprendre ce que son problème exige.",
+        "Une recherche sur la mémoire ne devient pas plus rigoureuse par la seule généralisation de résultats expérimentaux.",
+        "L’interdisciplinarité exige des méthodes et des preuves, non une autorisation à dépasser les faits."
+      ],
+      [
+        "IV.28",
+        "Le domaine du plausible",
+        "Le danger d’une synthèse surplombante",
+        "Si la philosophie prolonge seulement des inductions et des déductions au-delà du champ où elles sont justifiées, elle devient spéculation hypothétique. Bergson part d’une expérience propre qu’il veut communicable.",
+        "Il faut distinguer l’hypothèse ouverte par une analogie et ce qui est effectivement démontré.",
+        "La conviction intime du philosophe n’est pas une preuve publique suffisante."
+      ],
+      [
+        "IV.29",
+        "Deux faces de l’expérience",
+        "Multiplicité et durée",
+        "Bergson oppose les opérations qui saisissent des faits séparables et répétables à une attention à la pénétration mutuelle des moments vécus. Il y voit des directions de connaissance différentes.",
+        "Mesurer des intervalles d’un morceau de musique et en éprouver la continuité sont deux façons de traiter une succession.",
+        "Ne pas déduire que les sciences contemporaines ne peuvent étudier aucun processus ou changement."
+      ],
+      [
+        "IV.30",
+        "Le contrôle par le dehors",
+        "Une intuition à l’épreuve des faits",
+        "L’intuition n’est légitime que si ses articulations peuvent rencontrer les observations pertinentes, les lois et les difficultés réelles. Elle ne s’affranchit pas de la résistance de ce qui est étudié.",
+        "Une idée sur le souvenir doit se confronter aux observations et préciser le champ où elle est défendable.",
+        "Le contrôle des faits ne garantit pas la vérité de l'ensemble de la métaphysique ; ne pas confondre hypothèse et résultat."
+      ]
+    ]
+  ],
+  [
+    "Voir le devenir et transformer la lecture",
+    [
+      [
+        "IV.31",
+        "Analyse plutôt que synthèse",
+        "Déploiement d’une unité relative",
+        "Bergson décrit cette rencontre de la philosophie avec des connaissances multiples comme une articulation progressive d’une unité initiale, non comme une addition puis une généralisation de résultats.",
+        "Une distinction rencontrée dans un problème peut se subdiviser pour traiter ses différents aspects, mais doit être rééprouvée à chacun.",
+        "L’unité est locale et relative ; ne pas en faire un principe total qui expliquerait toutes choses."
+      ],
+      [
+        "IV.32",
+        "Action et sympathie",
+        "Différentes orientations du travail",
+        "La recherche scientifique est présentée comme une détermination des conditions répétables de l’action ; la démarche philosophique voudrait suivre le mouvement en train de s’accomplir.",
+        "Identifier les conditions de réussite d’une action diffère de décrire sa maturation vécue.",
+        "Ce partage est bergsonien et historique ; la sympathie philosophique n’est ni sentiment de sympathie personnelle ni privilège sur les sciences."
+      ],
+      [
+        "IV.33",
+        "L’esprit de simplicité",
+        "Retour à l’expérience ordinaire",
+        "La philosophie peut commencer par un déplacement de l’attention, lorsqu’on ne part plus exclusivement d’états fixes et de repères utiles. La simplicité de ce geste n’abolit pas la profondeur de son étude.",
+        "Faire attention à une conversation en train de changer plutôt qu’à une liste de répliques déjà transcrites.",
+        "Accessibilité de l’entrée et difficulté de l’enquête sont compatibles."
+      ],
+      [
+        "IV.34",
+        "La stabilité comme forme du devenir",
+        "Image de la mélodie",
+        "La continuité n’est pas une collection d’instants qui réclamerait un support invariable pour les réunir. Bergson invite à examiner la mobilité dont nos représentations extraient les états.",
+        "Le maintien du sens d’une phrase passe par sa transformation au cours de l’écoute.",
+        "Distinguer le mouvement vécu de sa représentation ; la stabilité relative garde un sens pratique."
+      ],
+      [
+        "IV.35",
+        "Le retour à la perception contre une certaine lecture de Kant",
+        "L’intuition dans les limites sensibles",
+        "Bergson soutient qu’il n’est pas nécessaire d’accéder à une faculté suprasensible : il s’agit de modifier la manière dont la perception et la conscience découpent le devenir.",
+        "Revenir à la continuité d’un mouvement peut déplacer une opposition posée à partir d’immobilités.",
+        "Cette critique bergsonienne du criticisme n’est pas la définition kantienne de l’intuition sensible ou de la connaissance."
+      ],
+      [
+        "IV.36",
+        "Voir sous l’aspect de la durée",
+        "Conclusion pratique et joie",
+        "Bergson associe la philosophie ainsi comprise à l’élargissement du présent vécu : le passé contribue à la perception actuelle et la stabilité n’épuise pas le devenir. Il espère une transformation de notre rapport à la vie.",
+        "Relire une expérience en tenant compte de la continuité de son histoire modifie parfois son sens.",
+        "Une perspective philosophique n’est ni une garantie de joie ni une technique thérapeutique."
+      ]
+    ]
+  ]
+];
+  const bergsonGestureLabs=[
+  [
+    "Cartographier sans réduire",
+    "Pour présenter une œuvre, distinguez les informations sur les influences, les thèses et le problème directeur. Quelle erreur éviter ?",
+    "Les influences et le plan sont nécessaires, mais le problème directeur doit être reconstruit en examinant le rôle des concepts et leurs transformations dans les arguments. Il ne faut pas substituer une formule à l’œuvre."
+  ],
+  [
+    "Le refus initial",
+    "Un auteur refuse d’identifier la durée à une succession d’instants. Comment passer de cette opposition à un argument ?",
+    "Examiner les conditions de la mesure et la structure d’une continuité vécue ; montrer ce qui est perdu quand on les identifie. Le refus suggère une difficulté, il ne constitue pas sa démonstration."
+  ],
+  [
+    "Spinoza lu par Bergson",
+    "L’amour intellectuel du sujet pour Dieu et l’amour de Dieu pour soi apparaissent unis dans Éthique V, 36. Faut-il conclure que Spinoza soutient la métaphysique de Bergson ?",
+    "Non. Le passage soutient une comparaison ciblée avec l'interprétation de Bergson, mais il dépend de la démonstration spinoziste, de sa conception de Dieu, de l’éternité et de la connaissance ; il ne donne pas une théorie de la durée."
+  ],
+  [
+    "Les quatre thèses de Berkeley",
+    "Quel lien Bergson établit-il entre la critique des abstractions et l’idéalisme de Berkeley ?",
+    "Si les qualités sensibles ne cachent pas un substrat indépendant, on ne peut postuler derrière elles une extension matérielle abstraite commune à toutes. Le Traité, introduction §12, distingue pourtant la généralité représentative d’une idée particulière et l’idée générale abstraite."
+  ],
+  [
+    "Deux images et deux statuts",
+    "Dans l’exemple de Berkeley, distinguez la pellicule transparente et le langage de la nature.",
+    "La pellicule est une image explicitement reconstruite par Bergson pour faire saisir la fonction des abstractions ; le langage de la nature figure chez Berkeley lui-même dans Nouvelle théorie de la vision §147. Les deux peuvent orienter l’étude sans se confondre avec l'intuition."
+  ],
+  [
+    "Comparer sans confondre",
+    "Bergson et Berkeley discutent l’accès au monde sensible. Leurs concepts de matière et de perception sont-ils interchangeables ?",
+    "Non. Berkeley refuse la substance matérielle indépendante d’un esprit ; Bergson part dans Matière et mémoire d’un ensemble d’images qui inclut notre corps. Comparer les problèmes ne doit pas abolir la différence ontologique."
+  ],
+  [
+    "Une intuition à éprouver",
+    "Une hypothèse philosophique paraît féconde mais entre en conflit avec des observations scientifiques établies. Que doit faire l’interprète ?",
+    "Identifier précisément le domaine et les observations concernées, distinguer la portée du concept et celle du résultat expérimental, puis revoir l’hypothèse ou sa formulation. La fidélité à une intuition ne dispense pas de l’enquête."
+  ],
+  [
+    "Relire un dossier Atlas",
+    "Choisissez une œuvre : repérez un problème, les concepts mobilisés, les déplacements accomplis et une image qui aide à les comprendre. Comment valider votre reconstruction ?",
+    "Vérifier la formulation dans les textes, expliquer comment les thèses successives répondent au problème, signaler les exceptions et préciser si l’image vient de l’auteur ou de nous. Reconstituer le mouvement ne veut pas dire inventer une intention cachée."
+  ]
+];
+  function bergsonGesturePanel(table,ext){
+    const src='L%E2%80%99Intuition_philosophique';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-gesture-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire L’Intuition philosophique · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-gesture-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const levels=table('Quatre niveaux de lecture, ni concurrents ni interchangeables',['Niveau','Geste de lecture','Danger'],[['Extérieur','Situer l’époque, les débats et les influences','Réduire l’œuvre à un assemblage de matériaux'],['Architectural','Reconstituer les thèses, arguments et dépendances','Supposer une cohérence sans étudier les passages'],['Image médiatrice','Chercher une comparaison qui éclaire leur mouvement commun','Confondre une image éditoriale avec la pensée de l’auteur'],['Direction intuitive','Approcher le geste générateur par les textes et leurs transformations','Prétendre posséder une formule qui dispense de lire']],'data-a1-bergson-gesture-level');
+    const berkeley=table('Les quatre thèses de Berkeley selon Bergson : rapports internes',['Thèse','Fonction dans la lecture','Source primaire à comparer'],[['Idéalisme','Le sensible ne suppose pas de substrat matériel indépendant des esprits','Principles, §§1–7'],['Critique des idées générales abstraites','Un mot commun ne postule pas une essence matérielle indépendante','Principles, introduction §12 et §§4–5'],['Spiritualisme et volontarisme','Les idées sont passives ; l’esprit perçoit et agit','Principles, §§25–29'],['Théisme','L’ordre des idées sensibles ne dépend pas de la seule volonté du sujet','Principles, §§29–33']],'data-a1-bergson-gesture-berkeley');
+    const images=table('Deux images dans l’interprétation de Berkeley',['Image','Ce qu’elle suggère','Statut'],[['Pellicule transparente','Les abstractions peuvent masquer le rapport entre expérience sensible et Dieu','Reconstruction visuelle de Bergson ; pas une citation attribuée à Berkeley'],['Langage de la nature','Les signes visuels orientent l’action par des relations apprises','Comparaison de Berkeley attestée dans la Nouvelle théorie de la vision, §147']],'data-a1-bergson-gesture-image');
+    const practice=table('Lecture et contrôle : une transposition éditoriale pour Atlas',['Étape','Travail du lecteur','Vérification'],[['Entrer','Identifier une situation et une difficulté déterminée','Ne pas remplacer l’auteur par une analogie facile'],['Suivre','Reconstruire les enchaînements et les objections','Rendre les arguments consultables dans leurs textes'],['Ressaisir','Distinguer le mouvement des concepts et proposer une image','Marquer le statut original ou éditorial de l’image'],['Éprouver','Revenir aux textes, aux divergences et aux domaines pertinents','Réviser la reconstruction si elle masque une différence']],'data-a1-bergson-gesture-practice');
+    return '<div data-a1-bergson-gesture><h4>Suivre les arguments · trente-six moments</h4><p>Conférence prononcée à Bologne le 10 avril 1911. Les six groupes éditoriaux suivent l’étude de la direction d’une philosophie, puis l’épreuve comparative de Berkeley et Spinoza et le rapport de la philosophie aux sciences. Les exemples pédagogiques sont distincts du texte original.</p>'+bergsonGestureGroups.map(group).join('')+levels+berkeley+images+'<div data-a1-bergson-gesture-sources><h4>Contrôler la reconstruction de Bergson dans les textes des auteurs</h4><p><b>Berkeley :</b> dans le Traité des principes de la connaissance humaine, l’introduction §12 accepte la généralité représentative d’une idée particulière et refuse l’idée générale abstraite au sens discuté ; §§4–6 et 25–30 relient critique de la substance matérielle, passivité des idées et activité spirituelle. Ce contrôle confirme des liens analysés par Bergson sans réduire la théorie de Berkeley à un simple nominalisme lexical.</p><p><a data-a1-bergson-gesture-source href="https://www.gutenberg.org/files/4723/4723-h/4723-h.htm" target="_blank" rel="noopener noreferrer">Berkeley · Principles, introduction et §§4–6, 25–30 (anglais)</a></p><p>La comparaison linguistique de la perception visuelle est effectivement présente dans la Nouvelle théorie de la vision, §147. La pellicule transparente est une reconstruction bergsonienne, non une formulation de Berkeley. La spécificité de Siris et les filiations historiques demandent une autre lecture primaire.</p><p><a data-a1-bergson-gesture-source href="https://www.gutenberg.org/cache/epub/4722/pg4722-images.html" target="_blank" rel="noopener noreferrer">Berkeley · An Essay Towards a New Theory of Vision, §147 (anglais)</a></p><p><b>Spinoza :</b> Éthique V, proposition 36, rapporte l’amour intellectuel du sujet à l’amour par lequel Dieu s’aime lui-même. Ce passage donne une prise textuelle au rapprochement de Bergson ; il ne valide pas toute son interprétation et ne permet pas de substituer la durée à l’éternité spinoziste. La proposition appartient à une démonstration dont le dossier Spinoza conserve les articulations.</p><p><a data-a1-bergson-gesture-source href="https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Spinoza,_trad._Saisset,_1861,_tome_III.djvu/284" target="_blank" rel="noopener noreferrer">Spinoza · Éthique V, proposition 36 (Saisset, 1861)</a></p><div class="a1matrix-links">'+bergsonLink('author-spinoza','Relire Spinoza')+bergsonLink('work-spinoza','Relire l’œuvre consacrée à Spinoza')+'</div></div>'+practice+'<h4>Ateliers d’appropriation</h4>'+bergsonGestureLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-gesture-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 117–142')+' ; lecture argumentative des passages structurants, non collation exhaustive. Les formulations théologiques et la critique de Kant restent situées dans l’argumentation de Bergson. Les contrôles de Berkeley et Spinoza sont ciblés et ne remplacent pas une étude complète de leurs textes. La méthode éditoriale récapitulative est une transposition Atlas, non un tableau dressé par Bergson.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les deux introductions et Le possible et le réel sont approfondis (108 moments et 23 ateliers). Les six autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les quatre premiers textes sont approfondis (144 moments et 31 ateliers). Les cinq autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -11207,7 +11580,13 @@
     ["La Pensée et le mouvant","Indétermination","Une ouverture qui ne se réduit pas à une compétition d’options préétablies.","Pour Bergson, la durée créatrice ne se définit pas seulement par l’incertitude relative à un résultat : elle contribue à la formation de ce qui advient. Ne pas assimiler cette thèse à l’indéterminisme quantique.","III"],
     ["La Pensée et le mouvant","Surmontabilité","Une invention peut produire les moyens de lever son propre obstacle.","La note finale du texte nuance l’absence préalable d’empêchement : l’action créatrice peut rendre surmontable un obstacle qui ne l’était pas avec les moyens jusqu’alors disponibles.","III"],
     ["La Pensée et le mouvant","Création de soi","Une histoire personnelle transforme les capacités et les décisions.","Les actions participent à la formation du caractère à partir des circonstances et du passé. Cette création n’est ni indépendance absolue à l’égard des conditions, ni garantie psychologique de réussite.","III"],
-    ["La Pensée et le mouvant","Virtuel","Un mot dont le sens dépend du contexte exact.","Dans l'exemple optique de cet essai, l'image virtuelle du miroir est produite à partir de la présence réelle et du dispositif ; Bergson refuse aussi d'identifier une simple absence d'obstacle à une préexistence idéale. Ne pas lire ce seul emploi comme la définition technique du virtuel chez Deleuze.","III"]
+    ["La Pensée et le mouvant","Virtuel","Un mot dont le sens dépend du contexte exact.","Dans l'exemple optique de cet essai, l'image virtuelle du miroir est produite à partir de la présence réelle et du dispositif ; Bergson refuse aussi d'identifier une simple absence d'obstacle à une préexistence idéale. Ne pas lire ce seul emploi comme la définition technique du virtuel chez Deleuze.","III"],
+    ["La Pensée et le mouvant","Intuition génératrice","Une impulsion de pensée dont l’expression s’articule dans l’œuvre.","Bergson invite à retrouver la direction singulière d’une philosophie par sa reconstruction attentive. Elle n’est pas une formule suffisante ni une intention psychologique que l’interprète constaterait directement.","IV"],
+    ["La Pensée et le mouvant","Image médiatrice","Une image qui aide à passer des concepts au geste de pensée.","Elle suggère une attitude et rassemble des rapports internes ; il faut distinguer l’image produite par l’auteur de celle reconstruite par l’interprète, et ne pas la substituer à la démonstration.","IV"],
+    ["La Pensée et le mouvant","Puissance de négation","Le refus d’une thèse peut indiquer une direction de recherche.","L’intuition s’annonce parfois dans ce qui ne peut convenir au problème rencontré, y compris au cours d’une autocorrection. Le refus doit être éprouvé par des arguments et des faits.","IV"],
+    ["La Pensée et le mouvant","Mouvement de pensée","La pensée se déploie dans les relations entre ses formulations.","Une idée héritée peut recevoir un rôle nouveau au sein d’une démarche philosophique ; lire les thèses dans leurs rapports ne suppose pas une continuité historique totale.","IV"],
+    ["La Pensée et le mouvant","Sympathie philosophique","Chercher à suivre le devenir plutôt qu’à le reconstruire seulement par des états fixes.","Dans la conférence de 1911, Bergson distingue cette orientation de la connaissance pratique des régularités ; il exige que ses développements rencontrent les faits pertinents.","IV"],
+    ["La Pensée et le mouvant","Sub specie durationis","Considérer les choses selon la continuité de leur devenir.","La perception de la durée implique le prolongement du passé dans le présent et la mobilité sous les stabilisations utiles. Ne pas confondre cette formule avec sub specie aeternitatis chez Spinoza.","IV"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
