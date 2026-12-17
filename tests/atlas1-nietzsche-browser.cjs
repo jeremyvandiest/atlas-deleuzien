@@ -1155,7 +1155,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await retroLab.locator('details > summary').click();
   assert.match(await retroLab.innerText(),/absence d’obstacle/);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
-  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite','Religion dynamique','Religion mixte','Mysticisme complet','Extase','Nuit obscure','Amour créateur','Recoupement','Optimisme empirique','Survie','Dimorphisme psychique','Démocratie','Fraternité','Patriotisme','Loi de dichotomie','Loi de double frénésie','Machinisme','Supplément d’âme','Simplicité','Mécanique et mystique']],['La Pensée et le mouvant',["Durée","Précision philosophique","Temps spatialisé","Possibilité négative","Possibilité positive","Mouvement rétrograde du vrai","Logique de rétrospection","Création"]]]){
+  // V10.170 : introduction II, méthode et épreuve des problèmes.
+  const method=thought.locator('[data-a1-bergson-method]');
+  assert.equal(await method.locator('[data-a1-bergson-method-unit]').count(),54);
+  assert.equal(await method.locator('[data-a1-bergson-method-group]').count(),9);
+  assert.equal(await method.locator('[data-a1-bergson-method-repere]').count(),20);
+  assert.equal(await method.locator('[data-a1-bergson-method-lab]').count(),10);
+  for(const [suffix,rows] of [['clarity',4],['field',3],['general',3],['problem',3],['learning',4]])assert.equal(await method.locator('[data-a1-bergson-method-'+suffix+']').count(),rows);
+  for(const group of await method.locator('[data-a1-bergson-method-group]').all()){
+    assert.equal(await group.locator('[data-a1-bergson-method-unit]').count(),6);
+    await group.locator(':scope > summary').click();
+    const unit=group.locator('[data-a1-bergson-method-unit]').first();
+    await unit.locator(':scope > summary').click();
+    assert.match(await unit.innerText(),/Argument/);
+    assert.match(await unit.innerText(),/Distinction/);
+    assert.ok(await unit.getByRole('link',{name:'Lire l’introduction II · PUF, 1938',exact:true}).isVisible());
+    await unit.locator(':scope > summary').click();
+    await group.locator(':scope > summary').click();
+  }
+  const methodLab=method.locator('[data-a1-bergson-method-lab]').nth(5);
+  await methodLab.locator(':scope > summary').click();
+  await methodLab.locator('details > summary').click();
+  assert.match(await methodLab.innerText(),/histoire du vivant/);
+  assert.equal(await thought.locator('[data-a1-bergson-retro-unit],[data-a1-bergson-method-unit]').count(),78);
+  assert.equal(await thought.locator('[data-a1-bergson-retro-lab],[data-a1-bergson-method-lab]').count(),16);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [work,names] of [['Essai sur les données immédiates de la conscience',['Durée','Multiplicité','Liberté']],['Matière et mémoire',['Image','Perception pure','Centre d’indétermination','Mémoire-habitude','Reconnaissance','Souvenir pur','Image-souvenir','Cône','Contraction / détente']],['L’Évolution créatrice',['Durée','Finalité','Élan vital','Adaptation','Divergence','Torpeur','Instinct','Intelligence','Intuition','Conscience','Homo faber','Matérialité','Spatialité','Ordre vital','Ordre géométrique','Désordre','Individuation','Création','Néant','Négation','Mécanisme cinématographique','Devenir','Instant quelconque','Faux problème','Genèse']],['Les Deux Sources de la morale et de la religion',['Obligation morale','Tout de l’obligation','Moi social','Morale close','Morale ouverte','Aspiration','Émotion créatrice','Société close','Société ouverte','Justice','Fonction fabulatrice','Religion statique','Instinct virtuel','Tabou','Hasard','Personnalisation partielle','Magie','Mythologie','Rite','Religion dynamique','Religion mixte','Mysticisme complet','Extase','Nuit obscure','Amour créateur','Recoupement','Optimisme empirique','Survie','Dimorphisme psychique','Démocratie','Fraternité','Patriotisme','Loi de dichotomie','Loi de double frénésie','Machinisme','Supplément d’âme','Simplicité','Mécanique et mystique']],['La Pensée et le mouvant',["Durée","Précision philosophique","Temps spatialisé","Possibilité négative","Possibilité positive","Mouvement rétrograde du vrai","Logique de rétrospection","Création","Intuition","Intelligence","Deux espèces de clarté","Idée générale","Généralisation vécue","Position des problèmes","Faux problème","Contrôle réciproque","Homo loquax","Attention à la vie"]]]){
     assert.equal(await page.evaluate(w=>GLOSS_CONTEXT_AUTHORS[w],work),'Bergson');
     for(const name of names)assert.ok(await page.evaluate(([w,n])=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]?.[w]?.definition&&GLOSS_CONTEXTS[n][w].sources.includes('Bergson original')),[work,name]),name);
   }
