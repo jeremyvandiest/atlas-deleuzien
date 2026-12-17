@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · quatre textes approfondis (144 moments)",
+    "Carte-mère · cinq textes approfondis (186 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9831,12 +9831,12 @@
     "143–176",
     "Comment percevoir le changement sans le reconstruire à partir d’immobilités ?",
     "Distinguer une expérience qui change et la série d’images fixes par laquelle on la représente.",
-    "Deux conférences : élargissement de la perception ; réalité du changement, mobilité et continuité.",
+    "Suivre les deux conférences : perception élargie, critique de la reconstruction du mouvement, substantialité du changement, continuité du passé et du présent.",
     "Examiner la transformation de la perception et le rapport de la philosophie à l’art, sans assimiler vision artistique et preuve scientifique.",
     "Matière et mémoire IV ; L’Évolution créatrice IV ; Cinéma 1.",
     "Une succession de descriptions fixes est-elle le changement lui-même ?",
     "Non. Elle peut en représenter les étapes sans restituer sa continuité.",
-    "Orientation · lecture suivie à venir",
+    "42 moments · 9 ateliers",
     "La_Perception_du_changement"
   ],
   [
@@ -11474,11 +11474,442 @@
     const practice=table('Lecture et contrôle : une transposition éditoriale pour Atlas',['Étape','Travail du lecteur','Vérification'],[['Entrer','Identifier une situation et une difficulté déterminée','Ne pas remplacer l’auteur par une analogie facile'],['Suivre','Reconstruire les enchaînements et les objections','Rendre les arguments consultables dans leurs textes'],['Ressaisir','Distinguer le mouvement des concepts et proposer une image','Marquer le statut original ou éditorial de l’image'],['Éprouver','Revenir aux textes, aux divergences et aux domaines pertinents','Réviser la reconstruction si elle masque une différence']],'data-a1-bergson-gesture-practice');
     return '<div data-a1-bergson-gesture><h4>Suivre les arguments · trente-six moments</h4><p>Conférence prononcée à Bologne le 10 avril 1911. Les six groupes éditoriaux suivent l’étude de la direction d’une philosophie, puis l’épreuve comparative de Berkeley et Spinoza et le rapport de la philosophie aux sciences. Les exemples pédagogiques sont distincts du texte original.</p>'+bergsonGestureGroups.map(group).join('')+levels+berkeley+images+'<div data-a1-bergson-gesture-sources><h4>Contrôler la reconstruction de Bergson dans les textes des auteurs</h4><p><b>Berkeley :</b> dans le Traité des principes de la connaissance humaine, l’introduction §12 accepte la généralité représentative d’une idée particulière et refuse l’idée générale abstraite au sens discuté ; §§4–6 et 25–30 relient critique de la substance matérielle, passivité des idées et activité spirituelle. Ce contrôle confirme des liens analysés par Bergson sans réduire la théorie de Berkeley à un simple nominalisme lexical.</p><p><a data-a1-bergson-gesture-source href="https://www.gutenberg.org/files/4723/4723-h/4723-h.htm" target="_blank" rel="noopener noreferrer">Berkeley · Principles, introduction et §§4–6, 25–30 (anglais)</a></p><p>La comparaison linguistique de la perception visuelle est effectivement présente dans la Nouvelle théorie de la vision, §147. La pellicule transparente est une reconstruction bergsonienne, non une formulation de Berkeley. La spécificité de Siris et les filiations historiques demandent une autre lecture primaire.</p><p><a data-a1-bergson-gesture-source href="https://www.gutenberg.org/cache/epub/4722/pg4722-images.html" target="_blank" rel="noopener noreferrer">Berkeley · An Essay Towards a New Theory of Vision, §147 (anglais)</a></p><p><b>Spinoza :</b> Éthique V, proposition 36, rapporte l’amour intellectuel du sujet à l’amour par lequel Dieu s’aime lui-même. Ce passage donne une prise textuelle au rapprochement de Bergson ; il ne valide pas toute son interprétation et ne permet pas de substituer la durée à l’éternité spinoziste. La proposition appartient à une démonstration dont le dossier Spinoza conserve les articulations.</p><p><a data-a1-bergson-gesture-source href="https://fr.wikisource.org/wiki/Page:%C5%92uvres_de_Spinoza,_trad._Saisset,_1861,_tome_III.djvu/284" target="_blank" rel="noopener noreferrer">Spinoza · Éthique V, proposition 36 (Saisset, 1861)</a></p><div class="a1matrix-links">'+bergsonLink('author-spinoza','Relire Spinoza')+bergsonLink('work-spinoza','Relire l’œuvre consacrée à Spinoza')+'</div></div>'+practice+'<h4>Ateliers d’appropriation</h4>'+bergsonGestureLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-gesture-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 117–142')+' ; lecture argumentative des passages structurants, non collation exhaustive. Les formulations théologiques et la critique de Kant restent situées dans l’argumentation de Bergson. Les contrôles de Berkeley et Spinoza sont ciblés et ne remplacent pas une étude complète de leurs textes. La méthode éditoriale récapitulative est une transposition Atlas, non un tableau dressé par Bergson.</p></div>';
   }
+
+  const bergsonChangeGroups=[
+  [
+    "Première conférence · 1–6 : pourquoi reprendre la perception ?",
+    [
+      [
+        "V.1",
+        "La demande philosophique",
+        "Ouverture : changement et mouvement",
+        "Les difficultés métaphysiques se concentrent autour du changement ; Bergson propose de remonter aux habitudes qui le rendent impensable.",
+        "Un film vu comme événement ou répertoire de photogrammes.",
+        "La question porte sur la relation entre expérience et représentation, non sur un refus de la technique."
+      ],
+      [
+        "V.2",
+        "La perception limitée",
+        "Limites de la perception",
+        "Nos facultés ordinaires ne semblent livrer qu’une partie du réel ; la philosophie traditionnelle cherche un supplément par la construction intellectuelle.",
+        "Une carte de quartier omet quantité de détails du lieu.",
+        "La limitation d’une perception ne prouve pas l’impossibilité de la dilater."
+      ],
+      [
+        "V.3",
+        "L’appel aux concepts",
+        "Perception, conception et raisonnement",
+        "Le concept organise et généralise ; s’il remplace l’expérience, la connaissance du réel risque de dépendre de la sélection initiale des abstractions.",
+        "Classer dix expériences de tristesse sous un seul mot.",
+        "L’abstraction est utile ; sa suffisance métaphysique est ce qui est contesté."
+      ],
+      [
+        "V.4",
+        "Le précédent éléatique",
+        "Lecture bergsonienne des Éléates",
+        "Les contradictions du mouvement ont contribué à orienter la philosophie vers des réalités censées échapper au devenir, selon le récit de Bergson.",
+        "Chercher la vérité d’une mélodie dans sa seule partition.",
+        "Cette histoire de la philosophie est la reconstruction de Bergson, à confronter aux textes anciens."
+      ],
+      [
+        "V.5",
+        "La pluralité des systèmes",
+        "Métaphysique conceptuelle",
+        "Un système construit autour d’une abstraction privilégiée peut être cohérent tout en laissant d’autres systèmes concurrents également cohérents.",
+        "Deux cartes d’un territoire privilégiant chacune un autre réseau.",
+        "Cohérence interne et adéquation à l’expérience ne sont pas synonymes."
+      ],
+      [
+        "V.6",
+        "Inverser la démarche",
+        "Élargir les facultés perceptives",
+        "Bergson propose de développer l'expérience plutôt que de compenser définitivement ses limites par des constructions ; la pensée argumentée reste nécessaire.",
+        "Revenir à l’observation d’une situation avant de choisir la catégorie qui la décrit.",
+        "Élargir la perception ne veut pas dire croire toute impression vraie."
+      ]
+    ]
+  ],
+  [
+    "Première conférence · 7–12 : l’épreuve de l’art",
+    [
+      [
+        "V.7",
+        "L’artiste comme indice",
+        "Des artistes à l’expérience",
+        "L'existence de perceptions artistiques originales suggère que nos limites habituelles ne coïncident pas nécessairement avec les limites de l’expérience possible.",
+        "Découvrir dans un visage une expression qu’un portrait nous rend perceptible.",
+        "Possibilité d'un approfondissement, non preuve automatique de toute la métaphysique."
+      ],
+      [
+        "V.8",
+        "Poésie et nuances affectives",
+        "Le poète et notre vie intérieure",
+        "Une œuvre peut faire reconnaître des nuances déjà vécues mais inaperçues, en leur donnant une forme sensible.",
+        "Un poème fait discerner une tendresse mêlée d’inquiétude.",
+        "Reconnaître après coup ne suppose pas que l’œuvre soit la copie d’un sentiment fixé."
+      ],
+      [
+        "V.9",
+        "Le révélateur photographique",
+        "Comparaison du développement",
+        "La comparaison du révélateur exprime une visibilité nouvelle de ce qui échappait à notre attention.",
+        "Une inflexion d’une conversation devient significative grâce à un récit.",
+        "Image de la révélation ; pas une théorie photochimique de l'esprit."
+      ],
+      [
+        "V.10",
+        "Turner et Corot",
+        "Exemples picturaux",
+        "La peinture nous rend sensibles à des rapports de lumière et de couleur que notre perception pratique négligeait.",
+        "Observer les transitions lumineuses d’une même rue après avoir regardé un tableau.",
+        "Le peintre ne restitue pas mécaniquement une image préexistante."
+      ],
+      [
+        "V.11",
+        "Sélection pour l’action",
+        "Fonction pratique de la perception",
+        "Nos perceptions quotidiennes isolent ce qui permet de nous orienter et d’agir ; elles ne sont donc pas des inventaires neutres de tout ce qui arrive.",
+        "Le promeneur qui cherche son chemin repère une rue sans remarquer ses nuances sonores.",
+        "Sélection ne signifie pas hallucination ou déformation intégrale."
+      ],
+      [
+        "V.12",
+        "Une forme de détachement",
+        "Singularité de l’artiste",
+        "Bergson rapporte la vision artistique à un relâchement partiel de cette sélection pratique, parfois limité à une dimension de l’expérience.",
+        "Un musicien remarque les rythmes produits dans une pièce que les autres ignorent.",
+        "Le détachement décrit n’est ni une supériorité humaine générale ni une prescription d’inaction."
+      ]
+    ]
+  ],
+  [
+    "Première conférence · 13–18 : conversion et méthode",
+    [
+      [
+        "V.13",
+        "Dissocier plutôt qu’accumuler",
+        "Perception, mémoire et dissociation",
+        "La prise sur le monde suppose que des perceptions et souvenirs soient sélectionnés ; leur moindre filtrage peut élargir le champ éprouvé.",
+        "Se rappeler des détails secondaires d’une promenade en cessant de chercher une adresse.",
+        "Bergson inverse ici un modèle de constitution ; ne pas assimiler cette hypothèse à un consensus cognitif."
+      ],
+      [
+        "V.14",
+        "Le rôle cérébral",
+        "Raccord avec Matière et mémoire",
+        "Le cerveau est pensé comme instrument d’orientation vers l’action, plutôt que producteur de tout ce que la perception présente.",
+        "Une liste de courses oriente l’attention dans un marché.",
+        "Illustration fonctionnelle ; le modèle cérébral bergsonien relève de l’histoire des théories de la mémoire."
+      ],
+      [
+        "V.15",
+        "Conversion de l’attention",
+        "De l’utile au réel",
+        "Le geste philosophique consisterait à exercer méthodiquement une attention moins exclusivement commandée par l’utilité.",
+        "Observer la transformation continue d’une lumière plutôt que seulement sa luminosité finale.",
+        "L’attention n'est pas le simple retour à une intériorité séparée du monde."
+      ],
+      [
+        "V.16",
+        "L’antécédent platonicien",
+        "Platon et Plotin selon Bergson",
+        "Bergson reconnaît un thème ancien de conversion mais déplace sa direction : il ne veut pas chercher l’absolu en fuyant le devenir.",
+        "Comparer la recherche d’un modèle éternel à l’attention à une variation continue.",
+        "Lecture comparative à confronter à Platon et Plotin, non description exhaustive de leurs doctrines."
+      ],
+      [
+        "V.17",
+        "La limite kantienne",
+        "Kant et l’intuition",
+        "Selon Bergson, la critique kantienne met en évidence des limites de la métaphysique intellectuelle mais tient pour acquise une conception insuffisante de la perception.",
+        "Un outil de mesure ne suffit pas à définir tout ce qu’une expérience peut livrer.",
+        "Distinguer intuition sensible chez Kant et intuition bergsonienne ; ne pas anticiper une réfutation de Kant."
+      ],
+      [
+        "V.18",
+        "Retrouver le temps",
+        "Fin de la première conférence",
+        "La philosophie peut chercher une autre vision du changement en reprenant l’expérience temporelle plutôt qu’en lui substituant l’immuable.",
+        "Suivre une transformation au lieu de comparer seulement son avant et son après.",
+        "La deuxième conférence doit encore éprouver le programme sur le mouvement et la mémoire."
+      ]
+    ]
+  ],
+  [
+    "Deuxième conférence · 19–24 : premier point, indivisibilité",
+    [
+      [
+        "V.19",
+        "Le geste indivisible",
+        "Premier point : mouvement de la main",
+        "Un mouvement accompli d’un seul tenant n’est pas constitué de repos successifs, même si sa trajectoire est divisible.",
+        "Tracer un arc sans interrompre le geste.",
+        "Divisibilité du trajet spatial et indivisibilité de l’acte sont deux questions distinctes."
+      ],
+      [
+        "V.20",
+        "Interrompre, c’est changer",
+        "Scission effective d’un mouvement",
+        "Si le geste s’interrompt réellement, les mouvements accomplis avant et après ne constituent plus la même totalité vécue.",
+        "Tracer l’arc en deux gestes séparés par un arrêt.",
+        "L’indivisibilité ne signifie ni absence de durée ni impossibilité de mesurer."
+      ],
+      [
+        "V.21",
+        "Les positions possibles",
+        "Reconstitution spatiale",
+        "Une position possible sur un trajet n’est pas une immobilité que le mobile doive avoir accomplie.",
+        "Dessiner à l’avance des repères le long du trajet.",
+        "Un repère de calcul n’est pas un état de repos."
+      ],
+      [
+        "V.22",
+        "Stabilité relative",
+        "Analogie des mouvements accordés",
+        "Des mobilités réglées l’une sur l’autre peuvent produire une apparence de stabilité qui permet l’action.",
+        "Deux objets avançant au même rythme sur une table mobile semblent fixes l’un par rapport à l’autre.",
+        "Ce schème illustratif ne constitue pas à lui seul une théorie physique générale."
+      ],
+      [
+        "V.23",
+        "La couleur en devenir",
+        "Des mouvements aux changements qualitatifs",
+        "Bergson prend la couleur pour montrer que ce qui paraît stable résulte de mobilités externes et de modifications de notre expérience globale.",
+        "Observer un bleu sous un éclairage changeant alors que notre attention varie.",
+        "Le statut physique des oscillations et le vécu qualitatif ne se confondent pas."
+      ],
+      [
+        "V.24",
+        "États utiles, passage réel",
+        "Pourquoi nous substituons des états au changement",
+        "La stabilisation de ce qui est mobile facilite l’action mais devient trompeuse si elle fournit l’ontologie de tout changement.",
+        "Nommer trois étapes d’une maturation sans les prendre pour les éléments dont elle serait composée.",
+        "Ni condamnation de la description ni réduction du devenir à cette description."
+      ]
+    ]
+  ],
+  [
+    "Deuxième conférence · 25–30 : deuxième point, substantialité",
+    [
+      [
+        "V.25",
+        "Le support immobile",
+        "Deuxième point : mouvement et mobile",
+        "Bergson conteste que tout changement exige un substrat absolument invariable qui le porterait.",
+        "Une ondulation se propage sans qu’une même parcelle de matière la suive.",
+        "Ce n’est pas le refus de l’existence de toute chose, mais d’une fixité supposée plus réelle que la mobilité."
+      ],
+      [
+        "V.26",
+        "Le privilège de la vue",
+        "Objets, contours, toucher",
+        "L’habitude de découper des figures stables dans le champ visuel favorise la conception du mouvement comme accident ajouté à un objet.",
+        "Repérer un verre pour le saisir sans considérer toutes ses transformations.",
+        "Stabilité pratique relative et substance immuable doivent être distinguées."
+      ],
+      [
+        "V.27",
+        "Écouter la mélodie",
+        "Changement sans support inerte",
+        "L’audition d’une mélodie offre l’expérience d’un changement continu qui possède sa consistance propre.",
+        "Entendre une phrase musicale entière et non en lire les mesures.",
+        "Le vécu de la totalité n’exclut pas les notes ou les instruments dans d’autres descriptions."
+      ],
+      [
+        "V.28",
+        "Partition et succession",
+        "La spatialisation de l'écoute",
+        "La juxtaposition de signes sur la partition est une représentation du développement sonore, non son mode d’existence vécu.",
+        "Comparer la portée musicale à l’écoute de la phrase.",
+        "L’analyse musicale conserve sa pertinence ; elle ne remplace pas l’écoute."
+      ],
+      [
+        "V.29",
+        "Les choses comme mobilité",
+        "Retour au monde matériel",
+        "Bergson s’appuie sur les transformations de la physique de son époque pour inviter à penser des mouvements de mouvements.",
+        "Une surface apparemment stable change à plusieurs échelles.",
+        "Cette référence historique ne permet pas de déduire une ontologie de la physique contemporaine."
+      ],
+      [
+        "V.30",
+        "Personnalité et durée",
+        "La continuité de la vie intérieure",
+        "Ni un moi inerte ni une collection d’états disjoints ne suffisent à rendre intelligible une personnalité qui dure ; sa continuité est elle-même réelle.",
+        "Un engagement actuel reçoit sa tonalité de toute une histoire.",
+        "L’unité personnelle n’exige ni immobilité ni transparence à soi."
+      ]
+    ]
+  ],
+  [
+    "Deuxième conférence · 31–36 : troisième point, passé et présent",
+    [
+      [
+        "V.31",
+        "Succession sans juxtaposition",
+        "Définition de la durée réelle",
+        "La succession vécue se distingue d’une simultanéité spatiale de parties distinctes ; le développement d’une même mélodie permet de le comprendre.",
+        "Une phrase commence, s’infléchit puis se termine sans que son début soit vécu isolément de sa fin.",
+        "L’indivisibilité n’est pas une absence de succession."
+      ],
+      [
+        "V.32",
+        "La consistance du changement",
+        "Objection du flux insaisissable",
+        "Pour Bergson, une continuité qui se transforme est plus substantielle qu’un état apparent provisoirement stabilisé.",
+        "Une relation durable évolue au lieu de demeurer identique à sa première forme.",
+        "Le devenir n’implique pas que tout soit évanescent ou sans persistance."
+      ],
+      [
+        "V.33",
+        "Le présent mathématique",
+        "Troisième point : l’instant et le présent",
+        "L’instant sans durée est une abstraction ; l'expérience actuelle embrasse un intervalle dont la délimitation varie.",
+        "Suivre le sens d’une phrase entière plutôt qu’une syllabe coupée.",
+        "Le point temporel est un outil de représentation, pas le tout de l’expérience présente."
+      ],
+      [
+        "V.34",
+        "L’étendue de l’attention",
+        "Un présent plus ou moins large",
+        "Notre présent dépend de l’étendue de l’histoire encore engagée dans l’attention actuelle.",
+        "Une discussion reste présente comme ensemble tant que nous répondons à son propos.",
+        "Cette dépendance n’implique pas que la chronologie soit arbitraire."
+      ],
+      [
+        "V.35",
+        "Présent qui dure",
+        "Extension de la présence du passé",
+        "Le passé peut rester solidaire du présent dans la continuité d'une histoire, sans devenir une masse simultanée d’instants.",
+        "La première proposition d’un discours continue à donner sens à sa conclusion.",
+        "Persistance du passé et retour conscient de tout le passé sont distincts."
+      ],
+      [
+        "V.36",
+        "L’oubli comme problème",
+        "Renversement de l’explication mémorielle",
+        "Si la durée conserve le passé, c’est la limitation de son évocation qui demande à être expliquée ; Bergson suppose une orientation cérébrale vers l’avenir.",
+        "Retrouver un ancien détail en retrouvant un contexte familier.",
+        "L’inversion est une thèse de Bergson, non une description clinique établie."
+      ]
+    ]
+  ],
+  [
+    "Deuxième conférence · 37–42 : portée métaphysique et pratique",
+    [
+      [
+        "V.37",
+        "Critique de l’archive cérébrale",
+        "Images et rappels ; aphasies",
+        "Bergson oppose aux modèles de stockage de clichés les difficultés du choix, de la datation et des troubles du rappel.",
+        "Plusieurs souvenirs d’un même lieu peuvent être mobilisés selon le contexte.",
+        "Son argument et ses observations historiques ne suffisent pas à invalider la neuroscience contemporaine."
+      ],
+      [
+        "V.38",
+        "Conservation et indivisibilité",
+        "Extension aux changements extérieurs",
+        "La conservation du passé est pour Bergson une dimension du changement indivisible ; il reconnaît que l’unité des changements extérieurs n’est pas toujours accessible.",
+        "Une histoire vécue garde ses transformations, même si l’on ne sait pas isoler pareillement l’unité d’un phénomène extérieur.",
+        "Ne pas déduire une omniscience ou une mémoire consciente de toute matière."
+      ],
+      [
+        "V.39",
+        "Dissoudre le problème du substrat",
+        "Conséquence métaphysique",
+        "Si le changement possède sa propre substantialité, un lien immobile ajouté à des états séparés n’est plus nécessaire pour assurer sa continuité.",
+        "La cohérence d’une histoire ne suppose pas une trame identique existant hors de ses transformations.",
+        "Dissoudre une opposition construite et résoudre toutes les questions de l’identité ne sont pas une même chose."
+      ],
+      [
+        "V.40",
+        "Création et liberté",
+        "Conséquences pour le libre arbitre",
+        "Le passé poursuivi par le présent constitue une nouveauté concrète ; Bergson y rattache la possibilité d’une liberté irréductible à une chaîne d’états.",
+        "Une décision mûrie au cours d’une expérience nouvelle.",
+        "Ce passage reformule une difficulté ; il ne remplace pas la discussion de l’Essai III."
+      ],
+      [
+        "V.41",
+        "L’art et la philosophie",
+        "Retour à l’élargissement perceptif",
+        "L’art enrichit les nuances du présent ; la philosophie vise en outre à saisir sa solidarité avec le passé et le devenir immédiat.",
+        "Après avoir remarqué la lumière d’un lieu, éprouver sa transformation et l’histoire de notre rapport à lui.",
+        "Surface/profondeur est une distinction de fonction dans ce texte, non un classement universel des œuvres d’art."
+      ],
+      [
+        "V.42",
+        "Éternité de vie",
+        "Dernier mouvement et note de Bergson",
+        "Bergson ouvre la vision du devenir sur un principe transcendant dont l’éternité serait vie plutôt qu’immutabilité ; sa note réaffirme la consistance du changement.",
+        "Ne pas confondre la continuité vivante avec une suite de vues fixes ou un instant éternel.",
+        "La portée métaphysique et théologique doit rester distincte des observations qui la préparent."
+      ]
+    ]
+  ]
+];
+  const bergsonChangeLabs=[
+  [
+    "Une carte et un territoire",
+    "Un concept de peur explique-t-il à lui seul toutes les nuances vécues de la peur ?",
+    "Non. La généralisation peut orienter l’étude ; il faut aussi éprouver les distinctions dans l’expérience et en préciser les conditions."
+  ],
+  [
+    "L’art comme révélateur",
+    "Une peinture rend une atmosphère perceptible. Est-ce une preuve que l’artiste copie la réalité ?",
+    "Non. Elle peut transformer l’attention et faire apparaître des rapports jusque-là inaperçus ; cette révélation peut passer par un travail créateur."
+  ],
+  [
+    "Détachement et action",
+    "Quand nous cessons de chercher notre chemin, pourquoi percevons-nous autrement la rue ?",
+    "Les critères de sélection changent ; l’environnement n’a pas à devenir un autre monde pour que d’autres aspects deviennent perceptibles."
+  ],
+  [
+    "Trajectoire et geste",
+    "Un segment peut être découpé en vingt parties. Le geste qui l’a tracé comprend-il nécessairement vingt mouvements ?",
+    "Non. Il faut distinguer les divisions possibles de la ligne des interruptions réellement effectuées dans le geste."
+  ],
+  [
+    "Mélodie et durée",
+    "Pourquoi l’indivisibilité d’une mélodie n’est-elle pas son instantanéité ?",
+    "Elle dure : les moments successifs se prolongent et prennent sens dans la totalité de la phrase. La division symbolique en notes ne décrit pas à elle seule cette continuité."
+  ],
+  [
+    "Présent et passé",
+    "Le début d’une phrase appartient-il nécessairement à un passé qui n’agit plus ?",
+    "Non. Il demeure engagé dans la compréhension de la phrase. Un présent épais peut retenir son commencement sans que celui-ci soit simultané à sa fin."
+  ],
+  [
+    "Mémoire : inversion du problème",
+    "Pourquoi Bergson cherche-t-il à expliquer l’oubli plutôt que la conservation ?",
+    "Il pose que l’histoire persiste dans la durée et propose que l’action en limite l’évocation. C’est une thèse métaphysique accompagnée d’arguments historiques, non un résultat neuroscientifique acquis."
+  ],
+  [
+    "Substance et changement",
+    "Refuser un substrat immuable revient-il à nier toute stabilité ?",
+    "Non. Une continuité réelle peut persister en se transformant ; la stabilité relative reste utile et descriptible."
+  ],
+  [
+    "Art, philosophie et devenir",
+    "En quoi la philosophie prolonge-t-elle le geste de l’art dans la fin de la conférence ?",
+    "L’art élargit la richesse du présent ; selon Bergson, la philosophie cherche en outre sa profondeur temporelle, en rapportant la perception actuelle à ce qui la prolonge et la prépare. Le rapprochement n’abolit pas la singularité des pratiques artistiques."
+  ]
+];
+  function bergsonChangePanel(table,ext){
+    const src='La_Perception_du_changement';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-change-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire La Perception du changement · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-change-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const architecture=table('Architecture des deux conférences',['Repère','Problème','Geste philosophique'],[['I · V.1–18','Pourquoi notre perception est-elle limitée ?','Revenir de la reconstruction conceptuelle à une perception élargie.'],['II · V.19–24','Premier point : divisibilité ou indivisibilité ?','Distinguer le mouvement accompli des positions qui le représentent.'],['II · V.25–30','Deuxième point : changement et support','Comprendre la substantialité du changement, sans substrat absolument immobile.'],['II · V.31–42','Troisième point : passé et présent','Penser la conservation du passé dans la durée et les conséquences de cette vision.']],'data-a1-bergson-change-architecture');
+    const attention=table('Trois orientations de l’attention',['Orientation','Ce qu’elle rend accessible','Distinction'],[['Pratique','Aspects pertinents pour les actions possibles','La sélection ne signifie pas que la perception soit une illusion totale.'],['Artistique','Nuances sensibles ou affectives ordinairement négligées','La révélation artistique passe par la création, pas seulement la reproduction.'],['Philosophique','Continuité du changement et épaisseur temporelle de l’expérience','La distinction proposée à la fin de la conférence ne disqualifie pas l’art.']],'data-a1-bergson-change-attention');
+    const contrasts=table('Les distinctions qui soutiennent le deuxième exposé',['Ne pas confondre','Avec','Enjeu'],[['Trajet divisible','Mouvement indivisible','La ligne ne compose pas le passage.'],['Figure stable','Mobilité réelle','Un état peut signaler un accord relatif entre des changements.'],['Substrat immuable','Continuité substantielle','La persistance ne suppose pas la fixité.'],['Instant abstrait','Présent qui dure','Une présence peut embrasser une succession.'],['Conservation du passé','Actualisation du souvenir','Le passé persistant n’est pas nécessairement remémoré.']],'data-a1-bergson-change-contrasts');
+    const raccords=table('Lire en continuité avec les autres œuvres de Bergson',['Texte','Problème commun','Ce que la conférence déplace'],[['Essai II–III','Multiplicité qualitative et acte libre','La succession vécue éclaire la consistance du changement.'],['Matière et mémoire I, III–IV','Sélection pour l’action, survivance du passé, mouvement','La conversion de l’attention et le présent étendu en reprennent le problème.'],['L’Évolution créatrice IV','Reconstruction cinématographique du devenir','La vision directe de la mobilité précède sa reconstruction par des états.'],['L’Intuition philosophique','Revenir à la perception et au geste de pensée','Les deux conférences mettent ce programme à l’épreuve du changement.']],'data-a1-bergson-change-raccords');
+    return '<div data-a1-bergson-change><h4>Suivre les arguments · quarante-deux moments</h4><p>Deux conférences données à Oxford les 26 et 27 mai 1911. Le découpage Atlas suit leur ordre et les trois points annoncés dans la seconde conférence ; les quarante-deux moments et les exemples sont des repères éditoriaux.</p>'+architecture+'<h4>Première conférence · élargir la perception</h4>'+bergsonChangeGroups.slice(0,3).map(group).join('')+attention+'<h4>Deuxième conférence · percevoir la mobilité et la durée</h4>'+bergsonChangeGroups.slice(3).map(group).join('')+contrasts+raccords+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au Bergsonisme de Deleuze')+bergsonLink('work-cinema','Comparer avec Cinéma 1')+'</div><p>Ces deux liens sont des pistes de comparaison, non des identifications doctrinales. La critique bergsonienne de la reconstruction cinématographique du devenir ne suffit pas à définir le statut deleuzien de l’image-mouvement.</p><h4>Ateliers d’appropriation</h4>'+bergsonChangeLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-change-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 143–176')+' ; lecture argumentative des deux conférences et de la note finale, non collation exhaustive. Les reconstructions historiques, la conception cérébrale et les ouvertures métaphysiques sont situées dans l’argumentation de Bergson, non données comme des résultats scientifiques actuels. Les rapprochements avec Deleuze demandent une validation primaire ciblée.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les quatre premiers textes sont approfondis (144 moments et 31 ateliers). Les cinq autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les cinq premiers textes sont approfondis (186 moments et 40 ateliers). Les quatre autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -11586,7 +12017,14 @@
     ["La Pensée et le mouvant","Puissance de négation","Le refus d’une thèse peut indiquer une direction de recherche.","L’intuition s’annonce parfois dans ce qui ne peut convenir au problème rencontré, y compris au cours d’une autocorrection. Le refus doit être éprouvé par des arguments et des faits.","IV"],
     ["La Pensée et le mouvant","Mouvement de pensée","La pensée se déploie dans les relations entre ses formulations.","Une idée héritée peut recevoir un rôle nouveau au sein d’une démarche philosophique ; lire les thèses dans leurs rapports ne suppose pas une continuité historique totale.","IV"],
     ["La Pensée et le mouvant","Sympathie philosophique","Chercher à suivre le devenir plutôt qu’à le reconstruire seulement par des états fixes.","Dans la conférence de 1911, Bergson distingue cette orientation de la connaissance pratique des régularités ; il exige que ses développements rencontrent les faits pertinents.","IV"],
-    ["La Pensée et le mouvant","Sub specie durationis","Considérer les choses selon la continuité de leur devenir.","La perception de la durée implique le prolongement du passé dans le présent et la mobilité sous les stabilisations utiles. Ne pas confondre cette formule avec sub specie aeternitatis chez Spinoza.","IV"]
+    ["La Pensée et le mouvant","Sub specie durationis","Considérer les choses selon la continuité de leur devenir.","La perception de la durée implique le prolongement du passé dans le présent et la mobilité sous les stabilisations utiles. Ne pas confondre cette formule avec sub specie aeternitatis chez Spinoza.","IV"],
+    ["La Pensée et le mouvant","Conversion de l’attention","Changer la direction de l’attention, au-delà de son seul intérêt pratique.","Dans ces conférences, la conversion vise une perception plus ample et plus profonde du changement. Elle ne signifie ni supprimer les concepts ni sortir du temps.","V"],
+    ["La Pensée et le mouvant","Perception artistique","L’art peut rendre visibles des nuances que l’attention ordinaire néglige.","Bergson y voit un indice de l’élargissement possible de la perception ; la philosophie cherche aussi la profondeur temporelle. Ne pas réduire l’art à une copie passive.","V"],
+    ["La Pensée et le mouvant","Détachement","Un relâchement partiel de la sélection pratique.","La perception artistique rend exemplaire un rapport au sensible moins exclusivement orienté vers l’action ; le détachement n’implique ni inaction générale ni accès infaillible au réel.","V"],
+    ["La Pensée et le mouvant","Mobilité","Le devenir n’est pas un simple accident ajouté à un état immobile.","La seconde conférence prend la mobilité au sérieux comme réalité et explique des apparences fixes par des changements relativement accordés. La mobilité n’est pas une somme de repos.","V"],
+    ["La Pensée et le mouvant","Indivisibilité du mouvement","La division du trajet n’est pas la division effective de l’acte qui le parcourt.","Le mouvement peut durer et être mesuré sans être composé de positions de repos. Un arrêt effectif modifie le mouvement accompli.","V"],
+    ["La Pensée et le mouvant","Changement substantiel","La continuité du changement a sa propre consistance.","Bergson conteste l’exigence d’un support immuable de tout changement. La stabilité relative reste possible ; la substantialité ne signifie pas immobilité.","V"],
+    ["La Pensée et le mouvant","Présent épais","Le présent vécu n’est pas un point sans durée.","L’attention peut embrasser des étendues variables de succession. La persistance du passé dans le présent ne l’identifie pas à un ensemble simultané de souvenirs actualisés.","V"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
