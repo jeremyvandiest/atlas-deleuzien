@@ -6100,7 +6100,7 @@
     "Comment une société close peut-elle s’ouvrir à une création morale ?",
     "Obligation, société close, ouverture, fabulation, mystique",
     "Le Bergsonisme V ; Critique et clinique",
-    "Carte-mère · chapitres I–II approfondis (75 moments)",
+    "Carte-mère · chapitres I–III approfondis (111 moments)",
     "https://fr.wikisource.org/wiki/Les_Deux_Sources_de_la_morale_et_de_la_religion"
   ],
   [
@@ -8071,7 +8071,7 @@
     "Envisager les croyances à partir de leur fonction dans la vie individuelle et collective.",
     "Suivre la fabulation, l’instinct virtuel, les trois assurances, la personnification, la magie, la mythologie et la boucle entre croyance et rites.",
     "Distinguer les hypothèses philosophiques de l’ethnologie historique et les questions de vérité de la fonction pratique d’une croyance.",
-    "L’Évolution créatrice II–III ; fabulation dans les textes de Deleuze, à vérifier.",
+    "L’Évolution créatrice II–III ; raccord documenté avec Deleuze, cours des 21 mai et 18 juin 1985 (voir chapitre III).",
     "Une croyance utile est-elle nécessairement vraie ?",
     "Non. L’étude de sa fonction et l’examen de sa vérité sont distincts.",
     "42 moments · 9 ateliers"
@@ -8082,12 +8082,12 @@
     "223–285",
     "Quel rapport Bergson établit-il entre expérience mystique, création et amour ?",
     "Distinguer la religion issue de mécanismes protecteurs et les expériences que Bergson relie à une transformation de la volonté.",
-    "Repères à approfondir : comparaisons entre mystiques, rénovation, expérience, création et amour.",
+    "Suivre la différence des sources, les comparaisons historiques, l’itinéraire du mystique, l’amour, la transmission, la méthode du recoupement et les problèmes métaphysiques.",
     "Examiner les critères de l’expérience métaphysique, les conjectures sur Dieu, le mal et la survie, en distinguant témoignage et démonstration.",
     "Émotion créatrice et aspiration du chapitre I ; L’Évolution créatrice III.",
     "Les expériences mystiques suffisent-elles à démontrer leur interprétation métaphysique ?",
-    "Non. Il faudra étudier la manière dont Bergson en évalue la convergence et la portée sans confondre expérience et preuve.",
-    "Orientation · lecture suivie à venir"
+    "Non. Bergson propose un recoupement de voies distinctes ; la convergence devient un indice à éprouver, non une certitude immédiate.",
+    "36 moments · 9 ateliers"
   ],
   [
     "IV",
@@ -8944,11 +8944,391 @@
     return '<div data-a1-bergson-static><h4>Suivre les arguments · quarante-deux moments</h4><p>Le chapitre propose une genèse de la croyance religieuse à partir des exigences de la vie. Les sept groupes et les moments constituent une lecture éditoriale suivant le sommaire thématique, non des subdivisions numérotées par Bergson.</p>'+bergsonStaticGroups.map(group).join('')+assurances+forms+methods+'<h4>Ateliers d’appropriation</h4>'+bergsonStaticLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-static-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 105–222</a>, passages structurants consultés. L’analyse fonctionnelle est une hypothèse philosophique ; les catégories ethnologiques, la psychologie et les thèses évolutionnistes historiques du texte ne sont pas présentées comme des connaissances scientifiques actuelles. Les lectures originales de Lévy-Bruhl, Durkheim et James, et le déplacement deleuzien de la fabulation, restent à confronter.</p></div>';
   }
 
+
+  const bergsonDynamicGroups=[
+  [
+    "III.1–6 · Deux sources et leur composition",
+    [
+      [
+        "III.1",
+        "Le mouvement créateur et son arrêt",
+        "Retour à L’Évolution créatrice",
+        "Bergson réinterprète l’espèce humaine comme un résultat du mouvement vital plutôt que comme son terme nécessaire. Les conditions de sa viabilité et les limitations de son intelligence font partie du même acte de création.",
+        "Une invention peut réussir tout en limitant les possibilités qu’elle a ouvertes.",
+        "Ce cadre est une métaphysique de la vie, non un résultat démontré par la biologie contemporaine."
+      ],
+      [
+        "III.2",
+        "La sécurité conservatrice",
+        "Bilan du chapitre II",
+        "La fabulation restaure l’attachement à la vie quand l’intelligence fragilise l’assurance individuelle ou collective. La confiance a ici pour fonction de préserver une organisation déjà constituée.",
+        "Une institution maintient la confiance de ses membres grâce à des récits partagés.",
+        "La fonction conservatrice ne suffit pas à définir toute religion."
+      ],
+      [
+        "III.3",
+        "Une autre source de confiance",
+        "Intuition intensifiée et prolongée",
+        "Bergson envisage une confiance qui ne s’appuie plus sur des représentations protectrices, mais sur une participation au principe créateur de la vie. L’intuition devrait être approfondie et complétée par l’action, non simplement intensifiée comme vision.",
+        "La découverte d’une orientation nouvelle transforme les raisons mêmes qu’une personne a d’agir.",
+        "L’hypothèse du contact avec un principe créateur ne se déduit pas de l’intensité ressentie."
+      ],
+      [
+        "III.4",
+        "L’attachement transfiguré",
+        "Détachement et amour",
+        "L’amour de la vie peut, selon Bergson, s’affranchir de l’attachement exclusif à des biens particuliers et à un groupe clos. Le lien avec l’humanité relève alors d’une orientation nouvelle.",
+        "Une personne transforme une fidélité particulière en engagement qui inclut des inconnus.",
+        "Le détachement ne désigne ici ni l’indifférence ni la suppression des besoins matériels."
+      ],
+      [
+        "III.5",
+        "Pourquoi deux religions portent le même nom",
+        "Différence de nature et recoupements pratiques",
+        "Les deux sources procurent une certaine confiance, mais leur mode de production est différent. Le mysticisme peut emprunter les formes de la religion instituée pour se manifester ; la coexistence rend visible un continuum apparent.",
+        "Un même rite peut répondre à l’habitude collective ou être repris dans une pratique dont la motivation a changé.",
+        "L’identité extérieure de deux actes ne prouve pas l’identité de leur genèse."
+      ],
+      [
+        "III.6",
+        "Religion mixte et orientation",
+        "Transmission et réinterprétation",
+        "Une création spirituelle exceptionnelle peut réorienter des récits et institutions préexistants. Des formes héritées subsistent alors, tout en pouvant recevoir un autre sens au contact d’une expérience nouvelle.",
+        "Un enseignement reçu de manière routinière peut éveiller une vocation chez quelqu’un.",
+        "Le mélange historique ne supprime pas la différence de nature entre conservation et création."
+      ]
+    ]
+  ],
+  [
+    "III.7–12 · Les comparaisons historiques",
+    [
+      [
+        "III.7",
+        "Rétroactivité de la nouveauté",
+        "Le présent et les prétendus précurseurs",
+        "Les expériences anciennes ne furent pas vécues comme des étapes inachevées d’une religion à venir. Une fois la nouveauté apparue, le regard historique peut y reconnaître des ressemblances significatives, sans que cette issue ait été inscrite dans le passé.",
+        "Une découverte permet de remarquer après coup des recherches qui semblaient jusque-là sans rapport.",
+        "Le passé ne doit pas être expliqué par nécessité à partir de ce qui s’est produit plus tard."
+      ],
+      [
+        "III.8",
+        "Mystères et initiation",
+        "Esquisses dans la Grèce antique",
+        "Bergson distingue l’appartenance à des groupes initiatiques, qui peut renforcer une clôture, d’expériences qu’il rapproche de la mysticité. Il ne fait donc pas de toute pratique secrète une expérience dynamique.",
+        "Une expérience réservée à quelques membres peut consolider leur sentiment d’élection.",
+        "L’exclusivité initiatique n’est pas le critère bergsonien de l’ouverture."
+      ],
+      [
+        "III.9",
+        "Raison et enthousiasme",
+        "Dionysos, orphisme, pythagorisme et platonisme",
+        "Le texte examine plusieurs rapports possibles entre des impulsions extra-rationnelles et la philosophie grecque. Bergson privilégie l’idée d’efforts spirituels intermittents qui peuvent confier leur acquis au travail conceptuel.",
+        "Une intuition initiale peut alimenter une recherche rationnelle sans être elle-même une démonstration.",
+        "Cette reconstruction historique n’est pas une généalogie établie de l’ensemble de la pensée grecque."
+      ],
+      [
+        "III.10",
+        "Plotin et la contemplation",
+        "Critère du mysticisme complet",
+        "Bergson reconnaît chez Plotin une expérience d’union et une méditation qui excèdent l’exercice abstrait de la raison. Il juge néanmoins que, dans son propre modèle, le mouvement ne va pas jusqu’à faire de l’action le prolongement de l’union.",
+        "Comprendre intensément une réalité n’est pas encore réorienter sa conduite à partir d’elle.",
+        "C’est une lecture de Plotin par Bergson, non une évaluation exhaustive des Ennéades."
+      ],
+      [
+        "III.11",
+        "Les voies indiennes",
+        "Discipline, connaissance et délivrance",
+        "Bergson compare diverses voies indiennes à la mystique grecque et chrétienne selon le rapport entre expérience, renoncement et action. Sa lecture met l’accent sur la délivrance, mais comprime des traditions très diverses.",
+        "Le fait qu’une pratique réduise l’attachement ne dit pas, à lui seul, quelles conduites elle implique.",
+        "Ne pas assimiler le nirvāṇa au néant, ni accepter comme fait la caractérisation bergsonienne du bouddhisme comme inactif."
+      ],
+      [
+        "III.12",
+        "Conditions matérielles et prophétisme",
+        "Limites des comparaisons et passage au christianisme",
+        "Bergson fait jouer un rôle aux ressources matérielles et aux institutions dans les possibilités d’action ; il reconnaît aussi aux prophètes d’Israël un élan de justice qui ne se réduit pas à la contemplation. Ces rapprochements lui permettent d’introduire son critère actif.",
+        "Un engagement dépend aussi de la possibilité concrète d’agir dans son milieu.",
+        "Son récit privilégie le christianisme et généralise des sociétés ; il ne constitue pas un classement neutre des traditions."
+      ]
+    ]
+  ],
+  [
+    "III.13–18 · L’itinéraire du mystique",
+    [
+      [
+        "III.13",
+        "Le critère de l’action",
+        "Les mystiques chrétiens dans l’argument",
+        "Dans la perspective de Bergson, la transformation ne se mesure pas par la seule fréquence des visions, mais par le passage à des entreprises et une volonté renouvelée. Il retient plusieurs figures chrétiennes comme exemples de son modèle.",
+        "Un esprit profondément transformé peut se manifester dans une manière différente de décider et de persévérer.",
+        "La grandeur d’une action ne démontre ni sa vérité métaphysique ni sa rectitude morale."
+      ],
+      [
+        "III.14",
+        "Une expérience atypique n’est pas un diagnostic",
+        "Discussion de la réduction pathologique",
+        "Bergson conteste qu’une ressemblance entre certaines expériences et certains symptômes suffise à identifier la mysticité à une maladie. Il signale aussi des risques et la possibilité de coexistence avec des troubles.",
+        "Des vécus qui semblent similaires de l’extérieur peuvent relever de situations très différentes.",
+        "Les explications psychiatriques historiques du chapitre ne sont pas un outil de diagnostic ou une raison de négliger des soins."
+      ],
+      [
+        "III.15",
+        "L’appel et la réorientation",
+        "Premier changement du rapport à la vie",
+        "Bergson décrit une rupture avec le mouvement de répétition par lequel individu et espèce se conditionnent. Une direction vécue comme venant d’au-delà du moi habituel commence à orienter l’âme.",
+        "Une aspiration profonde déplace progressivement les buts ordinaires d’une personne.",
+        "L’origine transcendante d’un appel ressenti ne peut être présumée à partir du sentiment seul."
+      ],
+      [
+        "III.16",
+        "L’extase",
+        "L’illumination provisoire",
+        "La pensée et le sentiment paraissent coïncider avec ce que le mystique éprouve comme divin. Malgré la joie et la disparition vécue des obstacles, la volonté peut demeurer en dehors de cette unité.",
+        "Un moment de compréhension ou de joie profonde ne change pas automatiquement les dispositions durables.",
+        "L’extase ne constitue ni le but terminal du modèle ni une preuve objective."
+      ],
+      [
+        "III.17",
+        "La nuit obscure",
+        "La discontinuité de l’expérience",
+        "Bergson lit la perte de la précédente assurance comme une transition dans certains récits mystiques. Le travail de réorganisation reste, dit-il, en partie insaisissable aux personnes elles-mêmes.",
+        "On peut perdre un ancien repère avant de comprendre ce qui se transforme.",
+        "Une détresse réelle ne doit pas être interprétée automatiquement comme une étape spirituelle nécessaire."
+      ],
+      [
+        "III.18",
+        "L’union de la volonté et de l’action",
+        "Achèvement selon la définition bergsonienne",
+        "L’union cessant d’être purement contemplative, la volonté et l’action exprimeraient la direction divine. La liberté n’est alors pas conçue comme inertie mais comme initiative soutenue par une source plus vaste.",
+        "Une conviction n’est pleinement incorporée que lorsque les pratiques se transforment durablement.",
+        "Il s’agit d’un modèle métaphysique ; aucune personne n’acquiert une autorité indiscutable en se réclamant d’une volonté divine."
+      ]
+    ]
+  ],
+  [
+    "III.19–24 · L’amour et sa propagation",
+    [
+      [
+        "III.19",
+        "L’amour dans le sens de la création",
+        "Humanité et amour de Dieu",
+        "Le texte distingue l’amour mystique de l’extension d’un attachement social limité et de l’adhésion à une idée de fraternité. L’amour aurait sa source dans la puissance qui crée et serait, pour le mystique, communiqué à l’humanité.",
+        "L’aide offerte à une personne inconnue peut dépasser l’appartenance habituelle à une communauté.",
+        "Il ne s’ensuit pas que les solidarités non religieuses seraient inférieures ou dépourvues d’efficacité."
+      ],
+      [
+        "III.20",
+        "La conversion du créé en créateur",
+        "Espèce et mouvement",
+        "Une humanité qui semblait tourner dans les limites de l’espèce pourrait, selon le texte, reprendre le mouvement qui l’a produite. La création n’est pas seulement une origine passée mais une activité à prolonger.",
+        "Une personne reçoit un langage et le transforme au lieu de ne faire que le répéter.",
+        "L’image d’un prolongement vital ne doit pas être confondue avec un programme biologique ou une sélection des humains."
+      ],
+      [
+        "III.21",
+        "Les obstacles matériels",
+        "Besoin et liberté d’initiative",
+        "La nécessité de vivre et les conflits de ressources limitent la possibilité de consacrer ses forces à une transformation spirituelle et sociale. Bergson relie l’ouverture à la question des conditions concrètes de la liberté.",
+        "Un engagement durable devient plus difficile si toute l’énergie disponible est absorbée par la survie.",
+        "Le travail et les besoins matériels ne sont pas des défauts moraux."
+      ],
+      [
+        "III.22",
+        "Mécanique et organisation",
+        "La première modalité de diffusion",
+        "Le développement des techniques pourrait ouvrir des marges d’action, si une organisation sociale lui donne une destination appropriée. Mais le machinisme peut aussi prendre une direction contraire à la transformation recherchée.",
+        "Un outil qui réduit une tâche répétitive peut dégager du temps ou simplement accroître l’exigence de production.",
+        "L’innovation technique n’implique pas automatiquement une libération humaine."
+      ],
+      [
+        "III.23",
+        "Propagation de proche en proche",
+        "La seconde modalité de diffusion",
+        "Bergson comprend certaines communautés spirituelles comme des relais d’une impulsion qui ne peut se transmettre à toute l’humanité d’un seul coup. Elles conservent et redistribuent quelque chose de cette impulsion.",
+        "Un groupe transmet un apprentissage à d’autres groupes sans que chacun reproduise exactement sa source.",
+        "Une structure collective peut redevenir close ; toute institution n’est pas créatrice par nature."
+      ],
+      [
+        "III.24",
+        "Mysticisme et religion instituée",
+        "Cristallisation et renouvellement",
+        "Une doctrine peut transmettre une expérience sous des formes intelligibles ; inversement, le mystique dispose de signes issus d’une tradition. Bergson insiste sur cette circulation, et, dans son interprétation du christianisme, sur l’exemplarité du Christ et l’héritage prophétique.",
+        "Une pratique vivante donne naissance à une formulation que de nouvelles personnes peuvent ensuite transformer.",
+        "Ni le dogme ni le récit historique de Bergson ne doivent être substitués à l’examen de l’expérience et à celui des sources religieuses."
+      ]
+    ]
+  ],
+  [
+    "III.25–30 · L’expérience et la métaphysique",
+    [
+      [
+        "III.25",
+        "Existence réelle et définition",
+        "Déplacement du problème de Dieu",
+        "Une définition cohérente ne garantit pas l’existence de ce qu’elle définit. Bergson propose de partir d’une expérience possible ou effective et de demander ce qu’elle permet de dire du principe divin.",
+        "La définition d’un phénomène cohérent ne suffit pas à constater qu’il se produit.",
+        "La démarche ne présuppose pas déjà que les témoignages mystiques démontrent l’existence de Dieu."
+      ],
+      [
+        "III.26",
+        "Le Dieu des philosophes",
+        "Critique de la pensée immobile",
+        "Bergson rapporte le premier principe d’Aristote à une métaphysique qui privilégie les formes stables. Il relie cette préférence pratique à la fabrication, au langage et à la coopération, puis la distingue de l’expérience religieuse d’une relation.",
+        "La fabrication d’un objet utilise un modèle stable ; la vie concrète n’est pourtant pas une simple copie du modèle.",
+        "Cette objection bergsonienne doit être confrontée aux textes de Platon et d’Aristote avant de conclure sur leur pensée."
+      ],
+      [
+        "III.27",
+        "La rareté de l’expérience",
+        "Objection du contrôle",
+        "Le caractère exceptionnel d’une expérience ne la rend pas nécessairement sans intérêt pour la recherche. Bergson considère que des témoignages et des efforts comparables peuvent ouvrir un champ d’enquête.",
+        "Le récit d’un observateur rare peut fournir une piste, qui devra être éprouvée autrement.",
+        "Une possible répétition en principe ne vaut pas vérification effectivement réalisée."
+      ],
+      [
+        "III.28",
+        "Témoignages convergents",
+        "Accord et tradition",
+        "Bergson accorde un poids à des ressemblances qu’il juge profondes entre expériences mystiques. Il envisage aussi l’explication concurrente par la culture commune et la transmission de formes religieuses.",
+        "Deux récits semblables peuvent procéder d’expériences proches ou d’un même vocabulaire.",
+        "La convergence ne garantit pas l’indépendance des témoins ni l’unicité de la cause."
+      ],
+      [
+        "III.29",
+        "Recoupement des lignes de faits",
+        "La méthode des présomptions convergentes",
+        "Une ligne d’observations peut rendre une hypothèse plausible sans la trancher. Une autre voie, si elle est réellement distincte et compatible, peut renforcer la présomption ; Bergson veut rendre la métaphysique progressive par ce type de recoupement.",
+        "Deux recherches utilisant des données différentes peuvent pointer vers une même question.",
+        "Il ne s’agit pas d’un calcul de probabilités ni d’une garantie logique de certitude."
+      ],
+      [
+        "III.30",
+        "De la durée intérieure à l’intuition mystique",
+        "Renforcement réciproque",
+        "Les enquêtes antérieures sur la durée et la vie ont conduit Bergson à l’hypothèse d’une intuition susceptible d’atteindre plus profondément le mouvement créateur. Les témoignages mystiques donneraient en retour des indications à examiner.",
+        "Une théorie oriente la recherche d’un phénomène, qui pourrait ensuite conduire à préciser la théorie.",
+        "Le recoupement est une proposition philosophique ; il faut éviter le raisonnement circulaire si les deux sources dépendent des mêmes prémisses."
+      ]
+    ]
+  ],
+  [
+    "III.31–36 · Dieu, création, mal et survie",
+    [
+      [
+        "III.31",
+        "Les problèmes mal posés",
+        "Reprise de la critique du néant",
+        "Bergson réapplique la critique de la négation absolue : des questions métaphysiques peuvent naître d’une image linguistique que l’analyse dissout. Il oppose aux attributs négatifs l’enquête sur le contenu positif des expériences.",
+        "Imaginer l’absence d’un objet revient généralement à se représenter d’autres choses à sa place.",
+        "Dissoudre une pseudo-idée n’établit pas à soi seul l’existence d’un principe transcendant."
+      ],
+      [
+        "III.32",
+        "L’amour comme puissance créatrice",
+        "Nature de Dieu et analogie artistique",
+        "Bergson distingue une émotion qui suit les représentations d’une émotion qui sollicite leur invention. L’exemple de la composition musicale et de l’écriture lui sert à penser comment une unité affective pourrait développer des formes nouvelles.",
+        "Une idée d’œuvre éprouvée globalement impose de créer des mots ou des formes au lieu de simplement combiner ceux qui existent.",
+        "Le passage de l’expérience de l’artiste à la nature divine demeure analogique."
+      ],
+      [
+        "III.33",
+        "Créer des êtres capables de créer",
+        "Cosmologie et amour",
+        "Bergson prolonge conjecturalement l’expérience mystique en posant une création qui fait surgir des êtres libres capables de répondre à l’amour. Il relie matière, vie et divergence des êtres à cette hypothèse.",
+        "Un créateur peut rendre possible l’initiative d’un autre sans en déterminer toutes les décisions.",
+        "La cosmologie proposée n’est ni une découverte astronomique ni une démonstration scientifique."
+      ],
+      [
+        "III.34",
+        "La simplicité de l’acte et la complexité du monde",
+        "Mouvement, perception et conditions",
+        "Bergson reprend le geste indivisible et sa décomposition ainsi que la perception liée aux actions possibles. Une multiplicité de conditions peut être l’envers analytique d’une création simple ; il reconnaît que les parties du monde ont une réalité distincte de simples découpages.",
+        "La description de milliers de conditions d’un geste n’épuise pas le geste vécu.",
+        "L’analogie ne suffit pas à prouver que l’univers est un acte unique ni à nier la science du cerveau."
+      ],
+      [
+        "III.35",
+        "Le problème du mal",
+        "Optimisme empirique et toute-puissance",
+        "Bergson refuse de transformer a priori la souffrance en bien moindre. Il demande de partir de l’expérience de la joie et de la souffrance, et conteste la conception de la puissance divine comme un ensemble clos de tous les possibles.",
+        "La joie d’une personne ne rend pas moins réelle la souffrance d’une autre.",
+        "La souffrance ne doit être ni excusée ni imputée à la personne ; une redéfinition de la toute-puissance ne résout pas toutes les objections."
+      ],
+      [
+        "III.36",
+        "La survie et la connaissance ouverte",
+        "Retour au cône de Matière et mémoire",
+        "Le texte rapproche l’hypothèse d’une indépendance de la mémoire relativement au corps et la participation divine décrite par les mystiques. Bergson laisse le raccord des deux expériences et la durée éventuelle de la survie à approfondir.",
+        "Une théorie de la mémoire et une expérience spirituelle peuvent susciter une question commune sans la résoudre.",
+        "La survie n’est pas un fait démontré ; les thèses historiques sur le cerveau ne remplacent pas les neurosciences contemporaines."
+      ]
+    ]
+  ]
+];
+  const bergsonDynamicLabs=[
+  [
+    "1 · Les deux confiances",
+    "Une religion qui maintient la cohésion et une expérience qui transforme la volonté relèvent-elles nécessairement de la même source ?",
+    "Non. Le résultat peut paraître analogue en ce qu’il soutient l’attachement à la vie, mais la première source compense certains effets de l’intelligence tandis que la seconde réoriente la conduite."
+  ],
+  [
+    "2 · Ne pas écrire l’histoire à rebours",
+    "Peut-on affirmer que les mystiques antiques cherchaient à devenir des mystiques chrétiens ?",
+    "Non. La comparaison de Bergson est rétrospective. Elle peut faire apparaître certains traits communs, mais ne doit pas transformer les expériences de traditions différentes en ébauches nécessaires d’un résultat futur."
+  ],
+  [
+    "3 · Extase et action",
+    "Pourquoi une illumination ne suffit-elle pas au critère bergsonien du mysticisme complet ?",
+    "Parce que l’illumination implique surtout pensée et sentiment, alors que le terme défini par Bergson suppose une transformation durable de la volonté et de l’action."
+  ],
+  [
+    "4 · Expérience, interprétation et preuve",
+    "Une forte conviction issue d’une expérience prouve-t-elle l’origine divine que lui attribue la personne ?",
+    "Non. Le témoignage est un fait à étudier, son interprétation est une hypothèse distincte et sa justification demande un examen supplémentaire."
+  ],
+  [
+    "5 · Conditions de l’ouverture",
+    "Pourquoi la question des machines et de l’organisation collective intervient-elle au cœur du mysticisme bergsonien ?",
+    "Parce que les contraintes matérielles réduisent la marge d’action. Un gain technique peut soutenir une transformation s’il est orienté en ce sens, mais il peut également contribuer à l’éloigner."
+  ],
+  [
+    "6 · Transmission créatrice",
+    "Comment une formule héritée peut-elle être à la fois un dépôt statique et un point de départ pour une création ?",
+    "Elle conserve quelque chose d’un mouvement passé. Son appropriation nouvelle peut ranimer ou déplacer cet élan ; reproduire la formule seule ne suffit pas à reproduire l’expérience."
+  ],
+  [
+    "7 · Recoupement",
+    "Deux témoignages semblables constituent-ils nécessairement deux confirmations indépendantes ?",
+    "Non. Ils peuvent dépendre de la même tradition, du même langage ou d’une même interprétation. L’indépendance des voies et la portée des observations doivent être examinées."
+  ],
+  [
+    "8 · Souffrance et optimisme",
+    "La joie mystique permet-elle de conclure que la souffrance est bonne ?",
+    "Non. Bergson refuse une justification a priori du mal. Constater une joie possible ne supprime pas la souffrance d’autrui et ne dispense pas de lui répondre."
+  ],
+  [
+    "9 · Reprendre la fabulation chez Deleuze",
+    "Pourquoi la fabulation politique décrite à propos de Perrault ne se réduit-elle pas à une croyance sociale protectrice ?",
+    "Parce que le récit n’est pas destiné à imposer une identité déjà constituée : il peut participer à son invention par ceux qui parlent. Cela ne transforme ni la fiction en vérité factuelle ni la politique en religion dynamique."
+  ]
+];
+  function bergsonDynamicPanel(){
+    const base=bergsonCorpus[6][6]+'/Chapitre_III';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-dynamic-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre III · Alcan, 1937</a></p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-dynamic-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const regimes=table('Deux sources de confiance et leurs mélanges',['Dimension','Statique','Dynamique'],[['Origine','Compensation représentative des risques de l’intelligence','Contact interprété comme participation au mouvement créateur'],['Direction','Conservation de la vie individuelle et du groupe','Transformation de la volonté et de l’action'],['Transmission','Récits, rites et institutions','Exemple, appel et reprise créatrice ; recours possible aux formes héritées'],['Rapport aux autres','Attachement à une collectivité déterminée','Amour qui vise l’humanité sans clôture de principe']],'data-a1-bergson-dynamic-regime');
+    const itinerary=table('Itinéraire mystique selon Bergson · reconstruction, ni protocole ni diagnostic',['Moment','Transformation','Limite'],[['Appel','Changement de l’orientation habituelle','L’origine du vécu reste à examiner'],['Extase','Impression d’union de pensée et de sentiment','La volonté n’est pas encore transformée'],['Nuit obscure','Perte de la précédente assurance, réorganisation décrite','Une souffrance ne constitue pas un signe obligatoire de progrès'],['Action','Union de la volonté et de l’action dans le modèle','Une conduite ne prouve pas sa source transcendante']],'data-a1-bergson-dynamic-itinerary');
+    const method=table('Recouper des expériences sans les confondre',['Voie','Apport possible','Limite'],[['Étude de la durée, de la mémoire, de la vie','Rend possible à ses yeux l’hypothèse d’une intuition approfondie','Ne détermine pas seule l’origine créatrice'],['Témoignages mystiques','Indiquent une expérience et son effet sur la conduite','Accord ≠ indépendance des témoignages'],['Recoupement et raisonnement','Renforcement mutuel de présomptions réellement distinctes','Ne dispense pas de contrôler les hypothèses, ne produit pas mécaniquement une certitude']],'data-a1-bergson-dynamic-method');
+    const crossing='<section data-a1-bergson-dynamic-cross><h4>Raccord documenté · fabulation, art et politique</h4><p>Dans Les Deux Sources II, la fonction fabulatrice soutient une organisation existante ; au chapitre III, l’ouverture est issue d’une autre source et peut réorienter les formes reçues. Deleuze, dans son enseignement sur le cinéma, donne une portée créatrice et politique à l’acte de fabulation : il s’agit de saisir des personnes qui élaborent elles-mêmes un récit et peuvent participer ainsi à l’invention d’un collectif. Chez Pierre Perrault, le cinéaste ne doit pas leur dicter une fiction préétablie. Le déplacement ne consiste donc pas à identifier le peuple qui se crée à la mystique bergsonienne.</p><p><b>Sources primaires de Deleuze :</b> <a href="https://deleuze.cla.purdue.edu/lecture/lecture-23-3/" target="_blank" rel="noopener noreferrer">Cinéma et pensée, 21 mai 1985 (passage sur Perrault et Rouch)</a> ; <a href="https://deleuze.cla.purdue.edu/wp-content/uploads/2021/10/Cinema-4-26b-061885-FR_0.pdf#page=14" target="_blank" rel="noopener noreferrer">18 juin 1985 (transcription française, p. 14 et suivantes)</a>. Ce rapprochement ciblé ne remplace pas la collation de L’Image-temps, Pourparlers et des autres textes publiés.</p></section>';
+    return '<div data-a1-bergson-dynamic><h4>Suivre les arguments · trente-six moments</h4><p>Le chapitre interroge le changement de nature qui conduirait de la protection du groupe à la transformation de la volonté. Les six groupes et les moments constituent une lecture éditoriale ; les classifications historiques sont celles de Bergson et ne fondent pas une hiérarchie universelle des traditions.</p>'+bergsonDynamicGroups.map(group).join('')+regimes+itinerary+method+crossing+'<h4>Ateliers d’appropriation</h4>'+bergsonDynamicLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-dynamic-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 223–285</a>, passages structurants consultés. Les lectures des sources antiques, bouddhiques, juives et chrétiennes restent à confronter à leurs textes propres. L’expérience mystique et son interprétation philosophique ne constituent pas une preuve médicale, scientifique ou théologique ; les discussions historiques de la psychiatrie ne sont pas un conseil de santé.</p></div>';
+  }
+
   function bergsonSourcesPanel(){
     const base=bergsonCorpus[6][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():r[0]==='II'?bergsonStaticPanel():'')+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Chapitres I–II approfondis en 75 moments et 17 ateliers ; chapitres III–IV à approfondir. La carte et les repères thématiques sont éditoriaux.</p></div>';
+    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():r[0]==='II'?bergsonStaticPanel():r[0]==='III'?bergsonDynamicPanel():'')+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Chapitres I–III approfondis en 111 moments et 26 ateliers ; chapitre IV à approfondir. La carte et les repères thématiques sont éditoriaux.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -9006,7 +9386,16 @@
     ["Les Deux Sources de la morale et de la religion","Personnalisation partielle","Une action éprouvée comme orientée, sans sujet complet.","Une présence peut être saisie dans son efficacité avant d’être figurée en personne autonome : Bergson s’en sert pour reconstruire le passage aux esprits puis aux dieux.","II"],
     ["Les Deux Sources de la morale et de la religion","Magie","Le désir qui se représente un prolongement de son action au-delà de sa prise effective.","Bergson propose une genèse pratique et corporelle de la magie. Le fait de vivre un geste comme efficace n’établit pas son action causale à distance.","II"],
     ["Les Deux Sources de la morale et de la religion","Mythologie","L’enrichissement narratif des figures religieuses.","La fonction fabulatrice développe des figures et des histoires au-delà de leurs premiers rôles pratiques supposés ; ces variations peuvent nourrir l’art. Une complexification mythologique n’est pas en elle-même une religion dynamique.","II"],
-    ["Les Deux Sources de la morale et de la religion","Rite","Une conduite codifiée qui soutient la croyance et la communauté.","Bergson insiste sur la boucle entre représentation et action : la croyance suscite des actes, dont la répétition renforce son poids vécu. La force pratique ne garantit pas la vérité.","II"]
+    ["Les Deux Sources de la morale et de la religion","Rite","Une conduite codifiée qui soutient la croyance et la communauté.","Bergson insiste sur la boucle entre représentation et action : la croyance suscite des actes, dont la répétition renforce son poids vécu. La force pratique ne garantit pas la vérité.","II"],
+    ["Les Deux Sources de la morale et de la religion","Religion dynamique","Une transformation du rapport à la vie et de la volonté.","Bergson la distingue en nature de la religion statique ; elle procède de ce qu’il interprète comme un contact avec le mouvement créateur, prolongé dans l’action. Les traditions concrètes mêlent les régimes.","III"],
+    ["Les Deux Sources de la morale et de la religion","Religion mixte","La rencontre des formes instituées et d’une impulsion mystique.","La religion statique fournit des représentations et des pratiques susceptibles d’être réorientées par une expérience dynamique. Le mélange historique ne suffit pas à annuler la différence des sources.","III"],
+    ["Les Deux Sources de la morale et de la religion","Mysticisme complet","Le contact avec le principe créateur prolongé dans l’action.","L’extase ou la contemplation sont des étapes possibles, non le terme de ce que Bergson définit comme mysticisme complet. Son classement historique des traditions est situé et ne constitue pas un critère universel.","III"],
+    ["Les Deux Sources de la morale et de la religion","Extase","L’expérience d’union et d’illumination qui peut rester provisoire.","Dans le modèle de Bergson, pensée et sentiment peuvent être transformés sans que la volonté le soit encore. L’intensité ressentie ne constitue pas une preuve métaphysique.","III"],
+    ["Les Deux Sources de la morale et de la religion","Nuit obscure","La perte de l’assurance contemplative dans certains récits mystiques.","Bergson la lit comme une transition précédant une réorientation de la volonté. Ne pas traiter une détresse psychologique comme signe obligé de progrès spirituel.","III"],
+    ["Les Deux Sources de la morale et de la religion","Amour créateur","L’amour compris comme source d’invention et d’ouverture.","Le philosophe reprend l’expérience mystique et propose d’y lire une puissance créatrice plutôt qu’un sentiment limité à un objet. Cette interprétation métaphysique demeure distincte du témoignage.","III"],
+    ["Les Deux Sources de la morale et de la religion","Recoupement","Le renforcement mutuel de lignes d’observation distinctes.","Bergson espère obtenir des résultats progressivement plus solides en croisant des expériences qui se complètent. La convergence n’assure pas une certitude si les voies partagent les mêmes hypothèses.","III"],
+    ["Les Deux Sources de la morale et de la religion","Optimisme empirique","La reconnaissance expérimentale de l’attachement à la vie et de la possibilité de la joie.","Bergson refuse de déduire d’une définition préalable de Dieu que le mal serait un moindre bien. Le fait qu’une joie soit possible n’atténue pas la réalité des souffrances.","III"],
+    ["Les Deux Sources de la morale et de la religion","Survie","La prolongation éventuelle de l’existence de l’âme au-delà de la vie corporelle.","Bergson trouve des présomptions dans sa conception de la mémoire et dans l’expérience mystique, mais laisse les conditions, la durée et le raccord des deux expériences ouverts. Il ne s’agit pas d’une preuve scientifique.","III"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
