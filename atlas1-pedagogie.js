@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère · chapitres I–III approfondis (88 moments, 20 ateliers) ; trois chapitres et compléments à approfondir",
+    "Carte-mère · chapitres I–IV approfondis (124 moments, 27 ateliers) ; deux chapitres et compléments à approfondir",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -14108,6 +14108,67 @@
     }
   }
   registerBergsonDurationThreeGloss();
+  const bergsonDurationFourGloss=[
+  [
+    "Temps réel bergsonien",
+    "Le passage susceptible d’être vécu.",
+    "Bergson distingue la durée éprouvée des valeurs temporelles attribuées par changement de point de vue. Cette distinction philosophique ne rend pas fictifs les temps propres des horloges."
+  ],
+  [
+    "Temps attribué",
+    "Une durée ou une date exprimée dans le repère choisi.",
+    "Chez Bergson, le temps attribué à un observateur en mouvement a un statut représentatif. En relativité, distinguer la date coordonnée du temps propre invariant le long de la trajectoire."
+  ],
+  [
+    "Perspective temporelle",
+    "L'analogie de la variation des grandeurs selon le point de vue.",
+    "Le chapitre IV rapproche les descriptions relativistes des perspectives d'un peintre. Une mesure relativiste n'est cependant pas une pure apparence visuelle."
+  ],
+  [
+    "Physicien référant",
+    "L'observateur pris comme centre de coordonnées.",
+    "Bergson lui oppose l'observateur référé. Dans la physique actuelle les observateurs appartenant à des repères distincts peuvent tous réaliser et comparer des mesures."
+  ],
+  [
+    "Physicien référé",
+    "L'observateur décrit depuis un autre référentiel.",
+    "Bergson le qualifie de représenté quand il construit une seule description ; la distinction n'établit pas l'irréalité des horloges distantes."
+  ],
+  [
+    "Voyage en boulet",
+    "Le cas historique d'un voyage aller-retour.",
+    "Bergson conteste l'écart de vieillissement du voyageur de Langevin. La comparaison de temps propres distincts est une prédiction vérifiée de la relativité."
+  ],
+  [
+    "Simultanéité savante",
+    "La simultanéité définie à l'aide d'horloges synchronisées.",
+    "Bergson l'interprète par rapport à la coprésence vécue. Pour deux événements distants, sa définition physique dépend du référentiel ; la coïncidence locale est invariante."
+  ],
+  [
+    "Ligne de simultanéité",
+    "Une coupe de l'espace-temps dans un référentiel.",
+    "Son inclinaison dans une représentation change avec la vitesse relative. Elle ne donne aucun accès causal instantané à des événements distants."
+  ],
+  [
+    "Dédoublement perspectif",
+    "Une métaphore bergsonienne du passage entre deux descriptions.",
+    "Bergson pense une représentation auxiliaire à relations invariantes. Elle ne démontre ni l'égalité des temps propres de deux trajets ni l'absence de contraction coordonnée."
+  ],
+  [
+    "Universalité des lois",
+    "La conservation de la forme des lois sous changement de référentiel.",
+    "C'est le point physique de départ accepté par Bergson ; elle est compatible avec des valeurs coordonnées différentes et n'implique pas une simultanéité absolue."
+  ]
+];
+  function registerBergsonDurationFourGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationFourGloss){
+      const sources='Durée et simultanéité · Alcan 1923, chap. IV ; texte PUF 1968, numérisation UQAC, p. 50–80 ; distinctions physiques : Einstein Online, Twins, Now et spacetime.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationFourGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17230,9 +17291,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "88",
-    "20",
-    "Chapitres I–III approfondis ; IV–VI, remarque et appendices à suivre"
+    "124",
+    "27",
+    "Chapitres I–IV approfondis ; V–VI, remarque et appendices à suivre"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17248,15 +17309,15 @@
   ],
   [
     "Total",
-    "1 195",
-    "269",
+    "1 231",
+    "276",
     "7 ouvrages approfondis sur 8 ; huitième en cours"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 195 moments + 9 sections conclusives ; 269 ateliers",
+    "7 ouvrages approfondis sur 8 ; 1 231 moments + 9 sections conclusives ; 276 ateliers",
     "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
   ],
   [
@@ -17276,7 +17337,7 @@
   ],
   [
     "Glossaire",
-    "345 contextes indexés (299 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "355 contextes indexés (309 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17320,7 +17381,7 @@
     "IV · De la pluralité des Temps",
     "91",
     "Comment Bergson défend-il l’idée d’un temps commun ?",
-    "Examiner ses interprétations des temps multiples et du voyageur ; les confronter à la physique."
+    "Examiner ses interprétations des temps multiples et du voyageur ; les confronter à la physique · 36 moments et 7 ateliers."
   ],
   [
     "V · Les figures de lumière",
@@ -17360,7 +17421,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.191 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.192 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -18349,12 +18410,464 @@
       ['Whitehead, The Concept of Nature (1920)','8','Le passage de la nature et sa distinction du temps mesurable.']
     ],'data-a1-bergson-duration-three-cross')+'<p>Le rapprochement de Whitehead est confronté au passage de '+ext('https://en.wikisource.org/wiki/Page%3AThe_Concept_of_Nature.djvu/67','The Concept of Nature · texte original, p. 54')+' où il reconnaît l’accord de son idée de passage avec Bergson ; cette proximité ne suffit pas à établir une identité de doctrines. Le raccord à Le Bergsonisme IV nécessite toujours la lecture du texte de Deleuze.</p><h4>Les huit mouvements de l’argument</h4>'+bergsonDurationThreeGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationThreeLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spacetime/','Géométrie de l’espace-temps · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/twins/','Comparaison des temps propres')+' · '+ext('https://www.bipm.org/fr/si-base-units/second','Définition actuelle de la seconde · BIPM')+'. La distinction philosophique entre passage et mesure ne remet pas en cause la validité des mesures physiques. Les 40 moments et les exemples sont des constructions éditoriales d’Atlas, non des divisions originales.</p></div></details>';
   }
+  const bergsonDurationFourGroups=[
+  [
+    "1 · Les transformations et l’invariance",
+    [
+      [
+        "IV.1",
+        "Réouvrir Michelson-Morley",
+        "PUF 1968, numérisation UQAC, p. 50–51",
+        "Le résultat nul n’est plus à expliquer par rapport à un éther privilégié : Bergson recommence à partir du mouvement relatif.",
+        "Un laboratoire terrestre peut se choisir comme repère.",
+        "Le résultat expérimental ne démontre pas à lui seul toute la relativité."
+      ],
+      [
+        "IV.2",
+        "Choisir un référentiel",
+        "PUF 1968, numérisation UQAC, p. 51",
+        "L'observateur se pose au repos pour décrire le mouvement de l'autre. Le choix n'introduit pas un repos absolu.",
+        "Deux trains uniformes se décrivent mutuellement comme mobiles.",
+        "Le repos de coordonnées n'efface pas une accélération propre."
+      ],
+      [
+        "IV.3",
+        "Les trois effets de Lorentz",
+        "PUF 1968, numérisation UQAC, p. 51–52",
+        "Bergson reprend ensemble les différences de durée coordonnée, de longueur et de simultanéité lorsqu'on change de repère.",
+        "Une horloge en mouvement, une règle et deux horloges éloignées.",
+        "Ces effets ne sont pas trois perturbations psychologiques."
+      ],
+      [
+        "IV.4",
+        "Deux traductions d'un même univers",
+        "PUF 1968, numérisation UQAC, p. 52",
+        "Les nombres d'une représentation peuvent changer tandis que les relations physiques conservent leur structure.",
+        "Donner une position dans deux cartes utilisant des axes différents.",
+        "L'invariance des lois n'implique pas l'égalité de toutes les grandeurs coordonnées."
+      ],
+      [
+        "IV.5",
+        "L'analogie du portrait",
+        "PUF 1968, numérisation UQAC, p. 52",
+        "Bergson distingue la diversité des profils d'une chose et la stabilité de ce qui est ainsi présenté.",
+        "Photographier un objet sous deux angles.",
+        "L'analogie prépare une interprétation philosophique : elle n'est pas une dérivation des transformations de Lorentz."
+      ],
+      [
+        "IV.6",
+        "Le déplacement de la question",
+        "PUF 1968, numérisation UQAC, p. 52–53",
+        "Les calculs admis, il reste selon Bergson à préciser ce que signifie appeler ces grandeurs du temps.",
+        "Distinguer utiliser une formule et préciser le statut de son objet.",
+        "Ne pas traiter une interprétation de la mesure comme une alternative expérimentale."
+      ]
+    ]
+  ],
+  [
+    "2 · Du temps propre au temps réel bergsonien",
+    [
+      [
+        "IV.7",
+        "L'expérience dans chaque laboratoire",
+        "PUF 1968, numérisation UQAC, p. 53",
+        "Chacun peut compter localement le trajet aller-retour d'un rayon. Bergson rapporte ce comptage à sa durée éprouvée.",
+        "Une horloge près d'un observateur accompagne une attente.",
+        "La mesure physique reste valide même sans conscience humaine présente."
+      ],
+      [
+        "IV.8",
+        "L'interchangeabilité",
+        "PUF 1968, numérisation UQAC, p. 53–54",
+        "Bergson déduit de la symétrie des systèmes inertiels identiques la même durée vécue de leurs observateurs.",
+        "Deux laboratoires possèdent les mêmes dispositifs et les mêmes protocoles locaux.",
+        "Être régis par les mêmes lois ne rend pas égales les durées accumulées sur des trajets différents."
+      ],
+      [
+        "IV.9",
+        "Les temps attribués à autrui",
+        "PUF 1968, numérisation UQAC, p. 54",
+        "Une fois un repère choisi, les temps associés aux autres systèmes varient. Il refuse de leur attribuer le même statut que la durée éprouvée.",
+        "Décrire la lecture d'une horloge distante depuis son propre repère.",
+        "Une grandeur calculée peut représenter un résultat mesurable, non seulement une fiction mentale."
+      ],
+      [
+        "IV.10",
+        "Jean et Jacques",
+        "PUF 1968, numérisation UQAC, p. 54–55",
+        "Il introduit une analogie avec la perspective picturale : la variation de taille dans une représentation n'est pas une mutation du modèle.",
+        "Deux personnes de même taille à des distances différentes du peintre.",
+        "La différence relativiste de temps propre lors de retrouvailles n'est pas une taille apparente."
+      ],
+      [
+        "IV.11",
+        "Du modèle à la convention",
+        "PUF 1968, numérisation UQAC, p. 55",
+        "L'échelle des vitesses détermine chez Bergson la diversité des temps attribués à des observateurs représentés.",
+        "Modifier la vitesse de référence d'une description.",
+        "Le temps coordonné dépend du repère, mais le temps propre d'une trajectoire est invariant."
+      ],
+      [
+        "IV.12",
+        "La thèse à mettre à l'épreuve",
+        "PUF 1968, numérisation UQAC, p. 55",
+        "La pluralité mathématique est interprétée comme compatible avec une unité de la durée réelle.",
+        "Plusieurs descriptions d'une histoire commune.",
+        "Compatibilité métaphysique revendiquée, non démonstration d'un temps universel physique."
+      ]
+    ]
+  ],
+  [
+    "3 · Le voyageur, la réciprocité et sa limite",
+    [
+      [
+        "IV.13",
+        "L'expérience de pensée de Langevin",
+        "PUF 1968, numérisation UQAC, p. 55–56",
+        "Bergson examine le voyage aller-retour qui ferait vieillir différemment deux personnes réunies à nouveau.",
+        "Deux horloges quittent un même point puis sont comparées lors d'une seconde rencontre.",
+        "La comparaison est locale aux deux rencontres, indépendante du système de coordonnées."
+      ],
+      [
+        "IV.14",
+        "Pierre et Paul",
+        "PUF 1968, numérisation UQAC, p. 56",
+        "Il donne successivement le rôle d'observateur au personnage resté sur Terre et au voyageur, afin de restituer leur expérience.",
+        "Lire sa propre horloge plutôt que seulement imaginer la lecture d'autrui.",
+        "L'égalité des lois dans des repères inertiels ne suffit pas à rendre les deux parcours symétriques."
+      ],
+      [
+        "IV.15",
+        "Le retour et la rupture de symétrie",
+        "PUF 1968, numérisation UQAC, p. 56–57",
+        "Bergson étend la réciprocité uniforme aux deux branches du voyage prises séparément. Il en conclut contre l'écart de vieillissement.",
+        "Calculer séparément les deux trajets puis additionner leurs durées.",
+        "La conclusion est physiquement incorrecte : la ligne d'univers du voyageur diffère de celle du sédentaire, et la relativité restreinte suffit à calculer les temps propres."
+      ],
+      [
+        "IV.16",
+        "Référant et référé",
+        "PUF 1968, numérisation UQAC, p. 57–58",
+        "Il distingue le sujet qui construit une description et l'autre sujet tel qu'il apparaît dans cette description.",
+        "Comparer une mesure faite par Paul et sa traduction dans le repère de Pierre.",
+        "Un physicien référé n'est pas privé de possibilité de mesure ; les deux résultats peuvent être confrontés."
+      ],
+      [
+        "IV.17",
+        "Équivalence et choix effectif",
+        "PUF 1968, numérisation UQAC, p. 58",
+        "Bergson insiste sur l'écart entre pouvoir choisir tout référentiel inertiel et devoir en choisir un pour établir des coordonnées.",
+        "Un changement de carte n'introduit pas une carte naturellement centrale.",
+        "Il n'est pas nécessaire de revenir à une théorie de l'éther pour effectuer un calcul dans un repère."
+      ],
+      [
+        "IV.18",
+        "La généralisation au temps unique",
+        "PUF 1968, numérisation UQAC, p. 59–60",
+        "Il étend à d'autres systèmes l'identité de durée qu'il estime établie dans les systèmes interchangeables.",
+        "Imaginer plusieurs versions du même laboratoire.",
+        "L'extension hérite des limites de la prémisse ; la pluralité des temps propres n'est pas réfutée."
+      ]
+    ]
+  ],
+  [
+    "4 · La simultanéité entre intuition et synchronisation",
+    [
+      [
+        "IV.19",
+        "Dater un événement local",
+        "PUF 1968, numérisation UQAC, p. 60–61",
+        "Bergson rappelle que lire une horloge au moment d'un événement présuppose une coïncidence observable.",
+        "Voir le chiffre du chronomètre quand un capteur s'active.",
+        "Une coïncidence locale est invariante, contrairement à la simultanéité de deux événements distants."
+      ],
+      [
+        "IV.20",
+        "Les trois repères du signal",
+        "PUF 1968, numérisation UQAC, p. 61",
+        "La synchronisation suppose de relever le départ du signal, sa réflexion et son retour.",
+        "Échanger un signal lumineux entre deux horloges.",
+        "La convention d'Einstein utilise la moitié du temps aller-retour en référentiel inertiel."
+      ],
+      [
+        "IV.21",
+        "L'observateur équidistant",
+        "PUF 1968, numérisation UQAC, p. 61–62",
+        "Bergson relie la synchronisation à la possibilité d'une réception conjointe depuis un milieu approprié.",
+        "Recevoir simultanément les signaux de deux horloges disposées symétriquement.",
+        "Il faut préciser le référentiel, les distances et la propagation ; voir ensemble n'est pas une simultanéité universelle."
+      ],
+      [
+        "IV.22",
+        "La comparaison entre référentiels",
+        "PUF 1968, numérisation UQAC, p. 62–63",
+        "Ce que S’ date simultanément peut recevoir deux dates coordonnées distinctes dans S. Bergson oppose cette description à l'expérience intérieure de S’.",
+        "Deux horloges éloignées marquent midi dans le train.",
+        "Cette différence d'attribution relève d'une structure mesurable, pas d'une illusion optique."
+      ],
+      [
+        "IV.23",
+        "L'hypothèse des coupes communes",
+        "PUF 1968, numérisation UQAC, p. 63–64",
+        "Bergson propose de mettre en correspondance deux séries temporelles à partir de longueurs de durée supposées égales.",
+        "Aligner des intervalles sur deux chronologies.",
+        "Le raisonnement suppose ce que la comparaison des trajectoires ne garantit pas. Une synchronisation universelle ne s'ensuit pas."
+      ],
+      [
+        "IV.24",
+        "Le même mot pour des relations différentes",
+        "PUF 1968, numérisation UQAC, p. 64–67",
+        "Bergson critique le transfert du sens de la coprésence éprouvée vers une relation d'horloges définie dans un autre repère.",
+        "Distinguer expérience conjointe, repère local et simultanéité distante.",
+        "Les relations définies par coordination restent physiquement légitimes ; le débat porte aussi sur leur interprétation."
+      ]
+    ]
+  ],
+  [
+    "5 · Le train et les coupes d’espace-temps",
+    [
+      [
+        "IV.25",
+        "Relire l'expérience du train",
+        "PUF 1968, numérisation UQAC, p. 67–68",
+        "Bergson cite le raisonnement d'Einstein sur deux signaux émis le long de la voie et reçus par un passager.",
+        "Comparer les événements d'émission dans les deux repères.",
+        "Les temps de réception ne suffisent pas seuls ; Einstein utilise une définition de synchronisation."
+      ],
+      [
+        "IV.26",
+        "Ajouter les flèches inverses",
+        "PUF 1968, numérisation UQAC, p. 68–69",
+        "Sa variante du dessin rend visible la réciprocité du mouvement et donne des noms distincts aux extrémités du train et de la voie.",
+        "Redessiner les deux référentiels en mouvement relatif.",
+        "Interchanger des systèmes identiques ne permet pas de substituer des événements nouveaux aux événements initialement comparés."
+      ],
+      [
+        "IV.27",
+        "Les deux lectures de la même situation",
+        "PUF 1968, numérisation UQAC, p. 69–70",
+        "Le philosophe veut restituer chaque point de vue vécu alors que le physicien construit des coordonnées. Bergson qualifie de symboliques les grandeurs transposées.",
+        "Demander ce qu'indiquent les horloges des deux laboratoires avant de changer de coordonnées.",
+        "Deux observateurs physiques peuvent comparer leurs relevés sans devenir fictifs."
+      ],
+      [
+        "IV.28",
+        "La ligne oblique des simultanéités",
+        "PUF 1968, numérisation UQAC, p. 70–71",
+        "Pour trois positions espacées, le changement de référentiel modifie les dates assignées aux événements distants simultanés dans le premier repère.",
+        "Tracer deux coupes de simultanéité passant par le même événement local.",
+        "L'événement n'est pas changé par la transformation ; les événements simultanés à celui-ci dépendent du repère."
+      ],
+      [
+        "IV.29",
+        "La tentation du futur déjà donné",
+        "PUF 1968, numérisation UQAC, p. 71–73",
+        "Bergson examine l'idée qu'une différence de coupe fasse coexister une partie du futur distant avec notre présent. Il conteste le passage à un avenir prédéterminé.",
+        "Lire une coupe oblique sur un diagramme sans prendre ce dessin pour une vision instantanée du futur.",
+        "Les événements séparés spatialement hors du cône causal ne peuvent livrer un signal instantané. Le diagramme seul ne tranche pas le déterminisme métaphysique."
+      ],
+      [
+        "IV.30",
+        "Le rôle de l'hypothèse du duplicata",
+        "PUF 1968, numérisation UQAC, p. 73–76",
+        "Il imagine deux histoires initialement identiques, puis traduit la seconde à des vitesses différentes pour interpréter l'obliquité comme une déformation de représentation.",
+        "Faire varier le repère d'une description de deux dispositifs homologues.",
+        "Une correspondance entre événements de deux systèmes homologues ne fonde pas leur simultanéité absolue."
+      ]
+    ]
+  ],
+  [
+    "6 · Longueurs, représentation et bilan",
+    [
+      [
+        "IV.31",
+        "L'obliquité ne donne pas une prévision",
+        "PUF 1968, numérisation UQAC, p. 75–77",
+        "Bergson conclut que le futur assigné à un événement n'offre aucune nouvelle connaissance à son observateur. Il y voit une conséquence de sa perspective.",
+        "Distinguer assigner une date à distance et recevoir des informations.",
+        "La physique exclut elle aussi la transmission supraluminique ; cette convergence ne valide pas toute son interprétation."
+      ],
+      [
+        "IV.32",
+        "La contraction longitudinale",
+        "PUF 1968, numérisation UQAC, p. 77–78",
+        "Il relie la mesure de la longueur d'un objet en mouvement à la datation de ses extrémités.",
+        "Mesurer les positions des deux extrémités d'un train au même temps du quai.",
+        "Une longueur propre et une longueur dans un autre repère sont deux grandeurs différentes ; la contraction n'est pas une compression mécanique intrinsèque."
+      ],
+      [
+        "IV.33",
+        "L'identité des deux règles au repos",
+        "PUF 1968, numérisation UQAC, p. 78",
+        "Bergson compare des règles homologues chacune mesurée dans son système propre, puis oppose cette égalité aux tailles coordonnées.",
+        "Deux règles identiques ont la même longueur propre.",
+        "Cette égalité n'annule pas la contraction de longueur calculée dans un autre référentiel."
+      ],
+      [
+        "IV.34",
+        "Le physicien terrestre et son double",
+        "PUF 1968, numérisation UQAC, p. 78–79",
+        "Il revient à Michelson-Morley pour montrer comment un observateur traduit la mesure attribuée à un autre système en conservant le même résultat physique.",
+        "Changer de repère et vérifier la constance de c.",
+        "L'invariance ne signifie pas que les relevés d'un observateur extérieur soient faux."
+      ],
+      [
+        "IV.35",
+        "La métaphore du dédoublement",
+        "PUF 1968, numérisation UQAC, p. 79–80",
+        "Bergson remplace l'image d'une modification intrinsèque par celle d'une représentation auxiliaire dont les relations fondamentales restent intactes.",
+        "Deux cartes d'une même suite d'événements conservent certaines relations.",
+        "Une métaphore de représentation ne peut invalider une comparaison locale de temps propres distincts."
+      ],
+      [
+        "IV.36",
+        "La conclusion philosophique et la suite",
+        "PUF 1968, numérisation UQAC, p. 80",
+        "Il pose comme intelligible un temps réel commun derrière les descriptions multiples, et prépare l'étude géométrique des effets relativistes.",
+        "Demander ce qui distingue un passage vécu de sa représentation scientifique.",
+        "L'unité temporelle est la thèse historique de Bergson ; elle doit être distinguée de la relativité moderne et du commentaire de Deleuze."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationFourLabs=[
+  [
+    "Atelier 1 · Changer de repère",
+    "Deux trains équipés de laboratoires identiques se croisent uniformément. Chacun se décrit au repos. Cela exige-t-il deux lois différentes ?",
+    "Non. Le principe de relativité rend les lois équivalentes entre référentiels inertiels ; les vitesses relatives ont des signes inversés. Les valeurs coordonnées peuvent varier."
+  ],
+  [
+    "Atelier 2 · Le portrait et l’horloge",
+    "Dans un dessin, deux personnes de même taille ont des dimensions différentes. Quelle analogie Bergson en tire-t-il et quel est son point faible ?",
+    "Il distingue la chose de la représentation perspectiviste. La limite est que les temps propres le long de trajets distincts peuvent être comparés au même événement de retour ; leur différence n’est pas une simple disproportion picturale."
+  ],
+  [
+    "Atelier 3 · Les deux voyages",
+    "Dans le référentiel d'un laboratoire inertiel, deux horloges partent ensemble. A y reste ; B voyage à 0,6 c et revient, avec un demi-tour idéalisé instantané. Le laboratoire mesure dix ans entre les retrouvailles. Combien B mesure-t-elle ?",
+    "Chaque segment de B dure cinq ans dans le repère du laboratoire. Le facteur de temps propre est √(1 − 0,6²) = 0,8 ; B mesure donc huit ans, A dix. Ce résultat porte sur deux chemins entre les mêmes événements, et non une perception à distance. Le demi-tour idéalise la phase accélérée."
+  ],
+  [
+    "Atelier 4 · La réception d’un signal",
+    "Deux signaux arrivent au même instant dans une gare. Peut-on dire qu'ils ont été émis simultanément dans tous les référentiels ?",
+    "Non. Même dans un référentiel donné il faut connaître la distance et la propagation de chaque signal. Une réception locale conjointe ne garantit pas la simultanéité distante des émissions."
+  ],
+  [
+    "Atelier 5 · Le train et la voie",
+    "Dans le référentiel du quai, deux éclairs séparés le long de la voie sont simultanés. Peut-on permuter les événements avec ceux qui seraient simultanés dans le train sans changer la question ?",
+    "Non. Le changement de coordonnées porte sur une paire d'événements fixée ; substituer une autre paire revient à poser un problème différent. La réciprocité n'abolit pas la relativité de la simultanéité."
+  ],
+  [
+    "Atelier 6 · Présent distant et causalité",
+    "Une coupe de simultanéité passe par un événement distant qu'un autre référentiel date après l'événement local. Peut-on connaître ce futur par cette seule coupe ?",
+    "Non. La coupe est une relation de coordonnées ; elle ne transmet aucune information. La structure causale distingue ce qui peut atteindre l'observateur par un signal de ce qui en est séparé spatialement."
+  ],
+  [
+    "Atelier 7 · Le désaccord décisif",
+    "Distinguer : mêmes lois dans les repères inertiels ; temps propres comparables au retour ; durée vécue ; thèse d'un temps réel unique.",
+    "Les deux premières expressions relèvent de la physique. La troisième désigne le problème bergsonien du passage éprouvé ; la quatrième est sa proposition métaphysique. La thèse du temps unique ne transforme pas les écarts des temps propres en fictions."
+  ]
+];
+  const bergsonDurationFourFrame=[
+  [
+    "1 · Les transformations et l’invariance",
+    "IV.1–6",
+    "Les lois restent invariantes lorsque les mesures changent."
+  ],
+  [
+    "2 · Du temps propre au temps réel bergsonien",
+    "IV.7–12",
+    "Distinguer le temps vécu des grandeurs coordonnées."
+  ],
+  [
+    "3 · Le voyageur, la réciprocité et sa limite",
+    "IV.13–18",
+    "Éprouver le passage contesté de la réciprocité à l'égalité des durées."
+  ],
+  [
+    "4 · La simultanéité entre intuition et synchronisation",
+    "IV.19–24",
+    "Séparer coïncidence locale et synchronisation distante."
+  ],
+  [
+    "5 · Le train et les coupes d’espace-temps",
+    "IV.25–30",
+    "Comparer les événements, les coupes et les liens causaux."
+  ],
+  [
+    "6 · Longueurs, représentation et bilan",
+    "IV.31–36",
+    "Rapporter longueurs et durées à leurs procédures de mesure."
+  ]
+];
+  const bergsonDurationFourPhysics=[
+  [
+    "Les lois sont identiques dans les repères inertiels",
+    "Point de départ partagé.",
+    "N'implique pas une égalité de temps propres entre deux trajectoires."
+  ],
+  [
+    "Temps propre",
+    "Bergson privilégie la durée vécue et localement comptée.",
+    "Une horloge mesure le temps propre sur sa trajectoire ; deux parcours peuvent produire des écarts aux retrouvailles."
+  ],
+  [
+    "Coordonnées et simultanéité distante",
+    "Bergson y voit une perspective représentative.",
+    "Elles dépendent du référentiel ; la coïncidence locale et la structure causale ne sont pas relatives au même sens."
+  ],
+  [
+    "Unité métaphysique du temps",
+    "Thèse bergsonienne du chapitre.",
+    "Ce n'est pas un résultat établi par la relativité physique."
+  ],
+  [
+    "Contraction longitudinale",
+    "Il conteste une modification intrinsèque de la règle.",
+    "Longueur propre et longueur dans un autre repère sont distinctes ; la contraction coordonnée est physique."
+  ],
+  [
+    "Devenir et diagramme",
+    "Bergson refuse de déduire le futur prédéterminé d'une représentation.",
+    "La structure géométrique n'est pas une transmission d'information instantanée ; sa lecture métaphysique reste discutée."
+  ]
+];
+  const bergsonDurationFourCross=[
+  [
+    "Einstein · La Théorie de la relativité restreinte et généralisée",
+    "Exemple du train cité dans IV.",
+    "Bergson discute la formulation et le choix du référentiel."
+  ],
+  [
+    "Paul Langevin · Congrès de Bologne, 1911",
+    "Voyage aller-retour, note de Bergson.",
+    "Le désaccord sur la comparaison des temps propres est explicite."
+  ],
+  [
+    "Minkowski · espace-temps",
+    "Fig. 5 et problème de la coupe de simultanéité.",
+    "Le chapitre VI examinera la construction plus directement."
+  ],
+  [
+    "Durée et simultanéité, appendices I–III",
+    "Renvois au voyage, à l'accélération et au temps propre.",
+    "Ne pas considérer ces compléments comme déjà annotés."
+  ]
+];
+  function bergsonDurationFourPanel(table,ext){
+    const src='https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf';
+    const wiki='https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9/CHAPITRE_IV';
+    const page=r=>Number(r[2].match(/p\. (\d+)/)[1]);
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-four-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src+'#page='+page(r),'Lire le chapitre IV · PUF, numérisation UQAC')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-four-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-four-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-duration-four><summary>IV · De la pluralité des Temps — lecture suivie (36 moments)</summary><div class="bodytext"><p><b>Découvrir :</b> deux horloges partent ensemble, empruntent des trajectoires différentes et se retrouvent. Peuvent-elles indiquer des durées différentes sans que les lois de la physique changent ? Bergson examine ce problème à partir de la durée vécue.</p><p><b>Assimiler :</b> séparer la perspective de coordonnées, le temps propre d’une trajectoire et l’expérience du passage. Bergson défend une unité du temps réel en distinguant les observateurs vécus des observateurs représentés.</p><p><b>Approfondir :</b> sa déduction de l’égalité des durées du voyageur et du sédentaire ne correspond pas à la relativité restreinte. Il faut préserver la question philosophique sans transformer son interprétation historique en résultat physique.</p><p>'+ext(wiki,'Alcan 1923, p. 91–165 (transcription partielle)')+' · '+ext(src+'#page=50','PUF 1968, numérisation UQAC · chapitre complet, p. 50–80')+'</p>'+table('Architecture argumentative du chapitre IV',['Groupe','Moments','Opération'],bergsonDurationFourFrame,'data-a1-bergson-duration-four-frame')+table('Bergson et les distinctions physiques actuelles',['Problème','Position de Bergson','Point de contrôle'],bergsonDurationFourPhysics,'data-a1-bergson-duration-four-physics')+table('Comparer deux horloges qui se retrouvent',['Trajectoire','Temps dans le repère du laboratoire','Temps propre'],[['A · immobile','10 ans','10 ans'],['B · aller à 0,6 c','5 ans','4 ans'],['B · retour à 0,6 c','5 ans','4 ans'],['B · total','10 ans','8 ans']],'data-a1-bergson-duration-four-compare')+'<p>Exemple Atlas, en espace-temps plat, demi-tour instantané idéalisé ; le temps propre de B est calculé par √(1 − 0,6²) = 0,8. Les deux valeurs sont comparables au même événement de retrouvailles.</p>'+table('Références et prolongements signalés',['Texte','Repère','Dépendance'],bergsonDurationFourCross,'data-a1-bergson-duration-four-cross')+'<h4>Les six mouvements de l’argument</h4>'+bergsonDurationFourGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationFourLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spotlight/Twins/','Comparaison des temps propres · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/Now/','Simultanéité et synchronisation')+' · '+ext('https://www.einstein-online.info/en/spacetime/','Géométrie et causalité')+'. Les 36 moments, les tables et exercices sont des reconstructions Atlas ; ni collation de chaque paragraphe ni validation de la thèse physique de Bergson. Le raccord à Deleuze reste à vérifier dans son texte.</p></div></details>';
+  }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre IV, la pluralité des Temps et l’épreuve du critère bergsonien.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+'</div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre V, les figures de lumière et la construction géométrique des effets relativistes.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';

@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 195/);
-  assert.match(await corpusAudit.innerText(),/269/);
-  assert.match(await corpusAudit.innerText(),/345 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 231/);
+  assert.match(await corpusAudit.innerText(),/276/);
+  assert.match(await corpusAudit.innerText(),/355 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -828,6 +828,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. III')),name),name);
   }
   await durationThree.locator(':scope > summary').click();
+  const durationFour=durationMap.locator('[data-a1-bergson-duration-four]');
+  await durationFour.locator(':scope > summary').click();
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-frame]').count(),6);
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-physics]').count(),6);
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-compare]').count(),4);
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-cross]').count(),4);
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-group]').count(),6);
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-unit]').count(),36);
+  assert.equal(await durationFour.locator('[data-a1-bergson-duration-four-lab]').count(),7);
+  for(const g of await durationFour.locator('[data-a1-bergson-duration-four-group]').all()){
+    assert.equal(await g.locator('[data-a1-bergson-duration-four-unit]').count(),6);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-four-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le chapitre IV · PUF, numérisation UQAC',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  const tripLab=durationFour.locator('[data-a1-bergson-duration-four-lab]').nth(2);
+  await tripLab.locator(':scope > summary').click();
+  await tripLab.locator('details > summary').click();
+  assert.match(await tripLab.innerText(),/B mesure donc huit ans, A dix/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Temps réel bergsonien","Temps attribué","Perspective temporelle","Physicien référant","Physicien référé","Voyage en boulet","Simultanéité savante","Ligne de simultanéité","Dédoublement perspectif","Universalité des lois"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. IV')),name),name);
+  }
+  await durationFour.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
