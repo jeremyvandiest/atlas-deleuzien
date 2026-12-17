@@ -6082,7 +6082,7 @@
     "Comment articuler conscience, mémoire, effort et activité spirituelle ?",
     "Conscience, effort intellectuel, rêve, faux souvenir",
     "Le Bergsonisme II–III",
-    "Lecture à développer",
+    "Carte-mère · texte I approfondi (36 moments)",
     "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle"
   ],
   [
@@ -13824,7 +13824,19 @@
     ["Le Rire","Détente comique","Le public accompagne momentanément une logique relâchée.","Le Rire III, § V : la détente prépare le rire, tandis que le retour sur soi peut avoir une fonction corrective. L'adhésion est fugitive.","III"],
     ["Le Rire","Ambivalence du rire social","Une réaction peut contribuer à l'ajustement collectif et être injuste dans un cas particulier.","Le Rire III, § V : Bergson reconnaît les limites de la correction automatique, qui n'est pas une délibération morale. Ne pas légitimer la moquerie.","III"],
     ["Le Rire","Règle de construction du comique","Reconstruire les opérations productrices plutôt que classer les effets par propriétés visibles.","Appendice : Bergson oppose les procédés et leurs variations à des définitions générales trop larges. La recomposition éprouve l'analyse ; elle ne valide pas toute la théorie.","Appendice"],
-    ["Le Rire","Risible et réaction de rire","La genèse de l'effet et la manifestation sociale du rire posent deux problèmes distincts.","Appendice : Bergson associe la recherche des procédés à une interrogation sur la réaction de la société ; l'existence d'une fonction ne démontre pas la justice du rire.","Appendice"]
+    ["Le Rire","Risible et réaction de rire","La genèse de l'effet et la manifestation sociale du rire posent deux problèmes distincts.","Appendice : Bergson associe la recherche des procédés à une interrogation sur la réaction de la société ; l'existence d'une fonction ne démontre pas la justice du rire.","Appendice"],
+    ["L’Énergie spirituelle","Lignes de faits","Plusieurs enquêtes distinctes peuvent converger.","Des ensembles d’observations éclairent un même problème sans qu’une observation isolée soit décisive. Le prolongement hypothétique demeure révisable.","I"],
+    ["L’Énergie spirituelle","Conscience et anticipation","Le présent vécu s’oriente vers ce qui va arriver.","La conservation du passé et la préparation de l’avenir rendent possible le choix. Ne pas confondre anticipation et prédiction certaine.","I"],
+    ["L’Énergie spirituelle","Épaisseur du présent","Le présent n’est pas un point sans durée.","Le vécu présent retient les moments précédents et prépare l’action prochaine ; l’instant mathématique est une limite, non cette expérience.","I"],
+    ["L’Énergie spirituelle","Conscience et choix","La mémoire et l’anticipation rendent le choix possible.","Bergson interprète le degré d’activité consciente par la latitude de choix. Cette relation ne constitue pas un critère neuroscientifique universel.","I"],
+    ["L’Énergie spirituelle","Conscience en droit et en fait","La possibilité d’une conscience n’est pas son exercice actuel.","Bergson pose une coextension de principe avec la vie et une activité variable selon les situations d’action. Hypothèse historique, non preuve de conscience végétale.","I"],
+    ["L’Énergie spirituelle","Automatisme et vigilance","Un geste appris peut demander moins d’attention.","La décision et l’imprévu réveillent la conscience lorsque les routines ne suffisent plus ; celles-ci peuvent aussi libérer des ressources pour d’autres actions.","I"],
+    ["L’Énergie spirituelle","Indétermination de l’action","Une conduite n’est pas pensée comme simple déroulement mécanique.","Bergson suppose que la vie ouvre une marge d’initiative dans la nécessité matérielle. L’imprévisibilité observable n’établit pas à elle seule une liberté métaphysique.","I"],
+    ["L’Énergie spirituelle","Tension de durée","Une durée vécue peut intégrer de nombreux événements.","Dans cette conférence, la contraction des événements matériels sert d’appui à une hypothèse sur la puissance d’agir, non à une mesure physique de la liberté.","I"],
+    ["L’Énergie spirituelle","Matière et effort","La résistance du matériau peut stimuler la création.","La matérialisation d’une pensée la rend distincte et demande un travail qui peut transformer son auteur. Ne pas idéaliser la peine ou la souffrance.","I"],
+    ["L’Énergie spirituelle","Joie et création","Bergson distingue la joie créatrice du plaisir conservateur.","La joie est un indice philosophique de réalisation créatrice dans cette conférence ; ce n’est ni un diagnostic émotionnel ni une garantie de valeur.","I"],
+    ["L’Énergie spirituelle","Création de soi par soi","L’acte inventif peut transformer son auteur.","La personnalité s’enrichit dans l’effort effectif et l’action peut susciter chez autrui de nouvelles initiatives. Ne pas identifier d’emblée ce concept à la joie spinoziste ou au devenir deleuzien.","I"],
+    ["L’Énergie spirituelle","Probable et possible","Une hypothèse ouverte ne vaut pas démonstration.","Le dernier prolongement vers un éventuel au-delà est présenté comme simplement possible. La distinction marque une limite épistémique de l’argument.","I"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -13835,9 +13847,10 @@
       GLOSS_CONTEXT_AUTHORS['Les Deux Sources de la morale et de la religion']='Bergson';
       GLOSS_CONTEXT_AUTHORS['La Pensée et le mouvant']='Bergson';
       GLOSS_CONTEXT_AUTHORS['Le Rire']='Bergson';
+      GLOSS_CONTEXT_AUTHORS['L’Énergie spirituelle']='Bergson';
     }
     for(const [work,name,hook,definition,ch] of bergsonPrimaryRegimes){
-      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':work==='Le Rire'?'Alcan 1938':'Alcan 1908')+(ch==='Appendice'?', appendice':', chap. '+ch)+' (Bergson original).';
+      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':work==='Le Rire'?'Alcan 1938':work==='L’Énergie spirituelle'?'Alcan 1919':'Alcan 1908')+(ch==='Appendice'?', appendice':', chap. '+ch)+' (Bergson original).';
       if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
       addGlossContext(name,work,{hook,definition,sources});
     }
@@ -15384,10 +15397,543 @@
     const first='<h4>Découvrir · quand l’habitude ne répond plus au présent</h4><p>Un mouvement attendu devient risible dans une scène fictive lorsque le personnage continue à l’accomplir comme si rien n’avait changé. Bergson suit cette impression dans les gestes, les visages, les caractères et les formes sociales. La formule qui rapproche le vivant et le mécanique est un foyer d’analyse, non une définition suffisante de tous les rires.</p>'+original+observations+bergsonRireGroups.slice(0,1).map(group).join('')+process+bergsonRireGroups.slice(1,4).map(group).join('')+branches+bergsonRireGroups.slice(4).map(group).join('')+cross+'<h4>Ateliers d’appropriation</h4>'+bergsonRireLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p><b>Précaution :</b> certains exemples de l’édition portent les préjugés corporels et raciaux de leur époque. Nous ne les reconduisons pas comme des exemples légitimes du rire. Bergson lui-même précise au chapitre III que la correction par le rire peut frapper injustement. Les cas fictifs Atlas éclairent les procédés sans ériger la singularité d’une personne en défaut.</p><p>Sources : '+ext('Chapitre_I','Alcan 1938, p. 1–66')+' ; les cinq sections sont celles de Bergson ; les 36 identifiants sont un découpage éditorial, non des paragraphes originaux.</p>';
     return '<div data-a1-bergson-rire><h4>Carte-mère · de la raideur du geste à la fonction sociale</h4><p>Les trois articles de 1899 réunis en volume en 1900 étudient le rire suscité par le comique ; la préface de janvier 1924 explicite une méthode attentive aux procédés générateurs des effets plutôt qu’aux seules définitions générales. '+ext('Texte_entier','Lire la préface et le texte intégral · Alcan, 1938')+'.</p>'+table('Les trois chapitres originaux',['Chapitre','Passage','Pages','Question'],bergsonRireMap.map(r=>r.slice(0,4)),'data-a1-bergson-rire-map')+bergsonRireMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-rire-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[5])+'</p><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Progression :</b> '+safe(r[4])+'</p><p>'+ext(r[6],'Lire le chapitre original · Alcan, 1938')+'</p>'+(r[0]==='I'?first:r[0]==='II'?bergsonRireSituationPanel(table,ext):r[0]==='III'?bergsonRireCharacterPanel(table,ext):'')+'</div></details>').join('')+bergsonRireAppendPanel(table,ext)+'<p>Les trois chapitres et l’appendice sont approfondis (144 moments et 32 ateliers). La préface de 1924 est présentée en ouverture. Il s’agit d’une couverture argumentative, non d’une annotation exhaustive de chaque paragraphe. Les rapprochements internes aux textes de Bergson et à Ravaisson sont des confrontations de problèmes, non des filiations nouvelles attribuées à Deleuze.</p></div>';
   }
+  
+  // V10.181 — L’Énergie spirituelle : carte-mère et conférence I.
+  const bergsonEnergyMap=[
+  [
+    "I",
+    "La Conscience et la vie",
+    "1",
+    "Qu’est-ce qui relie conscience, mémoire, liberté et création ?",
+    "Partir de l’expérience du choix, puis suivre plusieurs séries d’observations convergentes.",
+    "Lecture suivie · 36 moments",
+    "Chapitre_I"
+  ],
+  [
+    "II",
+    "L’Âme et le corps",
+    "31",
+    "La dépendance du psychique à l’égard du cerveau suffit-elle à établir leur équivalence ?",
+    "Distinguer ce que montre l’expérience de ce que présupposent les doctrines.",
+    "Orientation · à approfondir",
+    "Chapitre_II"
+  ],
+  [
+    "III",
+    "« Fantômes de vivants » et « recherche psychique »",
+    "65",
+    "Comment Bergson défend-il l’examen de phénomènes alors étudiés par la recherche psychique ?",
+    "Reconstituer la controverse historique, sans présenter la télépathie comme établie.",
+    "Orientation · à approfondir",
+    "Chapitre_III"
+  ],
+  [
+    "IV",
+    "Le Rêve",
+    "91",
+    "Pourquoi les mêmes sensations et souvenirs se combinent-ils autrement lorsque nous dormons ?",
+    "Examiner le relâchement de l’attention pratique et le rôle de la mémoire.",
+    "Orientation · à approfondir",
+    "Chapitre_IV"
+  ],
+  [
+    "V",
+    "Le Souvenir du présent et la fausse reconnaissance",
+    "117",
+    "Pourquoi le présent peut-il nous sembler déjà vécu ?",
+    "Étudier la formation du souvenir et l’hypothèse bergsonienne du dédoublement du présent.",
+    "Orientation · à approfondir",
+    "Chapitre_V"
+  ],
+  [
+    "VI",
+    "L’Effort intellectuel",
+    "163",
+    "Que fait l’esprit lorsqu’il cherche, comprend ou invente avec effort ?",
+    "Suivre les passages entre schème et images, entre plans de conscience.",
+    "Orientation · à approfondir",
+    "Chapitre_VI"
+  ],
+  [
+    "VII",
+    "Le Cerveau et la pensée : une illusion philosophique",
+    "203",
+    "La thèse de l’équivalence du mental et du cérébral est-elle philosophiquement cohérente ?",
+    "Examiner les glissements entre réalisme et idéalisme sans nier les relations cerveau-pensée.",
+    "Orientation · à approfondir",
+    "Chapitre_VII"
+  ]
+];
+  const bergsonEnergyLifeGroups=[
+  [
+    "1 · Des grandes questions à une méthode d’enquête",
+    [
+      [
+        "I.1",
+        "Le problème vital",
+        "Ouverture : hommage à Huxley.",
+        "La philosophie doit retrouver les questions de notre origine, de notre nature et de notre avenir à partir du rapport de la vie à la conscience.",
+        "Demander ce qu’est une action réellement nouvelle plutôt que commencer par une définition abstraite de toute existence.",
+        "Une question existentielle peut devenir une enquête rigoureuse."
+      ],
+      [
+        "I.2",
+        "La critique qui diffère indéfiniment l’enquête",
+        "Discussion de la critique préalable.",
+        "Exiger une garantie complète de la pensée avant de penser empêche de découvrir les capacités que l’enquête fera elle-même apparaître.",
+        "On ne connaît pas tout ce dont on est capable avant de s’essayer à un problème nouveau.",
+        "Bergson ne récuse pas l’examen critique ; il récuse son érection en préalable indéfini."
+      ],
+      [
+        "I.3",
+        "Le danger du principe trop général",
+        "Discussion de la déduction et des systèmes.",
+        "Une notion abstraite peut être accommodée après coup aux faits ; la cohérence interne d’un système ne suffit donc pas à établir qu’il épouse leurs différences.",
+        "Une théorie selon laquelle tout change n’explique pas encore comment un souvenir revient.",
+        "Rigueur formelle et précision empirique ne sont pas identiques."
+      ],
+      [
+        "I.4",
+        "Le détour par les faits",
+        "La philosophie progressive.",
+        "La pensée part des problèmes singuliers, élargit son expérience et accepte de réviser ses hypothèses.",
+        "Une enquête sur la mémoire se corrige devant des cas qui résistent à sa première explication.",
+        "Une méthode ouverte ne signifie pas l’absence de critères."
+      ],
+      [
+        "I.5",
+        "La convergence des lignes de faits",
+        "Aucune observation unique ne tranche les grands problèmes.",
+        "Des observations issues de domaines distincts peuvent orienter l’enquête vers la même hypothèse ; leur convergence motive une confiance graduée.",
+        "Interroger ensemble le vécu d’une décision, le rôle des mécanismes corporels et la perception.",
+        "La convergence ne transforme pas automatiquement une extrapolation en preuve."
+      ],
+      [
+        "I.6",
+        "Le caractère collectif et révisable de la philosophie",
+        "Transition vers la première ligne.",
+        "L’enquête s’enrichit des corrections et de l’expérience d’autrui plutôt que de se présenter comme un système achevé.",
+        "Un dossier Atlas peut rendre ses arguments contrôlables et modifiables.",
+        "Le caractère collectif n’efface pas la singularité d’un problème philosophique."
+      ]
+    ]
+  ],
+  [
+    "2 · La conscience comme continuité et choix",
+    [
+      [
+        "I.7",
+        "Conserver le passé",
+        "Première direction : la mémoire.",
+        "Pour Bergson, même la conscience la plus pauvre suppose que quelque chose du moment précédent demeure dans le présent ; sinon chaque instant s’abolirait sans continuité.",
+        "Entendre une phrase exige que les mots précédents continuent de compter.",
+        "Le souvenir explicite n’est pas toute la mémoire."
+      ],
+      [
+        "I.8",
+        "Anticiper l’avenir",
+        "Après la conservation.",
+        "La conscience est orientée vers ce qui se prépare ; l’attention au présent a une fonction prospective dans l’action.",
+        "Écouter quelqu’un en préparant la suite de l’échange.",
+        "Anticiper n’est pas connaître à l’avance un avenir déterminé."
+      ],
+      [
+        "I.9",
+        "L’épaisseur du présent",
+        "Critique de l’instant mathématique.",
+        "Le présent vécu n’est pas une frontière sans durée : il retient un passé et prépare un avenir proche.",
+        "Dans une mélodie, une note est entendue dans le prolongement des précédentes et l’attente des suivantes.",
+        "La division mathématique du temps demeure légitime pour la mesure."
+      ],
+      [
+        "I.10",
+        "La conscience d’autrui",
+        "Extension de la conscience.",
+        "Nous ne vivons pas directement la conscience d’autrui ; des ressemblances observables motivent cependant une inférence analogique.",
+        "Un interlocuteur répond à une situation imprévue d’une manière intelligible.",
+        "Une analogie motivée reste une inférence, non une certitude introspective."
+      ],
+      [
+        "I.11",
+        "Fonction et organe",
+        "Analogie de la digestion.",
+        "Le fait qu’une fonction soit localisée dans un organe chez l’homme ne montre pas à lui seul que cette fonction exige partout cet organe. Bergson applique cette distinction au cerveau.",
+        "Une cellule se nourrit sans appareil digestif spécialisé.",
+        "La possibilité logique d’une conscience sans cerveau ne prouve pas sa présence."
+      ],
+      [
+        "I.12",
+        "La conscience coextensive à la vie en droit",
+        "Hypothèse d’une conscience diffuse.",
+        "Bergson envisage une conscience plus ou moins différenciée à travers le vivant, mais introduit aussitôt la question de son activité effective.",
+        "Comparer l’organisation d’un animal et celle d’un organisme unicellulaire.",
+        "Hypothèse philosophique historique, non constat neuroscientifique sur toutes les espèces."
+      ]
+    ]
+  ],
+  [
+    "3 · De l’automatisme à la décision",
+    [
+      [
+        "I.13",
+        "Deux modes de réponse",
+        "Deuxième direction : le système nerveux.",
+        "Bergson distingue des dispositifs moteurs déclenchables directement et des réponses dont la sélection passe par des centres nerveux.",
+        "Retirer sa main spontanément ou retenir un geste devenu inopportun.",
+        "Schéma fonctionnel historique ; les circuits nerveux effectifs sont plus complexes."
+      ],
+      [
+        "I.14",
+        "Le rôle sélectif du cerveau",
+        "Discussion de la multiplicité des réponses.",
+        "L’intervention cérébrale est interprétée comme ouverture de réponses possibles, permettant qu’une stimulation n’impose pas mécaniquement une seule conduite.",
+        "Une interruption peut provoquer plusieurs réactions selon le contexte.",
+        "Sélectionner un comportement ne suffit pas à démontrer l’indépendance métaphysique de la conscience."
+      ],
+      [
+        "I.15",
+        "Gradation du choix",
+        "Simplification de l’organisation animale.",
+        "Bergson décrit une diminution des mécanismes spécialisés et de la distinction entre décision et automatisme, jusqu’aux organismes peu différenciés.",
+        "L’amibe forme des prolongements mobiles selon les circonstances (exemple du texte).",
+        "Ne pas attribuer une délibération humaine à une cellule."
+      ],
+      [
+        "I.16",
+        "Pourquoi retenir et prévoir ?",
+        "Convergence des deux premières directions.",
+        "Le choix requiert la mobilisation de l’expérience passée et l’exploration d’un avenir possible ; la structure temporelle et la fonction pratique s’éclairent mutuellement.",
+        "Réorienter un travail qui ne produit plus les effets souhaités.",
+        "Le choix n’est ni simple réaction ni calcul conscient de toutes les conséquences."
+      ],
+      [
+        "I.17",
+        "Le sommeil de la conscience",
+        "Différence entre disposition et exercice.",
+        "Bergson suppose que la conscience demeure en puissance dans le vivant mais perd son intensité lorsque l’initiative devient inutile.",
+        "Un déplacement familier peut ne plus occuper toute notre attention.",
+        "Une faible attention à un geste ne signifie pas l’absence totale de conscience."
+      ],
+      [
+        "I.18",
+        "Apprentissage et crise",
+        "Expériences ordinaires de vigilance variable.",
+        "Un savoir-faire devenu automatique mobilise moins la conscience ; une décision difficile peut au contraire la rendre particulièrement vive.",
+        "Apprendre un morceau, puis l’interpréter sans surveiller chaque mouvement ; devoir improviser s’il survient un imprévu.",
+        "L’automatisme n’est pas toujours un défaut : il peut libérer l’attention pour une nouvelle initiative."
+      ]
+    ]
+  ],
+  [
+    "4 · L’action libre dans une matière nécessaire",
+    [
+      [
+        "I.19",
+        "Deux tendances du vivant",
+        "Mobilité animale et fixité végétale.",
+        "Bergson esquisse deux orientations : rechercher activement ses conditions de vie ou les obtenir sur place. Il admet des exceptions dans les deux règnes.",
+        "Une plante fixée et un animal mobile représentent des orientations, non des essences absolues.",
+        "La classification philosophique n’est pas un classement biologique actuel ni une hiérarchie morale."
+      ],
+      [
+        "I.20",
+        "L’ouverture d’une zone d’imprévisible",
+        "Nécessité et nouveauté.",
+        "Le contraste entre nécessité matérielle et initiative vitale conduit à poser le problème de leur coopération : comment introduire un acte non intégralement préassigné ?",
+        "Une conduite inventive utilise un environnement contraignant autrement qu’une routine.",
+        "L’imprévisibilité pour un observateur ne suffit pas à établir la liberté métaphysique."
+      ],
+      [
+        "I.21",
+        "La liberté s’insère dans la nécessité",
+        "Hypothèse d’une prise sur la matière.",
+        "Bergson suppose une faible marge matérielle que la durée pourrait amplifier : la vie utiliserait les contraintes au lieu de les abolir.",
+        "Un mécanisme déjà prêt peut être employé selon plusieurs orientations.",
+        "C’est une hypothèse métaphysique, non une mesure physique d’indétermination."
+      ],
+      [
+        "I.22",
+        "Accumuler puis dépenser",
+        "Examen de la production du mouvement.",
+        "Les organismes mettent en réserve une énergie matérielle que leur activité peut ensuite mobiliser ; Bergson y lit une condition de l’efficacité du choix.",
+        "Un déplacement mobilise des ressources métaboliques auparavant disponibles.",
+        "L’énergie biologique mesurable ne désigne pas une énergie spirituelle mesurable."
+      ],
+      [
+        "I.23",
+        "Deux fonctions complémentaires",
+        "Différenciation des fonctions de la vie.",
+        "Bergson relie la mise en réserve et la mise en mouvement à la divergence entre règnes végétal et animal, dans le cadre heuristique de sa philosophie de la vie.",
+        "Une plante capte de l’énergie lumineuse ; un animal mobilise ses réserves en agissant.",
+        "Schéma historique ; plantes et animaux ont tous deux des métabolismes complexes."
+      ],
+      [
+        "I.24",
+        "La direction de l’acte",
+        "Bilan du mécanisme de l’action libre.",
+        "Une cause libre, selon Bergson, pourrait orienter une énergie disponible sans créer cette énergie elle-même ; cela explique pourquoi une influence limitée aurait des effets étendus.",
+        "Choisir quand et comment mobiliser une ressource déjà préparée.",
+        "L’analogie ne démontre ni l’existence d’une cause immatérielle ni sa compatibilité physique."
+      ]
+    ]
+  ],
+  [
+    "5 · Tensions de durée et évolution",
+    [
+      [
+        "I.25",
+        "La densité du passé dans l’acte",
+        "Troisième ligne : représentation précédant l’action.",
+        "Une conscience capable d’embrasser davantage de passé disposerait de davantage de ressources pour orienter une décision.",
+        "Un musicien expérimenté mobilise une longue pratique dans une réponse instantanée.",
+        "Accumuler des informations n’est pas en soi intégrer un passé dans une conduite."
+      ],
+      [
+        "I.26",
+        "La sensation comme contraction",
+        "Exemple de la lumière.",
+        "Bergson compare la durée d’une sensation à la succession très rapide des événements physiques auxquels elle correspond.",
+        "L’expérience d’un éclat lumineux n’est pas un comptage des oscillations.",
+        "Le rapport qualitatif entre perception et matière ne doit pas être réduit à une constante physique."
+      ],
+      [
+        "I.27",
+        "La tension de durée et la puissance d’agir",
+        "Hypothèse issue de l’exemple perceptif.",
+        "La contraction de multiples événements dans un moment vécu fournirait à la conscience une prise sur les événements matériels ; Bergson propose ainsi un lien entre temporalité et liberté.",
+        "Une décision saisit ensemble plusieurs éléments d’une situation pour agir sur elle.",
+        "La tension est une notion philosophique ; elle n’est ni stress ni vitesse de traitement mesurée."
+      ],
+      [
+        "I.28",
+        "Matière et conscience dans une source commune",
+        "Point de convergence.",
+        "Bergson oppose une activité qui s’enrichit à une activité qui se défait et renvoie à ses travaux antérieurs pour penser leur origine commune.",
+        "L’acte créateur transforme les conditions matérielles dont il dépend.",
+        "Opposition dynamique, non simple juxtaposition de deux substances."
+      ],
+      [
+        "I.29",
+        "Évolution, adaptation et complication",
+        "Retour à l’évolution des espèces.",
+        "La persistance d’organismes adaptés mais peu différenciés motive sa question : pourquoi l’évolution produit-elle aussi des organisations plus complexes ?",
+        "Une forme adaptée peut persister sans développer une organisation analogue à celle de l’humain.",
+        "Ce questionnement historique n’est pas une réfutation des mécanismes évolutionnaires actuels."
+      ],
+      [
+        "I.30",
+        "Divergence et singularité humaine",
+        "Instinct, intelligence et lutte des automatismes.",
+        "L’élan ne se réalise pas en une seule série linéaire ; Bergson voit dans l’intelligence humaine la capacité de contrer une habitude par une autre. Il distingue la fabrication de matière vivante de l’élan qu’il attribue à la vie.",
+        "Modifier volontairement une routine en s’appuyant sur une nouvelle disposition acquise.",
+        "L’exception humaine et l’irréductibilité de l’élan sont des thèses de Bergson, pas des résultats expérimentaux établis."
+      ]
+    ]
+  ],
+  [
+    "6 · Création de soi, joie et limites de l’hypothèse",
+    [
+      [
+        "I.31",
+        "La matière rend l’esprit distinct",
+        "Après l’image de la percée de la conscience.",
+        "Les mots et les formes matérielles distinguent les tendances d’une pensée d’abord mêlées ; la matière ne joue donc pas seulement le rôle d’obstacle.",
+        "Écrire une intuition oblige à la préciser dans des formulations distinctes.",
+        "Il ne s’agit pas de dire que le langage restitue sans perte toute expérience."
+      ],
+      [
+        "I.32",
+        "La résistance rend l’effort possible",
+        "Matérialisation de l’œuvre.",
+        "L’effort de réalisation dépasse l’intention initiale : la résistance de la matière force la pensée à inventer et lui donne une consistance.",
+        "Une idée de sculpture change au contact du matériau.",
+        "Bergson ne dit pas que toute souffrance est créatrice ni qu’il faut rechercher les obstacles."
+      ],
+      [
+        "I.33",
+        "Joie et plaisir",
+        "Nouvelle direction de recherche.",
+        "Bergson distingue la satisfaction liée à la conservation de la joie qui accompagne, selon lui, une création effective.",
+        "La satisfaction de terminer un repas et celle de faire aboutir un projet ne signalent pas exactement la même chose.",
+        "Une distinction philosophique, non un test universel des émotions ou de la valeur morale."
+      ],
+      [
+        "I.34",
+        "La création de soi",
+        "Au-delà de l’art et de la science.",
+        "L’invention ne consiste pas seulement à produire des objets : elle peut transformer la personnalité. L’action féconde ouvre aussi aux autres des possibilités de création.",
+        "Apprendre à travailler autrement peut donner à un groupe la capacité d’inventer à son tour.",
+        "La joie créatrice n’est pas un simple sentiment de réussite sociale ; la générosité n’est pas domination."
+      ],
+      [
+        "I.35",
+        "Deux figures de la vie sociale",
+        "Sociétés d’insectes et sociétés humaines.",
+        "La mise en commun des efforts aide chaque individu, mais le maintien de la société exige discipline tandis que son progrès exige initiative. Bergson oppose la routine attribuée aux sociétés d’insectes à la recherche humaine, toujours conflictuelle, d’une conciliation entre individuation et intégration.",
+        "Un collectif peut renforcer les initiatives plutôt que seulement uniformiser les conduites.",
+        "Préfiguration d’un problème des Deux Sources ; ne pas rétroprojeter systématiquement la doctrine de 1932."
+      ],
+      [
+        "I.36",
+        "Le possible n’est pas l’établi",
+        "Dernières pages : hypothèse de l’au-delà.",
+        "En s’appuyant sur ses propres thèses concernant la mémoire, Bergson avance la possibilité d’une continuation de la personnalité après la mort, puis reconnaît explicitement quitter le probable pour une simple possibilité.",
+        "Distinguer une conjecture qui oriente une recherche d’un phénomène effectivement démontré.",
+        "Ni la survivance de la conscience ni le non-stockage cérébral des souvenirs ne sont établis par cette conférence."
+      ]
+    ]
+  ]
+];
+  const bergsonEnergyLifeLabs=[
+  [
+    "Déduction ou convergence ?",
+    "Une doctrine explique après coup tous les cas en invoquant un principe extrêmement général. Est-elle pour cette raison bien confirmée ?",
+    "Non. Il faut apprécier ce que les observations indépendantes permettent réellement de distinguer, et garder ouvertes les corrections."
+  ],
+  [
+    "Le présent sans épaisseur",
+    "Pourquoi une suite d’instants qui ne retiendraient rien les uns des autres ne permettrait-elle pas à un auditeur d’entendre une mélodie ?",
+    "Il n’entendrait que des sons sans continuité. La mémoire immédiate permet de saisir leur rapport qualitatif ; elle n’est pas un rappel volontaire distinct."
+  ],
+  [
+    "De la dépendance à la nécessité",
+    "Une fonction est associée à un organe dans une espèce. Peut-on en conclure que sans cet organe aucun être ne peut exercer cette fonction ?",
+    "Non, la localisation spécialisée ne suffit pas à établir une nécessité universelle. Mais l’inverse (la présence de la fonction ailleurs) exige aussi des preuves."
+  ],
+  [
+    "Apprentissage et automatisme",
+    "Un pianiste ne contrôle plus consciemment chaque doigt : a-t-il moins de liberté ?",
+    "Pas nécessairement : la diminution de l’attention à chaque mouvement peut dégager une disponibilité pour l’interprétation. La conscience varie avec ce qui appelle un choix."
+  ],
+  [
+    "Énergie disponible et orientation",
+    "Expliquer le lien entre énergie biologique et action libre dans l’argument de Bergson sans les identifier.",
+    "La matière fournit les conditions énergétiques de l’action. Bergson attribue à la conscience une orientation possible de ces ressources ; l’hypothèse n’implique pas que la conscience crée une quantité d’énergie physique."
+  ],
+  [
+    "Tension et perception",
+    "La sensation d’un bref éclat est-elle, selon Bergson, la juxtaposition consciente de tous les événements physiques auxquels elle correspond ?",
+    "Non : il la pense comme une contraction qualitative dans une durée spécifique. Le lien avec la puissance d’agir est proposé, non physiquement démontré."
+  ],
+  [
+    "Joie, effort et création",
+    "Pourquoi la résistance du monde n’est-elle pas seulement négative dans cette conférence ?",
+    "En obligeant à faire passer une idée dans une forme matérielle, elle peut transformer et accroître notre capacité. La joie est interprétée par Bergson comme signe de création, non comme récompense garantie."
+  ],
+  [
+    "De la probabilité à la possibilité",
+    "La critique bergsonienne du parallélisme cérébral permet-elle d’affirmer la survivance après la mort ?",
+    "Non. Même en acceptant ses prémisses, cette conclusion reste conjecturale. Bergson distingue lui-même son dernier prolongement hypothétique de l’étape précédente ; cela n’établit aucun fait paranormal."
+  ]
+];
+  const bergsonEnergyLifeRepers=[
+  [
+    "Problèmes vitaux",
+    "I.1"
+  ],
+  [
+    "Critique préalable et systèmes déductifs",
+    "I.2–3"
+  ],
+  [
+    "Convergence empirique",
+    "I.4–6"
+  ],
+  [
+    "Mémoire et anticipation",
+    "I.7–9"
+  ],
+  [
+    "Extension de la conscience",
+    "I.10–12"
+  ],
+  [
+    "Choix moteur",
+    "I.13–16"
+  ],
+  [
+    "Vigilance et automatisme",
+    "I.17–18"
+  ],
+  [
+    "Vie et nouveauté",
+    "I.19–20"
+  ],
+  [
+    "Conditions de l’action libre",
+    "I.21–24"
+  ],
+  [
+    "Degrés de tension temporelle",
+    "I.25–28"
+  ],
+  [
+    "Déploiement évolutif",
+    "I.29–30"
+  ],
+  [
+    "Singularité de l’humain",
+    "I.30–31"
+  ],
+  [
+    "Effort et création",
+    "I.31–32"
+  ],
+  [
+    "Sens de la joie",
+    "I.33–34"
+  ],
+  [
+    "Invention morale",
+    "I.34"
+  ],
+  [
+    "Organisation sociale",
+    "I.35"
+  ],
+  [
+    "Hypothèse de survivance",
+    "I.36"
+  ]
+];
+  function bergsonEnergyPanel(){
+    const base=bergsonCorpus[4][6];
+    const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-energy-life-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext('Chapitre_I','Lire la conférence I · Alcan, 1919')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-energy-life-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-energy-life-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    const convergence=table('Comment convergent les lignes de faits ?',['Domaine','Résultat selon Bergson','Précaution'],[
+      ['Expérience temporelle','La conscience retient et prépare ; le présent a une épaisseur.','Ne pas confondre mémoire immédiate et rappel volontaire.'],
+      ['Choix et comportement','La conscience s’éveille là où plusieurs réponses sont possibles.','Ni l’analogie animale ni la description du système nerveux ne tranchent le problème métaphysique.'],
+      ['Activité du vivant','Une énergie disponible peut être orientée dans l’action.','Le modèle de sélection n’autorise pas à postuler une énergie physique spirituelle.'],
+      ['Perception','De nombreux événements matériels sont contractés en une sensation.','La tension de durée comme puissance d’agir reste une hypothèse.'],
+      ['Création et joie','La joie est interprétée comme indice de réalisation créatrice.','L’argument ne fournit pas un critère universel de la joie.']
+    ],'data-a1-bergson-energy-life-convergence');
+    const choices=table('De l’expérience du temps à l’exercice du choix',['Situation','Mémoire et anticipation','Activité consciente'],[
+      ['Apprentissage','Les mouvements doivent être associés et leurs effets éprouvés.','Attention aux étapes, décisions fréquentes.'],
+      ['Habitude','Une organisation déjà acquise prend en charge les gestes.','Attention moins absorbée par l’exécution.'],
+      ['Imprévu','Le passé devient ressource pour réorienter un avenir incertain.','Décision et attention intensifiées.']
+    ],'data-a1-bergson-energy-life-choice');
+    const matter=table('Matière : non seulement une limite',['Fonction','Effet philosophique','Exemple Atlas'],[
+      ['Différencier','Rendre distinct ce qui était encore mêlé.','La pensée devient plus précise en s’écrivant.'],
+      ['Résister','Rendre l’effort nécessaire et susciter des inventions.','Une forme artistique évolue avec son matériau.'],
+      ['Servir d’instrument','Donner un effet concret à une activité.','Une compétence acquise permet une nouvelle action.']
+    ],'data-a1-bergson-energy-life-matter');
+    const status=table('Les niveaux de l’argument : ne pas confondre',['Niveau','Exemple','Statut'],[
+      ['Expérience ordinaire','Le présent vécu retient le passé immédiat ; une habitude réduit la vigilance focalisée.','Point de départ phénoménologique.'],
+      ['Interprétation philosophique','Conscience et choix se soutiennent réciproquement.','Argument bergsonien, discuté et révisable.'],
+      ['Prolongement métaphysique','L’évolution introduirait de la liberté dans la nécessité.','Hypothèse philosophique ; biologie historique à contextualiser.'],
+      ['Conjecture finale','Continuation possible de la personnalité après la mort.','Simple possibilité chez Bergson ; aucun fait de survivance démontré.']
+    ],'data-a1-bergson-energy-life-status');
+    const first='<div data-a1-bergson-energy-life><h4>Découvrir · un présent qui prépare l’avenir</h4><p>Lorsque vous improvisez, votre conscience ne fabrique pas une réponse à partir d’un instant vide : l’expérience de ce que vous avez vécu se prolonge dans votre attention à ce qui peut arriver. La conférence essaie de comprendre ce rapport entre mémoire, choix et création, puis le prolonge vers la vie, la morale et la société.</p><p><b>Source :</b> conférence Huxley du 29 mai 1911, reprise et développée en français dans l’édition Alcan 1919, p. 1–29. '+ext('Chapitre_I','Lire le texte original · Alcan, 1919, p. 1–29')+'</p>'+table('Les 17 repères du sommaire de Bergson · reformulés',['Thème','Moments Atlas'],bergsonEnergyLifeRepers,'data-a1-bergson-energy-life-repers')+convergence+choices+'<h4>Assimiler · 36 moments argumentatifs</h4>'+bergsonEnergyLifeGroups.map(group).join('')+matter+status+'<h4>Approfondir · 8 ateliers corrigés</h4>'+bergsonEnergyLifeLabs.map(lab).join('')+'<p>Les divisions I.1–36 et les exemples pédagogiques sont des reconstructions Atlas. Les 17 repères suivent le sommaire original ; ils ne sont pas 17 sections numérotées par Bergson. Lecture des passages structurants, non annotation exhaustive. Les formulations sur le cerveau, la biologie et la survivance sont historiques ou hypothétiques, non des conclusions scientifiques actuelles.</p></div>';
+    return '<div data-a1-bergson-energy><h4>Carte-mère · sept essais et conférences</h4><p>L’avant-propos présente ce premier volume comme un recueil de recherches sur des problèmes psychologiques et philosophiques déterminés, distinct du volume de méthode. C’est une constellation de problèmes, non sept étapes d’une démonstration unique. '+ext('Avant-propos','Lire l’avant-propos · Alcan, 1919')+'</p>'+table('Architecture du recueil · pagination de l’édition Alcan 1919',['Texte','Titre','Page initiale','Question','État'],bergsonEnergyMap.map(r=>[r[0],r[1],r[2],r[3],r[5]]),'data-a1-bergson-energy-map')+bergsonEnergyMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-energy-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[3])+'</p><p><b>Orientation :</b> '+safe(r[4])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Lire le texte · Alcan, 1919')+'</p>'+(r[0]==='I'?first:'')+'</div></details>').join('')+'</div>';
+  }
+
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===2?bergsonRirePanel():i===3?bergsonEvolutionPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===2?bergsonRirePanel():i===3?bergsonEvolutionPanel():i===4?bergsonEnergyPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
