@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · sept textes approfondis (270 moments)",
+    "Carte-mère · huit textes approfondis (306 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9873,12 +9873,12 @@
     "239–251",
     "Quel rapport entretiennent la vérité, l’expérience et l’action ?",
     "Comparer un monde réellement rencontré à la reconstruction simplifiée qu’en fait notre intelligence.",
-    "Repères à approfondir : réalité surabondante, utilité, vérité, expérience et invention.",
-    "Distinguer le pragmatisme de James tel que Bergson le présente et les propres thèses bergsoniennes ; collationner James.",
+    "Suivre la conception du réel, l’expérience sensible et religieuse, l’accord avec la réalité, l’invention des vérités et l’histoire des cadres de pensée.",
+    "Distinguer le pragmatisme de James et l’interprétation de Bergson ; confronter la préface et les conférences II, VI, VII, les Essais d’empirisme radical, les Variétés de l’expérience religieuse et le cours de Deleuze du 13 décembre 1983.",
     "Introduction I ; Deux Sources II–III ; rapport prospectif au pragmatisme.",
     "Le pragmatisme revient-il simplement à déclarer vrai ce qui nous arrange ?",
     "Non. Le texte intervient notamment contre les caricatures de James.",
-    "Orientation · lecture suivie à venir",
+    "36 moments · 8 ateliers",
     "Sur_le_pragmatisme_de_William_James"
   ],
   [
@@ -12771,11 +12771,386 @@
     const ref=(slug,label)=>'<p><a data-a1-bergson-bernard-source href="'+safe(source+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a></p>';
     return '<div data-a1-bergson-bernard><h4>Suivre les arguments · vingt-quatre moments</h4><p>Discours au centenaire de Claude Bernard au Collège de France, 30 décembre 1913 ; PUF 1938, p. 229–237. Les quatre groupes et les vingt-quatre moments sont des repères éditoriaux. La confrontation distingue le texte de Bernard (1865), sa lecture par Bergson et les transpositions pédagogiques d’Atlas.</p>'+bergsonBernardGroups.slice(0,1).map(group).join('')+method+bergsonBernardGroups.slice(1,2).map(group).join('')+logic+bergsonBernardGroups.slice(2,3).map(group).join('')+life+bergsonBernardGroups.slice(3).map(group).join('')+distinction+'<div data-a1-bergson-bernard-sources><h4>Confronter la lecture de Bergson au texte de Claude Bernard</h4><p><b>Hypothèses et contrôle.</b> Dans I, II, §§II–III, Bernard rattache l’invention d’une hypothèse à une occasion observée et exige son contrôle. Au §VIII, il distingue la contre-épreuve, qui interroge la condition causale proposée, de l’expérience comparative. Ces précisions étayent le dialogue bergsonien sans identifier la théorie philosophique et la méthode expérimentale. La contre-épreuve de 1865 ne remplace pas les méthodes contemporaines d’inférence causale.</p>'+ref('Premi%C3%A8re_partie/Chapitre_II','Bernard · partie I, chapitre II, §§II–III et VIII (Baillière, 1865)')+'<p><b>Déterminisme.</b> Dans II, I, notamment §§IV–V, Bernard définit le but scientifique par les conditions des phénomènes, sans exiger la connaissance des causes premières. Ce principe méthodologique historique ne permet pas de trancher à lui seul la question de la liberté discutée par Bergson.</p>'+ref('Deuxi%C3%A8me_partie/Chapitre_I','Bernard · partie II, chapitre I, §§IV–V (Baillière, 1865)')+'<p><b>Organisation.</b> Dans II, II, §§I–II, Bernard affirme la solidarité des phénomènes du vivant, la spécificité du problème biologique et l’importance de la formation de l’organisme. Il utilise aussi les termes de force vitale créatrice et d’idée directrice. Là où Bergson met l’accent sur une fonction explicative qui ne contrarie pas les forces physico-chimiques, le vocabulaire de Bernard demande une analyse supplémentaire : le discours ne supprime pas cette difficulté. L’idée directrice n’est pas simplement l’élan vital.</p>'+ref('Deuxi%C3%A8me_partie/Chapitre_II','Bernard · partie II, chapitre II, §§I–II (Baillière, 1865)')+'<p><b>Antidogmatisme.</b> Dans III, IV, §IV, Bernard critique les doctrines médicales et philosophiques devenues immuables, y compris un positivisme érigé en système. Il préconise aussi l’entraide des sciences et de la philosophie. Le prolongement bergsonien vers une philosophie progressivement construite a donc un appui textuel ; ses ambitions métaphysiques lui restent propres.</p>'+ref('Troisi%C3%A8me_partie/Chapitre_IV','Bernard · partie III, chapitre IV, §IV (Baillière, 1865)')+'<div class="a1matrix-links">'+bergsonLink('author-descartes','Comparer avec le dossier Descartes')+'</div><p>Lire aussi L’Évolution créatrice (organisation du vivant) et les Deux Sources III (recoupement) dans la carte-mère. Ce sont des raccords internes, non des identifications doctrinales.</p></div><h4>Ateliers d’appropriation</h4>'+bergsonBernardLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-bernard-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 229–237')+' ; lecture argumentative du discours entier, non annotation exhaustive. Contrôles ciblés du texte de Bernard en quatre chapitres, non collation de l’ensemble de son œuvre. Les exemples sont éditoriaux ; ne pas transformer ces positions historiques sur la physiologie en conseils médicaux ni en résultats scientifiques contemporains.</p></div>';
   }
+
+  const bergsonJamesGroups=[
+  [
+    "VIII.1–6 · Une réalité qui excède nos reconstructions",
+    [
+      [
+        "VIII.1",
+        "Une préface contre les caricatures",
+        "Ouverture et note 1",
+        "Bergson introduit la traduction française du Pragmatisme pour dégager James d’interprétations réductrices. Il choisit de remonter à sa vision du réel.",
+        "Avant de juger une formule d’un auteur, chercher la question qui la rend nécessaire.",
+        "Ce texte de 1911 traduit et interprète une pensée ; il ne remplace pas le livre de James de 1907."
+      ],
+      [
+        "VIII.2",
+        "L’économie de l’intelligence",
+        "Monde, cosmos et univers",
+        "Bergson soupçonne notre préférence pour la simplicité d’encourager une reconstruction de l’expérience selon quelques principes totalisants.",
+        "Une description de quartier privilégie celles de ses voies qui permettent de s'orienter.",
+        "Une abstraction efficace ne prouve pas que le réel possède la même simplicité."
+      ],
+      [
+        "VIII.3",
+        "La surabondance du réel",
+        "Écart entre les événements et les principes suffisants",
+        "Selon Bergson, James prend au sérieux un monde excédant les éléments que l’analyse juge nécessaires pour expliquer une situation donnée.",
+        "Un repas vécu comporte des incidents, des gestes et des nuances que son résumé ne retient pas.",
+        "La surabondance ne signifie pas l’absence de régularités ou la négation de la causalité."
+      ],
+      [
+        "VIII.4",
+        "Théâtre et vie vécue",
+        "Comparaison du drame représenté",
+        "Une pièce distribue ses moments selon une économie dramatique ; la vie concrète laisse subsister des événements et des transitions sans fonction déterminée dans un récit achevé.",
+        "Comparer une scène écrite à une rencontre réelle qui ouvre plusieurs suites possibles.",
+        "Bergson utilise ici une analogie avec une convention théâtrale ; il ne définit pas toutes les formes de théâtre."
+      ],
+      [
+        "VIII.5",
+        "Les relations font partie de l’expérience",
+        "Les choses, les faits et leurs liens",
+        "James accorde selon Bergson aux relations éprouvées la même réalité expérimentale qu’aux termes qu’elles relient.",
+        "Entendre non seulement deux notes, mais la transition ou le contraste entre elles.",
+        "La relation éprouvée ne se réduit ni à une chose séparée ni à une opération entièrement ajoutée par un esprit."
+      ],
+      [
+        "VIII.6",
+        "Pluralisme et indéfini",
+        "Une réalité mobile sans totalisation préalable",
+        "L’expérience, chez James, ne garantit pas une totalité déjà fermée ni un infini déterminé ; Bergson la décrit comme un devenir aux directions potentiellement multiples.",
+        "Des chemins locaux se raccordent sans constituer nécessairement un réseau entièrement tracé.",
+        "Le pluralisme est une position philosophique à préciser ; il n’équivaut pas au chaos ni à la négation de toute unité."
+      ]
+    ]
+  ],
+  [
+    "VIII.7–12 · Sentiment, action et expérience religieuse",
+    [
+      [
+        "VIII.7",
+        "L’importance de l’être humain entier",
+        "Limites de la généralisation rationnelle",
+        "Bergson oppose une pensée qui prétend pouvoir totaliser le réel au projet jamesien de reconnaître la portée de la volonté, de la perception et de la sensibilité.",
+        "Une décision vécue comporte des évaluations et des affections que sa formulation logique ne suffit pas à épuiser.",
+        "Réduire le monopole de la raison ne signifie pas renoncer à examiner rationnellement les affirmations."
+      ],
+      [
+        "VIII.8",
+        "Accepter l’expérience sans la mutiler",
+        "Portée du sentiment",
+        "Bergson insiste sur une expérience qui inclut les affects et la volonté au lieu de privilégier exclusivement les représentations intellectuelles.",
+        "Reconnaître que le sentiment d’une situation fait partie de la situation vécue.",
+        "L’expérience d’un sentiment est réelle sans garantir l’exactitude de toutes les croyances qui l’accompagnent."
+      ],
+      [
+        "VIII.9",
+        "Fechner et le monde humain",
+        "Note 2 : A Pluralistic Universe",
+        "Bergson rapporte l’intérêt de James pour Fechner, dont les spéculations sur une vie psychique terrestre figurent pour lui un monde humain relié à d’autres réalités.",
+        "Une image cosmologique peut orienter une interrogation sans produire son résultat.",
+        "Le statut de cette image est interprétatif ; une âme de la Terre ne constitue pas un fait scientifique."
+      ],
+      [
+        "VIII.10",
+        "Les courants spirituels",
+        "L’interprétation du sentiment religieux",
+        "Bergson présente les expériences religieuses selon James comme des prises possibles sur des dimensions qui ne se réduiraient pas aux élaborations de la pensée conceptuelle.",
+        "Distinguer ce que vit quelqu’un au cours d’une expérience religieuse et la théorie métaphysique qu’il en tire.",
+        "La lecture ne garantit ni la réalité indépendante d’un courant spirituel ni la véracité de chaque interprétation religieuse."
+      ],
+      [
+        "VIII.11",
+        "Les états mystiques",
+        "Les Variétés de l’expérience religieuse",
+        "Bergson insiste sur ce que James cherche au-delà d’une psychologie descriptive : l’importance éventuelle des expériences vécues pour une philosophie de la réalité.",
+        "Une expérience personnelle produit un changement durable de conduite ; plusieurs interprétations de son origine restent possibles.",
+        "James refuse dans ses conférences XVI–XVII d’imposer l’autorité de tels états à ceux qui ne les éprouvent pas."
+      ],
+      [
+        "VIII.12",
+        "Le vécu avant le jugement",
+        "De l’expérience à une théorie de la vérité",
+        "Bergson considère que certaines vérités importantes se rattachent à des expériences senties avant leur formulation. Il cherche ainsi la racine du pragmatisme dans une philosophie de l’expérience.",
+        "Une perception nouvelle peut obliger à chercher les mots qu’on ne possédait pas encore.",
+        "L’expérience subjective, sa traduction en jugement et la validation de ce jugement doivent rester distinctes."
+      ]
+    ]
+  ],
+  [
+    "VIII.13–18 · Qu’est-ce que l’accord avec la réalité ?",
+    [
+      [
+        "VIII.13",
+        "L’accord et la copie",
+        "Ouverture de la discussion de la vérité",
+        "Bergson prend pour cible l’identification ordinaire de l’accord d’une proposition avec la réalité à une ressemblance qui reproduirait celle-ci.",
+        "Un plan exact d’un atelier permet de s’y retrouver sans être une copie de toutes les activités qui s’y déroulent.",
+        "James ne supprime pas l’exigence d’accord ; il en analyse la fonction et les modalités."
+      ],
+      [
+        "VIII.14",
+        "Singularité de l’événement et généralité du jugement",
+        "Exemple de la dilatation",
+        "Une proposition générale ne reproduit pas photographiquement chaque occurrence singulière ; elle doit son intérêt à ce qu’elle permet de comprendre et d’anticiper.",
+        "Décrire la dilatation d’un objet dans certaines conditions, puis étudier d’autres cas.",
+        "L’exemple bergsonien simplifie la physique : une loi doit préciser son domaine de validité et ses conditions."
+      ],
+      [
+        "VIII.15",
+        "Le modèle d’une vérité préalable",
+        "Anciens et modernes selon Bergson",
+        "Bergson distingue plusieurs représentations historiques d’une vérité déjà disponible que la recherche n’aurait qu’à dégager.",
+        "Comparer une solution qui préexisterait au problème et une réponse qui résulte du travail de recherche.",
+        "Ce récit n’épuise pas les doctrines de Platon, des modernes ou de Kant."
+      ],
+      [
+        "VIII.16",
+        "Kant dans la critique",
+        "La structure préalable de l’expérience",
+        "Selon Bergson, même la relativité kantienne de la connaissance maintiendrait sous une autre forme l'idée d'une disponibilité anticipée des vérités scientifiques.",
+        "Comparer les conditions de l’expérience et les découvertes effectivement réalisées.",
+        "L’argument de Bergson doit être confronté à Kant ; les conditions a priori ne sont pas simplement une liste de vérités empiriques préformées."
+      ],
+      [
+        "VIII.17",
+        "Une affirmation qui conduit",
+        "Le fil de l’expérience",
+        "Bergson présente la vérité pragmatiste comme une capacité à guider la pensée et l’action vers des expériences ultérieures qui lui donnent prise sur le réel.",
+        "Un itinéraire décrit correctement permet de rejoindre un lieu et d’en reconnaître les repères.",
+        "Une idée agréable mais incapable de conduire à l’expérience attendue ne reçoit pas pour cela une validation."
+      ],
+      [
+        "VIII.18",
+        "Le vrai orienté vers l’avenir",
+        "Prévision et action",
+        "Bergson souligne le déplacement temporel : une proposition agit dans un monde en devenir, au lieu de valoir uniquement comme reproduction d’un état déjà achevé.",
+        "Une proposition issue d’une observation permet d’organiser un nouvel essai.",
+        "James admet aussi les vérités relatives au passé et la vérifiabilité indirecte : avenir ne veut pas dire exclusion du passé."
+      ]
+    ]
+  ],
+  [
+    "VIII.19–24 · Invention sans arbitraire",
+    [
+      [
+        "VIII.19",
+        "Découvrir ou produire une vérité",
+        "La formule de l’invention",
+        "Bergson condense sa lecture du pragmatisme en opposant la création d’une affirmation vraie à la découverte d’une vérité déjà formulée idéalement.",
+        "Un problème oblige à construire une distinction que les descriptions disponibles ne fournissaient pas.",
+        "La note 5 reconnaît que le mot invention et l’analogie mécanique peuvent relever de la reconstruction bergsonienne."
+      ],
+      [
+        "VIII.20",
+        "La réalité n’est pas le jugement",
+        "Indépendance et affirmation",
+        "L’indépendance d’une grande partie du réel n’implique pas que les propositions vraies qui s’y rapportent existent toutes avant leur formulation.",
+        "Le terrain d’une région peut exister avant les itinéraires qu’on y établit.",
+        "Produire une vérité ne signifie pas créer par affirmation les événements ou les conditions de sa validité."
+      ],
+      [
+        "VIII.21",
+        "Le phonographe comme comparaison",
+        "Connaissance et invention technique",
+        "L’invention technique met en jeu des propriétés réelles sans être déjà contenue dans ces propriétés sous sa forme déterminée ; Bergson compare ce rapport à celui de la vérité et du réel.",
+        "Un outil transforme les possibilités d’usage d’une matière sans inventer toutes ses propriétés.",
+        "La comparaison est éditée par Bergson lui-même comme interprétation ; ce n’est pas une définition littérale attestée chez James."
+      ],
+      [
+        "VIII.22",
+        "Les contraintes d’une vérité",
+        "Une invention viable",
+        "Une proposition nouvelle doit trouver prise dans la réalité ; James explicite également l’importance des relations et des vérités antérieures pour apprécier sa validité.",
+        "Un nouvel itinéraire doit composer avec les chemins existants et les obstacles qu’il rencontre.",
+        "La fécondité d’une proposition ne se mesure pas seulement au confort, au bénéfice personnel ou à l’accord avec une opinion."
+      ],
+      [
+        "VIII.23",
+        "La pluralité historique des vérités",
+        "Les chemins tracés par des générations",
+        "Bergson envisage une constitution progressive des pratiques de vérité dont les articulations peuvent dépendre de l’histoire des inventions individuelles.",
+        "Deux systèmes de classification peuvent éclairer différemment des contraintes communes.",
+        "La possibilité d’autres articulations conceptuelles n'implique pas que toutes les affirmations soient également justifiables."
+      ],
+      [
+        "VIII.24",
+        "L’héritage des hypothèses",
+        "Du monde scientifique au langage courant",
+        "Nos façons de parler et de classer incorporent des opérations qui ont une histoire et dont nous ne sommes pas tous les inventeurs conscients.",
+        "Un mot rassemble divers phénomènes dont la séparation aurait pu être tracée autrement.",
+        "Dire qu’un cadre symbolique a une histoire ne revient pas à nier les contraintes de l’expérience."
+      ]
+    ]
+  ],
+  [
+    "VIII.25–30 · Structures de pensée et vérités de sentiment",
+    [
+      [
+        "VIII.25",
+        "La permanence de l’objet",
+        "L’exemple du crayon et du substantif",
+        "Bergson emploie la permanence de l’objet pour illustrer l’incorporation de présupposés et d’inventions dans le sens commun.",
+        "Comprendre que l’objet perdu de vue peut continuer à exister.",
+        "La remarque de Bergson sur le nourrisson relève d’une illustration historique, non d’une théorie validée de la psychologie du développement."
+      ],
+      [
+        "VIII.26",
+        "La structure de l’esprit comme œuvre",
+        "Raccord explicite à Kant",
+        "Bergson propose de voir dans le pragmatisme une historicisation des cadres de pensée que l’on tient habituellement pour donnés par avance.",
+        "Comparer les catégories stabilisées par des pratiques différentes.",
+        "Bergson signale que ce prolongement n’est pas explicitement dégagé ; il faut le distinguer des thèses attestées chez James et Kant."
+      ],
+      [
+        "VIII.27",
+        "L’initiative et sa transmission",
+        "Les apports individuels",
+        "L'histoire des manières de penser est collective sans être anonyme au point d’exclure des inventions singulières. Les catégories reçues s’imposent ensuite à chacun.",
+        "Une notation créée par certains devient un outil d’apprentissage commun.",
+        "La création des cadres ne signifie pas que chaque individu puisse choisir seul les conditions du vrai."
+      ],
+      [
+        "VIII.28",
+        "Routes et courants",
+        "Différents rapports de la vérité au réel",
+        "Bergson distingue les manières de conduire l’action suivant nos intérêts et celles qui paraissent davantage suivre des directions déjà éprouvées dans le réel.",
+        "Un sentier choisi pour sa commodité et un parcours guidé par la configuration d’un terrain.",
+        "Cette image classe des modes de connaissance dans le commentaire de Bergson ; elle ne garantit pas une hiérarchie universelle."
+      ],
+      [
+        "VIII.29",
+        "Le bateau à voiles et le bateau à vapeur",
+        "Comparaison des vérités de sentiment et scientifiques",
+        "Bergson fait varier la part accordée au mécanisme et aux directions naturelles, afin de marquer une différence entre contact éprouvé et organisation intellectuelle de l’expérience.",
+        "Comparer suivre une force déjà présente et produire un dispositif qui l’oriente délibérément.",
+        "L’une et l’autre impliquent un travail humain ; l’image n’établit pas l’infériorité générale de la science."
+      ],
+      [
+        "VIII.30",
+        "Un renversement de hiérarchie",
+        "La proximité de certaines vérités vécues",
+        "Bergson soutient, dans sa lecture de James, que certains jugements issus d’expériences affectives saisissent des dimensions que la reconstruction intellectuelle peut laisser échapper.",
+        "Une relation humaine peut être découverte dans des nuances qu’un tableau d’événements ne restitue pas.",
+        "L’importance du sentiment n’autorise pas à traiter une conviction affective comme preuve universelle."
+      ]
+    ]
+  ],
+  [
+    "VIII.31–36 · Portée, réserves et confrontation à Deleuze",
+    [
+      [
+        "VIII.31",
+        "La vérité dépend d’une conception du réel",
+        "Conclusion argumentative",
+        "Si le monde est pluriel, ouvert et mobile, il devient intelligible que la vérité s’élabore au cours de l’expérience et ne soit pas une copie achevée d’un tout logique.",
+        "Un processus dont les directions évoluent oblige à réviser la carte de ses rapports.",
+        "Le lien est la reconstruction de Bergson ; James distingue dans sa préface pragmatisme et empirisme radical comme doctrines logiquement indépendantes."
+      ],
+      [
+        "VIII.32",
+        "Le lieu de la critique",
+        "Les réserves de Bergson",
+        "Bergson indique que la critique de la théorie de la vérité doit examiner sa conception du réel et reconnaît lui-même avoir certaines réserves à cet égard.",
+        "Une objection à un raisonnement exige d’identifier les prémisses qu’il mobilise.",
+        "Le texte ne permet pas de dresser une liste exhaustive des réserves de Bergson ni d’affirmer son adhésion complète à James."
+      ],
+      [
+        "VIII.33",
+        "Contre le scepticisme et l’utilitarisme sommaire",
+        "Derniers paragraphes de l’hommage",
+        "Bergson défend la rigueur et la valeur de la recherche désintéressée chez James ; le pragmatisme ne se réduit pas aux avantages matériels d’une croyance.",
+        "Une recherche peut être féconde sans bénéfice économique immédiat et rester soumise à l’expérience.",
+        "La valeur pratique, la vérité d’une proposition et la préférence subjective ne sont pas des notions interchangeables."
+      ],
+      [
+        "VIII.34",
+        "Une vie d’enquête",
+        "Portrait final de James",
+        "Bergson associe la pensée de James à sa pratique d’observation et à sa curiosité pour la physiologie, la psychologie et la philosophie.",
+        "Suivre comment les problèmes changent quand un chercheur confronte plusieurs domaines.",
+        "Un hommage biographique ne constitue pas en lui-même l’argument qui justifierait chaque doctrine."
+      ],
+      [
+        "VIII.35",
+        "James et Bergson dans le cours de Deleuze",
+        "Confrontation primaire extérieure au texte : 13 décembre 1983",
+        "Deleuze rapproche James d’une philosophie attentive à la perception et Bergson de la refonte des découpages conceptuels, puis élabore son articulation concept, affect et percept.",
+        "Apprendre un concept peut rendre perceptibles des distinctions jusque-là négligées et changer nos capacités d’action.",
+        "Cette articulation est celle de Deleuze ; elle ne doit pas être attribuée textuellement à James ni à Bergson."
+      ],
+      [
+        "VIII.36",
+        "La création du vrai et le temps",
+        "Confrontation primaire : fin du même cours",
+        "Deleuze lie la critique de la vérité préexistante à la création du nouveau et élabore cette question à travers le rapport entre le temps, les affects, les percepts et les puissances du faux.",
+        "Une œuvre peut inventer une manière de percevoir au lieu de restituer un récit déjà déterminé.",
+        "Ne pas identifier la vérification pragmatiste de James, l’invention sous la plume de Bergson et la puissance du faux chez Deleuze."
+      ]
+    ]
+  ]
+];
+  const bergsonJamesLabs=[
+  [
+    "Un monde surabondant",
+    "Pourquoi l’expérience quotidienne n’est-elle pas réductible au résumé qu’on en fait ?",
+    "Un résumé sélectionne des rapports utiles et dissocie ce qui n’entre pas dans son propos. L’expérience contient aussi les relations, transitions et événements négligés. Cela n’annule pas l’utilité du résumé."
+  ],
+  [
+    "Relations éprouvées",
+    "Entendre deux sons, est-ce la même chose qu’éprouver leur passage ou leur contraste ?",
+    "Non. James prend au sérieux les relations éprouvées entre termes, autant que les termes eux-mêmes. Il ne faut ni réduire la relation à un terme supplémentaire ni en nier la réalité vécue."
+  ],
+  [
+    "Accord et vérification",
+    "Une proposition vraie doit-elle ressembler physiquement à ce dont elle parle ?",
+    "Non. Dans Pragmatism VI, James redéfinit l’accord à travers des processus de conduite et de vérification ; certaines propositions comportent des copies en un sens limité, mais cette ressemblance n’épuise pas leur vérité."
+  ],
+  [
+    "L’invention du vrai",
+    "Une hypothèse utile parce qu’elle rassure est-elle vraie pour cette seule raison ?",
+    "Non. Dans Pragmatism VI–VII, James prend en compte les sensations, leurs relations et les vérités antérieures auxquelles la nouvelle affirmation doit répondre. La formule de l’invention proposée par Bergson n’efface pas ces contraintes."
+  ],
+  [
+    "Les deux doctrines de James",
+    "L’empirisme radical est-il une condition logiquement obligatoire du pragmatisme chez James ?",
+    "Non. James l’exclut explicitement dans la préface de 1907. Bergson articule la théorie de la vérité et la conception de la réalité pour éclairer leur lien dans la pensée de James, sans supprimer cette distinction."
+  ],
+  [
+    "L’autorité du vécu",
+    "Une expérience mystique importante pour celui qui l’éprouve contraint-elle les autres à en accepter l'interprétation ?",
+    "Non. Les conférences XVI–XVII de James distinguent l’autorité personnelle des états mystiques et l’absence d’obligation pour les personnes qui ne les éprouvent pas de souscrire sans examen à leurs révélations."
+  ],
+  [
+    "Le prolongement de Kant",
+    "Bergson attribue-t-il sans réserve à James une théorie des cadres de pensée historiquement produits ?",
+    "Non. Il présente ce prolongement comme une conséquence importante qu’il dégage lui-même du pragmatisme. Il faut confronter cette lecture à James et distinguer l'a priori kantien des cadres historiquement institués."
+  ],
+  [
+    "Trois manières de poser le vrai",
+    "Pourquoi ne faut-il pas assimiler l’invention pragmatiste du vrai à la puissance du faux de Deleuze ?",
+    "Parce que James examine la validation des croyances dans les expériences, Bergson interprète leur invention dans un monde mobile et Deleuze soumet la forme du vrai au rapport avec le temps, les affects et les percepts. Le cours de 1983 atteste un rapprochement mais il ne justifie pas une identité des concepts."
+  ]
+];
+  function bergsonJamesPanel(table,ext){
+    const src='Sur_le_pragmatisme_de_William_James';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-james-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire Sur le pragmatisme de William James · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-james-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const architecture=table('Architecture de la préface de Bergson',['Repère Atlas','Question','Orientation'],[['VIII.1–6','Quelle réalité ?','La pluralité et les relations éprouvées résistent à la réduction de l’expérience à un système clos.'],['VIII.7–12','Quelle expérience ?','Volonté et sentiment appartiennent à l’expérience ; interroger la portée des vécus religieux.'],['VIII.13–18','Quel accord avec le réel ?','Distinguer ressemblance et fonction de conduite dans le devenir.'],['VIII.19–24','Pourquoi parler d’invention ?','La formulation du vrai est créatrice mais contrainte par le réel.'],['VIII.25–30','Quelle histoire des cadres de pensée ?','Distinguer les hypothèses reçues et les directions de réalité éprouvées.'],['VIII.31–36','Quel bilan et quelles limites ?','Réserves de Bergson, critique des caricatures, puis confrontation extérieure avec Deleuze.']],'data-a1-bergson-james-architecture');
+    const regimes=table('Quatre notions de James à distinguer',['Notion','Question','Repère dans James'],[['Méthode pragmatique','Quelles différences concrètes impliquent les conceptions en conflit ?','Pragmatism II (1907)'],['Théorie pragmatiste du vrai','Dans quelles expériences et selon quelles contraintes une idée peut-elle se valider ?','Pragmatism VI–VII'],['Empirisme radical','Comment reconnaître la réalité des termes et de leurs relations éprouvées ?','A World of Pure Experience, 1904 ; Essays in Radical Empiricism, 1912'],['Pluralisme','Faut-il postuler une unification absolue ou examiner les formes locales et partielles de liaison ?','A Pluralistic Universe (1909)']],'data-a1-bergson-james-regimes');
+    const constraints=table('Les trois registres à prendre en compte dans la formation des vérités · James, Pragmatism VII',['Registre','Ce qui résiste à la croyance','Marge de transformation'],[['Sensations','Leur occurrence et leur caractère ne sont pas simplement décidés','Attirer l’attention sur certains aspects ; inventer des descriptions.'],['Relations','Les rapports éprouvés et leurs propriétés ne sont pas arbitrairement choisis','Étudier et exprimer les relations selon de nouveaux problèmes.'],['Vérités antérieures','Les nouvelles affirmations doivent composer avec un ensemble de connaissances établies','Les vérités admises peuvent à leur tour être révisées quand l’enquête le justifie.']],'data-a1-bergson-james-constraints');
+    const readings=table('Trois niveaux : ce qui est attesté et ce qui est reconstruit',['Problème','James','Bergson dans sa préface'],[['Rapport du vrai au réel','La vérité d’une idée se vérifie dans un ensemble de relations et de conséquences ; la copie n’est qu’un mode d’accord.','Interprète le vrai comme une invention permettant de parcourir le réel ; note 5 : l’analogie mécanique n’est pas donnée comme citation de James.'],['Expérience et totalité','L’empirisme radical reconnaît les relations éprouvées ; la préface de Pragmatism affirme son indépendance logique à l’égard du pragmatisme.','Rapproche la théorie de la vérité d’une vision surabondante et pluraliste de la réalité.'],['Expérience religieuse','L’autorité du vécu mystique pour celui qui l’éprouve ne s’impose pas sans examen aux autres.','Met l’accent sur les vérités vécues et les courants de réalité ; interprétation à distinguer d’un résultat établi.'],['Structure de l’esprit','Les catégories du sens commun ont une histoire et se transforment.','Propose d’y voir un prolongement de Kant, en signalant que ce lien est sa reconstruction.']],'data-a1-bergson-james-readings');
+    const differences=table('Trois manières de poser le rapport entre vérité et création',['Auteur et repère','Geste','Ne pas confondre'],[['James · Pragmatism VI–VII','Comprendre la vérité comme validation et conduite dans l’expérience','Le vrai n’est pas ce qui nous arrange indépendamment de la réalité.'],['Bergson · Préface de 1911','Éclairer cette théorie par l’invention de nos voies d’accès au réel et la surabondance du devenir','Une formule interprétative n’est pas un énoncé littéral de James ni un accord sans réserves.'],['Deleuze · cours du 13 décembre 1983','Mettre en rapport le concept, les affects, les percepts et la crise de la forme du vrai dans le temps','La puissance du faux et la création du nouveau ne se réduisent pas à la vérification pragmatiste.']],'data-a1-bergson-james-differences');
+    const ref=(url,label)=>'<p><a data-a1-bergson-james-source href="'+safe(url)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a></p>';
+    return '<div data-a1-bergson-james><h4>Suivre les arguments · trente-six moments</h4><p>Préface à la traduction française du Pragmatisme par E. Le Brun (Flammarion, 1911), reprise dans PUF 1938, p. 239–251. Les six groupes et les trente-six moments relèvent d’Atlas ; les deux derniers moments ajoutent une confrontation externe au cours de Deleuze.</p>'+architecture+bergsonJamesGroups.slice(0,1).map(group).join('')+regimes+bergsonJamesGroups.slice(1,3).map(group).join('')+constraints+bergsonJamesGroups.slice(3,5).map(group).join('')+readings+bergsonJamesGroups.slice(5).map(group).join('')+differences+'<div data-a1-bergson-james-sources><h4>Contrôler la préface dans les textes de James</h4><p><b>Pragmatism (1907), préface et conférences II, V–VII.</b> James distingue son pragmatisme, comme méthode des conséquences et théorie du vrai, de son empirisme radical, dont l’acceptation n’est pas une condition logique du pragmatisme. En VI, l’accord relève de la conduite et de la vérification, directe ou indirecte, y compris pour le passé. En VII, les sensations, leurs relations et les vérités acquises contraignent la formation des nouvelles croyances. En VII, James fait aussi place à la créativité humaine ; en V, il parle des découvertes des catégories du sens commun. La formule et le dispositif mécanique que Bergson propose en 1911 relèvent d’une interprétation explicitement signalée dans sa note 5, qui ne contredit pas pour autant l’importance de la production du vrai chez James.</p>'+ref('https://www.gutenberg.org/cache/epub/5116/pg5116-images.html','James · Pragmatism, préface et conférences II, V, VI, VII (anglais)')+'<p><b>A World of Pure Experience (1904).</b> James affirme que l’empirisme doit reconnaître les relations éprouvées, conjonctives ou disjonctives, aussi bien que les éléments de l’expérience. Il se distingue explicitement sur ce point de sa lecture de Hume. Ne pas confondre l’expérience pure de James avec la perception pure de Matière et mémoire.</p>'+ref('https://www.gutenberg.org/cache/epub/32547/pg32547-images.html','James · Essays in Radical Empiricism, II, §I (anglais, 1912)')+'<p><b>A Pluralistic Universe (1909), II et IV.</b> James défend la possibilité d’un monde non unifié dans une totalité absolue et explore l’hypothèse fechnérienne d’une conscience terrestre en sa qualité de spéculation philosophique. La note 2 de Bergson renvoie à ce livre ; cette hypothèse ne devient pas pour autant un fait scientifique.</p>'+ref('https://www.gutenberg.org/cache/epub/11984/pg11984-images.html','James · A Pluralistic Universe, conférences II et IV (anglais)')+'<p><b>The Varieties of Religious Experience (1902), XVI–XVII.</b> James distingue l’autorité personnelle des expériences mystiques de leur autorité pour autrui, qui ne saurait être imposée sans examen. Il conteste le monopole de la conscience rationaliste sans établir que chaque interprétation religieuse soit vraie.</p>'+ref('https://ccel.org/ccel/james/varieties.xiv.html','James · Varieties, conférences XVI–XVII, Mysticism (anglais)')+'<h4>Confrontation primaire avec Deleuze</h4><p><b>13 décembre 1983.</b> Dans son cours sur vérité et temps, Deleuze évoque James à propos de la découverte de nouveaux percepts, puis Bergson à propos des nouveaux découpages que produisent les concepts. Il déplace leur lecture vers une articulation du concept, de l’affect et du percept ; la fin du cours remet en cause le primat d’une vérité préalable au profit de la constitution du nouveau. Ce contrôle concerne le cours et non une équivalence avec l’ensemble de la doctrine du pragmatisme ou une collation de Cinéma 2 et de Qu’est-ce que la philosophie ?.</p>'+ref('https://www.webdeleuze.com/textes/214','Deleuze · Vérité et temps, le faussaire (cours du 13 décembre 1983)')+'<div class="a1matrix-links">'+bergsonLink('author-hume','Comparer avec Hume et l’empirisme')+bergsonLink('author-kant','Relire le dossier Kant')+bergsonLink('work-cinema','Relire les problèmes philosophiques du cinéma')+'</div></div><h4>Ateliers d’appropriation</h4>'+bergsonJamesLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-james-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 239–251')+' ; lecture argumentative de la préface et de ses notes, non collation exhaustive des ouvrages de James. Le statut des expériences religieuses est distingué de la validation de leurs interprétations. La comparaison à Kant, le jugement sur les vérités de sentiment et les prolongements deleuziens demeurent des lectures à éprouver, non des identifications doctrinales.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):r[0]==='VII'?bergsonBernardPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les sept premiers textes sont approfondis (270 moments et 58 ateliers). Les deux autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):r[0]==='IV'?bergsonGesturePanel(table,ext):r[0]==='V'?bergsonChangePanel(table,ext):r[0]==='VI'?bergsonMetaphysicsPanel(table,ext):r[0]==='VII'?bergsonBernardPanel(table,ext):r[0]==='VIII'?bergsonJamesPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les huit premiers textes sont approfondis (306 moments et 66 ateliers). Le dernier texte reste à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -12905,7 +13280,15 @@
     ["La Pensée et le mouvant","Déterminisme expérimental","L’exigence de déterminer les conditions d’existence des phénomènes.","Bergson met en évidence le rôle de ce principe chez Bernard pour fonder la rigueur de la physiologie. Il ne faut pas en inférer sans argument une conception unique de la causalité, du temps et de la liberté.","VII"],
     ["La Pensée et le mouvant","Idée organisatrice","Un principe permettant d’étudier la coordination spécifique des parties et du tout vivants.","Dans sa lecture de Bernard, Bergson distingue cette fonction explicative d’une force qui contrarierait la physico-chimie. Le vocabulaire de force créatrice présent chez Bernard (II, II, §I) exige toutefois une confrontation ; ne pas identifier l’idée à l’élan vital.","VII"],
     ["La Pensée et le mouvant","Vérité provisoire","Une connaissance est susceptible d’être reprise par une recherche plus précise.","Bergson s’appuie sur la critique bernardienne des théories définitives. Le caractère révisable d’une théorie ne supprime ni sa portée explicative ni le contrôle rationnel.","VII"],
-    ["La Pensée et le mouvant","Philosophie non systématique","Une recherche qui ne laisse pas un cadre doctrinal fixe limiter d’avance la réalité.","Bergson prolonge la critique bernardienne des systèmes clos vers une philosophie progressive et collective. Refuser la fermeture d’un système ne revient pas à refuser des arguments cohérents.","VII"]
+    ["La Pensée et le mouvant","Philosophie non systématique","Une recherche qui ne laisse pas un cadre doctrinal fixe limiter d’avance la réalité.","Bergson prolonge la critique bernardienne des systèmes clos vers une philosophie progressive et collective. Refuser la fermeture d’un système ne revient pas à refuser des arguments cohérents.","VII"],
+    ["La Pensée et le mouvant","Réalité surabondante","La réalité excède les éléments que nos reconstructions jugent suffisants.","Bergson décrit ainsi sa lecture de James ; les faits et leurs liens ne se réduisent pas à la simplicité des cadres de notre intelligence. Ce n’est pas une absence de régularité.","VIII"],
+    ["La Pensée et le mouvant","Empirisme radical","Reconnaître les relations éprouvées autant que les termes de l’expérience.","Bergson rapproche cette doctrine jamesienne du pragmatisme ; James affirme cependant dans sa préface de 1907 leur indépendance logique. Ne pas identifier expérience pure et perception pure bergsonienne.","VIII"],
+    ["La Pensée et le mouvant","Pluralisme","Penser des relations locales et des formes d’unité sans supposer la totalité déjà organisée.","Bergson caractérise ainsi la réalité mobile et indéfinie selon James. La pluralité des liaisons ne veut pas dire que rien ne se relie.","VIII"],
+    ["La Pensée et le mouvant","Accord avec le réel","Une affirmation prend sens dans la manière dont elle nous guide vers d’autres expériences.","Bergson expose l’accord pragmatiste sans le réduire à la copie. James souligne la validation directe ou indirecte, les relations et la cohérence avec les vérités acquises.","VIII"],
+    ["La Pensée et le mouvant","Vérité-invention","Le vrai se constitue dans une activité de formulation et de validation, plutôt que d’être une proposition toute faite.","Bergson propose cette formule pour comprendre James et en précise le statut dans la note 5. L’invention du vrai ne signifie ni création arbitraire des faits ni identité avec la puissance du faux de Deleuze.","VIII"],
+    ["La Pensée et le mouvant","Vérité de sentiment","Une vérité qui naît, dans la lecture bergsonienne de James, d’un contact éprouvé avec certains aspects du réel.","Bergson souligne la portée du vécu affectif, mais le fait de vivre une expérience n’établit pas à lui seul toutes les propositions qui l’interprètent, notamment religieuses.","VIII"],
+    ["La Pensée et le mouvant","Structures historiques de la pensée","Les opérations et catégories du sens commun intègrent des inventions et des habitudes transmises.","Bergson dégage de James un prolongement du kantisme dont il souligne le caractère peu explicite. Distinguer cette lecture d’une attribution sans réserve à Kant ou James.","VIII"],
+    ["La Pensée et le mouvant","Utilité pragmatiste","L’intérêt d’une idée réside dans les effets qu’elle rend possibles dans l’expérience.","Bergson refuse de réduire cette utilité à un avantage matériel individuel. Chez James la validation exige notamment de tenir compte des expériences, des relations et des vérités antérieures.","VIII"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -12930,10 +13313,11 @@
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le monisme du Temps est un résultat de la lecture de Deleuze, à distinguer du dualisme revendiqué par Bergson."],
     ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
-    ["Intuition, différence et degrés de durée","Introduction à la métaphysique · L’Évolution créatrice III","L’intuition vise la réalité en mouvement ; Bergson distingue l’analyse stabilisante, des concepts ajustés au réel et une pluralité de tensions de durée.","Le Bergsonisme I–V · cours de Saint-Cloud, 9 mai 1960","Dans le manuscrit publié en 2004 (p. 186–188), Deleuze reconstruit trois dimensions : division des phénomènes mixtes en directions qualitativement distinctes, dissymétrie de la différence et genèse à partir des degrés virtuels de la durée. La difficulté entre différences de nature et de degré est également posée p. 178. Il s’agit du cours, non d’une collation du texte de 1966 ni d’une identification des doctrines."]
+    ["Intuition, différence et degrés de durée","Introduction à la métaphysique · L’Évolution créatrice III","L’intuition vise la réalité en mouvement ; Bergson distingue l’analyse stabilisante, des concepts ajustés au réel et une pluralité de tensions de durée.","Le Bergsonisme I–V · cours de Saint-Cloud, 9 mai 1960","Dans le manuscrit publié en 2004 (p. 186–188), Deleuze reconstruit trois dimensions : division des phénomènes mixtes en directions qualitativement distinctes, dissymétrie de la différence et genèse à partir des degrés virtuels de la durée. La difficulté entre différences de nature et de degré est également posée p. 178. Il s’agit du cours, non d’une collation du texte de 1966 ni d’une identification des doctrines."],
+    ["Vérité, expérience et création","Sur le pragmatisme de William James · Introduction I","Bergson interprète la vérité comme création de voies dans la réalité mobile sans confondre création et arbitraire ; la note 5 précise le statut de sa formule. James distingue vérification, croyance et contraintes de l’expérience.","Cinéma 2 · cours sur vérité et temps, 13 décembre 1983","Deleuze rapproche James de nouveaux modes de perception et Bergson du nouveau découpage du monde par les concepts. Il élabore ensuite sa propre articulation concept, affect, percept et création du vrai dans la crise temporelle de la forme du vrai. Ce rapprochement primaire n’identifie pas la vérification pragmatiste et les puissances du faux."]
   ];
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; trois ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée). La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
