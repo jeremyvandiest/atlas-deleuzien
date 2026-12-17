@@ -6100,7 +6100,7 @@
     "Comment une société close peut-elle s’ouvrir à une création morale ?",
     "Obligation, société close, ouverture, fabulation, mystique",
     "Le Bergsonisme V ; Critique et clinique",
-    "Carte-mère · chapitres I–III approfondis (111 moments)",
+    "Carte-mère · 4 chapitres approfondis (153 moments)",
     "https://fr.wikisource.org/wiki/Les_Deux_Sources_de_la_morale_et_de_la_religion"
   ],
   [
@@ -8095,12 +8095,12 @@
     "287–343",
     "Comment articuler l’ouverture à l’humanité, les institutions, la technique et la transformation de la vie ?",
     "Revenir aux sociétés closes et ouvertes à travers des expériences sociales et historiques.",
-    "Repères à approfondir : nature et démocratie, guerre, industrie, divergence des tendances, mécanique et mystique.",
+    "Suivre la reprise du clos et de l’ouvert, la démocratie, la guerre et la paix, les deux lois des tendances, les fins de la technique et la décision finale.",
     "Ne pas réduire l’ouverture à une technique institutionnelle ; examiner aussi le contexte historique de 1932.",
     "Les chapitres I–III ; L’Évolution créatrice et ses tendances divergentes.",
     "Une société plus développée techniquement est-elle nécessairement plus ouverte ?",
     "Non. Les instruments et la transformation de l’orientation morale sont des dimensions distinctes.",
-    "Orientation · lecture suivie à venir"
+    "42 moments · 9 ateliers"
   ]
 ];
   const bergsonSourcesRepers=[
@@ -9324,11 +9324,448 @@
     return '<div data-a1-bergson-dynamic><h4>Suivre les arguments · trente-six moments</h4><p>Le chapitre interroge le changement de nature qui conduirait de la protection du groupe à la transformation de la volonté. Les six groupes et les moments constituent une lecture éditoriale ; les classifications historiques sont celles de Bergson et ne fondent pas une hiérarchie universelle des traditions.</p>'+bergsonDynamicGroups.map(group).join('')+regimes+itinerary+method+crossing+'<h4>Ateliers d’appropriation</h4>'+bergsonDynamicLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-dynamic-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 223–285</a>, passages structurants consultés. Les lectures des sources antiques, bouddhiques, juives et chrétiennes restent à confronter à leurs textes propres. L’expérience mystique et son interprétation philosophique ne constituent pas une preuve médicale, scientifique ou théologique ; les discussions historiques de la psychiatrie ne sont pas un conseil de santé.</p></div>';
   }
 
+
+  const bergsonMechanicsGroups=[
+  [
+    "IV.1–6 · Clôture, ouverture et création morale",
+    [
+      [
+        "IV.1",
+        "La société close",
+        "Récapitulation des chapitres I et II",
+        "Bergson associe la cohésion du groupe, la pression de l’obligation et les effets protecteurs de la fonction fabulatrice. Il reconstruit ainsi un modèle de sociabilité où la solidarité interne peut s’accompagner d’une hostilité externe.",
+        "Une communauté solidaire de ses membres peut rester indifférente aux difficultés de ceux qui n’en font pas partie.",
+        "Ce modèle n’identifie pas la cohésion à la justice et ne prétend pas décrire chaque groupe concret."
+      ],
+      [
+        "IV.2",
+        "L'ouverture n'est pas un agrandissement",
+        "Différence de nature",
+        "Une collectivité plus vaste peut conserver un principe de distinction entre les siens et les autres. L’ouverture désigne plutôt la modification du principe de solidarité : son horizon n’exclut personne en raison de son appartenance.",
+        "Une fédération de groupes peut être très étendue sans cesser d’exclure des personnes.",
+        "La société ouverte désigne une direction et non une société historique entièrement réalisée."
+      ],
+      [
+        "IV.3",
+        "De l'aspiration à l'institution",
+        "Recomposition après chaque ouverture",
+        "Une invention morale peut se traduire en règle, en habitude ou en institution transmissible. Cette fixation rend la création durable mais peut aussi neutraliser sa force d’ouverture ; elle appelle donc de nouvelles inventions.",
+        "Un droit conquis devient une règle ordinaire ; son application peut néanmoins laisser de côté de nouvelles situations.",
+        "Le retour de la pression sociale ne rend pas nul l’acquis d’une création."
+      ],
+      [
+        "IV.4",
+        "Le progrès et la rétroactivité",
+        "L'innovation qualitative",
+        "À partir des acquisitions présentes, on peut réorganiser des étapes passées en une succession qui semble tendre vers elles. Le caractère créateur des transformations interdit pourtant de supposer que leur contenu était donné avant leur apparition.",
+        "On peut retracer l'histoire d'une institution sans en déduire qu'elle était la fin prévisible de chaque réforme précédente.",
+        "Le progrès n'est ni une addition homogène ni une destination entièrement programmée."
+      ],
+      [
+        "IV.5",
+        "Les sources et leurs expressions",
+        "Critique de l'intellectualisme religieux",
+        "Une doctrine ou une image peut propager un état de vie, mais l'énoncé de cette doctrine ne suffit pas à produire ce qui l'anime. Bergson distingue ainsi le mouvement de son expression intellectuelle ou symbolique.",
+        "La formulation d'une conviction peut être mémorisée sans que la personne en adopte effectivement la manière de vivre.",
+        "L'expérience alléguée ne dispense pas de discuter la vérité des formulations."
+      ],
+      [
+        "IV.6",
+        "Pourquoi l'idéal ne suffit pas",
+        "Critique de l'intellectualisme moral",
+        "Des systèmes rationnels hétérogènes peuvent reconstruire des devoirs semblables à partir d'éléments de la vie sociale. Bergson demande ce qui leur donne effectivement une force de contrainte ou d'aspiration, plutôt que de dériver cette force d'une idée immobile.",
+        "Connaître une règle ou savoir la justifier ne garantit pas de vouloir la suivre.",
+        "L'explication génétique de la motivation ne remplace pas l'évaluation rationnelle de la règle."
+      ]
+    ]
+  ],
+  [
+    "IV.7–12 · Nature et institutions politiques",
+    [
+      [
+        "IV.7",
+        "Persistance et transformation du naturel",
+        "Acquis social et dispositions",
+        "Dans le cadre de Bergson, les habitudes historiques recouvrent des dispositions qu'elles ne font pas disparaître. Il oppose ainsi transmission éducative et hérédité des habitudes acquises.",
+        "Une conduite apprise peut sembler spontanée lorsqu'elle est transmise depuis l'enfance.",
+        "Ces postulats biologiques historiques ne constituent pas une théorie contemporaine complète de l'hérédité."
+      ],
+      [
+        "IV.8",
+        "Recouper l'observation du social",
+        "Introspection et comparaisons",
+        "Bergson propose de croiser observations de l'enfance, récits ethnologiques et introspection en tenant compte de ce qui a déjà été appris. Chaque méthode corrige les limites des autres plutôt que de donner seule un accès aux origines.",
+        "Ce qu'un enfant fait spontanément en apparence peut refléter une imitation non remarquée.",
+        "Le schéma de la société naturelle reste une hypothèse ; aucun peuple réel n'est une origine intacte."
+      ],
+      [
+        "IV.9",
+        "Petites sociétés et grandes nations",
+        "Échelle et cohésion",
+        "Bergson prête aux dispositions sociales ordinaires une affinité pour les groupes de proximité. Il interroge alors les conditions historiques qui rendent viables des constructions collectives beaucoup plus grandes.",
+        "Un quartier peut organiser facilement une solidarité de proximité qui demande d'autres institutions à l'échelle nationale.",
+        "Il s'agit d'une reconstruction du philosophe, non d'une loi universelle de la taille des sociétés."
+      ],
+      [
+        "IV.10",
+        "Patriotisme et cohésion",
+        "Union interne et attachement collectif",
+        "À la différence d'une contrainte seulement imposée d'en haut, un sentiment partagé peut rendre durable une union plus vaste. Bergson souligne toutefois indirectement que la force de l'attachement à une patrie ne constitue pas encore l'ouverture à toute l'humanité.",
+        "Une mémoire commune peut unir des régions distinctes sans garantir l'accueil des étrangers.",
+        "La description de la force du patriotisme ne justifie ni le nationalisme exclusif ni la conquête."
+      ],
+      [
+        "IV.11",
+        "Commander et obéir",
+        "Le dimorphisme psychique",
+        "Le philosophe distingue des tendances à commander et à obéir qu'il situe généralement chez une même personne plutôt que dans deux catégories d'humains naturellement séparées. Des circonstances peuvent faire dominer l'une ou l'autre.",
+        "Une personne habituée à recevoir des instructions peut, dans un autre contexte, se découvrir portée à diriger.",
+        "La lecture critique de Nietzsche par Bergson doit être confrontée à Nietzsche ; les analogies biologiques ne fondent pas des hiérarchies."
+      ],
+      [
+        "IV.12",
+        "Hiérarchie et croyance sociale",
+        "La légitimation de la supériorité",
+        "Une position dominante peut acquérir l'apparence d'une supériorité naturelle quand dirigeants et dirigés partagent sa représentation. La contestation transforme l'ordre lorsque l'écart entre prestige et conduite rend cette croyance moins persuasive.",
+        "Des privilèges historiques peuvent sembler mérités par nature jusqu'à ce qu'on examine comment ils sont transmis.",
+        "Bergson ne propose pas une preuve que les changements politiques viennent exclusivement des classes dominantes."
+      ]
+    ]
+  ],
+  [
+    "IV.13–18 · Démocratie, guerre et paix",
+    [
+      [
+        "IV.13",
+        "La démocratie comme direction",
+        "Droits et devoirs",
+        "Dans l'analyse de Bergson, une politique démocratique dépasse en intention la clôture naturelle parce qu'elle affirme des droits qui ne dépendent pas du rang. Elle exige une conduite capable de reconnaître conjointement autrui et soi.",
+        "Des droits proclamés en principe demandent des pratiques qui rendent leur exercice possible.",
+        "Une démocratie instituée n'est pas automatiquement une société ouverte."
+      ],
+      [
+        "IV.14",
+        "Liberté, égalité, fraternité",
+        "La fonction de la fraternité",
+        "Le philosophe comprend la fraternité comme l'orientation qui permet d'articuler liberté et égalité au lieu de les traiter comme deux fins rivales. Il relie cette direction à l'amour et à sa lecture de Rousseau et Kant.",
+        "Des choix publics peuvent chercher à rendre la liberté effectivement accessible à ceux que des inégalités en privent.",
+        "Le rapprochement chrétien, kantien et rousseauiste est présenté comme interprétation historique de Bergson."
+      ],
+      [
+        "IV.15",
+        "Une protestation qui devient institution",
+        "Déclaration et transposition",
+        "Les formules démocratiques répondent d'abord à des formes d'injustice. À mesure qu'elles deviennent des dispositifs légaux, leur généralité exige des choix concrets dont aucun n'est fourni mécaniquement par l'énoncé initial.",
+        "Proclamer un principe d'égalité laisse ouverte la question des règles particulières qui le réalisent.",
+        "La flexibilité d'application ne signifie pas que les droits soient de simples intérêts de groupe."
+      ],
+      [
+        "IV.16",
+        "La guerre et la possession",
+        "Origines dans le schéma de la société close",
+        "Bergson relie les conflits à la possibilité d'appropriation de ressources et à des dispositions de défense collective. Il cherche une articulation entre l'intelligence fabricatrice, la propriété et les rapports entre groupes.",
+        "Des communautés dépendantes de ressources communes peuvent entrer en conflit si elles n'ont aucun accord pour les partager.",
+        "Sa thèse sur l'origine de la guerre est philosophique et historique, non explication exclusive des guerres ni justification de la violence."
+      ],
+      [
+        "IV.17",
+        "Les préjugés contre l'étranger",
+        "L'ignorance comme facteur de clôture",
+        "Une collectivité peut entretenir des images de ceux qu'elle connaît peu et renforcer par elles ses frontières. Bergson espère notamment de la connaissance des langues et des cultures une correction de certaines préventions.",
+        "Étudier la littérature d'une autre société peut complexifier les représentations uniformes de ses membres.",
+        "La connaissance réciproque ne garantit pas à elle seule une entente politique."
+      ],
+      [
+        "IV.18",
+        "Prévenir et arbitrer les conflits",
+        "La Société des Nations en 1932",
+        "Le texte distingue l'arbitrage dans un ordre social établi des difficultés d'un ordre international où les solidarités restent cloisonnées. Bergson prend au sérieux l'effort institutionnel de la Société des Nations sans y voir une solution automatique.",
+        "Un accord collectif de médiation demande à la fois des règles communes et une volonté de s'y tenir.",
+        "Le contexte est celui de l'entre-deux-guerres, avant les institutions internationales actuelles."
+      ]
+    ]
+  ],
+  [
+    "IV.19–24 · Industrie, dépendance et évolution des tendances",
+    [
+      [
+        "IV.19",
+        "L'interdépendance économique",
+        "Schéma des nations industrialisées",
+        "Bergson décrit une économie où les circuits de ressources, de travail et d'échange rendent des sociétés dépendantes les unes des autres. Ces dépendances peuvent devenir des facteurs de tension quand les possibilités d'accès se referment.",
+        "Une activité économique dépend d'approvisionnements et de marchés extérieurs qu'elle ne maîtrise pas entièrement.",
+        "Ce modèle stylisé ne constitue ni une analyse économique contemporaine complète ni une prédiction nécessaire."
+      ],
+      [
+        "IV.20",
+        "Coordination internationale",
+        "Souveraineté et besoins antagonistes",
+        "La volonté de paix doit, selon Bergson, affronter les conflits de ressources et d'intérêts plutôt que s'en tenir à une condamnation morale générale. Il envisage une autorité internationale qui pourrait réellement coordonner certaines décisions.",
+        "Une institution commune peut chercher à régler l'accès à une ressource partagée avant que les tensions s'aggravent.",
+        "Les projets coercitifs sur la population sont des propositions historiques problématiques et non des politiques recommandées."
+      ],
+      [
+        "IV.21",
+        "L'orientation de l'industrie",
+        "Les fins du machinisme",
+        "Le même développement industriel est interprété comme promesse de bien-être ou cause de difficultés collectives. Bergson demande si le problème tient à la technique elle-même ou à la direction que les humains ont donnée à son invention et à son usage.",
+        "Un dispositif technique peut soutenir un besoin important ou une consommation entretenue par la concurrence.",
+        "Ni la condamnation intégrale de la machine ni sa célébration automatique ne tranche cette question."
+      ],
+      [
+        "IV.22",
+        "Le pendule doté de mémoire",
+        "Alternance et transformation historique",
+        "Une tendance dominante peut provoquer lassitude et revalorisation de ce qu'elle a écarté ; mais le retour ne reconduit pas une situation identique. Les acquisitions faites entre-temps transforment le mouvement suivant.",
+        "Un groupe revient à une organisation plus simple tout en conservant les acquis utiles d'une phase d'expansion.",
+        "L'image de la spirale exprime une possibilité de progrès ; elle n'impose pas un cycle historique fatal."
+      ],
+      [
+        "IV.23",
+        "L'alternance institutionnelle",
+        "Un cas de mécanisme social",
+        "Bergson se sert de l'alternance politique pour montrer comment certaines oscillations dépendent d'un dispositif identifiable. L'expérience d'un gouvernement peut modifier les principes et les pratiques des équipes qui suivent.",
+        "Une institution peut apprendre de la gestion précédente plutôt que revenir exactement à son ancien programme.",
+        "Un cas institutionnel régulier ne prouve pas une nécessité universelle de l'histoire."
+      ],
+      [
+        "IV.24",
+        "La tendance qui se différencie",
+        "Reprise de la croissance en gerbe",
+        "Une impulsion initialement indivisée se développe en directions qui deviennent discernables au cours de leur réalisation. Ce n'est qu'après cette différenciation que nous pouvons attribuer rétrospectivement ces composantes à l'impulsion première.",
+        "Une recherche change de direction en produisant des questions qui n'étaient pas définissables au départ.",
+        "Le développement ne déploie pas simplement des tendances déjà séparées dans un programme préformé."
+      ]
+    ]
+  ],
+  [
+    "IV.25–30 · Dichotomie, double frénésie et simplicité",
+    [
+      [
+        "IV.25",
+        "La loi de dichotomie",
+        "Séparation de tendances complémentaires",
+        "Bergson désigne par ce terme la réalisation de tendances qui ne formaient à l'origine qu'une unité indivisée. Dans la vie psychologique et sociale, contrairement à certaines divergences biologiques, les acquisitions d'une direction peuvent ensuite bénéficier à une autre.",
+        "La recherche d'autonomie peut faire naître une exploration intensive des outils et une réflexion distincte sur leurs usages.",
+        "Il s'agit d'une régularité proposée dans un domaine libre, non d'une loi historique inexorable."
+      ],
+      [
+        "IV.26",
+        "La loi de double frénésie",
+        "Poussée au-delà de la modération",
+        "Une fois séparées, deux directions tendent à s'accomplir sans bénéficier de la limitation qu'elles exerçaient l'une sur l'autre. Une orientation peut alors provoquer une réaction antagoniste, laquelle risque à son tour de devenir exclusive.",
+        "Une collectivité privilégie systématiquement l'accumulation, puis peut redécouvrir la valeur de la limitation.",
+        "Le mot frénésie désigne un mouvement social dans le texte, non un diagnostic individuel."
+      ],
+      [
+        "IV.27",
+        "Création et risques de la divergence",
+        "Les effets imprévisibles",
+        "La dissociation ouvre des possibilités d'invention mais rend difficiles les évaluations anticipées de leurs limites. L'action modifie en cours de route les conditions de sa propre continuation.",
+        "Un système nouveau engendre des possibilités et des problèmes que son concepteur n'avait pas tous prévus.",
+        "Reconnaître l'imprévisibilité n'autorise pas à négliger la prévention de dommages."
+      ],
+      [
+        "IV.28",
+        "Ascétisme et complication de la vie",
+        "Deux orients historiques",
+        "Bergson interprète l'essor des besoins matériels en Occident comme une direction opposée à un idéal de détachement qu'il rattache au Moyen Âge. Il formule la possibilité que les ressources acquises au cours d'une phase soient réinvesties autrement.",
+        "Des outils développés pendant une période de forte consommation peuvent ensuite servir une organisation plus sobre.",
+        "Les généralisations historiques de Bergson sont discutables ; le retour à la simplicité n'est pas annoncé comme certain."
+      ],
+      [
+        "IV.29",
+        "Maîtrise des choses et maîtrise de soi",
+        "Deux manières de rechercher la sécurité",
+        "Le texte rapproche la recherche de biens et l'indépendance vis-à-vis des biens comme deux manières de viser une forme durable de satisfaction. Bergson relit certaines écoles antiques à travers cette divergence.",
+        "On peut rechercher la sécurité par davantage de ressources ou en réduisant la dépendance à des satisfactions superflues.",
+        "Cette opposition ne réduit pas toutes les philosophies du bonheur au stoïcisme ou à l'épicurisme."
+      ],
+      [
+        "IV.30",
+        "Les besoins se transforment",
+        "Prestige, habituation et utilité",
+        "Bergson distingue le service qu'une invention rend réellement du prestige attaché à sa rareté ou à son coût. La banalisation d'un bien peut dissocier ces deux dimensions et laisser ouverte la transformation des préférences.",
+        "Un objet technique peut perdre son attrait de distinction sociale tout en conservant son usage.",
+        "Ni l'obsolescence du prestige ni le retour à la simplicité ne sont des prédictions assurées ; les passages nutritionnels du texte ne constituent pas des conseils."
+      ]
+    ]
+  ],
+  [
+    "IV.31–36 · La technique comme problème d'orientation",
+    [
+      [
+        "IV.31",
+        "Science et invention mécanique",
+        "Des pratiques distinctes et susceptibles de se rejoindre",
+        "Bergson rappelle que des inventions ont précédé leur systématisation scientifique et que la science a ensuite amplifié leur développement. Il conteste ainsi l'idée d'une production automatique des besoins nouveaux par la science.",
+        "Une solution pratique peut apparaître avant une explication théorique approfondie, puis être perfectionnée avec elle.",
+        "Le tableau historique ne diminue pas l'importance des méthodes et connaissances scientifiques modernes."
+      ],
+      [
+        "IV.32",
+        "Les fins orientent l'invention",
+        "Le nécessaire et le superflu",
+        "Les demandes adressées aux techniques dépendent des choix collectifs. Bergson reproche au développement industriel de ne pas avoir donné une place suffisante à la satisfaction des besoins fondamentaux de tous.",
+        "Une même capacité de production peut être mobilisée pour améliorer l'accès aux biens essentiels ou développer des produits de prestige.",
+        "La distinction nécessaire/superflu n'est pas une liste absolue et n'autorise pas à imposer arbitrairement une norme unique de vie."
+      ],
+      [
+        "IV.33",
+        "Temps libéré et développement",
+        "Le travail et le loisir",
+        "Bergson ne voit pas nécessairement dans l'uniformité de production une uniformité des personnes. Il envisage que l'économie d'effort et de temps puisse rendre possibles des activités intellectuelles et personnelles plus diverses.",
+        "Une tâche automatisée peut dégager du temps d'apprentissage si le gain est effectivement laissé aux travailleurs.",
+        "La libération n'est pas un effet garanti de la machine ; elle dépend des conditions de travail et de répartition."
+      ],
+      [
+        "IV.34",
+        "Les dommages de l'industrie mal orientée",
+        "Rapports sociaux et organisation",
+        "Le texte relève des effets de la concentration industrielle, des besoins artificiels et de la transformation des rapports entre capital et travail. Il soutient qu'un autre usage est possible si la collectivité décide de changer la direction de l'invention.",
+        "Une amélioration productive peut bénéficier différemment aux travailleurs, aux usagers et aux détenteurs du système.",
+        "La technique elle-même n'est ni innocente de tout effet ni seule cause des conditions sociales."
+      ],
+      [
+        "IV.35",
+        "Mystique et mécanique",
+        "La complémentarité des deux directions",
+        "Une ouverture qui veut se diffuser à tous rencontre la dépendance aux contraintes matérielles. Bergson voit dans l'outillage une condition possible de la liberté effective, dont une transformation morale devrait orienter les fins.",
+        "Une infrastructure qui soulage une tâche indispensable peut élargir la marge des activités choisies.",
+        "Il ne s'agit pas de faire de toute innovation un accomplissement spirituel."
+      ],
+      [
+        "IV.36",
+        "Le corps agrandi et le supplément d'âme",
+        "Disproportion entre capacité et direction",
+        "L'outillage étend les moyens d'action du corps humain au point de modifier l'échelle de ses effets. Une orientation morale qui demeure inchangée devient, dans le raisonnement de Bergson, insuffisante face à la puissance disponible.",
+        "Un système plus puissant permet d'accomplir davantage ; il accroît aussi la portée d'un usage mal choisi.",
+        "Le supplément d'âme est une image philosophique de l'exigence de transformation morale, non une nouvelle substance mesurable."
+      ]
+    ]
+  ],
+  [
+    "IV.37–42 · Responsabilité et avenir ouvert",
+    [
+      [
+        "IV.37",
+        "La contrefaçon du mysticisme",
+        "Impérialisme et clôture",
+        "Bergson distingue une revendication nationale revêtue de signes religieux de l'amour qui se veut ouvert à l'ensemble de l'humanité. Le vocabulaire mystique peut donc être approprié par une entreprise de fermeture.",
+        "Un pouvoir peut employer le langage de l'universel pour servir uniquement ses intérêts particuliers.",
+        "Se réclamer d'une mission spirituelle ne légitime aucune domination."
+      ],
+      [
+        "IV.38",
+        "Puissance sur les choses et domination des personnes",
+        "Sens possible de la mécanique",
+        "Le philosophe oppose une augmentation des moyens matériels capable d'alléger la dépendance humaine à l'exercice d'une puissance sur autrui. Il faut donc juger la destination des capacités, pas seulement leur ampleur.",
+        "Un outil collectif peut être conçu pour augmenter la capacité d'initiative des usagers ou pour les rendre plus dépendants.",
+        "Cette distinction est une orientation normative, non une preuve que la maîtrise de la nature suffit à abolir la domination."
+      ],
+      [
+        "IV.39",
+        "Reprendre le mouvement créateur",
+        "L'appel et l'obligation suprême",
+        "Bergson comprend la reprise de l'élan comme la continuation volontaire d'un mouvement qui n'avait trouvé qu'une réalisation limitée. Il envisage qu'un appel exemplaire aide une humanité techniquement transformée à découvrir d'autres directions.",
+        "Une capacité acquise peut être réinvestie dans un projet qui renouvelle le but de son utilisation.",
+        "La figure du héros ne fonde aucune autorité politique indiscutable ; le texte n'invite pas à attendre passivement un sauveur."
+      ],
+      [
+        "IV.40",
+        "L'esprit comme problème d'enquête",
+        "Retour à la durée et à l'attention à la vie",
+        "Bergson défend une étude de l'esprit qui ne présuppose pas tout d'abord son identité avec une représentation spatiale. Dans sa théorie de la mémoire, le corps sélectionne les perceptions et souvenirs en fonction de l'action.",
+        "On distingue les conditions corporelles d'une action de la manière dont elle est vécue et remémorée.",
+        "Sa théorie du cerveau-filtre est historique et métaphysique, non un résultat validé des neurosciences contemporaines."
+      ],
+      [
+        "IV.41",
+        "Le statut des recherches psychiques",
+        "Témoignage et hypothèse",
+        "Bergson accorde à des témoignages de ce qu'il appelle recherche psychique un intérêt pour la question de l'au-delà. Il reconnaît lui-même des risques de crédulité ; l'hypothèse exige donc un examen distinct de la conviction des témoins.",
+        "La répétition de récits semblables peut orienter une enquête ; elle ne dispense pas de preuves contrôlées.",
+        "Le texte n'établit ni la télépathie ni la survie. Il s'agit de conjectures historiques, non d'une science démontrée."
+      ],
+      [
+        "IV.42",
+        "Une décision collective irréductible",
+        "La dernière page",
+        "Bergson ne termine pas par une prédiction historique : l'avenir dépend de ce que l'humanité fera de ses capacités. Il associe cette responsabilité à une conception métaphysique de la création d'êtres capables de prolonger le mouvement vital.",
+        "Un système n'est pas bon du seul fait qu'il peut continuer à fonctionner ; il faut décider de ce qu'il rend possible.",
+        "La figure finale de la divinisation exprime l'horizon métaphysique de Bergson, pas une promesse factuelle ni un programme politique."
+      ]
+    ]
+  ]
+];
+  const bergsonMechanicsLabs=[
+  [
+    "1 · Agrandir ou ouvrir",
+    "Une organisation qui agrège plusieurs collectivités et devient très puissante a-t-elle réalisé la société ouverte ?",
+    "Non. Son principe de solidarité peut rester exclusif. L’ouverture demande une transformation de la relation aux personnes qui ne font pas déjà partie de l’ensemble."
+  ],
+  [
+    "2 · Invention et institution",
+    "Pourquoi la consolidation d’un droit nouveau n’est-elle ni une pure fermeture ni une ouverture définitivement acquise ?",
+    "Elle transmet une acquisition sous forme de règles. Cette stabilisation permet son exercice, mais la règle peut devenir insuffisante face à des situations nouvelles. La création peut ainsi appeler une reprise."
+  ],
+  [
+    "3 · Les trois termes démocratiques",
+    "Dans la lecture de Bergson, pourquoi liberté et égalité ne suffisent-elles pas à elles seules ?",
+    "La fraternité donne une orientation commune à leur articulation. Des formes nouvelles de liberté et d’égalité nécessitent un effort de création institutionnelle plutôt qu'une définition purement abstraite."
+  ],
+  [
+    "4 · Une paix qui s’organise",
+    "Pourquoi un appel général à la paix ne répond-il pas à toutes les difficultés soulevées par Bergson ?",
+    "Les conflits ont aussi des conditions institutionnelles, économiques et matérielles. Le philosophe demande de travailler sur ces conditions et sur la clôture des groupes, sans faire d’aucune institution une garantie absolue."
+  ],
+  [
+    "5 · Dichotomie et double frénésie",
+    "Quelle est la différence entre ces deux régularités ?",
+    "La dichotomie désigne la séparation de directions jusque-là impliquées dans une tendance indivisée. La double frénésie désigne leur développement séparé, chacune pouvant être poussée au-delà de la modération. Elles n’imposent pas un calendrier fatal."
+  ],
+  [
+    "6 · Réutiliser les acquis",
+    "Un retour à la simplicité exige-t-il de détruire toutes les ressources techniques acquises ?",
+    "Non. L’alternance décrite par Bergson peut reprendre certains acquis dans une direction différente. Simplifier les fins et les usages n’équivaut donc pas à revenir à un stade matériel antérieur."
+  ],
+  [
+    "7 · Puissance et liberté",
+    "Pourquoi un système technique qui gagne beaucoup en efficacité ne libère-t-il pas nécessairement les personnes qui l'utilisent ?",
+    "La liberté dépend de la destination donnée au gain de capacité, du temps effectivement libéré et de la possibilité d’exercer une initiative. L’efficacité ne répond pas à elle seule à ces questions."
+  ],
+  [
+    "8 · Le supplément d'âme",
+    "Quelle contradiction Bergson cherche-t-il à rendre visible par cette image ?",
+    "L’échelle des effets produits par l’outillage humain peut croître sans transformation équivalente des dispositions morales qui orientent son usage. La réponse concerne les finalités et les formes de vie, non un accroissement numérique de l’âme."
+  ],
+  [
+    "9 · Revenir sur l'œuvre entière",
+    "Peut-on déduire une morale juste d'une religion protectrice, ou une société ouverte d'une technique plus puissante ?",
+    "Non. Les mécanismes de conservation, l’amour créateur, leurs traductions institutionnelles et les moyens matériels sont reliés mais distincts. Il faut examiner leur orientation et la manière dont ils composent réellement."
+  ]
+];
+  function bergsonMechanicsPanel(){
+    const base=bergsonCorpus[6][6]+'/Chapitre_IV';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-mechanics-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre IV · Alcan, 1937</a></p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-mechanics-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const politics=table('Deux orientations politiques · modèles limites du chapitre IV',['Dimension','Clôture','Ouverture en pratique'],[['Appartenance','Solidarité prioritaire envers les siens','Droits qui ne se limitent pas à l’appartenance'],['Normes','Autorité, hiérarchie, fixité','Liberté et égalité orientées par la fraternité'],['Institution','Maintenir la cohésion','Transmettre des acquisitions tout en restant susceptible de réforme'],['Rapport aux autres groupes','Défiance et conflit possibles','Connaissance réciproque, arbitrage et coopération']],'data-a1-bergson-mechanics-politics');
+    const laws=table('Deux régularités des tendances · pas de fatalité historique',['Moment','Mécanisme','Ce qui ne s’en déduit pas'],[['Dichotomie','La croissance d’une tendance indivisée produit des directions distinctes','Elles n’étaient pas nécessairement séparées avant la différenciation'],['Double frénésie','Chaque direction, séparée, peut perdre la modération procurée par l’autre','Aucun calendrier inéluctable'],['Reprise avec acquis','Une orientation négligée peut réutiliser les acquisitions de l’autre','Le retour n’est pas identique au point de départ']],'data-a1-bergson-mechanics-law');
+    const scales=table('Mécanique et mystique · évaluer la destination des capacités',['Dimension','Puissance accrue','Transformation à examiner'],[['Outils','Économie d’effort et puissance disponible','Qui bénéficie réellement du temps libéré ?'],['Organisation','Production et coordination à grande échelle','Quels besoins sont satisfaits et à quelles conditions ?'],['Rapports sociaux','Capacité de transformer les conditions de vie','Plus grande autonomie ou dépendance renforcée ?'],['Finalité','Un corps collectif élargi','Une orientation morale capable de décider de ses usages']],'data-a1-bergson-mechanics-scale');
+    return '<div data-a1-bergson-mechanics><h4>Suivre les arguments · quarante-deux moments</h4><p>Le dernier chapitre reprend la distinction du clos et de l’ouvert pour examiner ses conséquences politiques, historiques et techniques. Les sept groupes et les moments constituent une lecture éditoriale suivant le sommaire de 1937.</p>'+bergsonMechanicsGroups.map(group).join('')+politics+laws+scales+'<h4>Ateliers d’appropriation</h4>'+bergsonMechanicsLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-mechanics-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1937, p. 287–343</a>, passages structurants consultés. Le contexte est celui de 1932 ; les propositions démographiques coercitives, les conjectures biologiques, nutritionnelles ou parapsychologiques ne sont ni des recommandations ni des savoirs établis. La critique de Nietzsche et les rapprochements avec Rousseau, Kant et les écoles antiques restent à collationner dans leurs textes.</p></div>';
+  }
+  function bergsonSourcesSynthesis(table,ext){
+    const overview=table('Bilan de l’œuvre · 153 moments et 35 ateliers',['Chapitre','Geste philosophique','Moments','Ateliers'],[['I','Expliquer la force de la pression sociale et de l’aspiration, sans confondre motivation et justice.','33','8'],['II','Comprendre la fonction conservatrice de la fabulation, sans faire de son efficacité une vérité.','42','9'],['III','Distinguer l’ouverture créatrice et son expression, puis examiner le statut des expériences mystiques.','36','9'],['IV','Interroger la traduction institutionnelle et matérielle de l’ouverture, sans sujet ni fin prédéterminés.','42','9']],'data-a1-bergson-sources-synthesis');
+    const links=table('Quatre fils pour relire les Deux Sources',['Fil directeur','Parcours de lecture','À retenir'],[['Conservation et création','I obligation → II fabulation → III amour → IV institutions','Différence de nature ; les réalisations effectives mêlent les sources.'],['Intelligence et action','I force morale → II contrepoids → III volonté → IV technique','L’intelligence est une puissance d’action ; ses moyens ne définissent pas seuls ses fins.'],['Méthode et vérité','II fonction ≠ validité → III recoupement → IV nature et acquis','Une hypothèse doit rester proportionnée aux observations qui la soutiennent.'],['Temporalité de l’ouverture','I aspiration → III transmission → IV invention et reprise','Une acquisition n’est pas définitive : elle appelle de nouvelles créations.']],'data-a1-bergson-sources-thread');
+    return '<div data-a1-bergson-sources-bilan><h4>Relire l’ensemble de l’œuvre</h4>'+overview+links+'<p>La cohérence de l’œuvre ne tient pas à une opposition simpliste entre un monde matériel et un monde spirituel : Bergson cherche comment une vie se conserve et comment ses capacités peuvent être reprises dans une autre direction. <b>Lire ensuite :</b> '+ext('Chapitre_IV','Mécanique et mystique · Alcan, 1937')+' ; revenir à L’Évolution créatrice II–IV pour les tendances divergentes et à Matière et mémoire pour l’action et la durée. Le raccord aux ouvrages publiés de Deleuze reste à vérifier.</p></div>';
+  }
+
   function bergsonSourcesPanel(){
     const base=bergsonCorpus[6][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():r[0]==='II'?bergsonStaticPanel():r[0]==='III'?bergsonDynamicPanel():'')+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Chapitres I–III approfondis en 111 moments et 26 ateliers ; chapitre IV à approfondir. La carte et les repères thématiques sont éditoriaux.</p></div>';
+    return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesSynthesis(table,ext)+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():r[0]==='II'?bergsonStaticPanel():r[0]==='III'?bergsonDynamicPanel():bergsonMechanicsPanel())+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Les quatre chapitres sont approfondis en 153 moments et 35 ateliers ; couverture de l’architecture argumentative, non annotation exhaustive de chaque paragraphe. La carte et les repères thématiques sont éditoriaux.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -9395,7 +9832,17 @@
     ["Les Deux Sources de la morale et de la religion","Amour créateur","L’amour compris comme source d’invention et d’ouverture.","Le philosophe reprend l’expérience mystique et propose d’y lire une puissance créatrice plutôt qu’un sentiment limité à un objet. Cette interprétation métaphysique demeure distincte du témoignage.","III"],
     ["Les Deux Sources de la morale et de la religion","Recoupement","Le renforcement mutuel de lignes d’observation distinctes.","Bergson espère obtenir des résultats progressivement plus solides en croisant des expériences qui se complètent. La convergence n’assure pas une certitude si les voies partagent les mêmes hypothèses.","III"],
     ["Les Deux Sources de la morale et de la religion","Optimisme empirique","La reconnaissance expérimentale de l’attachement à la vie et de la possibilité de la joie.","Bergson refuse de déduire d’une définition préalable de Dieu que le mal serait un moindre bien. Le fait qu’une joie soit possible n’atténue pas la réalité des souffrances.","III"],
-    ["Les Deux Sources de la morale et de la religion","Survie","La prolongation éventuelle de l’existence de l’âme au-delà de la vie corporelle.","Bergson trouve des présomptions dans sa conception de la mémoire et dans l’expérience mystique, mais laisse les conditions, la durée et le raccord des deux expériences ouverts. Il ne s’agit pas d’une preuve scientifique.","III"]
+    ["Les Deux Sources de la morale et de la religion","Survie","La prolongation éventuelle de l’existence de l’âme au-delà de la vie corporelle.","Bergson trouve des présomptions dans sa conception de la mémoire et dans l’expérience mystique, mais laisse les conditions, la durée et le raccord des deux expériences ouverts. Il ne s’agit pas d’une preuve scientifique.","III"],
+    ["Les Deux Sources de la morale et de la religion","Dimorphisme psychique","Deux tendances à commander et à obéir situées dans une même personne.","Le chapitre IV refuse d'en faire deux espèces humaines irréductibles. Ce schéma politique historique ne justifie aucune hiérarchie naturelle et n'épuise pas la philosophie de Nietzsche.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Démocratie","Une direction politique qui dépasse en intention la clôture sociale.","Bergson met en rapport droits, devoirs, liberté, égalité et fraternité. Une institution démocratique concrète reste une réalisation partielle et peut être fermée sous certains rapports.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Fraternité","L'orientation qui articule liberté et égalité.","Bergson relie la fraternité à l'amour capable de transformer la solidarité au-delà des frontières du groupe. Elle ne se réduit ni à un sentiment local ni à l'inscription abstraite d'un droit.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Patriotisme","Un attachement commun susceptible de soutenir la cohésion d'une grande collectivité.","Le texte oppose cette force interne au seul maintien contraint d'un ensemble politique. L'attachement à une patrie ne se confond cependant pas avec l'ouverture universelle.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Loi de dichotomie","Réalisation par dissociation de tendances impliquées dans une unité primitive.","Les directions deviennent distinctes en se développant. Dans l'histoire humaine, une tendance peut ensuite reprendre les acquisitions réalisées dans l'autre direction ; aucune succession n'est prédéterminée.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Loi de double frénésie","L'élan excessif de tendances une fois séparées.","Privées de leur modération mutuelle, des tendances complémentaires peuvent se développer jusqu'à des excès et susciter une réaction opposée. Bergson prend soin de ne pas faire de cette régularité une fatalité historique.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Machinisme","Le développement de l'outillage qui étend la puissance humaine.","Bergson distingue l'invention, sa rencontre avec la science et son orientation par les besoins et l'organisation collective. Un accroissement d'efficacité ne garantit pas la libération de tous.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Supplément d’âme","Une transformation morale à la mesure d'une puissance technique accrue.","L'image du corps agrandi souligne la disproportion entre les moyens d'action produits par l'outillage et les dispositions qui les orientent. Elle invite à interroger les fins, pas à postuler une quantité mesurable d'âme.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Simplicité","Une réduction possible de la dépendance au superflu par réorientation des acquis.","Le retour envisagé ne serait pas une répétition du passé : les capacités acquises peuvent recevoir de nouveaux usages. Le texte en fait une possibilité liée à une décision humaine.","IV"],
+    ["Les Deux Sources de la morale et de la religion","Mécanique et mystique","La complémentarité de moyens matériels et d'une orientation créatrice.","L'ouverture sociale demande des conditions matérielles propices ; la puissance technique demande une direction morale. Leur rencontre est un problème pratique et non une déduction automatique.","IV"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
