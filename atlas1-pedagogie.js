@@ -6073,7 +6073,7 @@
     "Comment la vie produit-elle de la nouveauté irréductible à un programme ?",
     "Durée, élan vital, divergence, instinct, intelligence",
     "Le Bergsonisme V",
-    "Carte-mère · chapitres I–III approfondis (73 moments)",
+    "Carte-mère · 4 chapitres approfondis (110 moments)",
     "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice"
   ],
   [
@@ -7693,11 +7693,361 @@
     const ordres=table('Deux formes d’ordre · non deux substances',['Dimension','Vital (dit voulu)','Géométrique (automatique)'],[['Direction','Tension et création','Détente et extériorisation'],['Caractère','Nouveauté en cours de formation','Détermination des rapports'],['Généralité','Genres et continuité des lignées','Lois et répétitions'],['Exemple','Création d’une œuvre','Propriétés d’une figure'],['Désordre relatif','Ordre automatique là où l’on attend le vital','Ordre voulu là où l’on attend le mécanisme']],'data-a1-bergson-genesis-ordre');
     return '<div data-a1-bergson-genesis><h4>Suivre les arguments · trente moments</h4><p>Le problème de la connaissance devient génétique : comment l’intelligence et la matière ont-elles acquis des formes qui s’accordent ? Les quatre groupes suivent les articulations du sommaire de 1908 ; les moments, exemples et tableaux sont des outils éditoriaux.</p>'+group('III.1–6 · La méthode : théorie de la vie et théorie de la connaissance',0,6)+group('III.7–14 · Genèse de la matérialité et de l’intelligence',6,14)+accords+group('III.15–21 · Deux formes d’ordre et faux problème du désordre',14,21)+ordres+group('III.22–30 · Création, évolution, individuation et liberté',21,30)+'<h4>Ateliers d’appropriation</h4>'+bergsonEvolutionGenesisLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-genesis-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontations à éprouver</h4><p>Bergson revendique une quatrième voie après la critique de Kant : expliquer la forme commune par une genèse. Le Bergsonisme I et V reprend, dans un autre dispositif conceptuel, la critique des faux problèmes et la différenciation. Le rapprochement avec l’individuation de Simondon et la critique de la généralité abstraite est une piste, non une identité doctrinale. Le texte de Matière et mémoire IV permet de revenir sur la tension, l’extension et la solidarité du corps et de l’esprit.</p><div class="a1matrix-links">'+bergsonLink('author-kant','Kant')+bergsonLink('work-kant','La philosophie critique de Kant')+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('route-difference','Route · Différence')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1908, p. 203–294</a>. Passages structurants des quatre articulations consultés ; pas de collation exhaustive. Les interprétations cosmologiques, biologiques et de la thermodynamique sont historiquement situées ; les raccords avec les autres auteurs ne remplacent pas la confrontation à leurs textes.</p></div>';
   }
+  const bergsonEvolutionCinemaUnits=[
+  [
+    "IV.1",
+    "Deux illusions issues de l’action",
+    "p. 295 sqq. · ouverture",
+    "L’intelligence isole des états utiles à l’action et représente les objets désirés sous la forme de leur absence. L’erreur métaphysique consiste à traiter ces procédés pratiques comme la structure première du réel : faire dériver le mouvement de l’immobile et l’être du néant.",
+    "Un plan de travail commence par le manque à combler et les étapes à atteindre.",
+    "Les deux procédés sont nécessaires à l’action ; Bergson conteste leur absolutisation, pas leur utilité."
+  ],
+  [
+    "IV.2",
+    "Pourquoi le néant rend l’existence mystérieuse",
+    "p. 295 sqq. · l’être et le rien",
+    "Si l’on suppose que l’existence se superpose à un vide primordial, on demande pourquoi elle a dû le remplir. L’explication par une nécessité logique semble alors séduisante, mais retire à la durée son efficacité.",
+    "Le cercle démontré en géométrie n’a pas le même mode d’existence que le cercle que l’on dessine effectivement.",
+    "Le problème n’est pas résolu par une théorie physique de l’origine de l’univers ; Bergson analyse la représentation préalable du rien."
+  ],
+  [
+    "IV.3",
+    "Imaginer la disparition de tout",
+    "p. 295 sqq. · image du néant",
+    "La tentative d’imaginer l’abolition du monde extérieur maintient une conscience de cette abolition ; celle d’abolir la conscience maintient un point de vue implicite sur sa disparition. L’imagination alterne ainsi entre deux absences relatives.",
+    "Imaginer une salle vide, c’est encore imaginer une salle, un espace et un regard.",
+    "Il ne s’agit pas de nier l’inconscience, la disparition ou la mort ; il s’agit de l’impossibilité de donner une image du néant absolu."
+  ],
+  [
+    "IV.4",
+    "Le néant est-il concevable par abstraction ?",
+    "p. 295 sqq. · limite de l’opération",
+    "Bergson distingue la possibilité de nier chaque chose de celle de nier le tout simultanément. Si chaque suppression suppose un remplacement, l’extension de l’opération au tout détruit sa propre condition.",
+    "Retirer successivement les éléments d’une scène laisse toujours une scène ou l’idée d’un remplacement.",
+    "La critique porte sur la cohérence de l’opération conçue, et non sur la seule incapacité à produire une image mentale."
+  ],
+  [
+    "IV.5",
+    "La substitution et la préférence",
+    "p. 295 sqq. · néant partiel",
+    "L’absence d’un objet est éprouvée lorsqu’un état présent ne correspond pas au souvenir, au désir ou à l’attente. La disparition implique un changement effectif et une attention sélective portée à ce qui a été remplacé.",
+    "Une pièce sans chaise est vide pour qui cherche où s’asseoir, mais demeure remplie de réalités.",
+    "L’absence relative est significative ; elle n’est pas une perception directe d’un rien indépendant."
+  ],
+  [
+    "IV.6",
+    "Le jugement négatif",
+    "p. 295 sqq. · négation et affirmation",
+    "La négation vise une affirmation possible, qu’elle invite à corriger. Elle suppose une réalité de remplacement sans toujours la décrire. Bergson souligne le rôle pédagogique et social de ce jugement.",
+    "Dire que la table n’est pas blanche corrige une croyance ; cela n’indique pas nécessairement sa couleur.",
+    "C’est une analyse pragmatique et philosophique de la négation, non une abolition de la négation dans la logique formelle."
+  ],
+  [
+    "IV.7",
+    "Dissoudre le faux problème",
+    "p. 295–322 · résultat de la critique",
+    "L’idée du rien absolu implique selon Bergson l’ensemble des réalités que l’esprit remplace ou écarte, augmenté d’un mouvement négatif de son attention. Elle ne constitue donc pas une réalité plus pauvre et antérieure à l’être.",
+    "La question de ce qui manquait dans un endroit peut être sensée ; celle d’un manque sans aucune réalité, aucun terme et aucune attente change de statut.",
+    "Bergson vise le présupposé du néant absolu dans une certaine question métaphysique. Cela ne rend pas illégitimes toutes les questions sur l’existence ou la contingence."
+  ],
+  [
+    "IV.8",
+    "L’action vise des résultats",
+    "p. 323 sqq. · intelligence pratique",
+    "Notre activité est dirigée vers des fins ; l’attention privilégie les résultats et ne saisit que partiellement le mouvement qui les effectue. L’intelligence découpe donc le réel suivant ses prises possibles.",
+    "Pour atteindre un objet, on vise son emplacement plutôt que de représenter toutes les contractions musculaires.",
+    "Une intention n’est pas le mouvement concret qu’elle contribue à organiser."
+  ],
+  [
+    "IV.9",
+    "Qualités, formes et actes",
+    "p. 323 sqq. · trois découpages",
+    "Bergson distingue la concentration de variations sensibles en qualités, la stabilisation d’une évolution en forme et l’identification d’un mouvement par son résultat. Ces trois représentations isolent des aspects d’un changement.",
+    "Une teinte, la forme d’un organisme et le geste de saisir constituent trois manières différentes de décrire un processus.",
+    "Les qualités sensibles ne sont pas simplement déclarées illusoires ; leur stabilité ne doit pas être prise pour toute leur réalité."
+  ],
+  [
+    "IV.10",
+    "Le langage et le devenir en général",
+    "p. 323 sqq. · adjectifs, substantifs, verbes",
+    "Le langage fixe des qualités, des choses et des actes. Lorsque nous ajoutons à des états une notion indéterminée du devenir, les différences singulières entre changements risquent de disparaître.",
+    "Grandir, changer de couleur et se déplacer ne sont pas une seule transition portant trois étiquettes.",
+    "Bergson ne condamne pas tout langage ; il en analyse ici la tendance à stabiliser ce qui change."
+  ],
+  [
+    "IV.11",
+    "L’artifice du cinématographe",
+    "p. 323 sqq. · images et mouvement de l’appareil",
+    "Des vues immobiles ne se meuvent pas par simple juxtaposition. La projection leur confère une succession par un mouvement qui appartient au dispositif. Pour Bergson, cette opération figure notre manière de recomposer le devenir à partir de coupes.",
+    "Une bande de photogrammes à l’arrêt et sa projection n’offrent pas la même expérience.",
+    "Cette analogie avec l’appareil de 1907 vise la connaissance ordinaire ; elle ne constitue pas une théorie exhaustive de la perception cinématographique."
+  ],
+  [
+    "IV.12",
+    "La répétition indéfinie du découpage",
+    "p. 323 sqq. · limite de la recomposition",
+    "Multiplier les vues entre deux états permet d’affiner la description mais ne transforme aucune vue stable en la transition même. Bergson invite à inverser la démarche : suivre le mouvement avant d’en distinguer les coupes possibles.",
+    "Une série de photographies d’une croissance peut être toujours plus détaillée sans être cette croissance.",
+    "Cette critique ne vise pas la validité mathématique des limites ou des mesures, mais l’identification ontologique de la mobilité à ses représentations."
+  ],
+  [
+    "IV.13",
+    "Zénon et l'indivisibilité du mouvement",
+    "p. 323 sqq. · flèche et Achille",
+    "Les paradoxes font apparaître, dans la lecture de Bergson, l’erreur consistant à attribuer au mouvement la divisibilité indéfinie de la trajectoire parcourue. Un mouvement continu peut être fractionné en mouvements par de véritables arrêts, non par simple projection de points.",
+    "Distinguer le trait laissé par un geste et son exécution.",
+    "Il ne s’agit pas de nier qu’un mouvement occupe une durée ou possède des positions mesurables ; renvoi à Matière et mémoire IV."
+  ],
+  [
+    "IV.14",
+    "Le devenir plutôt que les états",
+    "p. 323–338 · changement évolutif",
+    "Une croissance n’est pas une addition d’enfance, de maturité et de vieillesse comme choses séparées. Ces désignations sont des coupes dans la transition, dont l’acte continu possède une réalité propre.",
+    "La transformation d’une voix à l’adolescence n’est pas produite par une juxtaposition de timbres déjà définis.",
+    "Le devenir n’est pas une abstraction vide ajoutée aux formes ; il est singulier et se différencie."
+  ],
+  [
+    "IV.15",
+    "Élée et la philosophie des formes",
+    "p. 339 sqq. · histoire des systèmes",
+    "Bergson interprète l’éléatisme et la philosophie des Idées comme deux réponses à la difficulté d’exprimer le changement : nier le devenir ou chercher sous lui une réalité intelligible immuable.",
+    "Prendre une image stable d’un arbre pour sa forme essentielle fait passer le processus au second plan.",
+    "Cette généalogie est le schème critique de Bergson, pas une histoire exhaustive de Parménide, Platon ou Aristote."
+  ],
+  [
+    "IV.16",
+    "Eidos : qualité, essence, but",
+    "p. 339 sqq. · formes et langage",
+    "Bergson lit le terme eidos à partir de trois coupes stables : qualité, forme et fin de l’action. Il y voit le prolongement philosophique des habitudes de l’intelligence.",
+    "Une forme moyenne peut servir à identifier un objet pendant sa transformation.",
+    "Cette interprétation fonctionnelle n’épuise pas le sens grec du mot ni ses usages chez Platon et Aristote."
+  ],
+  [
+    "IV.17",
+    "Le changement pensé comme diminution",
+    "p. 339 sqq. · immuable et devenir",
+    "Si les formes éternelles constituent toute la réalité positive, le changement s’explique par ce qui manquerait à leur perfection. Bergson renverse cette hiérarchie : les formes fixes résultent d’une extraction à partir d’un devenir plus riche.",
+    "Le dessin d’une trajectoire abstrait certains aspects de son accomplissement ; il n’en est pas la source.",
+    "L’analyse critique du non-être et de la matière antiques est attribuée à Bergson, non proposée comme une définition neutre de ces doctrines."
+  ],
+  [
+    "IV.18",
+    "Temps et éternité selon la philosophie des Idées",
+    "p. 339 sqq. · durée et dégradation",
+    "Dans la reconstruction de Bergson, une philosophie qui part de l’immutabilité pense le temps comme dispersion ou insuffisance de l’éternité. Pour sa propre philosophie, la durée possède au contraire une réalité positive.",
+    "L’œuvre en cours ne vaut pas moins que sa forme achevée du seul fait qu’elle est en train de changer.",
+    "Il faut confronter cette lecture aux textes antiques pour juger de ses limites."
+  ],
+  [
+    "IV.19",
+    "Le premier moteur et la causalité",
+    "p. 339–355 · Aristote et Plotin",
+    "Bergson rapporte les images de l’attraction et de la procession à une métaphysique de degrés de perfection dérivant d’un principe immobile. Il met ainsi en évidence le danger d’expliquer la mobilité par un principe qui ne dure pas.",
+    "Une représentation d’un sommet et de ses degrés de diminution présuppose déjà le principe qui organise ces degrés.",
+    "Le premier moteur aristotélicien, la procession plotinienne et la causalité bergsonienne ne sont pas des doctrines équivalentes."
+  ],
+  [
+    "IV.20",
+    "Deux sciences et deux types de coupes",
+    "p. 356 sqq. · science antique et moderne",
+    "Bergson oppose les moments remarquables qui caractérisent globalement un phénomène aux instants quelconques que la science moderne traite comme équivalents dans la mesure du temps. Le mécanisme de découpage demeure, mais sa précision change.",
+    "Une pose caractéristique d’un galop se distingue d’un relevé à intervalles réguliers.",
+    "C’est une distinction méthodologique de Bergson ; elle ne décrit pas uniformément toutes les sciences anciennes et modernes."
+  ],
+  [
+    "IV.21",
+    "Galilée, Kepler et le temps variable",
+    "p. 356 sqq. · lois et mesure",
+    "La science moderne cherche des relations entre des grandeurs variables à tout moment d’un processus, non seulement des formes culminantes. Bergson y voit une transformation majeure, des concepts statiques vers les lois dynamiques.",
+    "La position d’un mobile peut être rapportée à n’importe quel instant du parcours plutôt qu’à son départ et à son arrivée seuls.",
+    "La mesure n’est pas une erreur. La question est de savoir si les relations mesurées épuisent la durée concrète."
+  ],
+  [
+    "IV.22",
+    "Mesurer le temps et éprouver la durée",
+    "p. 356 sqq. · simultanéités",
+    "Le temps mesuré est rapporté à une succession de repères et de correspondances entre événements. Bergson compare cette opération avec le sentiment qualitatif de l’écoulement qui ne se donne pas comme une suite de points.",
+    "Deux expériences de même longueur mesurée ont parfois une texture vécue différente.",
+    "Le temps physique ne se résume pas à un temps subjectif ; ce contraste n’est pas une réfutation des théories physiques contemporaines."
+  ],
+  [
+    "IV.23",
+    "Le temps de l’invention",
+    "p. 356 sqq. · irréversibilité et nouveauté",
+    "Bergson oppose la vitesse variable d’une recomposition à une création dont la durée appartient à ce qu’elle fait advenir. Il refuse de traiter l’avenir déjà créé comme s’il était donné avant sa création.",
+    "Assembler un puzzle reproduit un dessin qui existe ; peindre un tableau implique l’élaboration de sa forme.",
+    "Cela ne signifie pas que toute attente ou toute lenteur soit créatrice, ni que tout phénomène soit imprévisible."
+  ],
+  [
+    "IV.24",
+    "La complémentarité de deux connaissances",
+    "p. 356–372 · science et métaphysique",
+    "Une connaissance précise les états, leurs relations et nos possibilités d’action ; l’autre cherche à suivre leur genèse dans le devenir. Bergson propose une métaphysique de la durée qui complète la science au lieu de systématiser ses résultats au-delà de son domaine.",
+    "Un relevé quantifié et une description de la transformation vécue peuvent répondre à des questions distinctes.",
+    "Il s’agit de la division de tâches bergsonienne, non d’une prescription méthodologique contraignante pour toutes les sciences actuelles."
+  ],
+  [
+    "IV.25",
+    "Les deux directions de Descartes",
+    "p. 373 sqq. · mécanisme et liberté",
+    "Bergson voit chez Descartes une hésitation entre la généralisation des explications mécaniques et la reconnaissance d’une durée réelle associée à la liberté et à la création continuée. Il envisage une voie où le mécanisme serait méthode plutôt que doctrine totale.",
+    "Expliquer un système par ses mécanismes ne force pas à considérer l’univers entier comme intégralement donné.",
+    "La création continuée cartésienne et la création continue bergsonienne ne doivent pas être identifiées."
+  ],
+  [
+    "IV.26",
+    "De la méthode au système métaphysique",
+    "p. 373 sqq. · métaphysique moderne",
+    "L’universalisation de la physique mathématique suppose une connaissance intégralement achevée. Dans la reconstruction de Bergson, le monde en vient alors à être pensé comme une totalité donnée dans l’éternité.",
+    "Un modèle prédictif qui réussit dans un domaine n’établit pas à lui seul que toute réalité relève du même type de détermination.",
+    "La critique vise l’extrapolation métaphysique de la méthode mécanique, non l’usage scientifique de lois."
+  ],
+  [
+    "IV.27",
+    "Spinoza : l’éternité et les attributs",
+    "p. 373 sqq. · critique du tout donné",
+    "Bergson lit le parallélisme de la pensée et de l’étendue comme l’expression d’une totalité unique dont ces attributs sont deux expressions irréductibles. Il conteste l’idée que l’efficacité créatrice du temps se réduise à leur déploiement.",
+    "Deux registres peuvent exprimer une même réalité sans que l’un soit causalement dérivé de l’autre.",
+    "Le parallélisme spinoziste et la nécessité de l’immanence doivent être étudiés dans l’Éthique ; la lecture polémique bergsonienne ne remplace pas ce dossier."
+  ],
+  [
+    "IV.28",
+    "Leibniz : les vues sur le tout",
+    "p. 373 sqq. · monades et harmonie",
+    "Bergson interprète les monades comme des perspectives singulières exprimant un ensemble harmonique, et critique la préexistence logique du devenir dans une totalité connue. Il distingue la solution leibnizienne de celle de Spinoza.",
+    "Des perspectives sur un objet peuvent varier sans que leur ensemble soit lui-même un objet créé par leur addition.",
+    "La monadologie, l’harmonie et la contingence leibniziennes ne se réduisent pas à un déterminisme mécanique simple."
+  ],
+  [
+    "IV.29",
+    "Le parallélisme n’est pas donné par les faits",
+    "p. 373–383 · cerveau et conscience",
+    "Bergson conteste le passage de la solidarité entre vie cérébrale et vie consciente à leur équivalence intégrale. Il rattache cette extension au cadre métaphysique issu du mécanisme moderne.",
+    "Deux processus fortement liés ne sont pas nécessairement décrits de manière intégralement équivalente.",
+    "La thèse d’une conscience non réductible au cerveau relève de la métaphysique bergsonienne ; le passage ne constitue pas un résultat neuroscientifique actuel."
+  ],
+  [
+    "IV.30",
+    "Le geste critique de Kant",
+    "p. 384 sqq. · conditions de la connaissance",
+    "Selon Bergson, Kant réduit les prétentions dogmatiques des systèmes antérieurs tout en maintenant un accord universel des formes de l’expérience avec la science. Il distingue la matière et la forme de la connaissance.",
+    "La question se déplace : des propriétés d’un monde absolument connu vers les conditions auxquelles il est connaissable.",
+    "La critique kantienne n’est pas un simple scepticisme ; le compte rendu du chapitre exprime la lecture de Bergson."
+  ],
+  [
+    "IV.31",
+    "L’extension de l’intuition",
+    "p. 384 sqq. · deux directions",
+    "Bergson propose de distinguer deux directions de l’expérience : celle adaptée à l’intelligence et à la matérialité, celle qui remonte vers la durée et la création. Il revendique une intuition supra-intellectuelle de la seconde.",
+    "On peut décrire une action en positionnant ses étapes ou essayer de saisir de l’intérieur le processus qui les fait naître.",
+    "Cette intuition n'est pas une connaissance intemporelle ni une révélation ; son accès à l’absolu est la thèse philosophique à examiner."
+  ],
+  [
+    "IV.32",
+    "La durée entre les deux abstractions",
+    "p. 384 sqq. · objection au temps spatialisé et à l’intemporel",
+    "Bergson refuse de limiter la connaissance à l’alternative entre une durée réduite à des moments juxtaposés et une réalité purement intemporelle. Il pose une durée substantielle, susceptible d’être connue de l’intérieur.",
+    "Une histoire vécue ne se réduit ni à une chronologie ni à une essence éternelle.",
+    "Cette opposition ne suppose pas que toute connaissance de la durée soit immédiate, complète ou infaillible."
+  ],
+  [
+    "IV.33",
+    "L’expérience contre la construction totale",
+    "p. 384–391 · après Kant",
+    "Bergson reproche à certains systèmes post-kantiens de réintroduire la nouveauté comme degrés d’un principe déjà constitué. Il demande une expérience remaniée qui suive les singularités plutôt qu’une méthode de construction a priori.",
+    "Déduire une forme particulière de l’idée globale d’une évolution ne vaut pas encore explication de sa genèse.",
+    "Cette critique générale ne remplace pas l’examen de Fichte, Schelling ou Hegel dans leurs propres œuvres."
+  ],
+  [
+    "IV.34",
+    "La promesse de Spencer",
+    "p. 392 sqq. · évolutionnisme",
+    "Bergson reconnaît la portée du projet de Spencer : rendre compte historiquement du développement conjoint de la matière et de la connaissance. Il lui reproche de reconstruire cette évolution en présupposant ses termes finaux.",
+    "Une mosaïque reproduite avec les fragments de l’image initiale n’explique pas l’invention du dessin.",
+    "Le faux évolutionnisme désigne ici une critique méthodologique de Spencer, pas une remise en cause de l’évolution biologique."
+  ],
+  [
+    "IV.35",
+    "Des fragments d’évolué ne font pas une genèse",
+    "p. 392 sqq. · matière et esprit",
+    "Bergson reproche à Spencer de partir de points matériels déjà constitués et de réflexes spécialisés, puis de les composer en matière visible et en volonté. Leur individualisation suppose déjà les processus d’évolution qu’il veut expliquer.",
+    "Empiler des pièces préfabriquées peut expliquer l’assemblage sans expliquer l’origine et la différenciation des pièces.",
+    "Une recomposition peut être un outil explicatif local ; la critique concerne son attribution d’une portée génétique totale."
+  ],
+  [
+    "IV.36",
+    "Intelligence et faits déjà découpés",
+    "p. 392 sqq. · correspondance de la pensée et de la nature",
+    "Expliquer les rapports intellectuels par les rapports entre faits déjà découpés suppose l’intelligence à l’origine du découpage. Le passage inverse en constitue un miroir. Le véritable problème est leur formation réciproque.",
+    "Pour expliquer l’origine d’une classification, on ne peut partir uniquement d’objets que celle-ci a déjà définis.",
+    "Retour au projet du chapitre III : distinguer la genèse conjointe de l’accord et la description de l’accord constitué."
+  ],
+  [
+    "IV.37",
+    "L’évolution véritable",
+    "p. 392–399 · conclusion",
+    "La philosophie doit se replacer dans le devenir, suivre la formation des différences puis rejoindre leurs produits constitués. Bergson entend ainsi prolonger les sciences sans les confondre avec une métaphysique du tout déjà donné.",
+    "Une compréhension du processus de création permet de retrouver son résultat, tandis que le résultat seul ne contient pas forcément la démarche créatrice.",
+    "Ce dernier moment résume la revendication philosophique de l’œuvre ; il ne constitue pas une explication expérimentale complète de toute l’évolution."
+  ]
+];
+  const bergsonEvolutionCinemaLabs=[
+  [
+    "1 · Les deux illusions",
+    "Quel lien unit la critique du néant et celle de l’immobilité ?",
+    "Les deux procèdent d’habitudes pratiques : l’action vise un manque et un résultat stable. Leur absolutisation transforme une absence relative en néant préalable et une coupe du mouvement en élément constitutif du mouvement."
+  ],
+  [
+    "2 · Négation et substitution",
+    "Dire qu’il n’y a plus de livre sur une table revient-il à apercevoir le néant ?",
+    "Non : on perçoit une autre situation, et le souvenir ou l’attente de l’objet donne son sens à l’absence. Le néant absolu ne se confond pas avec le vide pratique."
+  ],
+  [
+    "3 · Couper un mouvement",
+    "Pourquoi ajouter des milliers de photogrammes entre deux positions ne suffit-il pas à expliquer le mouvement réel selon Bergson ?",
+    "Les photogrammes restent des coupes immobiles ; leur succession est produite par un autre mouvement, celui du dispositif. Il faut distinguer la mobilité d’un acte et sa représentation."
+  ],
+  [
+    "4 · Instants privilégiés et quelconques",
+    "Qu’est-ce qui change avec la physique moderne selon Bergson ?",
+    "Elle ne privilégie plus seulement des formes ou termes essentiels : elle rapporte les variations à des instants quelconques et mesurables. La méthode gagne en précision sans cesser, selon lui, de spatialiser la succession."
+  ],
+  [
+    "5 · Temps mesuré et invention",
+    "Pourquoi le tableau du peintre et le puzzle ne sont-ils pas deux exemples identiques de production ?",
+    "Le puzzle recompose une image donnée, alors que le tableau s’invente à mesure que le peintre agit. Dans la seconde situation, la durée est constitutive de la nouveauté produite."
+  ],
+  [
+    "6 · Du mécanisme à la métaphysique",
+    "Pourquoi Bergson peut-il accepter le mécanisme comme méthode et refuser le mécanisme comme doctrine ?",
+    "La détermination de relations dans des systèmes isolés est une opération scientifique féconde. En déduire que tout devenir est intégralement donné est une affirmation ontologique supplémentaire."
+  ],
+  [
+    "7 · Spencer ou la genèse",
+    "Pourquoi une mosaïque reproduite avec les morceaux d’un dessin n’est-elle pas son évolution ?",
+    "Les fragments supposent déjà l’image et son découpage. Les assembler reconstruit un résultat, mais ne montre pas la production de ce dessin et de ses éléments."
+  ],
+  [
+    "8 · Bergson et Deleuze au cinéma",
+    "Pourquoi la critique des moyens de projection n’interdit-elle pas à Deleuze de parler d’image-mouvement ?",
+    "Bergson mobilise le dispositif pour penser la reconstruction abstraite du devenir. Dans son cours du 10 novembre 1981, Deleuze distingue les conditions techniques de projection et l’expérience d’un mouvement immédiatement perçu : les moyens artificiels ne rendent pas nécessairement leur résultat illusoire. Cette lecture prend également appui sur Matière et mémoire I."
+  ]
+];
+  function bergsonEvolutionCinemaPanel(){
+    const base=bergsonCorpus[3][6]+'/Chapitre_IV';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-cinema-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p><a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Lire le chapitre IV · Alcan, 1908</a></p></div></details>';
+    const group=(title,from,to)=>'<details class="a1kant-extra" data-a1-bergson-cinema-group><summary>'+safe(title)+'</summary>'+bergsonEvolutionCinemaUnits.slice(from,to).map(detail).join('')+'</details>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const illusions=table('Deux illusions et deux renversements',['Habitude pratique','Extrapolation métaphysique','Renversement bergsonien'],[['Repérer un manque','Faire de l’être une addition au néant','Partir de présences et de substitutions'],['Retenir des états','Faire du mouvement une addition d’immobilités','Partir de la transition concrète']],'data-a1-bergson-cinema-illusion');
+    const sciences=table('Le devenir selon deux démarches scientifiques · lecture de Bergson',['Dimension','Antique','Moderne'],[['Coupes','Moments privilégiés','Instants quelconques'],['Objet modèle','Formes et genres','Relations entre grandeurs'],['Temps','Périodes déterminées','Variable divisible'],['Limite commune','Coupes stabilisées','Coupes stabilisées']],'data-a1-bergson-cinema-science');
+    const crossing='<section data-a1-bergson-cinema-source><h4>Bergson et Deleuze · le dispositif et ce qui est perçu</h4><p>Dans L’Évolution créatrice IV, le cinématographe sert d’analogie à une connaissance qui extrait des vues stables, puis les rapporte à un devenir abstrait. Dans sa leçon du 10 novembre 1981, Deleuze distingue les conditions artificielles de production et le mouvement effectivement perçu : le fait que la projection utilise des photogrammes ne signifie pas que le spectateur perçoive d’abord des images immobiles, puis ajoute intellectuellement le mouvement. Deleuze rattache cette relecture de l’image-mouvement à Matière et mémoire I. Il reprend également le contraste des moments privilégiés et des instants quelconques pour éclairer l’analyse moderne du mouvement, notamment à travers Marey.</p><p><a href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · Deleuze, cours du 10 novembre 1981, p. 11</a> · <a href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=17" target="_blank" rel="noopener noreferrer">Instant quelconque, p. 17–18</a>. Transcript Purdue University ; confrontation ciblée, non collation intégrale de Cinéma 1.</p></section>';
+    return '<div data-a1-bergson-cinema><h4>Suivre les arguments · trente-sept moments</h4><p>Les sept groupes correspondent aux grandes articulations du sommaire de 1908. Les moments, exercices et tableaux sont des subdivisions éditoriales.</p>'+illusions+group('IV.1–7 · Existence, néant et négation',0,7)+group('IV.8–14 · Le devenir et le mécanisme cinématographique',7,14)+crossing+group('IV.15–19 · La philosophie des formes',14,19)+group('IV.20–24 · Science moderne et temps',19,24)+sciences+group('IV.25–29 · Descartes, Spinoza et Leibniz',24,29)+group('IV.30–33 · La critique de Kant',29,33)+group('IV.34–37 · Spencer et la genèse véritable',33,37)+'<h4>Ateliers d’appropriation</h4>'+bergsonEvolutionCinemaLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-cinema-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<h4>Confrontations dans Atlas</h4><p>Revenir à Matière et mémoire IV pour la distinction du mouvement et de sa trajectoire ; confronter la critique du tout donné et de la science universelle aux textes de Spinoza, Leibniz et Kant. La critique de leurs systèmes est ici celle de Bergson, et ne tient pas lieu de lecture des auteurs eux-mêmes.</p><div class="a1matrix-links">'+bergsonLink('work-cinema','Cinéma')+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('author-spinoza','Spinoza')+bergsonLink('author-leibniz','Leibniz')+bergsonLink('author-kant','Kant')+'</div><p>Source : <a href="'+safe(base)+'" target="_blank" rel="noopener noreferrer">Alcan 1908, p. 295–399</a>. Passages structurants des sept articulations consultés ; pas de collation exhaustive. Les reconstructions historiques, la théorie de la connaissance et les interprétations scientifiques demeurent des thèses philosophiques situées.</p></div>';
+  }
   function bergsonEvolutionPanel(){
     const base=bergsonCorpus[3][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():r[0]==='II'?bergsonEvolutionDivergencePanel():r[0]==='III'?bergsonEvolutionGenesisPanel():'')+'</div></details>').join('')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Chapitres I–III approfondis en 73 moments ; chapitre IV à approfondir, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
+    return '<div data-a1-bergson-evolution><h4>Carte-mère · de la durée à la création</h4><p>Problème directeur : penser la production du nouveau et expliquer pourquoi l’intelligence, façonnée par les exigences de l’action, peine à saisir le mouvement vivant.</p><p><b>Introduction (i–viii) :</b> théorie de la connaissance et théorie de la vie doivent se soutenir mutuellement. '+ext('Introduction','Lire l’introduction')+'</p>'+table('Les quatre chapitres · Alcan, 1908',['Chapitre','Passage','Pages','Question'],bergsonEvolution.map(r=>r.slice(0,4)),'data-a1-bergson-evolution-map')+bergsonEvolution.map(r=>'<details class="a1kant-extra" data-a1-bergson-evolution-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères du sommaire (reformulés)',['Page de départ','Problème'],bergsonEvolutionRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-evolution-repere')+'<details class="a1kant-extra" data-a1-bergson-evolution-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1908')+'</p>'+(r[0]==='I'?bergsonEvolutionLifePanel():r[0]==='II'?bergsonEvolutionDivergencePanel():r[0]==='III'?bergsonEvolutionGenesisPanel():r[0]==='IV'?bergsonEvolutionCinemaPanel():'')+'</div></details>').join('')+table('Relire le mouvement de l’œuvre',['Chapitre','Moments','Ateliers','Acquis argumentatif'],[['I','19','5','La durée et la production du nouveau'],['II','24','6','Des directions divergentes de la vie à l’intuition'],['III','30','7','La genèse de la matière, de la connaissance et des deux ordres'],['IV','37','8','La critique du néant et de la recomposition du devenir']],'data-a1-bergson-evolution-synthesis')+'<p>Architecture vérifiée à partir du sommaire Alcan 1908 et des ouvertures des chapitres ; les exemples, repères reformulés et questions sont éditoriaux. Quatre chapitres approfondis en 110 moments et 26 ateliers, sans prétention de collation exhaustive.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Le Bergsonisme')+bergsonLink('work-cinema','Cinéma')+bergsonLink('route-difference','Route · Différence')+'</div></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -7729,7 +8079,14 @@
     ["L’Évolution créatrice","Ordre géométrique","Une cohérence de rapports déterminés.","Le second ordre, dit automatique, a pour limite la géométrie. Il se manifeste dans la répétition et la détermination des relations ; il n’est pas une absence d’ordre.","III"],
     ["L’Évolution créatrice","Désordre","L’absence d’un ordre que l’on attendait.","Bergson analyse le désordre relatif comme la rencontre d’un autre ordre que celui attendu. L’absence de tout ordre devient un pseudo-problème dans sa critique, non une réfutation du hasard scientifique.","III"],
     ["L’Évolution créatrice","Individuation","La distinction effective de tendances virtuellement mêlées.","La matière contribue à séparer ce qui se compénètre dans la vie, dont la tendance complémentaire à l’association maintient la continuité. Ne pas assimiler cette thèse à l’individuation simondonienne.","III"],
-    ["L’Évolution créatrice","Création","L’action qui produit du nouveau au cours de son progrès.","Bergson oppose la création comme accroissement réel dans la durée à la juxtaposition de choses supposées déjà données. Les interprétations cosmologiques restent spéculatives.","III"]
+    ["L’Évolution créatrice","Création","L’action qui produit du nouveau au cours de son progrès.","Bergson oppose la création comme accroissement réel dans la durée à la juxtaposition de choses supposées déjà données. Les interprétations cosmologiques restent spéculatives.","III"],
+    ["L’Évolution créatrice","Néant","Une pseudo-idée si elle prétend signifier l’abolition de toute réalité.","Le chapitre IV distingue l’absence relative, issue d’un remplacement et d’une attente, du rien absolu supposé antérieur à l’être. L’analyse vise la présupposition du néant comme état positif.","IV"],
+    ["L’Évolution créatrice","Négation","Un jugement qui corrige une affirmation possible.","Bergson rapporte la négation à une fonction sociale et pédagogique et à l’indication d’un remplacement non spécifié. Il ne s’ensuit pas que la négation soit invalide en logique formelle.","IV"],
+    ["L’Évolution créatrice","Mécanisme cinématographique","Recomposer le changement à partir de vues stabilisées.","L’intelligence utilise des coupes quasi immobiles et un devenir abstrait ; Bergson compare ce procédé au dispositif cinématographique. Distinguer sa critique de la relecture deleuzienne de l’image-mouvement.","IV"],
+    ["L’Évolution créatrice","Devenir","La transition concrète dont les états sont des coupes.","Le devenir est une réalité singulière et productive ; les états et positions peuvent en être distingués, mais leur addition ne le reconstitue pas comme acte.","IV"],
+    ["L’Évolution créatrice","Instant quelconque","Un repère de mesure sans privilège qualitatif préalable.","Bergson distingue la science moderne, qui rapporte les mouvements à des instants quelconques, des moments privilégiés de sa reconstruction de la science antique. Deleuze reprend et transforme ce contraste dans ses cours de cinéma.","IV"],
+    ["L’Évolution créatrice","Faux problème","Une question dont la présupposition mérite d’être dissoute.","L’analyse du néant montre que certaines questions métaphysiques s’appuient sur une pseudo-idée issue des habitudes pratiques. La méthode deleuzienne de critique des problèmes est à distinguer de cette formulation originale.","IV"],
+    ["L’Évolution créatrice","Genèse","Suivre le mouvement qui produit ses termes.","La critique de Spencer oppose la formation concrète de la matière et de la connaissance à la recomposition de résultats déjà découpés. La genèse ne se réduit pas à une reconstruction logique du produit.","IV"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -7747,14 +8104,14 @@
   registerBergsonPrimaryRegimes();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
-    ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma, non une théorie du film déjà exposée par Bergson."],
+    ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","La distinction entre action et survivance engage une lecture ontologique, pas une négation scientifique des mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le monisme du Temps est un résultat de la lecture de Deleuze, à distinguer du dualisme revendiqué par Bergson."],
     ["Devenir et création","L’Évolution créatrice I–IV","La vie met à l’épreuve les modèles d’un avenir déjà contenu dans le donné.","Le Bergsonisme V","La différenciation du virtuel développe une lecture du nouveau ; elle n’est ni un programme évolutif ni une théorie biologique."]
   ];
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; la collation des textes de Deleuze reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p></div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; seul le passage ciblé de la leçon cinéma du 10 novembre 1981 est ici vérifié dans un texte primaire de Deleuze. La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
