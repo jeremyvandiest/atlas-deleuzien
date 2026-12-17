@@ -734,9 +734,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
-  assert.match(await corpusAudit.innerText(),/1 231/);
-  assert.match(await corpusAudit.innerText(),/276/);
-  assert.match(await corpusAudit.innerText(),/355 contextes/);
+  assert.match(await corpusAudit.innerText(),/1 256/);
+  assert.match(await corpusAudit.innerText(),/282/);
+  assert.match(await corpusAudit.innerText(),/363 contextes/);
   assert.ok(await corpusAudit.getByRole('table',{name:'Six dimensions · état et travail restant'}).isVisible());
   await corpusAudit.locator(':scope > summary').click();
   const durationDetails=bergsonCorpus.locator('[data-a1-bergson-original="5"]');
@@ -855,6 +855,39 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. IV')),name),name);
   }
   await durationFour.locator(':scope > summary').click();
+  const durationFive=durationMap.locator('[data-a1-bergson-duration-five]');
+  await durationFive.locator(':scope > summary').click();
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-frame]').count(),5);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-effects]').count(),3);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-calc]').count(),7);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-guard]').count(),4);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-cross]').count(),4);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-group]').count(),5);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-unit]').count(),25);
+  assert.equal(await durationFive.locator('[data-a1-bergson-duration-five-lab]').count(),6);
+  assert.ok(await durationFive.locator('[data-a1-bergson-duration-five-figure]').isVisible());
+  for(const g of await durationFive.locator('[data-a1-bergson-duration-five-group]').all()){
+    assert.equal(await g.locator('[data-a1-bergson-duration-five-unit]').count(),5);
+    await g.locator(':scope > summary').click();
+    const item=g.locator('[data-a1-bergson-duration-five-unit]').last();
+    await item.locator(':scope > summary').click();
+    assert.match(await item.innerText(),/Distinction/);
+    assert.ok(await item.getByRole('link',{name:'Lire le chapitre V · PUF, numérisation UQAC',exact:true}).isVisible());
+    await g.locator(':scope > summary').click();
+  }
+  const clockLab=durationFive.locator('[data-a1-bergson-duration-five-lab]').nth(1);
+  await clockLab.locator(':scope > summary').click();
+  await clockLab.locator('details > summary').click();
+  assert.match(await clockLab.innerText(),/7,5 m au total/);
+  const rodLab=durationFive.locator('[data-a1-bergson-duration-five-lab]').nth(4);
+  await rodLab.locator(':scope > summary').click();
+  await rodLab.locator('details > summary').click();
+  assert.match(await rodLab.innerText(),/2,4 m/);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const name of ["Ligne rigide","Ligne de lumière","Figure de lumière","Horloge lumineuse","Facteur de Lorentz","Effet longitudinal optique","Longueur propre","Mesure et étalon"]){
+    assert.ok(await page.evaluate(n=>!!(GLOSS[n]&&GLOSS_CONTEXTS[n]&&GLOSS_CONTEXTS[n]['Durée et simultanéité']&&GLOSS_CONTEXTS[n]['Durée et simultanéité'].sources.includes('chap. V')),name),name);
+  }
+  await durationFive.locator(':scope > summary').click();
   await durationDetails.locator(':scope > summary').click();
   await bergsonCorpus.locator('[data-a1-bergson-original="0"] > summary').click();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-essay-map]').count(),3);
