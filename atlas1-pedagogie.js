@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Lecture à développer",
+    "Carte-mère · introduction I approfondie (24 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9767,6 +9767,406 @@
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     return '<div data-a1-bergson-sources><h4>Carte-mère · de l’obligation à l’ouverture</h4><p>Problème directeur : comment la vie sociale se conserve-t-elle, et par quelles forces peut-elle se transformer plutôt que simplement se prolonger ?</p>'+table('Les quatre chapitres · Alcan, 1937',['Chapitre','Passage','Pages','Question'],bergsonSourcesMap.map(r=>r.slice(0,4)),'data-a1-bergson-sources-map')+bergsonSourcesSynthesis(table,ext)+bergsonSourcesMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-sources-chapter="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p>'+table('Repères thématiques du sommaire (regroupés et reformulés)',['Passage','Problème'],bergsonSourcesRepers.filter(x=>x[0]===r[0]).map(x=>x.slice(1)),'data-a1-bergson-sources-repere')+'<details class="a1kant-extra" data-a1-bergson-sources-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext('Chapitre_'+r[0],'Lire le chapitre · Alcan, 1937')+'</p>'+(r[0]==='I'?bergsonObligationPanel():r[0]==='II'?bergsonStaticPanel():r[0]==='III'?bergsonDynamicPanel():bergsonMechanicsPanel())+'</div></details>').join('')+'<p>Le sommaire et les ouvertures des quatre chapitres ont été consultés dans l’édition Alcan 1937 (première publication en 1932). Les quatre chapitres sont approfondis en 153 moments et 35 ateliers ; couverture de l’architecture argumentative, non annotation exhaustive de chaque paragraphe. La carte et les repères thématiques sont éditoriaux.</p></div>';
   }
+
+  const bergsonThoughtMap=[
+  [
+    "I",
+    "Introduction (première partie)",
+    "1–23",
+    "Pourquoi la philosophie doit-elle retrouver le temps réel ?",
+    "Comprendre la différence entre le temps que nous mesurons et le devenir que nous vivons.",
+    "Suivre la critique des systèmes, le temps spatialisé, l’évolution créatrice, la possibilité et la logique de rétrospection.",
+    "Examiner les liens entre précision, expérience, liberté et création de concepts ; distinguer la critique métaphysique de la mesure scientifique.",
+    "Essai II–III ; Matière et mémoire IV ; L’Évolution créatrice IV ; Deux Sources IV.",
+    "Un événement imprévisible était-il nécessairement déjà dessiné comme possible ?",
+    "Non. Il faut distinguer l’absence d’obstacle et la préexistence d’une forme positive déjà déterminée.",
+    "24 moments · 6 ateliers",
+    "Introduction_(premi%C3%A8re_partie)"
+  ],
+  [
+    "II",
+    "Introduction (deuxième partie) · De la position des problèmes",
+    "24–98¹",
+    "Comment l’intuition devient-elle une méthode de philosophie ?",
+    "Comprendre qu’une question peut être mal posée par les catégories dont elle hérite.",
+    "Repères à approfondir : durée, intuition, intelligence, clarté, rapports science/métaphysique, langage, idées générales et position des problèmes.",
+    "Distinguer précision conceptuelle, intuition et prétention à une connaissance sans médiation ; confronter la critique de Kant aux textes de Kant.",
+    "Le Bergsonisme I ; Kant : conditions et limites de la connaissance.",
+    "L’intuition bergsonienne suppose-t-elle de sortir du temps ?",
+    "Non. Bergson cherche au contraire à retrouver la durée réelle.",
+    "Orientation · lecture suivie à venir",
+    "Introduction_(deuxi%C3%A8me_partie)"
+  ],
+  [
+    "III",
+    "Le possible et le réel",
+    "99–116",
+    "La réalité réalise-t-elle des possibles déjà constitués ?",
+    "Comparer une réunion prévue à ce que l’ensemble réellement vécu apporte de nouveau.",
+    "Repères à approfondir : création, imprévisibilité, impossibilité négative et projection du possible dans le passé.",
+    "Éprouver le statut du possible mécanique et la différence entre anticipation et genèse créatrice.",
+    "Essai III ; L’Évolution créatrice I et IV ; Le Bergsonisme V.",
+    "Prévoir la liste des éléments d’une scène suffit-il à prévoir son vécu ?",
+    "Non. La forme qualitative du tout peut être neuve.",
+    "Orientation · lecture suivie à venir",
+    "Le_Possible_et_le_r%C3%A9el"
+  ],
+  [
+    "IV",
+    "L’intuition philosophique",
+    "117–142",
+    "Comment remonter d’une doctrine formulée à son geste générateur ?",
+    "Distinguer une liste de thèses et la direction singulière qui les fait naître.",
+    "Repères à approfondir : simplicité de l’intuition, image, expression conceptuelle, lectures de Berkeley et autres philosophes.",
+    "Éviter de réduire une pensée à ses influences ou à un résumé de ses conclusions ; vérifier les reconstructions d’auteurs.",
+    "Dossier Auteur et Œuvres d’Atlas ; Le Bergsonisme I.",
+    "Une doctrine complexe provient-elle nécessairement d’une addition de doctrines antérieures ?",
+    "Non. Bergson invite à retrouver son impulsion propre.",
+    "Orientation · lecture suivie à venir",
+    "L%E2%80%99Intuition_philosophique"
+  ],
+  [
+    "V",
+    "La perception du changement",
+    "143–176",
+    "Comment percevoir le changement sans le reconstruire à partir d’immobilités ?",
+    "Distinguer une expérience qui change et la série d’images fixes par laquelle on la représente.",
+    "Deux conférences : élargissement de la perception ; réalité du changement, mobilité et continuité.",
+    "Examiner la transformation de la perception et le rapport de la philosophie à l’art, sans assimiler vision artistique et preuve scientifique.",
+    "Matière et mémoire IV ; L’Évolution créatrice IV ; Cinéma 1.",
+    "Une succession de descriptions fixes est-elle le changement lui-même ?",
+    "Non. Elle peut en représenter les étapes sans restituer sa continuité.",
+    "Orientation · lecture suivie à venir",
+    "La_Perception_du_changement"
+  ],
+  [
+    "VI",
+    "Introduction à la métaphysique",
+    "177–227",
+    "Que signifie connaître une réalité de l’intérieur plutôt que par ses expressions symboliques ?",
+    "Comparer le mouvement vécu à une série de coordonnées qui en donne une description externe.",
+    "Repères à approfondir : relatif et absolu, analyse et intuition, durée, multiplicité et concepts souples.",
+    "Étudier les conditions et limites de cette opposition, en distinguant les formes de savoir et en tenant compte de la date de l’essai de 1903.",
+    "Essai II ; Le Bergsonisme I ; rapport avec Kant à vérifier.",
+    "Une description exacte de l’extérieur est-elle nécessairement une connaissance qui coïncide avec l’objet ?",
+    "Non. Bergson distingue représentation relative et saisie intuitive.",
+    "Orientation · lecture suivie à venir",
+    "Introduction_%C3%A0_la_m%C3%A9taphysique"
+  ],
+  [
+    "VII",
+    "La philosophie de Claude Bernard",
+    "229–237",
+    "Comment l’idée et l’expérience collaborent-elles dans une recherche ?",
+    "Comprendre qu’une hypothèse doit pouvoir être corrigée par ce qu’elle rencontre.",
+    "Repères à approfondir : méthode expérimentale, découverte, faits, idées et déterminisme de la recherche.",
+    "Confronter l’interprétation de Bergson à l’Introduction à l’étude de la médecine expérimentale ; ne pas assimiler intuition philosophique et preuve de laboratoire.",
+    "L’Évolution créatrice ; Deux Sources III (recoupement).",
+    "Faut-il conserver une hypothèse parce qu’elle était élégante ?",
+    "Non. La recherche doit pouvoir la remodeler ou l’abandonner face aux faits.",
+    "Orientation · lecture suivie à venir",
+    "La_philosophie_de_Claude_Bernard"
+  ],
+  [
+    "VIII",
+    "Sur le pragmatisme de William James · Vérité et réalité",
+    "239–251",
+    "Quel rapport entretiennent la vérité, l’expérience et l’action ?",
+    "Comparer un monde réellement rencontré à la reconstruction simplifiée qu’en fait notre intelligence.",
+    "Repères à approfondir : réalité surabondante, utilité, vérité, expérience et invention.",
+    "Distinguer le pragmatisme de James tel que Bergson le présente et les propres thèses bergsoniennes ; collationner James.",
+    "Introduction I ; Deux Sources II–III ; rapport prospectif au pragmatisme.",
+    "Le pragmatisme revient-il simplement à déclarer vrai ce qui nous arrange ?",
+    "Non. Le texte intervient notamment contre les caricatures de James.",
+    "Orientation · lecture suivie à venir",
+    "Sur_le_pragmatisme_de_William_James"
+  ],
+  [
+    "IX",
+    "La vie et l’œuvre de Ravaisson",
+    "253–291",
+    "Comment une trajectoire philosophique singulière et son rapport à l’art peuvent-ils éclairer la méthode ?",
+    "Suivre le passage d’un parcours biographique à une manière de philosopher.",
+    "Repères à approfondir : rapport à Aristote, habitude, art et spiritualité, originalité de la pensée de Ravaisson.",
+    "Distinguer le témoignage et l’interprétation de Bergson des thèses propres de Ravaisson, dont De l’habitude.",
+    "Essai ; Matière et mémoire ; L’Évolution créatrice ; L’intuition philosophique.",
+    "Un portrait philosophique remplace-t-il les textes de l’auteur présenté ?",
+    "Non. Il ouvre un parcours qui doit revenir aux œuvres originales.",
+    "Orientation · lecture suivie à venir",
+    "La_vie_et_l%E2%80%99%C5%93uvre_de_Ravaisson"
+  ]
+];
+  const bergsonRetroGroups=[
+  [
+    "La précision et le temps réel",
+    [
+      [
+        "I.1",
+        "Précision philosophique",
+        "Ouverture : la précision",
+        "Une explication philosophique doit être ajustée à l’objet singulier ; si un système s'applique aussi bien à des mondes incompatibles, sa généralité ne suffit pas à expliquer celui-ci.",
+        "Une définition abstraite de l'art ne permet pas de comprendre la composition d'un tableau particulier.",
+        "Précision n'est pas accumulation de détails : c'est l'adéquation des distinctions au problème."
+      ],
+      [
+        "I.2",
+        "L'impulsion de Spencer",
+        "Projet initial",
+        "En voulant repenser les principes de la mécanique, Bergson rencontre un temps réel que la reconstruction évolutionniste à partir d'éléments déjà donnés laisse de côté.",
+        "On peut décrire les positions successives d'un organisme sans expliquer la formation d'une organisation nouvelle.",
+        "Ne pas assimiler l’évolutionnisme de Spencer à toute biologie évolutive."
+      ],
+      [
+        "I.3",
+        "Mesurer le temps",
+        "La mesure et la superposition",
+        "La mesure rapporte une grandeur à une unité ; dans le cas du temps, elle compare des repères ou des simultanéités, non des portions du vécu superposées.",
+        "Deux minutes d'attente et deux minutes de conversation peuvent être égales sur la montre et qualitativement différentes.",
+        "La mesure est valide dans son domaine ; elle ne prétend pas nécessairement décrire la durée vécue."
+      ],
+      [
+        "I.4",
+        "Le choix de la science",
+        "Prévision et repères",
+        "Pour prévoir une configuration, on peut retenir des relations régulières et des repères mesurables. Bergson distingue cette tâche du problème métaphysique de la succession réelle.",
+        "Un calcul de trajectoire permet de prévoir une arrivée sans restituer l'expérience du déplacement.",
+        "La critique porte sur l'extension métaphysique de la méthode, non sur la validité des calculs."
+      ],
+      [
+        "I.5",
+        "La durée vécue",
+        "Connaissance intérieure",
+        "L'introspection découvre une succession dont les moments se pénètrent : une modification du tout est autre chose que l'addition d'un état indépendant.",
+        "Une phrase commencée donne un sens nouveau aux mots entendus au fur et à mesure.",
+        "Le vécu n'est pas un assemblage d'atomes psychiques ; il ne s'ensuit pas que toute analyse soit inutile."
+      ],
+      [
+        "I.6",
+        "Le langage et l'action",
+        "Genèse de l'abstraction",
+        "L'intelligence pratique et le langage stabilisent ce qui change, afin de reconnaître des situations et d'agir. L'état nommé n'épuise pas le devenir auquel il renvoie.",
+        "Dire 'je suis inquiet' regroupe sous un mot des variations de tension, d'attente et de pensée.",
+        "Abstraction utile et réification d'une abstraction sont deux opérations différentes."
+      ]
+    ]
+  ],
+  [
+    "Du mouvement à la création",
+    [
+      [
+        "I.7",
+        "Mouvement et positions",
+        "Critique de la spatialisation",
+        "Décomposer l'espace parcouru est possible ; identifier cette décomposition au mouvement qui le parcourt transforme l'acte de se mouvoir en une collection d'immobilités.",
+        "Tracer les points successifs du vol d'un oiseau ne fait pas voler les points.",
+        "La trajectoire est divisible ; le mouvement accompli comme transition n'est pas la somme de positions fixes."
+      ],
+      [
+        "I.8",
+        "Changement et états",
+        "Généralisation",
+        "Comme le mouvement, le changement qualitatif est ramené par l'intelligence à des états stables ; Bergson demande si le changement lui-même peut être saisi sans postuler un support invariable.",
+        "Une humeur se transforme avant qu'on puisse lui donner un nouveau nom.",
+        "Ne pas confondre la stabilité d'une description avec une identité métaphysique du support."
+      ],
+      [
+        "I.9",
+        "Le faux problème de Zénon",
+        "Déplacement du problème",
+        "Les difficultés naissent lorsqu'on suppose que le mobile doit réaliser la division indéfinie de sa trajectoire sous forme d'un ensemble d'étapes indépendantes.",
+        "Diviser un segment en moitiés indéfiniment n'oblige pas le geste qui le parcourt à s'arrêter à chacune.",
+        "Bergson vise une confusion de catégories ; cette lecture ne remplace pas l'analyse mathématique des séries."
+      ],
+      [
+        "I.10",
+        "Le film déjà déroulé en puissance",
+        "Le temps fictif",
+        "Si toute l'histoire d'un devenir était déjà donnée comme des images d'une pellicule, l'ordre de leur projection ne suffirait pas à rendre compte de la nouveauté produite dans le temps.",
+        "Un film enregistré peut être accéléré sans transformer l'histoire enregistrée ; une improvisation se forme pendant son exécution.",
+        "Ordre des états préconstitués et production réelle de nouvelles formes ne sont pas synonymes."
+      ],
+      [
+        "I.11",
+        "Liberté et choix",
+        "Critique des alternatives préformées",
+        "Déterministes et certains défenseurs du libre arbitre peuvent partager l'hypothèse de possibilités toutes faites. Bergson demande si la décision mûrit au cours de l'hésitation elle-même.",
+        "Pendant une décision difficile, on ne change pas seulement d'avis : on transforme parfois les raisons et le sens des options.",
+        "Liberté créatrice ne signifie ni hasard pur ni choix arbitraire entre options éternelles."
+      ],
+      [
+        "I.12",
+        "La mélodie vécue",
+        "Continuité qualitative",
+        "Les notes entendues se prolongent dans une unité en formation ; le changement ultérieur fait sentir autrement ce qui vient d'être entendu.",
+        "Une résolution inattendue transforme la couleur expressive d'une phrase musicale.",
+        "Une partition permet d'isoler les notes ; l'expérience de leur succession possède une autre organisation."
+      ]
+    ]
+  ],
+  [
+    "Le possible et l'événement",
+    [
+      [
+        "I.13",
+        "L'éventail et le devenir",
+        "Critique du déploiement",
+        "Une forme dont les parties sont déjà là et ne demandent qu'à se déployer n'est pas le modèle suffisant d'une nouveauté qui exige du temps pour se former.",
+        "Ouvrir un éventail fait apparaître sa forme prévue ; inventer un récit peut transformer progressivement son projet.",
+        "Ne pas conclure de certains déploiements prévisibles que tout devenir est préformé."
+      ],
+      [
+        "I.14",
+        "Les systèmes calculables",
+        "Limites locales",
+        "Bergson admet que des systèmes relativement isolés autorisent des prévisions. Le passage de ces systèmes abstraits à la totalité concrète du devenir est un problème distinct.",
+        "Prévoir une éclipse ne permet pas de déduire à lui seul l'histoire d'une civilisation.",
+        "Prévision locale et détermination exhaustive de l'univers ne sont pas la même thèse."
+      ],
+      [
+        "I.15",
+        "Le sucre qui se dissout",
+        "Attente et durée",
+        "L'exemple repris de L’Évolution créatrice fait éprouver un devenir dont l'accomplissement exige du temps ; attendre n'est pas parcourir une ligne dessinée à l'avance.",
+        "Observer la dissolution d'un morceau de sucre oblige à accompagner un processus concret.",
+        "Le recours à l'expérience de l'attente n'est pas une réfutation des modèles physico-chimiques."
+      ],
+      [
+        "I.16",
+        "Les deux sens du possible",
+        "Absence d'obstacle ou forme préalable",
+        "Il ne faut pas passer de la possibilité au sens négatif (rien n'interdit l'événement) à l'existence préalable d'une possibilité positive qui contiendrait déjà sa forme achevée.",
+        "Le fait qu'une salle permette une invention musicale ne contient pas la forme précise de la musique future.",
+        "Absence d’obstacle n'est pas préexistence d'un événement comme modèle."
+      ],
+      [
+        "I.17",
+        "La symphonie nouvelle",
+        "Nouveauté et possibilité",
+        "Avant qu'une symphonie singulière existe, ses conditions peuvent être réunies sans que son caractère propre soit déjà déterminable. Une fois créée, elle apparaît rétrospectivement comme une œuvre qui pouvait exister.",
+        "La présence d'instruments et d'un compositeur ne décrit pas l'œuvre encore non composée.",
+        "Les conditions nécessaires ne constituent pas une description suffisante de l'innovation."
+      ],
+      [
+        "I.18",
+        "La vérité a une date",
+        "Mouvement rétrograde du vrai",
+        "Une proposition vraie, formulable à partir d'une nouveauté réelle, peut sembler l'avoir toujours annoncée. Bergson distingue cette projection rétrospective d'une préexistence positive.",
+        "Une découverte permet de formuler après coup un jugement sur les conditions de sa genèse.",
+        "Aucun retour causal vers le passé n'est affirmé : c'est le statut de la possibilité et de son intelligibilité qui est discuté."
+      ]
+    ]
+  ],
+  [
+    "Retour sur le passé et méthode philosophique",
+    [
+      [
+        "I.19",
+        "Classicisme et romantisme",
+        "Mirage du présent dans le passé",
+        "Quand le romantisme existe, certains traits du classicisme deviennent lisibles comme ses antécédents. La nouvelle différence rend possible une nouvelle description du passé.",
+        "Une œuvre ancienne acquiert un relief inattendu après l'invention d'un style.",
+        "Ces traits existaient, mais leur fonction de précurseurs dépend aussi du présent ; ne pas inventer les faits."
+      ],
+      [
+        "I.20",
+        "L'histoire et ses causes",
+        "Rétrospection historique",
+        "Les antécédents que sélectionne l'historien prennent sens en fonction de ce qui a effectivement eu lieu. Une histoire différente aurait fait émerger d'autres continuités pertinentes.",
+        "Une histoire des institutions démocratiques sélectionne des conflits et réformes à partir d'un problème défini.",
+        "La sélection dépend d'une question sans pour autant rendre toutes les explications également valides."
+      ],
+      [
+        "I.21",
+        "L'orange, le rouge et le jaune",
+        "Expérience de pensée",
+        "Bergson imagine une conscience qui, découvrant de nouvelles différences de couleur, réinterprète une qualité antérieure. La nouveauté transforme les contrastes disponibles.",
+        "Une couleur jusque-là perçue comme une unité peut être distinguée autrement après une nouvelle expérience.",
+        "Il s'agit d'une expérience de pensée sur la différence et non d'une théorie physique de la couleur."
+      ],
+      [
+        "I.22",
+        "La logique de rétrospection",
+        "Pluralité des méthodes",
+        "Lorsqu'un ensemble est composé de parties indépendantes et données, sa recomposition peut être expliquée par elles. Il faut ajuster la logique à des ensembles qualitatifs qui se créent en changeant.",
+        "Une mosaïque faite de pièces et une improvisation musicale posent des problèmes d'analyse différents.",
+        "La logique formelle n'est pas abolie ; la portée de son application à une genèse réelle est en question."
+      ],
+      [
+        "I.23",
+        "Littérature et expérience intérieure",
+        "De la critique de l'associationnisme à la description singulière",
+        "Un écrivain peut faire sentir les transitions d'un vécu que des noms génériques et la juxtaposition de sensations masquent. Le retour à l'expérience exige d'affiner l'expression.",
+        "Le récit d'une attente ne se limite pas à l'inventaire des émotions ; il restitue leurs transformations mutuelles.",
+        "La littérature peut éclairer le vécu ; elle n'établit pas à elle seule une thèse métaphysique."
+      ],
+      [
+        "I.24",
+        "Kant et la précision des concepts",
+        "Retour à l'enjeu métaphysique",
+        "Bergson présente sa recherche comme un effort pour dépasser une conception de la connaissance qui enferme le donné dans des formes déjà faites. Il faut élaborer des concepts selon les articulations rencontrées.",
+        "Plutôt que choisir entre deux définitions générales du temps, on étudie ce que la mesure et le vécu font effectivement apparaître.",
+        "C'est la critique de Kant par Bergson, à confronter à Kant lui-même ; l'intuition n'est pas un rejet des concepts."
+      ]
+    ]
+  ]
+];
+  const bergsonRetroLabs=[
+  [
+    "Temps mesuré et temps vécu",
+    "Comparez deux heures de même longueur indiquée par l'horloge, l'une vécue dans l'ennui et l'autre dans une discussion. Quelle différence l'horloge ne mesure-t-elle pas ?",
+    "La qualité de la succession vécue et les modifications réciproques de ses moments ; l'égalité des mesures n'est pas annulée."
+  ],
+  [
+    "Déployer ou créer",
+    "Comparez l'ouverture d'un éventail et la composition improvisée d'une mélodie. Pourquoi la durée ne joue-t-elle pas le même rôle ?",
+    "Dans le premier cas la forme est déjà organisée ; dans le second, les décisions en cours transforment ce qui peut être produit."
+  ],
+  [
+    "Deux sens du possible",
+    "Une invention n'était interdite par aucune condition connue. Cela suffit-il à prouver que sa forme était déjà donnée ?",
+    "Non : l'absence d’obstacle ne suffit pas à établir l'existence préalable d'une forme positive déterminée."
+  ],
+  [
+    "Lire le romantisme dans le classicisme",
+    "Une œuvre classique contient un trait qui prend plus tard de l'importance dans le romantisme. Était-elle nécessairement romantique sans le savoir ?",
+    "Non. Le trait est antérieur, sa fonction de précurseur peut être une relation rendue pertinente par l'existence d'œuvres nouvelles."
+  ],
+  [
+    "Une nouvelle différence",
+    "Imaginez l'apparition de nouveaux contrastes dans une expérience de couleur. Décrit-on alors autrement une perception antérieure ?",
+    "Oui, les possibilités de comparaison se transforment. La relation nouvelle ne suppose ni que les faits anciens soient modifiés ni que les couleurs soient physiquement composées comme dans l'exemple."
+  ],
+  [
+    "Précision sans généralité vide",
+    "Le mot changement recouvre un déplacement, une humeur et une invention. Construisez une question précise pour chaque cas.",
+    "Pour le déplacement : trajectoire et transition ; pour l'humeur : transformation vécue des moments ; pour l'invention : formation progressive du nouveau. Les trois problèmes ne s'identifient pas par leur seule désignation commune."
+  ]
+];
+  const bergsonThoughtRepers=[
+    ['Précision','Expliquer l’objet plutôt que multiplier les systèmes possibles.'],
+    ['Systèmes','Interroger les concepts trop larges.'],
+    ['Le Temps négligé','Distinguer durée et représentation mesurable.'],
+    ['Connaître en durée','Repenser mouvement, changement et création.'],
+    ['Effet rétroactif du jugement vrai','Distinguer deux sens du possible.'],
+    ['Mirage du présent dans le passé','Le nouveau modifie la lecture du passé.'],
+    ['Histoire et explications historiques','Expliquer à partir des antécédents pertinents sans prétendre avoir prédit le résultat.'],
+    ['Logique de rétrospection','Adapter les distinctions aux processus réels.']
+  ];
+  function bergsonRetroPanel(table,ext){
+    const src='Introduction_(premi%C3%A8re_partie)';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-retro-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire l’introduction I · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-retro-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const measure=table('Deux manières de considérer la succession',['Dimension','Temps mesuré','Durée réelle'],[['Opération','Comparer des intervalles par des repères communs','Suivre une transformation dont les moments se prolongent'],['Exemple','Compter les secondes d’une pièce musicale','Entendre une phrase dont la suite change le sens'],['Limite','La mesure ne décrit pas à elle seule une création','La durée n’invalide pas la mesure des phénomènes']],'data-a1-bergson-retro-measure');
+    const possible=table('Les deux sens du possible',['Sens','Ce qui est affirmé','Ce qui ne s’en déduit pas'],[['Négatif','Rien ne fait obstacle à une nouveauté','Sa forme exacte était déjà déterminée'],['Positif (forme préexistante supposée)','L’événement serait déjà dessiné avant sa réalisation','Bergson conteste cette extension au devenir créateur']],'data-a1-bergson-retro-possible');
+    const retro=table('Comprendre après coup sans réécrire les faits',['Moment','Ce qui change','À distinguer'],[['Conditions antérieures','Des dispositions, matériaux et relations existent','Elles n’équivalent pas à la forme achevée'],['Création effective','Une nouvelle forme apparaît','Elle n’est pas un simple déploiement'],['Rétrospection','La nouveauté permet de discerner des antécédents','Nouvelle intelligibilité, pas causalité rétrograde']],'data-a1-bergson-retro-retrospection');
+    return '<div data-a1-bergson-retro><h4>Suivre les arguments · vingt-quatre moments</h4><p>La première introduction reconstruit le problème du temps pour montrer pourquoi la philosophie doit inventer des distinctions adéquates à un devenir réel. Les quatre groupes sont éditoriaux ; les exemples servent à éprouver les distinctions.</p>'+table('Huit repères du sommaire de l’introduction I (reformulés)',['Thème','Problème'],bergsonThoughtRepers,'data-a1-bergson-thought-repere')+bergsonRetroGroups.map(group).join('')+measure+possible+retro+'<h4>Ateliers d’appropriation</h4>'+bergsonRetroLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-retro-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 1–23')+' ; lecture argumentative des passages structurants, non collation exhaustive. Les reconstructions éditoriales et la lecture de Kant par Bergson ne doivent pas être confondues avec les textes des auteurs discutés.</p></div>';
+  }
+  function bergsonThoughtPanel(){
+    const base=bergsonCorpus[7][6];
+    const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
+    const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; introduction I approfondie. Les huit autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+  }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
     ["Essai sur les données immédiates de la conscience","Multiplicité","Être plusieurs sans être une collection d’unités juxtaposées.","Le nombre suppose une séparation et une homogénéisation ; les états vécus forment une pluralité dont la division modifie le caractère.","II"],
@@ -9842,7 +10242,15 @@
     ["Les Deux Sources de la morale et de la religion","Machinisme","Le développement de l'outillage qui étend la puissance humaine.","Bergson distingue l'invention, sa rencontre avec la science et son orientation par les besoins et l'organisation collective. Un accroissement d'efficacité ne garantit pas la libération de tous.","IV"],
     ["Les Deux Sources de la morale et de la religion","Supplément d’âme","Une transformation morale à la mesure d'une puissance technique accrue.","L'image du corps agrandi souligne la disproportion entre les moyens d'action produits par l'outillage et les dispositions qui les orientent. Elle invite à interroger les fins, pas à postuler une quantité mesurable d'âme.","IV"],
     ["Les Deux Sources de la morale et de la religion","Simplicité","Une réduction possible de la dépendance au superflu par réorientation des acquis.","Le retour envisagé ne serait pas une répétition du passé : les capacités acquises peuvent recevoir de nouveaux usages. Le texte en fait une possibilité liée à une décision humaine.","IV"],
-    ["Les Deux Sources de la morale et de la religion","Mécanique et mystique","La complémentarité de moyens matériels et d'une orientation créatrice.","L'ouverture sociale demande des conditions matérielles propices ; la puissance technique demande une direction morale. Leur rencontre est un problème pratique et non une déduction automatique.","IV"]
+    ["Les Deux Sources de la morale et de la religion","Mécanique et mystique","La complémentarité de moyens matériels et d'une orientation créatrice.","L'ouverture sociale demande des conditions matérielles propices ; la puissance technique demande une direction morale. Leur rencontre est un problème pratique et non une déduction automatique.","IV"],
+    ["La Pensée et le mouvant","Durée","La succession réelle transforme ce qui devient.","L'introduction oppose le déroulement d'états supposés donnés à une succession dont le temps même participe à l'invention. Ne pas confondre avec un temps physique mal mesuré.","I"],
+    ["La Pensée et le mouvant","Précision philosophique","L'explication se règle sur les articulations de son objet.","Les concepts doivent se former selon le problème singulier et non seulement offrir un système abstrait applicable à de multiples mondes.","I"],
+    ["La Pensée et le mouvant","Temps spatialisé","Représenter une succession comme des repères juxtaposés.","L'intelligence et la mesure travaillent utilement à partir de relations stabilisées ; la représentation spatiale ne restitue pas par elle-même la création dans la durée.","I"],
+    ["La Pensée et le mouvant","Possibilité négative","Une absence d'obstacle.","La possibilité d'un événement au sens d'une absence d'empêchement n'implique pas que sa forme positive singulière préexiste à sa réalisation.","I"],
+    ["La Pensée et le mouvant","Possibilité positive","Une forme que l'on suppose déjà déterminée avant sa réalité.","Bergson critique la projection dans l'avenir ou dans le passé d'une possibilité qui aurait déjà le caractère précis de la nouveauté réalisée.","I"],
+    ["La Pensée et le mouvant","Mouvement rétrograde du vrai","La vérité nouvelle modifie l'intelligibilité de son passé.","La réalité d'une création permet de projeter sa possibilité rétrospectivement ; cette relation n'est ni une action physique rétrograde ni l'autorisation de falsifier l'histoire.","I"],
+    ["La Pensée et le mouvant","Logique de rétrospection","Comprendre les antécédents à partir du résultat connu.","La reconstruction a un domaine légitime ; elle devient trompeuse lorsqu'elle traite le devenir créateur comme recomposition de parties préalablement données.","I"],
+    ["La Pensée et le mouvant","Création","Le temps peut être condition de formation du nouveau.","La création ne se réduit ni au déploiement d'une forme préexistante ni à l'absence de conditions. Elle appelle une analyse de la genèse et des différences qui apparaissent.","I"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -9851,9 +10259,10 @@
       GLOSS_CONTEXT_AUTHORS['Matière et mémoire']='Bergson';
       GLOSS_CONTEXT_AUTHORS['L’Évolution créatrice']='Bergson';
       GLOSS_CONTEXT_AUTHORS['Les Deux Sources de la morale et de la religion']='Bergson';
+      GLOSS_CONTEXT_AUTHORS['La Pensée et le mouvant']='Bergson';
     }
     for(const [work,name,hook,definition,ch] of bergsonPrimaryRegimes){
-      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
+      const sources=work+' · '+(work==='Matière et mémoire'?'Alcan 1929':work==='Les Deux Sources de la morale et de la religion'?'Alcan 1937':work==='La Pensée et le mouvant'?'PUF 1938':'Alcan 1908')+', chap. '+ch+' (Bergson original).';
       if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
       addGlossContext(name,work,{hook,definition,sources});
     }
@@ -9884,7 +10293,7 @@
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
-    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===3?bergsonEvolutionPanel():i===6?bergsonSourcesPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
+    return '<section class="section-card" id="a1-bergson-corpus" data-a1-bergson-corpus><h3>Bergson · les textes originaux</h3><div class="bodytext"><p>Les sept livres de l’édition du Centenaire (PUF, 1959) et Durée et simultanéité, publié séparément, constituent notre périmètre initial. Les dates indiquent les premières publications en volume, non les éditions consultées. Les cours, articles isolés et correspondance ne sont pas inventoriés ici.</p><p>'+ext('https://catalogue.bnf.fr/ark:/12148/cb35467204m','BnF · édition des Œuvres')+' · '+ext('https://www.academie-francaise.fr/les-immortels/henri-bergson','Académie française · bibliographie')+' · '+ext('https://fr.wikisource.org/wiki/Henri_Bergson','Wikisource · accès aux textes')+'</p></div>'+table('Carte-mère chronologique',['Date','Œuvre','Problème directeur','Notions','Raccord Deleuze','État'],bergsonCorpus.map(r=>r.slice(0,6)),'data-a1-bergson-corpus-row')+bergsonCorpus.map((r,i)=>'<details class="a1kant-extra" data-a1-bergson-original="'+i+'"><summary>'+safe(r[1])+' · '+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[2])+'</p><p><b>État :</b> '+safe(r[5])+' · '+ext(r[6],'Accès au texte ou à sa notice')+'</p>'+(i===0?'<h4>Carte-mère · de l’intensité à la liberté</h4>'+table('Trois chapitres de l’Essai',['Chapitre','Problème','Édition 1908','Question'],bergsonEssay.map(x=>x.slice(0,4)),'data-a1-bergson-essay-map')+bergsonEssay.map(x=>'<details class="a1kant-extra" data-a1-bergson-essay-chapter><summary>'+safe(x[0])+' · '+safe(x[1])+'</summary><div class="bodytext"><p><b>Découvrir :</b> '+safe(x[4])+'</p><p><b>Assimiler :</b> '+safe(x[5])+'</p><p><b>Approfondir :</b> '+safe(x[6])+'</p><p><b>Raccords :</b> '+safe(x[7])+'</p><p><b>Question :</b> '+safe(x[8])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(x[9])+'</p></details><p>'+ext(bergsonCorpus[0][6]+'/'+x[10],'Lire le chapitre · Alcan, 1908')+'</p></div></details>').join('')+table('Articulations de lecture',['Passage','Repères','Mouvement'],bergsonEssayChains,'data-a1-bergson-essay-chain')+bergsonEssayDeepPanel()+'<p>Lecture suivie de l’architecture et de 19 moments argumentatifs, édition Alcan 1908 numérisée ; passages ciblés consultés, avant-propos et conclusion inclus. Pas de collation critique intégrale ni d’annotation de chaque paragraphe.</p>':i===1?bergsonMemoryPanel():i===3?bergsonEvolutionPanel():i===6?bergsonSourcesPanel():i===7?bergsonThoughtPanel():bergsonOrientationPanel(i))+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au commentaire de Deleuze')+'</div></section>';
   }
   function reviseBergsonTerritory(page,html){
     const kind=page==='author-bergson'?'author':page==='work-bergson'?'work':'';
