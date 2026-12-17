@@ -192,3 +192,13 @@ Huit régimes primaires : Réalité surabondante, Empirisme radical, Pluralisme,
 - Source : Bergson, notice publiée initialement en 1904, PUF 1938, pp. 253–291, https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/La_vie_et_l%E2%80%99%C5%93uvre_de_Ravaisson ; note 1, réserve dite de bergsonification. Confrontation ciblée : Ravaisson, De l’habitude (1838), https://fr.wikisource.org/wiki/De_l%E2%80%99habitude_(Ravaisson,_1838), ouverture, transformation conjointe de la sensibilité et de la motilité, désir, nature et grâce.
 - Ne pas attribuer à Bergson les thèses de Ravaisson (spiritualisme, grâce, archéologie, philosophie héroïque), ni les présenter comme des faits scientifiques ou archéologiques établis. Raccords proposés avec Matière et mémoire, L’Évolution créatrice et Hume, non identités. Pas de raccord direct à Deleuze déclaré vérifié pour ce texte.
 - Tests enrichis, cache incrémenté ; validation GitHub de cette version à constater séparément. Poursuivre l’audit des œuvres (Essai, Le Rire, L’Énergie spirituelle, Durée et simultanéité) puis les six dimensions ; ne pas clôturer l’ensemble Bergson prématurément.
+
+
+## V10.178 — Le Rire : carte-mère et chapitre I (17 décembre 2026)
+
+- V10.177 : 4/4 contrôles réussis, PR #117 fusionnée.
+- Carte-mère : trois chapitres originaux, Alcan 1938 pp. 1–66, 67–133, 134–203 ; préface de janvier 1924 ; appendice méthodologique signalé mais à approfondir. Chapitres II–III : orientation seulement.
+- Chapitre I : cinq sections originales, 36 unités éditoriales en six ensembles, 8 ateliers corrigés, cinq tableaux et 9 contextualisations du glossaire. Trois observations préliminaires (dimension humaine, suspension affective momentanée, écho social), passage à l’automatisme, caricature, imitation, trois expansions analogiques du § V.
+- Sources principales : https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Chapitre_I ; https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique/Texte_entier ; pour les cartes d’orientation, /Chapitre_II et /Chapitre_III. Lecture de l’architecture, pas collation exhaustive.
+- Préserver l’écart entre fonction sociale supposée du rire et justice effective (chapitre III) ; ne pas naturaliser les préjugés historiquement présents dans les exemples. Exemples pédagogiques fictifs. Distinguer les automatismes corporels de Matière et mémoire, l’habitude de Ravaisson et leur manifestation comique. Aucun raccord direct à Deleuze déclaré vérifié.
+- Tests navigateur enrichis et cache mis à jour. V10.179 : chapitre II et procédés des situations et des mots ; ensuite III et appendice. Ne pas clôturer Le Rire avant ces lectures.
