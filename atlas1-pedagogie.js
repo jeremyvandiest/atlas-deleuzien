@@ -6091,7 +6091,7 @@
     "Comment distinguer temps vécu et temps mesuré dans le débat avec la relativité ?",
     "Simultanéité, durée, temps physique, pluralité des flux",
     "Le Bergsonisme IV",
-    "Carte-mère · chapitres I–V approfondis (149 moments, 33 ateliers) ; dernier chapitre et compléments à approfondir",
+    "Carte-mère · chapitres I–VI approfondis (189 moments, 41 ateliers) ; remarque et appendices à approfondir",
     "https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf"
   ],
   [
@@ -14220,6 +14220,77 @@
     }
   }
   registerBergsonDurationFiveGloss();
+  const bergsonDurationSixGloss=[
+  [
+    "Événement spatio-temporel",
+    "Une occurrence repérée par trois coordonnées spatiales et une date.",
+    "La relativité distingue un événement de sa description dans un repère. Deux descriptions différentes peuvent désigner le même événement."
+  ],
+  [
+    "Intervalle de Minkowski",
+    "La combinaison invariante des séparations spatiales et temporelles.",
+    "Convention du chapitre VI : I = Δx² + Δy² + Δz² − c²Δt². Elle est conservée par une transformation de Lorentz entre repères inertiels."
+  ],
+  [
+    "Signature lorentzienne",
+    "Le signe distinct de la contribution temporelle dans la métrique.",
+    "La signature (−,+,+,+), ou l'opposée, distingue l'espace-temps d'un espace euclidien à quatre dimensions et porte la distinction causale des intervalles."
+  ],
+  [
+    "Coordonnée ct",
+    "Le produit de la date coordonnée t par la vitesse de la lumière c.",
+    "ct a la dimension d'une longueur ; cette conversion d'unités permet de comparer les termes de l'invariant sans rendre spatial le passage vécu."
+  ],
+  [
+    "Notation ict",
+    "L'ancienne écriture qui absorbe formellement le signe moins par i² = −1.",
+    "Le choix de notation ne signifie pas que le temps physique soit imaginaire ou irréel. La formulation moderne conserve des coordonnées réelles."
+  ],
+  [
+    "Séparation de genre espace",
+    "Deux événements dont I est positif avec la convention du chapitre.",
+    "Aucun signal se propageant à c ou moins ne peut relier ces deux événements. Leur simultanéité ou leur ordre de dates peut varier selon le référentiel."
+  ],
+  [
+    "Séparation de genre temps",
+    "Deux événements dont I est négatif avec la convention du chapitre.",
+    "Un trajet matériel subluminal peut, en principe, les relier. L'ordre causal entre eux est invariant pour les référentiels inertiels orientés vers le futur."
+  ],
+  [
+    "Séparation de genre lumière",
+    "Deux événements distincts dont I est nul.",
+    "Un signal lumineux peut les relier en espace-temps plat. Un intervalle nul ne signifie ni identité des événements ni durée psychologique du signal."
+  ],
+  [
+    "Projection de la trajectoire",
+    "Une représentation partielle d'une courbe sur un plan ou dans l'espace.",
+    "L'exemple de l’hélice illustre chez Bergson comment une chronologie peut être figée en une forme. Il ne faut pas confondre cette construction euclidienne avec l'espace-temps lorentzien."
+  ],
+  [
+    "Bloc et devenir",
+    "L'opposition bergsonienne entre une totalité représentée et une genèse effective.",
+    "Le chapitre VI critique l'idée que les états futurs seraient déjà constitués et que la conscience se contenterait de les découvrir. La géométrie seule ne tranche pas toutes les questions de déterminisme."
+  ],
+  [
+    "Double inadéquation de la représentation",
+    "Le défaut du devenir et l'excès des décompositions possibles.",
+    "Bergson soutient qu'un résultat représenté ne livre pas l'acte de production et autorise des reconstructions différentes. Ce problème est distinct de la validité mathématique des descriptions."
+  ],
+  [
+    "Espace-temps virtuel chez Bergson",
+    "Le statut qu'il attribue aux descriptions où les composantes d'espace et de temps se mélangent.",
+    "Il reconnaît leur efficacité scientifique mais conteste leur assimilation au temps vécu. Ne pas confondre ce sens historique de virtuel avec le concept deleuzien de virtuel ni avec l'inexistence des mesures relativistes."
+  ]
+];
+  function registerBergsonDurationSixGloss(){
+    if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
+    for(const [name,hook,definition] of bergsonDurationSixGloss){
+      const sources='Durée et simultanéité · Alcan 1923, chap. VI ; PUF 1968, numérisation UQAC, p. 91–112 ; Einstein Online, relativité et structure causale.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,sources,steps:[],connections:[],guardrail:''};
+      addGlossContext(name,'Durée et simultanéité',{hook,definition,sources});
+    }
+  }
+  registerBergsonDurationSixGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
@@ -17342,9 +17413,9 @@
   ],
   [
     "1922 · Durée et simultanéité",
-    "149",
-    "33",
-    "Chapitres I–V approfondis ; VI, remarque et appendices à suivre"
+    "189",
+    "41",
+    "Chapitres I–VI approfondis ; remarque et appendices à suivre"
   ],
   [
     "1932 · Les Deux Sources",
@@ -17360,15 +17431,15 @@
   ],
   [
     "Total",
-    "1 256",
-    "282",
+    "1 296",
+    "290",
     "7 ouvrages approfondis sur 8 ; huitième en cours"
   ]
 ];
   const bergsonAuditDimensions=[
   [
     "Auteur",
-    "7 ouvrages approfondis sur 8 ; 1 256 moments + 9 sections conclusives ; 282 ateliers",
+    "7 ouvrages approfondis sur 8 ; 1 296 moments + 9 sections conclusives ; 290 ateliers",
     "Terminer Durée et simultanéité ; harmoniser les entrées, la progression et les renvois."
   ],
   [
@@ -17388,7 +17459,7 @@
   ],
   [
     "Glossaire",
-    "363 contextes indexés (317 pour les textes originaux, 46 pour Le Bergsonisme)",
+    "375 contextes indexés (329 pour les textes originaux, 46 pour Le Bergsonisme)",
     "Contrôler chaque définition, les écarts entre œuvres et la distinction Bergson/Deleuze."
   ],
   [
@@ -17472,7 +17543,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.193 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 7/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.194 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La reprise des six dimensions doit suivre la lecture de Durée et simultanéité et la confrontation aux textes de Deleuze.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -19312,12 +19383,569 @@
     const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-five-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
     return '<details class="a1kant-extra" data-a1-bergson-duration-five><summary>V · Les figures de lumière — lecture suivie (25 moments)</summary><div class="bodytext"><p><b>Découvrir :</b> imaginez un rayon lumineux rebondissant entre deux miroirs. Si l’appareil se déplace latéralement, son chemin est oblique dans un autre repère. Il faut distinguer le trajet réellement parcouru dans chaque repère, le compteur de l’appareil et l’expérience du passage du temps.</p><p><b>Assimiler :</b> Bergson reconstruit successivement trois effets. La branche transversale rend visible la dilatation temporelle ; l’inégalité longitudinale conduit à la relativité de la simultanéité ; leur composition conduit à la mesure de la longueur.</p><p><b>Approfondir :</b> la distinction de Bergson entre temps représenté et temps vécu n’implique pas que les écarts de temps propre soient imaginaires. Séparons le résultat géométrique de sa lecture métaphysique.</p><p>'+ext(scan,'Alcan 1923 · scan du chapitre V, p. 166–187')+' · '+ext(src+'#page=81','PUF 1968, numérisation UQAC · p. 81–90')+'</p>'+table('Architecture argumentative du chapitre V',['Groupe','Moments','Opération'],bergsonDurationFiveFrame,'data-a1-bergson-duration-five-frame')+bergsonLightClockFigure()+table('Les trois effets et leurs conditions',['Effet','Relation','Protocole'],bergsonDurationFiveEffects,'data-a1-bergson-duration-five-effects')+table('Exemple chiffré commun : l = 3 m, v = 0,6 c',['Grandeur','Calcul','Résultat'],bergsonDurationFiveCalc,'data-a1-bergson-duration-five-calc')+'<p>Dans les formules numériques c est la valeur de la vitesse de la lumière en m/s. Le temps propre du trajet local est 6/c s ; la durée coordonnée du même aller-retour dans S est 7,5/c s. Les bras sont égaux dans leur repère propre.</p>'+table('Quatre plans à distinguer',['Plan','Objet','Limite'],bergsonDurationFiveGuard,'data-a1-bergson-duration-five-guard')+table('Sources et renvois dans le chapitre',['Auteur ou texte','Référence signalée','Problème'],bergsonDurationFiveCross,'data-a1-bergson-duration-five-cross')+'<p>Ces références externes sont signalées d’après les notes de Bergson ; les textes de Guillaume, Le Roy et Borel n’ont pas été collationnés indépendamment.</p><h4>Les cinq mouvements de l’argument</h4>'+bergsonDurationFiveGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationFiveLabs.map(lab).join('')+'<p><b>Repères scientifiques :</b> '+ext('https://www.einstein-online.info/en/spotlight/light-clocks-time-dilation/','Horloges lumineuses et dilatation · Einstein Online')+' · '+ext('https://www.einstein-online.info/en/spotlight/Now/','Synchronisation')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Relativité de l’espace et du temps')+' · '+ext('https://www.bipm.org/fr/si-base-units/second','Seconde SI')+' · '+ext('https://www.bipm.org/fr/si-base-units/metre','Mètre SI')+'. Les 25 moments, le schéma et les ateliers constituent une reconstruction Atlas. Le raccord à Deleuze reste à vérifier dans son texte original.</p></div></details>';
   }
+  const bergsonDurationSixGroups=[
+  [
+    "1 · De la figure optique à l’invariant",
+    [
+      [
+        "VI.1",
+        "La chose et son expression",
+        "PUF 1968, numérisation UQAC, p. 91–92",
+        "Bergson ouvre le chapitre en revenant sur la distinction entre la perception de l'expérience et les descriptions mathématiques qui permettent de la calculer. Il attribue à la première une priorité philosophique.",
+        "Un observateur lit ses instruments puis transforme les coordonnées de ses relevés.",
+        "L'équivalence physique des repères ne signifie pas une identité des expériences vécues ; inversement elle ne rend pas les autres repères fictifs."
+      ],
+      [
+        "VI.2",
+        "Fixer deux événements",
+        "PUF 1968, numérisation UQAC, p. 92",
+        "Le premier cas relie deux événements simultanés dans S’, ayant une séparation spatiale l. Bergson examine la modification de leurs dates et de leurs positions exprimées dans S.",
+        "Deux lampes séparées de 3 m s'allument au même instant dans le train.",
+        "Il faut conserver la même paire d'événements tout au long du changement de coordonnées."
+      ],
+      [
+        "VI.3",
+        "Un espace augmenté d'une date",
+        "PUF 1968, numérisation UQAC, p. 92–93",
+        "Si S’ se déplace à vitesse v, la transformation donne Δx = γl et Δt = γvl/c² pour ces événements. Le changement de leur séparation spatiale est compensé dans l'invariant par la séparation temporelle.",
+        "À 0,6 c, Δx = 3,75 m et cΔt = 2,25 m pour l = 3 m.",
+        "Δx ne mesure pas la longueur contractée de la barre : les deux événements ne sont pas simultanés dans S."
+      ],
+      [
+        "VI.4",
+        "L'égalité qui demeure",
+        "PUF 1968, numérisation UQAC, p. 92–93",
+        "Bergson reconstruit l'identité (γl)² − (γvl/c)² = l² pour conduire le lecteur de l'espace mesuré à une expression spatio-temporelle invariante.",
+        "3,75² − 2,25² = 9 m².",
+        "Il s'agit d'une relation entre des coordonnées d'événements, non d'une transformation physique d'espace en matière temporelle."
+      ],
+      [
+        "VI.5",
+        "Le détour pédagogique",
+        "PUF 1968, numérisation UQAC, p. 93",
+        "En partant d'un repère choisi, il cherche à maintenir la distinction entre la mesure effectivement prise et sa traduction. C'est l'objet de son interprétation, plutôt qu'une simple dérivation algébrique.",
+        "Prendre un relevé comme point de départ avant de le traduire dans un autre système.",
+        "Le point de départ du calcul n'a aucun privilège absolu en physique."
+      ]
+    ]
+  ],
+  [
+    "2 · De la distance euclidienne à l'intervalle de Minkowski",
+    [
+      [
+        "VI.6",
+        "Deux et trois dimensions spatiales",
+        "PUF 1968, numérisation UQAC, p. 93",
+        "Bergson rappelle que changer d'axes rectangulaires ne modifie pas une distance euclidienne, bien que ses composantes varient.",
+        "Pour des composantes (3,4), la norme carrée vaut 25 ; une rotation des axes conserve cette valeur.",
+        "Une rotation spatiale ordinaire n'est pas une transformation de Lorentz entre repères en mouvement."
+      ],
+      [
+        "VI.7",
+        "Le cas de deux événements successifs",
+        "PUF 1968, numérisation UQAC, p. 94",
+        "La généralisation consiste à ne plus supposer Δt’ nul. Si S’ se déplace dans le sens positif de x, Δx = γ(Δx’ + vΔt’), et les composantes transverses ne changent pas.",
+        "Deux éclairs séparés en x’ et en t’ sont décrits dans les deux repères.",
+        "Une séparation spatiale entre deux événements non contemporains n'est pas d'emblée la longueur d'un objet."
+      ],
+      [
+        "VI.8",
+        "Le terme temporel compensateur",
+        "PUF 1968, numérisation UQAC, p. 94–95",
+        "La seconde transformation est cΔt = γ(cΔt’ + (v/c)Δx’). Bergson fait apparaître la compensation des variations des carrés de Δx et de cΔt.",
+        "Développer les deux carrés et soustraire pour annuler le terme croisé.",
+        "Avec la convention du chapitre, I = Δx² + Δy² + Δz² − c²Δt² ; la convention de signe opposée est aussi utilisée."
+      ],
+      [
+        "VI.9",
+        "Le nouvel invariant",
+        "PUF 1968, numérisation UQAC, p. 95",
+        "L'expression invariante n'est donc plus la seule distance spatiale : il faut associer les coordonnées d'espace et de temps des deux événements.",
+        "Une séparation de genre temps conserve son intervalle même lorsque Δx et Δt changent.",
+        "Ce résultat est exact dans la relativité restreinte ; il ne dépend pas du point de vue métaphysique de Bergson."
+      ],
+      [
+        "VI.10",
+        "Le choix de la présentation",
+        "PUF 1968, numérisation UQAC, p. 95–96",
+        "Bergson oppose sa construction progressive, centrée sur la description de départ, à la dérivation directe de l'invariant. Il veut rendre visible l'opération qui conduit à la représentation.",
+        "Comparer une preuve algébrique courte à une lecture de la succession de ses opérations.",
+        "Ce choix d'exposition ne constitue pas un résultat supplémentaire des équations."
+      ]
+    ]
+  ],
+  [
+    "3 · La quatrième dimension et sa singularité",
+    [
+      [
+        "VI.11",
+        "L'analogie avec n dimensions",
+        "PUF 1968, numérisation UQAC, p. 96",
+        "La somme des carrés d'un espace euclidien de dimension arbitraire sert d'appui pour comprendre l'ajout d'une coordonnée temporelle.",
+        "Dater un événement en ajoutant une quatrième valeur à ses trois coordonnées spatiales.",
+        "La durée ne devient pas pour autant une direction spatiale ordinaire."
+      ],
+      [
+        "VI.12",
+        "Convertir les unités",
+        "PUF 1968, numérisation UQAC, p. 96",
+        "Bergson multiplie le temps par c pour comparer des termes qui possèdent la même dimension physique : une longueur.",
+        "Une nanoseconde correspond à environ 0,30 m de ct.",
+        "Une conversion d'unité n'est pas une conversion ontologique du temps en espace."
+      ],
+      [
+        "VI.13",
+        "Le signe moins et l'écriture imaginaire",
+        "PUF 1968, numérisation UQAC, p. 96–97",
+        "Le texte discute l'ancienne notation ict qui permet d'écrire formellement l'invariant sous forme de somme de carrés. Le signe distinct de la coordonnée temporelle reste décisif.",
+        "Si i² = −1, (icΔt)² = −c²Δt².",
+        "En notation moderne, on conserve des coordonnées réelles et une métrique lorentzienne. Le temps imaginaire de cette écriture n'est pas un temps irréel."
+      ],
+      [
+        "VI.14",
+        "De l'intervalle à la courbe",
+        "PUF 1968, numérisation UQAC, p. 97",
+        "Bergson passe de différences finies à des éléments infinitésimaux, puis à l'idée d'une intégration le long d'une courbe.",
+        "Une trajectoire dans l'espace-temps possède des segments élémentaires.",
+        "Pour une trajectoire de genre temps, le temps propre s'obtient par dτ = √(c²dt² − dx² − dy² − dz²)/c ; distinguer ce τ de la variable imaginaire du texte."
+      ],
+      [
+        "VI.15",
+        "Genre et espèce",
+        "PUF 1968, numérisation UQAC, p. 97–98",
+        "Bergson considère la représentation courante du temps par une dimension supplémentaire comme un genre, dont la géométrie relativiste constitue un cas particulier à analyser séparément.",
+        "Une chronologie graphique et un espace-temps lorentzien contiennent tous deux des dates, mais n'ont pas la même structure.",
+        "La réduction du relativiste au schéma général est sa stratégie philosophique, non l'équivalence mathématique des deux modèles."
+      ]
+    ]
+  ],
+  [
+    "4 · L'univers plat et la genèse représentée",
+    [
+      [
+        "VI.16",
+        "Les habitants d'un plan",
+        "PUF 1968, numérisation UQAC, p. 98–99",
+        "L'expérience de pensée des êtres limités à deux dimensions aide à concevoir une dimension supplémentaire que l'habitant ne peut se figurer directement.",
+        "Un habitant du plan connaît le cercle mais ne peut percevoir la hauteur d'une hélice.",
+        "Cette analogie donne un support imaginatif ; elle ne prouve ni l'existence ni l'inexistence d'une quatrième dimension physique."
+      ],
+      [
+        "VI.17",
+        "Du cercle à l'hélice",
+        "PUF 1968, numérisation UQAC, p. 99",
+        "À chaque position successive du mobile sur le cercle, Bergson associe une hauteur proportionnelle à la date. La courbe résultante représente sa trajectoire et sa chronologie.",
+        "À vitesse angulaire constante, une période de révolution correspond à un tour de l'hélice.",
+        "Il s'agit d'une construction euclidienne illustrative, non d'une métrique de Minkowski."
+      ],
+      [
+        "VI.18",
+        "La projection de l'histoire",
+        "PUF 1968, numérisation UQAC, p. 99–100",
+        "La projection de la courbe sur le plan retrouve le trajet spatial ; la hauteur indique la date dans la convention choisie.",
+        "La même position spatiale peut être traversée à deux moments distincts, qui sont deux points distincts de l'hélice.",
+        "La projection spatiale seule efface cette information temporelle."
+      ],
+      [
+        "VI.19",
+        "Le manque de la représentation",
+        "PUF 1968, numérisation UQAC, p. 100",
+        "Bergson soutient que la courbe terminée conserve les résultats datés mais ne restitue pas par elle-même l'activité par laquelle le mouvement se produit.",
+        "Regarder le tracé entier d'une improvisation n'équivaut pas à improviser.",
+        "Ce constat de différence entre expérience et représentation n'invalide pas la prédiction de la trajectoire."
+      ],
+      [
+        "VI.20",
+        "L'excès de la représentation",
+        "PUF 1968, numérisation UQAC, p. 100–101",
+        "Une fois l'hélice obtenue, on peut la décomposer et la projeter de plusieurs façons. Bergson distingue ces reconstructions idéales du processus effectivement réalisé.",
+        "Choisir un autre plan de projection produit une autre courbe apparente.",
+        "Dans un modèle où le processus, le référentiel et les lois sont spécifiés, les projections ne sont pas toutes admissibles physiquement ; l'argument vise une représentation isolée de sa genèse."
+      ]
+    ]
+  ],
+  [
+    "5 · Le film, le bloc et l'ouverture du devenir",
+    [
+      [
+        "VI.21",
+        "Le double risque annoncé",
+        "PUF 1968, numérisation UQAC, p. 101",
+        "La spatialisation semble d'une part substituer une totalité déjà établie au devenir, d'autre part rendre équivalentes toutes les reconstructions de la totalité. Bergson veut maintenir les deux critiques séparées.",
+        "Une partition terminée peut être étudiée dans différents ordres sans que l'acte de composition suive ces ordres.",
+        "Distinguer l'objection ontologique au futur donné de l'objection méthodologique à l'oubli du processus."
+      ],
+      [
+        "VI.22",
+        "Le plan comme écran",
+        "PUF 1968, numérisation UQAC, p. 101–102",
+        "Bergson imagine les états successifs d'un univers plat comme des images produites sur son écran, sans spectateur ou projecteur extérieur requis.",
+        "Une description imagée des changements simultanés du monde.",
+        "L'image cinématographique est une expérience de pensée, pas un modèle physique du monde."
+      ],
+      [
+        "VI.23",
+        "Le camp de l'expérience",
+        "PUF 1968, numérisation UQAC, p. 102",
+        "La succession est interprétée comme élaboration réelle et possibilité d'invention ; ce qui est déterminé ne constitue selon Bergson qu'une partie du réel en train de changer.",
+        "Créer une phrase dont la fin n'est pas encore spécifiée.",
+        "L'imprévisibilité psychologique n'est pas à elle seule une preuve d'indétermination de tous les processus physiques."
+      ],
+      [
+        "VI.24",
+        "Le camp du film déjà donné",
+        "PUF 1968, numérisation UQAC, p. 102–103",
+        "Les partisans du symbolisme scientifique décrits par Bergson posent tous les états dans une dimension supplémentaire. Ils interprètent l'impression de création comme une ignorance du futur déjà disposé.",
+        "Une personne découvre image après image un film entièrement monté.",
+        "Il s'agit d'une position philosophique mise en scène dans le texte ; l'usage de la relativité ne suppose pas automatiquement toute cette métaphysique."
+      ],
+      [
+        "VI.25",
+        "L'arbitre et les feuillets blancs",
+        "PUF 1968, numérisation UQAC, p. 103–104",
+        "Bergson donne une voix à un observateur en dimension supérieure qui peut empiler les images passées, mais ne connaît pas les images futures. Les figurer par des supports vides ne démontre pas leur contenu déjà déterminé.",
+        "Un calendrier permet d'inscrire une date future sans contenir l'événement qui aura lieu.",
+        "La disponibilité d'une coordonnée future et la détermination complète de son contenu sont deux thèses distinctes."
+      ]
+    ]
+  ],
+  [
+    "6 · La critique de la métaphysique et la différence création/décomposition",
+    [
+      [
+        "VI.26",
+        "La prédétermination partielle",
+        "PUF 1968, numérisation UQAC, p. 104",
+        "Bergson admet la possibilité d'anticiper des secteurs réglés par des lois, mais conteste l'extension automatique de cette possibilité à tout le vivant et au conscient.",
+        "Une trajectoire balistique calculable et une décision encore en formation.",
+        "L'extension de la prédictibilité est une question scientifique et philosophique ; ne pas faire de la distinction vivant/inanimé une frontière physique établie par le chapitre."
+      ],
+      [
+        "VI.27",
+        "La durée comme action",
+        "PUF 1968, numérisation UQAC, p. 104–105",
+        "Il reprend le témoignage de l'expérience de l'action et de la création pour défendre le caractère positif du passage temporel, plutôt que son interprétation comme retard de connaissance.",
+        "Une décision se forme en modifiant la situation et les possibilités d'action.",
+        "La force positive de la durée est une thèse de Bergson. Elle ne s'obtient pas par calcul de l'invariant."
+      ],
+      [
+        "VI.28",
+        "L'entendement et la pensée",
+        "PUF 1968, numérisation UQAC, p. 105",
+        "Bergson rapporte la tendance à éliminer le devenir à la fonction pratique de l'entendement : dégager les relations stables qui permettent d'agir. Il distingue cette fonction de la pensée prise dans son ensemble.",
+        "Le plan d'un bâtiment stabilise certaines relations afin de coordonner sa construction.",
+        "Ce n'est pas un rejet de l'intelligence ou de la science, mais une critique de leur érection en métaphysique exhaustive."
+      ],
+      [
+        "VI.29",
+        "La généalogie de l'éternité",
+        "PUF 1968, numérisation UQAC, p. 104–105",
+        "Bergson rapproche le traitement du temps comme défaut d'éternité d'une orientation qu'il situe chez Platon et dans une partie de la métaphysique classique.",
+        "Opposer un modèle intemporel aux changements qui affectent ses réalisations.",
+        "Le rapprochement est son diagnostic historique ; une lecture intégrale des doctrines invoquées serait nécessaire pour le valider."
+      ],
+      [
+        "VI.30",
+        "L'architecte et la maison",
+        "PUF 1968, numérisation UQAC, p. 105–106",
+        "L'œuvre construite peut être reconstruite mentalement dans divers ordres ; la composition effective a des conditions et une temporalité. Bergson refuse d'identifier le résultat décomposable au travail qui le produit.",
+        "On peut analyser le toit avant les fondations sans que le chantier puisse se dérouler ainsi.",
+        "Ne pas déduire qu'une maison a littéralement un seul processus de construction possible : l'exemple distingue un processus effectivement accompli des descriptions rétrospectives."
+      ]
+    ]
+  ],
+  [
+    "7 · Retour à la géométrie relativiste",
+    [
+      [
+        "VI.31",
+        "Le double correctif",
+        "PUF 1968, numérisation UQAC, p. 106–107",
+        "Bergson reprend la double inadéquation pour critiquer le passage du modèle géométrique à une réalité supérieure donnée d'avance ; il cite notamment Eddington.",
+        "Un modèle reprend les relations d'une histoire sans décider seul de ce qu'est son existence temporelle.",
+        "La position d'Eddington est celle présentée par Bergson ; elle n'est pas collationnée indépendamment dans ce dossier."
+      ],
+      [
+        "VI.32",
+        "Le rôle distinct de la coordonnée temporelle",
+        "PUF 1968, numérisation UQAC, p. 107",
+        "Il reconnaît la structure spéciale de la métrique relativiste : le signe de la contribution temporelle diffère des trois contributions spatiales.",
+        "Une séparation de lumière a I = 0 malgré des coordonnées non toutes nulles.",
+        "Ce signe détermine une structure causale ; il interdit de traiter les quatre coordonnées comme quatre dimensions euclidiennes équivalentes."
+      ],
+      [
+        "VI.33",
+        "Le retour des temps virtuels",
+        "PUF 1968, numérisation UQAC, p. 107–108",
+        "Bergson reprend les analyses des chapitres IV et V : il attribue le mélange variable des coordonnées à des observateurs représentés par rapport à celui qui mesure dans un repère.",
+        "Un physicien change le repère utilisé pour présenter les relevés d'un autre.",
+        "Dans la relativité, les deux observateurs peuvent être réellement présents et effectuer des mesures ; le changement de coordonnées n'entraîne pas leur fiction."
+      ],
+      [
+        "VI.34",
+        "L'efficacité heuristique du modèle",
+        "PUF 1968, numérisation UQAC, p. 108",
+        "Bergson reconnaît pourtant une puissance scientifique nouvelle à l'espace-temps : une fois ses articulations mathématiques explicitées, il devient un moyen de recherche.",
+        "Prévoir une relation entre les relevés de deux horloges ou déterminer si un échange de signal est possible.",
+        "Le désaccord métaphysique ne signifie pas que le modèle soit dépourvu de portée physique ou empirique."
+      ],
+      [
+        "VI.35",
+        "Le triangle de la séparation spatiale",
+        "PUF 1968, numérisation UQAC, p. 108–109",
+        "Il représente la relation l² = L² − c²T² grâce à un triangle euclidien auxiliaire dans le cas des deux événements simultanés en S’.",
+        "Avec l = 3 m, cT = 2,25 m et L = 3,75 m on retrouve un triangle rectangle.",
+        "Le dessin auxiliaire illustre une identité algébrique ; il n'est pas un cône de lumière ni une distance euclidienne générale de l'espace-temps."
+      ]
+    ]
+  ],
+  [
+    "8 · Le réel et le virtuel dans la conclusion",
+    [
+      [
+        "VI.36",
+        "La multiplication des descriptions",
+        "PUF 1968, numérisation UQAC, p. 109–110",
+        "Bergson oppose la séparation mesurée dans un repère aux nombreuses paires de valeurs spatiales et temporelles que l'on peut obtenir en variant la vitesse relative.",
+        "Calculer le même intervalle pour plusieurs valeurs de v.",
+        "Ces descriptions réfèrent à la même paire d'événements ; l'équivalence des calculs n'interdit pas la réalité des autre mesures."
+      ],
+      [
+        "VI.37",
+        "L'intervalle sans trajet causal",
+        "PUF 1968, numérisation UQAC, p. 110",
+        "Il qualifie le terme temporel apparu pour les événements simultanés dans un repère de temps virtuel vide de devenir.",
+        "Deux éclairs à séparation de genre espace ont Δt non nul dans un autre repère.",
+        "La précision physique est que ces événements ne peuvent être reliés causalement par un signal subluminal ou lumineux ; cela ne signifie pas que leurs dates coordonnées soient fictives."
+      ],
+      [
+        "VI.38",
+        "Le cas général des deux événements",
+        "PUF 1968, numérisation UQAC, p. 110–111",
+        "Bergson reprend enfin les transformations lorsque Δt’ et Δx’ sont tous deux non nuls. Il montre la relation invariante et interprète le mélange des termes comme l'effet descriptif du changement de repère.",
+        "Avec Δx’ = 3, cΔt’ = 5, β = 0,6, on obtient Δx = 7,5 et cΔt = 8,5 ; I = −16 m² des deux côtés.",
+        "Contrairement à la séparation de genre espace, une séparation de genre temps définit un ordre causal invariant. Les changements de coordonnées n'altèrent pas ce fait."
+      ],
+      [
+        "VI.39",
+        "L'apport physique reconnu",
+        "PUF 1968, numérisation UQAC, p. 111–112",
+        "Bergson attribue la nouveauté physique à la détermination des relations entre propagation lumineuse et translation des corps. Il refuse d'en conclure que la durée vécue se fusionne réellement avec l'étendue.",
+        "Le même dispositif peut être décrit par des valeurs différentes liées par des transformations testables.",
+        "Dans la physique moderne l'espace-temps a une structure réelle au sens des relations et des prédictions ; son interprétation métaphysique ne se réduit pas aux catégories de Bergson."
+      ],
+      [
+        "VI.40",
+        "Le retour au problème de la durée",
+        "PUF 1968, numérisation UQAC, p. 112",
+        "Le chapitre ferme la boucle avec la pluralité des temps et la simultanéité : l'invariant géométrique constitue pour Bergson une représentation d'une vérité physique, non une abolition du devenir.",
+        "Revenir à l'expérience de l'action après avoir étudié les mesures relativistes.",
+        "La remarque finale et les appendices prolongent la discussion ; leur lecture reste nécessaire avant de clôturer l'ouvrage."
+      ]
+    ]
+  ]
+];
+  const bergsonDurationSixLabs=[
+  [
+    "Atelier 1 · Un événement ou deux ?",
+    "Une lampe s'allume à un point donné. Deux physiciens la datent et localisent avec des coordonnées différentes. A-t-on nécessairement deux allumages ?",
+    "Non. Il faut d'abord identifier la même occurrence, puis appliquer les transformations entre les coordonnées. L'invariant concerne une paire d'événements identifiés, pas deux phénomènes différents."
+  ],
+  [
+    "Atelier 2 · L'invariant d'une paire simultanée",
+    "Dans S’, Δx’ = 3 m, Δt’ = 0, Δy’ = Δz’ = 0. Le repère S’ se déplace à 0,6 c selon x. Déterminer I dans les deux repères.",
+    "γ = 1,25 ; Δx = 3,75 m et cΔt = 2,25 m. Dans S’, I = 9 m² ; dans S, 3,75² − 2,25² = 9 m². L'intervalle est invariant. La séparation 3,75 m ne désigne pas la longueur contractée, car les deux événements ne sont plus simultanés dans S."
+  ],
+  [
+    "Atelier 3 · Le changement général",
+    "Toujours avec β = 0,6, considérer Δx’ = 3 m et cΔt’ = 5 m, sans séparation transverse. Comparer les carrés dans S et S’.",
+    "Δx = 1,25(3 + 0,6×5) = 7,5 m ; cΔt = 1,25(5 + 0,6×3) = 8,5 m. Dans S’, I = 9 − 25 = −16 m² ; dans S, 56,25 − 72,25 = −16 m². C'est une séparation de genre temps."
+  ],
+  [
+    "Atelier 4 · Les trois types de séparation",
+    "Classer I = +9 m², I = 0 pour deux événements distincts, et I = −16 m² avec la convention Δr² − c²Δt². Dans quel cas une horloge matérielle pourrait-elle relier les deux événements ?",
+    "Genre espace, genre lumière, genre temps. Une horloge matérielle peut relier deux événements de genre temps ; un signal lumineux peut relier deux événements distincts de genre lumière. Pour la paire de genre temps, le temps propre du trajet inertiel direct vaut √(−I)/c = 4/c s."
+  ],
+  [
+    "Atelier 5 · Hélice et cercle",
+    "Sur un plan un mobile parcourt un cercle. On ajoute une hauteur proportionnelle à t. Que permet la courbe obtenue, et que dissimule-t-elle selon Bergson ?",
+    "Elle conserve les positions et leurs dates, et sa projection donne le trajet spatial ; elle ne restitue pas par elle-même l'activité de réalisation du mouvement. Le dessin est une analogie euclidienne, et non le véritable espace-temps relativiste."
+  ],
+  [
+    "Atelier 6 · Le film et les feuillets blancs",
+    "Un planning représente le futur par des cases encore vides. En quoi cela éclaire-t-il la critique du film déjà constitué ?",
+    "La présence d'une date sur un axe n'implique pas que le contenu de cette date soit déjà déterminé. La critique de Bergson porte sur le passage d'un modèle de succession à une ontologie où le devenir serait un simple défilement d'états donnés."
+  ],
+  [
+    "Atelier 7 · Analyser n'est pas composer",
+    "Choisir une œuvre terminée, puis distinguer trois ordres : celui dans lequel on l'a composée, celui dans lequel on l'analyse et celui dans lequel on la présente à autrui.",
+    "Ces ordres peuvent différer. L'analyse rétrospective n'est pas la production effective ; elle peut faire apparaître des relations nouvelles, mais ne doit pas faire passer une décomposition possible pour la genèse réelle. Application pédagogique Atlas de l'exemple de l'architecte, non une proposition explicitement formulée sur l'art par le chapitre."
+  ],
+  [
+    "Atelier 8 · Un désaccord sans rejet de la science",
+    "Distinguer ce que Bergson reconnaît à la géométrie de Minkowski de ce qu'il refuse d'en conclure. Quelle distinction moderne limite son interprétation ?",
+    "Il reconnaît un invariant et sa puissance de recherche ; il refuse d'en déduire une réalité entièrement achevée où la durée serait sans efficacité. La physique distingue réellement les temps propres des différentes trajectoires et les relations causales invariantes ; ces résultats ne sont pas des fictions. Le débat ontologique sur le devenir doit être argumenté séparément."
+  ]
+];
+  const bergsonDurationSixFrame=[
+  [
+    "1 · De la figure optique à l’invariant",
+    "VI.1–5",
+    "Construire la relation invariante"
+  ],
+  [
+    "2 · De la distance euclidienne à l'intervalle de Minkowski",
+    "VI.6–10",
+    "Généraliser aux événements successifs"
+  ],
+  [
+    "3 · La quatrième dimension et sa singularité",
+    "VI.11–15",
+    "Distinguer métrique et dimensions spatiales"
+  ],
+  [
+    "4 · L'univers plat et la genèse représentée",
+    "VI.16–20",
+    "Comprendre la chronologie représentée"
+  ],
+  [
+    "5 · Le film, le bloc et l'ouverture du devenir",
+    "VI.21–25",
+    "Interroger le futur déjà donné"
+  ],
+  [
+    "6 · La critique de la métaphysique et la différence création/décomposition",
+    "VI.26–30",
+    "Distinguer genèse et analyse rétrospective"
+  ],
+  [
+    "7 · Retour à la géométrie relativiste",
+    "VI.31–35",
+    "Revenir aux résultats physiques"
+  ],
+  [
+    "8 · Le réel et le virtuel dans la conclusion",
+    "VI.36–40",
+    "Reformuler la question de la durée"
+  ]
+];
+  const bergsonDurationSixCalc=[
+  [
+    "A · Genre espace",
+    "(3 ; 0)",
+    "(3,75 ; 2,25)",
+    "+9 m²"
+  ],
+  [
+    "B · Genre temps",
+    "(3 ; 5)",
+    "(7,5 ; 8,5)",
+    "−16 m²"
+  ],
+  [
+    "C · Genre lumière",
+    "(3 ; 3)",
+    "(6 ; 6)",
+    "0 m²"
+  ]
+];
+  const bergsonDurationSixCausal=[
+  [
+    "I > 0",
+    "Genre espace",
+    "Pas de signal causal entre ces événements ; ordre coordonné variable."
+  ],
+  [
+    "I < 0",
+    "Genre temps",
+    "Un signal subluminal peut relier les événements ; ordre causal invariant."
+  ],
+  [
+    "I = 0 (événements distincts)",
+    "Genre lumière",
+    "Une trajectoire lumineuse peut les relier."
+  ]
+];
+  const bergsonDurationSixDouble=[
+  [
+    "Ce que le modèle retient",
+    "Positions, dates et relations",
+    "Une hélice figure des passages datés."
+  ],
+  [
+    "Ce qu’il ne restitue pas par lui-même",
+    "L’activité de genèse",
+    "Une courbe achevée n’est pas le mouvement en train de se faire."
+  ],
+  [
+    "Ce qu’il permet en plus",
+    "Des analyses rétrospectives multiples",
+    "Une maison peut être analysée dans différents ordres."
+  ],
+  [
+    "Limite de la critique",
+    "Les projections ne sont pas toutes physiquement valides",
+    "La structure causale et les lois restent contraignantes."
+  ]
+];
+  const bergsonDurationSixLayers=[
+  [
+    "Calcul",
+    "Transformations et invariant",
+    "Contrôlable indépendamment de Bergson."
+  ],
+  [
+    "Mesure",
+    "Horloges, événements et temps propre",
+    "Les écarts observés sont réels."
+  ],
+  [
+    "Expérience",
+    "Succession, action, création",
+    "Objet de la recherche bergsonienne."
+  ],
+  [
+    "Métaphysique",
+    "Devenir ouvert ou totalité donnée",
+    "La représentation seule ne tranche pas ce débat."
+  ]
+];
+  const bergsonDurationSixCross=[
+  [
+    "Minkowski",
+    "Géométrie à quatre dimensions",
+    "Invariant et signature."
+  ],
+  [
+    "Eddington",
+    "Référence discutée par Bergson",
+    "Interprétation philosophique de la représentation."
+  ],
+  [
+    "Silberstein",
+    "Référence historique du chapitre",
+    "Expression géométrique de la relativité."
+  ],
+  [
+    "L’Évolution créatrice / Le Bergsonisme",
+    "Raccord éditorial",
+    "Création, durée et pluralité ; vérifier Deleuze dans son texte."
+  ]
+];
+  function bergsonDurationSixPanel(table,ext){
+    const src='https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf';
+    const page=r=>Number(r[2].match(/p\. (\d+)/)[1]);
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-duration-six-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src+'#page='+page(r),'Lire le chapitre VI · PUF, numérisation UQAC')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-duration-six-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const lab=r=>'<details class="a1kant-extra" data-a1-bergson-duration-six-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>';
+    return "<details class=\"a1kant-extra\" data-a1-bergson-duration-six><summary>VI · L’Espace-Temps à quatre dimensions — lecture suivie (40 moments)</summary><div class=\"bodytext\"><p><b>Découvrir :</b> pensez à une maison achevée et à son chantier. On peut parcourir son plan dans plusieurs ordres ; cela ne restitue pas automatiquement l’acte de construction. Bergson demande ce que la représentation géométrique conserve et ce qu’elle laisse de côté.</p><p><b>Assimiler :</b> la relativité réunit espace et temps dans des relations invariantes. La signature de la métrique distingue cependant la coordonnée temporelle des coordonnées spatiales.</p><p><b>Approfondir :</b> Bergson défend la réalité positive du devenir contre sa réduction à une totalité déjà constituée. Cette thèse ne réfute ni l’invariant de Minkowski ni les différences mesurables de temps propre.</p><p>"+ext(src+'#page=91','PUF 1968, numérisation UQAC · p. 91–112')+'</p>'+table('Architecture argumentative du chapitre VI',['Mouvement','Moments','Opération'],bergsonDurationSixFrame,'data-a1-bergson-duration-six-frame')+'<p>Posons I = Δx² + Δy² + Δz² − c²Δt². Exemples unidimensionnels : β = v/c = 0,6 ; γ = 1,25 ; les couples sont (Δx ; cΔt), en mètres.</p>'+table('Trois paires d’événements : conservation de I',['Paire','S’','S','I commun'],bergsonDurationSixCalc,'data-a1-bergson-duration-six-calc')+table('La structure causale et le signe de I',['Signe','Genre','Interprétation'],bergsonDurationSixCausal,'data-a1-bergson-duration-six-causal')+table('La double inadéquation de la représentation selon Bergson',['Aspect','Problème','Exemple'],bergsonDurationSixDouble,'data-a1-bergson-duration-six-double')+table('Quatre plans à distinguer',['Plan','Objet','Limite'],bergsonDurationSixLayers,'data-a1-bergson-duration-six-layers')+table('Sources et raccords',['Référence','Statut','Problème'],bergsonDurationSixCross,'data-a1-bergson-duration-six-cross')+'<h4>Les huit mouvements de l’argument</h4>'+bergsonDurationSixGroups.map(group).join('')+'<h4>Ateliers corrigés</h4>'+bergsonDurationSixLabs.map(lab).join('')+'<p><b>Repère scientifique :</b> '+ext('https://www.einstein-online.info/en/relativity_space_time/','Relativité de l’espace et du temps · Einstein Online')+'</p>'+"<p>La division en 40 moments, les tables et les ateliers constituent une reconstruction Atlas. Les références à Eddington et Silberstein suivent les indications de Bergson, sans collation indépendante. Le raccord à Deleuze reste à vérifier dans son texte original.</p></div></details>";
+  }
   function bergsonDurationPanel(table,ext){
     return '<div class="bodytext" data-a1-bergson-orientation data-a1-bergson-duration-map><h4>Carte-mère · de la relativité au problème de la durée</h4><p>Le sommaire de la deuxième édition (Alcan, 1923) et le texte numérisé de la septième (PUF, 1968) ont été retrouvés. Bergson indique en 1923 que le corps du livre de 1922 reste inchangé et qu’il ajoute trois appendices. Les repères ci-dessous sont les pages de début dans Alcan 1923 ; les questions et opérations de lecture sont des reconstructions éditoriales, non une annotation suivie.</p>'+table('Architecture de Durée et simultanéité',['Passage','Page 1923','Question directrice','Travail de lecture'],bergsonDurationMap,'data-a1-bergson-duration-row')+'<h4>Trois plans à ne pas confondre</h4>'+table('Précautions de lecture',['Plan','Question'],[
     ['Bergson','Comment l’expérience de la succession et des flux éclaire-t-elle l’idée de durée ?'],
     ['Physique','Comment les mesures des horloges et la simultanéité dépendent-elles des référentiels ou des trajectoires ? La dilatation temporelle est confirmée expérimentalement.'],
     ['Deleuze','Comment le problème de la multiplicité et de l’unité du temps est-il reconfiguré dans Le Bergsonisme IV ? La lecture devra être vérifiée directement dans son texte.']
-    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : chapitre VI, la représentation à quatre dimensions et son interprétation philosophique.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+bergsonDurationFivePanel(table,ext)+'</div>';
+    ],'data-a1-bergson-duration-plan')+'<p>Ne pas transformer la distinction philosophique entre durée vécue et mesure du temps en réfutation des résultats physiques de la relativité. Les temps propres le long de trajectoires distinctes peuvent différer ; leur réalité ne dépend pas du sentiment subjectif du passage du temps.</p><p>'+ext('https://fr.wikisource.org/wiki/Dur%C3%A9e_et_simultan%C3%A9it%C3%A9','Sommaire · Alcan, 1923')+' · '+ext('https://classiques.uqam.ca/classiques/bergson_henri/duree_simultaneite/duree_et_simultaneite.pdf','Texte intégral · PUF, 1968, numérisation UQAC')+' · '+ext('https://www.einstein-online.info/en/relativity_space_time/','Repère de physique · Einstein Online')+'</p><p>Étape suivante : remarque finale et trois appendices de l’édition de 1923.</p>'+bergsonDurationOnePanel(table,ext)+bergsonDurationTwoPanel(table,ext)+bergsonDurationThreePanel(table,ext)+bergsonDurationFourPanel(table,ext)+bergsonDurationFivePanel(table,ext)+bergsonDurationSixPanel(table,ext)+'</div>';
   }
   function bergsonOriginalPanel(){
     const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
