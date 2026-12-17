@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · introduction I approfondie (24 moments)",
+    "Carte-mère · deux introductions approfondies (78 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9789,12 +9789,12 @@
     "24–98¹",
     "Comment l’intuition devient-elle une méthode de philosophie ?",
     "Comprendre qu’une question peut être mal posée par les catégories dont elle hérite.",
-    "Repères à approfondir : durée, intuition, intelligence, clarté, rapports science/métaphysique, langage, idées générales et position des problèmes.",
+    "Suivre la genèse de l’intuition, les deux clartés, la coopération science/métaphysique, la formation des idées générales, les faux problèmes et l’apprentissage de la recherche.",
     "Distinguer précision conceptuelle, intuition et prétention à une connaissance sans médiation ; confronter la critique de Kant aux textes de Kant.",
     "Le Bergsonisme I ; Kant : conditions et limites de la connaissance.",
     "L’intuition bergsonienne suppose-t-elle de sortir du temps ?",
     "Non. Bergson cherche au contraire à retrouver la durée réelle.",
-    "Orientation · lecture suivie à venir",
+    "54 moments · 10 ateliers",
     "Introduction_(deuxi%C3%A8me_partie)"
   ],
   [
@@ -10161,11 +10161,636 @@
     const retro=table('Comprendre après coup sans réécrire les faits',['Moment','Ce qui change','À distinguer'],[['Conditions antérieures','Des dispositions, matériaux et relations existent','Elles n’équivalent pas à la forme achevée'],['Création effective','Une nouvelle forme apparaît','Elle n’est pas un simple déploiement'],['Rétrospection','La nouveauté permet de discerner des antécédents','Nouvelle intelligibilité, pas causalité rétrograde']],'data-a1-bergson-retro-retrospection');
     return '<div data-a1-bergson-retro><h4>Suivre les arguments · vingt-quatre moments</h4><p>La première introduction reconstruit le problème du temps pour montrer pourquoi la philosophie doit inventer des distinctions adéquates à un devenir réel. Les quatre groupes sont éditoriaux ; les exemples servent à éprouver les distinctions.</p>'+table('Huit repères du sommaire de l’introduction I (reformulés)',['Thème','Problème'],bergsonThoughtRepers,'data-a1-bergson-thought-repere')+bergsonRetroGroups.map(group).join('')+measure+possible+retro+'<h4>Ateliers d’appropriation</h4>'+bergsonRetroLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-retro-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 1–23')+' ; lecture argumentative des passages structurants, non collation exhaustive. Les reconstructions éditoriales et la lecture de Kant par Bergson ne doivent pas être confondues avec les textes des auteurs discutés.</p></div>';
   }
+
+  const bergsonMethodGroups=[
+  [
+    "Retrouver la durée et les degrés de l’intuition",
+    [
+      [
+        "II.1",
+        "Une méthode née d’un problème",
+        "Ouverture : durée et intuition",
+        "La découverte de la durée conduit Bergson à modifier sa méthode ; l’intuition n’est pas posée d’avance comme principe universel.",
+        "Une méthode d’étude du vivant change lorsqu’on découvre que son objet se transforme pendant l’observation.",
+        "Partir d’une expérience rencontrée, non d’une définition préalable de toute philosophie."
+      ],
+      [
+        "II.2",
+        "L’intuition ne quitte pas le temps",
+        "Confrontation aux intuitions de l’éternel",
+        "L’intelligence courante stabilise le temps dans une représentation spatiale. Rejoindre la durée exige donc un effort inverse, non une fuite vers un principe intemporel.",
+        "On revient au déroulement d’une mélodie plutôt qu’à une structure supposée hors de toute succession.",
+        "C’est la lecture de Schelling et Schopenhauer par Bergson, à vérifier chez eux."
+      ],
+      [
+        "II.3",
+        "L’unité comme résultat",
+        "Critique des systèmes déductifs",
+        "Une philosophie doit examiner séparément les problèmes. L’éventuelle unité du monde ne peut être assurée par la seule généralité du principe choisi.",
+        "Un même mot peut regrouper des phénomènes sans expliquer leurs différences.",
+        "Ne pas exclure toute unité ; ne pas la décréter avant l’enquête."
+      ],
+      [
+        "II.4",
+        "Le premier domaine : la vie intérieure",
+        "Connaissance intuitive",
+        "Le sujet ressaisit la continuité vécue où le passé contribue au présent ; il ne s’observe plus seulement à travers un inventaire d’états.",
+        "Dans une hésitation, les motifs évoluent au lieu de rester identiques en attendant d’être pesés.",
+        "Immédiateté de l’expérience ne signifie pas facilité ni certitude de toute interprétation."
+      ],
+      [
+        "II.5",
+        "Élargir la conscience",
+        "Au-delà du moi actuel",
+        "Bergson envisage une expérience allant des marges inconscientes de la conscience aux rapports entre consciences ; l’intuition n’est donc pas limitée à l’introspection étroite.",
+        "Une impression d’abord vague peut devenir saisissable lorsque l’attention s’y maintient.",
+        "Les hypothèses d’interpénétration psychologique demeurent des propositions historiques, non des capacités établies."
+      ],
+      [
+        "II.6",
+        "Le vivant et le matériel",
+        "Extension de la méthode",
+        "Bergson explore une intuition du devenir vital puis de la mobilité réelle de la matière. Les différents usages se rattachent à la durée sans être identiques.",
+        "Un développement biologique et un vécu ont chacun un ordre de transformation à étudier.",
+        "L’extension à la vie et à la matière n’est pas une preuve par analogie ni une théorie biologique ou physique."
+      ]
+    ]
+  ],
+  [
+    "Mobilité, clarté et expression",
+    [
+      [
+        "II.7",
+        "Deux directions de la pensée",
+        "Le sens fondamental",
+        "L’intelligence commence volontiers par des choses stables ; l’intuition commence par la transition et comprend le stable comme une abstraction opérée sur le processus.",
+        "Une photographie isole un état du danseur ; elle ne constitue pas le mouvement dansé.",
+        "Le stable est un repère utile, pas nécessairement un fondement ontologique."
+      ],
+      [
+        "II.8",
+        "L’effort et la création",
+        "Durée comme croissance",
+        "La nouveauté n’est pas toujours recomposition de morceaux anciens ; l’intuition vise la continuité génératrice dont le résultat ne s’épuise pas dans ses éléments.",
+        "Une improvisation transforme ses propres contraintes au cours de son déroulement.",
+        "L’intuition est une attention exigeante et intermittente, non inspiration automatique."
+      ],
+      [
+        "II.9",
+        "La clarté de la reconnaissance",
+        "Deux formes de clarté",
+        "Une proposition paraît immédiatement claire lorsqu’elle combine des notions déjà disponibles. Cette aisance tient à une familiarité intellectuelle.",
+        "Une formule connue appliquée à un cas neuf peut donner rapidement un résultat lisible.",
+        "Compréhension rapide et adéquation à l’objet sont deux critères distincts."
+      ],
+      [
+        "II.10",
+        "La clarté par ses effets",
+        "Une idée neuve à éprouver",
+        "Une notion d’abord difficile peut éclairer plusieurs problèmes ; les résultats de ces applications permettent en retour de préciser la notion.",
+        "La durée qualitative devient moins obscure en éclairant le vécu, la mémoire et le choix.",
+        "L’obscurité initiale n’est pas une garantie de profondeur : les applications doivent effectivement éclairer quelque chose."
+      ],
+      [
+        "II.11",
+        "Les notions usuelles et la controverse",
+        "Avantage des catégories familières",
+        "Les catégories de la conversation sont disponibles avant l’enquête. Un raisonnement qui les conserve peut donner une apparence de supériorité au détriment d’une distinction neuve.",
+        "Si deux interlocuteurs admettent que la liberté est un choix entre options fixes, le débat devient étroit.",
+        "Critiquer la formulation d’un débat n’est pas prétendre avoir déjà répondu à toutes ses objections."
+      ],
+      [
+        "II.12",
+        "Concepts, images et métaphores",
+        "Communiquer l’intuition",
+        "L’intuition doit passer par l’intelligence pour être communiquée. Un ensemble d’images peut orienter l’attention vers une expérience que le concept abstrait isolé manquerait.",
+        "La mélodie suggère une continuité vécue sans que l’esprit soit littéralement un morceau de musique.",
+        "Une image suggère ; la prendre comme explication causale serait une nouvelle transposition."
+      ]
+    ]
+  ],
+  [
+    "Science et métaphysique : distinction et coopération",
+    [
+      [
+        "II.13",
+        "Deux terrains de précision",
+        "Égalité de valeur",
+        "La métaphysique privilégie la connaissance de l’esprit et la science l’étude de la matière. Bergson attribue aux deux une portée réelle plutôt qu’un rapport de supériorité.",
+        "Une étude du geste vécu n’est pas en concurrence avec une mesure de sa trajectoire.",
+        "Il s’agit du partage méthodologique de Bergson, pas d’une frontière imposée aux sciences contemporaines."
+      ],
+      [
+        "II.14",
+        "L’origine pratique de l’intelligence",
+        "Matière, outil et action",
+        "L’intelligence se précise dans les opérations qui permettent de connaître et transformer la matière. Son adéquation pratique soutient l’hypothèse bergsonienne d’une affinité avec les structures matérielles.",
+        "Le constructeur trouve des relations géométriques efficaces en ajustant ses pièces.",
+        "L’efficacité technique ne suffit pas à démontrer toutes les thèses de réalisme scientifique."
+      ],
+      [
+        "II.15",
+        "Intelligence et mathématique",
+        "Précision des relations",
+        "Bergson distingue les conventions de notation du travail intellectuel qui saisit les relations ; il y voit une raison de ne pas limiter la science à une simple apparence.",
+        "Plusieurs notations peuvent exprimer la même relation mathématique.",
+        "Ne pas confondre sa thèse philosophique avec une théorie exhaustive des mathématiques modernes."
+      ],
+      [
+        "II.16",
+        "Les frontières de l’étude de l’esprit",
+        "Une physique de l’âme ?",
+        "L’esprit et la matière se rencontrent dans le corps et l’action ; les procédés de mesure et d’analyse y ont leur intérêt. Leur extension indiscriminée risque cependant de réduire le vécu à un schéma abstrait.",
+        "Mesurer la durée d’une réponse n’épuise pas ce qu’une décision signifie pour celui qui la mûrit.",
+        "Distinction entre niveaux, non négation des recherches psychologiques ou neurologiques."
+      ],
+      [
+        "II.17",
+        "Le contrôle réciproque",
+        "Frontière commune des disciplines",
+        "Les deux recherches peuvent se rejoindre dans des cas précis. Si leurs résultats ne concordent pas, il faut examiner les hypothèses, les faits et les catégories de chacune.",
+        "Une théorie du souvenir doit se confronter aux observations et préciser le sens de ce qu’elle appelle souvenir.",
+        "La métaphysique ne dispense pas de l’expérience scientifique ; la science n’autorise pas à elle seule une ontologie totale."
+      ],
+      [
+        "II.18",
+        "Probabilité, expérience et survie",
+        "Exemple d’une conclusion non définitive",
+        "Bergson oppose une démonstration d’immortalité fondée sur une définition de l’âme à une enquête sur le rapport cerveau-conscience, qui ne pourrait donner que des conclusions proportionnées aux faits.",
+        "Une hypothèse conditionnelle solide vaut mieux qu’une certitude tirée d’une définition stipulée.",
+        "La survie est une hypothèse de Bergson ; elle n'est pas scientifiquement établie, et la survie éventuelle n’est pas l’immortalité."
+      ]
+    ]
+  ],
+  [
+    "Défaire les systèmes et inventer les problèmes",
+    [
+      [
+        "II.19",
+        "La tentation du dogmatisme",
+        "Histoire des débuts de la métaphysique",
+        "Une recherche encore pauvre en observations peut transformer quelques concepts en axiomes universels. Bergson relie cette tendance à certaines traditions déductives et théologiques.",
+        "Définir toute existence comme manifestation d’un premier principe ne résout pas la diversité des cas.",
+        "C’est un diagnostic de Bergson ; il ne résume pas à lui seul Platon, Aristote ou les systèmes modernes."
+      ],
+      [
+        "II.20",
+        "L’extension qui vide le concept",
+        "Critique du principe omniprésent",
+        "Un concept qui désigne tout risque de perdre la différence grâce à laquelle il signifiait quelque chose ; Bergson applique cette objection notamment à la volonté universelle.",
+        "Si volonté et mécanisme désignent indistinctement tout ce qui existe, leur opposition n’éclaire plus le phénomène de décision.",
+        "Ne pas substituer cette objection à une lecture de Spinoza, Fichte, Schelling, Hegel ou Schopenhauer."
+      ],
+      [
+        "II.21",
+        "Une idée explicative n’est pas un agent",
+        "Dieu des philosophes et expérience",
+        "Bergson distingue une notion suprême obtenue par généralisation d’un principe agissant supposé accessible à l’expérience. Il laisse ouverte la portée de l’intuition et son rapprochement avec le mysticisme.",
+        "Donner un nom à une cause ne permet pas de constater son action.",
+        "Cette proposition ne démontre ni l’existence de Dieu ni la fiabilité d’une expérience mystique."
+      ],
+      [
+        "II.22",
+        "La philosophie de la cité",
+        "Les termes socialement préparés",
+        "Les mots usuels fournissent des divisions adaptées à la vie commune. En les acceptant comme divisions du réel, le philosophe peut hériter de questions et de réponses qui n’ont jamais été examinées.",
+        "Une classification administrative peut regrouper des situations dont la genèse diffère.",
+        "La commodité publique d’un classement ne prouve pas sa valeur métaphysique."
+      ],
+      [
+        "II.23",
+        "Poser, découvrir, inventer",
+        "Genèse du problème",
+        "La recherche ne consiste pas seulement à découvrir une réponse dans un cadre fixé. Elle peut inventer les termes qui donnent enfin prise sur une difficulté.",
+        "Redéfinir la question de la liberté après avoir étudié la maturation d’une décision.",
+        "L’invention du problème ne veut pas dire inventer les faits ; la solution n’est pas automatiquement connue."
+      ],
+      [
+        "II.24",
+        "Plaisir et bonheur",
+        "Épreuve d’une question héritée",
+        "Avant d’identifier ou d’opposer ces notions, Bergson demande si leurs regroupements correspondent à des structures communes ou à des intérêts pratiques hétérogènes.",
+        "Des plaisirs brefs et des satisfactions liées à une activité longue peuvent appeler des descriptions différentes.",
+        "Une définition lexicale clarifie l’usage des mots ; elle ne décide pas à elle seule du rapport entre les expériences."
+      ]
+    ]
+  ],
+  [
+    "D’où viennent les idées générales ?",
+    [
+      [
+        "II.25",
+        "Une fonction avant les classifications",
+        "Enquête sur les facultés",
+        "Le découpage de l’esprit en facultés doit être interrogé par leurs fonctions dans la vie ; ensuite seulement on peut étudier leurs transformations chez l’humain.",
+        "Une catégorie de mémoire utile à un geste n’est pas nécessairement celle qui explique un souvenir raconté.",
+        "Explication fonctionnelle et réduction de toute pensée à l’utilité ne se confondent pas."
+      ],
+      [
+        "II.26",
+        "Généraliser en agissant",
+        "Sélection vitale",
+        "Un organisme peut sélectionner une propriété commune à des situations différentes sans former une idée réfléchie de cette propriété.",
+        "Un animal se dirige vers plusieurs sources de nourriture en réagissant selon un même besoin.",
+        "Le classement comportemental n’implique pas que l’organisme possède notre concept explicite."
+      ],
+      [
+        "II.27",
+        "L’habitude devenue idée",
+        "Régularité des réponses",
+        "Des objets différents qui déclenchent un comportement semblable peuvent être reconnus comme appartenant à un groupe. Le langage et la réflexion prolongent puis transforment cette opération.",
+        "Plusieurs dispositifs déclenchent la même alerte, mais cette similitude fonctionnelle n’efface pas leur différence de structure.",
+        "Ressemblance pratique et identité intrinsèque doivent être examinées séparément."
+      ],
+      [
+        "II.28",
+        "Généralités du vivant",
+        "Ressemblance biologique",
+        "Certains regroupements ne sont pas seulement commodes : ils s’appuient, selon Bergson, sur les relations entre organismes, leurs formes et leur histoire.",
+        "Des traits anatomiques communs peuvent orienter une étude comparative des espèces.",
+        "La hiérarchie du vivant chez Bergson est historique ; ne pas assimiler ses classifications à la phylogénétique actuelle."
+      ],
+      [
+        "II.29",
+        "Généralités de la matière",
+        "Répétition et identité",
+        "Bergson distingue du rapprochement biologique la répétition de propriétés physiques susceptibles d’une définition mesurable. Il rattache les qualités perçues aux échelles de condensation.",
+        "Un même type de phénomène peut être identifié par une relation mesurable dans des conditions distinctes.",
+        "Sa distinction et ses conjectures sur les fréquences ou les échelles ne constituent pas une physique établie."
+      ],
+      [
+        "II.30",
+        "Généralités fabriquées",
+        "Modèles, outils et conventions",
+        "La fabrication permet de grouper des objets selon un modèle ou un schéma de construction produit par nous. Le succès de tels concepts favorise l’extension de leur logique à d’autres domaines.",
+        "Des chaises répondent à un usage et à des schèmes de fabrication ; la catégorie ne fonctionne pas comme une espèce biologique.",
+        "Ne pas déduire du succès des catégories de fabrication la validité de toutes les idées générales."
+      ]
+    ]
+  ],
+  [
+    "Faux problèmes, néant et ordre",
+    [
+      [
+        "II.31",
+        "L’origine de l’être",
+        "Enquête sur une présupposition",
+        "Le problème paraît exiger une explication parce que l’on se représente l’absence totale d’être comme antérieure ou plus simple. Bergson demande si cette représentation a un contenu.",
+        "Supposer un espace vide fait encore intervenir une représentation positive.",
+        "Le néant absolu n’est pas identique au vide physique ni à une absence particulière."
+      ],
+      [
+        "II.32",
+        "Le désordre",
+        "Le présupposé de l’ordre",
+        "Bergson examine si le désordre absolu peut être pensé ou si ce que nous appelons désordre désigne un arrangement qui ne répond pas à notre attente.",
+        "Pour le musicien qui attend un rythme donné, une improvisation peut sembler désordonnée sans être sans organisation.",
+        "Ne pas identifier désordre bergsonien, hasard mathématique et entropie physique."
+      ],
+      [
+        "II.33",
+        "L’absence comme substitution",
+        "Analyse de la négation",
+        "Supprimer quelque chose laisse normalement place à autre chose ; la négation exprime souvent l’écart entre une attente et la présence rencontrée.",
+        "Une table sans la clé attendue reste occupée par d’autres choses ou par l’espace disponible.",
+        "La négation locale a un rôle légitime ; le problème est son élévation à une absence absolue."
+      ],
+      [
+        "II.34",
+        "Suggestion intuitive et contrôle intellectuel",
+        "L’épreuve de la formulation",
+        "L’intuition dirige l’attention vers une difficulté ; l’intelligence examine ensuite les concepts impliqués, leurs contradictions et leurs usages.",
+        "Après avoir repéré une confusion, on teste chaque proposition pour voir où elle apparaît.",
+        "Dissoudre un problème doit pouvoir se justifier par analyse, non par refus de répondre."
+      ],
+      [
+        "II.35",
+        "Le criticisme de Kant selon Bergson",
+        "Ordre et connaissance",
+        "Bergson lit le criticisme comme dépendant de l’idée qu’un ordre doit être imposé à un donné supposé incohérent. Il pense pouvoir lever la difficulté en examinant le concept de désordre.",
+        "Avant de décider si l’ordre vient du sujet ou du monde, interroger les différentes acceptions d’ordre.",
+        "Ce déplacement bergsonien n’est pas une restitution exhaustive de la Critique de la raison pure."
+      ],
+      [
+        "II.36",
+        "Libérer une recherche positive",
+        "Problèmes véritables",
+        "Dissiper la contradiction née d’un terme mal construit libère les recherches sur des processus déterminés : formation d’un ordre particulier, transformations de la matière ou de l’esprit.",
+        "On remplace une interrogation abstraite sur tout ordre par une étude des conditions d’organisation d’un phénomène.",
+        "Un problème difficile n’est pas automatiquement faux ; les conditions positives de son étude restent à établir."
+      ]
+    ]
+  ],
+  [
+    "Mettre la méthode à l’épreuve dans les œuvres",
+    [
+      [
+        "II.37",
+        "Se refaire étudiant",
+        "Préparation scientifique",
+        "La recherche intuitive exige de longues études préalables lorsque son objet rencontre des phénomènes étudiés par les sciences. Les difficultés peuvent imposer de nouvelles compétences.",
+        "Une question sur la mémoire oblige à étudier les observations disponibles et leur méthode de production.",
+        "Une intuition n’autorise pas à se prononcer hors de son champ de compétence."
+      ],
+      [
+        "II.38",
+        "Le jugement et l’action sociale",
+        "Sujet stable, attributs variables",
+        "La langue stabilise des objets et leur attribue des propriétés afin de coordonner l’attention collective. Cette organisation pratique ne doit pas décider seule de la nature du changement.",
+        "Dire que le bois est humide puis sec suppose un sujet stable pour transmettre l’information.",
+        "Le fonctionnement des phrases ne prouve ni n’exclut l’existence d’un support métaphysique."
+      ],
+      [
+        "II.39",
+        "L’Essai : substantialité de la durée",
+        "Première application",
+        "Bergson rapproche l’unité vécue du moi de la continuité d’une mélodie. La permanence n’exige pas un support immobile ajouté aux états séparés.",
+        "Le sens d’une phrase se maintient et se transforme avec chaque mot.",
+        "L’unité qualitative n'est ni juxtaposition d’états ni identité sans changement."
+      ],
+      [
+        "II.40",
+        "Matière et mobilité",
+        "Dialogue avec la physique",
+        "Bergson rappelle ses recherches sur la matière à partir de la mobilité et relève des rapprochements avec les théories physiques de son époque.",
+        "Un objet stable à l’échelle de l’action peut relever de processus étudiés à une autre échelle.",
+        "Les analogies onde-corpuscule ou Whitehead ne démontrent pas la métaphysique bergsonienne ; la relativité physique n’est pas le relativisme épistémique."
+      ],
+      [
+        "II.41",
+        "Matière et mémoire : réduire l’échelle du problème",
+        "Le cas des aphasies",
+        "Le problème général de l’âme et du corps devient une recherche sur la mémoire des mots et les troubles de leur actualisation. Bergson y éprouve sa conception du rôle sélectif du cerveau.",
+        "Distinguer ce qu’une personne comprend, ce qu’elle peut dire et les conditions du rappel.",
+        "Il s’agit de l’interprétation historique de Bergson, non d’un diagnostic médical ni d’une réfutation des neurosciences."
+      ],
+      [
+        "II.42",
+        "Perception et déplacement du dualisme",
+        "Réalisme et idéalisme",
+        "Au lieu de partir de sensations internes projetées vers l’extérieur, Bergson replace le corps et les choses dans un champ d’images et examine la sélection perceptive. La mémoire concrète intervient dans cette sélection.",
+        "Un objet perçu est étudié à partir de ce qui importe à l’action d’un corps situé dans le monde.",
+        "La perception pure est une limite méthodologique ; elle ne décrit pas toute perception réelle."
+      ]
+    ]
+  ],
+  [
+    "La compétence plutôt que le verbalisme",
+    [
+      [
+        "II.43",
+        "Intelligence et intuition comme deux attentions",
+        "Retour sur l’objection d’irrationalisme",
+        "Bergson réserve à l’intuition l’attention à l’esprit, tout en reconnaissant pleinement les pouvoirs de l’intelligence à l’égard de la matière. Entre les deux, des domaines mixtes exigent des méthodes articulées.",
+        "La durée vécue et les conditions physiques d’une activité appellent des regards susceptibles de coopérer.",
+        "L’intuition ne se réduit ni à l’instinct ni à un sentiment subjectif."
+      ],
+      [
+        "II.44",
+        "La fonction originaire du langage",
+        "Communication et coopération",
+        "Le langage permet d’indiquer à autrui des objets d’action et de transmettre des consignes. Sa stabilisation rend la collaboration possible.",
+        "Nommer la même pièce d’un outil permet à deux personnes de travailler ensemble.",
+        "Cette généalogie n’épuise pas la poésie, les usages scientifiques ou les inventions du langage."
+      ],
+      [
+        "II.45",
+        "Science, philosophie et conversation",
+        "Trois formes d’activité",
+        "La science précise les représentations par ses méthodes ; la philosophie cherche les articulations de la durée ; les idées communes soutiennent les échanges pratiques.",
+        "Un énoncé scientifique appelle un contrôle qui diffère d’une affirmation usuelle sur la vie courante.",
+        "Il ne s’agit pas de mépriser la conversation : ses critères ne se substituent pas aux enquêtes spécialisées."
+      ],
+      [
+        "II.46",
+        "Le danger du vraisemblable",
+        "La critique sans enquête",
+        "Un jugement qui ne compare une idée neuve qu’aux catégories les plus familières risque de refuser ce qui dérange les habitudes. Une critique féconde doit porter à nouveau sur la difficulté étudiée.",
+        "Une objection à un concept cite des observations pertinentes plutôt que sa seule étrangeté.",
+        "Ne pas confondre critique argumentée et opposition de principe ; la référence à l’intuition ne doit pas immuniser une thèse."
+      ],
+      [
+        "II.47",
+        "La compétence n’est pas universelle",
+        "Attention spécialisée",
+        "La notoriété dans une discipline ne donne pas une connaissance automatique des autres. Bergson valorise le travail et la force d’attention plutôt que l’aisance générale.",
+        "Un excellent géomètre doit apprendre l’histoire d’une institution avant de prétendre en expliquer la formation.",
+        "L’expertise peut se transmettre et coopérer ; elle reste liée à des problèmes et à des méthodes."
+      ],
+      [
+        "II.48",
+        "Faber, sapiens, loquax",
+        "Trois figures de l’activité",
+        "Bergson valorise la fabrication et la pensée capable de résoudre effectivement des problèmes ; il critique la parole qui prend son propre maniement pour connaissance.",
+        "Un artisan qui met un outil à l’épreuve et un chercheur qui vérifie une hypothèse ne font pas que parler de leurs objets.",
+        "Ces figures décrivent des directions d’activité, pas des catégories fixes de personnes."
+      ]
+    ]
+  ],
+  [
+    "Apprendre à réinventer et poursuivre l’enquête",
+    [
+      [
+        "II.49",
+        "Éduquer la main",
+        "Apprentissage manuel",
+        "Le travail concret développe une attention aux résistances et aux possibilités de la matière ; Bergson en fait une ressource éducative de premier ordre.",
+        "Construire un objet apprend à ajuster une intention à des contraintes que le plan n’avait pas prévues.",
+        "Il ne s’agit pas de dévaloriser les connaissances livresques."
+      ],
+      [
+        "II.50",
+        "Enseigner les méthodes",
+        "Science et invention",
+        "Plutôt que livrer exclusivement des résultats, l’enseignement doit faire pratiquer observation, vérification et reconstruction de la recherche.",
+        "Comparer deux expériences permet à l’élève d’identifier la question qui justifie un résultat.",
+        "Réinventer partiellement une démarche n’exige pas de reproduire seul toute l’histoire des sciences."
+      ],
+      [
+        "II.51",
+        "Lire à voix haute",
+        "Rythme et structure",
+        "Bergson propose de suivre les relations temporelles d’une page par sa diction, pour ressaisir le mouvement de la pensée avant de détailler ses significations.",
+        "La ponctuation et la progression d’un paragraphe peuvent faire entendre une objection et son dépassement.",
+        "L’appropriation d’un rythme complète, mais ne remplace pas, l’analyse des arguments."
+      ],
+      [
+        "II.52",
+        "Intuition et réflexion",
+        "Réponse à l’accusation d’instabilité",
+        "L’effort d’intuition est une forme de réflexion, non une simple spontanéité. Constater une mobilité fondamentale ne donne aucune consigne de préférer toujours le changement.",
+        "Une institution peut se transformer pour assurer une continuité de fonction.",
+        "Principe d’explication ontologique et règle normative de conduite demeurent distincts."
+      ],
+      [
+        "II.53",
+        "Conserver ou transformer",
+        "Décision dans la durée",
+        "Des stabilités peuvent être nécessaires à l’action ; leur maintien doit cependant être évalué en fonction de conditions qui changent. La pensée ne tire pas une politique d’une ontologie par simple déduction.",
+        "Une pratique collective peut rester utile ou cesser de l’être lorsque ses conditions disparaissent.",
+        "Les Deux Sources approfondit ces tensions sans pouvoir être déduit de cette introduction."
+      ],
+      [
+        "II.54",
+        "Une philosophie inachevée",
+        "Conclusion et histoire du travail",
+        "Bergson rappelle qu’aucune de ses œuvres suivantes ne pouvait être obtenue par simple prolongement logique de la précédente. Chaque problème requiert une extension effective de l’enquête.",
+        "Une théorie de la conscience ne contient pas automatiquement une théorie de la vie ou de la morale.",
+        "La cohérence du parcours est une construction progressive, non une licence de remplir les lacunes par analogie."
+      ]
+    ]
+  ]
+];
+  const bergsonMethodLabs=[
+  [
+    "Retrouver une durée",
+    "Décrire une minute d’hésitation en relevant d’abord des états successifs, puis leurs transformations réciproques. Qu’est-ce que la seconde description apporte ?",
+    "Elle montre comment un motif change de sens lorsque d’autres motifs apparaissent. La succession vécue ne se réduit pas à une liste d’états, sans que toute liste soit fausse."
+  ],
+  [
+    "Éprouver une idée nouvelle",
+    "Un concept peu familier prétend éclairer trois difficultés. Quels critères permettent de décider s’il mérite d’être conservé ?",
+    "Examiner ce qu’il distingue dans chaque cas, les problèmes qu’il reformule et les objections qu’il supporte. Ni son obscurité ni sa familiarité ne constituent une preuve."
+  ],
+  [
+    "Distinguer image et cause",
+    "La mélodie est utilisée pour parler du moi. Que peut-elle éclairer, et que ne démontre-t-elle pas ?",
+    "Elle suggère la continuité qualitative où le passé contribue au présent. Elle ne démontre pas une cause acoustique de la conscience, ni une théorie neuronale."
+  ],
+  [
+    "Coopérer sans confondre",
+    "Une recherche sur le souvenir met côte à côte une description vécue et des observations expérimentales. Comment les confronter ?",
+    "Expliciter le sens du souvenir dans chaque recherche, examiner les points réellement comparables et modifier les hypothèses si elles échouent aux observations. Ne pas décider de la survie à partir d'une simple définition."
+  ],
+  [
+    "Inventer la question",
+    "Le bonheur est-il une somme de plaisirs ? Distinguez une question de vocabulaire d’une enquête sur les expériences.",
+    "Le dictionnaire peut préciser l’usage des termes, mais l’enquête doit distinguer les formes de satisfaction, leur durée, leurs relations et leur genèse ; elle peut découvrir que l’opposition initiale mélange plusieurs problèmes."
+  ],
+  [
+    "Trois types de généralités",
+    "Comparez une famille d’espèces apparentées, une propriété physique mesurable et une catégorie de produits conçus selon un modèle. Quel principe les réunit ?",
+    "Le premier regroupement repose sur des ressemblances et une histoire du vivant ; le deuxième sur la possibilité d’identifier une même propriété ; le troisième sur un usage ou un modèle fabriqué. Ne pas traiter indistinctement tous les genres comme des essences."
+  ],
+  [
+    "Analyser le désordre",
+    "Un atelier semble en désordre à son visiteur mais son occupant sait où trouver ses outils. Quelles idées d’ordre interviennent ?",
+    "Le jugement de désordre dépend ici d’une attente ; il y a un autre arrangement. Cela ne signifie ni que tous les arrangements se valent ni que le hasard scientifique n’existe pas."
+  ],
+  [
+    "De la thèse à l’enquête",
+    "Pourquoi Bergson resserre-t-il le problème de l’esprit et du corps sur la mémoire des mots ?",
+    "Pour faire porter une recherche déterminée sur des faits accessibles et confronter la philosophie aux observations. L’interprétation des aphasies qu’il propose reste historiquement située."
+  ],
+  [
+    "Résister au verbalisme",
+    "Une personne assure qu’un concept philosophique est faux parce qu’il sonne invraisemblable. Quelle serait une objection plus solide ?",
+    "Reconstruire précisément le problème, examiner le texte et les phénomènes invoqués, puis signaler une incohérence précise ou une insuffisance de preuves. On peut ainsi discuter la thèse sans la réduire à son vocabulaire."
+  ],
+  [
+    "Réinventer un argument",
+    "Lire un paragraphe philosophique à voix haute, puis en reconstruire les étapes sans recopier les mots. Identifier le point où la pensée change de direction.",
+    "Faire apparaître le problème, l’hypothèse, l’objection et la modification éventuelle de la question. Vérifier la reconstruction contre le paragraphe : le rythme aide à discerner la structure mais ne suffit pas à valider l’interprétation."
+  ]
+];
+  const bergsonMethodRepers=[
+  [
+    "Durée et intuition",
+    "Naissance de la méthode dans une expérience de la succession."
+  ],
+  [
+    "Connaissance intuitive",
+    "Contact avec le devenir et extension progressive du champ de recherche."
+  ],
+  [
+    "Clarté intuitive",
+    "Une idée s’éprouve dans les problèmes qu’elle transforme."
+  ],
+  [
+    "Deux clartés",
+    "Familiarité et pouvoir d’élucidation ne coïncident pas."
+  ],
+  [
+    "Intelligence",
+    "Orientation vers la matière et l’action."
+  ],
+  [
+    "Connaissance intellectuelle",
+    "La science peut atteindre le réel selon Bergson."
+  ],
+  [
+    "Abstractions et métaphores",
+    "Exprimer une distinction sans substituer un symbole à l’expérience."
+  ],
+  [
+    "Métaphysique et science",
+    "Différences de méthode sans hiérarchie."
+  ],
+  [
+    "Entraide",
+    "Contrôles à la frontière des deux recherches."
+  ],
+  [
+    "Mysticisme",
+    "Interroger la portée d’une expérience sans la déduire d’un concept."
+  ],
+  [
+    "Indépendance",
+    "Refuser les principes explicatifs reçus sans enquête."
+  ],
+  [
+    "Termes des problèmes",
+    "Inventer des questions plutôt que choisir parmi des réponses prédécoupées."
+  ],
+  [
+    "Philosophie de la cité",
+    "Les mots coordonnent des actions collectives."
+  ],
+  [
+    "Idées générales",
+    "Enquête fonctionnelle et types de ressemblances."
+  ],
+  [
+    "Vrai et faux problèmes",
+    "Analyser les présupposés de l’ordre et de l’existence."
+  ],
+  [
+    "Criticisme",
+    "La confrontation à Kant selon Bergson."
+  ],
+  [
+    "Illusion intellectualiste",
+    "Éviter l’extension spéculative d’outils pratiques."
+  ],
+  [
+    "Enseignement",
+    "Apprendre une méthode en l’exerçant."
+  ],
+  [
+    "Homo loquax",
+    "Distinguer aisance verbale et enquête."
+  ],
+  [
+    "Philosophe, savant, homme intelligent",
+    "Articuler attention, savoir-faire et compétence déterminée."
+  ]
+];
+  function bergsonMethodPanel(table,ext){
+    const src='Introduction_(deuxi%C3%A8me_partie)';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-method-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire l’introduction II · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-method-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const clarity=table('Deux types de clarté : ne pas confondre facilité et compréhension',['Critère','Reconnaissance','Élucidation progressive'],[['Point de départ','Notions que nous connaissons','Une distinction neuve que nous devons éprouver'],['Opération','Combiner ou appliquer','Reformuler les problèmes et vérifier les conséquences'],['Critère de réussite','Relations intelligibles entre les notions','Difficultés effectivement éclairées'],['Vigilance','La familiarité peut masquer une confusion','La difficulté seule ne confère aucune valeur']],'data-a1-bergson-method-clarity');
+    const fields=table('Trois orientations de la pensée',['Orientation','Geste','Contrôle'],[['Intelligence scientifique','Déterminer les relations et les propriétés de la matière','Observation, expérimentation, formalisation'],['Intuition philosophique','Suivre la durée et les articulations du devenir','Attention réfléchie, argumentation, confrontation aux recherches pertinentes'],['Pensée sociale usuelle','Stabiliser les catégories pour coopérer','Adéquation pratique, communication ; ne tranche pas seule une question scientifique ou métaphysique']],'data-a1-bergson-method-field');
+    const general=table('Trois familles d’idées générales · classification de Bergson',['Famille','Principe du regroupement','Exemple','Limite'],[['Biologique','Ressemblance et parenté des formes vivantes','Organes ou groupes d’organismes','Les classifications historiques sont révisables'],['Matérielle','Identité ou répétition de propriétés','Propriété physique identifiée dans des conditions précisées','La distinction de Bergson ne remplace pas la physique'],['Fabriquée','Modèle de production ou fonction assignée','Outils, objets techniques, conventions','La réussite du modèle ne rend pas toute catégorie naturelle']],'data-a1-bergson-method-general');
+    const problems=table('Atelier de reformulation : examiner les termes avant de répondre',['Question héritée','Présupposé à vérifier','Déplacement possible'],[['Pourquoi existe-t-il de l’être plutôt que rien ?','Le néant absolu serait une possibilité positive antérieure','Étudier la négation et les formes d’existence sans préjuger leur absence totale'],['Pourquoi y a-t-il de l’ordre plutôt que du chaos ?','L’absence de tout ordre précéderait tous les arrangements','Distinguer les ordres effectivement rencontrés et les attentes'],['Le plaisir est-il le bonheur ?','Deux genres linguistiques correspondent à deux genres réels','Examiner les expériences regroupées par chacun des mots']],'data-a1-bergson-method-problem');
+    const learning=table('Assimiler plutôt que réciter',['Activité','Épreuve concrète','Garde-fou'],[['Lire','Suivre ponctuation, rythme et articulations','Vérifier ensuite le sens des termes'],['Argumenter','Retrouver la difficulté avant la solution','Ne pas confondre reconstruction et invention d’une thèse de l’auteur'],['Expérimenter','Pratiquer une méthode et observer les résistances','Ne pas substituer l’expérience personnelle aux faits étudiés'],['Critiquer','Approfondir la chose et répondre aux arguments','Ne pas juger par réputation ou vraisemblance seule']],'data-a1-bergson-method-learning');
+    return '<div data-a1-bergson-method><h4>Suivre les arguments · cinquante-quatre moments</h4><p>Le second texte présente la méthode de Bergson et la met à l’épreuve dans les sciences, la formation des concepts, les faux problèmes et l’éducation. Les neuf groupes sont éditoriaux : leur ordre suit les thèmes du texte ; quelques passages rapprochés sont réunis pour rendre le raisonnement lisible.</p>'+table('Vingt repères du sommaire de l’introduction II (reformulés)',['Thème','Problème'],bergsonMethodRepers,'data-a1-bergson-method-repere')+bergsonMethodGroups.map(group).join('')+clarity+fields+general+problems+learning+'<h4>Ateliers d’appropriation</h4>'+bergsonMethodLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-method-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 24–98')+' ; texte composé en 1922 et complété (note finale). Lecture des articulations structurantes, non annotation exhaustive. Les passages sur les aphasies, les rapports entre conscience et cerveau, la survie, la psychologie, l’évolution et la physique sont des thèses ou confrontations historiques, pas des résultats scientifiques établis aujourd’hui. La relativité d’Einstein et la relativité philosophique de la connaissance ne sont pas la même question. Les notes sur la relativité doivent être reprises séparément avec Durée et simultanéité. Les objections à Kant et aux autres philosophes restent à confronter à leurs textes.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; introduction I approfondie. Les huit autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les deux introductions sont approfondies (78 moments et 16 ateliers). Les sept autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -10250,7 +10875,17 @@
     ["La Pensée et le mouvant","Possibilité positive","Une forme que l'on suppose déjà déterminée avant sa réalité.","Bergson critique la projection dans l'avenir ou dans le passé d'une possibilité qui aurait déjà le caractère précis de la nouveauté réalisée.","I"],
     ["La Pensée et le mouvant","Mouvement rétrograde du vrai","La vérité nouvelle modifie l'intelligibilité de son passé.","La réalité d'une création permet de projeter sa possibilité rétrospectivement ; cette relation n'est ni une action physique rétrograde ni l'autorisation de falsifier l'histoire.","I"],
     ["La Pensée et le mouvant","Logique de rétrospection","Comprendre les antécédents à partir du résultat connu.","La reconstruction a un domaine légitime ; elle devient trompeuse lorsqu'elle traite le devenir créateur comme recomposition de parties préalablement données.","I"],
-    ["La Pensée et le mouvant","Création","Le temps peut être condition de formation du nouveau.","La création ne se réduit ni au déploiement d'une forme préexistante ni à l'absence de conditions. Elle appelle une analyse de la genèse et des différences qui apparaissent.","I"]
+    ["La Pensée et le mouvant","Création","Le temps peut être condition de formation du nouveau.","La création ne se réduit ni au déploiement d'une forme préexistante ni à l'absence de conditions. Elle appelle une analyse de la genèse et des différences qui apparaissent.","I"],
+    ["La Pensée et le mouvant","Intuition","Attention réfléchie à la durée et à l’esprit.","Méthode développée à partir de la durée, qui inverse l’orientation pratique habituelle de la pensée. Elle exige préparation, expression et contrôle intellectuel ; elle n’est ni instinct ni divination.","II"],
+    ["La Pensée et le mouvant","Intelligence","Une puissance de connaître et de transformer la matière.","Orientée vers la fabrication, l’intelligence se précise dans les sciences ; elle peut coopérer avec l’intuition à la frontière de leurs objets. Ne pas en nier la valeur.","II"],
+    ["La Pensée et le mouvant","Deux espèces de clarté","Reconnaître le familier ou rendre un problème intelligible.","Une idée peut être claire par recombinaison de notions connues ou devenir claire en apportant de nouvelles distinctions à des difficultés. L’obscurité en elle-même ne garantit rien.","II"],
+    ["La Pensée et le mouvant","Idée générale","Regrouper des phénomènes : examiner le principe du regroupement.","Les analogies de réponse et les habitudes peuvent engendrer des catégories ; les généralités biologiques, matérielles et fabriquées appellent des explications différentes.","II"],
+    ["La Pensée et le mouvant","Généralisation vécue","Classer par la pratique, avant la réflexion explicite.","L’identité de réponses à des sollicitations diverses contribue à faire ressortir une ressemblance. La pensée et le mot prolongent et peuvent modifier cette opération.","II"],
+    ["La Pensée et le mouvant","Position des problèmes","Inventer les termes adaptés à la difficulté.","Un problème ne doit pas recevoir ses catégories de la seule langue usuelle. Reconfigurer ses termes est une tâche de recherche distincte d’une réponse verbale.","II"],
+    ["La Pensée et le mouvant","Faux problème","Question dont la formulation présuppose une confusion.","L'analyse de la négation et de l'ordre révèle pourquoi certains problèmes absolus doivent, selon Bergson, être dissous plutôt que résolus tels quels. Ne pas traiter toute question métaphysique comme illusoire.","II"],
+    ["La Pensée et le mouvant","Contrôle réciproque","Faire dialoguer science et métaphysique à leur frontière.","Bergson leur reconnaît une égale dignité et des orientations distinctes. Sur une zone d'expérience commune, chacune peut contribuer à vérifier ou rectifier l'autre.","II"],
+    ["La Pensée et le mouvant","Homo loquax","La parole prise pour une connaissance de la chose.","Figure du verbalisme : aisance dans les concepts sociaux sans enquête spécialisée. Bergson lui oppose à la fois l'activité technique, la science et l’attention philosophique.","II"],
+    ["La Pensée et le mouvant","Attention à la vie","Orienter la pensée et la mémoire vers l’action.","Bergson renvoie à son modèle psycho-physiologique du cerveau comme organe de sélection et d’actualisation, discuté à partir de la mémoire des mots. Ne pas l’ériger en résultat médical actuel.","II"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
