@@ -5918,7 +5918,7 @@
     ],
     "work-foucault": [
       "Transformation",
-      "Le couple virtuel/actuel peut éclairer le rapport entre diagramme de forces et formations historiques. Il ne faut toutefois pas assimiler le diagramme foucaldien au souvenir pur ni déduire une histoire concrète d’un Temps unique."
+      "Dans le cours du 28 janvier 1986 sur Foucault, Deleuze distingue réalisation du possible et actualisation du virtuel par différenciation, puis mobilise l’élan vital pour éclairer le passage des rapports de forces aux formes. La comparaison est vérifiée dans la transcription Webdeleuze ; le diagramme foucaldien n’est ni le souvenir pur ni une application directe du Temps unique."
     ],
     "work-cc": [
       "Transformation",
@@ -6109,7 +6109,7 @@
     "Comment philosopher à partir du mouvement réel plutôt que de concepts déjà découpés ?",
     "Intuition, faux problèmes, possible rétrojeté, mobilité",
     "Le Bergsonisme I,V",
-    "Carte-mère · deux introductions approfondies (78 moments)",
+    "Carte-mère · trois textes approfondis (108 moments)",
     "https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant"
   ]
 ];
@@ -9803,12 +9803,12 @@
     "99–116",
     "La réalité réalise-t-elle des possibles déjà constitués ?",
     "Comparer une réunion prévue à ce que l’ensemble réellement vécu apporte de nouveau.",
-    "Repères à approfondir : création, imprévisibilité, impossibilité négative et projection du possible dans le passé.",
+    "Suivre la nouveauté vécue, la technique et la création, les illusions du néant et du désordre, la rétroprojection du possible et la liberté créatrice.",
     "Éprouver le statut du possible mécanique et la différence entre anticipation et genèse créatrice.",
     "Essai III ; L’Évolution créatrice I et IV ; Le Bergsonisme V.",
     "Prévoir la liste des éléments d’une scène suffit-il à prévoir son vécu ?",
     "Non. La forme qualitative du tout peut être neuve.",
-    "Orientation · lecture suivie à venir",
+    "30 moments · 7 ateliers",
     "Le_Possible_et_le_r%C3%A9el"
   ],
   [
@@ -10786,11 +10786,326 @@
     const learning=table('Assimiler plutôt que réciter',['Activité','Épreuve concrète','Garde-fou'],[['Lire','Suivre ponctuation, rythme et articulations','Vérifier ensuite le sens des termes'],['Argumenter','Retrouver la difficulté avant la solution','Ne pas confondre reconstruction et invention d’une thèse de l’auteur'],['Expérimenter','Pratiquer une méthode et observer les résistances','Ne pas substituer l’expérience personnelle aux faits étudiés'],['Critiquer','Approfondir la chose et répondre aux arguments','Ne pas juger par réputation ou vraisemblance seule']],'data-a1-bergson-method-learning');
     return '<div data-a1-bergson-method><h4>Suivre les arguments · cinquante-quatre moments</h4><p>Le second texte présente la méthode de Bergson et la met à l’épreuve dans les sciences, la formation des concepts, les faux problèmes et l’éducation. Les neuf groupes sont éditoriaux : leur ordre suit les thèmes du texte ; quelques passages rapprochés sont réunis pour rendre le raisonnement lisible.</p>'+table('Vingt repères du sommaire de l’introduction II (reformulés)',['Thème','Problème'],bergsonMethodRepers,'data-a1-bergson-method-repere')+bergsonMethodGroups.map(group).join('')+clarity+fields+general+problems+learning+'<h4>Ateliers d’appropriation</h4>'+bergsonMethodLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-method-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 24–98')+' ; texte composé en 1922 et complété (note finale). Lecture des articulations structurantes, non annotation exhaustive. Les passages sur les aphasies, les rapports entre conscience et cerveau, la survie, la psychologie, l’évolution et la physique sont des thèses ou confrontations historiques, pas des résultats scientifiques établis aujourd’hui. La relativité d’Einstein et la relativité philosophique de la connaissance ne sont pas la même question. Les notes sur la relativité doivent être reprises séparément avec Durée et simultanéité. Les objections à Kant et aux autres philosophes restent à confronter à leurs textes.</p></div>';
   }
+
+  const bergsonPossibleGroups=[
+  [
+    "Le temps comme condition de nouveauté",
+    [
+      [
+        "III.1",
+        "Une expérience de nouveauté",
+        "Ouverture : la création continue",
+        "Bergson part de la différence vécue entre ce que l’on anticipe et ce qui advient. La qualité singulière de l’événement ne se réduit pas aux éléments qu’on avait prévus.",
+        "On a imaginé le déroulement d’une conversation ; une fois vécue, sa tonalité est autre que la simple réunion de ces anticipations.",
+        "L’exemple n’est pas à lui seul une démonstration de l’indétermination physique."
+      ],
+      [
+        "III.2",
+        "L’unité originale de l’événement",
+        "L’exemple de la réunion",
+        "Même lorsque les personnes et les paroles correspondent à l’attente, leur ensemble concret est éprouvé comme une composition singulière. Une liste d’éléments n’en exprime pas toute la réalité.",
+        "Une scène filmée selon un plan prend une présence que le découpage écrit ne restituait pas entièrement.",
+        "Prévoir des éléments et saisir la qualité du tout sont deux opérations différentes."
+      ],
+      [
+        "III.3",
+        "La délibération créatrice",
+        "Retour à l’expérience intérieure",
+        "Dans un acte voulu, les moments de la délibération transforment progressivement l’intention. L’accomplissement peut être original tout en étant voulu.",
+        "Un choix d’orientation professionnelle mûrit à mesure que l’on réévalue ses raisons ; la décision finale engage cette histoire.",
+        "Imprévisibilité concrète ne veut pas dire absence de raisons ni arbitraire."
+      ],
+      [
+        "III.4",
+        "L’objection du déterminisme",
+        "Systèmes matériels calculables",
+        "Bergson admet à titre d’hypothèse la calculabilité des états d’un monde inerte isolé. Il conteste qu’une abstraction de ce type suffise à expliquer l’ensemble du réel où apparaissent vie et conscience.",
+        "La prévision d’une éclipse ne constitue pas un modèle exhaustif de l’invention d’une forme vivante.",
+        "Ne pas déduire un résultat de la physique actuelle d’une thèse métaphysique de 1930."
+      ],
+      [
+        "III.5",
+        "La répétition et la durée",
+        "L’horloge et le devenir vital",
+        "Les répétitions offrent des repères à l’action ; Bergson demande ce que signifie le temps du processus concret qui se transforme. L’élaboration implique des essais et une succession effective.",
+        "Le rythme régulier d’une horloge accompagne un travail sans déterminer sa forme ni les découvertes effectuées.",
+        "Le temps vécu et le temps mesuré ne s’annulent pas ; la conscience attribuée au vivant est une proposition philosophique de Bergson."
+      ],
+      [
+        "III.6",
+        "À quoi sert le temps ?",
+        "Critique de Spencer et de l’univers préconstitué",
+        "Si tout était déjà constitué, le déroulement temporel ne ferait apparaître que ce qui était donné. La question devient celle du rôle de la durée dans une formation véritable.",
+        "Un enregistrement peut être lu plus vite ; réaliser une œuvre encore en train de s’inventer est une autre opération.",
+        "Ne pas transformer cette critique de la préformation en refus de calculer ou de planifier."
+      ]
+    ]
+  ],
+  [
+    "Art, technique et intelligence",
+    [
+      [
+        "III.7",
+        "Créateurs de nos habitudes",
+        "La formation de soi",
+        "Le sujet n’agit pas seulement en fonction d'un caractère fixé ; ses actes contribuent à transformer ce caractère. Bergson compare cette création à un travail artistique sur des matériaux déjà reçus.",
+        "Apprendre une pratique change progressivement les capacités et les manières de décider.",
+        "L’autocréation ne signifie pas que l’individu se donne seul toutes ses conditions ni qu’il contrôle tous les événements."
+      ],
+      [
+        "III.8",
+        "L’artiste et son matériau",
+        "Technique et singularité",
+        "La technique indique ce qui peut se répéter et permet de travailler un matériau résistant. Elle contribue à rendre possible l’œuvre sans déterminer nécessairement sa forme originale.",
+        "Le sculpteur apprend les propriétés de l’argile ; deux œuvres utilisant les mêmes gestes peuvent être singulières.",
+        "Création et fabrication peuvent coopérer ; il ne s’agit pas de mépriser la technique."
+      ],
+      [
+        "III.9",
+        "La répétition comme appui",
+        "Les conditions de l’action",
+        "Pour créer, le sujet doit savoir sur quelles stabilités il peut s’appuyer. Une connaissance pratique des régularités devient une ressource de l’invention.",
+        "Un musicien qui improvise mobilise des techniques acquises sans suivre nécessairement une partition fixée.",
+        "Une condition reproductible n’est pas un programme complet du résultat."
+      ],
+      [
+        "III.10",
+        "Perception et contraction",
+        "L’intelligence orientée vers la stabilité",
+        "La perception isole ou condense des phénomènes pour produire des qualités relativement stables et utiles à l’action. Bergson relie ce geste à ses recherches sur la matière et la mémoire.",
+        "Une surface apparaît stable à l’échelle de notre geste malgré les processus matériels qui la constituent.",
+        "Cette lecture philosophique n’est pas une explication expérimentale complète de la perception."
+      ],
+      [
+        "III.11",
+        "Conception et compréhension",
+        "Idées générales et lois",
+        "Concevoir consiste à dégager des traits communs ; comprendre intellectuellement peut consister à trouver des relations régulières. Ces opérations ont leur valeur lorsqu’elles s’appliquent aux régularités du monde.",
+        "Identifier une propriété répétable permet de fabriquer un outil qui fonctionne dans plusieurs circonstances.",
+        "Reconnaître des invariants n'autorise pas à traiter toute création comme combinaison de constituants fixes."
+      ],
+      [
+        "III.12",
+        "Fabrication et création",
+        "Le passage des outils aux problèmes métaphysiques",
+        "Nous construisons souvent en disposant des éléments donnés dans un espace disponible. Bergson critique le transfert de cette représentation à un devenir global où apparaissent de nouvelles formes.",
+        "Assembler les pièces d’un modèle préétabli diffère d’un travail qui fait progressivement évoluer le modèle lui-même.",
+        "Ce sont deux logiques explicatives et non deux classes étanches de métiers ou d’activités."
+      ]
+    ]
+  ],
+  [
+    "Le plein, le néant et l’ordre",
+    [
+      [
+        "III.13",
+        "L’extension concrète et le réceptacle",
+        "Croissance et spatialisation",
+        "Bergson oppose une extension prise dans le devenir à l’idée d’un espace vide dans lequel on viendrait disposer le réel. Il interroge la genèse pratique de cette seconde représentation.",
+        "La fabrication imagine un emplacement où placer un objet ; cette opération ne décrit pas l’origine de toute existence.",
+        "L’espace physique et mathématique ne sont pas invalidés par cette critique métaphysique."
+      ],
+      [
+        "III.14",
+        "Le problème de l’être",
+        "Première famille de pseudo-problèmes",
+        "Se demander pourquoi quelque chose existe suppose souvent que l’on accorde au néant absolu une priorité ou une possibilité distincte. Bergson interroge la signification de cette supposition.",
+        "Une étagère vide reste un lieu déterminé où manque un objet particulier.",
+        "L’absence relative d’un objet ne démontre ni l’existence du néant absolu ni une thèse cosmologique."
+      ],
+      [
+        "III.15",
+        "Supprimer, c’est substituer",
+        "Les deux faces d’une disparition",
+        "Une chose disparaît au profit d’un autre état des choses ; le sujet peut ne retenir que le manque de celle qu’il attendait. Généraliser cette suppression à la totalité efface la seconde face de l’opération.",
+        "La place d’une œuvre enlevée est occupée autrement ; le visiteur ressent son absence parce qu’il la cherchait.",
+        "Cette analyse porte sur le concept de négation et non sur la conservation d’une quantité physique."
+      ],
+      [
+        "III.16",
+        "L’ordre inattendu",
+        "Deuxième famille de pseudo-problèmes",
+        "Le désordre désigne fréquemment un ordre qui ne répond pas à l’attente du sujet. Bergson oppose notamment organisation intentionnelle et régularité mécanique.",
+        "Un montage qui déjoue une structure narrative attendue peut posséder une autre organisation.",
+        "Le désordre au sens bergsonien n’est pas l’entropie, ni le hasard mathématique."
+      ],
+      [
+        "III.17",
+        "Le plus contenu dans le moins apparent",
+        "La structure commune des illusions",
+        "Les notions d’absence et de désordre comportent une situation positive et une opération supplémentaire de comparaison ou de rejet. Les croire plus simples que l’être ou l’ordre inverse leur genèse.",
+        "Pour penser qu’une pièce est mal rangée, il faut constater un arrangement et le comparer à un arrangement attendu.",
+        "Cette opération de pensée ne fait pas des absences des objets physiques supplémentaires."
+      ],
+      [
+        "III.18",
+        "De ces deux illusions au possible",
+        "Le renversement du rapport au réel",
+        "Bergson retrouve dans le possible supposé préexistant le même renversement : ce qui semble plus pauvre que le réel dépend en fait d'une réalité et d’un acte de représentation rétrospective.",
+        "Un style nouveau rend possible une nouvelle représentation de son histoire ; celle-ci n’est pas un modèle qui l’aurait engendré.",
+        "Le rapprochement n’abolit pas les différences entre négation, désordre et modalité."
+      ]
+    ]
+  ],
+  [
+    "Le possible créé après coup",
+    [
+      [
+        "III.19",
+        "Le théâtre de demain",
+        "Le dialogue sur l’œuvre dramatique future",
+        "À celui qui lui demande de prévoir l’œuvre significative de demain, Bergson répond qu’en concevoir la forme authentiquement nouvelle serait déjà accomplir le geste de création.",
+        "On peut anticiper des thèmes ou des contraintes d’une pièce inconnue, pas nécessairement inventer à l’avance son organisation singulière.",
+        "L’argument vise la préexistence de la forme entièrement déterminée, pas l’impossibilité de toute prévision partielle."
+      ],
+      [
+        "III.20",
+        "Elle aura été possible",
+        "La temporalité du jugement",
+        "L’apparition d’une nouveauté permet de la considérer désormais comme possible auparavant ; Bergson distingue cette rétroactivité modale de la présence effective d’une réalité dans le passé.",
+        "Une solution technique inventée aujourd’hui fait apparaître hier comme un temps où elle aurait pu être conçue.",
+        "Le passé factuel n’est pas modifié ; la nouvelle relation à ce passé se forme dans le présent."
+      ],
+      [
+        "III.21",
+        "Le miroir du présent",
+        "L’image rétrospective",
+        "Le reflet dépend de l’objet et de la situation qui le produit. De même, la représentation d’une création comme possible découle de ce qui a été créé et du geste qui en projette l’image en arrière.",
+        "La photographie d’une œuvre achevée n’était pas un modèle caché qui attendait que l’œuvre la rejoigne.",
+        "Le mot virtuel dans l’exemple optique ne possède pas automatiquement le sens ontologique que lui donnera Deleuze."
+      ],
+      [
+        "III.22",
+        "La possibilité négative",
+        "L’analogie de la barrière",
+        "L’absence d’un empêchement signifie qu’un événement n’est pas exclu sous ce rapport. Elle ne contient pas une description positive de ce qui adviendra.",
+        "Ouvrir une possibilité d’accès autorise des passages sans fixer qui viendra ni ce qu’il fera.",
+        "Possibilité négative est une interprétation de l’absence d’obstacle, non une liste de formes préexistantes."
+      ],
+      [
+        "III.23",
+        "La préexistence idéale",
+        "L’épreuve de Hamlet",
+        "L’œuvre théâtrale peut être non impossible avant sa création ; mais en concevoir le détail entier comme Shakespeare, soutient Bergson, reviendrait à produire l’acte créateur lui-même.",
+        "Un cahier de contraintes peut précéder une pièce ; il ne renferme pas pour cela toutes ses répliques et leur organisation originale.",
+        "Argument philosophique sur la singularité, non assertion historique que personne ne pouvait anticiper une partie de Hamlet."
+      ],
+      [
+        "III.24",
+        "Créer la surmontabilité",
+        "Note sur les obstacles",
+        "Bergson ajoute que certaines conditions de possibilité peuvent elles-mêmes être produites par une invention : un obstacle auparavant infranchissable devient franchissable grâce à ce que l’action introduit.",
+        "Une méthode technique nouvelle rend réalisable une opération que les moyens antérieurs ne permettaient pas.",
+        "La note interdit d’interpréter la non-impossibilité comme un ensemble intemporel de permissions ; il existe néanmoins des contraintes réelles."
+      ]
+    ]
+  ],
+  [
+    "Nature, histoire et liberté",
+    [
+      [
+        "III.25",
+        "De l’œuvre d’art à la nature",
+        "Extension et limite",
+        "Bergson avance que la nouveauté des formes naturelles appelle la même critique de la préformation que l’invention artistique. Il distingue le système fermé calculable de la nature concrète.",
+        "Une population se transforme au cours d’une histoire qui n’est pas la simple exposition d’un modèle dessiné au départ.",
+        "L’analogie artistique n’est pas une théorie biologique ; elle ne démontre pas une intention cosmique."
+      ],
+      [
+        "III.26",
+        "Recomposer les antécédents",
+        "Explication historique",
+        "Le résultat connu indique les faits dont on cherchera le rôle causal. Un événement différent aurait pu suggérer d’autres découpages et d’autres rapprochements.",
+        "Après une découverte, on relit des essais antérieurs et on distingue ceux qui ont contribué au résultat.",
+        "La dépendance de la question historique au présent n’autorise pas à inventer des causes ni à nier toutes les nécessités."
+      ],
+      [
+        "III.27",
+        "Une liberté qui ne choisit pas seulement",
+        "Critique de la compétition des possibles",
+        "Défendre une indétermination entendue comme choix entre options intégralement constituées conserve le présupposé de la préformation. Bergson situe la liberté dans la formation même du nouveau.",
+        "Une délibération transforme les alternatives lorsqu’elle rend pensable une solution qui n’était pas définie initialement.",
+        "Ce n’est ni le hasard pur ni l’impossibilité de choix ordinaires entre alternatives effectivement disponibles."
+      ],
+      [
+        "III.28",
+        "Idées éternelles et lois éternelles",
+        "Confrontation historique",
+        "Bergson distingue deux manières de rendre le temps secondaire : lire le devenir comme distance à un modèle idéal immuable ou ramener la succession à un système intemporel de relations.",
+        "Une histoire peut être présentée comme copie imparfaite d’un modèle ou comme exposition d’une loi supposée tout expliquer.",
+        "Lecture polémique de traditions anciennes et modernes, à confronter à leurs textes ; Platon et les sciences modernes ne se réduisent pas à ces schémas."
+      ],
+      [
+        "III.29",
+        "Éprouver le changement",
+        "Conséquence philosophique",
+        "Contre une métaphysique qui ne reconnaîtrait d’absolu que dans l’immuable, Bergson revendique le départ dans la succession donnée et la recherche d’une compréhension du devenir.",
+        "Au lieu de traiter la rencontre comme une copie de son anticipation, on étudie ce qui s’est réellement produit.",
+        "Ne pas confondre l’expérience phénoménale et une preuve immédiate de chaque thèse métaphysique."
+      ],
+      [
+        "III.30",
+        "La création et la puissance d’agir",
+        "Conclusion pratique",
+        "Bergson pense que la reconnaissance du devenir créateur peut modifier notre manière de participer à notre existence. L’avenir n’est pas réduit à l’exécution d’un programme.",
+        "Un projet peut prendre une direction nouvelle lorsque les expérimentations changent les raisons d’agir.",
+        "Une ouverture philosophique ne garantit ni bonheur ni réussite ; pas de promesse de maîtrise totale des circonstances."
+      ]
+    ]
+  ]
+];
+  const bergsonPossibleLabs=[
+  [
+    "Anticiper ou vivre",
+    "Une rencontre se déroule conformément à toutes vos prévisions manifestes. Pourquoi Bergson peut-il maintenir que son vécu est original ?",
+    "La prévision de ses éléments n’équivaut pas à la qualité de l’ensemble effectivement formé. L’expérience ne suffit toutefois pas à prouver l’indétermination de tous les systèmes."
+  ],
+  [
+    "Technique et création",
+    "Un musicien a acquis un ensemble de techniques. Doit-on en conclure que toutes ses improvisations sont déjà disponibles comme des œuvres complètes ?",
+    "Non. Les régularités et les moyens techniques servent d’appui ; ils ne constituent pas une forme singulière déjà entièrement déterminée."
+  ],
+  [
+    "Repérer le négatif",
+    "Un atelier est décrit comme vide ou désordonné. Que faut-il examiner avant d’en tirer une conclusion philosophique ?",
+    "L’arrangement effectivement présent, ce qui était attendu, et l’opération qui retient leur écart. L’absence relative ne donne pas une représentation du néant absolu."
+  ],
+  [
+    "Deux possibilités de Hamlet",
+    "Distinguez l’absence de barrière à la création de Hamlet et la thèse selon laquelle le drame complet existait déjà idéalement.",
+    "La première proposition exclut un empêchement ; la seconde pose une forme détaillée préconstituée. La seconde ne découle pas de la première."
+  ],
+  [
+    "La création des conditions",
+    "Une invention permet une opération qui était impraticable avec les outils antérieurs. Quel sens cela donne-t-il à la note de Bergson sur les obstacles ?",
+    "L’action invente parfois les moyens qui rendent un obstacle surmontable. On ne doit pas postuler, indépendamment de ce travail, que toutes les conditions de l’innovation étaient déjà disponibles."
+  ],
+  [
+    "Expliquer après coup",
+    "Une réussite fait relire les essais qui l’ont précédée. Comment éviter d’en conclure qu’elle était inévitable ?",
+    "Distinguer ce qui est attesté avant l’événement et ce qui est sélectionné comme pertinent à partir du résultat. Expliquer des antécédents ne suffit pas à démontrer leur suffisance causale."
+  ],
+  [
+    "Un virtuel n’est pas une option cachée",
+    "Dans le cours de Deleuze de 1986, pourquoi dit-on qu’un virtuel s’actualise plutôt qu'il ne devient réel ?",
+    "Il est déjà réel en tant que virtuel ; son actualisation produit des distinctions et des formes qui ne sont pas des copies préfigurées. C’est une élaboration deleuzienne, distincte du possible rétrospectif chez Bergson."
+  ]
+];
+  function bergsonPossiblePanel(table,ext){
+    const src='Le_Possible_et_le_r%C3%A9el';
+    const detail=r=>'<details class="a1kant-extra" data-a1-bergson-possible-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repère :</b> '+safe(r[2])+'</p><p><b>Argument :</b> '+safe(r[3])+'</p><p><b>Exemple :</b> '+safe(r[4])+'</p><p><b>Distinction :</b> '+safe(r[5])+'</p><p>'+ext(src,'Lire Le possible et le réel · PUF, 1938')+'</p></div></details>';
+    const group=r=>'<details class="a1kant-extra" data-a1-bergson-possible-group><summary>'+safe(r[0])+'</summary>'+r[1].map(detail).join('')+'</details>';
+    const craft=table('Deux logiques à distinguer, souvent présentes dans une même activité',['Dimension','Fabrication sur modèle','Création dans la durée'],[['Point de départ','Un schéma et des matériaux disponibles','Des conditions, contraintes, tendances et capacités'],['Opération','Appliquer ou combiner des moyens connus','Transformer progressivement la forme et parfois les moyens'],['Résultat','Correspondance au modèle préalable','Une nouveauté dont la forme singulière ne se réduit pas aux éléments anticipés'],['Lien','Les répétitions donnent des appuis réels','L’invention peut modifier ces appuis']],'data-a1-bergson-possible-craft');
+    const neg=table('Trois inversions analysées par Bergson',['Idée apparemment première','Présence et opération supplémentaires','Erreur métaphysique'],[['Néant','Des présences et l’attention portée à leur remplacement','Imaginer une absence de tout qui précéderait l’être'],['Désordre','Un arrangement rencontré et un autre attendu','Supposer un chaos absolu qui précéderait tout ordre'],['Possible préfiguré','Un événement réel et la projection rétrospective de sa représentation','Prendre son image pour un modèle préexistant']],'data-a1-bergson-possible-neg');
+    const modal=table('Les statuts du possible',['Statut','Ce qu’il désigne','Exemple'],[['Non-impossibilité','Absence d’un obstacle déterminé','Une autorisation rend une action admissible sans définir son résultat'],['Préexistence idéale supposée','Forme singulière réputée déjà donnée','Une œuvre achevée conçue comme un modèle caché dès le départ'],['Possibilité rétroprojetée','Représentation d’une forme devenue réelle projetée dans son passé','Après l’invention, on la considère comme ayant été possible'],['Surmontabilité créée','Un moyen nouveau transforme les conditions de l’action','Une technique inventée permet de réaliser ce qui ne l’était pas auparavant']],'data-a1-bergson-possible-modal');
+    const comparison=table('Bergson et Deleuze : trois problèmes à ne pas confondre',['Terme','Fonction philosophique','Erreur à éviter'],[['Possible rétroprojeté · Bergson','Le résultat réel devient représentable comme possible après sa création','Faire de cette image un principe qui préexistait à l’événement'],['Virtuel · Deleuze','Dimension réelle non actuelle dont la différenciation produit des formes actuelles','En faire une option imaginaire ou un simple réel incomplet'],['Actualisation · Deleuze','Processus de différenciation, non copie conforme d’un modèle préétabli','Identifier la genèse à la sélection de possibilités déjà constituées']],'data-a1-bergson-possible-compare');
+    return '<div data-a1-bergson-possible><h4>Suivre les arguments · trente moments</h4><p>Essai publié en suédois en novembre 1930, à partir de vues présentées à Oxford en 1920 (note de Bergson). La lecture approfondit cinq articulations éditoriales et les trois notes, sans traiter l’essai comme un exposé systématique du vocabulaire deleuzien.</p>'+bergsonPossibleGroups.map(group).join('')+craft+neg+modal+'<div data-a1-bergson-possible-deleuze><h4>Raccord primaire · possible, virtuel et actualisation</h4>'+comparison+'<p>Dans son cours sur Foucault du 28 janvier 1986, Deleuze oppose explicitement les deux processus : le possible reçoit la réalité qu’il n’a pas encore, tandis que le virtuel est déjà réel et produit de l’actuel en se différenciant. Il prend ensuite l’élan vital comme exemple d’une virtualité qui trace des directions divergentes, avant de revenir aux rapports de forces chez Foucault. L’élan vital, le diagramme foucaldien et le possible bergsonien ne constituent pas trois noms de la même chose.</p><p><a data-a1-bergson-possible-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Lire le cours de Deleuze · 28 janvier 1986</a> · transcription, passage sur actualisation et différenciation. Rapprochement ciblé ; la collation des ouvrages publiés (Le Bergsonisme V, Différence et répétition IV, Foucault) reste à poursuivre.</p><div class="a1matrix-links">'+bergsonLink('work-bergson','Revenir au Bergsonisme')+bergsonLink('work-foucault','Prolonger avec Foucault')+'</div></div><h4>Ateliers d’appropriation</h4>'+bergsonPossibleLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-possible-lab><summary>'+safe(r[0])+'</summary><div class="bodytext"><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></div></details>').join('')+'<p>Source : '+ext(src,'PUF 1938, p. 99–116')+' ; lecture argumentative des passages structurants et de la note sur les obstacles. Les rapprochements avec l’art sont philosophiques ; ils ne démontrent ni une théorie biologique ni une thèse de physique. L’essai distingue lui-même l’espace homogène de l’espace-temps relativiste (note 2). Les reconstructions historiques des philosophies anciennes et modernes restent à vérifier chez les auteurs concernés.</p></div>';
+  }
   function bergsonThoughtPanel(){
     const base=bergsonCorpus[7][6];
     const ext=(slug,label)=>'<a href="'+safe(base+'/'+slug)+'" target="_blank" rel="noopener noreferrer">'+safe(label)+'</a>';
     const table=(title,heads,rs,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rs.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
-    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les deux introductions sont approfondies (78 moments et 16 ateliers). Les sept autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
+    return '<div data-a1-bergson-thought><h4>Carte-mère · connaître le mouvement à partir du mouvement</h4><p>Problème directeur : comment la découverte de la durée réelle oblige-t-elle à transformer la manière même de philosopher ? Le recueil de 1934 rassemble deux introductions nouvelles et sept textes antérieurs, en complément de L’Énergie spirituelle. '+ext('Avant-propos','Lire l’avant-propos')+'.</p>'+table('Les neuf textes · PUF, 1938',['Texte','Passage','Pages','Question'],bergsonThoughtMap.map(r=>r.slice(0,4)),'data-a1-bergson-thought-map')+'<p>¹ L’index du texte numérisé commence à la p. 24 pour la deuxième introduction ; le sommaire indique p. 25. Les numéros romains sont des repères de lecture éditoriaux.</p>'+bergsonThoughtMap.map(r=>'<details class="a1kant-extra" data-a1-bergson-thought-text="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>État :</b> '+safe(r[10])+'</p><p><b>Découvrir :</b> '+safe(r[4])+'</p><p><b>Assimiler :</b> '+safe(r[5])+'</p><p><b>Approfondir :</b> '+safe(r[6])+'</p><p><b>Raccord :</b> '+safe(r[7])+'</p><details class="a1kant-extra" data-a1-bergson-thought-check><summary>'+safe(r[8])+'</summary><p>'+safe(r[9])+'</p></details><p>'+ext(r[11],'Lire le texte · PUF, 1938')+'</p>'+(r[0]==='I'?bergsonRetroPanel(table,ext):r[0]==='II'?bergsonMethodPanel(table,ext):r[0]==='III'?bergsonPossiblePanel(table,ext):'')+'</div></details>').join('')+'<p>Sommaire et ouvertures consultés dans l’édition PUF 1938 ; les deux introductions et Le possible et le réel sont approfondis (108 moments et 23 ateliers). Les six autres textes sont à l’état d’orientation, à approfondir avant toute clôture.</p></div>';
   }
   const bergsonPrimaryRegimes=[
     ["Essai sur les données immédiates de la conscience","Durée","Les moments vécus se prolongent les uns dans les autres.","La succession qualitative n’est pas un alignement d’instants séparés. Distinguer une durée éprouvée et sa représentation spatialisée ; ne pas en déduire encore toute la cosmologie du Bergsonisme.","II"],
@@ -10885,7 +11200,14 @@
     ["La Pensée et le mouvant","Faux problème","Question dont la formulation présuppose une confusion.","L'analyse de la négation et de l'ordre révèle pourquoi certains problèmes absolus doivent, selon Bergson, être dissous plutôt que résolus tels quels. Ne pas traiter toute question métaphysique comme illusoire.","II"],
     ["La Pensée et le mouvant","Contrôle réciproque","Faire dialoguer science et métaphysique à leur frontière.","Bergson leur reconnaît une égale dignité et des orientations distinctes. Sur une zone d'expérience commune, chacune peut contribuer à vérifier ou rectifier l'autre.","II"],
     ["La Pensée et le mouvant","Homo loquax","La parole prise pour une connaissance de la chose.","Figure du verbalisme : aisance dans les concepts sociaux sans enquête spécialisée. Bergson lui oppose à la fois l'activité technique, la science et l’attention philosophique.","II"],
-    ["La Pensée et le mouvant","Attention à la vie","Orienter la pensée et la mémoire vers l’action.","Bergson renvoie à son modèle psycho-physiologique du cerveau comme organe de sélection et d’actualisation, discuté à partir de la mémoire des mots. Ne pas l’ériger en résultat médical actuel.","II"]
+    ["La Pensée et le mouvant","Attention à la vie","Orienter la pensée et la mémoire vers l’action.","Bergson renvoie à son modèle psycho-physiologique du cerveau comme organe de sélection et d’actualisation, discuté à partir de la mémoire des mots. Ne pas l’ériger en résultat médical actuel.","II"],
+    ["La Pensée et le mouvant","Possible","Distinguer ce qui n'est pas empêché et ce que l'on suppose préfiguré.","Dans Le possible et le réel, Bergson dissocie la non-impossibilité et la prétendue présence idéale d’une nouveauté avant sa réalisation ; il critique surtout cette seconde forme prise comme principe explicatif du devenir.","III"],
+    ["La Pensée et le mouvant","Imprévisibilité","La nouveauté qualitative n’est pas épuisée par une anticipation.","L’événement concret peut présenter une forme originale même lorsque nous en connaissons des conditions et certains éléments ; distinguer la portée philosophique de la critique et le calcul des systèmes isolés.","III"],
+    ["La Pensée et le mouvant","Fabrication","Organiser des éléments selon un schéma déterminé.","Une activité peut s’appuyer sur des régularités et des moyens disponibles. Transférer sans examen le modèle de la fabrication au devenir créateur est la confusion analysée dans l’essai.","III"],
+    ["La Pensée et le mouvant","Indétermination","Une ouverture qui ne se réduit pas à une compétition d’options préétablies.","Pour Bergson, la durée créatrice ne se définit pas seulement par l’incertitude relative à un résultat : elle contribue à la formation de ce qui advient. Ne pas assimiler cette thèse à l’indéterminisme quantique.","III"],
+    ["La Pensée et le mouvant","Surmontabilité","Une invention peut produire les moyens de lever son propre obstacle.","La note finale du texte nuance l’absence préalable d’empêchement : l’action créatrice peut rendre surmontable un obstacle qui ne l’était pas avec les moyens jusqu’alors disponibles.","III"],
+    ["La Pensée et le mouvant","Création de soi","Une histoire personnelle transforme les capacités et les décisions.","Les actions participent à la formation du caractère à partir des circonstances et du passé. Cette création n’est ni indépendance absolue à l’égard des conditions, ni garantie psychologique de réussite.","III"],
+    ["La Pensée et le mouvant","Virtuel","Un mot dont le sens dépend du contexte exact.","Dans l'exemple optique de cet essai, l'image virtuelle du miroir est produite à partir de la présence réelle et du dispositif ; Bergson refuse aussi d'identifier une simple absence d'obstacle à une préexistence idéale. Ne pas lire ce seul emploi comme la définition technique du virtuel chez Deleuze.","III"]
   ];
   function registerBergsonPrimaryRegimes(){
     if(typeof GLOSS_CONTEXTS==='undefined'||typeof GLOSS==='undefined')return;
@@ -10909,10 +11231,10 @@
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","La distinction entre action et survivance engage une lecture ontologique, pas une négation scientifique des mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le monisme du Temps est un résultat de la lecture de Deleuze, à distinguer du dualisme revendiqué par Bergson."],
-    ["Devenir et création","L’Évolution créatrice I–IV","La vie met à l’épreuve les modèles d’un avenir déjà contenu dans le donné.","Le Bergsonisme V","La différenciation du virtuel développe une lecture du nouveau ; elle n’est ni un programme évolutif ni une théorie biologique."]
+    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."]
   ];
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; seul le passage ciblé de la leçon cinéma du 10 novembre 1981 est ici vérifié dans un texte primaire de Deleuze. La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; deux passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981, et Foucault, 28 janvier 1986 (possible et virtuel). La collation des œuvres publiées reste ouverte.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
