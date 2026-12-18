@@ -197,3 +197,13 @@
 #a1-spinoza-corpus [data-a1-spinoza-tie] ol{padding-inline-start:24px}
 #a1-spinoza-corpus [data-a1-spinoza-tie-movement]{margin-bottom:14px}
 #a1-spinoza-corpus a{overflow-wrap:anywhere}
+
+/* V10.205 — accès direct à Bergson et index local des contextes. */
+#a1-bergson-reader{min-width:0;max-width:100%;overflow-wrap:anywhere;scroll-margin-top:70px}
+#a1-bergson-reader .a1kant-extra{min-width:0;max-width:100%;margin:10px 0}
+#a1-bergson-reader .a1kant-extra>summary{padding:10px 12px;cursor:pointer;min-height:44px;font:600 14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+#a1-bergson-reader .a1kant-extra>summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
+#a1-bergson-reader .a1kant-extra>.a1matrix-links,#a1-bergson-reader [data-a1-bergson-gloss-index]>.bodytext{padding:0 10px 10px}
+#a1-bergson-reader .a1matrix-links>*{min-width:0}
+#a1-bergson-reader [data-a1-bergson-gloss-term]>button,#a1-bergson-reader .a1matrix-links>button{width:100%;overflow-wrap:anywhere}
+#a1-bergson-reader [data-a1-bergson-gloss-work]{margin:8px 10px}
