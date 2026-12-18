@@ -1,7 +1,20 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
 
-## Point de reprise du 19 décembre — V10.215 candidate
+
+## Point de reprise du 19 décembre — V10.216 candidate
+V10.215 validée : PR #156 fusionnée, main c37727e00d027c931c2f8d15a0b5a779995353fb. Quatre workflows réussis : 50411332202, 50411332127, 50411332136, 50411332134. Publication Pages de cette version non vérifiée durant cette reprise.
+ 
+Lecture structurante Minuit 1969, p. 22–40 (témoin numérisé, consultation des passages de toutes les pages) : séries 3 et 4. Exemples et ateliers sont des reconstructions Atlas.
+
+- Série 3 (p.22–35) : 19 repères, 4 ateliers corrigés, 3 tableaux. Désignation, manifestation, signification, sens ; indicateurs et manifestants, vérité/véracité, parole/langue, implication et assertion, paradoxe de la tortue, circularité, critique de la condition de vérité comme simple forme du conditionné, quatrième dimension, noème, prédicat/attribut, exprimé-événement. Les lignées stoïcienne, médiévale et meinongienne sont celles proposées par Deleuze, non une nouvelle collation de ces corpus.
+- Série 4 (p.36–40) : 9 repères, 3 ateliers, 1 tableau. Corps/langage, manger/parler, frontière non substantielle, réflexion de la dualité des deux côtés, impénétrabilité, types de mots puis deux dimensions de la proposition, usages du démonstratif, séries hétérogènes. La lecture littéraire de Carroll n'est pas une prescription ni un idéal médical.
+- Sources complémentaires : Carroll, What the Tortoise Said to Achilles, Mind 4, 1895, p. 278–280 (https://fair-use.org/mind/1895/04/what-the-tortoise-said-to-achilles) ; SEP Husserl (https://plato.stanford.edu/entries/husserl/), Frege (https://plato.stanford.edu/archives/fall2024/entries/frege/index.html). La comparaison Frege/Husserl est externe et signalée ; aucune identité doctrinale. Le dialogue de la tortue ne prouve pas l'invalidité du modus ponens. Russell est cité par Deleuze, non étudié ici intégralement.
+- 21 nouveaux raccords vers 18 dossiers existants, 17 contributions contextuelles concernant 15 termes du glossaire (certains termes sont traités aux séries 3 et 4 avec retour distinct) ; conservation des contextes des autres œuvres, 36 raccords réciproques cumulés. Cumul séries 1–4 : 50 repères, 13 ateliers, 7 tableaux, plus avant-propos 5 repères et 1 atelier. Matrice historique des 34 séries et cinq appendices intacte.
+- Simulation incrémentale : 147 rendus de métadonnées (guides DR/LDS extraits, autres corps simulés) avec fonctions des versions 215 et 216. 19 dossiers de rendu changent ; 36 liens et 36 retours, aucune cible manquante ou ID dupliqué et aucun doublon de nom du glossaire simulé. Les 22 repères et 6 ateliers précédents sont identiques, les 349 blocs DR conservés, deux LOCK identiques. Les 28 liens de repères couvrent p.22–40 avec correspondance au cahier PDF. Syntaxe des scripts et tests contrôlée. Les nouveaux tests navigateur, la fusion et la publication V10.216 restent à vérifier ; pas de test réel par un lecteur novice.
+- Suite : séries 5–6 (p.41–56) : paradoxes de régression, dédoublement, neutralité et absurde, puis mise en séries et instance paradoxale. Les 30 autres séries et les appendices ont un plan, mais pas encore une nouvelle lecture suivie.
+
+## Étape V10.215 — séries 1–2
 V10.214 validée : PR #155 fusionnée, main 4d0357d028fc5a03fe51b4afaca8d7502459306a. Quatre workflows réussis : 50410137647, 50410137706, 50410137616, 50410137679. Publication Pages de cette version non vérifiée durant cette reprise.
  
 Lecture des deux premières séries de LDS à partir du témoin Minuit 1969, p. 9–21 (consultation du texte numérisé et contrôles croisés avec le sommaire). Lecture suivie structurante, pas collation lettre à lettre. Les repères et les ateliers constituent des reconstructions éditoriales d'Atlas, non des citations.
