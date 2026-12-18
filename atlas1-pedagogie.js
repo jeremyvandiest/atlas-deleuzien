@@ -26984,6 +26984,1036 @@
     }
   }
 
+
+  // V10.211 — Chapitre V : intensité, individuation et genèse sensible.
+  const drFiveUnits=[
+  [
+    1,
+    286,
+    "Le divers et la différence génétique",
+    "Le divers sensible est ce qui apparaît ; la différence est recherchée comme condition de cette apparition. Le chapitre V ne part donc pas des qualités déjà reconnues pour les comparer.",
+    "Un écoulement suppose notamment une différence de pression : le phénomène observable ne suffit pas à définir ses conditions.",
+    "L’exemple physique éclaire un problème ontologique, sans convertir toute sensation en une équation de pression."
+  ],
+  [
+    2,
+    287,
+    "L’intensité comme différence interne",
+    "L’intensité n’est pas une grandeur homogène à laquelle viendrait s’ajouter une différence : elle enveloppe déjà un écart constitutif. Deleuze distingue le différenciant du résultat différencié.",
+    "Une tension existe par une relation entre états, non comme propriété autonome d’un seul des termes.",
+    "Le sens métaphysique de l’intensité n’est pas la seule grandeur intensive de la thermodynamique."
+  ],
+  [
+    3,
+    287,
+    "Le disparate",
+    "Le jeu des différences de différences met en relation des ordres hétérogènes. Une différence présuppose d’autres différences impliquées plutôt qu’un terme absolument simple.",
+    "Deux séries de variations peuvent communiquer sans avoir été préalablement rendues identiques.",
+    "Un disparate n’est pas un assemblage arbitraire de choses différentes."
+  ],
+  [
+    4,
+    288,
+    "L’annulation dans l’étendue",
+    "Une différence qui produit un phénomène peut décroître au cours du mouvement qu’elle déclenche. Deleuze distingue cette annulation dans les effets de la différence comme condition génétique.",
+    "Deux corps en contact évoluent vers une température commune ; cela n’abolit pas le rôle initial du gradient.",
+    "L’usage philosophique de Carnot et de la dissipation ne constitue pas une exception aux lois physiques."
+  ],
+  [
+    5,
+    289,
+    "Le bon sens comme orientation",
+    "Le bon sens interprète le mouvement selon une direction privilégiée, celle de la compensation, de la répartition et de l’égalisation. Il fait d’un aspect réel du phénomène la mesure générale du devenir.",
+    "On s’attend à une diffusion qui répartit des différences ; cette prévision ne suffit pas à rendre compte de la production de nouvelles différences.",
+    "Bon sens est ici une instance philosophique, non une insulte à l’intelligence ordinaire."
+  ],
+  [
+    6,
+    290,
+    "L’habitude et le temps du probable",
+    "Le bon sens s’appuie sur la synthèse de l’habitude et la direction qui mène du moins probable au plus probable. Il privilégie la régularité des résultats.",
+    "Un processus récurrent rend possible une anticipation, mais son orientation ne rend pas compte à elle seule de toute temporalité.",
+    "Distinguer ce raccord au chapitre II d’une théorie scientifique générale du temps."
+  ],
+  [
+    7,
+    291,
+    "Le sens commun et l’identité",
+    "Le sens commun unifie les contributions des facultés autour d’un objet et d’un sujet reconnus ; le bon sens répartit dynamiquement ce qui appartient à chacun dans un état donné.",
+    "Reconnaître un objet comme le même et prévoir comment ses propriétés se distribuent sont deux opérations différentes.",
+    "Ne pas confondre l’accord des facultés avec l’origine intensive de l’individuation."
+  ],
+  [
+    8,
+    292,
+    "Le paradoxe contre la direction unique",
+    "Le paradoxe met en crise l’unité de direction du bon sens et l’identité stable présupposée par le sens commun. Il révèle une différence qui ne se laisse pas mesurer seulement par le résultat.",
+    "Un devenir peut rendre problématiques les catégories utilisées pour le reconnaître.",
+    "Le paradoxe n’autorise pas à tenir des contradictions quelconques pour des vérités."
+  ],
+  [
+    9,
+    294,
+    "Intensité, qualité, étendue",
+    "Les qualités sensibles et les grandeurs extensives sont des formes développées dans lesquelles la différence intensive tend à se recouvrir ou s’annuler. Deleuze cherche à expliquer leur production conjointe.",
+    "Une variation de température et l’étendue d’une zone chauffée renseignent différemment sur un processus de transfert.",
+    "Ne pas réduire la qualité à un nombre ni l’intensité à la sensation forte."
+  ],
+  [
+    10,
+    295,
+    "Implication et explication : première approche",
+    "L'intensité est impliquée dans les phénomènes qui l’expriment. L’explication désigne son développement en qualités et étendues, où les écarts peuvent être distribués et compensés.",
+    "Un champ de contraintes donne lieu à une forme étendue observable ; cette forme n’est pas le champ lui-même.",
+    "Explication ne désigne pas ici un commentaire verbal."
+  ],
+  [
+    11,
+    296,
+    "Le spatium",
+    "L’espace intensif est caractérisé par les distances et différences enveloppées dont l’étendue mesurable est le déploiement. La profondeur génétique n’est pas une troisième dimension ajoutée à une étendue déjà constituée.",
+    "Une géométrie des distances dans un champ hétérogène ne se comprend pas seulement par la mesure des longueurs déjà réparties.",
+    "Le spatium est une notion transcendantale, pas une dimension physique supplémentaire."
+  ],
+  [
+    12,
+    298,
+    "Reprendre Kant : degrés et espace",
+    "La critique s’appuie sur les anticipations de la perception et l’intuition de l’espace pour demander ce qui rend possible la genèse conjointe du qualitatif et de l’extensif.",
+    "Il ne suffit pas d’affirmer que les sensations possèdent un degré ; il faut élucider la différence qui rend leur distribution possible.",
+    "La réinterprétation de Kant par Deleuze ne se confond pas avec la Critique de la raison pure."
+  ],
+  [
+    13,
+    299,
+    "Premier caractère : l’inégalité interne",
+    "L’intensité inclut l’inégal en elle-même. La différence ne dérive pas d’une comparaison extérieure d’unités égales et demeure constitutive de la quantité intensive.",
+    "Deux niveaux communicants peuvent constituer une seule situation intensive sans devenir identiques.",
+    "L’inégal ontologique ne légitime aucune inégalité sociale."
+  ],
+  [
+    14,
+    300,
+    "Le nombre et l’inégal",
+    "Deleuze analyse l’inégal et l’incommensurable pour contester le primat génétique de l’unité homogène. Il s’agit d’une interprétation philosophique de la genèse des nombres.",
+    "Une division ou une mesure peut conduire à des grandeurs non commensurables par un même étalon entier.",
+    "Ces exemples ne démontrent pas un théorème mathématique nouveau."
+  ],
+  [
+    15,
+    301,
+    "Deuxième caractère : l’affirmation",
+    "Parce qu’elle contient la différence, l’intensité en assure l’affirmation sans devoir passer par une négation constitutive. Le positif n'est pas le plus grand opposé au plus petit.",
+    "Un contraste peut déterminer une relation sans que l’un des termes ait d’abord été nié.",
+    "Affirmer une différence n’est pas en faire une valeur morale positive."
+  ],
+  [
+    16,
+    303,
+    "Le négatif comme projection",
+    "Les oppositions et limitations apparaissent notamment dans l’étendue et la qualité ; elles sont les formes dans lesquelles la différence intensive se développe ou se compense.",
+    "Deux qualités deviennent opposables alors que le processus qui les produit possède des dimensions hétérogènes.",
+    "La négation logique et les oppositions physiques ne sont pas déclarées inexistantes."
+  ],
+  [
+    17,
+    304,
+    "L’être du sensible",
+    "L’intensité est ce qui donne à sentir le sensible et que la récognition ordinaire ne saisit pas comme telle. Le chapitre prolonge la théorie des facultés de DR III.",
+    "La rencontre d’un seuil peut faire apparaître un problème que la reconnaissance habituelle masquait.",
+    "Ce n’est ni une perception extrasensorielle ni une mesure d’intensité affective."
+  ],
+  [
+    18,
+    305,
+    "Troisième caractère : l’implication",
+    "Une intensité enveloppe des différences et des distances. La diviser peut modifier sa nature au lieu de produire des parties homogènes reproduisant simplement l’ensemble.",
+    "Scinder une situation de tension peut transformer les relations qui la constituent.",
+    "L’analogie ne remplace pas la définition physique d’une variable intensive."
+  ],
+  [
+    19,
+    306,
+    "Deux régimes de multiplicité",
+    "La division d’une multiplicité extensive conserve sa métrique sous certaines conditions ; la division intensive peut transformer le système de distances lui-même.",
+    "Découper une longueur et transformer une configuration de tensions ne sont pas la même opération.",
+    "Il s’agit d’une distinction philosophique, non d’une classification exhaustive des espaces mathématiques."
+  ],
+  [
+    20,
+    307,
+    "La différence de degré et de nature",
+    "Deleuze reprend Bergson mais cherche une genèse commune de deux types de différence : les variations extensives et les différences qualitatives dérivent de processus intensifs.",
+    "Un seuil peut produire une transformation qualitative ; en deçà de ce seuil des variations de degré restent possibles.",
+    "Le chapitre ne supprime pas la différence bergsonienne entre degré et nature."
+  ],
+  [
+    21,
+    309,
+    "Deux états de l’implication",
+    "L’implication primaire désigne la différence intensive enveloppée en elle-même ; l’implication secondaire, sa présence dans des qualités et étendues qui l’expliquent. L’illusion consiste à les confondre.",
+    "Un état actuel peut avoir compensé un contraste sans fournir pour autant l’explication de la constitution des intensités.",
+    "Ne pas faire des deux états deux substances séparées."
+  ],
+  [
+    22,
+    310,
+    "Énergie et principe transcendantal",
+    "L’énergie au sens ontologique désigne ici la quantité intensive comme condition du champ phénoménal, distincte des formes d’énergie spécifiées par une science.",
+    "Une notion de condition de formation ne prend pas automatiquement les unités d’une grandeur physique.",
+    "Aucun principe de conservation ou de thermodynamique n’est réfuté par ce déplacement philosophique."
+  ],
+  [
+    23,
+    311,
+    "L’éternel retour intensif",
+    "Le retour concerne la différence et les métamorphoses, non la reproduction d’états identiques ou la répétition de cycles célestes. L’identité du retour dérive de ce qui diffère.",
+    "Reprendre un processus qui produit de nouvelles configurations n’équivaut pas à rejouer la même configuration.",
+    "Il s’agit de la lecture ontologique de Nietzsche par Deleuze, non d’une prédiction cosmologique."
+  ],
+  [
+    24,
+    313,
+    "Volonté de puissance et métamorphose",
+    "La volonté de puissance exprime le jeu des intensités et le retour, le régime de répétition qui s’affirme au sein de ces différences.",
+    "La relation entre forces change leur manière d’agir ; elle ne se réduit pas à une volonté psychologique de domination.",
+    "Conserver le statut interprétatif du lien élaboré par Deleuze avec Nietzsche."
+  ],
+  [
+    25,
+    314,
+    "Deux synthèses en correspondance",
+    "Les rapports différentiels réciproques de l’Idée et les rapports intensifs asymétriques du sensible constituent deux régimes distincts de différences. Les seconds actualisent les premiers dans des conditions singulières.",
+    "Distinguer les relations constitutives d’un problème et le champ intensif qui oriente sa résolution.",
+    "L’intensité n'est pas un autre nom de la différentielle mathématique."
+  ],
+  [
+    26,
+    316,
+    "L’individuation commande l’actualisation",
+    "Deleuze introduit le champ d’individuation comme médiation entre le virtuel déterminé et les formes différenciées. Les relations idéelles s’incarnent selon des différences intensives concrètes.",
+    "Une structure de formation et un système de gradients déterminent ensemble les conditions d’émergence d’une forme.",
+    "La priorité génétique n’est pas nécessairement la succession chronologique de phases séparées."
+  ],
+  [
+    27,
+    317,
+    "Individuation et différenciation",
+    "Il faut distinguer la constitution intensive de l’individu de sa détermination en qualités, espèces et parties. Les caractères visibles ne suffisent pas à expliquer leur émergence.",
+    "Classer un cristal constitué ne revient pas à décrire son processus de cristallisation.",
+    "L’individu ne se définit pas seulement comme exemplaire particulier d’une espèce."
+  ],
+  [
+    28,
+    318,
+    "Simondon et le champ métastable",
+    "La lecture de Simondon introduit des systèmes riches en potentiels, des ordres hétérogènes et une individuation qui résout une disparité en établissant leur communication.",
+    "Une solution sursaturée peut cristalliser à partir d’une amorce dans certaines conditions.",
+    "La métastabilité possède un sens scientifique précis ; son extension ontologique relève ici de Simondon et Deleuze."
+  ],
+  [
+    29,
+    319,
+    "Disparation et information",
+    "Le problème d’individuation est lié à des ordres de grandeur qui ne communiquent pas directement ; l’information a une fonction dans leur mise en relation et non seulement dans la transmission d’un message.",
+    "Un germe de cristallisation amorce la structuration d’un milieu où existent déjà des potentiels.",
+    "L’information simondonienne ne se confond pas avec l’information numérique ni avec un plan extérieur imposé."
+  ],
+  [
+    30,
+    320,
+    "Le statut préindividuel",
+    "Le préindividuel peut comporter des singularités déterminées sans correspondre encore à un individu formé. L’individuation ne se déduit donc pas de propriétés individuelles déjà données.",
+    "Un champ de potentiels comporte des seuils et singularités sans être encore la forme qu’il peut produire.",
+    "Ne pas confondre préindividuel avec une matière informe, homogène ou sans structure."
+  ],
+  [
+    31,
+    321,
+    "L’individu et son milieu",
+    "L’individuation engage la constitution d’un individu relativement à un milieu ; la relation à des conditions excède la détermination d’un objet isolé. C’est une articulation simondonienne reprise dans l’analyse deleuzienne.",
+    "Un cristal et le milieu dans lequel il se forme se transforment au cours du même processus.",
+    "Distinguer la théorie originale de Simondon de son appropriation dans DR."
+  ],
+  [
+    32,
+    322,
+    "Différence individuelle et individuante",
+    "Les différences attribuées à un individu déjà constitué sont distinctes de celles qui le font émerger. Deleuze privilégie les facteurs intensifs d’individuation sur les caractères de classification.",
+    "Deux formes peuvent se ressembler tout en résultant de champs de formation différents.",
+    "Pas de déduction des propriétés biologiques à partir de la seule philosophie."
+  ],
+  [
+    33,
+    323,
+    "L’ordre des raisons",
+    "Deleuze articule quatre moments : différentiation de l’Idée, individuation intensive, dramatisation spatio-temporelle et différenciation spécifique ou organique.",
+    "Dans un exemple de morphogenèse, distinguer relations, gradients organisateurs, mouvements et parties constituées.",
+    "Il s’agit d’un ordre génétique des raisons, non d’un protocole biologique actuel."
+  ],
+  [
+    34,
+    324,
+    "Perplication : coexistence virtuelle",
+    "Les propriétés différentielles des Idées coexistent distinctement dans le régime du virtuel ; leur détermination n'est pas encore une espèce ou une partie actuelle.",
+    "Plusieurs structures de problèmes peuvent se croiser sans être confondues dans une seule solution.",
+    "Distinguer la perplication du rapport entre intensités enveloppantes et enveloppées."
+  ],
+  [
+    35,
+    325,
+    "Implication : expression individuante",
+    "Les intensités expriment les Idées, plus clairement pour certains rapports, plus confusément pour d’autres. Deleuze oppose l'unité distincte-obscure de l'Idée à l'unité claire-confuse de l'intensité.",
+    "Un individu peut actualiser nettement certaines relations sans exprimer également toutes les autres.",
+    "L’obscur et le confus ne se réduisent pas à des erreurs intellectuelles."
+  ],
+  [
+    36,
+    326,
+    "Explication : développement des formes",
+    "Les différences impliquées se développent en qualités et étendues. Le mouvement d’explication peut effacer les écarts constitutifs du système et rendre la différence moins lisible.",
+    "La forme finale d’un processus ne conserve pas nécessairement tous les contrastes qui l’ont produit.",
+    "Explication n’est pas ici synonyme de connaissance exhaustive."
+  ],
+  [
+    37,
+    327,
+    "Évolution des systèmes",
+    "Deleuze étudie les mouvements simultanés de différenciation et d’effacement des écarts. Il distingue les conditions constitutives des systèmes de la règle de leur développement extensif.",
+    "Un système peut produire des différences et aussi traverser des mécanismes qui les compensent.",
+    "Cette réflexion ne constitue pas une théorie scientifique concurrente de l’évolution ou de l’entropie."
+  ],
+  [
+    38,
+    329,
+    "Centres d’enveloppement",
+    "Dans les systèmes complexes, certains centres représentent les facteurs individuants et font subsister des valeurs d’implication. Ils ne sont pas les intensités elles-mêmes.",
+    "Un signal peut concentrer des relations dont la forme immédiatement observable ne livre pas tout le sens.",
+    "Centre d’enveloppement ne désigne pas forcément un organe central de commande."
+  ],
+  [
+    39,
+    330,
+    "Différence et répétition intériorisées",
+    "Plus les différences constitutives sont impliquées dans un système, plus la répétition peut relever de son fonctionnement interne au lieu d’exiger la reproduction extérieure des mêmes conditions.",
+    "Un système vivant réorganise certains contrastes dans ses propres opérations.",
+    "Exemple heuristique : on ne généralise pas ce mouvement à tous les organismes ou systèmes sans preuve."
+  ],
+  [
+    40,
+    331,
+    "Facteurs individuants, Je et Moi",
+    "Le Je et le Moi ne fondent pas l’individuation : ils sont rapportés à un champ de facteurs qui ne leur sont pas réductibles. Deleuze reprend le Je fêlé et le Moi dissous du chapitre II.",
+    "Une unité subjective peut être interrogée à partir des processus qui la constituent.",
+    "Ces expressions ne désignent ni un diagnostic psychiatrique ni une invitation à provoquer une dissociation."
+  ],
+  [
+    41,
+    332,
+    "Deux figures de la mort",
+    "Deleuze distingue la dégradation des différences dans le système explicité et une figure interne liée à la dissolution des formes du Je et du Moi ; il reformule le problème freudien du chapitre II.",
+    "Une forme peut cesser d’organiser des rapports alors que l’analyse de ses conditions constitutives demeure nécessaire.",
+    "Lecture philosophique, sans implication prescriptive sur la mort, la santé ou la conduite personnelle."
+  ],
+  [
+    42,
+    334,
+    "Autrui comme structure",
+    "Autrui n’est pas d’abord défini comme un autre sujet ou un objet dans mon champ, mais par la structure expressive d’un monde possible. Il représente des valeurs d’implication dans les systèmes psychiques.",
+    "Un visage inquiet peut exprimer un danger possible auquel je n’ai pas encore accès.",
+    "Ce possible expressif ne se confond pas avec le possible préformé critiqué au chapitre IV."
+  ],
+  [
+    43,
+    335,
+    "Déplier les mondes d’autrui",
+    "L’exemple proustien d’Albertine montre comment une relation peut développer les mondes enveloppés par autrui, parfois au risque de réduire l’autre aux résultats de cette explication.",
+    "Une expression peut faire entrevoir un univers que notre description ne capture pas entièrement.",
+    "Ne pas transformer le commentaire littéraire en prescription sur les relations amoureuses."
+  ],
+  [
+    44,
+    335,
+    "Le langage et le possible exprimé",
+    "Le langage confère une certaine réalité au monde possible exprimé par autrui, indépendamment de sa vérification immédiate. Cela rend aussi intelligible la possibilité du mensonge.",
+    "Quelqu’un décrit un lieu qu’on ne connaît pas : ses paroles donnent consistance à un monde qui peut être vérifié ou contesté.",
+    "La réalité expressive n’équivaut pas à la vérité factuelle du propos."
+  ]
+];
+  const drFiveGroups=[
+  [
+    "Du divers donné à la différence constituante",
+    1,
+    4
+  ],
+  [
+    "Bon sens, paradoxe et genèse de l’étendue",
+    5,
+    12
+  ],
+  [
+    "Les trois caractères de l’intensité",
+    13,
+    19
+  ],
+  [
+    "Bergson, énergie et éternel retour",
+    20,
+    24
+  ],
+  [
+    "L’individuation et l’actualisation de l’Idée",
+    25,
+    33
+  ],
+  [
+    "Les trois régimes d’enveloppement et de développement",
+    34,
+    36
+  ],
+  [
+    "Systèmes, facteurs individuants et subjectivité",
+    37,
+    41
+  ],
+  [
+    "Autrui et le monde possible exprimé",
+    42,
+    44
+  ]
+];
+  const drFiveTables=[
+  [
+    "Carte directrice — huit mouvements de lecture",
+    [
+      "Passages",
+      "Problème",
+      "Déplacement"
+    ],
+    [
+      [
+        "286–288",
+        "Qu’est-ce qui conditionne le divers ?",
+        "L’intensité comme différence constitutive."
+      ],
+      [
+        "289–298",
+        "Pourquoi la différence semble-t-elle s’annuler ?",
+        "De la direction du bon sens au spatium intensif."
+      ],
+      [
+        "299–306",
+        "Quels caractères définissent l’intensité ?",
+        "Inégalité, affirmation et implication."
+      ],
+      [
+        "307–313",
+        "Comment penser degré, nature et répétition ?",
+        "Genèse intensive, reprise de Bergson et de Nietzsche."
+      ],
+      [
+        "314–323",
+        "Qu’est-ce qui commande l’actualisation ?",
+        "Le champ d’individuation intensive."
+      ],
+      [
+        "324–326",
+        "Comment l’Idée s’exprime-t-elle ?",
+        "Perplication, implication, explication."
+      ],
+      [
+        "327–333",
+        "Comment se constituent les systèmes et les sujets ?",
+        "Facteurs individuants et centres d’enveloppement."
+      ],
+      [
+        "334–336",
+        "Qu’est-ce qu’autrui ?",
+        "Expression d’un monde possible."
+      ]
+    ]
+  ],
+  [
+    "Distinguer ce qui produit et ce qui apparaît — p. 286–298",
+    [
+      "Registre",
+      "Fonction",
+      "Précaution"
+    ],
+    [
+      [
+        "Différence intensive",
+        "Conditionne un phénomène par des écarts impliqués.",
+        "Ne se réduit pas à une mesure isolée."
+      ],
+      [
+        "Qualité sensible",
+        "Caractérise le phénomène actualisé.",
+        "Ne pas l’assimiler à l’intensité constituante."
+      ],
+      [
+        "Étendue",
+        "Déploie les distances et organise les parties.",
+        "Ne pas confondre avec le spatium."
+      ],
+      [
+        "Spatium",
+        "Profondeur intensive, condition génétique de l’étendue.",
+        "Pas une dimension physique supplémentaire."
+      ]
+    ]
+  ],
+  [
+    "Les trois caractères de l’intensité — p. 299–306",
+    [
+      "Caractère",
+      "Sens philosophique",
+      "Distinction"
+    ],
+    [
+      [
+        "L’inégal en soi",
+        "La quantité intensive enveloppe un écart constitutif.",
+        "Comparaison entre unités égales."
+      ],
+      [
+        "L’affirmation de la différence",
+        "La relation positive n’a pas besoin de la négation comme principe.",
+        "Opposition entre qualités dérivées."
+      ],
+      [
+        "L’implication",
+        "Les distances sont enveloppées dans le système et peuvent changer avec sa division.",
+        "Partage homogène de l’étendue."
+      ]
+    ]
+  ],
+  [
+    "Bergson et Nietzsche : deux raccords — p. 307–313",
+    [
+      "Raccord",
+      "Ce que Deleuze transforme",
+      "À ne pas confondre"
+    ],
+    [
+      [
+        "Bergson",
+        "Chercher la genèse intensive des différences de degré et de nature.",
+        "Le sens de l’intensité dans l’Essai."
+      ],
+      [
+        "Nietzsche",
+        "L’éternel retour se dit des différences intensives et de leurs métamorphoses.",
+        "La récurrence cosmique du même état."
+      ]
+    ]
+  ],
+  [
+    "Ordre des raisons — p. 323",
+    [
+      "Moment",
+      "Opération",
+      "Résultat"
+    ],
+    [
+      [
+        "Différentiation (t)",
+        "Détermination des rapports et singularités virtuels.",
+        "Idée-problème."
+      ],
+      [
+        "Individuation",
+        "Champ de différences intensives et de potentiels.",
+        "Conditions individuantes singulières."
+      ],
+      [
+        "Dramatisation",
+        "Dynamismes spatio-temporels qui actualisent l’Idée.",
+        "Directions, rythmes et transformations."
+      ],
+      [
+        "Différenciation (c)",
+        "Produire des qualités, espèces et parties.",
+        "Formes actuelles."
+      ]
+    ]
+  ],
+  [
+    "Trois régimes à ne pas confondre — p. 324–326",
+    [
+      "Régime",
+      "Ce qu’il désigne",
+      "Statut"
+    ],
+    [
+      [
+        "Perplication",
+        "Coexistence distinctive des Idées virtuelles.",
+        "Distinct-obscur."
+      ],
+      [
+        "Implication",
+        "Enveloppement des différences dans des intensités individuantes.",
+        "Clair-confus."
+      ],
+      [
+        "Explication",
+        "Développement en qualités et étendues.",
+        "Formes différenciées et tendance à l’annulation des écarts."
+      ]
+    ]
+  ],
+  [
+    "Autrui : une structure d’expression — p. 334–335",
+    [
+      "Moment",
+      "Fonction",
+      "Précaution"
+    ],
+    [
+      [
+        "Expression",
+        "Un visage ou une parole ouvre un monde possible.",
+        "Le monde n’est pas encore vérifié par moi."
+      ],
+      [
+        "Implication",
+        "Le monde est enveloppé dans l’expression.",
+        "Autrui n’est pas réductible à son apparence."
+      ],
+      [
+        "Explication",
+        "Je développe ou conteste ce monde.",
+        "Ne pas réduire l’autre aux résultats de ma description."
+      ],
+      [
+        "Langage",
+        "Donne consistance au possible exprimé.",
+        "Distinguer réalité expressive et vérité factuelle."
+      ]
+    ]
+  ]
+];
+  const drFiveLabs=[
+  [
+    "1. Divers ou différence ?",
+    "Un liquide s'écoule ; quelle différence permet d’expliquer le mouvement ?",
+    "Selon la situation, une différence de pression ou d’altitude peut être déterminante. Le phénomène donné est l’écoulement, non le principe génétique abstrait. L’exemple éclaire la distinction deleuzienne sans la réduire à l’hydraulique."
+  ],
+  [
+    "2. Annulation et genèse",
+    "Deux corps finissent à une température commune. Peut-on dire que l’écart initial n’a jamais eu de rôle ?",
+    "Non : l'écart explique le transfert. Son annulation dans le résultat n’abolit pas son rôle génétique. Cela ne contredit aucune loi de la thermodynamique."
+  ],
+  [
+    "3. Bon sens et sens commun",
+    "Une personne reconnaît le même objet et suppose qu’une variation se réduira progressivement. Quelles instances distinguer ?",
+    "Le sens commun assure l’identité reconnue à travers les facultés. Le bon sens privilégie une orientation de distribution et d’égalisation. Ni l’un ni l’autre ne suffit à expliquer l’individuation."
+  ],
+  [
+    "4. Trois caractères",
+    "Dire que l’intensité est forte ou faible suffit-il à la définir ?",
+    "Non : l’intensité est différence interne (inégal), affirmation de la différence et implication d’autres distances. Une mesure ou une sensation forte n’épuise pas le concept."
+  ],
+  [
+    "5. Spatium et étendue",
+    "À quelle condition une profondeur intensive ne doit-elle pas être traitée comme une simple troisième dimension ?",
+    "Le spatium désigne les relations de distances impliquées dont les longueurs et parties étendues sont le développement. Il s’agit d’une condition génétique, non d’une coordonnée ajoutée à l’espace."
+  ],
+  [
+    "6. Nature et degré",
+    "Pourquoi Deleuze réexamine-t-il la distinction bergsonienne au lieu de choisir le quantitatif contre le qualitatif ?",
+    "Il veut saisir la différence intensive qui conditionne à la fois les différences qualitatives et les différences extensives. Le sens original des distinctions bergsoniennes reste à préserver."
+  ],
+  [
+    "7. Retour du même ?",
+    "Si un système revient exactement à un état antérieur, cela suffit-il à illustrer l’éternel retour de DR V ?",
+    "Non : Deleuze interprète le retour comme affirmation de la différence et des métamorphoses, non comme simple cycle de répétition qualitative ou extensive."
+  ],
+  [
+    "8. Le cristal et la métastabilité",
+    "Quel rôle joue un germe dans une solution sursaturée ?",
+    "Il peut déclencher une mise en relation et une structuration d’un milieu déjà riche en potentiels. Il n’apporte pas un cristal miniature préformé. Distinguer modèle physique et interprétation philosophique."
+  ],
+  [
+    "9. Individuation et spécification",
+    "Pourquoi caractériser un organisme par son espèce ne suffit-il pas à expliquer sa formation ?",
+    "La détermination d’espèce relève de la différenciation. Il faut encore comprendre les différences individuantes et dynamismes qui rendent cette forme possible. L’ordre des raisons ne remplace pas une analyse biologique."
+  ],
+  [
+    "10. Trois régimes",
+    "Classer les rapports virtuels, les intensités et les formes mesurables.",
+    "Perplication : coexistence des rapports virtuels. Implication : leur expression dans des intensités enveloppées et enveloppantes. Explication : leur développement actuel dans des qualités et étendues."
+  ],
+  [
+    "11. Autrui avant la reconnaissance",
+    "Le visage d’une personne est inquiet ; j’aperçois un monde menaçant dont je ne connais pas les causes. Que montre cet exemple ?",
+    "Autrui exprime un monde possible avant sa vérification par moi. Cette dimension expressive ne permet pas de déduire ce que pense effectivement cette personne."
+  ],
+  [
+    "12. Le possible d’autrui et celui de DR IV",
+    "Pourquoi le monde possible exprimé par autrui ne contredit-il pas la critique du possible dans DR IV ?",
+    "DR IV critique le possible conçu comme forme préexistante à réaliser. DR V analyse le possible dans sa fonction expressive, qui possède une consistance dans l’expression sans préjuger de son actualité. Les deux usages ne doivent pas être nivelés."
+  ]
+];
+  const drFiveLinks=[
+  [
+    "author-kant",
+    "Kant",
+    "Les anticipations de la perception et l’espace sont relus à partir de la genèse intensive de la qualité et de l’étendue.",
+    "296–299"
+  ],
+  [
+    "author-bergson",
+    "Bergson",
+    "Les différences de degré et de nature sont reprises dans une théorie génétique de l’intensité, distincte de l’analyse de l’Essai.",
+    "305–309"
+  ],
+  [
+    "author-nietzsche",
+    "Nietzsche",
+    "L’éternel retour intensif et la volonté de puissance s’articulent aux métamorphoses et à l’affirmation de la différence.",
+    "310–313, 331"
+  ],
+  [
+    "author-simondon",
+    "Simondon",
+    "La métastabilité, la disparation et le préindividuel contribuent au déplacement de l’individuation hors du modèle de la forme préconstituée.",
+    "316–322"
+  ],
+  [
+    "author-leibniz",
+    "Leibniz",
+    "La distinction entre le clair et le distinct est redistribuée dans la relation entre Idées, intensités et expression individuante.",
+    "324–326"
+  ],
+  [
+    "author-proust",
+    "Proust",
+    "Albertine illustre l’enveloppement de mondes possibles dans l’expression d’autrui et leur développement dans une relation.",
+    "334–335"
+  ],
+  [
+    "author-tournier",
+    "Tournier",
+    "Le problème d’autrui comme structure expressive est rapproché du monde sans autrui de Vendredi ou les Limbes du Pacifique.",
+    "334, note"
+  ],
+  [
+    "author-freud",
+    "Freud",
+    "La distinction des deux figures de la mort prolonge le remaniement de la pulsion de mort au chapitre II ; elle ne prétend pas valider une théorie clinique.",
+    "331–333"
+  ],
+  [
+    "author-hegel",
+    "Hegel",
+    "Raccord avec la critique de la négation : les oppositions des qualités et des étendues sont expliquées à partir de différences positives.",
+    "301–304"
+  ],
+  [
+    "author-platon",
+    "Platon",
+    "Raccord comparatif : l’inégalité interne et la critique de la ressemblance déplacent le rapport de la forme à ses conditions.",
+    "299–301, 322–324"
+  ],
+  [
+    "author-klossowski",
+    "Klossowski",
+    "Raccord intertextuel entre intensités, métamorphoses et lecture nietzschéenne du retour, sans assimilation des deux auteurs.",
+    "310–313"
+  ],
+  [
+    "author-bacon",
+    "Francis Bacon",
+    "Raccord inter-œuvres : distinguer la genèse du sensible en 1968 des dispositifs picturaux et de la sensation analysés par Deleuze en 1981.",
+    "294–304"
+  ],
+  [
+    "author-riemann",
+    "Riemann",
+    "Raccord comparatif entre les multiplicités, la variation des distances et le spatium intensif ; ne pas présenter cette ontologie comme un théorème riemannien.",
+    "296–298, 305–306"
+  ],
+  [
+    "work-bergson",
+    "Le Bergsonisme",
+    "Confronter les deux multiplicités et l’actualisation aux conditions intensives de production des qualités et étendues.",
+    "305–309"
+  ],
+  [
+    "work-kant",
+    "La philosophie critique de Kant",
+    "Confronter les facultés, les degrés du sensible et l’exigence génétique de DR V au conditionnement kantien.",
+    "289–299"
+  ],
+  [
+    "work-nietzsche",
+    "Nietzsche et la philosophie",
+    "Confronter la théorie des forces et la critique du négatif avec la répétition intensive de DR V.",
+    "299–304, 310–313"
+  ],
+  [
+    "work-proust",
+    "Proust et les signes",
+    "La rencontre du signe et l’apprentissage ouvrent une confrontation distincte avec la perpétuation des différences et les mondes enveloppés d’Albertine.",
+    "304, 329–335"
+  ],
+  [
+    "work-lds",
+    "Logique du sens",
+    "Raccord explicite avec autrui, la structure du possible, le langage et les paradoxes du sens ; comparer notamment l’appendice sur Tournier.",
+    "289–292, 334–335"
+  ],
+  [
+    "work-bacon",
+    "Francis Bacon. Logique de la sensation",
+    "Raccord éditorial entre la genèse intensive du sensible et le problème pictural de la sensation, qui ne se confondent pas.",
+    "294–304"
+  ],
+  [
+    "work-pli",
+    "Le Pli. Leibniz et le Baroque",
+    "Comparer l’implication, l’explication et l’expression dans DR V aux transformations du vocabulaire de l’enveloppement dans l’ouvrage de 1988.",
+    "324–329"
+  ],
+  [
+    "route-transc-genesis",
+    "Route · Condition et genèse",
+    "L’ordre des raisons articule la détermination de l’Idée, l’individuation, les dynamismes et la différenciation.",
+    "314–323"
+  ],
+  [
+    "route-subject",
+    "Route · Sujet et préindividuel",
+    "Le préindividuel est singulier, et les facteurs individuants excèdent le Je et le Moi constitués.",
+    "318–333"
+  ],
+  [
+    "route-difference",
+    "Route · Représentation et différence",
+    "Les qualités et étendues expliquent la différence tout en tendant à la recouvrir. Remonter plutôt aux différences individuantes.",
+    "286–306, 322–324"
+  ],
+  [
+    "route-time",
+    "Route · Temps",
+    "Le bon sens est lié à une orientation temporelle dérivée de l’habitude, tandis que le retour intensif prolonge la troisième synthèse.",
+    "289–292, 310–313"
+  ],
+  [
+    "route-being-immanence",
+    "Route · Être et immanence",
+    "Raccord sur l’unité ontologique de la différence et les intensités comme conditions immanentes des différences actuelles.",
+    "299–306, 314–326"
+  ],
+  [
+    "route-sense-event",
+    "Route · Sens, proposition et événement",
+    "Autrui exprime un monde possible avant sa vérification, et le langage donne une consistance à cet exprimé.",
+    "334–335"
+  ],
+  [
+    "interlude-phenom",
+    "Interlude · Phénoménologie",
+    "Distinguer la genèse disjonctive de l’expérience sensible et la reconnaissance d’un objet dans un champ perceptif : raccord comparatif, non jugement global.",
+    "289–304, 334–335"
+  ],
+  [
+    "interlude-struct",
+    "Interlude · Structuralisme",
+    "Les rapports virtuels et l’individuation intensive permettent de distinguer structure, condition de genèse et expression actuelle.",
+    "314–326"
+  ],
+  [
+    "interlude-psy",
+    "Interlude · Psychanalyse",
+    "Raccord avec les deux figures de la mort, les facteurs individuants et la structure d’autrui, sans les confondre avec un diagnostic clinique.",
+    "330–335"
+  ]
+];
+  const drFiveGloss=[
+  [
+    "Intensité",
+    "Différence interne qui conditionne le sensible.",
+    "DR V distingue l’inégal en soi, l’affirmation et l’implication ; la différence s’explique dans la qualité et l’étendue où elle peut tendre à s’annuler. L’esthétique des intensités prolonge la dialectique des Idées.",
+    "286–306, 314–316",
+    "Ni sensation seulement forte, ni synonyme d’une grandeur physique particulière."
+  ],
+  [
+    "Spatium",
+    "Profondeur intensive avant son développement extensif.",
+    "Les distances impliquées dans l’intensité s’expliquent dans l’étendue mesurable. Ce concept désigne une condition génétique de l’espace empirique.",
+    "296–299",
+    "Ne pas le traiter comme une coordonnée supplémentaire."
+  ],
+  [
+    "Dispars",
+    "Différences de différences qui communiquent.",
+    "DR V examine l’écart interne à chaque intensité et la communication des disparités dans l’individuation, au-delà de la mise en série d’objets semblables.",
+    "287–288, 318–322",
+    "Différent de la disparation, terme de Simondon."
+  ],
+  [
+    "Individuation",
+    "Constitution intensive de l’individu, condition de l’actualisation.",
+    "Le champ métastable et ses différences individuantes déterminent les rapports virtuels à s’incarner dans des dynamismes et des qualités et parties actuelles. La référence à Simondon est constitutive de cette articulation.",
+    "316–323",
+    "Ne pas assimiler individuation, classification et différenciation."
+  ],
+  [
+    "Différentiation / différenciation",
+    "La détermination virtuelle et la production actuelle ne se confondent pas.",
+    "Le chapitre V intercale dans l’ordre génétique des raisons l’individuation intensive et la dramatisation. Le passage du t au c dépend d’un champ qui détermine quels rapports s’actualisent et comment.",
+    "314–323",
+    "Ce n’est ni une simple succession chronologique ni une copie du virtuel."
+  ],
+  [
+    "Perplication",
+    "Coexistence distinctive des Idées virtuelles.",
+    "DR V distingue ce régime distinct-obscur de l’implication intensive claire-confuse, puis de l’explication en qualité et étendue.",
+    "324–326",
+    "Les trois régimes ne sont pas trois mots pour le même mécanisme."
+  ],
+  [
+    "Implication",
+    "Enveloppement des différences et distances dans l’intensité.",
+    "L’implication primaire désigne la différence intensive enveloppée en elle-même ; l’implication secondaire, sa présence dans les qualités et étendues qui l’expliquent. Au niveau de l’individuation, les intensités expriment les Idées de manière claire-confuse.",
+    "305–309, 324–326",
+    "Pas une implication logique entre propositions."
+  ],
+  [
+    "Explication",
+    "Développement des intensités en qualité et étendue.",
+    "L’étendue répartit et peut annuler les différences intensives dont elle procède. Expliquer désigne ici ce déploiement, et non simplement donner des raisons dans un discours.",
+    "294–309, 324–327",
+    "Ne pas confondre explication ontologique et explication verbale."
+  ],
+  [
+    "Distinct-obscur / clair-confus",
+    "Deux régimes d’expression à distinguer.",
+    "Le distinct-obscur qualifie les Idées virtuelles et leur coexistence ; le clair-confus qualifie les intensités individuantes qui expriment clairement certains rapports et plus confusément les autres.",
+    "324–326",
+    "Ne pas ramener ces couples à un degré de certitude subjective."
+  ],
+  [
+    "Éternel retour",
+    "Répétition ontologique de la différence.",
+    "DR V oppose une lecture intensive de l’éternel retour au retour des mêmes qualités ou dispositions extensives. Le raccord nietzschéen porte sur les intensités, leurs métamorphoses et la volonté de puissance.",
+    "310–313",
+    "Pas une récurrence cosmique empiriquement établie."
+  ],
+  [
+    "Sens commun",
+    "Identité reconnue par l’accord des facultés.",
+    "DR V distingue la fonction statique d’identité du bon sens qui privilégie dynamiquement une répartition et une direction d’égalisation.",
+    "289–292",
+    "N’explique pas la genèse intensive de l’objet ni du sujet."
+  ],
+  [
+    "Bon sens",
+    "Direction privilégiée de distribution et de compensation.",
+    "Le chapitre V rattache au bon sens la synthèse de l’habitude et l’orientation du moins probable au probable, puis critique la généralisation de cette direction en condition de toute différence.",
+    "289–292",
+    "À distinguer du jugement prudent ordinaire."
+  ],
+  [
+    "Différence",
+    "La différence constitue le sensible plutôt que de comparer deux données.",
+    "L’inégalité intensive conditionne le divers et l’individu constitué ; son annulation dans les effets ne supprime pas sa fonction génétique.",
+    "286–288, 299–306",
+    "Ce n’est pas seulement une différence entre deux objets reconnaissables."
+  ],
+  [
+    "Différence de nature",
+    "Différence qualitative entre tendances ou formes.",
+    "DR V complète la distinction bergsonienne en recherchant la genèse intensive des différences qualitatives et extensives, sans annuler leur distinction.",
+    "307–309",
+    "Ne pas assimiler au seul changement quantitatif."
+  ],
+  [
+    "Différence de degré",
+    "Variation dont le régime extensif permet la comparaison des grandeurs.",
+    "DR V cherche en amont des différences mesurables leur condition intensive, en confrontation avec Bergson.",
+    "307–309",
+    "Distinguer degré extensif et différence intensive."
+  ],
+  [
+    "Virtuel",
+    "Relations et singularités réelles, non encore différenciées en formes actuelles.",
+    "DR V distingue la synthèse réciproque de l’Idée et les rapports intensifs asymétriques qui déterminent ses actualisations singulières.",
+    "314–326",
+    "Ne pas réduire le virtuel à l’intensité."
+  ],
+  [
+    "Préindividuel",
+    "Champ singulier de potentiels avant l’individu constitué.",
+    "La reprise de Simondon distingue la singularité préindividuelle et la forme individuelle : un milieu métastable est déjà structuré par des disparités et singularités.",
+    "318–322",
+    "Pas une matière homogène ni une antériorité simplement chronologique."
+  ],
+  [
+    "Disparation",
+    "Hétérogénéité structurée d’ordres de grandeur qui ne communiquent pas directement.",
+    "La référence à Simondon fournit une manière de penser l’individuation comme mise en relation de disparités dans un système métastable.",
+    "318–320",
+    "Ne pas confondre avec disparition ou suppression d’une différence."
+  ],
+  [
+    "Dramatisation",
+    "Dynamismes spatio-temporels qui font émerger les formes actuelles.",
+    "Le chapitre V précise la médiation des champs intensifs d’individuation dans ces dynamismes, explicitée par l’ordre des raisons de p. 323.",
+    "316–323",
+    "N’est pas d’abord une technique d’expression théâtrale."
+  ],
+  [
+    "Autrui",
+    "Structure expressive d’un monde possible.",
+    "DR V traite autrui comme centre d’enveloppement dans les systèmes psychiques. Le visage et le langage font exister expressivement un possible sans garantir sa vérification factuelle.",
+    "334–335",
+    "Ce possible n’est pas le modèle préformé critiqué en DR IV."
+  ],
+  [
+    "Possible",
+    "La possibilité a ici une fonction expressive.",
+    "À la différence du possible préformé critiqué au chapitre IV, le monde possible d’autrui existe dans son expression avant son développement ou sa vérification par le sujet.",
+    "334–335",
+    "Ne pas effacer l’écart entre les deux emplois du possible."
+  ],
+  [
+    "Centres d’enveloppement",
+    "Représentants des facteurs individuants au sein des systèmes complexes.",
+    "Ils sont les valeurs d’implication à partir desquelles des différences constitutives deviennent intérieures au fonctionnement du système ; ils ne sont pas les intensités elles-mêmes.",
+    "329–330",
+    "Le terme n’implique pas un centre unique de commande."
+  ]
+];
+  function drChapterFivePanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-five-unit="'+r[0]+'"><summary>V.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
+    const table=i=>drOneTable(...drFiveTables[i]);
+    const extras=['',table(1),table(2),table(3),table(4),table(5),'',table(6)];
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-five-link-group="'+prefix+'"><summary>'+label+' · '+drFiveLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drFiveLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-five-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const gloss=drFiveGloss.map(r=>r[0]).filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-five-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
+    return '<section class="section-card" id="a1-dr-five" data-a1-dr-five><h3>Chapitre V — Synthèse asymétrique du sensible</h3><p class="bodytext">Comment le sensible et les individus deviennent-ils ce qu’ils sont ? Deleuze distingue la différence intensive qui conditionne l’apparition du divers, les intensités individuantes et les qualités ou étendues qui en dérivent. Il articule l’Idée virtuelle, l’individuation et les dynamismes d’actualisation, puis examine le rôle d’autrui comme expression d’un monde possible.</p><p class="bodytext">PUF, 1968, p. 286–336 : 44 repères regroupés en huit mouvements Atlas. Les exemples et regroupements sont des outils de lecture, non des citations ni un découpage original. Les références physiques et biologiques sont des appuis philosophiques historiques ; elles ne prétendent pas établir des lois scientifiques. La discussion des systèmes psychiques n’est pas un diagnostic ni une prescription.</p><p>'+drJump('#a1-dr-four','Relire le chapitre IV : Idée et virtuel')+' </p>'+table(0)+'<div class="a1matrix-links">'+drFiveGroups.map((r,i)=>drJump('#a1-dr-five-part-'+(i+1),r[0])).join('')+'</div>'+drFiveGroups.map((r,i)=>'<div id="a1-dr-five-part-'+(i+1)+'" data-a1-dr-five-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drFiveUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drFiveLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-five-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR V. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function reviseDRChapterFive(page,html){
+    const r=drFiveLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" data-a1-dr-five-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition V</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre V dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+
+
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    const w='Différence et répétition';
+    for(const [name,hook,definition,ref,guardrail] of drFiveGloss){
+      const citation='PUF 1968, chap. V, p. '+ref+'.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR V','Intensité, individuation et actualisation.']],guardrail,sources:citation};
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
+    }
+  }
+
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
     const chapters=[
@@ -26993,10 +28023,10 @@
       ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-two','Lire le chapitre'],[sec(6),'Guide · temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
       ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Lecture de passages structurants vérifiée',[['#a1-dr-three','Lire le chapitre'],[sec(9),'Guide · Image dogmatique'],[sec(10),'Apprentissage']]],
       ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-four','Lire le chapitre'],[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
-      ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Guide historique à approfondir',[[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
+      ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Lecture de passages structurants vérifiée',[['#a1-dr-five','Lire le chapitre'],[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
       ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel()+drChapterFivePanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -39052,7 +40082,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))))))));
+    const revised=reviseDRChapterFive(page,reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
