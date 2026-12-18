@@ -3343,13 +3343,489 @@ const LDS_PREFACE=[
   ]
 ];
 function ldsPrefacePanel(){return '<section class="section-card" id="a1-lds-preface" data-a1-lds-preface><h3 id="a1-lds-preface-title">Avant-propos — De Lewis Carroll aux Stoïciens</h3><p class="bodytext">Minuit, 1969, p. 7–8. Cinq repères de lecture structurante (reformulations Atlas). Le livre lie son dispositif de séries à une théorie du sens et du paradoxe, et annonce la fonction des cinq appendices.</p>'+LDS_PREFACE.map((r,i)=>'<details class="a1kant-extra" data-a1-lds-preface-unit="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Argument.</b> '+esc(r[2])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+esc(r[3])+'</p><p class="bodytext">'+ldsSourceLink(r[1])+'</p></details>').join('')+'<details class="a1kant-extra" data-a1-lds-preface-lab><summary>Atelier · Pourquoi écrire en séries ?</summary><p class="bodytext"><b>Question.</b> En quoi un livre qui organise des problèmes et des renvois entre paradoxes diffère-t-il d’un dictionnaire de termes philosophiques ?</p><p class="bodytext"><b>Correction.</b> Un dictionnaire peut isoler la signification d’un terme. Ici, une série fait surgir un problème qui oblige à passer à d’autres séries, parfois non consécutives ; les figures littéraires et philosophiques prennent leur fonction dans ce réseau. Le plan est un outil de travail, non une division de la pensée en trente-quatre doctrines.</p></details><div class="a1matrix-links">'+ldsLocalJump('a1-lds-block-1','Lire les premières séries')+ldsLocalJump('a1-lds-appendices','Retrouver les appendices')+'</div></section>';}
-function ldsSeriesBlock(b){return `<div class="lds-block" id="a1-lds-block-${b.items[0][0]}" data-a1-lds-block="${b.items[0][0]}"><div class="lds-block-head"><b>${esc(b.title)}</b><span>${esc(b.range)}</span></div><div class="lds-series-grid">${b.items.map(x=>`<div class="lds-series" id="a1-lds-series-${x[0]}" data-a1-lds-series="${x[0]}" data-a1-lds-page="${LDS_PRINT_PAGES[x[0]]}"><div class="num">Série ${x[0]}</div><h4>${esc(x[1])}</h4><div class="q">${esc(x[2])}</div><p>${esc(x[3])}</p><p>${ldsSourceLink(LDS_PRINT_PAGES[x[0]])}</p></div>`).join('')}</div>${b.bridge?`<div class="lds-block-bridge"><b>Pourquoi poursuivre :</b> ${esc(b.bridge)}</div>`:''}</div>`}
+function ldsSeriesBlock(b){return `<div class="lds-block" id="a1-lds-block-${b.items[0][0]}" data-a1-lds-block="${b.items[0][0]}"><div class="lds-block-head"><b>${esc(b.title)}</b><span>${esc(b.range)}</span></div><div class="lds-series-grid">${b.items.map(x=>`<div class="lds-series" id="a1-lds-series-${x[0]}" data-a1-lds-series="${x[0]}" data-a1-lds-page="${LDS_PRINT_PAGES[x[0]]}"><div class="num">Série ${x[0]}</div><h4>${esc(x[1])}</h4><div class="q">${esc(x[2])}</div><p>${esc(x[3])}</p><p>${ldsSourceLink(LDS_PRINT_PAGES[x[0]])}</p>${x[0]<=2?ldsLocalJump('a1-lds-depth-'+x[0],'Lire les arguments'): ''}</div>`).join('')}</div>${b.bridge?`<div class="lds-block-bridge"><b>Pourquoi poursuivre :</b> ${esc(b.bridge)}</div>`:''}</div>`}
+
+const LDS_DEPTH_UNITS={
+  "1": [
+    [
+      9,
+      "L’expérience d’un changement",
+      "Prenons une température qui monte de 12 à 18 degrés. Les valeurs sont comparables, mais augmenter n’est aucune des deux valeurs. Deleuze introduit le pur devenir à partir de la métamorphose d’Alice.",
+      "Ne pas dire que deux températures contradictoires occupent le même corps au même instant."
+    ],
+    [
+      9,
+      "Les deux orientations du devenir",
+      "Un changement ouvre ensemble ce dont on s’éloigne et ce vers quoi on se dirige ; son sens n’est pas épuisé par le résultat constaté. C’est cette simultanéité des orientations que Deleuze isole, non une inversion physique du processus.",
+      "Le sens de variation et la valeur mesurée n’ont pas le même statut."
+    ],
+    [
+      9,
+      "La mesure et l’illimité dans Platon",
+      "On peut déterminer une quantité de chaleur, mais le comparatif de chaleur ne s’arrête pas par lui-même. Deleuze mobilise le Philèbe et le Parménide pour faire apparaître ce que la mesure ne peut épuiser.",
+      "Repère de lecture : Philèbe 24d et Parménide 154–155 ; vérifier dans le contexte propre des dialogues avant d’assimiler Platon à Deleuze."
+    ],
+    [
+      10,
+      "La contestation du modèle et de la copie",
+      "Le problème ne tient plus seulement à la distance entre un modèle et une copie. Le devenir indocile oblige à questionner le critère même qui permet de classer les copies. Deleuze y repère la fonction du simulacre.",
+      "Cf. l’appendice Platon et le simulacre, p. 292 ; ce n’est pas encore sa lecture détaillée."
+    ],
+    [
+      10,
+      "Les deux opérations du langage",
+      "Une phrase peut stabiliser une détermination, ou faire apparaître le déplacement qui empêche cette détermination de suffire. Le langage est ainsi à la fois l’instrument des mesures et le lieu de leur débordement.",
+      "La série III demandera précisément de quelle dimension de la proposition relève le sens."
+    ],
+    [
+      11,
+      "L’identité infinie et les inversions",
+      "Les aventures de Carroll font jouer la réciprocité des comparatifs, les places grammaticales des agents et des patients, et l’ordre attendu des occurrences. Ces jeux obligent à distinguer la logique de l’événement de celle qui identifie les termes.",
+      "Il ne s’agit pas de conclure que toutes les propositions vraies deviennent fausses."
+    ],
+    [
+      11,
+      "Le nom propre et la permanence du savoir",
+      "Pour reconnaître quelqu’un dans le temps, je m’appuie sur des descriptions et des connaissances qui restent suffisamment stables. Carroll met en crise cette opération de reconnaissance ; Deleuze relie cette déstabilisation à l’événement et non à un simple caprice psychologique.",
+      "L’identité personnelle est problématisée, non niée comme fait social ou possibilité pratique."
+    ],
+    [
+      12,
+      "Bon sens et sens commun",
+      "Le premier règle l’orientation attendue d’un processus ; le second règle l’attribution de déterminations à une même identité. Une inversion peut atteindre l’un sans suffire à défaire l’autre.",
+      "Le paradoxe travaille ces deux présupposés. Le chapitre III de Différence et répétition traite déjà du modèle de la reconnaissance ; ne pas superposer automatiquement les deux textes."
+    ]
+  ],
+  "2": [
+    [
+      13,
+      "Corps, actions et passions",
+      "Le fer chauffé offre un ensemble de propriétés, de rapports et d’interactions physiques. L’action de chauffer et la réception de cette action relèvent des corps. Deleuze choisit la causalité stoïcienne comme point de départ.",
+      "Il ne s’agit pas d’une présentation complète de la physique du Portique."
+    ],
+    [
+      13,
+      "Le statut de l’incorporel",
+      "Une transformation physique se produit ; ce que l’on peut en exprimer comme événement ne constitue pas un corps supplémentaire introduit dans la situation. Il ne faut donc pas lui attribuer le même mode d’être qu’aux agents physiques.",
+      "Historique : les Stoïciens distinguent aussi temps, lieu, vide et exprimables (lekta) ; l’analyse de Deleuze se concentre sur le dernier problème."
+    ],
+    [
+      14,
+      "Deux lectures simultanées du temps",
+      "Si je considère l’eau qui se réchauffe, le processus physique possède une durée présente. Si je considère l’événement de réchauffement, toute borne choisie le rapporte à ce qui précède et à ce qui suit. Deleuze construit deux registres du temps à partir de cette différence.",
+      "Ne pas réduire l’Aiôn à un passé et un futur mesurés sur une horloge. La série 23 reviendra sur la distinction."
+    ],
+    [
+      14,
+      "Un événement n’est pas une qualité",
+      "Une fleur peut avoir une certaine couleur ; l’événement de prendre couleur n’est pas cette qualité isolée. C’est l’apparition d’une détermination qui devient exprimable, en relation avec l’état du corps.",
+      "Ne pas traiter l’événement comme une substance cachée, ni comme un jugement psychologique ajouté par l’observateur."
+    ],
+    [
+      15,
+      "La scission de la relation causale",
+      "Distinguer ce par quoi une modification physique arrive de la façon dont les événements se rapportent les uns aux autres. Le vocabulaire de quasi-causalité permet de ne pas confondre ces relations.",
+      "L’événement n’est pas une force immatérielle qui viendrait modifier un corps."
+    ],
+    [
+      15,
+      "Destin, nécessité et liberté",
+      "Dans la lecture de Deleuze, la connexion universelle des corps et les relations entre événements ne sont pas une seule et même relation. Il pose ainsi le problème de la liberté autrement que comme interruption magique de la causalité.",
+      "La série ne démontre pas à elle seule une théorie moderne du libre arbitre ; Cicéron, De fato, est cité en note."
+    ],
+    [
+      16,
+      "Deux découpages antiques de la causalité",
+      "Dans la comparaison proposée par Deleuze, le stoïcisme sépare causes corporelles et effets incorporels ; l’épicurisme privilégie l’indépendance relative des séries atomiques. Deux réponses au problème de la liberté, pas deux noms pour la même doctrine.",
+      "Raccord vers Épicure, Lucrèce et l’appendice II. Le clinamen ne doit pas être expliqué ici comme absence de toute causalité."
+    ],
+    [
+      16,
+      "L’extra-être et le renversement du platonisme",
+      "Le cas de l’incorporel oblige à distinguer ce qui est corporellement existant de ce qui peut subsister sans être une chose. La pensée ne mesure plus tout à l’efficacité d’un modèle idéal.",
+      "L’extra-être ne signifie ni néant ni royaume spirituel autonome. Cf. la généalogie de la catégorie du quelque chose."
+    ],
+    [
+      17,
+      "Le changement de lieu philosophique",
+      "Le devenir qui contestait la mesure chez Platon reçoit un statut positif : celui d’un événement à la frontière des transformations corporelles et de leur expression. La surface n’est pas une épaisseur plus fine de matière.",
+      "C’est la mise en valeur philosophique de l’événement, non la disparition de la profondeur physique."
+    ],
+    [
+      18,
+      "Une relation dialectique entre événements",
+      "Le langage peut articuler la floraison et la fructification sans que ces événements, pris comme exprimables, deviennent les agents physiques de la plante. La logique de leurs relations doit être distinguée de la botanique des processus.",
+      "La dialectique stoïcienne fournit ici un repère à Deleuze ; les séries 6 et 14 préciseront la quasi-causalité."
+    ],
+    [
+      18,
+      "Le paradoxe et les frontières du langage",
+      "À partir de quel grain de sable commence un tas ? Aucun grain pris isolément n'impose le seuil à tous les contextes. Une série de petites variations met à l’épreuve les découpages du langage. Le paradoxe rend sensible cette opération, plutôt que de produire une simple absurdité.",
+      "Le sorite sert d’entrée à la réflexion sur les séries ; ce n’est pas une solution formelle à tous les problèmes de vague."
+    ],
+    [
+      19,
+      "Les déplacements littéraires de Carroll",
+      "Deleuze lit les changements de décor et de parcours d’Alice comme la découverte d’une logique de bord : aux espaces où les corps s’enfoncent et se mêlent succèdent des configurations qui rendent les réversibilités et les passages manifestes.",
+      "Lecture topologique de Deleuze, à distinguer d’un résumé exhaustif des récits de Carroll."
+    ],
+    [
+      20,
+      "Ce que la surface permet de penser",
+      "L’expérience corporelle n’est pas rendue moins réelle par la distinction de l’événement. Deleuze joue sur les images de marge et de bord pour déplacer un préjugé : ce qui donne à penser ne se situe pas nécessairement derrière le visible. La lecture topologique de Carroll prépare ainsi une portée éthique.",
+      "Les caractérisations des enfants par genre dans ce passage appartiennent à la lecture littéraire de Deleuze ; elles ne sont pas ici posées en vérité psychologique générale."
+    ],
+    [
+      21,
+      "Une continuité entre les deux faces",
+      "Avec Sylvie et Bruno, l’image d’une bande dont les faces communiquent donne une manière de penser le déplacement de part et d’autre d’une frontière sans devoir rechercher un fond caché. La série s’achève sur le problème de l’expression de l’événement.",
+      "C’est une analogie topologique, non une preuve mathématique de l’ontologie. La série 3 pose explicitement la question de la proposition."
+    ]
+  ]
+};
+const LDS_DEPTH_LABS={
+  "1": [
+    [
+      "Une mesure rend-elle compte du devenir ?",
+      "Un thermomètre indique 12 puis 18 degrés. Désigne les états, le changement et les deux orientations du changement.",
+      "12 et 18 sont les mesures obtenues ; se réchauffer désigne le changement. Dans l’événement, la valeur dépassée et la valeur vers laquelle il tend sont rapportées l’une à l’autre. Cela ne signifie pas que les deux mesures seraient réalisées simultanément."
+    ],
+    [
+      "Copie ou simulacre ?",
+      "Pourquoi le simulacre ne se réduit-il pas à une copie de mauvaise qualité ?",
+      "Une mauvaise copie conserve le modèle comme étalon. Le simulacre, dans la lecture de Deleuze, conteste la règle qui permet d’évaluer ce qui ressemble au modèle. On passe d’une erreur dans le classement à un problème portant sur le classement lui-même."
+    ],
+    [
+      "Deux présupposés mis à l’épreuve",
+      "Distingue l’inversion d’une direction attendue et la difficulté de reconnaître celui ou celle à qui le changement s’attribue.",
+      "La première atteint le bon sens comme orientation privilégiée ; la seconde atteint le sens commun comme maintien d’une identité reconnaissable. Ce sont deux effets différents, liés mais non interchangeables."
+    ]
+  ],
+  "2": [
+    [
+      "Où est l’événement ?",
+      "Une plante fleurit. Distingue causes corporelles, état de choses et événement.",
+      "Lumière, eau et processus cellulaires sont des conditions corporelles ; la fleur déployée est un état déterminé ; fleurir est ce qui arrive à la plante et peut s’exprimer. Il n’existe pas une deuxième fleur immatérielle."
+    ],
+    [
+      "Deux temps ou deux horloges ?",
+      "Une porte s’ouvre. Comment distinguer les deux lectures du temps ?",
+      "Chronos concerne les interactions et la durée de l'ouverture. Aiôn concerne l'événement, qui rapporte de part et d’autre passé et futur sans se réduire à une durée vécue. Ce n’est pas une mesure plus rapide ou plus lente."
+    ],
+    [
+      "Cause ou quasi-cause ?",
+      "Pourquoi la relation entre deux événements exprimés n’est-elle pas du même ordre que l’interaction entre deux corps ?",
+      "Les événements, pris comme effets, ne sont pas de nouveaux agents physiques. Leurs relations peuvent avoir une organisation propre, mais leurs effectuations corporelles ont des conditions réelles. La série 14 approfondira ce que Deleuze appelle double causalité."
+    ]
+  ]
+};
+const LDS_DEPTH_TABLES={
+  "1": [
+    {
+      "title": "Ne pas confondre les plans",
+      "headers": [
+        "Question",
+        "État mesurable",
+        "Pur devenir"
+      ],
+      "rows": [
+        [
+          "Ce que je détermine",
+          "Une température ou une taille à un moment donné",
+          "Une transformation envisagée dans ses orientations"
+        ],
+        [
+          "Ce que fait le langage",
+          "Il identifie et qualifie",
+          "Il exprime le déplacement"
+        ],
+        [
+          "Ce que le paradoxe éprouve",
+          "Stabilité de la mesure et de l’identification",
+          "Le débordement de cette mesure ; non la négation de toute mesure"
+        ]
+      ]
+    }
+  ],
+  "2": [
+    {
+      "title": "Trois distinctions à tenir ensemble",
+      "headers": [
+        "Dimension",
+        "Corps / états de choses",
+        "Événement incorporel"
+      ],
+      "rows": [
+        [
+          "Causalité",
+          "Interactions physiques",
+          "Résultat exprimable ; liaison quasi-causale"
+        ],
+        [
+          "Temps",
+          "Présent des modifications, Chronos",
+          "Division passé-futur, Aiôn"
+        ],
+        [
+          "Statut",
+          "Existence, propriété ou état",
+          "Subsistance, sans efficacité physique propre"
+        ]
+      ]
+    },
+    {
+      "title": "Deux réponses antiques au problème causal",
+      "headers": [
+        "Problème",
+        "Stoïciens selon Deleuze",
+        "Épicuriens selon Deleuze"
+      ],
+      "rows": [
+        [
+          "Ce qui est dissocié",
+          "Causes corporelles et effets incorporels",
+          "Séries causales atomiques"
+        ],
+        [
+          "Liberté",
+          "Connexion des causes distincte des liaisons événementielles",
+          "Indépendance relative des séries et déclinaison"
+        ],
+        [
+          "Suite de l’œuvre",
+          "Série 14 : double causalité",
+          "Appendice II : Lucrèce et le simulacre"
+        ]
+      ]
+    }
+  ]
+};
+const LDS_DEPTH_LINKS=[
+  [
+    1,
+    "author-carroll",
+    "Lewis Carroll",
+    "Les comparatifs et les transformations d’Alice donnent au devenir une portée logique : relire ces opérations avant les mots-valises.",
+    "9–12"
+  ],
+  [
+    1,
+    "author-platon",
+    "Platon",
+    "Le Philèbe et le Parménide ouvrent la question de l’illimité ; l’appendice I examinera la contestation du critère du modèle.",
+    "9–10"
+  ],
+  [
+    1,
+    "work-dr",
+    "Différence et répétition",
+    "Le chapitre I distingue la différence affirmative de la différence rapportée à la ressemblance ; le chapitre III analyse les présupposés de la reconnaissance. La série 1 déplace la question vers le paradoxe du devenir.",
+    "10–12"
+  ],
+  [
+    1,
+    "route-subject",
+    "Sujet → impersonnel",
+    "Le nom propre et la reconnaissance ne sont plus les conditions suffisantes du devenir ; l’identité devient elle-même un problème.",
+    "11–12"
+  ],
+  [
+    1,
+    "route-image-thought",
+    "Image de la pensée",
+    "Le paradoxe met à l’épreuve la direction habituelle de la pensée et l’attribution à des identités reconnaissables.",
+    "12"
+  ],
+  [
+    2,
+    "author-stoiciens",
+    "Stoïciens",
+    "Séparer les quatre incorporels du stoïcisme historique et la reconstruction deleuzienne des événements-effets.",
+    "13–18"
+  ],
+  [
+    2,
+    "author-carroll",
+    "Lewis Carroll",
+    "La lecture des déplacements d’Alice et de Sylvie et Bruno permet de comprendre la surface comme opérateur de passage.",
+    "19–21"
+  ],
+  [
+    2,
+    "author-epicure",
+    "Épicure",
+    "Comparer la dissociation des séries atomiques avec le partage stoïcien des causes et des effets. Le clinamen n’est pas la quasi-cause.",
+    "15–16"
+  ],
+  [
+    2,
+    "author-lucrece",
+    "Lucrèce",
+    "La note 4 de la série 2 rapproche les événements des eventa lucrétiens, sans les rendre identiques aux incorporels stoïciens.",
+    "16"
+  ],
+  [
+    2,
+    "author-aristote",
+    "Aristote",
+    "Deleuze oppose le rapport substance-accidents à la distinction entre états corporels et extra-être ; c’est une confrontation ciblée, non un résumé des catégories.",
+    "16"
+  ],
+  [
+    2,
+    "author-platon",
+    "Platon",
+    "Le devenir qui résiste à la mesure est repris positivement comme événement ; la critique de la causalité idéale change alors de plan.",
+    "16–17"
+  ],
+  [
+    2,
+    "route-sense-event",
+    "Sens / proposition → événement",
+    "La question de l’exprimable ouvre directement la série 3, avant les distinctions logiques du sens.",
+    "13–21"
+  ],
+  [
+    2,
+    "route-time",
+    "Temps",
+    "Comparer les deux lectures de LDS avec les synthèses de DR : elles ne constituent pas une traduction terme à terme.",
+    "13–14"
+  ],
+  [
+    2,
+    "interlude-analytic",
+    "Philosophie analytique",
+    "Un rapprochement de problèmes : le statut de ce qui est exprimé et les relations propositionnelles. Ne pas déduire une identité doctrinale avec Frege ou Russell.",
+    "18–21"
+  ],
+  [
+    2,
+    "work-dr",
+    "Différence et répétition",
+    "DR étudie les synthèses constitutives du temps et l’événement idéal ; LDS distingue les registres de l’événement et du changement corporel. La question du temps se redéploie.",
+    "13–14"
+  ]
+];
+const LDS_DEPTH_GLOSS=[
+  [
+    "Événement",
+    "L’événement n’est ni le corps qui change ni la qualité obtenue.",
+    "Dans les séries 1–2, devenir et état mesuré sont dissociés. L’événement se rapporte aux interactions corporelles sans constituer un nouvel agent physique.",
+    "13–15",
+    2
+  ],
+  [
+    "Surface",
+    "La surface désigne le plan où s’exprime l’événement.",
+    "Ce n’est ni une simple enveloppe matérielle ni un arrière-monde. Les changements corporels et leurs exprimables se distinguent sans devenir étrangers l’un à l’autre.",
+    "17–21",
+    2
+  ],
+  [
+    "Aiôn",
+    "Deux orientations de l’événement, non deux dates additionnées.",
+    "L’Aiôn n’est pas une autre horloge. La série 2 le distingue de la durée actuelle de l’interaction des corps.",
+    "14",
+    2
+  ],
+  [
+    "Chronos",
+    "Le temps présent des corps, considéré à l’échelle de leur interaction.",
+    "Le contraste avec l’Aiôn n’abolit pas la réalité des durées ; il interdit de traiter l’événement comme un état présent supplémentaire.",
+    "13–14",
+    2
+  ],
+  [
+    "Quasi-cause",
+    "Rapport entre effets, non efficacité physique d'un incorporel.",
+    "La série 2 introduit la distinction entre liaison causale des corps et organisation des effets. La série 14 en reprendra le problème.",
+    "15, 18",
+    2
+  ],
+  [
+    "Sens commun",
+    "Principe d’attribution à des identités reconnaissables.",
+    "La fin de la série 1 distingue cette opération de celle du bon sens. Ne pas confondre ce contexte avec les fonctions spécifiques du sens commun chez Kant.",
+    "11–12",
+    1
+  ],
+  [
+    "Devenir",
+    "Le devenir ne se réduit ni à son terme ni à l’état mesuré.",
+    "Dans cette première série, la variation est envisagée dans ses deux orientations. Il ne faut pas substituer d’emblée au problème de 1969 les devenirs de Mille Plateaux.",
+    "9–12",
+    1
+  ],
+  [
+    "Simulacre",
+    "Ce qui conteste la règle du modèle et de ses copies.",
+    "La série 1 formule cette difficulté à partir de la distinction entre mesure et illimité chez Platon. L’appendice I approfondira la sélection des prétendants.",
+    "10",
+    1
+  ],
+  [
+    "Pur devenir",
+    "Une transformation considérée indépendamment des états qui la mesurent.",
+    "Elle rend problématique la direction unique et l'identité stable sans abolir pour autant la mesure des états corporels.",
+    "9–12",
+    1
+  ],
+  [
+    "Incorporels",
+    "Ce qui ne possède pas le mode d’existence d’un corps causal.",
+    "Dans le stoïcisme historique, cette classe comprend aussi le temps, le lieu et le vide avec les exprimables ; Deleuze privilégie ici le statut événementiel de l’exprimable.",
+    "13–16",
+    2
+  ],
+  [
+    "Bon sens",
+    "Principe d’orientation déterminée.",
+    "La série 1 met en cause la priorité d’une seule orientation du changement. Ce bon sens n’est pas simplement la prudence ordinaire.",
+    "9–12",
+    1
+  ],
+  [
+    "Paradoxe",
+    "Opération qui éprouve nos partages plutôt que simple anecdote insolite.",
+    "Les séries 1–2 travaillent les rapports entre variation, attribution d’identité et seuils linguistiques. L’analyse du sens et du non-sens se poursuit dans les séries suivantes.",
+    "9–12, 18",
+    1
+  ]
+];
+function ldsDepthFocus(route,id){
+  const focus=()=>{const t=document.getElementById(id);if(!t)return;for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;t.setAttribute('tabindex','-1');t.focus({preventScroll:true});t.scrollIntoView({block:'start'});};
+  if(String(current()).split('/')[0]===route){focus();return;}
+  window.addEventListener('hashchange',focus,{once:true});go(route);
+}
+function ldsFocusLink(route,id,label){
+  return '<button type="button" class="a1matrix-jump" data-a1-lds-dest="'+esc(route)+'" data-a1-lds-focus="'+esc(id)+'" onclick="ldsDepthFocus(this.dataset.a1LdsDest,this.dataset.a1LdsFocus)">'+esc(label)+'</button>';
+}
+function ldsBackId(n,page){return 'a1-lds-back-'+n+'-'+page;}
+function ldsDepthPage(p){return '<a class="lds-depth-source" href="'+LDS_SOURCE+'#page='+Math.floor(p/2)+'" target="_blank" rel="noopener noreferrer">Texte · p. '+p+'</a>';}
+function ldsDepthTable(t){
+  return '<div class="lds-depth-table" data-a1-lds-depth-table><h4>'+esc(t.title)+'</h4><div class="lds-depth-table-scroll" tabindex="0"><table><thead><tr>'+t.headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(r=>'<tr>'+r.map((v,i)=>i===0?'<th scope="row">'+esc(v)+'</th>':'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></div>';
+}
+function ldsDepthPanel(n){
+  const title=n===1?'Du pur devenir':'Des effets de surface';
+  const lead=n===1?'Comment une transformation peut-elle être pensée sans être d’abord ramenée à une identité stable ?':'Comment ce qui arrive aux corps peut-il se distinguer de leurs propriétés et de leurs interactions ?';
+  const end=n===1?'La série 2 apporte une distinction ontologique à la difficulté logique du devenir : elle sépare les corps et les événements.':'La série 3 doit maintenant déterminer comment les propositions expriment ces événements sans les réduire à un objet désigné ou à l’opinion de celui qui parle.';
+  return '<section class="section-card lds-depth-panel" id="a1-lds-depth-'+n+'" data-a1-lds-depth="'+n+'"><h3 id="a1-lds-depth-title-'+n+'">Lecture approfondie · Série '+n+' — '+title+'</h3><p class="bodytext"><b>'+lead+'</b></p><p class="bodytext">Minuit 1969 · p. '+(n===1?'9–12':'13–21')+'. Repères de lecture et exemples reconstruits par Atlas ; la seconde série est à lire comme une interprétation philosophique, non comme l’ensemble de la doctrine stoïcienne.</p><div class="a1matrix-links">'+ldsLocalJump('a1-lds-series-'+n,'Retour au plan')+ldsLocalJump('a1-lds-depth-'+(n===1?2:1),n===1?'Série 2':'Série 1')+'</div><div class="lds-depth-units">'+LDS_DEPTH_UNITS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-unit="'+(i+1)+'"><summary>'+esc(r[1])+'</summary><p class="bodytext">'+esc(r[2])+'</p><p class="bodytext"><b>Distinction à garder.</b> '+esc(r[3])+'</p><p>'+ldsDepthPage(r[0])+'</p></details>').join('')+'</div>'+LDS_DEPTH_TABLES[n].map(ldsDepthTable).join('')+'<h4>Comprendre sans réciter</h4>'+LDS_DEPTH_LABS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-lab="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+esc(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+esc(r[2])+'</p></details>').join('')+'<h4>Notions à retrouver</h4><div class="a1matrix-links">'+LDS_DEPTH_GLOSS.filter(r=>r[4]===n).map(r=>'<button class="a1matrix-jump" type="button" data-a1-lds-gloss="'+esc(r[0])+'" onclick="go(\'glossary/\'+encodeURIComponent(this.dataset.a1LdsGloss))">'+esc(r[0])+'</button>').join('')+'</div><h4>Confrontations et prolongements</h4>'+LDS_DEPTH_LINKS.filter(r=>r[0]===n).map(r=>'<div class="lds-depth-relation" data-a1-lds-related="'+esc(r[1])+'"><b>'+esc(r[2])+'</b><p class="bodytext">'+esc(r[3])+' <span class="lds-depth-reference">p. '+esc(r[4])+'</span></p>'+ldsFocusLink(r[1],ldsBackId(n,r[1]),'Retrouver dans le dossier')+'</div>').join('')+'<p class="transition"><b>Transition.</b> '+end+'</p></section>';
+}
+function ldsDepthBacklinks(page){
+  return LDS_DEPTH_LINKS.filter(r=>r[1]===page).map(r=>'<section class="section-card" id="'+ldsBackId(r[0],page)+'" data-a1-lds-backlink="'+r[0]+'"><h4>Confrontation · Logique du sens — Série '+r[0]+'</h4><p class="bodytext">'+esc(r[3])+'</p><p class="bodytext">LDS, Minuit 1969, p. '+esc(r[4])+'. Raccord à partir de la lecture de Deleuze ; ne vaut pas une nouvelle étude complète de ce dossier.</p><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+r[0],'Lire la série dans le dossier œuvre')+'</div></section>').join('');
+}
+function ldsGlossMarkup(name,c){
+  const row=LDS_DEPTH_GLOSS.find(r=>r[0]===name);if(!row)return '';
+  return '<div class="gloss-definition"><b>'+esc(c.hook||'')+'</b><br>'+esc(c.definition||'')+'</div><div class="gloss-source">Repères · '+esc(c.sources||'')+'</div><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+row[4],'Lire la série '+row[4])+'</div>';
+}
+
 function workLDS(){return shell(`
 <section class="work-hero"><div class="eyebrow">Gilles Deleuze · 1969</div><h2>Logique du sens</h2><div class="tagline">Événement · surface · sens/non-sens · Aiôn · séries · phantasme</div><p>Le livre demande d’abord <b>où</b> se passe le sens. Ni dans les corps, ni dans une hauteur idéale : à la surface où les événements incorporels deviennent exprimables. Ses trente-quatre séries conduisent ensuite une double genèse : du problème et de l’événement vers l’individu et la proposition, puis du corps profond vers la surface, le phantasme et le langage.</p></section>
 <section class="section-card"><h3>0. Lire la machine sans la réduire à 34 résumés</h3><div class="leadtext">Les séries ne sont pas des chapitres autonomes. Chaque série corrige, déplace ou génère la suivante. Deux mouvements s’entrecroisent : <b>genèse statique</b> et <b>genèse dynamique</b>. La première demande comment un champ de singularités produit individus, personnes et propositions ; la seconde demande comment un corps profond construit une surface capable de porter le sens.</div>
 <div class="lds-axis"><div class="lds-axis-card"><h4>Profondeur</h4><p>Corps, mélanges, action et passion. Quand la surface s’effondre, le mot peut redevenir cri, souffle et souffrance — Artaud en est la figure-limite.</p></div><div class="lds-axis-card"><h4>Hauteur</h4><p>Essences, modèles, jugement et idéalisation. Platon représente le geste dominant d’une philosophie qui mesure depuis un principe supérieur.</p></div><div class="lds-axis-card"><h4>Surface</h4><p>Événements incorporels, sens, paradoxes, infinitifs. Les Stoïciens et Carroll rendent possible une philosophie qui ne monte ni ne plonge.</p></div></div>
 <div class="callout"><b>Formule.</b> Le sens est l’effet incorporel qui subsiste à la frontière des choses et des propositions. Le non-sens n’est pas son contraire : l’instance paradoxale qui circule entre séries agit comme quasi-cause et distribue le sens.</div></section>
-${ldsPrefacePanel()}<section class="section-card"><h3>1. Les 34 séries — carte traversable</h3><div class="bodytext"><p>Chaque carte répond à deux questions : <b>pourquoi cette série devient nécessaire</b>, et <b>ce qu’elle transforme</b>. Les sept blocs des séries et le huitième bloc consacré aux appendices sont des repères Atlas, non des divisions originales. Les pages de départ sont celles du sommaire de Minuit 1969 (p. 387–392) ; les liens ouvrent le cahier numérisé correspondant. La lecture analytique des séries reste à entreprendre.</p><div class="a1matrix-links">${LDS_BLOCKS.map(b=>ldsLocalJump('a1-lds-block-'+b.items[0][0],b.range)).join('')}${ldsLocalJump('a1-lds-appendices','Les cinq appendices')}</div></div><div class="lds-blocks">${LDS_BLOCKS.map(ldsSeriesBlock).join('')}</div></section>
+${ldsPrefacePanel()}<section class="section-card"><h3>1. Les 34 séries — carte traversable</h3><div class="bodytext"><p>Chaque carte répond à deux questions : <b>pourquoi cette série devient nécessaire</b>, et <b>ce qu’elle transforme</b>. Les sept blocs des séries et le huitième bloc consacré aux appendices sont des repères Atlas, non des divisions originales. Les pages de départ sont celles du sommaire de Minuit 1969 (p. 387–392) ; les liens ouvrent le cahier numérisé correspondant. Les séries 1 et 2 disposent désormais d’une lecture approfondie ; les séries 3 à 34 restent à approfondir.</p><div class="a1matrix-links">${LDS_BLOCKS.map(b=>ldsLocalJump('a1-lds-block-'+b.items[0][0],b.range)).join('')}${ldsLocalJump('a1-lds-appendices','Les cinq appendices')}</div></div><div class="lds-blocks">${LDS_BLOCKS.map(ldsSeriesBlock).join('')}</div></section>
 <section class="section-card"><h3>2. Chronos et Aiôn — deux temps incompatibles</h3><div class="lds-two"><div class="lds-panel"><h4>Chronos</h4><p><b>Ce qu’il mesure :</b> corps, actions, passions et mélanges. Le présent vivant est son centre.</p><p>Passé et futur y sont relatifs au présent. Même son dérèglement dans les profondeurs reste une aventure du présent corporel.</p></div><div class="lds-panel"><h4>Aiôn</h4><p><b>Ce qu’il distribue :</b> événements incorporels. L’instant n’a pas d’épaisseur et se partage indéfiniment en passé et futur.</p><p>Aiôn est une ligne sans centre. Il rend possible le jeu idéal, la contre-effectuation, la communication des événements et l’éternel retour du divergent.</p></div></div><div class="transition"><b>Pourquoi cette distinction commande le livre :</b> le même « événement » possède une effectuation corporelle dans Chronos et une vérité impersonnelle sur Aiôn. Les confondre détruirait précisément la différence entre corps et événement.</div></section>
 <section class="section-card"><h3>3. Genèse statique / genèse dynamique — la charnière du livre</h3><div class="lds-two"><div class="lds-panel"><h4>Genèse statique · séries 1–26</h4><p>Elle part d’un champ problématique de singularités et d’événements. Elle explique comment se constituent ensuite mondes compossibles, individus, personnes et dimensions de la proposition.</p><p><b>Mouvement :</b> le problème distribue des singularités ; celles-ci définissent l’événement et le sens ; leur effectuation engendre ensuite des individus et des personnes, tandis que leur expression engendre les dimensions de la proposition.</p></div><div class="lds-panel"><h4>Genèse dynamique · séries 27–34</h4><p>Elle repart des états de corps : profondeur, oralité, sexualité, surfaces physiques, phantasme, parole et verbe.</p><p><b>Mouvement :</b> la genèse part du corps profond et de ses bruits ; elle détache une voix, construit des surfaces sexuelles, fait du phantasme l’opérateur de leur résonance, puis atteint la surface métaphysique où le verbe et le langage deviennent possibles.</p></div></div><div class="callout"><b>Le point de rencontre est la série 29.</b> La surface physique issue du corps et la surface métaphysique du sens se raccordent. Le guide insiste sur une réserve : Deleuze laisse une part de « mystère » dans ce saut ; l’Atlas ne doit pas prétendre le mécaniser davantage que le texte.</div>
 <h4 style="margin-top:18px">Comment fonctionne la genèse statique ?</h4><div class="lds-genesis">
@@ -3421,8 +3897,8 @@ function authorPresocratiques(){return ldsAuthorPage('Les Présocratiques','Prof
 ])}
 function authorStoiciens(){return shell(`
 <section class="author-hero"><div class="eyebrow">Carte compacte · généalogie majeure de Logique du sens</div><h2>Les Stoïciens</h2><div class="tagline">Corps · incorporels · lekta · Aiôn · quasi-cause</div><p>Les Stoïciens fournissent à Deleuze la machine antique décisive pour penser <b>l’événement comme incorporel de surface</b>, sans réduire le réel aux seules choses corporelles.</p></section>
-<section class="section-card"><h3>1. Corps / incorporels</h3><div class="bodytext"><p>Les corps agissent et pâtissent ; leurs effets peuvent être des <b>incorporels</b> — événements, exprimés, lekta — qui insistent à la surface sans devenir substances.</p></div></section>
-<section class="section-card"><h3>2. Deux causalités, deux temps</h3><div class="bodytext"><p>La causalité physique appartient aux corps ; la <b>quasi-cause</b> organise les rapports idéels entre événements. De même, Chronos mesure le présent corporel tandis que <b>Aiôn</b> divise chaque événement en passé et futur.</p></div></section>
+<section class="section-card"><h3>1. Corps / incorporels</h3><div class="bodytext"><p>Les corps agissent et pâtissent. Dans le stoïcisme historique, les incorporels comprennent le temps, le lieu, le vide et les exprimables (<i>lekta</i>). Deleuze privilégie le statut des événements exprimables : ils ne deviennent pas des corps ou des agents physiques supplémentaires.</p><p><a href="https://plato.stanford.edu/entries/stoicism/" target="_blank" rel="noopener noreferrer">Repère historique · Stanford Encyclopedia of Philosophy, Stoicism</a> ; <a href="https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=6" target="_blank" rel="noopener noreferrer">lecture de Deleuze, p. 13–16</a>.</p></div></section>
+<section class="section-card"><h3>2. Causes corporelles, quasi-causes et deux temps</h3><div class="bodytext"><p>La causalité physique appartient aux corps ; la <b>quasi-cause</b> organise les rapports idéels entre événements. De même, Chronos mesure le présent corporel tandis que <b>Aiôn</b> divise chaque événement en passé et futur.</p></div></section>
 <section class="section-card"><h3>3. Ce que Deleuze transforme</h3><div class="bodytext"><p>Deleuze rebranche cette logique sur <b>non-sens producteur, séries, singularités préindividuelles et contre-effectuation</b>. L’éthique ne consiste plus à subir le destin, mais à devenir quasi-cause de l’événement sans glorifier l’accident corporel.</p></div><button class="work-link" onclick="go('work-lds')"><b>Logique du sens</b><span>Surface, Aiôn et logique de l’événement.</span></button></section>
 `,{title:'Les Stoïciens',sub:'La grande généalogie de l’événement incorporel'})}
 function authorCarroll(){return shell(`
@@ -5869,7 +6345,7 @@ function glossary(termName=''){
 function glossFullItem(name,open=false){
   const r=getConceptRecord(name), regimes=r.regimes, authors=r.authors;
   const authorCount=authors.length||1, multi=authors.length>=2;
-  const regimeHtml=Object.entries(regimes).map(([work,c])=>{const author=GLOSS_CONTEXT_AUTHORS[work];return `<div class="gloss-section regime-block"><div class="regime-heading"><h4>${esc(work)}</h4>${author?`<span class="regime-author">${esc(author)}</span>`:''}</div>${(work==='Différence et répétition'&&window.atlas1DRGlossMarkup?.(name))||`<div class="gloss-definition"><b>${esc(c.hook||'')}</b><br>${esc(c.definition||'')}</div><div class="gloss-source">Repères · ${esc(c.sources||'')}</div>`}</div>`}).join('');
+  const regimeHtml=Object.entries(regimes).map(([work,c])=>{const author=GLOSS_CONTEXT_AUTHORS[work];return `<div class="gloss-section regime-block"><div class="regime-heading"><h4>${esc(work)}</h4>${author?`<span class="regime-author">${esc(author)}</span>`:''}</div>${(work==='Différence et répétition'&&window.atlas1DRGlossMarkup?.(name))||(work==='Logique du sens'&&ldsGlossMarkup(name,c))||`<div class="gloss-definition"><b>${esc(c.hook||'')}</b><br>${esc(c.definition||'')}</div><div class="gloss-source">Repères · ${esc(c.sources||'')}</div>`}</div>`}).join('');
   const authorBadge=multi?`<span class="multi-author-badge">${authorCount} auteurs · ${authors.map(esc).join(' · ')}</span>`:'';
   const searchText=normalizeAtlasSearch(name+' '+r.hook+' '+r.definition+' '+authors.join(' ')+' '+Object.entries(regimes).map(([w,x])=>w+' '+(x.hook||'')+' '+(x.definition||'')).join(' '));
   return `<article class="glossary-item ${open?'open':''}" data-author-count="${authorCount}" data-search="${esc(searchText)}" data-name="${esc(normalizeAtlasSearch(name))}">
