@@ -5914,7 +5914,7 @@
     ],
     "work-cinema": [
       "Transformation",
-      "Les analyses de matière, mouvement et mémoire deviennent des ressources pour penser les images cinématographiques. Le Bergsonisme II distingue le mouvement effectif de la trajectoire ; les transformations dans les deux Cinéma restent à collationner dans leurs textes. Le cône du passé aide à comprendre les nappes de passé : Le Bergsonisme III distingue les niveaux virtuels des plans d’actualisation d’un souvenir. Il ne suffit pas à définir tous les signes de l’image-temps ; Cinéma 2 reste à confronter à ce propos."
+      "Cinéma 1 I et IV (Minuit 1983, deux commentaires explicites, passages confrontés) transforme la distinction parcours/mouvement et le champ des images bergsonien : trois thèses, trois niveaux et trois variétés initiales. Le montage produit une image indirecte du temps (III §1). Le panneau Image-mouvement est partagé avec le dossier Bergson. Le cône du passé et le rapport du souvenir au présent aident à poser la question d’autres images ; Cinéma 2 reste à confronter pour en distinguer les régimes."
     ],
     "work-foucault": [
       "Transformation",
@@ -5932,7 +5932,7 @@
       "Déplacement",
       "Après les conditions kantiennes de possibilité, Bergson ouvre le problème des conditions de l’expérience réelle. La division et le recoupement des tendances visent les conditions singulières du mixte, non un sujet universel déjà constitué. Le Bergsonisme I distingue ces deux opérations ; ne pas leur identifier directement la différenciation discutée en V. DR IV, p. 237–238, articule structure et genèse dans l’Idée : constitution des relations virtuelles et leur incarnation ; cela déplace la méthode de Bergson, sans s’y réduire."
     ],
-    "route-subject": ["Déplacement","Dans l’Essai, le moi qui dure n’est pas une collection d’états séparés ; dans Matière et mémoire I, notre corps appartient d’abord au champ des images. Cela déplace le point de départ du sujet percevant, sans faire de Bergson un théoricien du préindividuel au sens de Simondon ou de Deleuze."],
+    "route-subject": ["Déplacement","Dans l’Essai, le moi qui dure n’est pas une collection d’états séparés ; dans Matière et mémoire I, notre corps appartient d’abord au champ des images. Cela déplace le point de départ du sujet percevant, sans faire de Bergson un théoricien du préindividuel au sens de Simondon ou de Deleuze. Cinéma 1 IV §2 lit la perception comme sélection d’un champ d’images et distingue la réponse organisée et l’affection. Ne pas traiter ce schème comme une psychologie expérimentale."],
     "route-history-becoming": ["Comparaison","Dans L’Évolution créatrice I et IV, la durée rend la nouveauté irréductible à la répétition d’un plan préétabli. Ce problème aide à distinguer devenir et simple succession historique ; Le Bergsonisme V et DR IV (p. 272–274) opposent le modèle de réalisation à la création par différenciation. Ce raccord ne suffit pas à définir toutes les acceptions ultérieures du devenir deleuzien."],
     "route-difference": [
       "Transformation",
@@ -5940,11 +5940,11 @@
     ],
     "route-image-thought": [
       "Déplacement",
-      "Le premier geste consiste à éprouver la position du problème, non à choisir une solution déjà disponible. Ce geste bergsonien prépare la critique deleuzienne de la reconnaissance ; il ne se confond pas avec la rencontre forcée de Différence et répétition."
+      "Le premier geste consiste à éprouver la position du problème plutôt que choisir une solution déjà disponible. Il ne se confond pas avec la rencontre forcée de Différence et répétition. Cinéma 1 I et IV déplace cette enquête vers les images : l’intervalle articule sélection, affection et action, et les images d’un film ne se réduisent pas à une perception naturelle ou à un message verbal."
     ],
     "route-time": [
       "Transformation",
-      "Mettre en regard la contraction humienne de la succession et la coexistence bergsonienne du passé. DR II, p. 108–125 (confrontation ciblée), les articule comme deux synthèses distinctes, puis privilégie l’avenir : la troisième ne se déduit pas de Bergson. DR II réorganise les quatre paradoxes du Bergsonisme III ; le Bergsonisme IV pose un autre problème, celui de la coexistence des flux dans un Temps unique. Ne pas confondre coexistence virtuelle du passé et simultanéité physique ; cette thèse ne rend pas fictifs les écarts de temps propre."
+      "Mettre en regard la contraction humienne de la succession et la coexistence bergsonienne du passé. DR II, p. 108–125 (confrontation ciblée), les articule comme deux synthèses distinctes, puis privilégie l’avenir : la troisième ne se déduit pas de Bergson. DR II réorganise les quatre paradoxes du Bergsonisme III ; le Bergsonisme IV pose un autre problème, celui de la coexistence des flux dans un Temps unique. Cinéma 1 I et III §1 relie mouvement et changement du tout ; le montage présente indirectement le temps. Cinéma 2 reste à confronter pour l’image-temps directe. Ne pas confondre coexistence virtuelle du passé et simultanéité physique ; cette thèse ne rend pas fictifs les écarts de temps propre."
     ],
     "route-being-immanence": [
       "Comparaison",
@@ -5956,7 +5956,7 @@
     ],
     "interlude-phenom": [
       "Comparaison",
-      "La description de la durée vécue permet un rapprochement avec les analyses phénoménologiques du temps, mais le passé en soi et le monisme virtuel de la lecture deleuzienne dépassent la seule description d’une conscience. Le chapitre IV distingue coexistence vécue et simultanéité coordonnée ; la comparaison phénoménologique ne prouve pas une simultanéité absolue."
+      "La description de la durée vécue permet un rapprochement avec les analyses phénoménologiques du temps, mais le passé en soi et le monisme virtuel de la lecture deleuzienne dépassent la seule description d’une conscience. Le Bergsonisme IV distingue coexistence vécue et simultanéité coordonnée ; la comparaison ne prouve pas une simultanéité absolue. Cinéma 1 IV §1 confronte explicitement Bergson à la phénoménologie sur image et perception : le point de départ acentré contraste avec celui de la conscience et de son horizon. Cette lecture est le diagnostic de Deleuze, non une exégèse exhaustive de Husserl ou de Merleau-Ponty."
     ],
     "interlude-psy": [
       "Comparaison",
@@ -14354,7 +14354,7 @@
   registerBergsonDurationEndGloss();
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
-    ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
+    ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Le cours du 10 novembre 1981 (p. 11) et Cinéma 1 I et IV distinguent le procédé technique du mouvement donné, en s’appuyant sur MM I et la critique du dispositif dans EC IV. IV fait de l’intervalle le principe de différenciation des images en perception, affection et action."],
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","Le chapitre III distingue la mémoire-souvenir et la mémoire-contraction : ne pas les confondre avec l’habitude et le souvenir d’événement distingués par Bergson dans Matière et mémoire II. La lecture ontologique ne réfute pas les mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","DR II, p. 108–125, distingue habitude, passé pur et avenir ; quatre paradoxes y sont réorganisés. La confrontation de ces matériaux à Cinéma 2 reste à mener."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le chapitre IV articule la distinction matière/mémoire et les degrés virtuels de la contraction ; Deleuze systématise aussi l’unité du temps explicitement défendue par Bergson dans Durée et simultanéité."],
@@ -16034,7 +16034,7 @@
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
     const units=bergsonDRTimeUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Différence et répétition II, PUF 1968, p. '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
     const labs=bergsonDRTimeLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
-    return '<section class="section-card" data-a1-bergson-dr-time><h3>De Bergson à Différence et répétition II · les synthèses du temps</h3><div class="bodytext"><p><b>Découvrir :</b> savoir anticiper la suite d’une expérience, pouvoir se remémorer le passé et créer du nouveau sont trois problèmes différents.</p><p><b>Assimiler :</b> Deleuze réarticule la contraction humienne de la succession, la survivance bergsonienne du passé et sa propre théorie de la répétition orientée vers l’avenir. Ces trois synthèses ne sont ni trois compartiments chronologiques ni trois étapes psychologiques successives.</p><p><b>Approfondir :</b> la seconde synthèse fournit une condition du passage des présents. Dans Différence et répétition, Deleuze nomme quatre paradoxes dont la répartition ne reproduit pas exactement celle du Bergsonisme III. La troisième synthèse déplace le problème au-delà de la mémoire.</p><p>'+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=112','Deleuze · DR II, p. 108')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=115','Deleuze · les paradoxes, p. 111–112')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=123','Deleuze · le dépassement du fondement, p. 119')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=129','Deleuze · articulation des trois synthèses, p. 125')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III','Bergson · Matière et mémoire III')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_V','Bergson · L’Énergie spirituelle V')+'</p><details class="a1kant-extra" data-a1-bergson-dr-guide><summary>Concordance des textes · 14 repères et 5 ateliers</summary>'+bergsonDRTimeTables.map(r=>table(...r)).join('')+'<h4>Les quatorze repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='dr'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-dr','Œuvre · Différence et répétition'))+bergsonLink('route-time','Route · Temps')+'</div><p>Lecture ciblée du chapitre II, texte français PUF 1968, p. 108, 110–113, 115, 119 et 125 (PDF numérisé), confrontée aux passages de Bergson cités. Les quatre tableaux, les repères et les ateliers constituent une reconstruction pédagogique Atlas ; les quatre paradoxes sont explicitement nommés dans DR II (le quatrième p. 112). Les synthèses ne sont pas un modèle expérimental du cerveau. Ce panneau n’est ni une annotation exhaustive de DR II ni une révision complète de Différence et répétition. Le panneau distinct DR IV reprend l’Idée et l’actualisation ; les deux Cinéma restent à confronter à leurs textes.</p></div></section>';
+    return '<section class="section-card" data-a1-bergson-dr-time><h3>De Bergson à Différence et répétition II · les synthèses du temps</h3><div class="bodytext"><p><b>Découvrir :</b> savoir anticiper la suite d’une expérience, pouvoir se remémorer le passé et créer du nouveau sont trois problèmes différents.</p><p><b>Assimiler :</b> Deleuze réarticule la contraction humienne de la succession, la survivance bergsonienne du passé et sa propre théorie de la répétition orientée vers l’avenir. Ces trois synthèses ne sont ni trois compartiments chronologiques ni trois étapes psychologiques successives.</p><p><b>Approfondir :</b> la seconde synthèse fournit une condition du passage des présents. Dans Différence et répétition, Deleuze nomme quatre paradoxes dont la répartition ne reproduit pas exactement celle du Bergsonisme III. La troisième synthèse déplace le problème au-delà de la mémoire.</p><p>'+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=112','Deleuze · DR II, p. 108')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=115','Deleuze · les paradoxes, p. 111–112')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=123','Deleuze · le dépassement du fondement, p. 119')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=129','Deleuze · articulation des trois synthèses, p. 125')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III','Bergson · Matière et mémoire III')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_V','Bergson · L’Énergie spirituelle V')+'</p><details class="a1kant-extra" data-a1-bergson-dr-guide><summary>Concordance des textes · 14 repères et 5 ateliers</summary>'+bergsonDRTimeTables.map(r=>table(...r)).join('')+'<h4>Les quatorze repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='dr'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-dr','Œuvre · Différence et répétition'))+bergsonLink('route-time','Route · Temps')+'</div><p>Lecture ciblée du chapitre II, texte français PUF 1968, p. 108, 110–113, 115, 119 et 125 (PDF numérisé), confrontée aux passages de Bergson cités. Les quatre tableaux, les repères et les ateliers constituent une reconstruction pédagogique Atlas ; les quatre paradoxes sont explicitement nommés dans DR II (le quatrième p. 112). Les synthèses ne sont pas un modèle expérimental du cerveau. Ce panneau n’est ni une annotation exhaustive de DR II ni une révision complète de Différence et répétition. Les panneaux distincts DR IV et Cinéma 1 reprennent l’Idée, l’actualisation et l’image-mouvement ; Cinéma 2 reste à confronter.</p></div></section>';
   }
 
   // V10.202 — Bergson dans DR IV : Idée et actualisation, indépendante du panneau Temps.
@@ -16339,8 +16339,382 @@
     const labs=bergsonDRIdeaLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-idea-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
     return '<section class="section-card" data-a1-bergson-dr-idea><h3>De Bergson à Différence et répétition IV · le virtuel et l’Idée</h3><div class="bodytext"><p><b>Découvrir :</b> comprendre comment une œuvre se forme exige autre chose que la comparaison des formes finales. Un problème bien défini ne contient pas déjà l’image de sa solution.</p><p><b>Assimiler :</b> la durée et les multiplicités, le cône de la mémoire, puis la création divergente des formes constituent trois ressources bergsoniennes que Deleuze relie explicitement p. 274. Il les réarticule dans sa théorie de l’Idée. Les rapports et les singularités caractérisent le virtuel, tandis que leurs incarnations caractérisent l’actuel.</p><p><b>Approfondir :</b> l’Idée comporte des éléments sans identité préalable, leurs relations de détermination mutuelle, et l’incarnation de ces rapports dans des relations et formes actuelles (p. 237). La différentiation (t) et la différenciation (c) désignent deux aspects du processus. Le réel comprend les deux régimes, et l’actualisation ne reproduit pas un possible préformé. Les dynamismes spatio-temporels ouvrent la question distincte de l’intensité.</p><p>'+ext('https://fr.scribd.com/document/378360361/1968-Deleuze-Difference-Et-Repetition-OCR-Mejorado','Deleuze · DR IV, texte français OCR')+' · '+ext('https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience/Chapitre_II','Bergson · Essai II')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III','Bergson · Matière et mémoire III')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_I','Bergson · L’Évolution créatrice I')+' · '+ext('https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/Le_Possible_et_le_r%C3%A9el','Bergson · Le Possible et le réel')+' · '+ext('https://pubmed.ncbi.nlm.nih.gov/24902832/','Repère biologique · évolution de la vision')+'</p><details class="a1kant-extra" data-a1-bergson-dr-idea-guide><summary>Concordance des textes · 16 repères et 6 ateliers</summary>'+bergsonDRIdeaTables.map(r=>table(...r)).join('')+'<h4>Les seize repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='dr'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-dr','Œuvre · Différence et répétition'))+bergsonLink('route-difference','Route · Différence')+bergsonLink('route-transc-genesis','Route · Genèse transcendantale')+'</div><p>Lecture ciblée du chapitre IV, PUF 1968, p. 236–238, 269–275 et 276–277, dans le texte français numérisé (OCR imparfait, pagination imprimée recoupée aux repères bibliographiques). Les trois conditions de l’Idée et le raccord des trois livres sont explicites chez Deleuze ; les tableaux et les repères sont des reconstructions Atlas. Les exemples biologiques historiques ne démontrent ni une force vitale ni une incompatibilité avec la génétique et l’évolution. La théorie de l’intensité du chapitre V, les rapports différentiels et la question mathématique dans tout leur détail relèvent de la refonte de DR, pas de cette confrontation ciblée.</p></div></section>';
   }
+
+  // V10.203 — Confrontation aux deux commentaires de Bergson dans Cinéma 1.
+  const bergsonCinemaOneUnits=[
+  [
+    "C1.I.1",
+    "Trajet et mouvement",
+    "I §1 · p. 9–11",
+    "MM IV, proposition I ; Essai II",
+    "Deleuze part de la distinction entre la mesure d’un parcours et son accomplissement temporel.",
+    "Un danseur refait les mêmes déplacements au sol en variant les accents ; le trajet identique ne garantit pas la même danse.",
+    "Le mouvement est analysable et mesurable ; la mesure ne suffit pas à en restituer le devenir qualitatif."
+  ],
+  [
+    "C1.I.2",
+    "L’illusion du cinématographe",
+    "I §1 · p. 9–11",
+    "EC IV, mécanisme cinématographique",
+    "Bergson compare la connaissance orientée vers l’action à un dispositif qui recompose un changement au moyen d’états stabilisés. Deleuze distingue cette critique du fonctionnement et des créations de l’art.",
+    "Un storyboard indique plusieurs attitudes d’un acteur, sans contenir le jeu qui les reliera.",
+    "Ne pas traiter cette critique historique comme une théorie scientifique exhaustive de la perception visuelle."
+  ],
+  [
+    "C1.I.3",
+    "Du photogramme à l’image en mouvement",
+    "I §1 · p. 9–11",
+    "MM I ; EC IV ; cours du 10 novembre 1981",
+    "Deleuze refuse de déduire le caractère de l’image cinématographique du seul fait que l’appareil enregistre des images séparées. Il interroge le résultat donné au spectateur.",
+    "Vérifier une séquence image par image n’est pas l’expérience de son mouvement à vitesse de projection.",
+    "L’image-mouvement est un concept de cinéma ; il ne nie ni la succession des photogrammes ni les mécanismes perceptifs."
+  ],
+  [
+    "C1.I.4",
+    "Le déplacement historique de Bergson",
+    "I §1 · p. 9–11",
+    "MM I (1896) ; EC IV (1907)",
+    "Deleuze repère dès 1896 une conception des images qui ouvre un autre usage du cinéma que la métaphore critique formulée en 1907.",
+    "Observer une rue comme champ de forces, déplacements et relations, au lieu de choisir seulement des poses à reproduire.",
+    "Bergson n’a pas proposé lui-même la classification des images de Cinéma 1."
+  ],
+  [
+    "C1.I.5",
+    "Deux manières de discrétiser le devenir",
+    "I §2 · p. 12–17",
+    "EC IV, histoire des systèmes et science moderne",
+    "Dans la reconstruction historique de Deleuze, une approche privilégie des formes remarquables préétablies, l’autre rapporte la variation à des instants quelconques.",
+    "Une animation élaborée autour de poses clés et une prise à intervalles réguliers engagent deux logiques distinctes, qui peuvent être combinées techniquement.",
+    "Ce contraste philosophique ne constitue ni une histoire exhaustive des sciences ni une opposition absolue des méthodes d’animation."
+  ],
+  [
+    "C1.I.6",
+    "Le singulier produit au cours du mouvement",
+    "I §2 · p. 12–17",
+    "EC IV ; Le Possible et le réel",
+    "L’instant quelconque ne signifie pas l’absence de moments remarquables ; il permet de les penser comme surgissant dans un processus plutôt que comme modèles qui le commandent.",
+    "Un geste improvisé prend soudain une intensité inattendue ; le montage peut la mettre en évidence.",
+    "La singularité produite ne signifie pas que tout événement survient au hasard."
+  ],
+  [
+    "C1.I.7",
+    "Mouvement et changement du tout",
+    "I §3 · p. 18–22",
+    "MM IV ; EC I",
+    "Un déplacement entre des éléments participe à une transformation qualitative de leur relation et de la situation qui les réunit.",
+    "Deux acteurs se rapprochent ; le changement dramatique ne se résume pas à la diminution de leur distance.",
+    "Ne pas confondre la variation d'une coordonnée mesurable et le changement de nature de la situation."
+  ],
+  [
+    "C1.I.8",
+    "L’Ouvert",
+    "I §3 · p. 18–22",
+    "EC I, durée et création",
+    "Deleuze oppose le tout qui se transforme à l’ensemble provisoirement isolé pour l’analyse. L’ouverture rend intelligible le caractère non achevé du devenir.",
+    "Un plan montre une pièce fermée mais le changement de la situation dépend aussi de la relation avec d’autres espaces, d'autres moments et le film en train de se composer.",
+    "L’Ouvert n’est pas simplement la surface hors champ ; un ensemble peut être spatialement délimité sans épuiser le tout."
+  ],
+  [
+    "C1.I.9",
+    "Les trois niveaux et les deux faces du mouvement",
+    "I §3 · p. 18–22 ; II §§1–3 ; III §1",
+    "MM IV ; EC I",
+    "Deleuze distingue cadre, plan et montage à partir de trois problèmes : délimitation de l’ensemble, variation entre ses parties et transformation du tout. Le plan articule les deux dernières dimensions.",
+    "Un travelling fait varier les rapports entre les acteurs ; son insertion dans le montage transforme le sens de la rencontre.",
+    "La caméra mobile n’est pas une condition nécessaire de l’image-mouvement ; des plans fixes peuvent composer une mobilité."
+  ],
+  [
+    "C1.I.10",
+    "Le temps indirect",
+    "III §1 · p. 46 et suiv. ; IV §3",
+    "EC I ; MM IV ; transformation deleuzienne",
+    "Le montage fait émerger une dimension temporelle par la composition des mouvements et des rapports entre plans. Cette opération prépare la distinction d’autres images du temps.",
+    "Une alternance d’attentes et de déplacements peut faire éprouver le rapprochement de deux événements sans horloge à l’écran.",
+    "Un flashback, un plan long ou une durée mesurée ne suffisent pas à identifier une image-temps directe. Cette dernière demande Cinéma 2."
+  ],
+  [
+    "C1.IV.1",
+    "Image, matière et mouvement",
+    "IV §1 · p. 83–89",
+    "MM I ; MM IV",
+    "Le centre de perception n’est pas posé d’emblée. Deleuze part d’un champ d’interactions dont les corps sont des images, eux aussi.",
+    "Au lieu de partir du regard d’un personnage, décrire les relations entre lumière, objets, mouvements et corps de la scène.",
+    "Le mot image ne signifie pas une photographie dans la tête ; il s’agit d’un statut ontologique, pas d’un écran cosmique."
+  ],
+  [
+    "C1.IV.2",
+    "Le plan d’immanence et la lumière",
+    "IV §1 · p. 83–89",
+    "MM I ; Durée et simultanéité V ; relecture deleuzienne",
+    "Le plan sans centre préalable est caractérisé par les rapports d’action et de réaction ; Deleuze y associe une conception de l’image-lumière.",
+    "Filmer les réflexions d’une surface, les déplacements de lumière et les mouvements de matière sans les rapporter à un héros.",
+    "La métaphore du cinéma en soi et le rapprochement avec Einstein ne constituent pas une théorie physique de la lumière ni une réfutation de la relativité."
+  ],
+  [
+    "C1.IV.3",
+    "Un différend avec la phénoménologie",
+    "IV §1 · p. 83–89",
+    "MM I ; contraste deleuzien avec Husserl et Merleau-Ponty",
+    "Deleuze distingue le point de départ du champ d’images et la description de la perception rapportée à la conscience ou à son horizon. Le cinéma peut déplacer ses centres.",
+    "Un montage alterne des perspectives sans les rattacher durablement à un observateur unique.",
+    "Ce contraste est le diagnostic de Deleuze, non une exégèse complète des phénoménologies ni un refus de l’expérience vécue."
+  ],
+  [
+    "C1.IV.4",
+    "L’intervalle et le centre d’indétermination",
+    "IV §2 · p. 90–96",
+    "MM I, corps et action possible",
+    "Dans le champ des images, certains êtres reçoivent des influences de manière sélective et organisent une réponse différée. Deleuze fait de cet écart le principe de différenciation des images.",
+    "Une actrice entend une porte, hésite et choisit de poursuivre ou d’interrompre son mouvement.",
+    "Le temps d’hésitation n’est qu’une illustration ; tout retard mécanique n’est pas une liberté consciente ou un processus organique."
+  ],
+  [
+    "C1.IV.5",
+    "La perception comme sélection",
+    "IV §2 · p. 90–96",
+    "MM I, perception pure et action possible",
+    "La perception pure est un rapport de sélection : dans le monde, le corps retient ce qui importe à ses possibilités d’action. La perception vécue, en revanche, est imprégnée de mémoire.",
+    "Au milieu des lumières du plateau, un machiniste repère le signal pertinent pour la manœuvre.",
+    "Ce n’est ni une reconstruction mentale du monde chez Bergson ni une négation du rôle des processus neuronaux dans la perception."
+  ],
+  [
+    "C1.IV.6",
+    "L’image-perception et les deux régimes",
+    "IV §2 · p. 90–96",
+    "MM I ; déplacement propre à Deleuze",
+    "Une image peut être envisagée d’après le champ de variations où elle participe ou rapportée à un centre sélectif. Le cinéma explore les passages entre ces pôles.",
+    "Filmer un objet depuis la place d’un acteur, puis établir par un plan indépendant ses relations à l’espace environnant.",
+    "La distinction ne se résume pas caméra subjective contre caméra fixe ; c’est le système de référence qui importe."
+  ],
+  [
+    "C1.IV.7",
+    "L’image-action comme réponse organisée",
+    "IV §2 · p. 90–96",
+    "MM I, action possible",
+    "Le second bord de l’intervalle concerne une réaction devenue action organisée. Le monde apparaît aussi selon les prises qu’il offre à cette action.",
+    "Une personne reconnaît un passage encombré, modifie son itinéraire, puis réorganise l’espace pour avancer.",
+    "L’image-action n’est pas simplement un film de poursuite : elle concerne le rapport entre situation et réponse."
+  ],
+  [
+    "C1.IV.8",
+    "L’image-affection : ce qui occupe l’écart",
+    "IV §2 · p. 90–96",
+    "MM I, analyse de l’affection",
+    "L’affection caractérise la dimension où un corps est lui-même affecté ; Deleuze transforme ce problème en image expressive.",
+    "Un plan de visage retient une tension qui ne se traduit pas encore par un déplacement déterminé.",
+    "Ni toute émotion ni tout gros plan ne définit l’image-affection selon sa taille de cadre ; le mode d’expression est essentiel."
+  ],
+  [
+    "C1.IV.9",
+    "Les trois variétés comme agencement",
+    "IV §2 · p. 90–96",
+    "MM I ; classification propre à Cinéma 1",
+    "Perception, action et affection ne sont pas trois substances. Elles sont distinguées en fonction du rôle du centre dans le champ des mouvements.",
+    "Une même séquence fait percevoir une présence, sentir une tension et modifier une conduite ; les relations entre ces dimensions composent la séquence.",
+    "Les trois variétés initiales ne composent pas à elles seules toute la classification cinématographique de Deleuze."
+  ],
+  [
+    "C1.IV.10",
+    "L’épreuve inverse de Beckett",
+    "IV §3 · p. 97–103",
+    "MM I ; Beckett, Film, interprétation de Deleuze",
+    "Le film de Beckett sert au philosophe à éprouver ce qui se produit lorsque les images liées à un centre se défont. Il interroge la persistance du rapport à soi.",
+    "Dans un exercice de lecture, demander ce qui resterait d’une perception lorsqu’on retire successivement les repères extérieurs et le point de vue du protagoniste.",
+    "Ce questionnement est une analyse philosophique du film, non une méthode psychologique d’extinction du sujet."
+  ],
+  [
+    "C1.IV.11",
+    "Une classification encore ouverte",
+    "IV §3 · p. 97–103",
+    "MM II–III ; passage vers Cinéma 2",
+    "Deleuze indique que les trois variétés n’épuisent pas les images. Le souvenir et le rapport spécifique du centre au temps ouvrent une nouvelle recherche ; Peirce intervient dans la question des signes.",
+    "Un souvenir cinématographique peut prolonger une enquête en cours ou modifier entièrement le rapport entre présent et passé.",
+    "L’image-souvenir ne suffit pas à définir l’image-temps directe ; la taxinomie peircienne ne se confond pas avec les trois variétés bergsoniennes."
+  ]
+];
+  const bergsonCinemaOneLabs=[
+  [
+    "Atelier 1 · Trajectoire et jeu",
+    "Un acteur suit les mêmes marques au sol et rejoint le même point dans deux prises. Les deux mouvements sont-ils nécessairement identiques ?",
+    "Non. Le tracé relevé et le déroulement effectif sont deux dimensions. La manière de se déplacer, ses transitions et sa relation aux autres éléments changent."
+  ],
+  [
+    "Atelier 2 · Le paradoxe du cinéma",
+    "Pourquoi Deleuze ne conclut-il pas de la succession des photogrammes au caractère illusoire de toute image cinématographique ?",
+    "Il distingue le procédé technique et le mouvement donné dans l’expérience du film. Le concept d’image-mouvement ne fournit pas une théorie physiologique de la projection."
+  ],
+  [
+    "Atelier 3 · Les trois niveaux",
+    "Une rencontre est cadrée dans une pièce ; un déplacement varie la distance entre deux personnes ; le montage transforme notre compréhension de leur relation. À quels niveaux cela correspond-il ?",
+    "Le cadre délimite un ensemble ; le mouvement change les rapports entre parties ; la composition manifeste le changement du tout. Ces fonctions peuvent se combiner, notamment dans un plan-séquence."
+  ],
+  [
+    "Atelier 4 · La perception soustractive",
+    "Deux personnes observent le même décor. L’une cherche une sortie, l’autre une source de lumière. Pourquoi leur perception est-elle différente selon MM I ?",
+    "Le même champ d’images est sélectionné selon les actions pertinentes. La mémoire et les habitudes enrichissent néanmoins la perception concrète : la perception pure de Bergson est une distinction de méthode."
+  ],
+  [
+    "Atelier 5 · L’intervalle",
+    "Une comédienne reçoit un signal, demeure un instant silencieuse puis décide comment réagir. Distingue les trois variétés sans te limiter au type de plan.",
+    "Ce qu’elle sélectionne relève de la perception ; sa tension expressive peut relever de l’affection ; la réponse organisée relève de l’action. Une même scène peut distribuer et combiner ces fonctions."
+  ],
+  [
+    "Atelier 6 · Gros plan et affection",
+    "Un gros plan montre une main qui saisit une clef. Un autre montre une tension expressive sans réponse déterminée. Tous deux sont-ils nécessairement des images-affection ?",
+    "Non : le gros plan est un procédé. Le premier peut s’insérer dans une réponse sensori-motrice, le second privilégier une qualité expressive. Il faut étudier le rôle de l’image dans la composition."
+  ],
+  [
+    "Atelier 7 · Le temps d’un film",
+    "Un long flashback explique pourquoi un personnage agit. Est-ce nécessairement une image-temps directe ?",
+    "Non. Un rappel du passé peut servir l’organisation de l’action. Le temps peut être présenté indirectement par les mouvements et leur montage ; l’image-temps directe fait l’objet d’une confrontation distincte à Cinéma 2."
+  ]
+];
+  const bergsonCinemaOneTables=[
+  [
+    "Les trois thèses de mouvement (I)",
+    [
+      "Thèse",
+      "Enjeu",
+      "Source bergsonienne"
+    ],
+    [
+      [
+        "Mouvement et instant",
+        "Distinguer le mouvement effectif des positions et du parcours",
+        "MM IV ; EC IV"
+      ],
+      [
+        "Deux régimes d’instants",
+        "Distinguer le primat des poses de la variation rapportée aux instants quelconques",
+        "EC IV"
+      ],
+      [
+        "Mouvement et changement",
+        "Rapporter les variations locales à la durée du tout ouvert",
+        "EC I ; MM IV"
+      ]
+    ],
+    "thesis"
+  ],
+  [
+    "Trois niveaux : lecture cinématographique",
+    [
+      "Problème",
+      "Opération",
+      "Distinction"
+    ],
+    [
+      [
+        "Ensemble",
+        "Le cadre sélectionne et isole",
+        "L’ensemble n’épuise pas le tout."
+      ],
+      [
+        "Mouvement",
+        "Le plan articule variation et durée",
+        "La mobilité ne se limite pas à la caméra."
+      ],
+      [
+        "Tout",
+        "Le montage compose le changement",
+        "Image indirecte du temps, pas seulement assemblage matériel."
+      ]
+    ],
+    "levels"
+  ],
+  [
+    "Du champ d’images au centre",
+    [
+      "Registre",
+      "Rapport entre images",
+      "Précaution"
+    ],
+    [
+      [
+        "Variation acentrée",
+        "Actions et réactions dans le champ matériel",
+        "Pas de centre transcendant ; pas de conscience des atomes démontrée."
+      ],
+      [
+        "Intervalle",
+        "Sélection et réponse différée",
+        "Ne se réduit pas à une mesure de temps de réaction."
+      ],
+      [
+        "Perception centrée",
+        "Mêmes images rapportées à l’action possible d’un corps",
+        "Différencier perception pure et concrète."
+      ]
+    ],
+    "interval"
+  ],
+  [
+    "Les trois variétés de l’image-mouvement",
+    [
+      "Image",
+      "Fonction",
+      "Question de lecture"
+    ],
+    [
+      [
+        "Perception",
+        "Sélectionne les influences pertinentes",
+        "Que retient l’image et à quel centre se rapporte-t-elle ?"
+      ],
+      [
+        "Affection",
+        "Exprime ce qui affecte le corps dans l’écart",
+        "Quelle qualité ou tension devient sensible ?"
+      ],
+      [
+        "Action",
+        "Organise la réponse et transforme la situation",
+        "Que fait le centre de ce qui se présente ?"
+      ]
+    ],
+    "variety"
+  ],
+  [
+    "Bergson, Deleuze et les techniques",
+    [
+      "Source",
+      "Transformation chez Deleuze",
+      "Limite"
+    ],
+    [
+      [
+        "EC IV",
+        "Réexaminer le cinématographe comme art",
+        "Procédé technique et statut conceptuel distincts."
+      ],
+      [
+        "MM I",
+        "Immanence, intervalle et variétés",
+        "Pas une théorie neurologique."
+      ],
+      [
+        "MM IV / EC I",
+        "Cadrage, plan, montage : trois niveaux",
+        "Le tout n’est pas un cadre plus large."
+      ],
+      [
+        "MM II–III",
+        "Ouverture vers d’autres types temporels",
+        "Le souvenir ne suffit pas à l’image-temps directe."
+      ]
+    ],
+    "crossing"
+  ]
+];
+  function bergsonCinemaOnePanel(kind){
+    const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr data-a1-bergson-cinema-one-'+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    const units=rows=>rows.map(r=>'<details class="a1kant-extra" data-a1-bergson-cinema-one-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Cinéma 1, Minuit 1983, '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
+    const labs=bergsonCinemaOneLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-cinema-one-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
+    return '<section class="section-card" data-a1-bergson-cinema-one><h3>De Bergson à Cinéma 1 · l’image-mouvement</h3><div class="bodytext"><p><b>Découvrir :</b> une série de photos d’un acteur ne se confond pas avec son mouvement projeté. Pourtant, le cinéma peut nous faire éprouver le mouvement et le changement qui le dépasse.</p><p><b>Assimiler :</b> les chapitres I et IV sont les deux commentaires explicites de Bergson dans Cinéma 1. Le premier reprend trois thèses sur le mouvement et conduit des ensembles à la durée ouverte. Le second part du champ des images et de l’intervalle entre actions subies et réactions organisées, puis distingue perception, action et affection. Les chapitres II–III traduisent les niveaux philosophiques en problèmes de cadrage, plan et montage.</p><p><b>Approfondir :</b> la perception pure de Bergson est une distinction méthodique, et le découpage du monde par le corps ne signifie pas que le cerveau contiendrait matériellement l’ensemble du monde. Deleuze transforme ces matériaux en concepts d’images et ouvre la recherche d’un rapport plus direct au temps ; il ne s’agit ni de répéter la critique du cinématographe ni de réduire toute image à trois catégories.</p><p>'+ext('https://leseditionsdeminuit.fr/imprimer_livre-2017.html','Deleuze · Cinéma 1, Minuit 1983, table des matières')+' · '+ext('https://studylib.net/doc/27223272/-oceanofpdf.com-cinema-1---gilles-deleuze','Deleuze · Cinéma 1, texte français numérisé')+' · '+ext('https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11','Deleuze · cours, 10 novembre 1981')+' · '+ext('https://deleuze.cla.purdue.edu/wp-content/uploads/2021/06/Cinema-1-06b-120182-Fr_0.pdf#page=1','Deleuze · cours, 12 janvier 1982')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_I','Bergson · Matière et mémoire I')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_IV','Bergson · Matière et mémoire IV')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_I','Bergson · L’Évolution créatrice I')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_IV','Bergson · L’Évolution créatrice IV')+'</p><details class="a1kant-extra" data-a1-bergson-cinema-one-guide><summary>Concordance des textes · 21 repères et 7 ateliers</summary>'+bergsonCinemaOneTables.map(r=>table(...r)).join('')+'<h4>Premier commentaire et prolongements II–III · 10 repères</h4>'+units(bergsonCinemaOneUnits.slice(0,10))+'<h4>Second commentaire · 11 repères</h4>'+units(bergsonCinemaOneUnits.slice(10))+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='cinema'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-cinema','Œuvre · Cinéma 1 et 2'))+bergsonLink('route-time','Route · Temps')+bergsonLink('route-image-thought','Route · Image et pensée')+'</div><p>Lecture ciblée du texte français de Cinéma 1, Minuit 1983, chapitres I (p. 9–22) et IV (p. 83–103), avec prolongements II–III sur cadre, plan et montage. Les pages sont celles de la table des matières de l’édition imprimée ; les repères renvoient à des sections, non à chaque paragraphe. Les trois thèses, trois niveaux et trois variétés structurent explicitement le livre. Les cinq tableaux, les 21 repères, les sept ateliers et les exemples de plateau sont des constructions pédagogiques Atlas. Les cours datés sont des sources distinctes de l’ouvrage. Le panneau ne remplace ni une analyse exhaustive du livre ni une étude des techniques de projection, de la physiologie perceptive et de la physique. L’ensemble du système des signes et Cinéma 2 restent à approfondir.</p></div></section>';
+  }
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les cinq chapitres du Bergsonisme et la note 2 de 1934 sont confrontés dans les panneaux suivants, ainsi que les synthèses du temps et l’Idée dans Différence et répétition II et IV. Les deux Cinéma et les autres transformations restent à collationner.</p>'+bergsonDeleuzeNav()+'<div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-time]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Temps</button><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-idea]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Virtuel et Idée</button></div>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les cinq chapitres du Bergsonisme et la note 2 de 1934 sont confrontés dans les panneaux suivants, ainsi que les synthèses du temps et l’Idée dans Différence et répétition II et IV. Les deux commentaires bergsoniens de Cinéma 1 sont aussi confrontés. Cinéma 2 et les autres transformations restent à collationner.</p>'+bergsonDeleuzeNav()+'<div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-time]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Temps</button><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-idea]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Virtuel et Idée</button><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-cinema-one]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Cinéma 1 · Image-mouvement</button></div>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
@@ -19483,7 +19857,7 @@
   [
     "Œuvres",
     "Le Bergsonisme : 46 contextes de glossaire ; liens de retour sur 8 autres dossiers œuvres",
-    "Cinq chapitres du Bergsonisme confrontés : 78 repères, 30 ateliers, 21 tableaux, distincts du corpus original. DR II, synthèses du temps : 14 repères, 5 ateliers et 4 tableaux ; DR IV, virtuel et Idée : 16 repères, 6 ateliers et 4 tableaux supplémentaires. Confronter encore Cinéma ; DR V relève du chantier DR complet."
+    "Cinq chapitres du Bergsonisme confrontés : 78 repères, 30 ateliers, 21 tableaux, distincts du corpus original. DR II, synthèses du temps : 14 repères, 5 ateliers et 4 tableaux ; DR IV, virtuel et Idée : 16 repères, 6 ateliers et 4 tableaux supplémentaires. Cinéma 1 : 21 repères, 7 ateliers et 5 tableaux, deux commentaires et prolongements. Confronter Cinéma 2 ; DR V relève du chantier DR complet."
   ],
   [
     "Routes",
@@ -19581,7 +19955,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire des 147 dossiers réalisé en V10.200 à partir des fonctions de page (contrôle simulé du code, non contrôle visuel), complété en V10.201 pour les synthèses du temps et en V10.202 pour DR IV. Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire des 147 dossiers réalisé en V10.200 à partir des fonctions de page (contrôle simulé du code, non contrôle visuel), complété en V10.201 pour les synthèses du temps en V10.202 pour DR IV et en V10.203 pour Cinéma 1. Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -22533,7 +22907,7 @@
       if(kind==='author'){
         html=html.replace('8. Le cerveau ne stocke pas le passé','8. Le rôle du cerveau selon Bergson').replace('Il ne produit ni le monde perçu ni le passé.','Dans cette hypothèse philosophique, il ne produit ni le monde perçu ni le passé pur.').replace(/Sa fonction est plus intéressante :[\s\S]*?<\/p>/,'La sélection corporelle permet, dans ce modèle, l’insertion du souvenir dans l’action. Bergson interprète certaines pathologies comme des troubles de l’actualisation ; cette lecture historique ne tranche pas les débats neuroscientifiques actuels.</p>').replace('9. Du dualisme méthodique au monisme du Temps','9. Du dualisme bergsonien au monisme du Temps chez Deleuze').replace('Le Temps unique n’est donc pas homogène : il est la coexistence virtuelle d’une infinité de niveaux et de flux.','Dans la reconstruction de Deleuze, le Temps unique n’est donc pas homogène : il désigne une coexistence virtuelle des niveaux et des flux.');
       }
-      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeOnePanel(kind)+bergsonDeleuzeTwoPanel(kind)+bergsonDeleuzeThreePanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+bergsonDRTimePanel(kind)+bergsonDRIdeaPanel(kind)+'</main>');
+      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeOnePanel(kind)+bergsonDeleuzeTwoPanel(kind)+bergsonDeleuzeThreePanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+bergsonDRTimePanel(kind)+bergsonDRIdeaPanel(kind)+bergsonCinemaOnePanel(kind)+'</main>');
       html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
         const n=Number(strip(h).match(/^(\d+)\./)?.[1]),r=bergsonEditorial[kind][n];
         return r?m+'<div class="bodytext" data-a1-bergson-'+kind+'="'+n+'"><p><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="source-note">Repère éditorial · Guide Bergsonisme, chap. '+safe(r[2])+'</div></div>':m;
@@ -22544,6 +22918,7 @@
       if(kind==='author')html=html.replace('</main>','<section class="section-card" data-a1-bergson-primary><h3>Lire Bergson directement</h3><p class="bodytext">Ces textes de Bergson sont distincts du commentaire de Deleuze. Ils permettent de vérifier les thèmes du guide, non de prétendre à une collation intégrale du Bergsonisme.</p><p><a href="https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience" target="_blank" rel="noopener noreferrer">Essai sur les données immédiates de la conscience (1889), chap. II–III</a></p><p><a href="https://fr.wikisource.org/wiki/Mati%C3%A8re_et_m%C3%A9moire" target="_blank" rel="noopener noreferrer">Matière et mémoire (1896), chap. II–IV</a></p></section></main>');
     }
     if(page==='work-dr')html=html.replace('</main>',bergsonDRTimePanel('dr')+bergsonDRIdeaPanel('dr')+'</main>');
+    if(page==='work-cinema')html=html.replace('</main>',bergsonCinemaOnePanel('cinema')+'</main>');
     if(kind==='author')html=html.replace('</main>',bergsonOriginalPanel()+'</main>');
     if(kind==='author')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,z)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-bergson-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Bergson</button></p>'+z);
     const r=bergsonEditorial.links[page];
@@ -22684,6 +23059,56 @@
     for(const [name,extra] of Object.entries(clarifications)){
       const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
       if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Différence et répétition IV, PUF 1968, p. 236–238, 269–275 (passages confrontés).'});
+    }
+  }
+
+  // V10.203 — huit contextes existants, en distinguant original et raccord.
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const clarifications=[
+  [
+    "Le Bergsonisme",
+    "Durée",
+    "Cinéma 1 I §3, Minuit 1983 : Deleuze distingue le tout ouvert et l’ensemble délimité ; le mouvement exprime le changement du premier, non la seule variation des positions."
+  ],
+  [
+    "Le Bergsonisme",
+    "Différence de nature",
+    "Cinéma 1 I §§1–3 : le mouvement ne se confond pas avec le trajet divisible et la durée qualitative ne se réduit pas à une somme d’instants."
+  ],
+  [
+    "Le Bergsonisme",
+    "Image-souvenir",
+    "Cinéma 1 IV §3 évoque la possibilité d’autres images du temps : ne pas assimiler l’image-souvenir à la définition de l’image-temps directe."
+  ],
+  [
+    "Le Bergsonisme",
+    "Virtuel",
+    "Cinéma 1 IV §2 emploie, à partir de MM I, le vocabulaire des actions virtuelles du corps. Distinguer ce rapport perceptif du passé virtuel et de l’Idée de DR IV."
+  ],
+  [
+    "Matière et mémoire",
+    "Image",
+    "Raccord distinct : Cinéma 1 IV §1 transforme le champ bergsonien en plan d’immanence des images-mouvement, sans réduire la matière à des photogrammes."
+  ],
+  [
+    "Matière et mémoire",
+    "Perception pure",
+    "Raccord distinct : Cinéma 1 IV §2 rapproche cadrage et sélection selon l’action possible ; la perception pure bergsonienne demeure une limite de méthode, non un modèle de toute perception concrète."
+  ],
+  [
+    "Matière et mémoire",
+    "Centre d’indétermination",
+    "Raccord distinct : Cinéma 1 IV §2 distribue perception, affection et action à partir de l’intervalle. La classification cinématographique est celle de Deleuze, et non une taxinomie de MM I."
+  ],
+  [
+    "L’Évolution créatrice",
+    "Mécanisme cinématographique",
+    "Raccord distinct : Cinéma 1 I §1 refuse de déduire le caractère du mouvement projeté de la succession des photogrammes ; Deleuze distingue le dispositif de la création artistique."
+  ]
+];
+    for(const [work,name,extra] of clarifications){
+      const previous=GLOSS_CONTEXTS[name]?.[work];
+      if(previous)addGlossContext(name,work,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Cinéma 1, Minuit 1983, chap. I et IV (raccord Deleuze, passages confrontés).'});
     }
   }
 
