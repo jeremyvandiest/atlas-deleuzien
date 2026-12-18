@@ -1879,6 +1879,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await entry.getByRole('link',{name:'Lire le chapitre · Alcan, 1908'}).isVisible());
   }
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  assert.equal(await page.locator('[data-a1-bergson-dr-time]').count(),1);
+  assert.equal(await page.locator('[data-a1-bergson-dr-unit]').count(),14);
   await page.evaluate(()=>go('work-bergson'));
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
@@ -1933,6 +1935,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:900});
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await twoGuide.locator(':scope > summary').click();
+  await page.setViewportSize({width:1280,height:900});
+  // V10.201 — comparison DR II, separate from the five Bergsonisme panels.
+  const drTime=page.locator('[data-a1-bergson-dr-time]');
+  assert.equal(await drTime.count(),1);
+  const drTimeGuide=drTime.locator('[data-a1-bergson-dr-guide]');
+  await drTimeGuide.locator(':scope > summary').click();
+  assert.equal(await drTimeGuide.locator('[data-a1-bergson-dr-synthesis]').count(),3);
+  assert.equal(await drTimeGuide.locator('[data-a1-bergson-dr-paradox]').count(),4);
+  assert.equal(await drTimeGuide.locator('[data-a1-bergson-dr-contraction]').count(),3);
+  assert.equal(await drTimeGuide.locator('[data-a1-bergson-dr-crossing]').count(),4);
+  assert.equal(await drTimeGuide.locator('[data-a1-bergson-dr-unit]').count(),14);
+  assert.equal(await drTimeGuide.locator('[data-a1-bergson-dr-lab]').count(),5);
+  const drTimeCritical=drTimeGuide.locator('[data-a1-bergson-dr-unit="DR.II.7"]');
+  await drTimeCritical.locator(':scope > summary').click();
+  assert.match(await drTimeCritical.innerText(),/n'est pas un événement très ancien/);
+  const drTimeLab=drTimeGuide.locator('[data-a1-bergson-dr-lab]').nth(2);
+  await drTimeLab.locator(':scope > summary').click();
+  await drTimeLab.locator('details > summary').click();
+  assert.match(await drTimeLab.innerText(),/deux critères indépendants/);
+  assert.ok(await drTime.getByRole('link',{name:'Deleuze · les paradoxes, p. 111–112',exact:true}).isVisible());
+  for(const name of ["Souvenir pur","Cône","Contraction / détente","Durée","Virtuel","Image-souvenir"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.sources?.includes('Différence et répétition II, PUF 1968'),name),name);
+  }
+  await page.setViewportSize({width:390,height:900});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await drTimeGuide.locator(':scope > summary').click();
   await page.setViewportSize({width:1280,height:900});
   const deleuzeThree=page.locator('[data-a1-bergson-deleuze-three]');
   assert.equal(await deleuzeThree.count(),1);
@@ -2034,6 +2062,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await raccord.waitFor();
     assert.equal(await raccord.locator('button').count(),2,route);
     if(route==='author-riemann')assert.ok(await raccord.locator('[data-a1-bergson-riemann-source]').isVisible());
+    if(route==='work-dr'){
+      const drPanel=page.locator('[data-a1-bergson-dr-time]');
+      assert.equal(await drPanel.count(),1);
+      assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);
+      assert.ok(await drPanel.getByRole('link',{name:'Bergson · Matière et mémoire III',exact:true}).isVisible());
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    }
     assert.ok(await page.evaluate(r=>current().split('/')[0]===r,route));
   }
   // V10.99 — Corpus original distinct du dossier des commentaires.
