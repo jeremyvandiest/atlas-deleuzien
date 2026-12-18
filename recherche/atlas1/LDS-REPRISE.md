@@ -2,7 +2,20 @@
 
 
 
-## Point de reprise du 19 décembre — V10.216 candidate
+
+## Point de reprise du 19 décembre — V10.217 candidate
+V10.216 validée : PR #157 fusionnée, main 41509a07a55f99e510110369e64804c666334449. Quatre workflows réussis : 50412302878, 50412302598, 50412302704, 50412302725. Publication Pages de cette version non vérifiée durant cette reprise.
+ 
+Lecture structurante Minuit 1969, p. 41–56 (témoin numérisé, consultation des passages de toutes les pages) : séries 5 et 6. Les repères, tableaux et ateliers sont des reconstructions Atlas.
+
+- Série 5 (p.41–49) : 16 repères, 5 ateliers, 3 tableaux. Quatre paradoxes : régression, dédoublement stérile, neutralité, absurde ; quatre niveaux de nomination chez Carroll et régression minimale, Frege explicitement cité cette fois, Husserl et les incorporels stoïciens, qualité/quantité/relation/modalité, futur contingent, Avicenne et le tiers-état, Meinong et les objets impossibles. La neutralité du sens ne donne pas une équivalence logique entre assertions contradictoires. L'absurde n'est pas le non-sens. Fatal ne signifie pas nécessité logique de l'effectuation.
+- Série 6 (p.50–56) : 16 repères, 5 ateliers, 3 tableaux. Forme sérielle et hétérogénéité, rôle relatif de signifiant et de signifié (acception propre de Deleuze), comparaison des deux scènes de Poe lues par Lacan, techniques distinctes de Joyce, Roussel, Robbe-Grillet, Klossowski et Gombrowicz ; trois caractères (déplacement relatif, dissymétrie, instance paradoxale), place vacante et élément déplacé, boutique de la brebis. La comparaison littéraire ne vaut pas une lecture intégrale des œuvres citées ; l'instance paradoxale ne s'identifie pas à tous les statuts de l'objet a chez Lacan.
+- Sources complémentaires : Frege, On Sense and Reference (https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf) ; SEP Essence and Existence in Arabic and Islamic Philosophy (https://plato.stanford.edu/entries/arabic-islamic-essence/) ; SEP Meinong (https://plato.stanford.edu/entries/meinong/) ; Muller et Richardson, analyse du séminaire sur la Lettre volée (lien dans le dossier). Les liaisons historiques ne prouvent pas une identité doctrinale. Avicenne et Meinong n'ont pas de dossier auteur autonome dans le catalogue : les traiter dans le guide et les renvois, sans modifier les 147 entrées.
+- 21 nouveaux raccords vers 18 dossiers, 19 contributions contextuelles à 19 termes (quelques termes réexaminés dans leur contexte LDS, les autres créés si absents). Cumul séries 1–6 : 82 repères, 23 ateliers, 13 tableaux, 57 raccords réciproques. Avant-propos en plus : 5 repères, 1 atelier. Matrice historique des 34 séries et des cinq appendices préservée.
+- Simulation incrémentale : 147 rendus de métadonnées (guides DR/LDS extraits, autres corps simulés) avec fonctions de V10.216 et V10.217. 19 dossiers de rendu modifiés, 57 liens et 57 retours, aucune cible manquante ni ID dupliqué et aucun nom du glossaire simulé dupliqué. Les 50 repères et 13 ateliers antérieurs sont identiques, les 349 blocs DR conservés, deux LOCK identiques. Les 32 liens de repères couvrent p.41–56 avec correspondance au cahier PDF. Syntaxe des scripts et tests contrôlée. Les nouveaux tests navigateur, la fusion et la publication V10.217 restent à vérifier ; pas de test réel par un lecteur novice.
+- Suite : séries 7–8 (p.57–66), les mots ésotériques, synthèses de connexion/conjonction/disjonction, diversité des procédés de Carroll et conditions de structure. Les 28 séries suivantes et les appendices ont un plan, mais aucune nouvelle lecture suivie.
+
+## Étape V10.216 — séries 3–4
 V10.215 validée : PR #156 fusionnée, main c37727e00d027c931c2f8d15a0b5a779995353fb. Quatre workflows réussis : 50411332202, 50411332127, 50411332136, 50411332134. Publication Pages de cette version non vérifiée durant cette reprise.
  
 Lecture structurante Minuit 1969, p. 22–40 (témoin numérisé, consultation des passages de toutes les pages) : séries 3 et 4. Exemples et ateliers sont des reconstructions Atlas.
