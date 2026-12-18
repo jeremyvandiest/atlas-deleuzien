@@ -26016,6 +26016,974 @@
     }
   }
 
+
+  // V10.210 — Chapitre IV : détermination différentielle et actualisation.
+  const drFourUnits=[
+  [
+    1,
+    218,
+    "L’Idée comme problème",
+    "Kant donne aux Idées de la raison une fonction problématique : elles organisent les recherches de l’entendement en leur conférant une unité systématique. Deleuze prend ce geste comme point de départ.",
+    "Des réponses dispersées deviennent des cas de solution seulement lorsqu’on comprend le problème auquel elles répondent.",
+    "L’Idée n’est ni une simple opinion ni une représentation hypothétique."
+  ],
+  [
+    2,
+    219,
+    "Le problème ne disparaît pas dans la solution",
+    "La solution ne supprime pas la condition qui la rend intelligible ; c’est le champ problématique qui ordonne les recherches, plutôt que leur somme qui le constitue.",
+    "Des courbes différentes peuvent répondre à un même problème différentiel.",
+    "La permanence du problème ne signifie pas que sa formulation ne peut jamais être transformée."
+  ],
+  [
+    3,
+    220,
+    "Trois moments de l’Idée",
+    "Deleuze reprend chez Kant les dimensions de l’indéterminé, du déterminable et de la détermination. Il cherche leur unité interne plutôt que leur distribution entre Moi, Monde et Dieu.",
+    "Il faut comprendre comment les éléments acquièrent une détermination par leurs rapports.",
+    "L’indéterminé n’est pas le désordre absolu."
+  ],
+  [
+    4,
+    221,
+    "Conditionnement ou genèse",
+    "Deleuze reproche à Kant de laisser en partie extérieurs les moments de la détermination. Il demande que la condition transcendantale explique la constitution de ce qu’elle conditionne.",
+    "Pour comprendre une figure, partir des relations qui permettent de la former, non de la figure déjà donnée.",
+    "Distinction entre lecture deleuzienne de Kant et doctrine kantienne elle-même."
+  ],
+  [
+    5,
+    221,
+    "Le symbole différentiel",
+    "Le symbole dx évoque un élément qui n’est pas déterminé comme une grandeur individuelle mais devient déterminable dans un rapport. Deleuze y lit un modèle de la différence idéale.",
+    "La pente locale d’une courbe est étudiée autrement qu’en mesurant un déplacement isolé.",
+    "Ne pas traiter dx comme un nombre ordinaire égal à zéro ni prendre cette interprétation métaphysique pour une définition moderne du calcul."
+  ],
+  [
+    6,
+    222,
+    "Quantitabilité et déterminabilité",
+    "Le premier principe vise la condition de détermination de la quantité, irréductible à une quantité fixe particulière ou à une variable déjà constituée.",
+    "Une structure de variations ne se réduit à aucune des valeurs qu’elle autorise.",
+    "La quantitabilité est un terme philosophique technique, non une unité de mesure."
+  ],
+  [
+    7,
+    223,
+    "La détermination réciproque",
+    "Dans un rapport différentiel les termes acquièrent une détermination les uns par les autres ; la relation ne vient pas seulement relier des unités indépendantes.",
+    "Le rapport entre les variations de deux grandeurs peut recevoir une valeur déterminée même si l’on ne fixe pas d’abord leurs variations séparées.",
+    "L’exemple est heuristique : les définitions mathématiques rigoureuses dépendent du cadre choisi."
+  ],
+  [
+    8,
+    224,
+    "Qualitabilité et changement de nature",
+    "Deleuze lie la détermination réciproque aux relations susceptibles de rendre intelligible une qualité. L’Idée n’est pas une somme de quantités déjà qualifiées.",
+    "Une configuration de relations peut être caractérisée selon son type plutôt que par une mesure isolée.",
+    "Il ne s’agit pas d’une loi scientifique universelle de conversion du nombre en qualité."
+  ],
+  [
+    9,
+    225,
+    "Maïmon et l’exigence génétique",
+    "Salomon Maïmon sert à penser le dépassement du simple conditionnement kantien : les différences ne doivent pas rester extérieures à l’acte qui les détermine.",
+    "Au lieu de supposer les objets sensibles puis d’appliquer des concepts, demander quelles relations peuvent expliquer leur genèse.",
+    "Deleuze utilise Maïmon dans sa propre construction ; leurs systèmes ne sont pas identiques."
+  ],
+  [
+    10,
+    226,
+    "Potentialité et détermination complète",
+    "Le troisième principe concerne les valeurs des rapports et la distribution des singularités à partir desquelles des séries s’organisent.",
+    "Une équation peut déterminer des points remarquables et des comportements autour de ces points.",
+    "Détermination complète de la structure ne signifie pas que l’ensemble de ses solutions actuelles a déjà été donné."
+  ],
+  [
+    11,
+    227,
+    "La forme sérielle",
+    "La discussion de Lagrange et Wronski fait apparaître le rôle génétique de la différentielle dans la constitution de séries. Deleuze examine des interprétations historiques du calcul.",
+    "Une série s’organise selon des relations et des coefficients plutôt que comme une liste de valeurs indépendantes.",
+    "Ce passage appartient à l’histoire philosophique des mathématiques ; il ne remplace pas un cours d’analyse."
+  ],
+  [
+    12,
+    228,
+    "Singularités et prolongements",
+    "Une multiplicité inclut les points singuliers et les prolongements réguliers dans leur voisinage ; les séries peuvent se rejoindre ou diverger.",
+    "Un changement de régime dans une courbe n’a pas le même rôle que les points ordinaires qui l’entourent.",
+    "Une singularité n’est pas nécessairement un point isolé ni une exception extérieure à la structure."
+  ],
+  [
+    13,
+    228,
+    "Le calcul sans infinitésimaux substantiels",
+    "Deleuze dissocie la portée problématique du calcul de l’obligation de donner aux infiniment petits le statut de petites choses réelles.",
+    "Une méthode de détermination des variations peut être rigoureuse sans postuler des objets minuscules.",
+    "La question mathématique du statut des infinitésimaux a plusieurs développements historiques ; l’enjeu ici est philosophique."
+  ],
+  [
+    14,
+    232,
+    "Le différentiel exprime le problématique",
+    "Le différentiel intéresse Deleuze parce qu’il donne accès aux conditions d’un problème plutôt qu’à une solution choisie comme modèle.",
+    "Une relation différentielle spécifie un problème sans donner nécessairement une courbe particulière.",
+    "La dialectique des problèmes ne se réduit pas aux seules équations différentielles."
+  ],
+  [
+    15,
+    233,
+    "Abel et Galois : la résolubilité dérivée",
+    "L’étude des conditions de résolution d’une équation déplace la recherche : il ne suffit pas d’essayer des solutions ; il faut déterminer ce qui rend une méthode possible.",
+    "Avant de chercher une formule, établir si une classe d’équations peut être résolue par radicaux.",
+    "Ne pas confondre absence de résolution par radicaux et absence de racines."
+  ],
+  [
+    16,
+    234,
+    "Dialectique et science",
+    "Les problèmes idéels s’expriment dans des champs de solution scientifiques. Deleuze s’appuie sur Lautman pour distinguer l’autonomie problématique des domaines qui l’expriment.",
+    "Un problème mathématique trouve des expressions précises dans différentes théories sans être une proposition isolée.",
+    "La philosophie n’est pas une super-science autorisée à déduire les résultats empiriques."
+  ],
+  [
+    17,
+    236,
+    "L’Idée comme multiplicité",
+    "La multiplicité est constitutive de l’Idée : une combinaison de différences et non une collection d’unités déjà isolées ou un compromis entre l’Un et le Multiple.",
+    "Une configuration dépend des dimensions et relations qui la constituent, pas seulement du nombre de ses parties visibles.",
+    "Le terme est pris au sens substantif ; ne pas le réduire à beaucoup de choses."
+  ],
+  [
+    18,
+    238,
+    "Les critères de structure",
+    "Des éléments non préqualifiés entrent dans des relations réciproques qui définissent une structure virtuelle ; celle-ci s’actualise dans des formes déterminées.",
+    "Dans un système de différences, modifier les relations transforme ce que signifie chaque élément.",
+    "Une structure n’est pas ici un moule immobile extérieur à ce qu’elle produit."
+  ],
+  [
+    19,
+    239,
+    "Les types d’Idées",
+    "Les exemples physiques, biologiques et sociaux montrent que des multiplicités distinctes peuvent relever d’un statut problématique commun sans partager la même matière ni les mêmes lois.",
+    "Un problème social ne se résout pas comme une équation mécanique ; chacun exige la détermination de ses propres rapports.",
+    "L'extension ontologique d’un modèle n’autorise pas à réduire les sciences à une seule méthode."
+  ],
+  [
+    20,
+    241,
+    "Les variétés de la multiplicité",
+    "Les Idées sont distinguables par leurs ordres, leurs dimensions et leurs relations, et leurs variétés peuvent coexister.",
+    "Une transformation peut modifier conjointement plusieurs dimensions sans abolir leur distinction.",
+    "La totalité ne désigne pas nécessairement un Tout fermé qui contient toutes les choses."
+  ],
+  [
+    21,
+    242,
+    "Perplication",
+    "Deleuze nomme perplication l’état de coexistence distinctive des Idées et de leurs variétés. Elles se pénètrent sans se confondre en une seule identité.",
+    "Deux problèmes peuvent interférer sans être les deux noms d’un même problème.",
+    "Ni fusion indistincte ni simple juxtaposition."
+  ],
+  [
+    22,
+    245,
+    "Vice-diction : distribuer l’important",
+    "La méthode cherche les différences pertinentes, les singularités et les prolongements réguliers plutôt que la contradiction censée préserver la simplicité de l’essence.",
+    "Cartographier les seuils et contraintes d’une situation avant de la diviser en deux camps opposés.",
+    "La vice-diction ne désigne pas un simple désaccord verbal."
+  ],
+  [
+    23,
+    246,
+    "Deux procédés de la vice-diction",
+    "La précision des corps d’adjonction et la condensation des singularités déterminent progressivement le problème et la genèse de ses cas de solution.",
+    "Mettre en relation plusieurs fragments d’une situation puis dégager les points décisifs qui réorganisent le champ.",
+    "Ce sont des procédés philosophiques, non une recette infaillible de décision."
+  ],
+  [
+    24,
+    247,
+    "Les Idées et les facultés",
+    "Dans le prolongement du chapitre III, l’Idée circule entre des facultés dont les exercices-limites ne se superposent pas. Le problème assure leur communication différentielle.",
+    "Une rencontre affecte d’abord la sensibilité et oblige à inventer des concepts au lieu de reconnaître simplement un objet.",
+    "Ne pas refaire de l’Idée un objet réservé à une intelligence souveraine."
+  ],
+  [
+    25,
+    252,
+    "Problème et question",
+    "Deleuze distingue la constitution déterminée du problème et l’instance interrogative plus profonde qui requiert cette constitution.",
+    "Une interrogation insistante peut obliger à reformuler plusieurs fois le problème au lieu d’accepter la première réponse disponible.",
+    "Ne pas identifier une question grammaticale à l’instance-question."
+  ],
+  [
+    26,
+    255,
+    "Impératifs et jeu",
+    "La dimension impérative de la question et le coup de dés ouvrent une distribution affirmative des singularités ; le jeu idéal ne reproduit pas des règles et résultats préfixés.",
+    "Inventer le champ de jeu plutôt que simplement choisir parmi des coups déjà autorisés.",
+    "L’affirmation du hasard n’est pas un éloge de la prise de risque irréfléchie."
+  ],
+  [
+    27,
+    258,
+    "L’Idée et la répétition",
+    "La répétition intervient dans le déploiement des rapports et des séries de l’Idée. Elle ne s’explique pas uniquement par l’identité d’un cas de solution.",
+    "Reprendre une recherche transforme ses conditions et redistribue les points remarquables.",
+    "Ce n’est pas une simple répétition chronologique d’un objet représenté."
+  ],
+  [
+    28,
+    260,
+    "Remarquable et ordinaire",
+    "La répétition des opérations et la distribution de singularités donnent un statut différent aux points ordinaires et remarquables.",
+    "Dans une série, des seuils organisent le comportement des termes voisins.",
+    "Ne pas confondre remarquable avec célèbre ou exceptionnel au sens psychologique."
+  ],
+  [
+    29,
+    261,
+    "L’illusion du négatif",
+    "La négation ne constitue pas le principe génétique de la différence ; Deleuze veut expliquer comment elle apparaît à partir des relations et des solutions.",
+    "Deux résultats peuvent s’opposer alors que leur genèse comporte plusieurs différenciations positives.",
+    "L’opposition observable n’est pas niée ; ce qui change est son statut explicatif."
+  ],
+  [
+    30,
+    262,
+    "Différence et opposition",
+    "Une lecture hégélienne privilégie la contradiction dans le mouvement de détermination ; Deleuze cherche une dialectique des problèmes dont les différences ne sont pas fondées dans la négation.",
+    "Une tension ne devient pas intelligible simplement parce qu’on formule ses termes comme A et non-A.",
+    "Il s’agit d’un désaccord philosophique sur la genèse, non d’une réfutation sommaire de toute la logique de Hegel."
+  ],
+  [
+    31,
+    266,
+    "La genèse du négatif",
+    "Les rapports positifs et les conditions du problème rendent intelligible l’apparition d’oppositions et de limitations au niveau de leurs expressions actuelles.",
+    "Des solutions concurrentes peuvent s’exclure dans un dispositif sans que leur exclusion explique la formation du dispositif.",
+    "Positif désigne le statut génétique de la différence, non un jugement moral optimiste."
+  ],
+  [
+    32,
+    269,
+    "L’Idée est virtuelle",
+    "Le virtuel possède une réalité propre : les rapports et singularités d’une Idée ne sont pas une image mentale ni un actuel incomplet.",
+    "Un problème peut être objectivement structuré alors qu’une solution particulière n’est pas constituée.",
+    "Ne pas assimiler virtuel à numérique, imaginaire ou irréel."
+  ],
+  [
+    33,
+    270,
+    "Détermination du virtuel",
+    "Le virtuel comporte des éléments, des relations et une distribution de singularités. Sa détermination ne lui impose pas une forme déjà actuelle.",
+    "Une structure déterminée peut autoriser plusieurs actualisations non identiques.",
+    "Le virtuel n’est pas une réserve indéfinie de tous les résultats possibles."
+  ],
+  [
+    34,
+    271,
+    "Différentiation : avec un t",
+    "La différentiation désigne la constitution du contenu différentiel du problème : rapports et singularités de l’Idée.",
+    "Déterminer les relations qui font tenir un problème avant d’examiner ses solutions concrètes.",
+    "Distinguer ce t de la différenciation avec un c ; le premier terme ne désigne pas simplement une opération chronologiquement antérieure."
+  ],
+  [
+    35,
+    271,
+    "Différenciation : avec un c",
+    "La différenciation désigne l’actualisation de ce contenu virtuel dans des qualités et des parties, des espèces et des espaces déterminés.",
+    "Une configuration actuelle exprime les rapports qui ont rendu possible sa genèse sans leur ressembler.",
+    "L’actualisation ne reproduit pas une image préformée."
+  ],
+  [
+    36,
+    272,
+    "Les deux aspects de chaque moitié",
+    "Aux relations différentielles et singularités du virtuel répondent, à l’actuel, des qualités ou espèces et des parties étendues. Les correspondances ne sont pas des ressemblances.",
+    "Un mode de formation distribue à la fois un type de forme et ses parties concrètes.",
+    "La double structure est un schéma ontologique, pas la division spatiale de l’objet en deux pièces."
+  ],
+  [
+    37,
+    273,
+    "Possible et virtuel",
+    "Le possible est pensé selon ressemblance et limitation ; l’actuel qui en procède serait déjà anticipé. Le virtuel s’actualise au contraire par différenciation créatrice. Le rapprochement avec Bergson éclaire ce déplacement.",
+    "Après une invention, on peut rétrospectivement en faire le possible ; cela ne signifie pas que sa forme était déjà donnée.",
+    "Ne pas nier l’usage pratique ordinaire des scénarios possibles."
+  ],
+  [
+    38,
+    275,
+    "Distinct-obscur et inconscient différentiel",
+    "La distinction des rapports virtuels n’est pas la clarté d’une représentation actuelle. Deleuze reconfigure ainsi le rapport cartésien et leibnizien entre clarté et distinction.",
+    "Une structure peut être déterminée par des relations qui ne sont pas représentées explicitement par un sujet.",
+    "L’obscurité ne signifie ni irrationalité ni absence d’articulation."
+  ],
+  [
+    39,
+    276,
+    "Actualiser, intégrer, résoudre",
+    "L’actualisation procède par intégrations locales et différenciations, pas par passage d’un modèle préexistant à sa copie.",
+    "Des solutions locales d’un problème peuvent s’articuler en une forme singulière.",
+    "L’analogie mathématique ne réduit pas toute genèse naturelle à un calcul."
+  ],
+  [
+    40,
+    279,
+    "Dynamismes spatio-temporels",
+    "Deleuze appelle drames les dynamismes qui déterminent les conditions concrètes de l’actualisation avant que qualités et parties apparaissent comme constituées.",
+    "Pour comprendre une forme, examiner les rythmes, directions et variations qui la font émerger.",
+    "La dramatisation n’est pas seulement une métaphore théâtrale ou une mise en scène volontaire."
+  ],
+  [
+    41,
+    280,
+    "L’exemple embryologique",
+    "Les processus embryologiques permettent de penser des formes produites par des mouvements et des gradients plutôt que copiées d’un organisme miniature.",
+    "Un tissu change de forme à travers des déplacements et des différenciations.",
+    "Exemple scientifique historique utilisé philosophiquement, non état de l’art de l’embryologie."
+  ],
+  [
+    42,
+    282,
+    "Universalité de la dramatisation",
+    "Deleuze étend l’exigence de dynamismes d’actualisation à d’autres domaines : les questions de formation exigent de préciser des conditions singulières d’espace et de temps.",
+    "Chercher quand, où, comment, dans quelles conditions une configuration se forme plutôt que seulement ce qu’elle est.",
+    "Ces questions ne constituent pas une méthode empirique suffisante pour toutes les disciplines."
+  ],
+  [
+    43,
+    284,
+    "Différen-t/c-iation",
+    "La notion composée maintient ensemble les deux versants de l’objet : la détermination interne du virtuel et sa différenciation actuelle. Le chapitre V approfondira leur médiation intensive par l’individuation.",
+    "Une carte de conditions et la formation qu’elle rend intelligible sont liées sans être deux versions ressemblantes du même objet.",
+    "Ne pas transformer les deux versants en deux mondes séparés ni négliger la médiation intensive."
+  ]
+];
+  const drFourGroups=[
+  [
+    "L’Idée comme problème et la genèse",
+    1,
+    4
+  ],
+  [
+    "Le différentiel et les trois principes",
+    5,
+    13
+  ],
+  [
+    "Dialectique des problèmes et sciences",
+    14,
+    16
+  ],
+  [
+    "Multiplicités et vice-diction",
+    17,
+    23
+  ],
+  [
+    "Facultés, question et répétition",
+    24,
+    28
+  ],
+  [
+    "Le négatif comme effet dérivé",
+    29,
+    31
+  ],
+  [
+    "Virtuel et actuel : deux versants",
+    32,
+    38
+  ],
+  [
+    "L’actualisation et la dramatisation",
+    39,
+    43
+  ]
+];
+  const drFourTables=[
+  [
+    "Carte directrice — huit mouvements de lecture",
+    [
+      "Passage (PUF 1968)",
+      "Question",
+      "Déplacement"
+    ],
+    [
+      [
+        "218–221",
+        "Qu’est-ce qu’une Idée ?",
+        "Du modèle représenté au problème objectif."
+      ],
+      [
+        "221–231",
+        "Comment le problème est-il déterminé ?",
+        "Des grandeurs isolées aux relations et singularités."
+      ],
+      [
+        "232–235",
+        "Quels rapports entre dialectique et sciences ?",
+        "Les solutions suivent les conditions du problème."
+      ],
+      [
+        "236–247",
+        "Qu’est-ce qu’une multiplicité ?",
+        "Des identités aux variations et à leurs relations."
+      ],
+      [
+        "247–260",
+        "Que font les questions et la répétition ?",
+        "De la réponse préétablie à la genèse de la pensée."
+      ],
+      [
+        "261–268",
+        "D’où vient l’opposition ?",
+        "Le négatif devient un effet, non la condition première."
+      ],
+      [
+        "269–275",
+        "En quel sens le virtuel est-il réel ?",
+        "Distinguer problème structuré et possible représenté."
+      ],
+      [
+        "276–285",
+        "Comment une forme surgit-elle ?",
+        "Actualisation par dynamismes et différenciations."
+      ]
+    ]
+  ],
+  [
+    "Trois principes de la raison suffisante — p. 221–228",
+    [
+      "Moment",
+      "Principe",
+      "Élément idéal",
+      "Ce qu’il rend intelligible"
+    ],
+    [
+      [
+        "Indéterminé",
+        "Déterminabilité",
+        "Quantitabilité",
+        "La possibilité interne de déterminer des éléments."
+      ],
+      [
+        "Déterminable",
+        "Détermination réciproque",
+        "Qualitabilité",
+        "Les rapports par lesquels ils se déterminent mutuellement."
+      ],
+      [
+        "Détermination",
+        "Détermination complète",
+        "Potentialité",
+        "Les valeurs des rapports et la distribution des singularités."
+      ]
+    ]
+  ],
+  [
+    "Problème, expression et solution — p. 232–235",
+    [
+      "Niveau",
+      "Fonction",
+      "Précaution"
+    ],
+    [
+      [
+        "Problème idéel",
+        "Structure les conditions de résolution.",
+        "Ne se confond pas avec une question grammaticale."
+      ],
+      [
+        "Expression scientifique",
+        "Spécifie le problème dans un domaine.",
+        "Chaque science possède ses méthodes."
+      ],
+      [
+        "Cas de solution",
+        "Actualise dans un champ déterminé.",
+        "Ne suffit pas à définir rétrospectivement le problème."
+      ]
+    ]
+  ],
+  [
+    "La multiplicité — p. 236–245",
+    [
+      "Composante",
+      "Rôle",
+      "Ne pas confondre avec"
+    ],
+    [
+      [
+        "Éléments",
+        "Non encore qualifiés comme des individus.",
+        "Objets déjà constitués."
+      ],
+      [
+        "Rapports",
+        "Détermination mutuelle des éléments.",
+        "Relations extérieures entre choses fixes."
+      ],
+      [
+        "Singularités",
+        "Distribution de seuils et points remarquables.",
+        "Singularité comme simple individualité."
+      ],
+      [
+        "Perplication",
+        "Coexistence des variétés et Idées.",
+        "Fusion et identité."
+      ]
+    ]
+  ],
+  [
+    "Deux conceptions du problème — p. 245–268",
+    [
+      "Approche",
+      "Opération",
+      "Statut de la différence"
+    ],
+    [
+      [
+        "Contradiction (cible de Deleuze)",
+        "Déterminer les oppositions et leur dépassement.",
+        "Différence pensée dans le travail du négatif."
+      ],
+      [
+        "Vice-diction",
+        "Préciser les conditions et condenser les singularités.",
+        "Différences positives auxquelles les oppositions sont rapportées."
+      ]
+    ]
+  ],
+  [
+    "Deux couples à ne jamais confondre — p. 269–275",
+    [
+      "Terme",
+      "Statut",
+      "Processus"
+    ],
+    [
+      [
+        "Possible",
+        "Forme conçue comme déjà déterminée, sans existence actuelle.",
+        "Réalisation par ressemblance et limitation."
+      ],
+      [
+        "Réel (du possible réalisé)",
+        "Forme dont l’existence est posée.",
+        "Réalisée."
+      ],
+      [
+        "Virtuel",
+        "Réel en tant que structure problématique.",
+        "Différentiation (t) des rapports et singularités."
+      ],
+      [
+        "Actuel",
+        "Réel en tant que forme et parties différenciées.",
+        "Différenciation (c) créatrice, non copie."
+      ]
+    ]
+  ],
+  [
+    "Actualisation d’une Idée — p. 270–284",
+    [
+      "Versant",
+      "Deux composantes",
+      "Rapport à l’autre versant"
+    ],
+    [
+      [
+        "Virtuel",
+        "Rapports différentiels et singularités.",
+        "Détermination interne du problème."
+      ],
+      [
+        "Dynamismes",
+        "Conditions singulières d’espace et de temps.",
+        "Dramatisent l’Idée ; médiation intensive à préciser au ch. V."
+      ],
+      [
+        "Actuel",
+        "Qualités/espèces et parties/étendues.",
+        "Exprime par différenciation, sans ressemblance."
+      ]
+    ]
+  ]
+];
+  const drFourLabs=[
+  [
+    "1. Problème ou énoncé ?",
+    "Une personne demande « combien ? », reçoit trois réponses et les additionne. A-t-elle construit le problème ?",
+    "Pas nécessairement : la forme de la question ne suffit pas. Préciser ce qui est mesuré, selon quelles relations et dans quel champ, avant d’interpréter les réponses comme solutions."
+  ],
+  [
+    "2. Les trois principes",
+    "Quel principe explique que des éléments deviennent déterminés réciproquement ? Et lequel concerne les singularités ?",
+    "Le deuxième, qualitabilité et détermination réciproque, concerne les rapports. Le troisième, potentialité et détermination complète, concerne leurs valeurs et la répartition des singularités. Le premier est la condition de déterminabilité."
+  ],
+  [
+    "3. Dérivée et problème",
+    "Pourquoi ne faut-il pas traduire les différentielles de Deleuze par deux nombres égaux à zéro ?",
+    "Il interroge la détermination des termes dans le rapport différentiel. Un quotient 0/0 n’est pas défini ; le calcul moderne précise ses objets et limites. L’enjeu de DR est le statut génétique des relations, non une nouvelle règle de calcul."
+  ],
+  [
+    "4. Résolubilité et vérité",
+    "Une équation ne se résout pas par radicaux ; est-elle pour autant sans solution ?",
+    "Non. Il faut distinguer existence de racines, moyens de résolution et conditions algébriques du problème. Cette distinction exemplifie le déplacement vers les conditions internes de résolution."
+  ],
+  [
+    "5. Multiplicité",
+    "Pourquoi un ensemble de dix objets ne suffit-il pas à expliquer une multiplicité au sens de DR ?",
+    "Compter suppose des unités déjà constituées. Deleuze recherche les éléments, les rapports différentiels et les singularités qui rendent intelligible leur constitution."
+  ],
+  [
+    "6. Exercer la vice-diction",
+    "Deux groupes s’opposent sur l’usage d’un lieu commun. Que change cette méthode ?",
+    "Identifier les pratiques, rythmes, contraintes et points de basculement qui produisent la situation ; l’opposition visible constitue un résultat à expliquer. Cet exemple est une transposition Atlas, non une méthode institutionnelle garantie."
+  ],
+  [
+    "7. Question, problème, savoir",
+    "En quoi la question peut-elle insister après la résolution d’un problème ?",
+    "La question est une puissance de problématisation qui exige la constitution d’un champ problématique ; une solution déterminée répond à certaines conditions sans supprimer l’exigence qui faisait naître la pensée."
+  ],
+  [
+    "8. Le négatif",
+    "La critique du négatif dit-elle que les conflits n’existent pas ?",
+    "Non. Elle refuse de prendre la négation ou l’opposition pour principe génétique. Les oppositions effectives exigent elles-mêmes une explication à partir des relations qui les engendrent."
+  ],
+  [
+    "9. Virtuel ou possible ?",
+    "Une invention que l’on décrit rétrospectivement comme possible existait-elle déjà sous cette forme ?",
+    "Non dans la lecture Bergson-Deleuze : la forme du possible peut être projetée après coup. Le virtuel est réel comme multiplicité de relations et de singularités ; son actualisation produit une forme nouvelle."
+  ],
+  [
+    "10. Un t ou un c ?",
+    "Distinguer la détermination des rapports et la production de qualités ou parties.",
+    "Différentiation (t) : détermination du contenu virtuel. Différenciation (c) : actualisation dans des formes. Le second ne copie pas le premier, et l’individuation intensive sera étudiée au chapitre V."
+  ],
+  [
+    "11. Dramatiser",
+    "Pourquoi la question « qu’est-ce que c’est ? » ne suffit-elle pas à expliquer une formation ?",
+    "Il faut aussi chercher quand, où, dans quels rythmes et sous quelles conditions les dynamismes ont actualisé le problème. Ne pas confondre cette méthode philosophique avec une représentation théâtrale."
+  ]
+];
+  const drFourLinks=[
+  [
+    "author-kant",
+    "Kant",
+    "La raison problématique et les trois moments de l’Idée fournissent le point de départ ; Deleuze transforme le conditionnement en exigence génétique.",
+    "218–221"
+  ],
+  [
+    "author-maimon",
+    "Maïmon",
+    "Le passage du conditionnement à la détermination réciproque est rapproché de la critique maïmonienne du kantisme.",
+    "224–225"
+  ],
+  [
+    "author-leibniz",
+    "Leibniz",
+    "Le calcul différentiel, les singularités et la redistribution du clair et du distinct forment plusieurs points de confrontation, non une identité de doctrines.",
+    "221–231, 275"
+  ],
+  [
+    "author-riemann",
+    "Riemann",
+    "La notion de multiplicité fournit un point de confrontation avec les multiplicités mathématiques et leur relecture philosophique.",
+    "236–238"
+  ],
+  [
+    "author-lautman",
+    "Lautman",
+    "La dialectique des problèmes et son rapport aux théories mathématiques servent à distinguer Idée, expression et solution.",
+    "232–235"
+  ],
+  [
+    "author-platon",
+    "Platon",
+    "Le statut dialectique des problèmes appelle une confrontation avec le renversement du platonisme, sans faire de l’Idée deleuzienne un modèle transcendant.",
+    "218–219, 232–235"
+  ],
+  [
+    "author-hegel",
+    "Hegel",
+    "La vice-diction et le statut dérivé du négatif déplacent la conception de la dialectique fondée sur la contradiction, telle que Deleuze la discute.",
+    "245–246, 261–268"
+  ],
+  [
+    "author-bergson",
+    "Bergson",
+    "Les multiplicités et la critique du possible permettent de comparer Bergson et Deleuze ; le virtuel différentiel ne se réduit pas à la durée ou au souvenir pur.",
+    "236–238, 269–275"
+  ],
+  [
+    "author-nietzsche",
+    "Nietzsche",
+    "L’affirmation du hasard, le jeu et la critique du négatif raccordent le chapitre IV à la lecture deleuzienne de Nietzsche.",
+    "255–258, 261–268"
+  ],
+  [
+    "author-marx",
+    "Marx",
+    "Les Idées sociales font apparaître les problèmes d’expression des rapports dans les champs historiques ; éviter de rabattre l’analyse sociale sur celle des équations.",
+    "239–241"
+  ],
+  [
+    "author-descartes",
+    "Descartes",
+    "La distinction traditionnelle du clair et du distinct est remaniée dans l’analyse de l’inconscient différentiel.",
+    "275"
+  ],
+  [
+    "author-freud",
+    "Freud",
+    "Raccord éditorial entre la théorie des séries et de l’inconscient différentiel et le dossier psychanalytique, sans assimilation à la métapsychologie freudienne.",
+    "258–260, 275"
+  ],
+  [
+    "author-peguy",
+    "Péguy",
+    "Le remarquable, l’événement et la répétition du problème éclairent la reprise créatrice plutôt que le retour d’une identité.",
+    "258–260"
+  ],
+  [
+    "work-bergson",
+    "Le Bergsonisme",
+    "Confronter l’intuition comme position des problèmes et les lignes de différenciation à la théorie de l’Idée et de l’actualisation de DR IV.",
+    "218–219, 236–238, 269–275"
+  ],
+  [
+    "work-kant",
+    "La philosophie critique de Kant",
+    "Comparer les fonctions régulatrices de la raison et le déplacement vers l'unité génétique des trois moments de l’Idée.",
+    "218–225"
+  ],
+  [
+    "work-nietzsche",
+    "Nietzsche et la philosophie",
+    "Le jeu, l’affirmation et le statut du négatif ouvrent un raccord entre deux constructions distinctes.",
+    "255–268"
+  ],
+  [
+    "work-lds",
+    "Logique du sens",
+    "La dimension problématique, les singularités et l’événement ouvrent une confrontation avec l’ouvrage de 1969.",
+    "228, 245–246, 252–258"
+  ],
+  [
+    "work-qlp",
+    "Qu’est-ce que la philosophie ?",
+    "Raccord inter-œuvres : distinguer la multiplicité problématique de 1968 des concepts et problèmes élaborés dans l’ouvrage de 1991.",
+    "236–238, 252–255"
+  ],
+  [
+    "route-transc-genesis",
+    "Route · Condition et genèse",
+    "Les trois principes déterminent l’Idée de manière interne ; l’actualisation doit être expliquée à partir de conditions génétiques et non d’un produit déjà donné.",
+    "218–228, 269–285"
+  ],
+  [
+    "route-difference",
+    "Route · Représentation et différence",
+    "Les rapports différentiels et la différence positive exigent une explication des identités et oppositions dérivées.",
+    "236–246, 261–268"
+  ],
+  [
+    "route-being-immanence",
+    "Route · Être et immanence",
+    "Le virtuel et l’actuel sont deux modalités du réel, non deux mondes séparés.",
+    "269–275"
+  ],
+  [
+    "route-image-thought",
+    "Route · Image de la pensée",
+    "Le problème et la question articulent la genèse de la pensée avec les exercices discordants des facultés.",
+    "247–258"
+  ],
+  [
+    "route-subject",
+    "Route · Sujet et préindividuel",
+    "La multiplicité préindividuelle et les dynamismes invitent à distinguer constitution de l’individu et propriétés d’un sujet déjà formé.",
+    "228, 269–285"
+  ],
+  [
+    "route-sense-event",
+    "Route · Sens, proposition et événement",
+    "La distribution des singularités et la permanence du problème éclairent le statut de l’événement idéel au-delà de sa proposition.",
+    "228, 245–260"
+  ],
+  [
+    "interlude-struct",
+    "Interlude · Structuralisme",
+    "Les trois conditions de la structure virtuelle et la perplication donnent un raccord spécifique avec la question du structuralisme.",
+    "236–243"
+  ],
+  [
+    "interlude-emp-rat",
+    "Interlude · Empirisme et rationalisme",
+    "Les déterminations internes du problème déplacent la frontière entre donné empirique et condition rationnelle.",
+    "220–225, 269–275"
+  ],
+  [
+    "interlude-analytic",
+    "Interlude · Philosophie analytique",
+    "Raccord comparatif : distinguer analyse de la forme des énoncés, conditions de résolubilité et statut extra-propositionnel du problème.",
+    "232–235, 252–255"
+  ]
+];
+  const drFourGloss=[
+  [
+    "Idée-problème",
+    "Une multiplicité réelle qui détermine ses cas de solution.",
+    "Les trois dimensions de la raison suffisante définissent les éléments de l’Idée, leurs rapports et les singularités. Le problème subsiste sans être une solution ni la copie de ses cas.",
+    "218–228, 236–238",
+    "Ne pas confondre Idée et représentation."
+  ],
+  [
+    "Problème",
+    "Structure objective, distincte de l’ignorance du sujet.",
+    "Sa détermination interne permet de comprendre les critères de résolution ; l’instance-question qui le suscite ne s’épuise pas dans une réponse.",
+    "218–221, 232–235, 252–255",
+    "Ne pas confondre avec difficulté provisoire."
+  ],
+  [
+    "Multiplicité",
+    "L’Idée est définie par ses relations constitutives, non par un dénombrement.",
+    "DR IV donne des critères de la structure virtuelle : éléments non préqualifiés, rapports réciproques et actualisation différenciée. Les variétés coexistent de façon distinctive.",
+    "236–243",
+    "Ne pas assimiler multiplicité bergsonienne et multiplicité différentielle."
+  ],
+  [
+    "Virtuel",
+    "Structure réelle sans être une forme actuelle.",
+    "Les rapports et singularités sont pleinement déterminés sur le plan problématique. L’actualisation crée des formes qui ne ressemblent pas à cette structure.",
+    "269–275",
+    "Virtuel n’est pas irréel."
+  ],
+  [
+    "Possible",
+    "La possibilité représentée et la virtualité ne se confondent pas.",
+    "Le possible est pensé selon les critères de ressemblance et limitation ; sa critique rejoint celle de Bergson sans nier l’utilité pratique de la prévision.",
+    "273–275",
+    "Ne pas réduire le possible à un synonyme de virtuel."
+  ],
+  [
+    "Actualisation",
+    "Production de formes nouvelles à partir d’une structure virtuelle.",
+    "Les intégrations locales et dynamismes spatio-temporels font différer la solution de son problème ; le chapitre V précise la médiation par l’individuation intensive.",
+    "270–284",
+    "Pas une simple réalisation d’un plan déjà visible."
+  ],
+  [
+    "Vice-diction",
+    "Procédé de détermination des multiplicités et des points remarquables.",
+    "Précision des corps d’adjonction et condensation des singularités distinguent l’important et l’ordinaire dans la constitution du problème, à rebours du primat de la contradiction.",
+    "245–246",
+    "Ne pas confondre avec négation ou réfutation."
+  ],
+  [
+    "Distinct-obscur / clair-confus",
+    "Distinction virtuelle et clarté actuelle ne coïncident pas.",
+    "La détermination différentielle d’une Idée peut rester obscure à la représentation consciente. L’inconscient différentiel ne se confond pas avec simple indétermination.",
+    "275",
+    "L’obscurité ne signifie pas absence de rigueur."
+  ],
+  [
+    "Différence",
+    "La relation différentielle est génétique et positive.",
+    "DR IV explique les oppositions et limitations par les conditions positives dont elles sont des effets ; les identités actuelles ne constituent pas le point de départ.",
+    "261–268",
+    "Positif n'est pas ici un jugement de valeur."
+  ],
+  [
+    "Répétition",
+    "La reprise de l’Idée concerne les relations et séries qui la constituent.",
+    "Le problème se répète selon la distribution du remarquable et de l’ordinaire plutôt que par reproduction du même cas actuel.",
+    "258–260",
+    "Distinguer répétition structurante et répétition matérielle."
+  ],
+  [
+    "Individuation",
+    "Le devenir de l’individu ne se réduit pas à la classification de formes.",
+    "Les dynamismes d’actualisation préparent la discussion du champ intensif qui commande la différenciation au chapitre V.",
+    "279–284",
+    "Ne pas assimiler individuation et spécification."
+  ],
+  [
+    "Transcendantal",
+    "La condition doit participer à l’intelligibilité de la genèse.",
+    "Deleuze reprend l’exigence kantienne en cherchant l’unité interne des trois moments de l’Idée, et non une adaptation extérieure de l’objet et du concept.",
+    "218–225",
+    "Ne pas confondre transcendantal et transcendant."
+  ],
+  [
+    "Différentiation / différenciation",
+    "Le t détermine le virtuel ; le c produit l’actuel.",
+    "La différentiation détermine les rapports différentiels et singularités du problème. La différenciation les actualise dans des qualités ou espèces et des parties étendues, sans reproduire une forme préalable. Le chapitre V distingue la médiation intensive par l'individuation.",
+    "270–284",
+    "Distinguer soigneusement les deux graphies ; la notion composée n’implique ni deux objets ni deux étapes chronologiques séparées."
+  ],
+  [
+    "Perplication",
+    "Coexistence distinctive des Idées et de leurs variétés.",
+    "Les variétés peuvent se pénétrer et coexister sans perdre leur différence ; l’Idée n’est donc ni une unité simple ni un agrégat.",
+    "242–243",
+    "Ce terme ne désigne pas une confusion ou une complication arbitraire."
+  ],
+  [
+    "Dramatisation",
+    "Les dynamismes spatio-temporels d’actualisation.",
+    "Ce sont les conditions et mouvements de formation qui déterminent les qualités et parties actuelles, en articulation avec l’individuation intensive approfondie au ch. V.",
+    "279–284",
+    "Pas une simple métaphore de la mise en scène."
+  ],
+  [
+    "Rapport différentiel",
+    "Relation dans laquelle les termes acquièrent leur détermination réciproque.",
+    "L’interprétation du calcul par Deleuze fournit un modèle de détermination génétique de l’Idée, distinct des relations entre objets préconstitués.",
+    "221–228",
+    "Cette notion philosophique ne remplace pas la définition mathématique d’une dérivée."
+  ],
+  [
+    "Singularité",
+    "Point remarquable qui organise la distribution du champ problématique.",
+    "Les valeurs des rapports déterminent le rôle des points singuliers et des prolongements ordinaires. La singularité préindividuelle n’est pas une propriété d’un individu déjà constitué.",
+    "226–228, 245–246",
+    "Ne pas confondre avec exception statistique ou individualité."
+  ]
+];
+  function drChapterFourPanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-four-unit="'+r[0]+'"><summary>IV.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
+    const table=i=>drOneTable(...drFourTables[i]);
+    const extras=['',table(1),table(2),table(3),'',table(4),table(5),table(6)];
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-four-link-group="'+prefix+'"><summary>'+label+' · '+drFourLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drFourLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-four-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const gloss=drFourGloss.map(r=>r[0]).filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-four-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
+    return '<section class="section-card" id="a1-dr-four" data-a1-dr-four><h3>Chapitre IV — Synthèse idéelle de la différence</h3><p class="bodytext">Comment une forme nouvelle se constitue-t-elle, sans préexister à sa genèse ? Deleuze distingue la structure réelle d’un problème, les rapports différentiels et les singularités qui la déterminent, puis les dynamismes qui produisent ses cas de solution. Le virtuel n’est ni irréel ni le possible déjà dessiné.</p><p class="bodytext">PUF, 1968, p. 218–285 : 43 repères structurants regroupés en huit mouvements Atlas. Les exemples et regroupements sont des outils de lecture, non des citations ni un découpage original. La confrontation avec Bergson déjà publiée demeure disponible. Les interprétations du calcul et de la biologie sont historiques et philosophiques, non des exposés scientifiques contemporains.</p><p>'+drJump('[data-a1-bergson-dr-idea]','Relire la confrontation Bergson : Idée et virtuel')+' </p>'+table(0)+'<div class="a1matrix-links">'+drFourGroups.map((r,i)=>drJump('#a1-dr-four-part-'+(i+1),r[0])).join('')+'</div>'+drFourGroups.map((r,i)=>'<div id="a1-dr-four-part-'+(i+1)+'" data-a1-dr-four-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drFourUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drFourLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-four-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR IV. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function reviseDRChapterFour(page,html){
+    const r=drFourLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" data-a1-dr-four-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition IV</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre IV dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    const w='Différence et répétition';
+    for(const [name,hook,definition,ref,guardrail] of drFourGloss){
+      const citation='PUF 1968, chap. IV, p. '+ref+'.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR IV','Genèse de l’Idée et actualisation.']],guardrail,sources:citation};
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
+    }
+  }
+
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
     const chapters=[
@@ -26024,11 +26992,11 @@
       ['I — La différence en elle-même','Penser la différence indépendamment de la représentation.','Lecture de passages structurants vérifiée',[['#a1-dr-one','Lire le chapitre'],[sec(2),'Guide · représentation'],[sec(3),'Univocité'],[sec(4),'Infini'],[sec(5),'Simulacre']]],
       ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-two','Lire le chapitre'],[sec(6),'Guide · temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
       ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Lecture de passages structurants vérifiée',[['#a1-dr-three','Lire le chapitre'],[sec(9),'Guide · Image dogmatique'],[sec(10),'Apprentissage']]],
-      ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Guide historique + confrontation Bergson',[[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
+      ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-four','Lire le chapitre'],[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
       ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Guide historique à approfondir',[[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
       ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -38084,7 +39052,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))))));
+    const revised=reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
