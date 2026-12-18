@@ -2209,6 +2209,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
     }
     if(route==='work-dr'){
+      // V10.206 : plan publié distinct du LOCK, ouverture et renvois.
+      const originalMap=page.locator('[data-a1-dr-original-map]');
+      assert.equal(await originalMap.count(),1);
+      assert.equal(await originalMap.locator('[data-a1-dr-chapter]').count(),8);
+      assert.equal(await page.locator('#a1-lock-work-dr tbody tr').count(),9);
+      const opening=page.locator('[data-a1-dr-opening]');
+      assert.equal(await opening.count(),1);
+      assert.equal(await opening.locator('[data-a1-dr-opening-unit]').count(),18);
+      assert.equal(await opening.locator('[data-a1-dr-opening-lab]').count(),6);
+      assert.equal(await opening.locator('table').count(),1);
+      assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-dr-target]')].every(b=>!!document.querySelector(b.dataset.a1DrTarget))));
+      await originalMap.locator('[data-a1-dr-chapter="1"] button').click();
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-intro');
+      const sign=opening.locator('[data-a1-dr-opening-unit="Int.13"]');
+      await sign.locator(':scope > summary').click();
+      assert.match(await sign.innerText(),/nageur/);
+      assert.equal(await sign.locator('a').getAttribute('href'),'https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=39');
+      const lab=opening.locator('[data-a1-dr-opening-lab="4"]');
+      await lab.locator(':scope > summary').click();
+      assert.match(await lab.innerText(),/Correction/);
+      await opening.getByRole('button',{name:'Retour au plan du livre'}).click();
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-original-map');
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
       assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);
