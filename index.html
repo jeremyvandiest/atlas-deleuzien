@@ -5831,7 +5831,7 @@ function glossary(termName=''){
 function glossFullItem(name,open=false){
   const r=getConceptRecord(name), regimes=r.regimes, authors=r.authors;
   const authorCount=authors.length||1, multi=authors.length>=2;
-  const regimeHtml=Object.entries(regimes).map(([work,c])=>{const author=GLOSS_CONTEXT_AUTHORS[work];return `<div class="gloss-section regime-block"><div class="regime-heading"><h4>${esc(work)}</h4>${author?`<span class="regime-author">${esc(author)}</span>`:''}</div><div class="gloss-definition"><b>${esc(c.hook||'')}</b><br>${esc(c.definition||'')}</div><div class="gloss-source">Repères · ${esc(c.sources||'')}</div></div>`}).join('');
+  const regimeHtml=Object.entries(regimes).map(([work,c])=>{const author=GLOSS_CONTEXT_AUTHORS[work];return `<div class="gloss-section regime-block"><div class="regime-heading"><h4>${esc(work)}</h4>${author?`<span class="regime-author">${esc(author)}</span>`:''}</div>${(work==='Différence et répétition'&&window.atlas1DRGlossMarkup?.(name))||`<div class="gloss-definition"><b>${esc(c.hook||'')}</b><br>${esc(c.definition||'')}</div><div class="gloss-source">Repères · ${esc(c.sources||'')}</div>`}</div>`}).join('');
   const authorBadge=multi?`<span class="multi-author-badge">${authorCount} auteurs · ${authors.map(esc).join(' · ')}</span>`:'';
   const searchText=normalizeAtlasSearch(name+' '+r.hook+' '+r.definition+' '+authors.join(' ')+' '+Object.entries(regimes).map(([w,x])=>w+' '+(x.hook||'')+' '+(x.definition||'')).join(' '));
   return `<article class="glossary-item ${open?'open':''}" data-author-count="${authorCount}" data-search="${esc(searchText)}" data-name="${esc(normalizeAtlasSearch(name))}">
