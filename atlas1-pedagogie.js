@@ -41363,16 +41363,16 @@
     if(page==='work-lds'){
       // L'auto-liaison des termes peut insérer un bouton dans le titre ; ancrer sur le préfixe stable.
       const idx=html.indexOf('<section class="section-card"><h3>2. ');
-      if(idx>=0)return html.slice(0,idx)+ldsDepthPanel(1)+ldsDepthPanel(2)+html.slice(idx);
-      return html.replace('</main>',ldsDepthPanel(1)+ldsDepthPanel(2)+'</main>');
+      if(idx>=0)return html.slice(0,idx)+Object.keys(LDS_DEPTH_META).map(Number).map(ldsDepthPanel).join('')+html.slice(idx);
+      return html.replace('</main>',Object.keys(LDS_DEPTH_META).map(Number).map(ldsDepthPanel).join('')+'</main>');
     }
     const cards=ldsDepthBacklinks(page);
     return cards?html.replace('</main>',cards+'</main>'):html;
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
     const work='Logique du sens';
-    for(const [name,hook,definition,ref] of LDS_DEPTH_GLOSS){
-      const citation='Minuit 1969, séries 1–2, p. '+ref+'.';
+    for(const [name,hook,definition,ref,n] of LDS_DEPTH_GLOSS){
+      const citation='Minuit 1969, série '+n+', p. '+ref+'.';
       const prev=GLOSS_CONTEXTS[name]?.[work];
       if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[],connections:[],guardrail:'Lire ce terme dans son contexte précis.',sources:citation};
       addGlossContext(name,work,prev?{...prev,definition:prev.definition+' '+definition,sources:prev.sources+' · '+citation}:{hook,definition,sources:citation});

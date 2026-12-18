@@ -3343,7 +3343,7 @@ const LDS_PREFACE=[
   ]
 ];
 function ldsPrefacePanel(){return '<section class="section-card" id="a1-lds-preface" data-a1-lds-preface><h3 id="a1-lds-preface-title">Avant-propos — De Lewis Carroll aux Stoïciens</h3><p class="bodytext">Minuit, 1969, p. 7–8. Cinq repères de lecture structurante (reformulations Atlas). Le livre lie son dispositif de séries à une théorie du sens et du paradoxe, et annonce la fonction des cinq appendices.</p>'+LDS_PREFACE.map((r,i)=>'<details class="a1kant-extra" data-a1-lds-preface-unit="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Argument.</b> '+esc(r[2])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+esc(r[3])+'</p><p class="bodytext">'+ldsSourceLink(r[1])+'</p></details>').join('')+'<details class="a1kant-extra" data-a1-lds-preface-lab><summary>Atelier · Pourquoi écrire en séries ?</summary><p class="bodytext"><b>Question.</b> En quoi un livre qui organise des problèmes et des renvois entre paradoxes diffère-t-il d’un dictionnaire de termes philosophiques ?</p><p class="bodytext"><b>Correction.</b> Un dictionnaire peut isoler la signification d’un terme. Ici, une série fait surgir un problème qui oblige à passer à d’autres séries, parfois non consécutives ; les figures littéraires et philosophiques prennent leur fonction dans ce réseau. Le plan est un outil de travail, non une division de la pensée en trente-quatre doctrines.</p></details><div class="a1matrix-links">'+ldsLocalJump('a1-lds-block-1','Lire les premières séries')+ldsLocalJump('a1-lds-appendices','Retrouver les appendices')+'</div></section>';}
-function ldsSeriesBlock(b){return `<div class="lds-block" id="a1-lds-block-${b.items[0][0]}" data-a1-lds-block="${b.items[0][0]}"><div class="lds-block-head"><b>${esc(b.title)}</b><span>${esc(b.range)}</span></div><div class="lds-series-grid">${b.items.map(x=>`<div class="lds-series" id="a1-lds-series-${x[0]}" data-a1-lds-series="${x[0]}" data-a1-lds-page="${LDS_PRINT_PAGES[x[0]]}"><div class="num">Série ${x[0]}</div><h4>${esc(x[1])}</h4><div class="q">${esc(x[2])}</div><p>${esc(x[3])}</p><p>${ldsSourceLink(LDS_PRINT_PAGES[x[0]])}</p>${x[0]<=2?ldsLocalJump('a1-lds-depth-'+x[0],'Lire les arguments'): ''}</div>`).join('')}</div>${b.bridge?`<div class="lds-block-bridge"><b>Pourquoi poursuivre :</b> ${esc(b.bridge)}</div>`:''}</div>`}
+function ldsSeriesBlock(b){return `<div class="lds-block" id="a1-lds-block-${b.items[0][0]}" data-a1-lds-block="${b.items[0][0]}"><div class="lds-block-head"><b>${esc(b.title)}</b><span>${esc(b.range)}</span></div><div class="lds-series-grid">${b.items.map(x=>`<div class="lds-series" id="a1-lds-series-${x[0]}" data-a1-lds-series="${x[0]}" data-a1-lds-page="${LDS_PRINT_PAGES[x[0]]}"><div class="num">Série ${x[0]}</div><h4>${esc(x[1])}</h4><div class="q">${esc(x[2])}</div><p>${esc(x[3])}</p><p>${ldsSourceLink(LDS_PRINT_PAGES[x[0]])}</p>${LDS_DEPTH_META[x[0]]?ldsLocalJump('a1-lds-depth-'+x[0],'Lire les arguments'): ''}</div>`).join('')}</div>${b.bridge?`<div class="lds-block-bridge"><b>Pourquoi poursuivre :</b> ${esc(b.bridge)}</div>`:''}</div>`}
 
 const LDS_DEPTH_UNITS={
   "1": [
@@ -3481,6 +3481,178 @@ const LDS_DEPTH_UNITS={
       "Avec Sylvie et Bruno, l’image d’une bande dont les faces communiquent donne une manière de penser le déplacement de part et d’autre d’une frontière sans devoir rechercher un fond caché. La série s’achève sur le problème de l’expression de l’événement.",
       "C’est une analogie topologique, non une preuve mathématique de l’ontologie. La série 3 pose explicitement la question de la proposition."
     ]
+  ],
+  "3": [
+    [
+      22,
+      "Pourquoi passer de l’événement à la proposition ?",
+      "Que l’on observe une plante ou que l’on en parle, il faut distinguer son état physique de ce que l’on peut dire qu’il lui arrive. La distinction établie dans les deux premières séries appelle donc une analyse du langage capable d’exprimer cet événement.",
+      "Il ne s’agit pas de rechercher un mot secret derrière les mots ordinaires."
+    ],
+    [
+      22,
+      "Désigner : viser ce dont on parle",
+      "Si je dis que le train est arrivé, la désignation rapporte ma phrase à un train et à sa situation effective. Je peux vérifier la présence du train. Le critère de cette relation est la vérité ou la fausseté de l’affirmation.",
+      "Une phrase peut être compréhensible même si ce qu’elle affirme n’a pas eu lieu."
+    ],
+    [
+      23,
+      "Indicateurs et noms propres",
+      "Le mot ici ne renvoie pas toujours au même lieu. Son emploi fonctionne avec une circonstance singulière. Un nom propre occupe également une fonction singulière dans la désignation. L’analyse grammaticale doit donc distinguer ces termes des concepts généraux.",
+      "Les usages de Benveniste sont mobilisés dans une construction philosophique propre à Deleuze."
+    ],
+    [
+      23,
+      "Manifester : qui prend en charge la parole ?",
+      "Une annonce d’arrivée peut exprimer l’attente, la confiance ou l’inquiétude de celui qui parle. Le rapport de la proposition à la personne ne se confond pas avec le rapport au train. Deleuze le pense par le désir et la croyance, en s’appuyant sur Hume.",
+      "La manifestation est plus qu’un ton émotionnel : elle concerne la prise en charge et les inférences de celui qui parle."
+    ],
+    [
+      24,
+      "Vérité et véracité",
+      "Une personne sincère peut donner un renseignement erroné ; une personne peut aussi dire quelque chose de vrai dans une intention trompeuse. Cette distinction permet d'isoler le rapport personnel à la parole du rapport objectif à l’état de choses.",
+      "La véracité ne garantit pas la vérité factuelle ; Deleuze mobilise ici le Cogito sur un plan logique."
+    ],
+    [
+      24,
+      "Signifier : mettre les propositions en relation",
+      "Si une réservation est valide, l’accès est possible ; une réservation précise est valide ; on en déduit une possibilité d’accès. La signification mobilise les concepts ainsi que les conditions sous lesquelles des conséquences peuvent en être tirées.",
+      "Une inférence correctement construite ne garantit pas, à elle seule, la vérité effective de ses prémisses."
+    ],
+    [
+      25,
+      "Conditions de vérité et erreur",
+      "Un scénario peut être intelligible et néanmoins ne pas correspondre à ce qui se produit. La signification définit un cadre de conditions ; la désignation permet de confronter la proposition à l’état de choses.",
+      "Ne pas assimiler sans examen les usages d’absurde et de non-sens : les séries 5 et 11 leur donneront des fonctions plus précises."
+    ],
+    [
+      26,
+      "Parole et langue : deux ordres de priorité",
+      "Dans l'acte de parler, le locuteur mobilise des significations qu’il ne développe pas nécessairement. Dans l’analyse de la langue, les rapports conceptuels sont une condition de ce qu’il peut affirmer. Des relations différentes deviennent ainsi premières selon le point de vue.",
+      "Ne pas transformer ces deux priorités en un récit chronologique de l’acquisition du langage. Le recours de Deleuze à Benveniste reste distinct du système de Saussure."
+    ],
+    [
+      27,
+      "La tortue et la difficulté de conclure",
+      "Supposons que j’accorde deux prémisses et que l’on ajoute encore une proposition disant que la conclusion en découle. Si cette nouvelle phrase doit à son tour faire partie des prémisses, on peut exiger encore une autorisation de conclure. La régression porte sur le passage à l’inférence, pas sur la longueur d’un raisonnement.",
+      "Il ne s'agit pas de nier la validité du modus ponens. Le dialogue de Carroll (Mind, 1895, p. 278–280) permet de distinguer règle d’inférence et prémisse."
+    ],
+    [
+      27,
+      "Un cercle de dépendance",
+      "La désignation suppose une parole située ; la parole mobilise des concepts ; le rapport entre concepts exige des conditions permettant de poser effectivement une conclusion. Chacun de ces rapports peut éclairer les autres sans se suffire comme premier fondement.",
+      "Le cercle ne signifie pas que les trois dimensions seraient illusoires ; il ouvre la recherche d’un principe génétique."
+    ],
+    [
+      28,
+      "Pourquoi le sens n’est pas le vrai",
+      "Je peux identifier de quoi il est question dans une annonce erronée. Avant de vérifier ce qu'elle affirme, je dois comprendre ce qu'elle exprime. La vérification ne produit donc pas à elle seule ce que je comprends.",
+      "La vérité appartient à un rapport de la proposition et ne s’identifie pas à l’intelligibilité de l’événement exprimé."
+    ],
+    [
+      29,
+      "Pourquoi le sens n’est pas l’intention du locuteur",
+      "Un mot ne change pas automatiquement de sens par une décision privée. L’expression dépend de rapports conceptuels et linguistiques qui dépassent les désirs individuels. L'instabilité du Je chez Carroll rend cette limite sensible.",
+      "Ne pas nier la possibilité de produire de nouveaux usages ou d’inventer des mots."
+    ],
+    [
+      30,
+      "D’une condition possible à une genèse réelle",
+      "Expliquer les conditions auxquelles une phrase serait vraie ne dit pas nécessairement comment les rapports qui rendent possible cette phrase sont constitués. Deleuze cherche une condition qui ne soit pas calquée exclusivement sur son résultat.",
+      "Rapprocher de Différence et répétition III et IV ; le problème ne se réduit ni à la logique transcendantale de Kant ni à une théorie psychologique de l’origine des idées."
+    ],
+    [
+      30,
+      "Une quatrième dimension en litige",
+      "Deleuze construit une généalogie de la distinction entre exprimé et chose, passant par les Stoïciens, des penseurs médiévaux de l’école d’Ockham puis Meinong. Il ne présente pas une chaîne uniforme de disciples et ne suppose pas que tous emploient le même vocabulaire.",
+      "La mention de ces traditions fait partie de l’argument ; elle ne remplace pas l’examen de leurs corpus historiques."
+    ],
+    [
+      31,
+      "Neutralité et objectité de l’exprimé",
+      "Ce qui est exprimé par la phrase ne devient pas un objet qu’on pourrait placer à côté du train ou à l’intérieur de la conscience de celui qui parle. La neutralité renvoie à son statut spécifique, non à une absence d’importance.",
+      "La série 5 approfondira ce paradoxe de neutralité ; ne pas anticiper ses résultats comme déjà démontrés."
+    ],
+    [
+      32,
+      "Husserl : le noème comme repère",
+      "Deux descriptions peuvent viser un même objet en le présentant selon des modes différents. Deleuze rapproche le noème husserlien de ce qui est exprimé, tout en reconstruisant ce rapprochement à partir de sa théorie stoïcienne de l’événement.",
+      "Les interprétations du noème chez Husserl sont discutées ; le rapprocher du Sinn de Frege n’établit pas l’identité de leurs doctrines."
+    ],
+    [
+      33,
+      "Attribut de la chose et prédicat de la phrase",
+      "Distinguer ce qu’une phrase attribue grammaticalement à son sujet, la qualité constatée de la chose et ce qu’il lui arrive, par exemple fleurir. L’événement n’est pas un adjectif devenu une deuxième propriété physique.",
+      "L’exemple grammatical oriente la distinction mais ne dispense pas de l’analyse des deux dimensions de la proposition."
+    ],
+    [
+      34,
+      "Deux faces de la même frontière",
+      "Le sens n’est pas indépendant de l’expression, mais il n’est pas non plus le son ou l’inscription matérielle de la phrase. Il concerne ce dont il y a événement sans être un état supplémentaire de la chose.",
+      "Ne pas interpréter la frontière comme un troisième monde placé entre des mots et des objets."
+    ],
+    [
+      35,
+      "Le travail logique et littéraire de Carroll",
+      "Les fictions de Carroll rendent perceptibles les décalages de sens que les raisonnements logiques rencontrent sous forme de difficultés. Les deux activités du même auteur permettent à Deleuze d’éprouver autrement le statut de l’exprimé.",
+      "Ne pas réduire l’œuvre littéraire à une collection d’erreurs de logique, ni la logique à une simple annexe de ses récits."
+    ]
+  ],
+  "4": [
+    [
+      36,
+      "Manger et parler : deux opérations",
+      "Une pomme peut être transformée physiquement en étant consommée. Dire que la pomme mûrit, en revanche, permet d’exprimer ce qui lui arrive. Cette comparaison rend sensible la différence entre les interactions corporelles et le rapport d’expression.",
+      "Parler engage lui aussi un corps ; la distinction ne sépare pas physiquement deux mondes."
+    ],
+    [
+      36,
+      "Le langage mis à l’épreuve dans les récits",
+      "Les situations alimentaires chez Carroll mêlent embarras de la conversation et menace de confusion entre un récit et ce dont il est question. Deleuze les lit comme des variations sur le rapport des corps et du langage.",
+      "Le contraste littéraire n’est pas un diagnostic ni une valorisation de conduites alimentaires pathologiques."
+    ],
+    [
+      37,
+      "La frontière ne fusionne pas les termes",
+      "L’événement peut être dit de la chose sans que la parole devienne la chose. C’est la différence articulée des deux faces qui intéresse Deleuze, plutôt que leur séparation absolue.",
+      "Ne pas rabattre cette construction sur le dualisme de deux substances."
+    ],
+    [
+      37,
+      "Une différence interne de chaque côté",
+      "La chose possède des déterminations physiques et se trouve prise dans des événements exprimables. La proposition peut rapporter à des déterminations et exprimer les événements. Le partage ne se réduit donc pas à une opposition entre l'ensemble des choses et l'ensemble des mots.",
+      "La dualité se réfléchit des deux côtés de la relation."
+    ],
+    [
+      38,
+      "Le rôle de l’impénétrabilité",
+      "La figure de Humpty Dumpty, placée sur un bord, permet de penser la résistance de l’exprimé à une assimilation matérielle. Un événement n’est pas ingéré, dissous ni mélangé comme un corps.",
+      "Il s’agit d’un usage conceptuel de la figure littéraire ; pas d’une propriété physique mystérieuse du sens."
+    ],
+    [
+      38,
+      "Au-delà d’une typologie des mots",
+      "Un verbe peut orienter notre attention vers une transformation ; un adjectif peut orienter vers une détermination. Toutefois, Deleuze abandonne une répartition rigide du vocabulaire au profit de deux fonctions qui concernent la proposition elle-même.",
+      "Toute expression d’événement ne se réduit pas à repérer mécaniquement un verbe."
+    ],
+    [
+      39,
+      "Les deux usages du démonstratif",
+      "Dans un échange, le mot cela peut viser un objet à montrer ou reprendre ce que quelqu’un vient de dire. Le malentendu entre ces usages permet à Deleuze de mettre en scène la différence entre désignation et expression.",
+      "Le même terme grammatical peut remplir des fonctions différentes ; la distinction porte sur les dimensions de la proposition."
+    ],
+    [
+      39,
+      "Deux séries hétérogènes",
+      "Les récits et poèmes carrolliens peuvent entrecroiser le registre des objets et instruments avec celui des annonces, messages, espoirs et événements. Il faut suivre leurs relations sans rabattre le second sur un catalogue d’objets.",
+      "La série 6 étudiera explicitement les conditions de communication entre séries."
+    ],
+    [
+      40,
+      "Ce qui rend nécessaire une nouvelle série",
+      "Le rapport entre les deux côtés ne suffit pas à décrire le sens dans son régime propre. Ayant dégagé la frontière, il faut examiner les paradoxes que rencontre le sens lorsqu’il est pris lui-même pour objet de pensée.",
+      "La série 5 s’ouvrira sur le problème de la régression du sens ; la transition n’est pas une réponse anticipée."
+    ]
   ]
 };
 const LDS_DEPTH_LABS={
@@ -3516,6 +3688,45 @@ const LDS_DEPTH_LABS={
       "Cause ou quasi-cause ?",
       "Pourquoi la relation entre deux événements exprimés n’est-elle pas du même ordre que l’interaction entre deux corps ?",
       "Les événements, pris comme effets, ne sont pas de nouveaux agents physiques. Leurs relations peuvent avoir une organisation propre, mais leurs effectuations corporelles ont des conditions réelles. La série 14 approfondira ce que Deleuze appelle double causalité."
+    ]
+  ],
+  "3": [
+    [
+      "Quatre questions, une même phrase",
+      "Le train de midi arrive à quai. Distingue ce qui est désigné, ce qui concerne le locuteur, les liens d’implication et l’événement exprimé.",
+      "Désignation : vérifier de quel train il s’agit et sa présence. Manifestation : le locuteur l’affirme en engageant sa croyance. Signification : la phrase acquiert sa portée au sein de relations conceptuelles, par exemple avec les conditions de ce qu’est une arrivée. Sens : l’événement d’arriver, qui ne se confond avec aucun des trois rapports."
+    ],
+    [
+      "Erreur ou tromperie ?",
+      "Une annonce est donnée de bonne foi, mais le train n’est pas arrivé. Quelles dimensions changent ?",
+      "La désignation échoue ; la sincérité de celui qui annonce peut rester intacte. La manifestation ne se réduit pas à la vérification de l’état de choses."
+    ],
+    [
+      "La tortue exige une prémisse supplémentaire",
+      "A : Si une entrée est valide, l’accès est permis. B : cette entrée est valide. La tortue refuse d’admettre la conclusion, sauf si l’on ajoute que la conclusion découle de A et B. Pourquoi l’ajout ne résout-il pas son objection ?",
+      "Si cette règle est encore traitée comme une prémisse supplémentaire, la tortue pourra exiger une nouvelle autorisation de conclure à partir de A, B et de cette troisième proposition. Le problème est la confusion entre admettre une proposition et appliquer une règle d’inférence."
+    ],
+    [
+      "Même objet, même sens ?",
+      "Deux personnes parlent de Vénus, l’une comme corps visible avant le lever du soleil, l’autre comme corps visible après le coucher. Est-ce nécessairement deux objets ?",
+      "Non : le référent peut être identique tandis que les modes de présentation divergent. Cet exemple classique permet une comparaison avec Frege et Husserl, mais la quatrième dimension deleuzienne est élaborée comme événement, non comme simple équivalence entre leurs concepts."
+    ]
+  ],
+  "4": [
+    [
+      "Du corps à la parole",
+      "Distingue manger une pomme, parler d’une pomme et exprimer qu’elle mûrit.",
+      "Manger transforme effectivement des corps ; parler de la pomme mobilise un rapport de désignation ; exprimer mûrir fait apparaître le changement comme événement. L’expression n’est pas une ingestion de la chose."
+    ],
+    [
+      "Deux fonctions de cela",
+      "Compare « Passe-moi cela », en montrant un objet, et « Cela m’étonne », en réponse à l’annonce d’un départ.",
+      "Dans le premier cas, le terme sert à désigner l’objet. Dans le second, il reprend ce qui a été exprimé. Le démonstratif seul ne détermine pas quelle dimension fonctionne."
+    ],
+    [
+      "Faut-il isoler les verbes ?",
+      "Si une phrase contient un verbe, suffit-il de repérer ce verbe pour analyser le sens ?",
+      "Non. Le contraste entre sortes de mots est un moment de l’argument ; la distinction décisive passe entre les rapports que la proposition entretient avec ce qu’elle désigne et ce qu’elle exprime."
     ]
   ]
 };
@@ -3595,6 +3806,115 @@ const LDS_DEPTH_TABLES={
           "Suite de l’œuvre",
           "Série 14 : double causalité",
           "Appendice II : Lucrèce et le simulacre"
+        ]
+      ]
+    }
+  ],
+  "3": [
+    {
+      "title": "Quatre dimensions d’une proposition",
+      "headers": [
+        "Dimension",
+        "Question de lecture",
+        "Ne pas confondre avec"
+      ],
+      "rows": [
+        [
+          "Désignation",
+          "À quelle situation la phrase se rapporte-t-elle ?",
+          "Comprendre sans vérifier"
+        ],
+        [
+          "Manifestation",
+          "Qui affirme, avec quelle croyance ou quel désir ?",
+          "Vérité objective"
+        ],
+        [
+          "Signification",
+          "Dans quelles relations conceptuelles et implications la phrase entre-t-elle ?",
+          "La vérité constatée"
+        ],
+        [
+          "Sens",
+          "Qu’est-ce qui est exprimé comme événement ?",
+          "Les mots, le référent, l’intention privée ou la seule condition conceptuelle"
+        ]
+      ]
+    },
+    {
+      "title": "La tentation du cercle",
+      "headers": [
+        "Priorité proposée",
+        "Ce qu’elle explique",
+        "Limite"
+      ],
+      "rows": [
+        [
+          "Manifestation",
+          "La parole est prise en charge",
+          "Les concepts ne sont pas inventés chaque fois par le sujet"
+        ],
+        [
+          "Signification",
+          "La conclusion et ses conditions",
+          "Les prémisses vraies et l’assertion ne sont pas produites par la seule implication"
+        ],
+        [
+          "Désignation",
+          "L’état de choses effectivement visé",
+          "Pour identifier le désigné, il faut déjà comprendre"
+        ]
+      ]
+    },
+    {
+      "title": "Ne pas fabriquer une doctrine commune",
+      "headers": [
+        "Repère",
+        "Question distincte",
+        "Précaution"
+      ],
+      "rows": [
+        [
+          "Frege",
+          "Sens et référence dans l’analyse des expressions",
+          "Comparaison externe, pas attribution de cette distinction à LDS"
+        ],
+        [
+          "Husserl",
+          "Corrélat intentionnel, modes de présentation",
+          "Le statut du noème fait débat"
+        ],
+        [
+          "Deleuze",
+          "Exprimé-événement et genèse des rapports de la proposition",
+          "Ce n’est ni le seul référent ni le seul mode de présentation"
+        ]
+      ]
+    }
+  ],
+  "4": [
+    {
+      "title": "Le déplacement des dualités",
+      "headers": [
+        "Niveau",
+        "Premier côté",
+        "Autre côté"
+      ],
+      "rows": [
+        [
+          "Ontologique",
+          "Corps et processus",
+          "Événements incorporels"
+        ],
+        [
+          "Langage et corps",
+          "Mélanges et interactions",
+          "Parole exprimant l’événement"
+        ],
+        [
+          "À l’intérieur de la proposition",
+          "Désigner une situation",
+          "Exprimer un sens"
         ]
       ]
     }
@@ -3705,6 +4025,153 @@ const LDS_DEPTH_LINKS=[
     "Différence et répétition",
     "DR étudie les synthèses constitutives du temps et l’événement idéal ; LDS distingue les registres de l’événement et du changement corporel. La question du temps se redéploie.",
     "13–14"
+  ],
+  [
+    3,
+    "author-hume",
+    "David Hume",
+    "La référence à l’inférence et à la croyance renouvelle le problème de l’association étudié dans Empirisme et subjectivité.",
+    "23"
+  ],
+  [
+    3,
+    "work-es",
+    "Empirisme et subjectivité",
+    "Comparer la genèse de la croyance à la manière dont la manifestation est distinguée de la désignation.",
+    "23"
+  ],
+  [
+    3,
+    "author-descartes",
+    "René Descartes",
+    "Le Cogito est mobilisé pour éclairer la priorité de la manifestation dans un ordre déterminé ; ne pas réduire toute la philosophie cartésienne à cette fonction.",
+    "24–25"
+  ],
+  [
+    3,
+    "author-benveniste",
+    "Émile Benveniste",
+    "Les indices linguistiques et la distinction des rapports entre langue et parole participent à une construction des dimensions de la proposition.",
+    "22–26"
+  ],
+  [
+    3,
+    "author-saussure",
+    "Ferdinand de Saussure",
+    "La distinction langue/parole est un repère de contexte, ici réemployé pour poser deux ordres de priorité ; ne pas confondre en bloc Saussure et Benveniste.",
+    "25–26"
+  ],
+  [
+    3,
+    "author-carroll",
+    "Lewis Carroll",
+    "Le dialogue d’Achille et de la tortue met en crise la réduction de l’inférence à l’ajout de prémisses. La fiction fait apparaître la dimension du sens autrement.",
+    "27, 35"
+  ],
+  [
+    3,
+    "author-husserl",
+    "Edmund Husserl",
+    "La lecture deleuzienne du noème distingue l’objet physique, les actes et le corrélat intentionnel ; les divergences d’interprétation du noème demeurent.",
+    "32–33"
+  ],
+  [
+    3,
+    "author-lautman",
+    "Albert Lautman",
+    "La note 10 prend appui sur la description de l’anneau de Möbius pour figurer le déploiement du cercle de la proposition.",
+    "31–32"
+  ],
+  [
+    3,
+    "author-kant",
+    "Immanuel Kant",
+    "La critique d’une condition qui reproduit la forme du conditionné concerne la stratégie génétique de Deleuze ; elle ne vaut pas une réfutation sommaire de toute la Critique.",
+    "29–30"
+  ],
+  [
+    3,
+    "author-stoiciens",
+    "Stoïciens",
+    "Les exprimables fournissent à Deleuze une lignée de la quatrième dimension : distinguer ce qu’une proposition dit du corps ou des traces mentales.",
+    "30–31"
+  ],
+  [
+    3,
+    "work-dr",
+    "Différence et répétition",
+    "Le problème du rapport de condition à conditionné rejoint la recherche de conditions génétiques réelles ; la série 3 le déplace dans l’analyse de la proposition.",
+    "29–30"
+  ],
+  [
+    3,
+    "route-transc-genesis",
+    "Condition transcendantale → genèse",
+    "L’ordre des relations propositionnelles impose la recherche d’une condition distincte de la forme de ce qu’elle rend possible.",
+    "29–31"
+  ],
+  [
+    3,
+    "route-sense-event",
+    "Sens / proposition → événement",
+    "Déterminer les quatre rapports sans rabattre le sens sur la référence, la croyance ou la signification ; le double statut prépare la série 4.",
+    "22–35"
+  ],
+  [
+    3,
+    "interlude-phenom",
+    "Phénoménologie",
+    "Husserl sert de point de transition vers une pensée de l’exprimé ; ne pas effacer l’intentionnalité husserlienne ou les controverses sur le noème.",
+    "32–33"
+  ],
+  [
+    3,
+    "interlude-analytic",
+    "Philosophie analytique",
+    "Carroll, Russell et Meinong sont convoqués différemment ; Frege offre un rapprochement externe autour du mode de présentation, pas une identification au sens-événement.",
+    "27–33"
+  ],
+  [
+    4,
+    "author-carroll",
+    "Lewis Carroll",
+    "Les scènes de repas, les usages du démonstratif et les poèmes permettent à Deleuze de dégager deux séries à partir du fonctionnement des récits.",
+    "36–40"
+  ],
+  [
+    4,
+    "author-platon",
+    "Platon",
+    "Le Cratyle est à nouveau évoqué, mais les sortes de noms ne suffisent plus : la distinction concerne désormais les dimensions de la proposition.",
+    "38"
+  ],
+  [
+    4,
+    "author-stoiciens",
+    "Stoïciens",
+    "La différence entre interactions des corps et exprimables se prolonge dans les deux dimensions de la proposition.",
+    "36–38"
+  ],
+  [
+    4,
+    "author-artaud",
+    "Antonin Artaud",
+    "Raccord anticipateur vers la série 13 : dans LDS, le contraste de la surface et de la profondeur sera repris avec Artaud. Aucune identité entre le régime de Carroll et celui d’Artaud ne doit être présumée.",
+    "36–37"
+  ],
+  [
+    4,
+    "route-sense-event",
+    "Sens / proposition → événement",
+    "Le sens articule corps et langage sans les fusionner ; la distinction se retrouve au sein de chaque proposition.",
+    "37–39"
+  ],
+  [
+    4,
+    "interlude-struct",
+    "Structuralisme",
+    "Les deux séries de la fin annoncent le problème de leurs rapports, développé dans les séries 6–8 ; ne pas les lire d’emblée comme un modèle structural entièrement constitué.",
+    "39–40"
   ]
 ];
 const LDS_DEPTH_GLOSS=[
@@ -3791,8 +4258,153 @@ const LDS_DEPTH_GLOSS=[
     "Les séries 1–2 travaillent les rapports entre variation, attribution d’identité et seuils linguistiques. L’analyse du sens et du non-sens se poursuit dans les séries suivantes.",
     "9–12, 18",
     1
+  ],
+  [
+    "Désignation",
+    "Le rapport d’une proposition à ce dont elle parle.",
+    "La vérification de ce rapport porte sur l’état de choses : une phrase peut avoir un sens sans être effectivement vérifiée.",
+    "22–23, 28",
+    3
+  ],
+  [
+    "Manifestation",
+    "Le rapport de la proposition au locuteur qui s’exprime.",
+    "Chez Deleuze, ce rapport concerne notamment les croyances et les désirs ; sa priorité est relative à l’ordre de la parole.",
+    "23–26",
+    3
+  ],
+  [
+    "Signification",
+    "L’ordre des relations conceptuelles et implications.",
+    "Une condition sous laquelle la proposition serait vraie n’est ni sa vérité effective ni son sens comme événement.",
+    "24–30",
+    3
+  ],
+  [
+    "Sens",
+    "Ce qui est exprimé et attribuable à ce qui arrive.",
+    "Le sens est irréductible aux trois relations de désignation, manifestation et signification. Il n’est pas détachable de l’expression, sans être identique à la phrase ou à son référent.",
+    "27–35",
+    3
+  ],
+  [
+    "Expression",
+    "Rapport par lequel une proposition fait apparaître un exprimé.",
+    "Ici l’expression ne se réduit ni à la prise de parole subjective ni au rapport de désignation. Son régime dans Logique du sens doit être distingué de l’expression spinoziste et leibnizienne.",
+    "32–35",
+    3
+  ],
+  [
+    "Noème",
+    "Corrélat intentionnel, dans la phénoménologie de Husserl.",
+    "Deleuze le rapproche de l’exprimé en distinguant objet, vécu et corrélat objectif. Les interprétations de Husserl et le rapport éventuel au sens de Frege font débat.",
+    "32–33",
+    3
+  ],
+  [
+    "Proposition",
+    "Lieu de rapports logiques distincts chez Deleuze.",
+    "Distinguer ce qu’elle vise, qui l’énonce, ses rapports conceptuels et l’événement qu’elle exprime.",
+    "22–35",
+    3
+  ],
+  [
+    "Implication",
+    "Relation de dépendance entre propositions.",
+    "Le paradoxe de Carroll révèle le problème posé quand on traite l’application d’une règle d’inférence comme une proposition supplémentaire à accepter.",
+    "24–27",
+    3
+  ],
+  [
+    "Condition de vérité",
+    "Conditions sous lesquelles une affirmation pourrait être vraie.",
+    "L’objection de Deleuze exige une genèse qui ne se borne pas à reproduire la forme du résultat. La condition de vérité n’est ni ce qui vérifie effectivement la phrase ni à elle seule une genèse du sens.",
+    "25, 29–30",
+    3
+  ],
+  [
+    "Extra-être",
+    "Statut de l’exprimé qui n’est pas un être corporel ou mental.",
+    "Le sens ne se transforme pas en une chose indépendante de la phrase qui l’exprime. Il s’attribue à l’état de choses sans être une qualité physique supplémentaire.",
+    "31–35",
+    3
+  ],
+  [
+    "Événement",
+    "L’événement comme exprimable de la proposition.",
+    "Distinguer ce qui est exprimé de son effectuation située dans l’espace et le temps ; la proposition et la chose ne sont pas deux copies l’une de l’autre.",
+    "33–35",
+    3
+  ],
+  [
+    "Paradoxe",
+    "Le paradoxe met en crise la suffisance de nos rapports habituels.",
+    "La tortue de Carroll n’exige pas l’ajout d’une information sur le monde, mais transforme la règle de passage à la conclusion en une nouvelle difficulté.",
+    "27",
+    3
+  ],
+  [
+    "Dualité",
+    "Une différence qui s’articule sans fusion.",
+    "Les distinctions entre corps et langage se prolongent à l’intérieur de chacun des côtés, en particulier dans les rapports de désignation et d’expression.",
+    "36–40",
+    4
+  ],
+  [
+    "Surface",
+    "Articulation des deux faces du sens.",
+    "Dans la série 4, la distinction ne sépare pas deux substances mais deux opérations qui restent en rapport : désigner et exprimer.",
+    "37–38",
+    4
+  ],
+  [
+    "Désignation",
+    "Le démonstratif peut viser un état de choses.",
+    "Le même terme peut cependant reprendre l’exprimé d’une autre proposition : l’opposition ne se réduit pas à une liste de mots désignants.",
+    "38–39",
+    4
+  ],
+  [
+    "Expression",
+    "Il s’agit d’une dimension de la proposition, pas d’une catégorie grammaticale isolée.",
+    "La dualité se déplace du contraste entre types de mots à la distinction entre désignation et expression.",
+    "38–39",
+    4
+  ],
+  [
+    "Série",
+    "Deux suites peuvent s’organiser suivant des fonctions hétérogènes.",
+    "La série 4 les fait émerger par les jeux de langage de Carroll ; leurs relations feront l’objet d’une analyse systématique dans la série 6.",
+    "39–40",
+    4
   ]
 ];
+const LDS_DEPTH_META={
+  "1": [
+    "Du pur devenir",
+    "9–12",
+    "Comment une transformation peut-elle être pensée sans être d’abord ramenée à une identité stable ?",
+    "La série 2 apporte une distinction ontologique à la difficulté logique du devenir : elle sépare les corps et les événements."
+  ],
+  "2": [
+    "Des effets de surface",
+    "13–21",
+    "Comment ce qui arrive aux corps peut-il se distinguer de leurs propriétés et de leurs interactions ?",
+    "La série 3 doit maintenant déterminer comment les propositions expriment ces événements sans les réduire à un objet désigné ou à l’opinion de celui qui parle."
+  ],
+  "3": [
+    "De la proposition",
+    "22–35",
+    "Quelles sont les dimensions d’une proposition, et pourquoi les trois rapports habituels ne suffisent-ils pas à penser son sens ?",
+    "La série 4 déploie la frontière de l’exprimé dans les deux rapports qui intéressent particulièrement Deleuze : désignation des choses et expression de l’événement."
+  ],
+  "4": [
+    "Des dualités",
+    "36–40",
+    "Pourquoi la différence entre les choses et les propositions se retrouve-t-elle aussi à l’intérieur de chaque côté ?",
+    "La série 5 doit considérer le sens lui-même et ses paradoxes propres ; la série 6 précisera la constitution et les relations des séries."
+  ]
+};
 function ldsDepthFocus(route,id){
   const focus=()=>{const t=document.getElementById(id);if(!t)return;for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;t.setAttribute('tabindex','-1');t.focus({preventScroll:true});t.scrollIntoView({block:'start'});};
   if(String(current()).split('/')[0]===route){focus();return;}
@@ -3807,17 +4419,18 @@ function ldsDepthTable(t){
   return '<div class="lds-depth-table" data-a1-lds-depth-table><h4>'+esc(t.title)+'</h4><div class="lds-depth-table-scroll" tabindex="0"><table><thead><tr>'+t.headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(r=>'<tr>'+r.map((v,i)=>i===0?'<th scope="row">'+esc(v)+'</th>':'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></div>';
 }
 function ldsDepthPanel(n){
-  const title=n===1?'Du pur devenir':'Des effets de surface';
-  const lead=n===1?'Comment une transformation peut-elle être pensée sans être d’abord ramenée à une identité stable ?':'Comment ce qui arrive aux corps peut-il se distinguer de leurs propriétés et de leurs interactions ?';
-  const end=n===1?'La série 2 apporte une distinction ontologique à la difficulté logique du devenir : elle sépare les corps et les événements.':'La série 3 doit maintenant déterminer comment les propositions expriment ces événements sans les réduire à un objet désigné ou à l’opinion de celui qui parle.';
-  return '<section class="section-card lds-depth-panel" id="a1-lds-depth-'+n+'" data-a1-lds-depth="'+n+'"><h3 id="a1-lds-depth-title-'+n+'">Lecture approfondie · Série '+n+' — '+title+'</h3><p class="bodytext"><b>'+lead+'</b></p><p class="bodytext">Minuit 1969 · p. '+(n===1?'9–12':'13–21')+'. Repères de lecture et exemples reconstruits par Atlas ; la seconde série est à lire comme une interprétation philosophique, non comme l’ensemble de la doctrine stoïcienne.</p><div class="a1matrix-links">'+ldsLocalJump('a1-lds-series-'+n,'Retour au plan')+ldsLocalJump('a1-lds-depth-'+(n===1?2:1),n===1?'Série 2':'Série 1')+'</div><div class="lds-depth-units">'+LDS_DEPTH_UNITS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-unit="'+(i+1)+'"><summary>'+esc(r[1])+'</summary><p class="bodytext">'+esc(r[2])+'</p><p class="bodytext"><b>Distinction à garder.</b> '+esc(r[3])+'</p><p>'+ldsDepthPage(r[0])+'</p></details>').join('')+'</div>'+LDS_DEPTH_TABLES[n].map(ldsDepthTable).join('')+'<h4>Comprendre sans réciter</h4>'+LDS_DEPTH_LABS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-lab="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+esc(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+esc(r[2])+'</p></details>').join('')+'<h4>Notions à retrouver</h4><div class="a1matrix-links">'+LDS_DEPTH_GLOSS.filter(r=>r[4]===n).map(r=>'<button class="a1matrix-jump" type="button" data-a1-lds-gloss="'+esc(r[0])+'" onclick="go(\'glossary/\'+encodeURIComponent(this.dataset.a1LdsGloss))">'+esc(r[0])+'</button>').join('')+'</div><h4>Confrontations et prolongements</h4>'+LDS_DEPTH_LINKS.filter(r=>r[0]===n).map(r=>'<div class="lds-depth-relation" data-a1-lds-related="'+esc(r[1])+'"><b>'+esc(r[2])+'</b><p class="bodytext">'+esc(r[3])+' <span class="lds-depth-reference">p. '+esc(r[4])+'</span></p>'+ldsFocusLink(r[1],ldsBackId(n,r[1]),'Retrouver dans le dossier')+'</div>').join('')+'<p class="transition"><b>Transition.</b> '+end+'</p></section>';
+  const [title,pages,lead,end]=LDS_DEPTH_META[n];
+  const qualifier=n===2?' La seconde série est à lire comme une interprétation philosophique, non comme l’ensemble de la doctrine stoïcienne.':n===3?' Les comparaisons avec Husserl et Frege ne supposent aucune identité doctrinale.':n===4?' Les métaphores alimentaires ne sont ni un modèle médical ni des prescriptions.':'';
+  const neighbours=[n-1,n+1].filter(k=>LDS_DEPTH_META[k]).map(k=>ldsLocalJump('a1-lds-depth-'+k,'Série '+k)).join('');
+  const readingSources=n===3?'<p class="bodytext"><b>Lectures complémentaires.</b> <a class="lds-depth-ref" href="https://fair-use.org/mind/1895/04/what-the-tortoise-said-to-achilles" target="_blank" rel="noopener noreferrer">Carroll, dialogue original (1895)</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/husserl/" target="_blank" rel="noopener noreferrer">Husserl : interprétations du noème (SEP)</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/archives/fall2024/entries/frege/index.html" target="_blank" rel="noopener noreferrer">Frege : sens et référence (SEP)</a>.</p>':'';
+  return '<section class="section-card lds-depth-panel" id="a1-lds-depth-'+n+'" data-a1-lds-depth="'+n+'"><h3 id="a1-lds-depth-title-'+n+'">Lecture approfondie · Série '+n+' — '+title+'</h3><p class="bodytext"><b>'+lead+'</b></p><p class="bodytext">Minuit 1969 · p. '+pages+'. Repères de lecture et exemples reconstruits par Atlas.'+qualifier+'</p><div class="a1matrix-links">'+ldsLocalJump('a1-lds-series-'+n,'Retour au plan')+neighbours+'</div>'+readingSources+'<div class="lds-depth-units">'+LDS_DEPTH_UNITS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-unit="'+(i+1)+'"><summary>'+esc(r[1])+'</summary><p class="bodytext">'+esc(r[2])+'</p><p class="bodytext"><b>Distinction à garder.</b> '+esc(r[3])+'</p><p>'+ldsDepthPage(r[0])+'</p></details>').join('')+'</div>'+LDS_DEPTH_TABLES[n].map(ldsDepthTable).join('')+'<h4>Comprendre sans réciter</h4>'+LDS_DEPTH_LABS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-lab="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+esc(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+esc(r[2])+'</p></details>').join('')+'<h4>Notions à retrouver</h4><div class="a1matrix-links">'+LDS_DEPTH_GLOSS.filter(r=>r[4]===n).map(r=>'<button class="a1matrix-jump" type="button" data-a1-lds-gloss="'+esc(r[0])+'" onclick="go(\'glossary/\'+encodeURIComponent(this.dataset.a1LdsGloss))">'+esc(r[0])+'</button>').join('')+'</div><h4>Confrontations et prolongements</h4>'+LDS_DEPTH_LINKS.filter(r=>r[0]===n).map(r=>'<div class="lds-depth-relation" data-a1-lds-related="'+esc(r[1])+'"><b>'+esc(r[2])+'</b><p class="bodytext">'+esc(r[3])+' <span class="lds-depth-reference">p. '+esc(r[4])+'</span></p>'+ldsFocusLink(r[1],ldsBackId(n,r[1]),'Retrouver dans le dossier')+'</div>').join('')+'<p class="transition"><b>Transition.</b> '+end+'</p></section>';
 }
 function ldsDepthBacklinks(page){
   return LDS_DEPTH_LINKS.filter(r=>r[1]===page).map(r=>'<section class="section-card" id="'+ldsBackId(r[0],page)+'" data-a1-lds-backlink="'+r[0]+'"><h4>Confrontation · Logique du sens — Série '+r[0]+'</h4><p class="bodytext">'+esc(r[3])+'</p><p class="bodytext">LDS, Minuit 1969, p. '+esc(r[4])+'. Raccord à partir de la lecture de Deleuze ; ne vaut pas une nouvelle étude complète de ce dossier.</p><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+r[0],'Lire la série dans le dossier œuvre')+'</div></section>').join('');
 }
 function ldsGlossMarkup(name,c){
-  const row=LDS_DEPTH_GLOSS.find(r=>r[0]===name);if(!row)return '';
-  return '<div class="gloss-definition"><b>'+esc(c.hook||'')+'</b><br>'+esc(c.definition||'')+'</div><div class="gloss-source">Repères · '+esc(c.sources||'')+'</div><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+row[4],'Lire la série '+row[4])+'</div>';
+  const rows=LDS_DEPTH_GLOSS.filter(r=>r[0]===name);if(!rows.length)return '';
+  return '<div class="gloss-definition"><b>'+esc(c.hook||'')+'</b><br>'+esc(c.definition||'')+'</div><div class="gloss-source">Repères · '+esc(c.sources||'')+'</div><div class="a1matrix-links">'+rows.map(row=>ldsFocusLink('work-lds','a1-lds-depth-'+row[4],'Lire la série '+row[4])).join('')+'</div>';
 }
 
 function workLDS(){return shell(`
@@ -3825,7 +4438,7 @@ function workLDS(){return shell(`
 <section class="section-card"><h3>0. Lire la machine sans la réduire à 34 résumés</h3><div class="leadtext">Les séries ne sont pas des chapitres autonomes. Chaque série corrige, déplace ou génère la suivante. Deux mouvements s’entrecroisent : <b>genèse statique</b> et <b>genèse dynamique</b>. La première demande comment un champ de singularités produit individus, personnes et propositions ; la seconde demande comment un corps profond construit une surface capable de porter le sens.</div>
 <div class="lds-axis"><div class="lds-axis-card"><h4>Profondeur</h4><p>Corps, mélanges, action et passion. Quand la surface s’effondre, le mot peut redevenir cri, souffle et souffrance — Artaud en est la figure-limite.</p></div><div class="lds-axis-card"><h4>Hauteur</h4><p>Essences, modèles, jugement et idéalisation. Platon représente le geste dominant d’une philosophie qui mesure depuis un principe supérieur.</p></div><div class="lds-axis-card"><h4>Surface</h4><p>Événements incorporels, sens, paradoxes, infinitifs. Les Stoïciens et Carroll rendent possible une philosophie qui ne monte ni ne plonge.</p></div></div>
 <div class="callout"><b>Formule.</b> Le sens est l’effet incorporel qui subsiste à la frontière des choses et des propositions. Le non-sens n’est pas son contraire : l’instance paradoxale qui circule entre séries agit comme quasi-cause et distribue le sens.</div></section>
-${ldsPrefacePanel()}<section class="section-card"><h3>1. Les 34 séries — carte traversable</h3><div class="bodytext"><p>Chaque carte répond à deux questions : <b>pourquoi cette série devient nécessaire</b>, et <b>ce qu’elle transforme</b>. Les sept blocs des séries et le huitième bloc consacré aux appendices sont des repères Atlas, non des divisions originales. Les pages de départ sont celles du sommaire de Minuit 1969 (p. 387–392) ; les liens ouvrent le cahier numérisé correspondant. Les séries 1 et 2 disposent désormais d’une lecture approfondie ; les séries 3 à 34 restent à approfondir.</p><div class="a1matrix-links">${LDS_BLOCKS.map(b=>ldsLocalJump('a1-lds-block-'+b.items[0][0],b.range)).join('')}${ldsLocalJump('a1-lds-appendices','Les cinq appendices')}</div></div><div class="lds-blocks">${LDS_BLOCKS.map(ldsSeriesBlock).join('')}</div></section>
+${ldsPrefacePanel()}<section class="section-card"><h3>1. Les 34 séries — carte traversable</h3><div class="bodytext"><p>Chaque carte répond à deux questions : <b>pourquoi cette série devient nécessaire</b>, et <b>ce qu’elle transforme</b>. Les sept blocs des séries et le huitième bloc consacré aux appendices sont des repères Atlas, non des divisions originales. Les pages de départ sont celles du sommaire de Minuit 1969 (p. 387–392) ; les liens ouvrent le cahier numérisé correspondant. Les séries 1 à 4 disposent désormais d’une lecture approfondie ; les séries 5 à 34 restent à approfondir.</p><div class="a1matrix-links">${LDS_BLOCKS.map(b=>ldsLocalJump('a1-lds-block-'+b.items[0][0],b.range)).join('')}${ldsLocalJump('a1-lds-appendices','Les cinq appendices')}</div></div><div class="lds-blocks">${LDS_BLOCKS.map(ldsSeriesBlock).join('')}</div></section>
 <section class="section-card"><h3>2. Chronos et Aiôn — deux temps incompatibles</h3><div class="lds-two"><div class="lds-panel"><h4>Chronos</h4><p><b>Ce qu’il mesure :</b> corps, actions, passions et mélanges. Le présent vivant est son centre.</p><p>Passé et futur y sont relatifs au présent. Même son dérèglement dans les profondeurs reste une aventure du présent corporel.</p></div><div class="lds-panel"><h4>Aiôn</h4><p><b>Ce qu’il distribue :</b> événements incorporels. L’instant n’a pas d’épaisseur et se partage indéfiniment en passé et futur.</p><p>Aiôn est une ligne sans centre. Il rend possible le jeu idéal, la contre-effectuation, la communication des événements et l’éternel retour du divergent.</p></div></div><div class="transition"><b>Pourquoi cette distinction commande le livre :</b> le même « événement » possède une effectuation corporelle dans Chronos et une vérité impersonnelle sur Aiôn. Les confondre détruirait précisément la différence entre corps et événement.</div></section>
 <section class="section-card"><h3>3. Genèse statique / genèse dynamique — la charnière du livre</h3><div class="lds-two"><div class="lds-panel"><h4>Genèse statique · séries 1–26</h4><p>Elle part d’un champ problématique de singularités et d’événements. Elle explique comment se constituent ensuite mondes compossibles, individus, personnes et dimensions de la proposition.</p><p><b>Mouvement :</b> le problème distribue des singularités ; celles-ci définissent l’événement et le sens ; leur effectuation engendre ensuite des individus et des personnes, tandis que leur expression engendre les dimensions de la proposition.</p></div><div class="lds-panel"><h4>Genèse dynamique · séries 27–34</h4><p>Elle repart des états de corps : profondeur, oralité, sexualité, surfaces physiques, phantasme, parole et verbe.</p><p><b>Mouvement :</b> la genèse part du corps profond et de ses bruits ; elle détache une voix, construit des surfaces sexuelles, fait du phantasme l’opérateur de leur résonance, puis atteint la surface métaphysique où le verbe et le langage deviennent possibles.</p></div></div><div class="callout"><b>Le point de rencontre est la série 29.</b> La surface physique issue du corps et la surface métaphysique du sens se raccordent. Le guide insiste sur une réserve : Deleuze laisse une part de « mystère » dans ce saut ; l’Atlas ne doit pas prétendre le mécaniser davantage que le texte.</div>
 <h4 style="margin-top:18px">Comment fonctionne la genèse statique ?</h4><div class="lds-genesis">
