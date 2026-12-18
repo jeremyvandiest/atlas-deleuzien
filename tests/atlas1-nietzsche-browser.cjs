@@ -2264,6 +2264,37 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       }
       await page.evaluate(()=>go('work-dr'));
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      // V10.208 : chapitre II complet dans son architecture, distingué de la confrontation Bergson.
+      const two=page.locator('[data-a1-dr-two]');
+      assert.equal(await two.count(),1);
+      assert.equal(await two.locator('[data-a1-dr-two-unit]').count(),45);
+      assert.equal(await two.locator('[data-a1-dr-two-part]').count(),6);
+      assert.equal(await two.locator('[data-a1-dr-two-lab]').count(),11);
+      assert.equal(await two.locator('table').count(),7);
+      assert.equal(await two.locator('[data-a1-dr-two-link]').count(),16);
+      await page.locator('[data-a1-dr-chapter="3"]').getByRole('button',{name:'Lire le chapitre',exact:true}).click();
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-two');
+      const past=two.locator('[data-a1-dr-two-unit="14"]');
+      await past.locator(':scope > summary').click();
+      assert.match(await past.innerText(),/contraction/);
+      assert.equal(await past.locator('a').getAttribute('href'),'https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=116');
+      const labTwo=two.locator('[data-a1-dr-two-lab="10"]');
+      await labTwo.locator(':scope > summary').click();
+      assert.match(await labTwo.innerText(),/Correction/);
+      await two.getByRole('button',{name:'Comparer Matière et mémoire et la seconde synthèse'}).click();
+      assert.ok(await page.evaluate(()=>document.activeElement.hasAttribute('data-a1-bergson-dr-time')));
+      // Les deux nouveaux contextes conservent les contextes historiques.
+      assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS['Résonance']['Proust et les signes']&&!!GLOSS_CONTEXTS['Résonance']['Différence et répétition']&&!!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']['Présentation de Sacher-Masoch']&&!!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']['Différence et répétition']));
+      for(const path of ['author-hume','author-tarde','author-bergson','author-proust','author-kant','author-nietzsche','author-marx','author-kierkegaard','author-peguy','author-freud','author-lacan','author-joyce','work-proust','route-time','route-subject','interlude-psy']){
+        await page.evaluate(r=>go(r),path);
+        const backlink=page.locator('[data-a1-dr-two-backlink="'+path+'"]');
+        assert.equal(await backlink.count(),1);
+        assert.ok(await backlink.getByRole('button',{name:'Lire le chapitre II dans le dossier œuvre'}).isVisible());
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      }
+      await page.locator('[data-a1-dr-two-backlink="interlude-psy"] button').click();
+      await page.locator('[data-a1-dr-two]').waitFor();
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
       assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);
