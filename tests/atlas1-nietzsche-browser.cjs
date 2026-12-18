@@ -2475,6 +2475,55 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.evaluate(()=>go('work-dr'));
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
       }
+      // V10.213 : concordance de l’œuvre, retours ciblés, parcours du glossaire, plan mobile.
+      {
+        const network=page.locator('[data-a1-dr-network]');
+        assert.equal(await network.count(),1);
+        assert.equal(await network.locator('[data-a1-dr-network-group]').count(),4);
+        assert.equal(await network.locator('[data-a1-dr-network-page]').count(),58);
+        assert.equal(await network.locator('[data-a1-dr-dest]').count(),165);
+        assert.equal(await page.locator('[data-a1-dr-opening-link]').count(),6);
+        for(const p of ['author-kierkegaard','author-nietzsche','author-peguy','author-hegel','author-freud','route-difference']){
+          await page.evaluate(r=>go(r),p);
+          const back=page.locator('[data-a1-dr-opening-backlink="'+p+'"]');
+          assert.equal(await back.count(),1);
+          assert.equal(await back.getAttribute('id'),'a1-dr-back-opening-'+p);
+        }
+        await page.evaluate(()=>go('work-dr'));
+        await network.locator('[data-a1-dr-network-group="author-"] > summary').click();
+        const match=network.locator('[data-a1-dr-network-page="author-scot"]');
+        assert.equal(await match.locator('button').count(),2);
+        await match.getByRole('button',{name:'Conclusion · p. 387–389',exact:true}).click();
+        await page.waitForFunction(()=>document.activeElement?.id==='a1-dr-back-conclusion-author-scot');
+        await page.locator('[data-a1-dr-conclusion-backlink="author-scot"]').getByRole('button',{name:'Lire la conclusion dans le dossier œuvre'}).click();
+        await page.waitForFunction(()=>document.activeElement?.id==='a1-dr-conclusion');
+        await page.locator('[data-a1-dr-opening-link="author-kierkegaard"] button').click();
+        await page.waitForFunction(()=>document.activeElement?.id==='a1-dr-back-opening-author-kierkegaard');
+        await page.locator('[data-a1-dr-opening-backlink="author-kierkegaard"] button').click();
+        await page.waitForFunction(()=>document.activeElement?.id==='a1-dr-intro');
+        await page.evaluate(()=>go('glossary/'+encodeURIComponent('Différence')));
+        const course=page.locator('[data-a1-dr-gloss-course="Différence"]');
+        await course.waitFor();
+        assert.equal(await course.locator('[data-a1-dr-gloss-part]').count(),6);
+        assert.deepEqual(await course.locator('[data-a1-dr-gloss-part]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a1DrGlossPart)),['opening','one','three','four','five','conclusion']);
+        const stage=course.locator('[data-a1-dr-gloss-part="four"]');
+        await stage.locator(':scope > summary').click();
+        assert.match(await stage.innerText(),/261–268/);
+        await stage.getByRole('button',{name:'Lire dans l’œuvre'}).click();
+        await page.waitForFunction(()=>document.activeElement?.id==='a1-dr-four');
+        const priorViewport=page.viewportSize();
+        await page.setViewportSize({width:390,height:900});
+        const plan=page.locator('.a1-dr-plan-table');
+        assert.equal(await plan.evaluate(el=>getComputedStyle(el).display),'block');
+        assert.equal(await plan.locator('tbody tr').count(),8);
+        assert.ok(await plan.evaluate(el=>el.scrollWidth<=el.clientWidth+2));
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+        await page.setViewportSize({width:1280,height:900});
+        assert.equal(await plan.evaluate(el=>getComputedStyle(el).display),'table');
+        if(priorViewport)await page.setViewportSize(priorViewport);
+        assert.equal(await page.locator('[data-a1-dr-opening-unit],[data-a1-dr-one-unit],[data-a1-dr-two-unit],[data-a1-dr-three-unit],[data-a1-dr-four-unit],[data-a1-dr-five-unit],[data-a1-dr-conclusion-unit]').count(),276);
+        assert.equal(await page.locator('[data-a1-dr-opening-lab],[data-a1-dr-one-lab],[data-a1-dr-two-lab],[data-a1-dr-three-lab],[data-a1-dr-four-lab],[data-a1-dr-five-lab],[data-a1-dr-conclusion-lab]').count(),73);
+      }
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
       assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);

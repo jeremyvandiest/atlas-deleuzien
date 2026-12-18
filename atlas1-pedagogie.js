@@ -23942,6 +23942,75 @@
   function drJump(selector,label){
     return '<button class="a1matrix-jump" type="button" data-a1-dr-target="'+safe(selector)+'" onclick="const t=document.querySelector(this.dataset.a1DrTarget);if(t){if(t.tagName===\'DETAILS\')t.open=true;for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName===\'DETAILS\')p.open=true;t.setAttribute(\'tabindex\',\'-1\');t.focus({preventScroll:true});t.scrollIntoView({block:\'start\'});}">'+safe(label)+'</button>';
   }
+
+  // V10.213 : navigation réciproque ciblée, sans modifier les routes historiques.
+  window.atlas1DRFocus=function(route,id){
+    const focus=()=>{const t=document.getElementById(id);if(!t)return;for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;t.setAttribute('tabindex','-1');t.focus({preventScroll:true});t.scrollIntoView({block:'start'});};
+    if(String(current()).split('/')[0]===route){focus();return;}
+    window.addEventListener('hashchange',focus,{once:true});go(route);
+  };
+  const drFocusLink=(route,id,label)=>'<button type="button" class="a1matrix-jump" data-a1-dr-dest="'+safe(route)+'" data-a1-dr-focus="'+safe(id)+'" onclick="window.atlas1DRFocus(this.dataset.a1DrDest,this.dataset.a1DrFocus)">'+safe(label)+'</button>';
+  const drBackId=(part,page)=>'a1-dr-back-'+part+'-'+page;
+  const drOpeningLinks=[
+  [
+    "author-kierkegaard",
+    "Kierkegaard",
+    "Deleuze fait de Kierkegaard un penseur du mouvement de la répétition et de l’épreuve singulière, plutôt que de la reproduction de cas soumis à une loi. Distinguer sa perspective religieuse de celle de Nietzsche.",
+    "13–19"
+  ],
+  [
+    "author-nietzsche",
+    "Nietzsche",
+    "L’introduction rapproche Nietzsche et Kierkegaard par le mouvement de répétition qu’ils opposent à la généralité ; elle ne confond pas leurs voies ni la répétition religieuse et l’éternel retour.",
+    "13–19"
+  ],
+  [
+    "author-peguy",
+    "Péguy",
+    "Le rapport de l’événement singulier à ses reprises permet de déplacer la répétition hors de la commémoration d’un modèle. Raccord de lecture avec Péguy, non résumé de son œuvre.",
+    "7–8, 33–37"
+  ],
+  [
+    "author-hegel",
+    "Hegel",
+    "Le mouvement de la répétition est opposé au mouvement médiatisé de la représentation ; cette confrontation prépare la critique de la différence réduite à la contradiction au chapitre I.",
+    "14–19"
+  ],
+  [
+    "author-freud",
+    "Freud",
+    "L’introduction examine la relation entre répétition, refoulement et pulsion de mort. Le déguisement ne s’ajoute pas à un contenu nu déjà constitué ; reprendre le développement au chapitre II.",
+    "27–32"
+  ],
+  [
+    "route-difference",
+    "Représentation → différence",
+    "L’introduction distingue la généralité de la répétition et pose le problème de la différence sans concept ; le chapitre I reconstruit positivement la différence en elle-même.",
+    "7–11, 33–41"
+  ]
+];
+  function reviseDROpening(page,html){
+    const r=drOpeningLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" id="'+drBackId('opening',page)+'" data-a1-dr-opening-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition — Introduction</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-intro','Lire l’introduction dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+  const drGlossLedger=Object.create(null);
+  function drRecordGloss(part,name,work,obj){
+    const previous=GLOSS_CONTEXTS[name]?.[work];
+    const record=drGlossLedger[name]||(drGlossLedger[name]={base:previous?{...previous}:null,steps:[]});
+    const definition=previous&&String(obj.definition).startsWith(previous.definition)?obj.definition.slice(previous.definition.length).trim():obj.definition;
+    const source=previous&&String(obj.sources).startsWith(previous.sources)?obj.sources.slice(previous.sources.length).replace(/^\s*·\s*/,'').trim():obj.sources;
+    record.steps.push({part,definition,source});
+    addGlossContext(name,work,obj);
+  }
+  const drGlossParts={opening:['Avant-propos et Introduction','a1-dr-opening'],one:['I — La différence','a1-dr-one'],two:['II — La répétition','a1-dr-two'],three:['III — La pensée','a1-dr-three'],four:['IV — L’Idée','a1-dr-four'],five:['V — Le sensible','a1-dr-five'],conclusion:['Conclusion','a1-dr-conclusion']};
+  window.atlas1DRGlossMarkup=function(name){
+    const record=drGlossLedger[name],c=GLOSS_CONTEXTS[name]?.['Différence et répétition'];
+    if(!record||!c)return '';
+    const steps=Object.keys(drGlossParts).flatMap(part=>record.steps.filter(r=>r.part===part));
+    return '<div class="gloss-definition"><b>'+safe(c.hook||'')+'</b></div><div class="a1-dr-gloss-course" data-a1-dr-gloss-course="'+safe(name)+'">'+(record.base?'<details class="a1kant-extra" open><summary>Repère général</summary><p class="bodytext">'+safe(record.base.definition)+'</p><p class="gloss-source">'+safe(record.base.sources)+'</p></details>':'')+steps.map(r=>'<details class="a1kant-extra" data-a1-dr-gloss-part="'+safe(r.part)+'"><summary>'+safe(drGlossParts[r.part][0])+'</summary><p class="bodytext">'+safe(r.definition)+'</p><p class="gloss-source">'+safe(r.source)+'</p>'+drFocusLink('work-dr',drGlossParts[r.part][1],'Lire dans l’œuvre')+'</details>').join('')+'</div>';
+  };
   function drOpeningPanel(){
     const unit=r=>'<details class="a1kant-extra" data-a1-dr-opening-unit="'+safe(r[0])+'"><summary>'+safe(r[0]+' · '+r[1])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Situation pédagogique.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[2]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[2]+'</a></p></details>';
     const sources='<p class="bodytext">Édition PUF, 1968. Les dix-huit repères sont une reconstruction pédagogique de passages structurants, et non les subdivisions de Deleuze ni une annotation de chaque paragraphe. Les situations pédagogiques sont proposées par Atlas, non attribuées à l’auteur.</p>';
@@ -23952,7 +24021,7 @@
       ['Rythme, signes, masques','L’organisation profonde ne se mesure pas par les seules ressemblances.','Comment la différence est-elle constitutive de la répétition ?'],
       ['Deux lignes de recherche','Leur convergence n’est pas donnée d’avance.','Construire une différence propre et une répétition profonde.']
     ].map(r=>'<tr><th scope="row">'+safe(r[0])+'</th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div>';
-    return '<section class="section-card" id="a1-dr-opening" data-a1-dr-opening><h3>Avant-propos et Introduction — construire le problème</h3>'+sources+map+'<h4 id="a1-dr-preface">Avant-propos</h4>'+drOpeningUnits.slice(0,2).map(unit).join('')+'<h4 id="a1-dr-intro">Introduction — Répétition et différence</h4>'+drOpeningUnits.slice(2).map(unit).join('')+'<h4>Ateliers corrigés</h4>'+drOpeningLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-opening-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations à poursuivre</h4><p class="bodytext">Les lectures ci-dessous sont des raccords internes ; leur présence ne certifie pas une nouvelle collation de leurs textes originaux.</p><div class="a1matrix-links">'+[['author-kierkegaard','Kierkegaard'],['author-nietzsche','Nietzsche'],['author-peguy','Péguy'],['author-hegel','Hegel'],['author-freud','Freud'],['route-difference','Route · représentation et différence']].filter(r=>PAGE_HANDLERS[r[0]]).map(r=>bergsonLink(r[0],r[1])).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+    return '<section class="section-card" id="a1-dr-opening" data-a1-dr-opening><h3>Avant-propos et Introduction — construire le problème</h3>'+sources+map+'<h4 id="a1-dr-preface">Avant-propos</h4>'+drOpeningUnits.slice(0,2).map(unit).join('')+'<h4 id="a1-dr-intro">Introduction — Répétition et différence</h4>'+drOpeningUnits.slice(2).map(unit).join('')+'<h4>Ateliers corrigés</h4>'+drOpeningLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-opening-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations à poursuivre</h4><p class="bodytext">Les lectures ci-dessous sont des raccords internes ; leur présence ne certifie pas une nouvelle collation de leurs textes originaux.</p><div class="a1matrix-links">'+drOpeningLinks.filter(r=>PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-opening-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('opening',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
 
   // V10.207 — lecture de passages structurants du chapitre I, édition PUF 1968, p. 43–95.
@@ -24289,12 +24358,12 @@
       ['Question-problème','Déterminer les prétentions et leurs réponses.','Affirmer la positivité du problématique.']
     ]);
     const extras=[forms,uni,infinite,'',plato];
-    return '<section class="section-card" id="a1-dr-one" data-a1-dr-one><h3>Chapitre I — La différence en elle-même</h3><p class="bodytext">Comment penser une différence qui ne suppose pas ce dont elle est la différence ? Le parcours part de la représentation, éprouve ses modèles finis puis infinis, et prépare une ontologie du devenir. Il n’est pas une histoire générale de toutes les doctrines mentionnées.</p><p class="bodytext">PUF, 1968, p. 43–95 : 29 repères reconstruits à partir de passages structurants. Les cinq mouvements et exemples sont des outils Atlas ; les quatre médiations de la représentation, les trois moments de l’univocité et les quatre figures de la dialectique sont des distinctions explicites de Deleuze.</p>'+map+'<div class="a1matrix-links">'+drOneGroups.map((r,i)=>drJump('#a1-dr-one-part-'+(i+1),r[0])).join('')+'</div>'+drOneGroups.map((r,i)=>'<div id="a1-dr-one-part-'+(i+1)+'" data-a1-dr-one-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drOneUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drOneLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-one-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition. Ils ne certifient pas une nouvelle lecture intégrale des penseurs cités.</p><div class="a1matrix-links">'+drOneLinks.filter(r=>PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-one-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+    return '<section class="section-card" id="a1-dr-one" data-a1-dr-one><h3>Chapitre I — La différence en elle-même</h3><p class="bodytext">Comment penser une différence qui ne suppose pas ce dont elle est la différence ? Le parcours part de la représentation, éprouve ses modèles finis puis infinis, et prépare une ontologie du devenir. Il n’est pas une histoire générale de toutes les doctrines mentionnées.</p><p class="bodytext">PUF, 1968, p. 43–95 : 29 repères reconstruits à partir de passages structurants. Les cinq mouvements et exemples sont des outils Atlas ; les quatre médiations de la représentation, les trois moments de l’univocité et les quatre figures de la dialectique sont des distinctions explicites de Deleuze.</p>'+map+'<div class="a1matrix-links">'+drOneGroups.map((r,i)=>drJump('#a1-dr-one-part-'+(i+1),r[0])).join('')+'</div>'+drOneGroups.map((r,i)=>'<div id="a1-dr-one-part-'+(i+1)+'" data-a1-dr-one-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drOneUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drOneLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-one-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition. Ils ne certifient pas une nouvelle lecture intégrale des penseurs cités.</p><div class="a1matrix-links">'+drOneLinks.filter(r=>PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-one-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('one',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRChapterOne(page,html){
     const r=drOneLinks.find(r=>r[0]===page);
     if(!r)return html;
-    const card='<section class="section-card" data-a1-dr-one-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition I</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Lecture par Deleuze, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original de l’auteur.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre I dans le dossier œuvre')+'</div></section>';
+    const card='<section class="section-card" id="'+drBackId('one',page)+'" data-a1-dr-one-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition I</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Lecture par Deleuze, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original de l’auteur.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-one','Lire le chapitre I dans le dossier œuvre')+'</div></section>';
     return html.replace('</main>',card+'</main>');
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
@@ -24313,7 +24382,7 @@
     ];
     for(const [name,addition,ref] of extra){
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, chap. I, '+ref+'.'});
+      if(previous)drRecordGloss('one',name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, chap. I, '+ref+'.'});
     }
   }
 
@@ -24962,12 +25031,12 @@
       ['Simulacre','Système construit sur disparité interne.','L’apparence de copie ne constitue plus son principe.']
     ]);
     const extras=[active,past,caes,freud,repeat,systems];
-    return '<section class="section-card" id="a1-dr-two" data-a1-dr-two><h3>Chapitre II — La répétition pour elle-même</h3><p class="bodytext">Comment la répétition constitue-t-elle une différence et la temporalité elle-même ? Deleuze élabore d’abord trois synthèses du temps, les reprend dans sa confrontation à Freud, puis construit les systèmes différentiels dans lesquels les séries entrent en communication et produisent leurs effets.</p><p class="bodytext">PUF, 1968, p. 96–168 : 45 repères de passages structurants, répartis en six mouvements pédagogiques Atlas. Les trois synthèses sont des distinctions de Deleuze ; les exemples et le découpage en repères ne sont pas les sous-titres du livre. Les développements métapsychologiques constituent une lecture philosophique et historique, non des conseils de soin ni des résultats expérimentaux.</p>'+map+'<p class="bodytext">La confrontation approfondie avec Bergson reste indépendante : '+drJump('[data-a1-bergson-dr-time]','Comparer Matière et mémoire et la seconde synthèse')+'</p><div class="a1matrix-links">'+drTwoGroups.map((r,i)=>drJump('#a1-dr-two-part-'+(i+1),r[0])).join('')+'</div>'+drTwoGroups.map((r,i)=>'<div id="a1-dr-two-part-'+(i+1)+'" data-a1-dr-two-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drTwoUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drTwoLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-two-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition ; ils distinguent cette lecture de celle des textes propres aux auteurs concernés.</p>'+[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-two-link-group="'+prefix+'"><summary>'+label+' · '+drTwoLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drTwoLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-two-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+['Synthèse passive','Passé pur','Forme vide du temps','Objet virtuel','Sombre précurseur','Résonance','Répétition-lien / répétition-gomme'].map(n=>bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+    return '<section class="section-card" id="a1-dr-two" data-a1-dr-two><h3>Chapitre II — La répétition pour elle-même</h3><p class="bodytext">Comment la répétition constitue-t-elle une différence et la temporalité elle-même ? Deleuze élabore d’abord trois synthèses du temps, les reprend dans sa confrontation à Freud, puis construit les systèmes différentiels dans lesquels les séries entrent en communication et produisent leurs effets.</p><p class="bodytext">PUF, 1968, p. 96–168 : 45 repères de passages structurants, répartis en six mouvements pédagogiques Atlas. Les trois synthèses sont des distinctions de Deleuze ; les exemples et le découpage en repères ne sont pas les sous-titres du livre. Les développements métapsychologiques constituent une lecture philosophique et historique, non des conseils de soin ni des résultats expérimentaux.</p>'+map+'<p class="bodytext">La confrontation approfondie avec Bergson reste indépendante : '+drJump('[data-a1-bergson-dr-time]','Comparer Matière et mémoire et la seconde synthèse')+'</p><div class="a1matrix-links">'+drTwoGroups.map((r,i)=>drJump('#a1-dr-two-part-'+(i+1),r[0])).join('')+'</div>'+drTwoGroups.map((r,i)=>'<div id="a1-dr-two-part-'+(i+1)+'" data-a1-dr-two-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drTwoUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drTwoLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-two-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition ; ils distinguent cette lecture de celle des textes propres aux auteurs concernés.</p>'+[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-two-link-group="'+prefix+'"><summary>'+label+' · '+drTwoLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drTwoLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-two-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('two',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+['Synthèse passive','Passé pur','Forme vide du temps','Objet virtuel','Sombre précurseur','Résonance','Répétition-lien / répétition-gomme'].map(n=>bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRChapterTwo(page,html){
     const r=drTwoLinks.find(r=>r[0]===page);
     if(!r)return html;
-    const card='<section class="section-card" data-a1-dr-two-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition II</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans la lecture de Deleuze, PUF 1968, p. '+safe(r[3])+'. Raccord distinct d’une vérification nouvelle du corpus original de l’auteur.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre II dans le dossier œuvre')+'</div></section>';
+    const card='<section class="section-card" id="'+drBackId('two',page)+'" data-a1-dr-two-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition II</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans la lecture de Deleuze, PUF 1968, p. '+safe(r[3])+'. Raccord distinct d’une vérification nouvelle du corpus original de l’auteur.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-two','Lire le chapitre II dans le dossier œuvre')+'</div></section>';
     return html.replace('</main>',card+'</main>');
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
@@ -24990,7 +25059,7 @@
     ];
     for(const [name,addition,ref] of extra){
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, chap. II, '+ref+'.'});
+      if(previous)drRecordGloss('two',name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, chap. II, '+ref+'.'});
     }
     if(!GLOSS_CONTEXTS['Résonance']?.[w])addGlossContext('Résonance',w,{hook:'Effet de communication de séries hétérogènes mises en rapport par un différenciant.',definition:'Le couplage met des différences en relation ; la résonance interne qui en découle contribue à un mouvement forcé dont l’amplitude peut excéder les séries de départ. Le cas de Combray relie cette structure aux séries du passé et du présent dans la lecture deleuzienne de Proust.',sources:'Différence et répétition, PUF 1968, chap. II, p. 154–157, 160.'});
     if(!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']?.[w])addGlossContext('Répétition-lien / répétition-gomme',w,{hook:'Le chapitre II distingue trois figures : lien, tache et gomme.',definition:'La première figure évoque le renouvellement des liaisons (Habitus), la deuxième le déplacement des objets virtuels (Éros et Mnémosyne), la troisième l’effacement et la forme vide du temps (Thanatos). Deleuze les rapporte aux trois synthèses qui dépassent la simple présupposition du principe de plaisir. Ce contexte ne se confond pas avec celui du commentaire de Sacher-Masoch.',sources:'Différence et répétition, PUF 1968, chap. II, p. 150–151.'});
@@ -25988,14 +26057,14 @@
     const unit=r=>'<details class="a1kant-extra" data-a1-dr-three-unit="'+r[0]+'"><summary>III.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
     const table=i=>drOneTable(...drThreeTables[i]);
     const extras=['',table(1),'',table(2),table(3),table(4),table(5),table(6)];
-    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-three-link-group="'+prefix+'"><summary>'+label+' · '+drThreeLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drThreeLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-three-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-three-link-group="'+prefix+'"><summary>'+label+' · '+drThreeLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drThreeLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-three-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('three',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
     const gloss=['Image dogmatique de la pensée','Sens commun','Bon sens','Récognition','Pensée forcée','Exercice transcendant des facultés','Accord discordant','Bêtise','Sens','Problème','Apprentissage','Idée-problème'].filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-three-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
     return '<section class="section-card" id="a1-dr-three" data-a1-dr-three><h3>Chapitre III — L’image de la pensée</h3><p class="bodytext">Qu’est-ce qui nous fait véritablement penser ? Deleuze examine les postulats qui tiennent la pensée pour naturellement disposée à reconnaître, représenter et savoir. Il déplace l’enquête vers la rencontre, la discordance des facultés, la constitution des problèmes et l’acte d’apprendre. La pensée sans image ne désigne pas une pensée sans images visuelles.</p><p class="bodytext">PUF, 1968, p. 169–217 : 45 repères de passages structurants, répartis selon les huit postulats récapitulés par Deleuze p. 216–217. Les exemples, regroupements et formulations des déplacements sont des reconstructions Atlas, non des citations ni un découpage éditorial original. La confrontation avec Artaud et les analyses de la bêtise sont philosophiques, non cliniques.</p>'+table(0)+'<div class="a1matrix-links">'+drThreeGroups.map((r,i)=>drJump('#a1-dr-three-part-'+(i+1),r[0])).join('')+'</div>'+drThreeGroups.map((r,i)=>'<div id="a1-dr-three-part-'+(i+1)+'" data-a1-dr-three-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drThreeUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drThreeLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-three-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR III. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRChapterThree(page,html){
     const r=drThreeLinks.find(r=>r[0]===page);
     if(!r)return html;
-    const card='<section class="section-card" data-a1-dr-three-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition III</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre III dans le dossier œuvre')+'</div></section>';
+    const card='<section class="section-card" id="'+drBackId('three',page)+'" data-a1-dr-three-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition III</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-three','Lire le chapitre III dans le dossier œuvre')+'</div></section>';
     return html.replace('</main>',card+'</main>');
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
@@ -26003,16 +26072,16 @@
     const citation=p=>'PUF 1968, chap. III, p. '+p+'.';
     for(const [name,addition,ref] of drThreeExtraGloss){
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · '+citation(ref)});
+      if(previous)drRecordGloss('three',name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · '+citation(ref)});
     }
     for(const [name,hook,definition,ref] of drThreeContextGloss){
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      if(GLOSS[name])addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation(ref)}:{hook,definition,sources:citation(ref)});
+      if(GLOSS[name])drRecordGloss('three',name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation(ref)}:{hook,definition,sources:citation(ref)});
     }
     for(const [name,hook,definition,ref,guardrail] of drThreeNewGloss){
       if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR III','La critique de l’image dogmatique et la genèse de l’acte de penser.']],guardrail,sources:citation(ref)};
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation(ref)}:{hook,definition,sources:citation(ref)});
+      drRecordGloss('three',name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation(ref)}:{hook,definition,sources:citation(ref)});
     }
   }
 
@@ -26963,14 +27032,14 @@
     const unit=r=>'<details class="a1kant-extra" data-a1-dr-four-unit="'+r[0]+'"><summary>IV.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
     const table=i=>drOneTable(...drFourTables[i]);
     const extras=['',table(1),table(2),table(3),'',table(4),table(5),table(6)];
-    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-four-link-group="'+prefix+'"><summary>'+label+' · '+drFourLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drFourLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-four-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-four-link-group="'+prefix+'"><summary>'+label+' · '+drFourLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drFourLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-four-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('four',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
     const gloss=drFourGloss.map(r=>r[0]).filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-four-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
     return '<section class="section-card" id="a1-dr-four" data-a1-dr-four><h3>Chapitre IV — Synthèse idéelle de la différence</h3><p class="bodytext">Comment une forme nouvelle se constitue-t-elle, sans préexister à sa genèse ? Deleuze distingue la structure réelle d’un problème, les rapports différentiels et les singularités qui la déterminent, puis les dynamismes qui produisent ses cas de solution. Le virtuel n’est ni irréel ni le possible déjà dessiné.</p><p class="bodytext">PUF, 1968, p. 218–285 : 43 repères structurants regroupés en huit mouvements Atlas. Les exemples et regroupements sont des outils de lecture, non des citations ni un découpage original. La confrontation avec Bergson déjà publiée demeure disponible. Les interprétations du calcul et de la biologie sont historiques et philosophiques, non des exposés scientifiques contemporains.</p><p>'+drJump('[data-a1-bergson-dr-idea]','Relire la confrontation Bergson : Idée et virtuel')+' </p>'+table(0)+'<div class="a1matrix-links">'+drFourGroups.map((r,i)=>drJump('#a1-dr-four-part-'+(i+1),r[0])).join('')+'</div>'+drFourGroups.map((r,i)=>'<div id="a1-dr-four-part-'+(i+1)+'" data-a1-dr-four-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drFourUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drFourLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-four-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR IV. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRChapterFour(page,html){
     const r=drFourLinks.find(r=>r[0]===page);
     if(!r)return html;
-    const card='<section class="section-card" data-a1-dr-four-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition IV</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre IV dans le dossier œuvre')+'</div></section>';
+    const card='<section class="section-card" id="'+drBackId('four',page)+'" data-a1-dr-four-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition IV</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-four','Lire le chapitre IV dans le dossier œuvre')+'</div></section>';
     return html.replace('</main>',card+'</main>');
   }
 
@@ -26980,7 +27049,7 @@
       const citation='PUF 1968, chap. IV, p. '+ref+'.';
       if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR IV','Genèse de l’Idée et actualisation.']],guardrail,sources:citation};
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
+      drRecordGloss('four',name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
     }
   }
 
@@ -27992,14 +28061,14 @@
     const unit=r=>'<details class="a1kant-extra" data-a1-dr-five-unit="'+r[0]+'"><summary>V.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
     const table=i=>drOneTable(...drFiveTables[i]);
     const extras=['',table(1),table(2),table(3),table(4),table(5),'',table(6)];
-    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-five-link-group="'+prefix+'"><summary>'+label+' · '+drFiveLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drFiveLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-five-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-five-link-group="'+prefix+'"><summary>'+label+' · '+drFiveLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drFiveLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-five-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('five',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
     const gloss=drFiveGloss.map(r=>r[0]).filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-five-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
     return '<section class="section-card" id="a1-dr-five" data-a1-dr-five><h3>Chapitre V — Synthèse asymétrique du sensible</h3><p class="bodytext">Comment le sensible et les individus deviennent-ils ce qu’ils sont ? Deleuze distingue la différence intensive qui conditionne l’apparition du divers, les intensités individuantes et les qualités ou étendues qui en dérivent. Il articule l’Idée virtuelle, l’individuation et les dynamismes d’actualisation, puis examine le rôle d’autrui comme expression d’un monde possible.</p><p class="bodytext">PUF, 1968, p. 286–336 : 44 repères regroupés en huit mouvements Atlas. Les exemples et regroupements sont des outils de lecture, non des citations ni un découpage original. Les références physiques et biologiques sont des appuis philosophiques historiques ; elles ne prétendent pas établir des lois scientifiques. La discussion des systèmes psychiques n’est pas un diagnostic ni une prescription.</p><p>'+drJump('#a1-dr-four','Relire le chapitre IV : Idée et virtuel')+' </p>'+table(0)+'<div class="a1matrix-links">'+drFiveGroups.map((r,i)=>drJump('#a1-dr-five-part-'+(i+1),r[0])).join('')+'</div>'+drFiveGroups.map((r,i)=>'<div id="a1-dr-five-part-'+(i+1)+'" data-a1-dr-five-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drFiveUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drFiveLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-five-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR V. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRChapterFive(page,html){
     const r=drFiveLinks.find(r=>r[0]===page);
     if(!r)return html;
-    const card='<section class="section-card" data-a1-dr-five-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition V</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre V dans le dossier œuvre')+'</div></section>';
+    const card='<section class="section-card" id="'+drBackId('five',page)+'" data-a1-dr-five-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition V</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-five','Lire le chapitre V dans le dossier œuvre')+'</div></section>';
     return html.replace('</main>',card+'</main>');
   }
 
@@ -28010,7 +28079,7 @@
       const citation='PUF 1968, chap. V, p. '+ref+'.';
       if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR V','Intensité, individuation et actualisation.']],guardrail,sources:citation};
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
+      drRecordGloss('five',name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
     }
   }
 
@@ -29024,7 +29093,7 @@
   [
     "Représentation",
     "Organisation de la différence par l’identité et ses formes.",
-    "La conclusion dégage quatre illusions : identité dans le concept, opposition dans les prédicats, analogie dans le jugement, ressemblance dans la perception.",
+    "Le chapitre I analyse quatre médiations de la représentation : identité du concept, opposition des prédicats, analogie du jugement et ressemblance perceptive. La conclusion les réexamine comme illusions dans les registres de la pensée, de l’Idée, de l’être et du sensible, lorsque des effets de la différence deviennent ses conditions supposées.",
     "337–343",
     "Critique de la prétention à fonder, non interdiction d’utiliser ces opérations."
   ],
@@ -29180,14 +29249,14 @@
     const unit=r=>'<details class="a1kant-extra" data-a1-dr-conclusion-unit="'+r[0]+'"><summary>C.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
     const table=i=>drOneTable(...drConclusionTables[i]);
     const extras=[table(8),table(1),table(2),table(3),table(4),table(5),table(6),table(7)];
-    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-conclusion-link-group="'+prefix+'"><summary>'+label+' · '+drConclusionLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drConclusionLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-conclusion-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-conclusion-link-group="'+prefix+'"><summary>'+label+' · '+drConclusionLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drConclusionLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-conclusion-link="'+safe(r[0])+'">'+drFocusLink(r[0],drBackId('conclusion',r[0]),r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
     const gloss=drConclusionGloss.map(r=>r[0]).filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-conclusion-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
     return '<section class="section-card" id="a1-dr-conclusion" data-a1-dr-conclusion><h3>Conclusion — Différence et répétition</h3><p class="bodytext">Pourquoi libérer la différence de l’identité exige-t-il de repenser la répétition ? Deleuze réunit ici sa critique de la représentation, la genèse différentielle et intensive, puis les trois répétitions jusqu’à l’univocité de l’être. L’enjeu est d’expliquer la constitution des identités sans les poser comme principes.</p><p class="bodytext">PUF, 1968, p. 337–389 : 52 repères en huit mouvements Atlas. Les tableaux, exemples et ateliers sont des reconstructions pédagogiques ; les références indiquent des passages structurants, non une collation exhaustive ligne à ligne. Les confrontations signalent des raccords de lecture, sans attribuer à chaque auteur la doctrine de Deleuze.</p><p>'+[['one','I — Différence'],['two','II — Répétition'],['three','III — Pensée'],['four','IV — Idée'],['five','V — Sensible']].map(([id,label])=>drJump('#a1-dr-'+id,label)).join('')+' </p>'+table(0)+'<div class="a1matrix-links">'+drConclusionGroups.map((r,i)=>drJump('#a1-dr-conclusion-part-'+(i+1),r[0])).join('')+'</div>'+drConclusionGroups.map((r,i)=>'<div id="a1-dr-conclusion-part-'+(i+1)+'" data-a1-dr-conclusion-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drConclusionUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drConclusionLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-conclusion-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR C. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRConclusion(page,html){
     const r=drConclusionLinks.find(r=>r[0]===page);
     if(!r)return html;
-    const card='<section class="section-card" data-a1-dr-conclusion-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition — Conclusion</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire la conclusion dans le dossier œuvre')+'</div></section>';
+    const card='<section class="section-card" id="'+drBackId('conclusion',page)+'" data-a1-dr-conclusion-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition — Conclusion</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+drFocusLink('work-dr','a1-dr-conclusion','Lire la conclusion dans le dossier œuvre')+'</div></section>';
     return html.replace('</main>',card+'</main>');
   }
 
@@ -29198,12 +29267,30 @@
       const citation='PUF 1968, conclusion, p. '+ref+'.';
       if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR, conclusion','Différence affirmative, répétitions et univocité.']],guardrail,sources:citation};
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
+      drRecordGloss('conclusion',name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
     }
   }
 
+
+  // Index des confrontations : une entrée par dossier, un renvoi distinct par chapitre.
+  function drNetworkPanel(){
+    const chapterLists=[['opening','Intro',drOpeningLinks],['one','I',drOneLinks],['two','II',drTwoLinks],['three','III',drThreeLinks],['four','IV',drFourLinks],['five','V',drFiveLinks],['conclusion','Conclusion',drConclusionLinks]];
+    const index=new Map();
+    for(const [part,label,rows] of chapterLists)for(const r of rows){
+      if(!PAGE_HANDLERS[r[0]])continue;
+      if(!index.has(r[0]))index.set(r[0],[]);
+      index.get(r[0]).push({part,label,pages:r[3]});
+    }
+    const groups=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']];
+    const title=p=>{const m=all.find(x=>x.page===p);return m?.name||m?.title||p;};
+    return '<section class="section-card" id="a1-dr-network" data-a1-dr-network><h3>Confrontations dans l’Atlas</h3><p class="bodytext">Retrouve les dossiers cités ou comparés dans ce guide, sans chercher dans chaque chapitre. Chaque lien mène à son raccord argumenté et paginé ; les comparaisons éditoriales ne valent pas attribution doctrinale.</p>'+groups.map(([prefix,label])=>{
+      const rows=[...index.entries()].filter(([p])=>p.startsWith(prefix)).sort((a,b)=>title(a[0]).localeCompare(title(b[0]),'fr'));
+      return '<details class="a1kant-extra" data-a1-dr-network-group="'+prefix+'"><summary>'+label+' · '+rows.length+'</summary><div class="a1-dr-network-list">'+rows.map(([p,refs])=>'<div class="a1-dr-network-row" data-a1-dr-network-page="'+safe(p)+'"><h4>'+safe(title(p))+'</h4><div class="a1matrix-links">'+refs.map(r=>drFocusLink(p,drBackId(r.part,p),r.label+' · p. '+r.pages)).join('')+'</div></div>').join('')+'</div></details>';
+    }).join('')+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
+    const outcomes=["Poser la différence comme condition de la constitution des identités.","Écarter la généralité et poser la répétition comme problème positif.","Libérer la différence de ses quatre médiations représentatives.","Reconstruire la répétition à partir des synthèses du temps.","Déterminer les conditions de la pensée au-delà de la récognition.","Décrire la détermination des problèmes virtuels et l’actualisation.","Montrer comment l’intensité et l’individuation produisent des formes sensibles.","Unir les deux recherches : répétition différentielle et univocité."];
     const chapters=[
       ['Avant-propos','Pourquoi renverser le primat de l’identité ?','Lecture de passages structurants vérifiée',[['#a1-dr-preface','Lire']]],
       ['Introduction — Répétition et différence','Distinguer répétition, généralité et différence conceptuelle.','Lecture de passages structurants vérifiée',[['#a1-dr-intro','Lire']]],
@@ -29214,7 +29301,7 @@
       ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Lecture de passages structurants vérifiée',[['#a1-dr-five','Lire le chapitre'],[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
       ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Lecture de passages structurants vérifiée',[['#a1-dr-conclusion','Lire la conclusion'],[sec(16),'Guide historique']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel()+drChapterFivePanel()+drConclusionPanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. La lecture suivie porte sur des passages structurants, et non sur une collation ligne à ligne. </p><p>'+drJump('#a1-dr-network','Confrontations par dossier')+' </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3 a1-dr-plan-table" role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Partie</th><th scope="col" role="columnheader">Question directrice</th><th scope="col" role="columnheader">Ce que la lecture construit</th></tr></thead><tbody role="rowgroup">'+chapters.map((r,i)=>'<tr role="row" data-a1-dr-chapter="'+i+'"><th scope="row" role="rowheader">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td role="cell" data-dr-label="Question directrice">'+safe(r[1])+'</td><td role="cell" data-dr-label="Ce que la lecture construit">'+safe(outcomes[i])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drNetworkPanel()+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel()+drChapterFivePanel()+drConclusionPanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -29227,8 +29314,13 @@
     ];
     for(const [name,addition,ref] of extra){
       const previous=GLOSS_CONTEXTS[name]?.[w];
-      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, Avant-propos / Introduction, '+ref+'.'});
+      if(previous)drRecordGloss('opening',name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, Avant-propos / Introduction, '+ref+'.'});
     }
+  }
+
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const c=GLOSS_CONTEXTS['Synthèse passive']?.['Différence et répétition'];
+    if(c)c.hook='Opération constituante qui ne présuppose pas de sujet actif : contraction du présent et synthèse du passé pur.';
   }
 
   // V10.99 — Corpus original de Spinoza : inventaire séparé du commentaire deleuzien.
@@ -41270,7 +41362,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseDRConclusion(page,reviseDRChapterFive(page,reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))))))))));
+    const revised=reviseDROpening(page,reviseDRConclusion(page,reviseDRChapterFive(page,reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
