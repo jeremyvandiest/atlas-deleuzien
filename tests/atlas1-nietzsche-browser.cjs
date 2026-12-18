@@ -2232,6 +2232,38 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await opening.getByRole('button',{name:'Retour au plan du livre'}).click();
       assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-original-map');
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      // V10.207 : lecture suivie I et raccords réciproques.
+      const one=page.locator('[data-a1-dr-one]');
+      assert.equal(await one.count(),1);
+      assert.equal(await one.locator('[data-a1-dr-one-unit]').count(),29);
+      assert.equal(await one.locator('[data-a1-dr-one-part]').count(),5);
+      assert.equal(await one.locator('[data-a1-dr-one-lab]').count(),8);
+      assert.equal(await one.locator('table').count(),5);
+      assert.equal(await one.locator('[data-a1-dr-one-link]').count(),13);
+      await originalMap.locator('[data-a1-dr-chapter="2"]').getByRole('button',{name:'Lire le chapitre',exact:true}).click();
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-one');
+      const uni=one.locator('[data-a1-dr-one-unit="8"]');
+      await uni.locator(':scope > summary').click();
+      assert.match(await uni.innerText(),/modalités/);
+      assert.equal(await uni.locator('a').getAttribute('href'),'https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=57');
+      const oneLab=one.locator('[data-a1-dr-one-lab="3"]');
+      await oneLab.locator(':scope > summary').click();
+      assert.match(await oneLab.innerText(),/Correction/);
+      await one.locator('[data-a1-dr-one-link="author-scot"] button').click();
+      const scotBack=page.locator('[data-a1-dr-one-backlink="author-scot"]');
+      await scotBack.waitFor();
+      assert.match(await scotBack.innerText(),/57–58/);
+      await scotBack.getByRole('button',{name:'Lire le chapitre I dans le dossier œuvre'}).click();
+      await page.locator('[data-a1-dr-one]').waitFor();
+      for(const path of ['author-aristote','author-spinoza','author-nietzsche','author-hegel','author-leibniz','author-kant','author-platon','author-heidegger','author-joyce','route-difference','route-being-immanence','interlude-phenom']){
+        await page.evaluate(r=>go(r),path);
+        const backlink=page.locator('[data-a1-dr-one-backlink="'+path+'"]');
+        assert.equal(await backlink.count(),1);
+        assert.ok(await backlink.getByRole('button',{name:'Lire le chapitre I dans le dossier œuvre'}).isVisible());
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      }
+      await page.evaluate(()=>go('work-dr'));
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
       assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);
