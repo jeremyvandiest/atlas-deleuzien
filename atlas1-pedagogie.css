@@ -233,3 +233,11 @@
  #a1-dr-original-map .a1-dr-plan-table tbody td::before{content:attr(data-dr-label);display:block;font-weight:700;color:#244b54;font-size:12px;margin-bottom:3px}
  #a1-dr-original-map .a1-dr-plan-table tbody td:last-child{border-bottom:0}
 }
+
+/* V10.214 — LDS: repères de l’édition et navigation dans la carte existante. */
+#a1-lds-preface,[id^="a1-lds-block-"],[id^="a1-lds-series-"],#a1-lds-appendices{scroll-margin-top:72px}
+.lds-source-link{font:600 13px/1.5 system-ui,sans-serif;color:#244b54;text-decoration:underline;overflow-wrap:anywhere;display:inline-block;padding:6px 0}
+#a1-lds-preface .a1kant-extra{margin:10px 0;border:1px solid #cfc9bd;border-radius:8px;min-width:0}
+#a1-lds-preface .a1kant-extra>summary{cursor:pointer;min-height:44px;padding:10px 12px;font:600 14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+#a1-lds-preface .a1kant-extra>.bodytext{padding:0 12px 10px}
+#a1-lds-preface .a1kant-extra>summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
