@@ -1883,6 +1883,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-bergson-dr-unit]').count(),14);
   assert.equal(await page.locator('[data-a1-bergson-dr-idea]').count(),1);
   assert.equal(await page.locator('[data-a1-bergson-dr-idea-unit]').count(),16);
+  assert.equal(await page.locator('[data-a1-bergson-cinema-one]').count(),1);
+  assert.equal(await page.locator('[data-a1-bergson-cinema-one-unit]').count(),21);
   await page.evaluate(()=>go('work-bergson'));
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
@@ -1937,6 +1939,34 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:900});
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await twoGuide.locator(':scope > summary').click();
+  await page.setViewportSize({width:1280,height:900});
+  // V10.203 — Two explicitly Bergsonian commentaries in Cinéma 1.
+  const cinemaOne=page.locator('[data-a1-bergson-cinema-one]');
+  assert.equal(await cinemaOne.count(),1);
+  const cinemaOneGuide=cinemaOne.locator('[data-a1-bergson-cinema-one-guide]');
+  await cinemaOneGuide.locator(':scope > summary').click();
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-thesis]').count(),3);
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-levels]').count(),3);
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-interval]').count(),3);
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-variety]').count(),3);
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-crossing]').count(),4);
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-unit]').count(),21);
+  assert.equal(await cinemaOneGuide.locator('[data-a1-bergson-cinema-one-lab]').count(),7);
+  const cinemaOneCritical=cinemaOneGuide.locator('[data-a1-bergson-cinema-one-unit="C1.IV.11"]');
+  await cinemaOneCritical.locator(':scope > summary').click();
+  assert.match(await cinemaOneCritical.innerText(),/ne suffit pas à définir l’image-temps directe/);
+  const cinemaOneLab=cinemaOneGuide.locator('[data-a1-bergson-cinema-one-lab]').nth(5);
+  await cinemaOneLab.locator(':scope > summary').click();
+  await cinemaOneLab.locator('details > summary').click();
+  assert.match(await cinemaOneLab.innerText(),/le gros plan est un procédé/);
+  assert.ok(await cinemaOne.getByRole('link',{name:'Deleuze · Cinéma 1, Minuit 1983, table des matières',exact:true}).isVisible());
+  assert.ok(await cinemaOne.getByRole('link',{name:'Bergson · Matière et mémoire I',exact:true}).isVisible());
+  for(const [work,name] of [["Le Bergsonisme","Durée"],["Le Bergsonisme","Différence de nature"],["Le Bergsonisme","Image-souvenir"],["Le Bergsonisme","Virtuel"],["Matière et mémoire","Image"],["Matière et mémoire","Perception pure"],["Matière et mémoire","Centre d’indétermination"],["L’Évolution créatrice","Mécanisme cinématographique"]]){
+    assert.ok(await page.evaluate(([w,n])=>!!GLOSS_CONTEXTS[n]?.[w]?.sources?.includes('Cinéma 1, Minuit 1983'),[work,name]),name);
+  }
+  await page.setViewportSize({width:390,height:900});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await cinemaOneGuide.locator(':scope > summary').click();
   await page.setViewportSize({width:1280,height:900});
   // V10.202 — Bergson and DR IV, distinct from DR II and Le Bergsonisme.
   const drIdea=page.locator('[data-a1-bergson-dr-idea]');
@@ -2091,6 +2121,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await raccord.waitFor();
     assert.equal(await raccord.locator('button').count(),2,route);
     if(route==='author-riemann')assert.ok(await raccord.locator('[data-a1-bergson-riemann-source]').isVisible());
+    if(route==='work-cinema'){
+      const cinemaPanel=page.locator('[data-a1-bergson-cinema-one]');
+      assert.equal(await cinemaPanel.count(),1);
+      assert.equal(await cinemaPanel.locator('[data-a1-bergson-cinema-one-unit]').count(),21);
+      assert.equal(await cinemaPanel.locator('table').count(),5);
+      assert.ok(await cinemaPanel.getByRole('link',{name:'Bergson · L’Évolution créatrice IV',exact:true}).isVisible());
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    }
     if(route==='work-dr'){
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
