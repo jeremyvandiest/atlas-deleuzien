@@ -5891,7 +5891,7 @@
       "Le contraste porte sur l’explication de la différence : Deleuze lit Bergson comme cherchant une différenciation positive, non une contradiction qui gouvernerait le devenir. Le Bergsonisme II distingue notamment les négatifs de limitation et d’opposition ; il ne s’ensuit pas que toute différence chez Hegel soit réductible à une opposition abstraite. Les textes de Hegel restent à vérifier sur ce point."
     ],
     "author-spinoza": ["Comparaison","L’Essai III et Matière et mémoire IV posent la liberté depuis la durée et la mémoire ; Spinoza pense la liberté comme activité par la compréhension de la nécessité. Dans L’Intuition philosophique, Bergson conjecture une direction commune à l’acte de connaître et à l’activité divine chez Spinoza ; le rapprochement a un appui ciblé en Éthique V, 36, mais ne permet pas de confondre éternité spinoziste et durée bergsonienne."],
-    "author-leibniz": ["Contraste","L’Essai III interroge la prévision d’un acte libre ; L’Évolution créatrice IV confronte les métaphysiques modernes au devenir. Le monde de Leibniz et la production temporelle du nouveau ne relèvent pas d’un même régime du possible."],
+    "author-leibniz": ["Contraste","L’Essai III interroge la prévision d’un acte libre ; L’Évolution créatrice IV confronte les métaphysiques modernes au devenir. Le monde de Leibniz et la production temporelle du nouveau ne relèvent pas d’un même régime du possible. DR IV, p. 274–275, relève une tension chez Leibniz entre la structure virtuelle de l’Idée et le modèle de réalisation d’un possible. C’est un diagnostic de Deleuze, non une lecture exhaustive de Leibniz."],
     "author-riemann": [
       "Transformation",
       "Riemann distingue les variétés discrètes et continues selon la possibilité de transition continue entre déterminations ; il traite le dénombrement, la mesure et le fondement des rapports métriques (leçon de 1854, A § I et C § III, texte vérifié). Dans Le Bergsonisme II (p. 39–40, trad. anglaise), Deleuze rapproche cette distinction de celle des multiplicités bergsoniennes, tout en soulignant leur écart. La durée qualitative ne se confond pas avec le continu mathématique ; l’hypothèse d’une influence directe reste à documenter."
@@ -5910,7 +5910,7 @@
     ],
     "work-dr": [
       "Transformation",
-      "Le passé pur bergsonien éclaire la deuxième synthèse du temps : DR II, p. 108–113, 115, 119 et 125 (texte français confronté). Le panneau Temps distingue habitus, mémoire active, seconde synthèse et avenir, ainsi que les quatre paradoxes du passé. Les transformations du virtuel et de l’actualisation par l’Idée-problème et les rapports différentiels appellent une confrontation distincte au chapitre IV."
+      "Le passé pur bergsonien éclaire la deuxième synthèse du temps : DR II, p. 108–113, 115, 119 et 125 (texte français confronté). Le panneau Temps distingue habitus, mémoire active, seconde synthèse et avenir, ainsi que les quatre paradoxes du passé. DR IV, p. 236–238 et 269–277 (passages confrontés), distingue le virtuel et l’actuel dans l’Idée et relie l’Essai, Matière et mémoire et L’Évolution créatrice (p. 274, note 1). Deux panneaux distincts : Temps et Virtuel/Idée. Le chapitre V et le détail du calcul différentiel restent à étudier dans la rénovation complète de DR."
     ],
     "work-cinema": [
       "Transformation",
@@ -5930,13 +5930,13 @@
     ],
     "route-transc-genesis": [
       "Déplacement",
-      "Après les conditions kantiennes de possibilité, Bergson ouvre le problème des conditions de l’expérience réelle. La division et le recoupement des tendances visent les conditions singulières du mixte, non un sujet universel déjà constitué. Le Bergsonisme I distingue ces deux opérations ; ne pas leur identifier directement la différenciation génétique discutée en V."
+      "Après les conditions kantiennes de possibilité, Bergson ouvre le problème des conditions de l’expérience réelle. La division et le recoupement des tendances visent les conditions singulières du mixte, non un sujet universel déjà constitué. Le Bergsonisme I distingue ces deux opérations ; ne pas leur identifier directement la différenciation discutée en V. DR IV, p. 237–238, articule structure et genèse dans l’Idée : constitution des relations virtuelles et leur incarnation ; cela déplace la méthode de Bergson, sans s’y réduire."
     ],
     "route-subject": ["Déplacement","Dans l’Essai, le moi qui dure n’est pas une collection d’états séparés ; dans Matière et mémoire I, notre corps appartient d’abord au champ des images. Cela déplace le point de départ du sujet percevant, sans faire de Bergson un théoricien du préindividuel au sens de Simondon ou de Deleuze."],
-    "route-history-becoming": ["Comparaison","Dans L’Évolution créatrice I et IV, la durée rend la nouveauté irréductible à la répétition d’un plan préétabli. Ce problème aide à distinguer devenir et simple succession historique ; Le Bergsonisme V confronte le modèle de réalisation au modèle de différenciation. Il n’établit pas à lui seul la notion deleuzienne de devenir."],
+    "route-history-becoming": ["Comparaison","Dans L’Évolution créatrice I et IV, la durée rend la nouveauté irréductible à la répétition d’un plan préétabli. Ce problème aide à distinguer devenir et simple succession historique ; Le Bergsonisme V et DR IV (p. 272–274) opposent le modèle de réalisation à la création par différenciation. Ce raccord ne suffit pas à définir toutes les acceptions ultérieures du devenir deleuzien."],
     "route-difference": [
       "Transformation",
-      "La différence de nature devient une question de multiplicité et de durée ; l’actualisation produit ensuite de nouvelles différences. Le Bergsonisme V distingue l’analyse du mixte de la genèse des lignes divergentes. Cette différenciation est distincte de la généalogie nietzschéenne des valeurs et sera remaniée dans la théorie deleuzienne de l’intensité."
+      "La différence de nature devient une question de multiplicité et de durée ; l’actualisation produit ensuite de nouvelles différences. Le Bergsonisme V distingue l’analyse du mixte de la genèse des lignes divergentes. DR IV, p. 270–274, distingue la différentiation du problème (t) de la différenciation de l’actuel (c), et articule ce modèle aux trois ouvrages bergsoniens. Cette genèse se distingue de la généalogie des valeurs ; la théorie de l’intensité de DR V reste à confronter."
     ],
     "route-image-thought": [
       "Déplacement",
@@ -5965,7 +5965,7 @@
     "interlude-prag": ["Comparaison","La Pensée et le mouvant contient un essai sur William James et la vérité. Bergson et James offrent des ressources pour interroger l’action et l’expérience, mais l’intuition de la durée ne se réduit pas à une théorie pragmatiste de la vérité. Étude primaire de l’essai à poursuivre."],
     "interlude-french-theory": [
       "Contexte",
-      "L’importance du commentaire de Bergson dès 1966 rappelle l’ancrage propre de Deleuze dans l’histoire de la philosophie. Le regroupement ultérieur sous le nom de French Theory ne rend pas compte à lui seul de cette filiation."
+      "L’importance du commentaire de Bergson dès 1966 rappelle l’ancrage propre de Deleuze dans l’histoire de la philosophie. Le regroupement ultérieur sous le nom de French Theory ne rend pas compte à lui seul de cette filiation. Dans DR IV, p. 236–238, Deleuze rapproche multiplicité, structure et genèse tout en nommant Bergson et Husserl ; ne pas assimiler cette reprise à une simple théorie structuraliste du langage."
     ],
     "interlude-analytic": [
       "Comparaison",
@@ -14358,7 +14358,7 @@
     ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","Le chapitre III distingue la mémoire-souvenir et la mémoire-contraction : ne pas les confondre avec l’habitude et le souvenir d’événement distingués par Bergson dans Matière et mémoire II. La lecture ontologique ne réfute pas les mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","DR II, p. 108–125, distingue habitude, passé pur et avenir ; quatre paradoxes y sont réorganisés. La confrontation de ces matériaux à Cinéma 2 reste à mener."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le chapitre IV articule la distinction matière/mémoire et les degrés virtuels de la contraction ; Deleuze systématise aussi l’unité du temps explicitement défendue par Bergson dans Durée et simultanéité."],
-    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V (p. 96–103, trad. anglaise) · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
+    ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V (p. 96–103, trad. anglaise) · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital. DR IV, p. 274, et sa note 1 relient explicitement l’Essai II, le cône du passé et L’Évolution créatrice. C’est une reconstruction de Deleuze, pas une théorie biologique."],
     ["Intuition, différence et degrés de durée","Introduction à la métaphysique · L’Évolution créatrice III","L’intuition vise la réalité en mouvement ; Bergson distingue l’analyse stabilisante, des concepts ajustés au réel et une pluralité de tensions de durée.","Le Bergsonisme I–V · cours de Saint-Cloud, 9 mai 1960","Dans le manuscrit publié en 2004 (p. 186–188), Deleuze reconstruit trois dimensions : division des phénomènes mixtes en directions qualitativement distinctes, dissymétrie de la différence et genèse à partir des degrés virtuels de la durée. La difficulté entre différences de nature et de degré est également posée p. 178. Il s’agit du cours, non d’une collation du texte de 1966 ni d’une identification des doctrines."],
     ["Vérité, expérience et création","Sur le pragmatisme de William James · Introduction I","Bergson interprète la vérité comme création de voies dans la réalité mobile sans confondre création et arbitraire ; la note 5 précise le statut de sa formule. James distingue vérification, croyance et contraintes de l’expérience.","Cinéma 2 · cours sur vérité et temps, 13 décembre 1983","Deleuze rapproche James de nouveaux modes de perception et Bergson du nouveau découpage du monde par les concepts. Il élabore ensuite sa propre articulation concept, affect, percept et création du vrai dans la crise temporelle de la forme du vrai. Ce rapprochement primaire n’identifie pas la vérification pragmatiste et les puissances du faux."]
   ];
@@ -16034,10 +16034,313 @@
     const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
     const units=bergsonDRTimeUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Différence et répétition II, PUF 1968, p. '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
     const labs=bergsonDRTimeLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
-    return '<section class="section-card" data-a1-bergson-dr-time><h3>De Bergson à Différence et répétition II · les synthèses du temps</h3><div class="bodytext"><p><b>Découvrir :</b> savoir anticiper la suite d’une expérience, pouvoir se remémorer le passé et créer du nouveau sont trois problèmes différents.</p><p><b>Assimiler :</b> Deleuze réarticule la contraction humienne de la succession, la survivance bergsonienne du passé et sa propre théorie de la répétition orientée vers l’avenir. Ces trois synthèses ne sont ni trois compartiments chronologiques ni trois étapes psychologiques successives.</p><p><b>Approfondir :</b> la seconde synthèse fournit une condition du passage des présents. Dans Différence et répétition, Deleuze nomme quatre paradoxes dont la répartition ne reproduit pas exactement celle du Bergsonisme III. La troisième synthèse déplace le problème au-delà de la mémoire.</p><p>'+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=112','Deleuze · DR II, p. 108')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=115','Deleuze · les paradoxes, p. 111–112')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=123','Deleuze · le dépassement du fondement, p. 119')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=129','Deleuze · articulation des trois synthèses, p. 125')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III','Bergson · Matière et mémoire III')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_V','Bergson · L’Énergie spirituelle V')+'</p><details class="a1kant-extra" data-a1-bergson-dr-guide><summary>Concordance des textes · 14 repères et 5 ateliers</summary>'+bergsonDRTimeTables.map(r=>table(...r)).join('')+'<h4>Les quatorze repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='dr'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-dr','Œuvre · Différence et répétition'))+bergsonLink('route-time','Route · Temps')+'</div><p>Lecture ciblée du chapitre II, texte français PUF 1968, p. 108, 110–113, 115, 119 et 125 (PDF numérisé), confrontée aux passages de Bergson cités. Les quatre tableaux, les repères et les ateliers constituent une reconstruction pédagogique Atlas ; les quatre paradoxes sont explicitement nommés dans DR II (le quatrième p. 112). Les synthèses ne sont pas un modèle expérimental du cerveau. Ce panneau n’est ni une annotation exhaustive de DR II ni une révision complète de Différence et répétition. Le dossier de l’Idée et de l’actualisation, puis les deux Cinéma, restent à confronter à leurs textes.</p></div></section>';
+    return '<section class="section-card" data-a1-bergson-dr-time><h3>De Bergson à Différence et répétition II · les synthèses du temps</h3><div class="bodytext"><p><b>Découvrir :</b> savoir anticiper la suite d’une expérience, pouvoir se remémorer le passé et créer du nouveau sont trois problèmes différents.</p><p><b>Assimiler :</b> Deleuze réarticule la contraction humienne de la succession, la survivance bergsonienne du passé et sa propre théorie de la répétition orientée vers l’avenir. Ces trois synthèses ne sont ni trois compartiments chronologiques ni trois étapes psychologiques successives.</p><p><b>Approfondir :</b> la seconde synthèse fournit une condition du passage des présents. Dans Différence et répétition, Deleuze nomme quatre paradoxes dont la répartition ne reproduit pas exactement celle du Bergsonisme III. La troisième synthèse déplace le problème au-delà de la mémoire.</p><p>'+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=112','Deleuze · DR II, p. 108')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=115','Deleuze · les paradoxes, p. 111–112')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=123','Deleuze · le dépassement du fondement, p. 119')+' · '+ext('https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=129','Deleuze · articulation des trois synthèses, p. 125')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III','Bergson · Matière et mémoire III')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_V','Bergson · L’Énergie spirituelle V')+'</p><details class="a1kant-extra" data-a1-bergson-dr-guide><summary>Concordance des textes · 14 repères et 5 ateliers</summary>'+bergsonDRTimeTables.map(r=>table(...r)).join('')+'<h4>Les quatorze repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='dr'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-dr','Œuvre · Différence et répétition'))+bergsonLink('route-time','Route · Temps')+'</div><p>Lecture ciblée du chapitre II, texte français PUF 1968, p. 108, 110–113, 115, 119 et 125 (PDF numérisé), confrontée aux passages de Bergson cités. Les quatre tableaux, les repères et les ateliers constituent une reconstruction pédagogique Atlas ; les quatre paradoxes sont explicitement nommés dans DR II (le quatrième p. 112). Les synthèses ne sont pas un modèle expérimental du cerveau. Ce panneau n’est ni une annotation exhaustive de DR II ni une révision complète de Différence et répétition. Le panneau distinct DR IV reprend l’Idée et l’actualisation ; les deux Cinéma restent à confronter à leurs textes.</p></div></section>';
+  }
+
+  // V10.202 — Bergson dans DR IV : Idée et actualisation, indépendante du panneau Temps.
+  const bergsonDRIdeaUnits=[
+  [
+    "DR.IV.1",
+    "Une multiplicité plutôt qu’une somme",
+    "236–237",
+    "Essai II ; Le Bergsonisme II",
+    "Deleuze reprend explicitement la notion bergsonienne de multiplicité, mais l’emploie pour une structure définie par ses relations propres.",
+    "Une composition musicale ne devient pas intelligible par le seul nombre de notes : il faut comprendre leurs rapports et leur enchaînement.",
+    "L’Idée deleuzienne n’est pas identique à la durée vécue ; l’exemple ne constitue pas sa définition mathématique."
+  ],
+  [
+    "DR.IV.2",
+    "Les dimensions d'une Idée",
+    "237",
+    "Essai II ; Le Bergsonisme II, comparaison avec Riemann",
+    "Pour caractériser une multiplicité il faut préciser ses variables, les relations entre leurs variations et les déterminations qui en résultent.",
+    "La couleur d’une projection varie selon l’éclairage, les matériaux et les relations entre les couleurs ; une seule mesure ne suffit pas à caractériser le phénomène.",
+    "Une analogie avec des variables ne suffit pas à établir une équation ou une variété riemannienne."
+  ],
+  [
+    "DR.IV.3",
+    "Des éléments sans identité préalable",
+    "237",
+    "Le Bergsonisme II, différence de nature",
+    "Deleuze refuse de commencer l'analyse par de petites choses déjà formées : les éléments différentiels ne prennent leur détermination que dans un système de relations.",
+    "Une position dans une chorégraphie prend son sens par rapport aux autres gestes, et non par son nom isolé.",
+    "Les éléments de l'Idée sont virtuels, pas simplement des objets microscopiques réels mais cachés."
+  ],
+  [
+    "DR.IV.4",
+    "La détermination réciproque",
+    "237",
+    "Le Bergsonisme II ; déplacement propre à DR",
+    "Les rapports déterminent ensemble les éléments qu’ils articulent. Ni les éléments isolés ni une unité supérieure ne suffisent à rendre compte de la structure.",
+    "Dans une composition sonore, une note peut jouer un rôle différent selon les intervalles et les tensions du passage.",
+    "Les rapports différentiels ne sont pas simplement les interactions causales de choses actuelles déjà formées."
+  ],
+  [
+    "DR.IV.5",
+    "La troisième condition : l’incarnation",
+    "237–238",
+    "L’Évolution créatrice I–II ; Le Bergsonisme V",
+    "L’Idée n’est génétique que si l’on examine comment les relations virtuelles s’incarnent dans des relations, configurations et formes actuelles.",
+    "Une tension dramatique se traduit dans la distribution des regards, distances et rythmes d’une scène.",
+    "L'analogie n'autorise pas à faire de tout travail de conception une actualisation au sens technique de Deleuze."
+  ],
+  [
+    "DR.IV.6",
+    "Genèse et structure",
+    "237–238",
+    "Essai II ; L’Évolution créatrice I ; Le Bergsonisme V",
+    "Deleuze mobilise la structure pour comprendre la genèse et non pour substituer un tableau immobile au devenir : il change le sens de la relation entre condition et produit.",
+    "Une grammaire de composition et les œuvres qui l'explorent ne sont pas du même ordre ; la seconde ne se déduit pas d’un inventaire des pièces.",
+    "La genèse structurale n'est ni la chronologie d'un produit ni un récit d'évolution biologique."
+  ],
+  [
+    "DR.IV.7",
+    "Réalité sans actualité",
+    "269–270",
+    "Matière et mémoire III ; Le Bergsonisme III–V",
+    "Deleuze précise que le virtuel relève du réel. Il ne se définit pas par une absence mais par la structure de rapports et de singularités.",
+    "Dans une œuvre, une organisation relationnelle dépasse l’inventaire des objets visiblement présentés.",
+    "Le virtuel ne désigne ni un univers numérique ni un vague ensemble d'avenirs imaginaires."
+  ],
+  [
+    "DR.IV.8",
+    "Détermination complète et intégralité",
+    "270",
+    "MM III, niveaux du cône ; déplacement propre à DR",
+    "Une structure virtuelle peut être déterminée quant à ses rapports sans que les déterminations de l'objet actuel soient déjà constituées. Deleuze distingue ainsi deux sens de la complétude.",
+    "Connaître précisément les contraintes d'une improvisation ne revient pas à connaître chaque geste qui sera effectué.",
+    "Une détermination complète du virtuel ne signifie pas que le résultat actuel est prédessiné ni qu'il est calculable à partir de ces données seules."
+  ],
+  [
+    "DR.IV.9",
+    "Différentiation : l’Idée-problème",
+    "270–271",
+    "Le Bergsonisme II et V ; dépassement terminologique propre à DR",
+    "Le t désigne l'articulation du virtuel : différentes relations, leurs variations et les singularités qui en dépendent.",
+    "Le problème d'aménager un passage est défini par les rapports entre flux, accès et contraintes ; ces rapports ne forment pas encore le bâtiment.",
+    "Ne pas confondre différentiation philosophique avec la seule opération de dérivation mathématique."
+  ],
+  [
+    "DR.IV.10",
+    "Différenciation : la production de l’actuel",
+    "270–271",
+    "L’Évolution créatrice I–II ; Le Bergsonisme V",
+    "Le c concerne la constitution des formes et des relations actuelles qui incarnent les conditions du problème.",
+    "Des aménagements distincts peuvent répondre aux mêmes tensions générales selon le terrain et l’usage.",
+    "Actualiser n'est pas recopier une maquette ; l'analogie architecturale ne démontre pas l’ontologie de l’Idée."
+  ],
+  [
+    "DR.IV.11",
+    "Deux axes de l’actualisation",
+    "271–272",
+    "L’Évolution créatrice I–II",
+    "Deleuze distingue les différences propres aux formes et qualités des différences dans leurs parties, tout en les considérant solidaires.",
+    "Dans un spectacle, le caractère d'une scène et la distribution des espaces, voix et gestes se déterminent ensemble.",
+    "Une différence qualitative ne se réduit pas au nombre de composants ; le passage mobilise aussi des exemples biologiques historiques."
+  ],
+  [
+    "DR.IV.12",
+    "Possible et virtuel",
+    "272–274",
+    "La Pensée et le mouvant, Le Possible et le réel ; Le Bergsonisme V",
+    "Le modèle de réalisation suppose une forme préfigurée ; le modèle de l’actualisation porte sur la production de formes par divergence. Deleuze reprend la critique bergsonienne de la projection rétrospective.",
+    "Un film terminé nous paraît pouvoir être imaginé avant son tournage, mais sa composition précise a été inventée pendant sa création.",
+    "La critique du possible rétrojeté ne rend pas illégitimes toute prévision pratique ni toute possibilité logique."
+  ],
+  [
+    "DR.IV.13",
+    "Ressemblance et genèse",
+    "273–274",
+    "L’Évolution créatrice I, exemple de l’œil (Alcan 1908, p. 68–75)",
+    "Des formes analogues peuvent être obtenues par des genèses distinctes. Pour Deleuze, la similitude du résultat ne suffit donc pas à expliquer le processus créateur.",
+    "Deux effets visuels proches peuvent être produits par des installations optiques ou des techniques de montage très différentes.",
+    "La convergence des yeux n'établit pas l'élan vital : la biologie contemporaine distingue convergences anatomiques, mécanismes développementaux et héritages génétiques communs."
+  ],
+  [
+    "DR.IV.14",
+    "Du cône à l’évolution : le raccord explicite",
+    "274, note 1",
+    "Essai II ; Matière et mémoire III ; L’Évolution créatrice I–II",
+    "Deleuze articule ces trois ouvrages : la pluralité interne de la mémoire virtuelle devient, dans sa reconstruction, la condition de productions divergentes. Il rapproche un niveau du cône d'une ligne de différenciation.",
+    "Une histoire commune peut nourrir des pratiques qui créent des formes divergentes plutôt que reproduire un modèle identique.",
+    "Bergson ne donne pas une théorie mathématique des singularités du cône : cette unification est l’interprétation explicite de Deleuze."
+  ],
+  [
+    "DR.IV.15",
+    "Le contraste leibnizien",
+    "274–275",
+    "L’Évolution créatrice IV ; Le Possible et le réel",
+    "Deleuze repère chez Leibniz une tension entre l'analyse différentielle des Idées et la réalisation d'un possible. Bergson lui sert à maintenir la distinction entre virtuel et possible.",
+    "Distinguer ce qui rend un événement intelligible de la représentation d’un monde déjà conçu dans le détail.",
+    "Il s'agit du diagnostic de Deleuze, non d'une exégèse indépendante complète de Leibniz."
+  ],
+  [
+    "DR.IV.16",
+    "Les dynamismes de l’actualisation",
+    "276–277",
+    "L’Évolution créatrice II ; déplacement propre à DR",
+    "La production de formes nécessite des opérations situées et rythmées, que Deleuze examine notamment à partir de l’embryologie. Ce problème ouvre sur le rôle de l’intensité dans le chapitre V.",
+    "Pour comprendre une sculpture, observer la série des gestes de transformation du matériau en plus de la forme finale.",
+    "Les dynamismes spatio-temporels sont un concept philosophique ; l’étude empirique des mouvements morphogénétiques obéit à ses propres méthodes. DR V reste à lire séparément."
+  ]
+];
+  const bergsonDRIdeaLabs=[
+  [
+    "Atelier 1 · La multiplicité",
+    "Une mélodie est-elle expliquée par le nombre de notes qu’elle contient ? Quel déplacement fait DR IV par rapport à l’Essai II ?",
+    "Non. Le nombre ne restitue pas les relations constitutives de la durée mélodique. DR IV généralise la question de l'organisation interne en construisant l'Idée comme multiplicité de relations différentielles et non comme seul vécu de conscience."
+  ],
+  [
+    "Atelier 2 · Les trois conditions",
+    "Si un rapport entre des éléments détermine leur rôle mais n’a aucun lien avec les formes effectives, suffit-il à définir une Idée au sens de DR IV ?",
+    "Non : distinguer le statut virtuel des éléments, leur détermination mutuelle et la possibilité d’une incarnation dans des formes et relations actuelles. La troisième condition introduit la question génétique."
+  ],
+  [
+    "Atelier 3 · Les deux lettres",
+    "Quel est le sens philosophique de la différence entre différentiation (t) et différenciation (c) ?",
+    "Le premier terme concerne la structure virtuelle du problème ; le second, les formes et relations produites dans l’actualisation. Il ne s’agit pas de deux époques successives observables directement."
+  ],
+  [
+    "Atelier 4 · L’image rétrospective",
+    "Une scène réussie lors d'une improvisation te paraît ensuite avoir toujours été possible sous cette forme précise. Que critique Bergson ?",
+    "Il critique la projection dans le passé de l’image du résultat créé. Deleuze oppose à ce modèle de réalisation d'une forme identique celui de la création de différences. Cela ne condamne pas la préparation ou les hypothèses de travail."
+  ],
+  [
+    "Atelier 5 · L’œil et la convergence",
+    "Des lignées différentes produisent des yeux de type caméra. Peut-on en déduire qu'une force vitale métaphysique en est la cause ?",
+    "Non. Ce résultat invite à distinguer similitude et genèse, mais l'explication biologique requiert la comparaison des voies développementales, de l'héritage génétique et des mécanismes évolutifs. L'interprétation bergsonienne est historique et philosophique."
+  ],
+  [
+    "Atelier 6 · Le cône et l’évolution",
+    "Le cône dessiné par Bergson dans Matière et mémoire est-il une carte des espèces biologiques ?",
+    "Non. Dans MM III, il représente la mémoire et son rapport au présent. Dans DR IV, p. 274, Deleuze relie cette multiplicité virtuelle aux lignes de L’Évolution créatrice. C'est une reconstruction ontologique, pas un arbre phylogénétique."
+  ]
+];
+  const bergsonDRIdeaTables=[
+  [
+    "L’Idée : les trois conditions explicites (p. 237)",
+    [
+      "Condition",
+      "Définition en contexte",
+      "Question de lecture"
+    ],
+    [
+      [
+        "Éléments virtuels",
+        "Les éléments ne sont pas des formes déjà constituées.",
+        "Qu'est-ce qui n'est pas préformé ?"
+      ],
+      [
+        "Relations réciproques",
+        "Les éléments se déterminent les uns par les autres.",
+        "Quel système de relations les articule ?"
+      ],
+      [
+        "Incarnation",
+        "Les relations se traduisent dans des formes et des relations actuelles.",
+        "Comment la structure intervient-elle dans une genèse ?"
+      ]
+    ],
+    "conditions"
+  ],
+  [
+    "Différentiation et différenciation",
+    [
+      "Registre",
+      "Deux aspects",
+      "Fonction"
+    ],
+    [
+      [
+        "Différentiation (t)",
+        "Variétés de rapports et singularités",
+        "Détermination du problème virtuel."
+      ],
+      [
+        "Différenciation (c)",
+        "Qualités/espèces et parties/étendues",
+        "Production de formes actuelles."
+      ],
+      [
+        "Dynamismes",
+        "Mouvements, rythmes et opérations",
+        "Conditions effectives de la genèse en espace et temps."
+      ]
+    ],
+    "operations"
+  ],
+  [
+    "Réalisation ou actualisation ?",
+    [
+      "Aspect",
+      "Le possible (critique)",
+      "Le virtuel"
+    ],
+    [
+      [
+        "Statut",
+        "La forme conçue précède sa réalisation",
+        "Réalité du problème, non de ses solutions déjà formées"
+      ],
+      [
+        "Relation au produit",
+        "Ressemblance et identité présupposée",
+        "Correspondance sans copie"
+      ],
+      [
+        "Processus",
+        "Sélection ou limitation d'options préformées",
+        "Création de différences"
+      ],
+      [
+        "Précaution",
+        "Le raisonnement logique reste utile",
+        "Ne signifie pas nouveauté arbitraire"
+      ]
+    ],
+    "contrast"
+  ],
+  [
+    "Les trois ouvrages reliés dans DR IV, p. 274 n. 1",
+    [
+      "Bergson",
+      "Transformation dans DR",
+      "À ne pas confondre"
+    ],
+    [
+      [
+        "Essai II : multiplicité qualitative",
+        "Le problème d'une unité interne sans juxtaposition conduit à l'Idée-multiplicité.",
+        "Durée vécue et système de rapports différentiels."
+      ],
+      [
+        "Matière et mémoire III : le cône",
+        "Les niveaux coexistants sont relus comme pluralité de rapports et de singularités.",
+        "Niveaux virtuels et périodes datées."
+      ],
+      [
+        "L’Évolution créatrice I–II : divergence",
+        "La production de formes différenciées est pensée en rapport avec la pluralité virtuelle.",
+        "Ontologie de la création et mécanismes de l'évolution."
+      ],
+      [
+        "Le Possible et le réel : critique du possible",
+        "L'opposition réalisation/actualisation explicite un autre modèle de la nouveauté.",
+        "Rétroprojection et anticipation pratique."
+      ]
+    ],
+    "corpus"
+  ]
+];
+  function bergsonDRIdeaPanel(kind){
+    const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr data-a1-bergson-dr-idea-'+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    const units=bergsonDRIdeaUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-idea-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Différence et répétition IV, PUF 1968, p. '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
+    const labs=bergsonDRIdeaLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-dr-idea-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
+    return '<section class="section-card" data-a1-bergson-dr-idea><h3>De Bergson à Différence et répétition IV · le virtuel et l’Idée</h3><div class="bodytext"><p><b>Découvrir :</b> comprendre comment une œuvre se forme exige autre chose que la comparaison des formes finales. Un problème bien défini ne contient pas déjà l’image de sa solution.</p><p><b>Assimiler :</b> la durée et les multiplicités, le cône de la mémoire, puis la création divergente des formes constituent trois ressources bergsoniennes que Deleuze relie explicitement p. 274. Il les réarticule dans sa théorie de l’Idée. Les rapports et les singularités caractérisent le virtuel, tandis que leurs incarnations caractérisent l’actuel.</p><p><b>Approfondir :</b> l’Idée comporte des éléments sans identité préalable, leurs relations de détermination mutuelle, et l’incarnation de ces rapports dans des relations et formes actuelles (p. 237). La différentiation (t) et la différenciation (c) désignent deux aspects du processus. Le réel comprend les deux régimes, et l’actualisation ne reproduit pas un possible préformé. Les dynamismes spatio-temporels ouvrent la question distincte de l’intensité.</p><p>'+ext('https://fr.scribd.com/document/378360361/1968-Deleuze-Difference-Et-Repetition-OCR-Mejorado','Deleuze · DR IV, texte français OCR')+' · '+ext('https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience/Chapitre_II','Bergson · Essai II')+' · '+ext('https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III','Bergson · Matière et mémoire III')+' · '+ext('https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_I','Bergson · L’Évolution créatrice I')+' · '+ext('https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/Le_Possible_et_le_r%C3%A9el','Bergson · Le Possible et le réel')+' · '+ext('https://pubmed.ncbi.nlm.nih.gov/24902832/','Repère biologique · évolution de la vision')+'</p><details class="a1kant-extra" data-a1-bergson-dr-idea-guide><summary>Concordance des textes · 16 repères et 6 ateliers</summary>'+bergsonDRIdeaTables.map(r=>table(...r)).join('')+'<h4>Les seize repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+(kind==='dr'?bergsonLink('author-bergson','Auteur · Bergson')+bergsonLink('work-bergson','Œuvre · Le Bergsonisme'):bergsonLink('work-dr','Œuvre · Différence et répétition'))+bergsonLink('route-difference','Route · Différence')+bergsonLink('route-transc-genesis','Route · Genèse transcendantale')+'</div><p>Lecture ciblée du chapitre IV, PUF 1968, p. 236–238, 269–275 et 276–277, dans le texte français numérisé (OCR imparfait, pagination imprimée recoupée aux repères bibliographiques). Les trois conditions de l’Idée et le raccord des trois livres sont explicites chez Deleuze ; les tableaux et les repères sont des reconstructions Atlas. Les exemples biologiques historiques ne démontrent ni une force vitale ni une incompatibilité avec la génétique et l’évolution. La théorie de l’intensité du chapitre V, les rapports différentiels et la question mathématique dans tout leur détail relèvent de la refonte de DR, pas de cette confrontation ciblée.</p></div></section>';
   }
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les cinq chapitres du Bergsonisme et la note 2 de 1934 sont confrontés dans les panneaux suivants, ainsi que les synthèses du temps dans Différence et répétition II. Les autres transformations restent à collationner.</p>'+bergsonDeleuzeNav()+'<div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-time]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Temps</button></div>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les cinq chapitres du Bergsonisme et la note 2 de 1934 sont confrontés dans les panneaux suivants, ainsi que les synthèses du temps et l’Idée dans Différence et répétition II et IV. Les deux Cinéma et les autres transformations restent à collationner.</p>'+bergsonDeleuzeNav()+'<div class="a1matrix-links"><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-time]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Temps</button><button class="a1matrix-jump" type="button" onclick="document.querySelector(\'[data-a1-bergson-dr-idea]\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Différence et répétition · Virtuel et Idée</button></div>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
@@ -19180,7 +19483,7 @@
   [
     "Œuvres",
     "Le Bergsonisme : 46 contextes de glossaire ; liens de retour sur 8 autres dossiers œuvres",
-    "Cinq chapitres du Bergsonisme confrontés : 78 repères, 30 ateliers, 21 tableaux, distincts du corpus original. DR II, synthèses du temps : 14 repères, 5 ateliers et 4 tableaux en plus. Confronter encore DR IV et Cinéma."
+    "Cinq chapitres du Bergsonisme confrontés : 78 repères, 30 ateliers, 21 tableaux, distincts du corpus original. DR II, synthèses du temps : 14 repères, 5 ateliers et 4 tableaux ; DR IV, virtuel et Idée : 16 repères, 6 ateliers et 4 tableaux supplémentaires. Confronter encore Cinéma ; DR V relève du chantier DR complet."
   ],
   [
     "Routes",
@@ -19278,7 +19581,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire des 147 dossiers réalisé en V10.200 à partir des fonctions de page (contrôle simulé du code, non contrôle visuel), complété en V10.201 pour les synthèses du temps. Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire des 147 dossiers réalisé en V10.200 à partir des fonctions de page (contrôle simulé du code, non contrôle visuel), complété en V10.201 pour les synthèses du temps et en V10.202 pour DR IV. Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -22230,7 +22533,7 @@
       if(kind==='author'){
         html=html.replace('8. Le cerveau ne stocke pas le passé','8. Le rôle du cerveau selon Bergson').replace('Il ne produit ni le monde perçu ni le passé.','Dans cette hypothèse philosophique, il ne produit ni le monde perçu ni le passé pur.').replace(/Sa fonction est plus intéressante :[\s\S]*?<\/p>/,'La sélection corporelle permet, dans ce modèle, l’insertion du souvenir dans l’action. Bergson interprète certaines pathologies comme des troubles de l’actualisation ; cette lecture historique ne tranche pas les débats neuroscientifiques actuels.</p>').replace('9. Du dualisme méthodique au monisme du Temps','9. Du dualisme bergsonien au monisme du Temps chez Deleuze').replace('Le Temps unique n’est donc pas homogène : il est la coexistence virtuelle d’une infinité de niveaux et de flux.','Dans la reconstruction de Deleuze, le Temps unique n’est donc pas homogène : il désigne une coexistence virtuelle des niveaux et des flux.');
       }
-      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeOnePanel(kind)+bergsonDeleuzeTwoPanel(kind)+bergsonDeleuzeThreePanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+bergsonDRTimePanel(kind)+'</main>');
+      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeOnePanel(kind)+bergsonDeleuzeTwoPanel(kind)+bergsonDeleuzeThreePanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+bergsonDRTimePanel(kind)+bergsonDRIdeaPanel(kind)+'</main>');
       html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
         const n=Number(strip(h).match(/^(\d+)\./)?.[1]),r=bergsonEditorial[kind][n];
         return r?m+'<div class="bodytext" data-a1-bergson-'+kind+'="'+n+'"><p><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="source-note">Repère éditorial · Guide Bergsonisme, chap. '+safe(r[2])+'</div></div>':m;
@@ -22240,7 +22543,7 @@
       html=html.replace('</main>','<section class="section-card" data-a1-bergson-rhizome><h3>Prolonger Bergson dans l’Atlas</h3><p class="bodytext">Chaque raccord est qualifié : comparaison, déplacement ou transformation. Les dossiers de destination précisent la relation en retour.</p>'+links+'</section></main>');
       if(kind==='author')html=html.replace('</main>','<section class="section-card" data-a1-bergson-primary><h3>Lire Bergson directement</h3><p class="bodytext">Ces textes de Bergson sont distincts du commentaire de Deleuze. Ils permettent de vérifier les thèmes du guide, non de prétendre à une collation intégrale du Bergsonisme.</p><p><a href="https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience" target="_blank" rel="noopener noreferrer">Essai sur les données immédiates de la conscience (1889), chap. II–III</a></p><p><a href="https://fr.wikisource.org/wiki/Mati%C3%A8re_et_m%C3%A9moire" target="_blank" rel="noopener noreferrer">Matière et mémoire (1896), chap. II–IV</a></p></section></main>');
     }
-    if(page==='work-dr')html=html.replace('</main>',bergsonDRTimePanel('dr')+'</main>');
+    if(page==='work-dr')html=html.replace('</main>',bergsonDRTimePanel('dr')+bergsonDRIdeaPanel('dr')+'</main>');
     if(kind==='author')html=html.replace('</main>',bergsonOriginalPanel()+'</main>');
     if(kind==='author')html=html.replace(/(<section\b[^>]*class="author-hero"[^>]*>[\s\S]*?)(<\/section>)/,(m,a,z)=>a+'<p><button class="a1matrix-jump" type="button" onclick="document.getElementById(\'a1-bergson-corpus\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">Explorer les textes originaux de Bergson</button></p>'+z);
     const r=bergsonEditorial.links[page];
@@ -22364,6 +22667,23 @@
     for(const [name,extra] of Object.entries(clarifications)){
       const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
       if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Différence et répétition II, PUF 1968, p. 108–113, 125 (passages confrontés).'});
+    }
+  }
+
+  // V10.202 — DR IV, préciser les contextes existants, pas de doublon.
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const clarifications={
+  "Multiplicité": "DR IV, p. 236–238 : la multiplicité de l’Idée est définie par des éléments virtuels, des rapports réciproques et l’incarnation actuelle. Elle n’est pas identique à la durée qualitative de l’Essai.",
+  "Virtuel": "DR IV, p. 269–270 : les rapports et singularités sont constitutifs de la structure virtuelle ; ne pas confondre détermination de ce problème et déterminations du produit actuel.",
+  "Actualisation": "DR IV, p. 270–274 : la différentiation (t) de l’Idée se distingue de la différenciation (c) des formes et parties actuelles. La création ne consiste pas à copier une solution préfigurée.",
+  "Possible": "DR IV, p. 272–275 : à la critique de la projection rétrospective bergsonienne s’ajoute celle du modèle de réalisation ; elle ne condamne pas la prévision ni les usages logiques du possible.",
+  "Différence de nature": "DR IV, p. 270–274 : la production de formes par actualisation rompt avec le modèle de ressemblance. Ne pas confondre ce problème génétique avec l’analyse bergsonienne de différences dans un mixte.",
+  "Cône": "DR IV, p. 274 n. 1 : Deleuze relie les niveaux du cône aux lignes divergentes de l’actualisation. C’est sa relecture conjointe de MM et de l’évolution, et non un diagramme biologique chez Bergson.",
+  "Élan vital": "DR IV, p. 273–274 : les formes analogues peuvent engager des voies de production distinctes ; la reconstruction bergsonienne ne constitue pas un mécanisme scientifique établi de l’évolution."
+};
+    for(const [name,extra] of Object.entries(clarifications)){
+      const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
+      if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Différence et répétition IV, PUF 1968, p. 236–238, 269–275 (passages confrontés).'});
     }
   }
 

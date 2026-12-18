@@ -1881,6 +1881,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   assert.equal(await page.locator('[data-a1-bergson-dr-time]').count(),1);
   assert.equal(await page.locator('[data-a1-bergson-dr-unit]').count(),14);
+  assert.equal(await page.locator('[data-a1-bergson-dr-idea]').count(),1);
+  assert.equal(await page.locator('[data-a1-bergson-dr-idea-unit]').count(),16);
   await page.evaluate(()=>go('work-bergson'));
   await page.locator('#a1-lock-work-bergson').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-work]').count(),7);
@@ -1935,6 +1937,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:900});
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await twoGuide.locator(':scope > summary').click();
+  await page.setViewportSize({width:1280,height:900});
+  // V10.202 — Bergson and DR IV, distinct from DR II and Le Bergsonisme.
+  const drIdea=page.locator('[data-a1-bergson-dr-idea]');
+  assert.equal(await drIdea.count(),1);
+  const drIdeaGuide=drIdea.locator('[data-a1-bergson-dr-idea-guide]');
+  await drIdeaGuide.locator(':scope > summary').click();
+  assert.equal(await drIdeaGuide.locator('[data-a1-bergson-dr-idea-conditions]').count(),3);
+  assert.equal(await drIdeaGuide.locator('[data-a1-bergson-dr-idea-operations]').count(),3);
+  assert.equal(await drIdeaGuide.locator('[data-a1-bergson-dr-idea-contrast]').count(),4);
+  assert.equal(await drIdeaGuide.locator('[data-a1-bergson-dr-idea-corpus]').count(),4);
+  assert.equal(await drIdeaGuide.locator('[data-a1-bergson-dr-idea-unit]').count(),16);
+  assert.equal(await drIdeaGuide.locator('[data-a1-bergson-dr-idea-lab]').count(),6);
+  const drIdeaCritical=drIdeaGuide.locator('[data-a1-bergson-dr-idea-unit="DR.IV.14"]');
+  await drIdeaCritical.locator(':scope > summary').click();
+  assert.match(await drIdeaCritical.innerText(),/cette unification est l’interprétation explicite de Deleuze/);
+  const drIdeaLab=drIdeaGuide.locator('[data-a1-bergson-dr-idea-lab]').nth(4);
+  await drIdeaLab.locator(':scope > summary').click();
+  await drIdeaLab.locator('details > summary').click();
+  assert.match(await drIdeaLab.innerText(),/explication biologique requiert/);
+  assert.ok(await drIdea.getByRole('link',{name:'Deleuze · DR IV, texte français OCR',exact:true}).isVisible());
+  assert.ok(await drIdea.getByRole('link',{name:'Repère biologique · évolution de la vision',exact:true}).isVisible());
+  for(const name of ["Multiplicité","Virtuel","Actualisation","Possible","Différence de nature","Cône","Élan vital"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.sources?.includes('Différence et répétition IV, PUF 1968'),name),name);
+  }
+  await page.setViewportSize({width:390,height:900});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await drIdeaGuide.locator(':scope > summary').click();
   await page.setViewportSize({width:1280,height:900});
   // V10.201 — comparison DR II, separate from the five Bergsonisme panels.
   const drTime=page.locator('[data-a1-bergson-dr-time]');
@@ -2066,6 +2095,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
       assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);
+      const ideaPanel=page.locator('[data-a1-bergson-dr-idea]');
+      assert.equal(await ideaPanel.count(),1);
+      assert.equal(await ideaPanel.locator('[data-a1-bergson-dr-idea-unit]').count(),16);
+      assert.ok(await ideaPanel.getByRole('link',{name:'Bergson · Le Possible et le réel',exact:true}).isVisible());
+      assert.equal(await page.locator('[data-a1-bergson-dr-idea] table').count(),4);
+
       assert.ok(await drPanel.getByRole('link',{name:'Bergson · Matière et mémoire III',exact:true}).isVisible());
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
     }
