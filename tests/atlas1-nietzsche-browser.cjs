@@ -2432,6 +2432,49 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.match(await page.locator('.glossary-item[data-name="disparation"]').innerText(),/Différence et répétition/);
       await page.evaluate(()=>go('work-dr'));
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      // V10.212 — Conclusion: carte de convergence, repères et raccords réciproques.
+      {
+      const concl=page.locator('[data-a1-dr-conclusion]');
+      assert.equal(await concl.count(),1);
+      for(const [suffix,number] of [['unit',52],['part',8],['lab',14],['link',31],['link-group',4],['term',24]]) assert.equal(await concl.locator('[data-a1-dr-conclusion-'+suffix+']').count(),number);
+      assert.equal(await concl.locator('table').count(),9);
+      await page.locator('[data-a1-dr-chapter="7"]').getByRole('button',{name:'Lire la conclusion',exact:true}).click();
+      assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-conclusion');
+      for(const [unit,print,phrase] of [['43',376,'césure'],['48',385,'rétroactivement']]){
+        const entry=concl.locator('[data-a1-dr-conclusion-unit="'+unit+'"]');
+        await entry.locator(':scope > summary').click();
+        assert.ok((await entry.innerText()).includes(phrase));
+        assert.equal(await entry.locator('a').getAttribute('href'),'https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page='+(Number(print)+4));
+      }
+      await concl.locator('[data-a1-dr-conclusion-lab="14"] > summary').click();
+      assert.match(await concl.locator('[data-a1-dr-conclusion-lab="14"]').innerText(),/Correction/);
+      assert.deepEqual(await page.evaluate(names=>names.filter(n=>!GLOSS_CONTEXTS[n]?.['Différence et répétition']?.sources.includes('conclusion')),["Différence","Répétition","Représentation","Simulation","Simulacre","Univocité","Éternel retour","Idée-problème","Problème","Virtuel","Actuel","Actualisation","Intensité","Individuation","Différentiation / différenciation","Synthèse passive","Passé pur","Forme vide du temps","Je fêlé","Bon sens","Sens commun","Apprentissage","Fondement","Affirmation"]),[]);
+      assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS['Éternel retour']['Nietzsche et la philosophie']&&!!GLOSS_CONTEXTS['Virtuel']['Le Bergsonisme']));
+      for(const id of ['one','two','three','four','five']){
+        await concl.locator('button[data-a1-dr-target="#a1-dr-'+id+'"]').click();
+        assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-'+id);
+      }
+      await concl.locator('[data-a1-dr-conclusion-link-group="author-"] > summary').click();
+      await concl.locator('[data-a1-dr-conclusion-link="author-scot"] button').click();
+      const scotConclusion=page.locator('[data-a1-dr-conclusion-backlink="author-scot"]');
+      await scotConclusion.waitFor();
+      assert.match(await scotConclusion.innerText(),/387–389/);
+      await scotConclusion.getByRole('button',{name:'Lire la conclusion dans le dossier œuvre'}).click();
+      await concl.waitFor();
+      for(const path of ["author-platon","author-aristote","author-leibniz","author-hegel","author-scot","author-spinoza","author-nietzsche","author-kant","author-hume","author-bergson","author-freud","author-simondon","author-proust","author-joyce","work-nietzsche","work-kant","work-spinoza","work-bergson","work-es","work-proust","work-lds","route-difference","route-being-immanence","route-transc-genesis","route-time","route-image-thought","route-subject","route-sense-event","interlude-struct","interlude-psy","interlude-phenom"]){
+        await page.evaluate(r=>go(r),path);
+        const backlink=page.locator('[data-a1-dr-conclusion-backlink="'+path+'"]');
+        assert.equal(await backlink.count(),1);
+        assert.ok(await backlink.getByRole('button',{name:'Lire la conclusion dans le dossier œuvre'}).isVisible());
+        assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      }
+      await page.evaluate(()=>go('work-dr'));
+      await concl.locator('[data-a1-dr-conclusion-term="Simulacre"] button').click();
+      await page.locator('.glossary-item[data-name="simulacre"]').waitFor();
+      assert.match(await page.locator('.glossary-item[data-name="simulacre"]').innerText(),/Différence et répétition/);
+      await page.evaluate(()=>go('work-dr'));
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+      }
       const drPanel=page.locator('[data-a1-bergson-dr-time]');
       assert.equal(await drPanel.count(),1);
       assert.equal(await drPanel.locator('[data-a1-bergson-dr-unit]').count(),14);

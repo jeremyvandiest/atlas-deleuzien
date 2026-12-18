@@ -28014,6 +28014,1194 @@
     }
   }
 
+  const drConclusionUnits=[
+  [
+    1,
+    337,
+    "Les deux recherches du livre",
+    "La critique de la représentation réunit les deux lignes ouvertes dans l’avant-propos : rendre la différence indépendante de l’identité et soustraire la répétition au modèle du Même. L’une ne peut être achevée sans l’autre.",
+    "Lire un motif répété non comme reproduction d’un modèle mais comme formation de différences.",
+    "La conclusion construit cette convergence, elle ne remplace pas les démonstrations des chapitres."
+  ],
+  [
+    2,
+    337,
+    "Le quadruple lien de la représentation",
+    "La différence devient représentable à condition d’être ordonnée par identité, ressemblance, opposition et analogie. Deleuze examine les raisons de cette subordination au lieu de la traiter comme une erreur accidentelle.",
+    "Une classification compare des formes selon des critères déjà établis ; elle ne décrit pas nécessairement leur formation.",
+    "La représentation a des fonctions effectives ; c’est son statut de principe ontologique qui est contesté."
+  ],
+  [
+    3,
+    339,
+    "Fini et infini : une fausse alternative",
+    "Même si la représentation accueille l’infiniment petit ou grand, elle peut conserver la priorité d’un centre identique. Pour Deleuze, changer l’échelle de la représentation ne résout pas la question de la différence en elle-même.",
+    "Étendre sans limite une classification ne change pas nécessairement ses principes.",
+    "La critique de l’alternative fini-infini ne conteste pas l’usage mathématique du fini et de l’infini."
+  ],
+  [
+    4,
+    339,
+    "Leibniz et Hegel : deux représentations infinies",
+    "Les deux philosophies inventent des moyens distincts de représenter les différences qui excèdent les formes finies : convergence et différentiel chez Leibniz, contradiction et mouvement chez Hegel. Deleuze estime que le fondement y continue de privilégier l’identité.",
+    "Deux systèmes peuvent élargir le domaine de ce qui est intelligible tout en conservant une règle de centrage.",
+    "Ne pas assimiler Leibniz et Hegel : c’est une confrontation ciblée du chapitre I et de la conclusion."
+  ],
+  [
+    5,
+    340,
+    "La motivation du modèle",
+    "Deleuze revient sur la sélection platonicienne des prétendants : le modèle ne sert pas uniquement à définir, mais à déterminer ce qui mérite d’être reconnu comme image légitime.",
+    "Un modèle normatif permet de distinguer des réalisations conformes et non conformes.",
+    "Le renversement du platonisme n’est pas le choix d'une copie inférieure à la place du modèle."
+  ],
+  [
+    6,
+    341,
+    "Première illusion : identité et pensée",
+    "La pensée est présupposée identique à elle-même ; les facultés convergeraient dans la reconnaissance et le concept tiendrait son identité d’un sujet. La genèse de l’acte de penser disparaît de cette construction.",
+    "Identifier un objet connu demande d’autres opérations que rencontrer un problème qui oblige à repenser nos concepts.",
+    "Relire le chapitre III : critique de la pensée naturellement droite, non abandon de la vérité."
+  ],
+  [
+    7,
+    342,
+    "Deuxième illusion : ressemblance et sensible",
+    "Les qualités semblables et les grandeurs égalisées sont prises comme principes de détermination. Mais elles recouvrent la différence intensive qui conditionne leur production.",
+    "Une température uniforme résulte parfois d’un processus où des écarts étaient déterminants.",
+    "L’égalisation effective ne suffit pas à justifier le primat ontologique de l’égal."
+  ],
+  [
+    8,
+    343,
+    "Troisième illusion : opposition et Idée",
+    "Le problème est reconstruit comme opposition ou limitation à partir des propositions qui expriment ses solutions. Deleuze maintient la priorité des rapports différentiels et des singularités du problème.",
+    "Des réponses qui s’excluent ne permettent pas à elles seules de découvrir les variables pertinentes du problème.",
+    "Les contradictions logiques ne sont pas déclarées inexistantes ; leur rôle génétique est contesté."
+  ],
+  [
+    9,
+    343,
+    "Le positif et l’affirmatif",
+    "La positivité caractérise la position différentielle du problème ; les affirmations en sont les expressions et les cas de solution. Le négatif apparaît lorsqu’on rapporte ces expressions à leurs limitations ou oppositions.",
+    "Une solution déterminée découle de contraintes constitutives, sans supposer la négation de tous les résultats possibles comme principe.",
+    "Distinguer positif et affirmation : ils se complètent, mais ne sont pas de simples synonymes."
+  ],
+  [
+    10,
+    344,
+    "Le problème n’est pas une proposition",
+    "L’Idée-problème est extra-propositionnelle : ses rapports ne ressemblent pas aux propositions qui les expriment. L’inconscient différentiel n’est pas un ensemble d’énoncés cachés.",
+    "Une règle de variations détermine des cas sans être identique à la liste des réponses formulées.",
+    "La construction ne dispense pas de vérifier les propositions effectivement produites."
+  ],
+  [
+    11,
+    345,
+    "Quatrième illusion : analogie et être",
+    "Lorsque l’être est distribué selon des catégories et des formes proportionnées, les différences de sens ontologique gouvernent les déterminations. L’univocité inverse ce geste : l’être se dit en un sens des différences elles-mêmes.",
+    "Des individus peuvent être ontologiquement sur le même plan sans posséder les mêmes qualités ou puissances.",
+    "L’univocité n’est ni identité des étants ni équivalence de toutes les actions."
+  ],
+  [
+    12,
+    346,
+    "La répétition soumise aux quatre médiations",
+    "La représentation associe répétition à l’identité du concept, à la ressemblance des cas, à un principe négatif qui bloquerait la spécification et à l’analogie qui dérive toutes les répétitions d’un modèle.",
+    "Appeler répétition toute série d’exemplaires identiques ne donne pas encore la raison de son apparition.",
+    "Les répétitions matérielles ne sont pas niées ; leur primauté explicative est inversée."
+  ],
+  [
+    13,
+    347,
+    "Le blocage du concept",
+    "À partir des analyses de l’introduction, la représentation comprend plusieurs cas sous un seul concept lorsque sa détermination semble empêchée ou interrompue. La répétition devient alors une différence numérique extérieure.",
+    "Plusieurs objets sont décrits avec le même terme générique ; cela n’explique pas encore le processus qui les produit.",
+    "Le blocage est un mécanisme de représentation analysé par Deleuze, non sa définition positive de la répétition."
+  ],
+  [
+    14,
+    348,
+    "Le modèle matériel et l’analogie",
+    "La répétition nue devient le modèle supposé originaire, les variations étant comprises par analogie comme des répétitions dérivées. Deleuze inverse ce rapport en étudiant le déplacement et le déguisement comme constitutifs.",
+    "Une mélodie transposée n’est intelligible comme reprise que par les relations qui organisent sa transformation.",
+    "Une transposition musicale est une analogie pédagogique, non la définition exhaustive de la répétition vêtue."
+  ],
+  [
+    15,
+    349,
+    "Premier sens du fondement : sélectionner",
+    "Le modèle tire son autorité d’une identité supérieure qui fonde la qualité des prétentions à lui ressembler ; l’icône apparaît comme image légitime.",
+    "Dans la lecture de Platon, une qualité est attribuée à des prétendants selon leur rapport au modèle.",
+    "Ce premier sens est localisé dans la généalogie de la représentation ; il n’épuise pas le concept du fondement."
+  ],
+  [
+    16,
+    350,
+    "Deuxième sens : rendre la représentation infinie",
+    "Le fondement comme raison suffisante étend l’identité aux différences qui semblaient excéder la représentation finie. Un centre ou une convergence garantit l’intégration des perspectives.",
+    "Des perspectives distinctes sont subordonnées à une même organisation des différences.",
+    "La raison suffisante de la représentation n’est pas la raison multiple et différentielle du chapitre IV."
+  ],
+  [
+    17,
+    350,
+    "Troisième sens : faire passer le présent",
+    "Le fondement se présente enfin comme mémoire immémoriale : le passé pur rend possible le passage du présent et en recueille les niveaux coexistants.",
+    "Un présent devient passé sans attendre le surgissement d’un second présent.",
+    "Distinguer mémoire ontologique et souvenir psychologique, conformément au chapitre II."
+  ],
+  [
+    18,
+    351,
+    "L’ambiguïté du fondement",
+    "Le fondement oscille entre la consolidation de ce qu’il fonde et une puissance qui décentre les formes représentées. Deleuze montre la nécessité de prolonger les deux premières synthèses vers une troisième.",
+    "Une condition génétique n’est pas nécessairement le modèle stable de son produit.",
+    "Le sans-fond n’est pas une négation indifférenciée de toute condition."
+  ],
+  [
+    19,
+    352,
+    "De la raison suffisante au sans-fond",
+    "La raison multiple de l’Idée se construit par la déterminabilité, la détermination réciproque et la détermination complète. Elle engage aussi la question du jeu qui distribue ses rapports et ses singularités.",
+    "Définir un problème par ses conditions internes exige encore d’interroger la genèse de ces conditions.",
+    "Le sans-fond ne dispense pas de chercher des rapports déterminés ; il met en cause leur centrage sur une identité."
+  ],
+  [
+    20,
+    353,
+    "Bêtise et genèse de la pensée",
+    "Le problème de la pensée ne se limite pas à la rectification d’erreurs. La bêtise, distincte de l’erreur, engage le rapport du penser à l’indéterminé ; Deleuze évoque notamment le projet critique de Flaubert.",
+    "Des réponses correctement mémorisées peuvent manquer le problème qui les rend pertinentes.",
+    "Ce terme philosophique ne désigne ni un diagnostic ni une insulte appliquée à une personne."
+  ],
+  [
+    21,
+    354,
+    "La forme vide du temps et le Je fêlé",
+    "La détermination ne porte pas immédiatement sur une existence indéterminée : elle engage la forme du déterminable, le temps. Deleuze retrouve le dédoublement du Je et du Moi passif exposé au chapitre II.",
+    "Un sujet ne dispose pas d’une identité intemporelle à partir de laquelle toute expérience serait construite.",
+    "Le Je fêlé n’est pas un objectif psychologique ou un diagnostic clinique."
+  ],
+  [
+    22,
+    354,
+    "Individuations impersonnelles",
+    "Les champs intensifs d’individuation précèdent en droit la personne constituée. Un moi passif se forme à partir de contractions ; les singularités virtuelles ne sont pas des propriétés d’un moi originaire.",
+    "Une configuration de relations peut être singulière sans être une personne.",
+    "Impersonnel ne signifie ni homogène ni dépourvu de différences."
+  ],
+  [
+    23,
+    355,
+    "Le simulacre",
+    "Le simulacre est un système où les rapports entre séries divergentes produisent ressemblance et identité comme effets. Il ne se laisse pas mesurer par la conformité à un modèle originaire.",
+    "Une oeuvre peut faire communiquer plusieurs motifs sans reproduire une image source unique.",
+    "Le simulacre deleuzien de 1968 ne se confond pas avec le sens ultérieur donné au terme par Baudrillard."
+  ],
+  [
+    24,
+    356,
+    "Séries, communication et précurseur",
+    "Les différences entre séries sont mises en rapport par un différenciant, désigné au chapitre II comme précurseur sombre. Les phénomènes de résonance et de mouvement forcé permettent d’articuler système et répétition.",
+    "Des transformations de motifs deviennent liées par une opération relationnelle plutôt que par une forme semblable préalable.",
+    "Le précurseur n’est pas une cause cachée qu’on pourrait identifier comme objet fixe."
+  ],
+  [
+    25,
+    357,
+    "L’Idée comme multiplicité objective",
+    "La structure virtuelle comporte des relations et des singularités complètement différentiées, sans être différenciée en qualités et parties actuelles. La distinction t/c reprend le chapitre IV.",
+    "Une structure de problème peut être déterminée sans qu’une solution actuelle soit encore formée.",
+    "Le virtuel ne se confond pas avec le possible préfiguré ni avec une indétermination vague."
+  ],
+  [
+    26,
+    358,
+    "L’incarnation et l’actualisation de l’Idée",
+    "Les rapports virtuels s’incarnent dans des champs d’individuation ; ils s’actualisent ensuite dans des espèces, qualités, parties et étendues par les médiations précisées au chapitre V.",
+    "Distinguer structure relationnelle, gradients constituants et forme actuelle.",
+    "La priorité génétique n’équivaut pas nécessairement à une succession chronologique de mondes séparés."
+  ],
+  [
+    27,
+    359,
+    "Persistance du problème dans la solution",
+    "Les solutions différenciées ne suppriment pas les conditions problématiques qu’elles expriment ; des centres d’enveloppement témoignent de valeurs d’implication jusque dans le système explicité.",
+    "Une forme produite laisse comprendre certains rapports sans se réduire à une copie de ceux-ci.",
+    "La persistance ne signifie pas que les problèmes n’évoluent jamais."
+  ],
+  [
+    28,
+    360,
+    "Autrui à la limite du monde représenté",
+    "La structure-autrui exprime des mondes possibles et contribue à l’organisation du champ perceptif en objets et sujets distincts. Pour étudier les conditions préindividuelles, il faut remonter en deçà de ces identités reconnues.",
+    "Un regard d’autrui indique une partie encore invisible d’une situation perceptive.",
+    "La démarche transcendantale ne prescrit ni isolement ni rejet des relations avec autrui."
+  ],
+  [
+    29,
+    361,
+    "Le jeu humain",
+    "Dans le jeu ordinaire, des règles préexistent aux coups et répartissent les résultats entre des hypothèses déterminées. Deleuze rapproche cette distribution de celle de la représentation.",
+    "Un jeu de dés classique fixe les règles avant le lancer.",
+    "Il ne s’agit pas de juger moralement les jeux réels ni de recommander le jeu d’argent."
+  ],
+  [
+    30,
+    362,
+    "Le jeu idéal",
+    "Le jeu idéal invente ses règles au sein de ses coups ; il ne distribue pas le hasard en hypothèses déjà fixées. Cette figure spéculative rend pensable la distribution nomade des singularités.",
+    "Une composition artistique peut transformer sa règle en se construisant.",
+    "Ce jeu n’est ni un modèle statistique ni un jeu pratique à stratégies de gain."
+  ],
+  [
+    31,
+    363,
+    "Question, problème et solution",
+    "Les questions impératives distribuent les conditions des problèmes ; les solutions actualisent leurs rapports et singularités. Le jeu idéal raccorde ainsi l’affirmation du hasard à la détermination des Idées.",
+    "Une création exige parfois de transformer la question avant de pouvoir construire une réponse.",
+    "L’ouverture du problème n’affranchit pas la solution de ses contraintes effectives."
+  ],
+  [
+    32,
+    364,
+    "Critique des catégories",
+    "Les notions d’intensité, de série, de différentiel et de question décrivent les conditions singulières de la genèse plutôt que des cadres universels répartissant les choses en genres déjà définis.",
+    "Le vocabulaire doit distinguer les opérations de formation plutôt que seulement ranger des objets constitués.",
+    "La critique des catégories ne revient pas à abandonner tout concept."
+  ],
+  [
+    33,
+    365,
+    "Répétition et négatif",
+    "La répétition conçue à partir d’un concept identique paraît devoir s’expliquer par un manque ou une limitation. Or des occurrences indépendantes ne constituent pas une répétition sans une synthèse qui les rapporte.",
+    "Une suite de battements ne forme un rythme perçu que par leur contraction.",
+    "La critique du négatif ne supprime pas les limitations effectives."
+  ],
+  [
+    34,
+    366,
+    "Contraction et répétition matérielle",
+    "La synthèse passive soutire une différence à des cas successifs en les contractant. Même la répétition apparemment mécanique présuppose cette modification dans les conditions où elle devient saisissable.",
+    "Une succession de coups produit une attente rythmique.",
+    "La contemplation deleuzienne est un terme génétique et ne suppose pas toujours un sujet conscient."
+  ],
+  [
+    35,
+    367,
+    "Différence conceptuelle et différence sans concept",
+    "La représentation distribue la différence au sein du concept identique et la répétition en dehors de lui comme pluralité des cas. Ces deux définitions corrélatives laissent de côté les conditions différentielles.",
+    "La répétition d’un objet sous un nom et la distinction entre deux noms reposent toutes deux sur l’identité préalable.",
+    "La conclusion raccorde ici explicitement le problème annoncé dans l’introduction."
+  ],
+  [
+    36,
+    368,
+    "Les deux répétitions : nue et vêtue",
+    "La répétition nue désigne l’aspect matériel, horizontal, des cas apparemment semblables. La répétition vêtue relève des variations, déplacements et déguisements qui constituent la répétition en profondeur.",
+    "Un motif littéraire revient sous des figures transformées ; on distingue ces variations du simple retour des mêmes mots.",
+    "Les deux répétitions coexistent ; elles ne sont pas deux classes de phénomènes absolument séparées."
+  ],
+  [
+    37,
+    369,
+    "Renversement du modèle matériel",
+    "La répétition vêtue constitue la raison positive dont la répétition nue est un aspect ou un effet dérivé. Les formes de répétition sont rapportées à la différence qui les anime.",
+    "La reprise créatrice d’un thème peut produire des régularités observables sans avoir pour principe une copie mécanique.",
+    "Vêtue ne signifie pas simplement dissimulée derrière une répétition matérielle."
+  ],
+  [
+    38,
+    371,
+    "Répétition et pathologie",
+    "Deleuze mobilise des analyses historiques de stéréotypies et d’autres symptômes pour poser le problème de la combinaison des répétitions, en signalant les limites du savoir clinique disponible.",
+    "Un motif répété extérieurement ne suffit pas à caractériser les relations qui le produisent.",
+    "Il ne s’agit pas d’une théorie clinique validée ni d’un moyen d’interpréter soi-même un symptôme."
+  ],
+  [
+    39,
+    372,
+    "Le refrain et le langage",
+    "La répétition du langage n’est pas uniquement une pauvreté de la nomination. Les reprises, résonances et déplacements rendent possible une puissance expressive.",
+    "Un refrain prend un autre sens selon sa place au sein d’une chanson ou d’un poème.",
+    "Le refrain ici ne doit pas être assimilé sans médiation à la ritournelle de Mille Plateaux."
+  ],
+  [
+    40,
+    373,
+    "L’œuvre d’art et les répétitions",
+    "L’art permet de faire coexister, à l’intérieur d’un même système, la répétition mécanique et des reprises par déplacements, résonances et transformations. Il donne une figure sensible de leur articulation.",
+    "Une oeuvre musicale ou cinématographique peut combiner un motif stable et des variations qui le font entendre autrement.",
+    "Il ne s’agit pas d’imposer à toute oeuvre une recette formelle."
+  ],
+  [
+    41,
+    374,
+    "Pourquoi une troisième répétition ?",
+    "La seconde répétition conserve des ambiguïtés liées aux cercles de la mémoire et au fondement. Deleuze demande une répétition ontologique capable de libérer la différence de ce centrage.",
+    "Répéter des niveaux du passé ne suffit pas à rendre compte de la création de nouveau.",
+    "La troisième répétition ne se réduit pas à une troisième variante matérielle."
+  ],
+  [
+    42,
+    375,
+    "La forme vide du temps",
+    "La troisième synthèse décentre les cercles de la mémoire et distribue l’avant, le pendant et l’après autour d’une césure. La répétition ne porte plus seulement sur des contenus empiriques mais sur des modes de répétition.",
+    "Un événement transforme les conditions de l’action, de sorte que l’avant et l’après ne se rejoignent pas en un même cycle.",
+    "La forme du temps n'est pas une chronologie vécue ni un calendrier."
+  ],
+  [
+    43,
+    376,
+    "Avant, pendant, après",
+    "Dans la série ordonnée par la césure, les répétitions de l’avant et du pendant ont des fonctions conditionnelles : insuffisance initiale et métamorphose de l’agent. L’après désigne le produit qui se libère de ces conditions.",
+    "Une création exige des conditions et une transformation du créateur, sans que le résultat se réduise à leur reproduction.",
+    "Ne pas confondre cette distribution des répétitions avec la simple succession des trois synthèses du temps."
+  ],
+  [
+    44,
+    378,
+    "Force sélective de l’éternel retour",
+    "La troisième répétition ne reconduit pas les premières dans un nouveau cycle. Elle les distribue comme conditions opérant une fois, tandis que le produit inconditionné constitue l'objet du retour.",
+    "L’invention ne revient pas à refaire indéfiniment la même préparation.",
+    "Cette lecture philosophique du retour selon Nietzsche n’est pas une expérience scientifique ni une prescription."
+  ],
+  [
+    45,
+    380,
+    "Ce qui ne revient pas",
+    "Ce que le retour exclut en tant que principe, ce sont les identités, ressemblances, oppositions et analogies posées d’avance. Il affirme les différences à travers les transformations des séries.",
+    "Ce ne sont pas les formes reconnues à l’identique qui rendent intelligible le retour des transformations.",
+    "Le passage ne porte pas sur l’élimination de personnes, de groupes ou de choses réelles."
+  ],
+  [
+    46,
+    382,
+    "Différence et répétition comme puissances mutuelles",
+    "Les séries divergentes communiquent suivant des rapports de déplacement et de déguisement. Répétition et différence expriment le même mouvement, non parce qu’elles se confondraient, mais parce que la répétition porte sur la différence.",
+    "Le déplacement d’un motif est constitutif de ce qui revient et le rend différent.",
+    "Ne pas réduire cette articulation à une loi de reproduction ou à une simple nouveauté permanente."
+  ],
+  [
+    47,
+    384,
+    "Premier sens du Même : ontologique",
+    "Le Même désigne alors le revenir du différent au lieu d’en être le modèle. L’identité et la ressemblance ne définissent plus d’avance ce qui revient.",
+    "Une reprise tire son unité de ses variations, non d’une identité préconstituée supposée en garantir le retour.",
+    "C’est la formulation ontologique de l’éternel retour dans DR, non une identité personnelle."
+  ],
+  [
+    48,
+    385,
+    "Les deux autres sens : illusion et erreur",
+    "L’illusion interne est la production d’images d’identité, de ressemblance et de négation par les systèmes différentiels ; ces effets restent dérivés. À p. 386, l’erreur représentative consiste à les autonomiser et à les projeter rétroactivement sur les différences comme principes premiers.",
+    "Une stabilité produite peut être reconnue comme résultat ; l’erreur consiste à l’ériger en cause préalable.",
+    "Les trois sens du Même ne sont pas trois substances ni trois significations indépendantes."
+  ],
+  [
+    49,
+    386,
+    "Analogie de l’être et catégories",
+    "La représentation répartit ce qui est entre des catégories et donne à l’être plusieurs sens selon cette distribution. L’ouverture de la liste des catégories ne suffit pas à inverser la priorité de l’analogie.",
+    "Multiplier des classes n’explique pas le processus qui produit les individus qu’on classe.",
+    "Le problème est le statut ontologique de l’analogie, non la légitimité de toute comparaison."
+  ],
+  [
+    50,
+    387,
+    "Univocité : Duns Scot et Spinoza",
+    "Deleuze reprend le fil du chapitre I : les formes de l’être peuvent se distinguer sans diviser le sens de l’être. Ce dont il se dit se répartit selon des différences individuantes.",
+    "Une même affirmation ontologique de l’être est compatible avec des modes différents.",
+    "La généalogie Scot-Spinoza est construite par Deleuze et ne rend pas les deux doctrines équivalentes."
+  ],
+  [
+    51,
+    388,
+    "De Spinoza à Nietzsche",
+    "À la distinction des attributs et des modes chez Spinoza, Deleuze joint sa lecture nietzschéenne du devenir et du retour pour penser l’univocité réalisée dans la répétition.",
+    "Une unité de sens n’impose aucune identité des formes produites.",
+    "Ce déplacement philosophique ne doit pas effacer l’ontologie spinoziste étudiée pour elle-même."
+  ],
+  [
+    52,
+    389,
+    "Convergence finale : différence et répétition",
+    "L’univocité ouvre un espace où les différences individuantes se distribuent sans mesure catégorielle préalable. La répétition est alors la puissance de la différence ; la différence s’affirme par la répétition. Les deux lignes de recherche initiales se rejoignent.",
+    "Relire les cinq chapitres comme une construction : critique de l’identité, synthèses temporelles, genèse de la pensée, problème virtuel et actualisation intensive.",
+    "Cette synthèse est une orientation de lecture, pas une réduction du livre à une formule."
+  ]
+];
+  const drConclusionGroups=[
+  [
+    "Le problème commun de la différence et de la répétition",
+    1,
+    5
+  ],
+  [
+    "Les quatre illusions de la représentation",
+    6,
+    14
+  ],
+  [
+    "Les trois sens du fondement et le sans-fond",
+    15,
+    21
+  ],
+  [
+    "Individuation, simulacre et Idée-problème",
+    22,
+    28
+  ],
+  [
+    "Le jeu idéal et la critique des catégories",
+    29,
+    32
+  ],
+  [
+    "Les répétitions nue et vêtue : de la contraction à l’art",
+    33,
+    40
+  ],
+  [
+    "Troisième répétition, temporalité et sélection",
+    41,
+    46
+  ],
+  [
+    "Les trois sens du Même et l’univocité",
+    47,
+    52
+  ]
+];
+  const drConclusionTables=[
+  [
+    "Carte directrice — huit mouvements de la conclusion",
+    [
+      "Repères (PUF 1968)",
+      "Question",
+      "Déplacement"
+    ],
+    [
+      [
+        "337–340",
+        "Pourquoi critiquer la représentation ?",
+        "La priorité de l’identité est en jeu, indépendamment de l’échelle finie ou infinie."
+      ],
+      [
+        "341–348",
+        "Comment la représentation trahit-elle les deux concepts ?",
+        "Reprendre les quatre illusions dans les registres de la pensée, du sensible, de l’Idée et de l’être."
+      ],
+      [
+        "349–354",
+        "Qu’est-ce qui fonde la représentation ?",
+        "Distinguer les trois sens du fondement et le passage au sans-fond."
+      ],
+      [
+        "354–360",
+        "Comment se constituent les systèmes différentiels ?",
+        "Individuation, simulacres, problèmes virtuels, actualisation et autrui."
+      ],
+      [
+        "361–364",
+        "Comment les singularités se distribuent-elles ?",
+        "Jeu idéal, hasard affirmé et critique des catégories."
+      ],
+      [
+        "365–373",
+        "Comment penser la répétition positivement ?",
+        "Du modèle nu à la genèse vêtue, jusqu’à l’art."
+      ],
+      [
+        "374–383",
+        "Quel statut ont les répétitions dans le temps ?",
+        "Décentrement et sélection par la troisième répétition."
+      ],
+      [
+        "384–389",
+        "Quel sens reste-t-il au Même ?",
+        "Distinguer ontologie, illusion et erreur ; univocité réalisée dans la répétition."
+      ]
+    ]
+  ],
+  [
+    "Les quatre illusions — p. 341–348",
+    [
+      "Médiation",
+      "Registre privilégié",
+      "Ce qui est subordonné",
+      "Ressource dans le livre"
+    ],
+    [
+      [
+        "Identité",
+        "Pensée",
+        "Genèse de l’acte de penser",
+        "III — facultés discordantes"
+      ],
+      [
+        "Ressemblance",
+        "Sensible",
+        "Différence intensive",
+        "V — intensité et spatium"
+      ],
+      [
+        "Opposition / limitation",
+        "Idée",
+        "Positivité du problème",
+        "IV — rapports et singularités"
+      ],
+      [
+        "Analogie",
+        "Être",
+        "Univocité et individuation",
+        "I et V — différence individuante"
+      ]
+    ]
+  ],
+  [
+    "Trois sens du fondement — p. 349–351",
+    [
+      "Sens",
+      "Opération",
+      "Limite mise au jour"
+    ],
+    [
+      [
+        "Sélection du prétendant",
+        "Fonder la légitimité de l’image par le modèle.",
+        "Évaluer les différences d’après une identité supérieure."
+      ],
+      [
+        "Raison suffisante représentative",
+        "Étendre à l’infini la représentation et assurer sa convergence.",
+        "Conserver le primat du centre et de l’identité."
+      ],
+      [
+        "Passé pur / mémoire",
+        "Fonder le passage des présents et leur coexistence.",
+        "Le fondement est traversé par la troisième synthèse."
+      ]
+    ]
+  ],
+  [
+    "Synthèse des chapitres IV et V — p. 357–360",
+    [
+      "Moment",
+      "Opération",
+      "À relire"
+    ],
+    [
+      [
+        "Idée",
+        "Détermination des rapports et singularités virtuels.",
+        "IV — différentiation (t)"
+      ],
+      [
+        "Champ intensif",
+        "Conditions singulières d’individuation et d’incarnation.",
+        "V — individuation"
+      ],
+      [
+        "Dynamismes",
+        "Développement spatio-temporel de l’actualisation.",
+        "IV–V — dramatisation"
+      ],
+      [
+        "Formes actuelles",
+        "Production des qualités, espèces et parties sans ressemblance avec l’Idée.",
+        "IV–V — différenciation (c)"
+      ]
+    ]
+  ],
+  [
+    "Les deux jeux — p. 361–363",
+    [
+      "Régime",
+      "Règle",
+      "Hasard et distribution"
+    ],
+    [
+      [
+        "Jeu ordinaire",
+        "Règles préexistantes aux coups.",
+        "Hypothèses définies, répartition des résultats."
+      ],
+      [
+        "Jeu idéal",
+        "Règles inventées avec les coups.",
+        "Affirmation du hasard, distribution nomade des singularités."
+      ]
+    ]
+  ],
+  [
+    "Deux répétitions et leur dépassement — p. 367–375",
+    [
+      "Répétition",
+      "Fonction",
+      "Précaution"
+    ],
+    [
+      [
+        "Nue",
+        "Extériorité des cas, aspect mécanique et matériel.",
+        "Résultat à expliquer plutôt que modèle originaire."
+      ],
+      [
+        "Vêtue",
+        "Reprises par déplacements et déguisements, principe génétique positif.",
+        "Ne pas réduire à une identité dissimulée."
+      ],
+      [
+        "Troisième, ontologique",
+        "Libère les différences de la reproduction des conditions antérieures.",
+        "Ne pas convertir en cycle des mêmes états."
+      ]
+    ]
+  ],
+  [
+    "La série du temps dans la troisième synthèse — p. 376–380",
+    [
+      "Temps",
+      "Répétition et fonction",
+      "Statut par rapport au retour"
+    ],
+    [
+      [
+        "Avant",
+        "Condition par défaut, action trop grande pour l’agent.",
+        "Condition, une fois pour toutes."
+      ],
+      [
+        "Pendant",
+        "Devenir-égal de l’agent par métamorphose.",
+        "Condition, une fois pour toutes."
+      ],
+      [
+        "Après",
+        "Produit inconditionné, excès de la différence.",
+        "Le retour s’affirme du différent."
+      ]
+    ]
+  ],
+  [
+    "Les trois sens du Même — p. 384–386",
+    [
+      "Sens",
+      "Statut du Même",
+      "Rapport à la différence"
+    ],
+    [
+      [
+        "Ontologique",
+        "Le revenir de ce qui diffère.",
+        "L’identité n’est pas posée en premier."
+      ],
+      [
+        "Illusion (sens simulé)",
+        "Effet d’identité et de ressemblance produit par le simulacre.",
+        "Apparence dérivée, sans autonomie première."
+      ],
+      [
+        "Erreur",
+        "Projection rétroactive des effets en principes de représentation.",
+        "La différence redevient subordonnée à l’identité."
+      ]
+    ]
+  ],
+  [
+    "Carte de convergence des cinq chapitres",
+    [
+      "Chapitre",
+      "Problème dégagé",
+      "Contribution à la conclusion"
+    ],
+    [
+      [
+        "I",
+        "Libérer la différence de la représentation.",
+        "Univocité, critique de l’analogie et simulacre."
+      ],
+      [
+        "II",
+        "Penser la répétition au-delà de la reproduction.",
+        "Synthèses du temps, contraction, déplacement, retour."
+      ],
+      [
+        "III",
+        "Expliquer la naissance de l’acte de penser.",
+        "Genèse des facultés, signes et problèmes."
+      ],
+      [
+        "IV",
+        "Déterminer les problèmes objectifs.",
+        "Relations et singularités de la multiplicité virtuelle."
+      ],
+      [
+        "V",
+        "Expliquer l’actualisation du virtuel et le sensible.",
+        "Intensité, individuation et différences productrices."
+      ]
+    ]
+  ]
+];
+  const drConclusionLabs=[
+  [
+    "1. Les quatre illusions",
+    "À quelle illusion correspondent respectivement le sujet identique, la qualité semblable, la contradiction et la distribution catégorielle de l’être ?",
+    "Identité de la pensée, ressemblance du sensible, opposition dans l’Idée et analogie de l’être. Les quatre se renforcent ; elles ne désignent pas quatre erreurs empiriques indépendantes."
+  ],
+  [
+    "2. Fini et infini",
+    "Pourquoi une représentation infinie des variations ne suffit-elle pas à penser la différence pour elle-même ?",
+    "L’échelle est changée, mais si les différences convergent vers un centre supposé identique, elles restent soumises à la représentation. L’objection porte sur le principe, non sur la taille du domaine."
+  ],
+  [
+    "3. Le positif et l’affirmatif",
+    "Un problème bien déterminé est-il déjà l’affirmation de sa solution ?",
+    "Non. Le positif désigne la constitution différentielle du problème, l’affirmatif les cas et expressions produits. Les deux sont liés sans être identiques."
+  ],
+  [
+    "4. Raison suffisante et fondement",
+    "Pourquoi distinguer trois sens du fondement et la raison multiple ?",
+    "Le modèle sélectionne, la raison suffisante représentative élargit la représentation et la mémoire fonde le passage du présent. La raison multiple détermine en revanche le problème par ses conditions internes."
+  ],
+  [
+    "5. Sans-fond",
+    "Le sans-fond signifie-t-il que rien n’a de raison ou que tout est indéterminé ?",
+    "Non. Il met en question le modèle d’un fondement identique qui garantirait la représentation. Les différences, rapports et singularités restent déterminables à partir des problèmes."
+  ],
+  [
+    "6. Simulacre et copie",
+    "Comment distinguer une copie imparfaite d’un simulacre au sens de DR ?",
+    "Une copie imparfaite reste évaluée d’après un modèle. Un simulacre est un système où les différences et la communication des séries produisent ensuite des effets de ressemblance et d’identité."
+  ],
+  [
+    "7. Virtuel et actuel",
+    "L’Idée virtuelle ressemble-t-elle aux formes actuelles qu’elle produit ?",
+    "Non : l’Idée est déterminée par des relations et singularités. Leur actualisation engage des intensités individuantes et dynamismes qui produisent des qualités et parties sans reproduire une image préformée."
+  ],
+  [
+    "8. Le jeu idéal",
+    "Pourquoi comparer la création d’un problème à un jeu qui invente ses règles ?",
+    "Cette figure permet de penser une distribution de singularités qui ne se soumet pas à des hypothèses et règles préalables. Elle ne constitue pas un modèle probabiliste ni un conseil de pratique du hasard."
+  ],
+  [
+    "9. La répétition nue et vêtue",
+    "Un motif revient sous plusieurs transformations : à quoi s’intéresse Deleuze ?",
+    "Aux déplacements et déguisements constitutifs du retour, et non à la seule présence d’exemplaires semblables. Les reprises nues et vêtues peuvent se combiner dans un même système."
+  ],
+  [
+    "10. Trois répétitions et trois synthèses",
+    "Faut-il faire correspondre mécaniquement chacune des trois répétitions à une période chronologique ?",
+    "Non. La forme vide du temps redistribue les modes de répétition autour de la césure. Les deux premières synthèses sont reprises sous cette forme mais ne constituent pas trois âges empiriques successifs."
+  ],
+  [
+    "11. La sélection du retour",
+    "Pourquoi le retour ne consiste-t-il pas à rejouer les conditions de l’action ?",
+    "Les répétitions de l’avant et du pendant ont une fonction conditionnelle. La troisième affirme le produit inconditionné dans son caractère différentiel : ce n’est pas un circuit de reproduction des mêmes états."
+  ],
+  [
+    "12. Les trois sens du Même",
+    "Une identité apparaît comme effet d’un système ; quand devient-elle erreur ?",
+    "Le sens ontologique est le revenir du différent. Le système produit ensuite une apparence d’identité, sens simulé ou illusion. L’erreur commence lorsque cette apparence est érigée rétrospectivement en principe premier."
+  ],
+  [
+    "13. Univocité et égalité",
+    "Si l’être se dit en un sens de tous les étants, doivent-ils devenir semblables ou être égaux en puissance ?",
+    "Non. L’unité ontologique du sens permet de penser les différences individuantes et modales sans les subordonner à des genres ou à une identité des formes."
+  ],
+  [
+    "14. Relire le livre entier",
+    "Comment le problème de la différence en elle-même se raccorde-t-il au problème de la répétition pour elle-même ?",
+    "La différence se construit à travers les relations, singularités et intensités ; la répétition concerne les synthèses et variations qui les font communiquer et se transformer. Les chapitres III à V exposent la genèse de la pensée, de l’Idée et du sensible qui permet leur convergence."
+  ]
+];
+  const drConclusionLinks=[
+  [
+    "author-platon",
+    "Platon : sélection et simulacre",
+    "Deleuze reprend la question platonicienne de la sélection des prétendants pour opposer la puissance du simulacre à la hiérarchie du modèle et de la copie. Lire ce geste comme un renversement, non comme la doctrine de Platon.",
+    "340–341, 349, 355–356"
+  ],
+  [
+    "author-aristote",
+    "Aristote : différence spécifique",
+    "La différence subordonnée au genre et à l’espèce illustre la représentation finie que la conclusion réexamine. La critique porte sur la subordination de la différence à des identités déjà déterminées.",
+    "337–340"
+  ],
+  [
+    "author-leibniz",
+    "Leibniz : représentation infinie",
+    "La représentation orgique ne libère pas nécessairement la différence : l’infiniment petit et la convergence des séries restent en tension avec la divergence affirmative.",
+    "338–341"
+  ],
+  [
+    "author-hegel",
+    "Hegel : négatif et contradiction",
+    "La contradiction ne saurait pour Deleuze constituer le principe génétique de la différence ; la conclusion oppose à cette médiation une différence positive.",
+    "338–343, 363–365"
+  ],
+  [
+    "author-scot",
+    "Duns Scot : univocité",
+    "Relire la généalogie du chapitre I à partir de la dernière articulation entre univocité et retour. Ne pas attribuer à Scot les conséquences nietzschéennes élaborées par Deleuze.",
+    "387–389"
+  ],
+  [
+    "author-spinoza",
+    "Spinoza : immanence",
+    "L’univocité permet de réinterroger l’immanence et la modalité sans distribuer l’être en genres. Le devenir et l’éternel retour sont l’élaboration propre de DR.",
+    "387–389"
+  ],
+  [
+    "author-nietzsche",
+    "Nietzsche : affirmation et sélection",
+    "L’éternel retour est reconstruit comme répétition qui sélectionne et affirme la différence, non comme retour cyclique des états identiques.",
+    "376–389"
+  ],
+  [
+    "author-kant",
+    "Kant : conditions et genèse",
+    "L’enquête transcendantale se déplace des conditions de possibilité vers la genèse de l’expérience réelle. La différence ne se déduit pas de catégories du Même.",
+    "341–348, 353–354"
+  ],
+  [
+    "author-hume",
+    "Hume : contraction",
+    "Raccord avec le chapitre II : la contraction passive continue d’expliquer comment une répétition matérielle peut constituer le présent vécu sans présupposer un sujet unifié.",
+    "366–369"
+  ],
+  [
+    "author-bergson",
+    "Bergson : passé pur",
+    "Le passé virtuel et les niveaux de contraction éclairent la deuxième répétition ; la troisième synthèse deleuzienne ne se confond pas avec la mémoire bergsonienne.",
+    "349–351, 366–380"
+  ],
+  [
+    "author-freud",
+    "Freud : répétition et déguisement",
+    "Reprendre la distinction entre la répétition liée à des déplacements et déguisements et une répétition de termes identiques. La troisième synthèse déplace la question de la mort au-delà d’une explication biologique.",
+    "368–381"
+  ],
+  [
+    "author-simondon",
+    "Simondon : individuation",
+    "Raccord avec le chapitre V : l’individuation intensive est une condition génétique ; la conclusion distingue les effets actuels de ce qui conditionne leur production.",
+    "354–358"
+  ],
+  [
+    "author-proust",
+    "Proust : signes et rencontre",
+    "Raccord avec le chapitre III : ce qui force à penser ne se réduit pas à une reconnaissance volontaire. Les signes et l’apprentissage ne se réduisent pas à une méthode de récognition.",
+    "345–350, 371–373"
+  ],
+  [
+    "author-joyce",
+    "Joyce : séries divergentes",
+    "Comparaison avec les séries et la puissance artistique des répétitions : leur variation n’est pas une déficience par rapport à un original.",
+    "355–356, 371–373"
+  ],
+  [
+    "work-nietzsche",
+    "Nietzsche et la philosophie",
+    "Comparer la critique des forces réactives et du négatif à la sélection de l’éternel retour dans DR ; ne pas superposer les deux argumentations.",
+    "363–365, 382–389"
+  ],
+  [
+    "work-kant",
+    "La Philosophie critique de Kant",
+    "Confronter l’exposition de la doctrine des facultés à la critique de la récognition et de la représentation ; la question de la genèse reste centrale.",
+    "341–348, 353–354"
+  ],
+  [
+    "work-spinoza",
+    "Spinoza et le problème de l’expression",
+    "Comparer l’univocité au problème de l’expression immanente. Le retour du devenir dans DR n’est pas une thèse de l’Éthique.",
+    "387–389"
+  ],
+  [
+    "work-bergson",
+    "Le Bergsonisme",
+    "Le passé virtuel et la différence de nature éclairent les synthèses ; DR transforme cette lecture par l’éternel retour et la forme vide du temps.",
+    "349–351, 357–359, 366–380"
+  ],
+  [
+    "work-es",
+    "Empirisme et subjectivité",
+    "Raccord éditorial entre la constitution du sujet dans le donné et les synthèses passives qui constituent un présent vivant.",
+    "366–369"
+  ],
+  [
+    "work-proust",
+    "Proust et les signes",
+    "L’apprentissage et la rencontre mettent à l’épreuve l’image dogmatique de la pensée. Comparaison plutôt qu’identité de la terminologie.",
+    "345–350, 371–373"
+  ],
+  [
+    "work-lds",
+    "Logique du sens",
+    "Comparer les séries divergentes et le simulacre, puis les événements et les problèmes ; ne pas rabattre la différence intensive sur le seul événement de surface.",
+    "355–360, 387–389"
+  ],
+  [
+    "route-difference",
+    "Différence",
+    "Suivre le déplacement global de la différence représentée vers la différence affirmative puis vers la répétition différentielle.",
+    "337–389"
+  ],
+  [
+    "route-being-immanence",
+    "Être et immanence",
+    "L’univocité dit l’être des différences, sans faire d’elles des catégories d’une identité supérieure.",
+    "387–389"
+  ],
+  [
+    "route-transc-genesis",
+    "Transcendantal et genèse",
+    "Distinguer ce qui rend possible la représentation de ce qui engendre réellement ses termes et ses qualités.",
+    "341–360"
+  ],
+  [
+    "route-time",
+    "Temps",
+    "Articuler contraction, passé pur et forme vide du temps avec les trois répétitions, en distinguant leurs opérations.",
+    "349–354, 366–389"
+  ],
+  [
+    "route-image-thought",
+    "Image de la pensée",
+    "Les illusions de la représentation appellent une pensée provoquée par la rencontre et l’apprentissage.",
+    "337–354"
+  ],
+  [
+    "route-subject",
+    "Sujet",
+    "La différence individuante et la répétition passive déplacent le présupposé d’un sujet constitué.",
+    "352–354, 366–381"
+  ],
+  [
+    "route-sense-event",
+    "Sens et événement",
+    "Raccord entre problème, Idée et sens : le problème n’est pas déduit de la forme de ses solutions.",
+    "357–364"
+  ],
+  [
+    "interlude-struct",
+    "Structuralisme",
+    "Comparaison avec les relations différentielles et les singularités : ne pas réduire l’Idée à une structure statique ni à un jeu de signes.",
+    "354–359"
+  ],
+  [
+    "interlude-psy",
+    "Psychanalyse",
+    "Reprendre les répétitions déguisées, les objets virtuels et le déplacement deleuzien de l’instinct de mort.",
+    "368–381"
+  ],
+  [
+    "interlude-phenom",
+    "Phénoménologie",
+    "Comparer les conditions de l’expérience et la question de la genèse sans identifier la critique deleuzienne de la récognition aux différentes doctrines phénoménologiques.",
+    "341–354"
+  ]
+];
+  const drConclusionGloss=[
+  [
+    "Différence",
+    "Principe génétique, non écart entre identités.",
+    "La conclusion réunit la différence affirmative, virtuelle et intensive : les identités sont des résultats, non les conditions dernières.",
+    "337–366",
+    "Ni simple diversité empirique, ni contradiction."
+  ],
+  [
+    "Répétition",
+    "Retour de la différence, en plusieurs régimes.",
+    "Les répétitions matérielle, psychique et ontologique sont distinguées ; leur ordre ne fait pas de la troisième une reproduction à l’identique.",
+    "365–389",
+    "Ne pas confondre répétition et généralité."
+  ],
+  [
+    "Représentation",
+    "Organisation de la différence par l’identité et ses formes.",
+    "La conclusion dégage quatre illusions : identité dans le concept, opposition dans les prédicats, analogie dans le jugement, ressemblance dans la perception.",
+    "337–343",
+    "Critique de la prétention à fonder, non interdiction d’utiliser ces opérations."
+  ],
+  [
+    "Simulation",
+    "Effet d’apparence produit par la différence.",
+    "Le simulacre ne se mesure plus à un modèle originaire : les identités et ressemblances peuvent se produire comme effets.",
+    "341–344, 355–356",
+    "Pas tromperie intentionnelle."
+  ],
+  [
+    "Simulacre",
+    "Système différentiel sans primat du modèle.",
+    "Le renversement de la représentation affirme la divergence et la puissance de production plutôt que les copies d’une identité originaire.",
+    "341–344, 355–356",
+    "Ni copie dégradée ni image simplement fausse."
+  ],
+  [
+    "Univocité",
+    "Un seul sens de l’être des différences.",
+    "La dernière articulation affirme l’être du devenir avec l’éternel retour ; ce qui diffère n’est pas ramené à une identité de genre.",
+    "387–389",
+    "Un seul sens ne veut pas dire un seul étant."
+  ],
+  [
+    "Éternel retour",
+    "Répétition sélective de la différence.",
+    "La troisième répétition rapporte le Même au revenir lui-même, et non à ce qui reviendrait identiquement.",
+    "376–389",
+    "Pas une boucle cosmologique de copies identiques."
+  ],
+  [
+    "Idée-problème",
+    "Multiplicité virtuelle déterminée.",
+    "La conclusion rapporte les solutions à des problèmes qui persistent dans leur actualisation sans s’y épuiser.",
+    "343–344, 357–364",
+    "Ne pas confondre Idée et représentation mentale."
+  ],
+  [
+    "Problème",
+    "Enjeu objectif et génétique.",
+    "Le sens et les solutions dépendent de la détermination du problème ; la vérité ou la fausseté ne se distribuent pas seulement dans les réponses.",
+    "343–344, 357–364",
+    "Ne pas réduire le problème à une ignorance provisoire."
+  ],
+  [
+    "Virtuel",
+    "Réel, distinct de l’actuel.",
+    "Il est déterminé dans ses rapports et singularités et s’actualise différentiellement ; le possible reproduit au contraire l’actuel par ressemblance.",
+    "357–360",
+    "Ni imaginaire ni simplement possible."
+  ],
+  [
+    "Actuel",
+    "Résultat d’une actualisation.",
+    "Les qualités et parties extensives ne ressemblent pas nécessairement aux rapports qui s’incarnent en elles.",
+    "357–360",
+    "Ne pas en faire le seul registre du réel."
+  ],
+  [
+    "Actualisation",
+    "Production de solutions différenciées.",
+    "La conclusion reconduit les effets stables à des conditions différentielles et intensives, sans supposer de copie du virtuel.",
+    "357–360",
+    "Différente de la réalisation d’un possible."
+  ],
+  [
+    "Intensité",
+    "Différence individuante et condition du sensible.",
+    "Raccord avec V : l’intensité explique la genèse sensible plutôt que l’illusion de ses résultats érigés en conditions.",
+    "354–360",
+    "Ni sensation seulement forte ni quantité homogène."
+  ],
+  [
+    "Individuation",
+    "Genèse intensive des individus.",
+    "Elle intervient dans l’articulation du virtuel à l’actuel et précède en droit l’identité de l’individu.",
+    "354–360",
+    "Différente d’une classification d’individus donnés."
+  ],
+  [
+    "Différentiation / différenciation",
+    "Détermination virtuelle et production actuelle.",
+    "La conclusion maintient leur distinction : rapports et singularités se différencient dans des qualités et des parties actuelles.",
+    "357–360",
+    "Pas deux orthographes équivalentes."
+  ],
+  [
+    "Synthèse passive",
+    "Constitution sans sujet actif préalable.",
+    "La contraction constitue un présent vécu et rend compte de la première répétition au-delà de la simple succession des éléments.",
+    "366–369",
+    "Passivité ne veut pas dire inertie."
+  ],
+  [
+    "Passé pur",
+    "Passé virtuel qui conditionne le passage du présent.",
+    "La deuxième répétition engage les rapports du passé à lui-même et ses niveaux de coexistence plutôt que la seule reproduction d’un souvenir.",
+    "349–351, 366–376",
+    "Ni dépôt matériel ni collection d’anciens présents."
+  ],
+  [
+    "Forme vide du temps",
+    "Temps libéré de sa subordination au mouvement.",
+    "La troisième synthèse fracture l’identité du sujet et ordonne le temps autour d’une césure et de l’avenir.",
+    "354, 374–381",
+    "Ni simple temps homogène d’une horloge ni vide psychologique."
+  ],
+  [
+    "Je fêlé",
+    "Sujet traversé par la forme du temps.",
+    "Le Je ne peut plus servir de fondement identique à lui-même de toute répétition.",
+    "354, 374–381",
+    "Notion transcendantale, pas diagnostic."
+  ],
+  [
+    "Bon sens",
+    "Distribution ordonnée qui neutralise la différence.",
+    "L’image représentative de la pensée suppose la reconnaissance et la distribution du donné selon un sens privilégié.",
+    "341–348, 361–364",
+    "Ne pas confondre avec la prudence ordinaire."
+  ],
+  [
+    "Sens commun",
+    "Principe de reconnaissance et concordance.",
+    "L’accord des facultés autour d’un objet identique ne suffit pas à rendre compte de la genèse de l’acte de penser.",
+    "341–348",
+    "Ne pas assimiler à l’opinion majoritaire."
+  ],
+  [
+    "Apprentissage",
+    "Genèse d’une réponse aux signes et aux problèmes.",
+    "Le savoir constitué ne rend pas compte à lui seul de l’acte qui fait penser et apprendre.",
+    "341–348, 353–354",
+    "Ni simple accumulation de réponses ni méthode automatique."
+  ],
+  [
+    "Fondement",
+    "Rapport entre condition et conditionné que DR transforme.",
+    "La conclusion distingue le rôle du fondement, sa mise à l’épreuve et le sans-fond ; la condition ne doit pas être calquée sur l’expérience constituée.",
+    "349–354",
+    "Ne pas opposer mécaniquement une cause première à l’absence de raisons."
+  ],
+  [
+    "Affirmation",
+    "Positivité de la différence.",
+    "Le négatif peut être un effet dérivé, mais ne constitue pas le principe originel du devenir ni de la sélection.",
+    "343, 365, 382–389",
+    "Affirmer n’est ni approuver toute opinion ni nier la réalité de la souffrance."
+  ]
+];
+  function drConclusionPanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-conclusion-unit="'+r[0]+'"><summary>C.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
+    const table=i=>drOneTable(...drConclusionTables[i]);
+    const extras=[table(8),table(1),table(2),table(3),table(4),table(5),table(6),table(7)];
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-conclusion-link-group="'+prefix+'"><summary>'+label+' · '+drConclusionLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drConclusionLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-conclusion-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const gloss=drConclusionGloss.map(r=>r[0]).filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-conclusion-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
+    return '<section class="section-card" id="a1-dr-conclusion" data-a1-dr-conclusion><h3>Conclusion — Différence et répétition</h3><p class="bodytext">Pourquoi libérer la différence de l’identité exige-t-il de repenser la répétition ? Deleuze réunit ici sa critique de la représentation, la genèse différentielle et intensive, puis les trois répétitions jusqu’à l’univocité de l’être. L’enjeu est d’expliquer la constitution des identités sans les poser comme principes.</p><p class="bodytext">PUF, 1968, p. 337–389 : 52 repères en huit mouvements Atlas. Les tableaux, exemples et ateliers sont des reconstructions pédagogiques ; les références indiquent des passages structurants, non une collation exhaustive ligne à ligne. Les confrontations signalent des raccords de lecture, sans attribuer à chaque auteur la doctrine de Deleuze.</p><p>'+[['one','I — Différence'],['two','II — Répétition'],['three','III — Pensée'],['four','IV — Idée'],['five','V — Sensible']].map(([id,label])=>drJump('#a1-dr-'+id,label)).join('')+' </p>'+table(0)+'<div class="a1matrix-links">'+drConclusionGroups.map((r,i)=>drJump('#a1-dr-conclusion-part-'+(i+1),r[0])).join('')+'</div>'+drConclusionGroups.map((r,i)=>'<div id="a1-dr-conclusion-part-'+(i+1)+'" data-a1-dr-conclusion-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drConclusionUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drConclusionLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-conclusion-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR C. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function reviseDRConclusion(page,html){
+    const r=drConclusionLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" data-a1-dr-conclusion-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition — Conclusion</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire la conclusion dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+
+
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    const w='Différence et répétition';
+    for(const [name,hook,definition,ref,guardrail] of drConclusionGloss){
+      const citation='PUF 1968, conclusion, p. '+ref+'.';
+      if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR, conclusion','Différence affirmative, répétitions et univocité.']],guardrail,sources:citation};
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation}:{hook,definition,sources:citation});
+    }
+  }
+
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
     const chapters=[
@@ -28024,9 +29212,9 @@
       ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Lecture de passages structurants vérifiée',[['#a1-dr-three','Lire le chapitre'],[sec(9),'Guide · Image dogmatique'],[sec(10),'Apprentissage']]],
       ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-four','Lire le chapitre'],[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
       ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Lecture de passages structurants vérifiée',[['#a1-dr-five','Lire le chapitre'],[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
-      ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
+      ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Lecture de passages structurants vérifiée',[['#a1-dr-conclusion','Lire la conclusion'],[sec(16),'Guide historique']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel()+drChapterFivePanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel()+drChapterFourPanel()+drChapterFivePanel()+drConclusionPanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -40082,7 +41270,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseDRChapterFive(page,reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))))))));
+    const revised=reviseDRConclusion(page,reviseDRChapterFive(page,reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
