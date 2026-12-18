@@ -1,7 +1,11 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
-## Point de reprise actualisé — 19 décembre 2026
+## Point de reprise actualisé — V10.215 (19 décembre 2026)
+- V10.214 : PR #155 fusionnée, quatre workflows réussis, main 4d0357d028fc5a03fe51b4afaca8d7502459306a. Voir le [mémo LDS](LDS-REPRISE.md).
+- V10.215 candidate : séries 1 et 2, p. 9–21 (22 repères, 6 ateliers, 3 tableaux, 15 raccords à 12 dossiers, 12 contextes de glossaire). Contrôle structurel incrémental réussi sur le corpus simulé ; CI et fusion à confirmer. Prochaine étape séries 3–4. Ne pas assimiler l'indexation des 34 séries à une lecture analytique des 34.
+
+## Point de reprise V10.214 — 19 décembre 2026
 - V10.213 de Différence et répétition : 4/4 workflows réussis, PR #154 fusionnée, main 0e249df8143da8e6825e1b1157e45d17c27b10b2. 276 repères, 73 ateliers, 165 raccords et 58 dossiers ; navigation publique vérifiée sur ordinateur.
 - V10.214 candidate : précisions du guide historique DR, ouverture de Logique du sens avec pagination des 34 séries et des cinq appendices et lecture de l'avant-propos (5 repères, 1 atelier). Simulation 147 dossiers réussie ; couverture du plan, non lecture analytique des 34 séries. CI, fusion et publication de la candidate à confirmer.
 - Lire [DR-REPRISE.md](DR-REPRISE.md) et [LDS-REPRISE.md](LDS-REPRISE.md) avant de poursuivre ; premières séries de LDS à approfondir. Ne pas prendre la simulation intégrale pour une relecture intégrale des 147 dossiers ni une validation humaine.

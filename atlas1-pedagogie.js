@@ -41357,6 +41357,28 @@
     });
   }
 
+
+  // V10.215 — lecture suivie des deux premières séries et raccords réciproques.
+  function reviseLDSFirstSeries(page,html){
+    if(page==='work-lds'){
+      // L'auto-liaison des termes peut insérer un bouton dans le titre ; ancrer sur le préfixe stable.
+      const idx=html.indexOf('<section class="section-card"><h3>2. ');
+      if(idx>=0)return html.slice(0,idx)+ldsDepthPanel(1)+ldsDepthPanel(2)+html.slice(idx);
+      return html.replace('</main>',ldsDepthPanel(1)+ldsDepthPanel(2)+'</main>');
+    }
+    const cards=ldsDepthBacklinks(page);
+    return cards?html.replace('</main>',cards+'</main>'):html;
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    const work='Logique du sens';
+    for(const [name,hook,definition,ref] of LDS_DEPTH_GLOSS){
+      const citation='Minuit 1969, séries 1–2, p. '+ref+'.';
+      const prev=GLOSS_CONTEXTS[name]?.[work];
+      if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[],connections:[],guardrail:'Lire ce terme dans son contexte précis.',sources:citation};
+      addGlossContext(name,work,prev?{...prev,definition:prev.definition+' '+definition,sources:prev.sources+' · '+citation}:{hook,definition,sources:citation});
+    }
+  }
+
   const block=(page,meta,body)=>{
     const hasGuide=!!guides[page];
     const guide=guides[page];
@@ -41364,12 +41386,13 @@
     const extracted=hasGuide&&!!guide.provenance;
     const revised=reviseDROpening(page,reviseDRConclusion(page,reviseDRChapterFive(page,reviseDRChapterFour(page,reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
+    const withLDS=reviseLDSFirstSeries(page,original);
     const mainMarker='<main class="main">';
-    if(!original.includes(mainMarker))return original;
+    if(!withLDS.includes(mainMarker))return withLDS;
     const headings=[];
     let serial=0;
     const slug=page.replace(/[^a-zA-Z0-9_-]/g,'-');
-    const reading=a1AssimilationChecks[page]?original.replace('</main>',a1CheckPanel(page)+'</main>'):original;
+    const reading=a1AssimilationChecks[page]?withLDS.replace('</main>',a1CheckPanel(page)+'</main>'):withLDS;
     const edited=reading.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
       const title=strip(inner);
       if(!title||headings.length>=35)return whole;
