@@ -4178,7 +4178,7 @@
     });
     const main=linked.indexOf('<main class="main">'),start=linked.slice(main).search(/<section\b[^>]*class="section-card/);
     if(start<0)return null;
-    return linked.slice(0,main+start)+card+supplement+(page==='work-bergson'?bergsonReaderPanel('work'):'')+linked.slice(main+start);
+    return linked.slice(0,main+start)+card+supplement+(page==='work-bergson'?bergsonReaderPanel('work'):'')+(page==='work-dr'?drOriginalMap(headings):'')+linked.slice(main+start);
   }
 
 
@@ -23755,6 +23755,231 @@
     for(const [work,name,extra] of clarifications){
       const previous=GLOSS_CONTEXTS[name]?.[work];
       if(previous)addGlossContext(name,work,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Cinéma 2, Minuit 1985, chap. II–V (raccord Deleuze ; traduction publiée 1989).'});
+    }
+  }
+
+  
+  // V10.206 : l'architecture publiée et l'itinéraire pédagogique sont deux lectures distinctes.
+  const drOpeningUnits=[
+  [
+    "AP.1",
+    "L’identité comme résultat",
+    1,
+    "L’avant-propos renverse le rapport explicatif : ne plus supposer des identités déjà constituées pour comparer les différences, mais chercher les processus différentiels à partir desquels elles se forment.",
+    "Un motif musical demeure reconnaissable à travers des déplacements d'accent, de tonalité et de tempo.",
+    "Il ne s’agit pas de nier toute identité observable : son statut devient celui d’un effet à expliquer."
+  ],
+  [
+    "AP.2",
+    "Écrire l’histoire de la philosophie autrement",
+    5,
+    "Avec l’exemple littéraire de Pierre Ménard, Deleuze invite à relire un texte ancien dans un nouveau problème. Même une reproduction littérale peut alors acquérir une fonction différente.",
+    "Une phrase écrite dans deux contextes historiques distincts peut engager des problèmes différents, sans changement de mots.",
+    "La relecture n’autorise pas à attribuer au texte ancien n’importe quelle thèse."
+  ],
+  [
+    "Int.1",
+    "Le substituable et le singulier",
+    7,
+    "La généralité rend des cas échangeables d’après une ressemblance ou une équivalence. La répétition philosophique engage ce qui ne se laisse pas remplacer de cette manière.",
+    "Deux billets de même valeur sont substituables ; deux reprises d’un deuil ne sont pas des opérations d’échange.",
+    "Une singularité n’est pas seulement une chose rare."
+  ],
+  [
+    "Int.2",
+    "La loi de nature ne suffit pas",
+    10,
+    "Une loi relie les phénomènes à des conditions reproductibles. Elle explique ce qui peut se retrouver à conditions comparables, non la puissance singulière que Deleuze cherche à penser.",
+    "Un protocole physique permet de reproduire un résultat ; il ne rend pas les événements numériquement identiques.",
+    "La critique ne retire rien à la validité des lois scientifiques."
+  ],
+  [
+    "Int.3",
+    "La loi morale ne suffit pas davantage",
+    11,
+    "Si la répétition est définie par l’universalisation d’un devoir, elle dépend encore d’une règle générale. Deleuze demande si elle peut avoir une nécessité qui ne vienne pas d’une telle règle.",
+    "Renouveler une action par devoir et reprendre un engagement singulier peuvent comporter les mêmes gestes sans relever du même problème.",
+    "C’est la fonction du devoir comme explication de la répétition qui est interrogée, pas l’existence de toute norme."
+  ],
+  [
+    "Int.4",
+    "Le choix de la répétition",
+    13,
+    "Deleuze rapproche Kierkegaard et Nietzsche parce qu’ils placent la répétition au cœur d’une épreuve existentielle et du vouloir, plutôt que dans les seuls cycles naturels.",
+    "Il y a un écart entre subir le retour d’une habitude et se demander ce qui pourrait être réellement repris dans son existence.",
+    "Ce rapprochement est construit par Deleuze ; il ne prouve pas une doctrine commune aux deux auteurs."
+  ],
+  [
+    "Int.5",
+    "Mouvement direct et médiation",
+    14,
+    "La confrontation à Hegel vise un mouvement que la pensée ne réduirait pas à une succession de médiations conceptuelles. Deleuze cherche chez Kierkegaard et Nietzsche d’autres manières de produire du mouvement dans la pensée.",
+    "Un texte peut faire éprouver une tension de pensée par sa composition avant même de la définir.",
+    "Ne pas réduire l’ensemble de la dialectique hégélienne à cette objection deleuzienne."
+  ],
+  [
+    "Int.6",
+    "Le théâtre de la répétition",
+    19,
+    "Sur la scène, gestes, signes, masques et rapports spatiaux peuvent produire des effets irréductibles à l’imitation d’une action préexistante. Le théâtre sert à rendre intelligible une répétition qui compose ses différences.",
+    "Trois entrées scéniques identiques en apparence se transforment selon leur rythme et leurs relations aux autres présences.",
+    "C’est un modèle philosophique du mouvement, pas une méthode de formation clinique ou théâtrale."
+  ],
+  [
+    "Int.7",
+    "Répéter dans l’existence",
+    22,
+    "Le blocage naturel du concept ne résulte pas d’une décision de classification. Plusieurs événements distincts peuvent exister sous une détermination conceptuelle qui reste inchangée.",
+    "Un mot prononcé à plusieurs instants garde sa définition nominale sans que ses occurrences soient une seule occurrence.",
+    "Ce premier résultat désigne une limite du concept : il ne donne pas encore la raison positive de la répétition."
+  ],
+  [
+    "Int.8",
+    "Nature, mémoire et conscience",
+    24,
+    "Deleuze distingue la pauvreté de la détermination nominale, l’absence de mémoire attribuée aux concepts de la nature, et un savoir qui ne se reconnaît pas lui-même dans l’acte. Le dernier cas ouvre sur Freud.",
+    "Un fragment appris peut être récité sans être reconnu dans toutes ses implications ; la récitation n’est pas identique à sa compréhension.",
+    "Les trois cas ne décrivent pas un mécanisme psychologique unique."
+  ],
+  [
+    "Int.9",
+    "La définition négative laisse une difficulté",
+    26,
+    "Expliquer la répétition par ce qui manquerait au concept, au savoir ou au souvenir revient à la traiter comme un défaut. Il reste à chercher la puissance affirmative qui la produit.",
+    "L’incapacité de nommer une structure rythmique ne suffit pas à expliquer pourquoi elle se forme dans un morceau.",
+    "Une insuffisance de description n’est pas une cause productrice."
+  ],
+  [
+    "Int.10",
+    "Relire le refoulement",
+    29,
+    "Deleuze renverse le schéma où l’oubli ou le refoulement produiraient à eux seuls la répétition : il envisage certaines expériences comme constituées sur le mode répétitif, ce qui requiert ensuite une explication de leur représentation empêchée.",
+    "Une séquence fictionnelle peut reprendre un conflit à travers des situations qui ne reproduisent pas directement le premier événement.",
+    "Il s’agit d’une hypothèse philosophique dans une confrontation à Freud, non d’une loi thérapeutique établie."
+  ],
+  [
+    "Int.11",
+    "Éros et Thanatos : deux fonctions",
+    29,
+    "La distinction ne porte pas sur deux comportements observables opposés. Deleuze explore un principe de répétition qui ne dériverait pas simplement de ce qui est répété ; sa reformulation de la pulsion de mort doit être reprise au chapitre II.",
+    "Distinguer ce qu’une œuvre rejoue du principe de composition qui organise ses reprises.",
+    "Ne pas identifier Thanatos à un désir conscient de mourir ni transposer cette lecture en diagnostic."
+  ],
+  [
+    "Int.12",
+    "La mesure ne produit pas le rythme",
+    33,
+    "L’égalité des intervalles visibles peut envelopper une organisation rythmique faite d’accents et de points singuliers. La régularité mesurable est alors un résultat partiel, non l’explication de la structure.",
+    "Dans une mesure musicale à quatre temps, varier les accents change le rythme sans changer le nombre de temps.",
+    "La mesure est utilisable et réelle comme description, mais n’épuise pas la genèse."
+  ],
+  [
+    "Int.13",
+    "Répondre au signe",
+    35,
+    "Le signe met en rapport des éléments hétérogènes. Apprendre consiste à former une réponse ajustée à ces différences, et non à recopier la forme d’un modèle.",
+    "Un nageur coordonne ses gestes à des vagues variables : les gestes ne ressemblent pas aux vagues.",
+    "L’imitation peut aider ; Deleuze lui refuse simplement le rôle de principe exclusif de l’apprentissage."
+  ],
+  [
+    "Int.14",
+    "Deux régimes de répétition",
+    37,
+    "La répétition nue correspond à l’aspect mesurable où les éléments paraissent identiques. La répétition vêtue se constitue par variations et déplacements : elle explique ce qui se présente extérieurement comme répétition uniforme.",
+    "Deux interprétations d’un motif peuvent exprimer sa logique par des accents différents, au lieu de copier un enregistrement.",
+    "Ne pas en faire deux mondes séparés, ni supposer un original intact derrière chaque variation."
+  ],
+  [
+    "Int.15",
+    "Le masque participe à la production",
+    37,
+    "Le déguisement ne recouvre pas un contenu qui serait entièrement formé hors de lui. La répétition profonde se constitue au travers de ses transformations.",
+    "Un personnage de fiction ne se réduit pas à un modèle secret ; ses reprises dans des scènes variées construisent progressivement sa singularité.",
+    "L’analogie artistique éclaire la thèse sans démontrer son extension ontologique."
+  ],
+  [
+    "Int.16",
+    "Deux problèmes encore ouverts",
+    41,
+    "La différence propre ne se réduit pas à la distinction entre concepts constitués ; la répétition profonde ne se réduit pas à des objets distincts placés sous le même concept. Leur rencontre devra être construite par le reste du livre.",
+    "La différence entre deux sons catalogués et la différence qui engendre un intervalle musical n’ont pas la même fonction explicative.",
+    "Ne pas annoncer comme déjà démontrée l’identité de la différence et de la répétition."
+  ]
+];
+  const drOpeningLabs=[
+  [
+    "Substitution ou répétition ?",
+    "Deux exemplaires d’un même livre sont échangeables ; la deuxième lecture de ce livre transforme la première. Quel critère distingue les deux cas ?",
+    "Dans le premier, l’équivalence pratique autorise la substitution. Dans le second, le lecteur est engagé dans la singularité d’une histoire de lecture. Ce n’est pas simplement l’existence d’une deuxième occurrence qui institue la répétition au sens fort."
+  ],
+  [
+    "Définition et genèse",
+    "Trois occurrences du même mot ont la même définition. Cela explique-t-il leur production ?",
+    "Non. Le concept commun rend intelligible leur classement ; il n’explique ni leur occurrence ni les relations qui organisent leurs reprises. Le blocage du concept pose une difficulté, la raison positive reste à construire."
+  ],
+  [
+    "Deux rythmes",
+    "Deux séries de quatre temps ont chacune la même durée. La première accentue 1 et 3, la seconde 2 et 4. Que permet et que ne permet pas la mesure ?",
+    "La mesure établit une égalité quantitative. Les accents distribuent autrement les tensions et les points singuliers. Leur égalité de mesure n’implique pas l’identité de leur rythme."
+  ],
+  [
+    "Le signe et l’apprentissage",
+    "Pourquoi copier à terre les gestes du maître-nageur ne suffit-il pas à savoir nager ?",
+    "L’élève doit ajuster sa réponse aux rapports variables de la vague et du corps. Le geste appris naît de cette rencontre hétérogène ; reproduire une forme fixe ne remplace pas cette relation."
+  ],
+  [
+    "Refoulement et répétition",
+    "Pourquoi Deleuze juge-t-il insuffisant de faire dériver la répétition de l’oubli ?",
+    "Une raison négative ne permet pas de rendre compte de la puissance et des déplacements de la répétition. Sa confrontation à Freud cherche un principe positif ; elle ne permet pas de conclure à une explication clinique universelle."
+  ],
+  [
+    "Les deux questions du livre",
+    "Pourquoi l’introduction ne conclut-elle pas immédiatement que répéter, c’est différer ?",
+    "Elle a posé deux difficultés distinctes : construire une différence non subordonnée à l’identité, et une répétition non fondée sur la reproduction du Même. L’ouvrage doit établir leurs croisements avant de pouvoir les rapprocher."
+  ]
+];
+  const drSource='https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf';
+  function drJump(selector,label){
+    return '<button class="a1matrix-jump" type="button" data-a1-dr-target="'+safe(selector)+'" onclick="const t=document.querySelector(this.dataset.a1DrTarget);if(t){if(t.tagName===\'DETAILS\')t.open=true;for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName===\'DETAILS\')p.open=true;t.setAttribute(\'tabindex\',\'-1\');t.focus({preventScroll:true});t.scrollIntoView({block:\'start\'});}">'+safe(label)+'</button>';
+  }
+  function drOpeningPanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-opening-unit="'+safe(r[0])+'"><summary>'+safe(r[0]+' · '+r[1])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Situation pédagogique.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[2]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[2]+'</a></p></details>';
+    const sources='<p class="bodytext">Édition PUF, 1968. Les dix-huit repères sont une reconstruction pédagogique de passages structurants, et non les subdivisions de Deleuze ni une annotation de chaque paragraphe. Les situations pédagogiques sont proposées par Atlas, non attribuées à l’auteur.</p>';
+    const map='<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="Le fil du problème"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><caption>Le fil du problème</caption><thead><tr><th scope="col">Point de départ</th><th scope="col">Limite</th><th scope="col">Question suivante</th></tr></thead><tbody>'+[
+      ['Ressemblance et équivalence','Les cas deviennent substituables.','Comment penser une reprise singulière ?'],
+      ['Loi naturelle et morale','La règle précède ses occurrences.','Qu’est-ce qui donne à la répétition sa nécessité propre ?'],
+      ['Blocage naturel du concept','Il indique l’insuffisance de la représentation.','Quelle puissance produit la répétition ?'],
+      ['Rythme, signes, masques','L’organisation profonde ne se mesure pas par les seules ressemblances.','Comment la différence est-elle constitutive de la répétition ?'],
+      ['Deux lignes de recherche','Leur convergence n’est pas donnée d’avance.','Construire une différence propre et une répétition profonde.']
+    ].map(r=>'<tr><th scope="row">'+safe(r[0])+'</th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div>';
+    return '<section class="section-card" id="a1-dr-opening" data-a1-dr-opening><h3>Avant-propos et Introduction — construire le problème</h3>'+sources+map+'<h4 id="a1-dr-preface">Avant-propos</h4>'+drOpeningUnits.slice(0,2).map(unit).join('')+'<h4 id="a1-dr-intro">Introduction — Répétition et différence</h4>'+drOpeningUnits.slice(2).map(unit).join('')+'<h4>Ateliers corrigés</h4>'+drOpeningLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-opening-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations à poursuivre</h4><p class="bodytext">Les lectures ci-dessous sont des raccords internes ; leur présence ne certifie pas une nouvelle collation de leurs textes originaux.</p><div class="a1matrix-links">'+[['author-kierkegaard','Kierkegaard'],['author-nietzsche','Nietzsche'],['author-peguy','Péguy'],['author-hegel','Hegel'],['author-freud','Freud'],['route-difference','Route · représentation et différence']].filter(r=>PAGE_HANDLERS[r[0]]).map(r=>bergsonLink(r[0],r[1])).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function drOriginalMap(headings){
+    const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
+    const chapters=[
+      ['Avant-propos','Pourquoi renverser le primat de l’identité ?','Lecture de passages structurants vérifiée',[['#a1-dr-preface','Lire']]],
+      ['Introduction — Répétition et différence','Distinguer répétition, généralité et différence conceptuelle.','Lecture de passages structurants vérifiée',[['#a1-dr-intro','Lire']]],
+      ['I — La différence en elle-même','Penser la différence indépendamment de la représentation.','Guide historique à approfondir',[[sec(2),'Représentation'],[sec(3),'Univocité'],[sec(4),'Infini'],[sec(5),'Simulacre']]],
+      ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Guide historique + confrontation Bergson',[[sec(6),'Temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
+      ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Guide historique à approfondir',[[sec(9),'Image dogmatique'],[sec(10),'Apprentissage']]],
+      ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Guide historique + confrontation Bergson',[[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
+      ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Guide historique à approfondir',[[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
+      ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
+    ];
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel();
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const w='Différence et répétition';
+    const extra=[
+      ['Répétition','Dans l’introduction, ne pas confondre la limite du concept (blocage naturel) avec la genèse affirmative de la répétition. Le rythme et les variations ne sont pas des répétitions imparfaites : ils éclairent la formation de la répétition mesurable.','p. 7–11, 22–26, 33–37'],
+      ['Différence','L’avant-propos et la fin de l’introduction annoncent un problème : distinguer la différence propre d’une différence déjà inscrite dans deux concepts. La convergence avec la répétition constitue un résultat à construire.','p. 1, 41'],
+      ['Signe','Dans l’exemple pédagogique du nageur, la réponse n’est pas une copie de la forme du signe ; elle se compose dans la rencontre avec les mouvements de la vague.','p. 35'],
+      ['Simulacre','Le statut dérivé de l’identité est annoncé dans l’avant-propos ; cette annonce ne vaut pas encore la démonstration de la genèse différentielle développée dans le livre.','p. 1'],
+      ['Éternel retour','Dans l’introduction, la proximité entre Kierkegaard et Nietzsche concerne la répétition comme épreuve et mouvement, sans identité de leurs philosophies.','p. 13–19']
+    ];
+    for(const [name,addition,ref] of extra){
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, Avant-propos / Introduction, '+ref+'.'});
     }
   }
 
