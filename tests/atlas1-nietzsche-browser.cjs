@@ -730,6 +730,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-bergson-deleuze-five-unit]').count(),16);
   assert.equal(await page.locator('[data-a1-bergson-deleuze-one]').count(),1);
   assert.equal(await page.locator('[data-a1-bergson-deleuze-one-unit]').count(),16);
+  assert.equal(await page.locator('[data-a1-bergson-deleuze-two]').count(),1);
+  assert.equal(await page.locator('[data-a1-bergson-deleuze-two-unit]').count(),14);
   assert.match(await page.locator('main').innerText(),/Le rôle du cerveau selon Bergson/);
   assert.match(await page.locator('main').innerText(),/ne tranche pas les débats neuroscientifiques/);
   const bergsonCorpus=page.locator('#a1-bergson-corpus');
@@ -1904,6 +1906,31 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await oneGuide.locator(':scope > summary').click();
   await page.setViewportSize({width:1280,height:900});
+  const deleuzeTwo=page.locator('[data-a1-bergson-deleuze-two]');
+  assert.equal(await deleuzeTwo.count(),1);
+  const twoGuide=deleuzeTwo.locator('[data-a1-bergson-deleuze-two-guide]');
+  await twoGuide.locator(':scope > summary').click();
+  assert.equal(await twoGuide.locator('[data-a1-bergson-deleuze-two-contrast]').count(),5);
+  assert.equal(await twoGuide.locator('[data-a1-bergson-deleuze-two-riemann]').count(),5);
+  assert.equal(await twoGuide.locator('[data-a1-bergson-deleuze-two-quality]').count(),3);
+  assert.equal(await twoGuide.locator('[data-a1-bergson-deleuze-two-transition]').count(),4);
+  assert.equal(await twoGuide.locator('[data-a1-bergson-deleuze-two-unit]').count(),14);
+  assert.equal(await twoGuide.locator('[data-a1-bergson-deleuze-two-lab]').count(),6);
+  const twoCritical=twoGuide.locator('[data-a1-bergson-deleuze-two-unit="D.II.5"]');
+  await twoCritical.locator(':scope > summary').click();
+  assert.match(await twoCritical.innerText(),/continu mathématique n’est pas identique à la durée/);
+  const twoLab=twoGuide.locator('[data-a1-bergson-deleuze-two-lab]').nth(2);
+  await twoLab.locator(':scope > summary').click();
+  await twoLab.locator('details > summary').click();
+  assert.match(await twoLab.innerText(),/pas une identité mathématique/);
+  assert.ok(await deleuzeTwo.getByRole('link',{name:'Riemann · leçon de 1854, A § I et C § III',exact:true}).isVisible());
+  for(const name of ["Durée","Multiplicité","Différence de nature","Virtuel","Actualisation","Possible"]){
+    assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.sources?.includes('Le Bergsonisme II, traduction'),name),name);
+  }
+  await page.setViewportSize({width:390,height:900});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await twoGuide.locator(':scope > summary').click();
+  await page.setViewportSize({width:1280,height:900});
   const deleuzeFour=page.locator('[data-a1-bergson-deleuze-four]');
   assert.equal(await deleuzeFour.count(),1);
   const deleuzeGuide=deleuzeFour.locator('[data-a1-bergson-deleuze-four-guide]');
@@ -1969,6 +1996,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const raccord=page.locator('[data-a1-bergson-return="'+route+'"]');
     await raccord.waitFor();
     assert.equal(await raccord.locator('button').count(),2,route);
+    if(route==='author-riemann')assert.ok(await raccord.locator('[data-a1-bergson-riemann-source]').isVisible());
     assert.ok(await page.evaluate(r=>current().split('/')[0]===r,route));
   }
   // V10.99 — Corpus original distinct du dossier des commentaires.
