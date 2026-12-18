@@ -5859,7 +5859,7 @@
     ],
     "6": [
       "Deux chapitres à ne pas confondre",
-      "Le chapitre III porte sur le passé virtuel et l’actualisation du souvenir. Le chapitre IV étend la question à la coexistence des rythmes et à l’unité du Temps ; il reconstruit les trois hypothèses de Bergson et défend sa critique de la relativité. Le cône ne représente pas des cases de souvenirs dans le cerveau. Le contraste entre temps vécu et temps propre physique doit rester explicite.",
+      "Le chapitre III porte sur le passé virtuel et l’actualisation du souvenir. Le panneau III distingue quatre paradoxes du passé, cinq aspects de subjectivité et cinq aspects d’actualisation : ne pas les convertir en une seule liste d’étapes. Le chapitre IV étend la question à la coexistence des rythmes et à l’unité du Temps ; il reconstruit les trois hypothèses de Bergson et défend sa critique de la relativité. Le cône ne représente pas des cases de souvenirs dans le cerveau. Le contraste entre temps vécu et temps propre physique doit rester explicite.",
       "III–IV"
     ],
     "7": [
@@ -5910,11 +5910,11 @@
     ],
     "work-dr": [
       "Transformation",
-      "Le passé pur bergsonien éclaire la deuxième synthèse du temps. Le virtuel et son actualisation sont réélaborés par Deleuze à travers l’Idée-problème, les rapports différentiels et l’intensité : il ne s’agit pas de répéter simplement Le Bergsonisme. Les chapitres II et V du Bergsonisme sont désormais confrontés (multiplicités et actualisation) ; la réélaboration de ces notions dans Différence et répétition reste à contrôler dans le texte."
+      "Le passé pur bergsonien éclaire la deuxième synthèse du temps. Le virtuel et son actualisation sont réélaborés par Deleuze à travers l’Idée-problème, les rapports différentiels et l’intensité : il ne s’agit pas de répéter simplement Le Bergsonisme. Les chapitres II, III et V du Bergsonisme sont désormais confrontés (multiplicités, paradoxes du passé et actualisation) ; la réélaboration de ces notions dans Différence et répétition reste à contrôler dans le texte."
     ],
     "work-cinema": [
       "Transformation",
-      "Les analyses de matière, mouvement et mémoire deviennent des ressources pour penser les images cinématographiques. Le Bergsonisme II distingue le mouvement effectif de la trajectoire ; les transformations dans les deux Cinéma restent à collationner dans leurs textes. Le cône du passé aide à comprendre les nappes de passé ; il ne suffit pas à définir tous les signes de l’image-temps."
+      "Les analyses de matière, mouvement et mémoire deviennent des ressources pour penser les images cinématographiques. Le Bergsonisme II distingue le mouvement effectif de la trajectoire ; les transformations dans les deux Cinéma restent à collationner dans leurs textes. Le cône du passé aide à comprendre les nappes de passé : Le Bergsonisme III distingue les niveaux virtuels des plans d’actualisation d’un souvenir. Il ne suffit pas à définir tous les signes de l’image-temps ; Cinéma 2 reste à confronter à ce propos."
     ],
     "work-foucault": [
       "Transformation",
@@ -5944,7 +5944,7 @@
     ],
     "route-time": [
       "Transformation",
-      "Mettre en regard la contraction humienne de la répétition et la coexistence bergsonienne du passé. Deleuze construit deux synthèses distinctes dans Différence et répétition ; le passé pur ne doit pas être confondu avec la troisième synthèse. Le chapitre IV du Bergsonisme pose en outre la coexistence des flux dans un Temps unique : cette thèse ne rend pas fictifs les écarts de temps propre."
+      "Mettre en regard la contraction humienne de la répétition et la coexistence bergsonienne du passé. Deleuze construit deux synthèses distinctes dans Différence et répétition ; le passé pur ne doit pas être confondu avec la troisième synthèse. Le chapitre III expose les quatre paradoxes du passé et le chapitre IV pose la coexistence des flux dans un Temps unique. Ne pas confondre coexistence virtuelle du passé et simultanéité physique ; cette thèse ne rend pas fictifs les écarts de temps propre."
     ],
     "route-being-immanence": [
       "Comparaison",
@@ -5960,7 +5960,7 @@
     ],
     "interlude-psy": [
       "Comparaison",
-      "Le passé virtuel, qualifié d’inconscient au sens ontologique, ne désigne pas le refoulé freudien. L’inactivité ontologique et le conflit psychique sont des problèmes distincts."
+      "Le Bergsonisme III distingue l’inconscient ontologique (passé virtuel) de l’inconscient psychologique (souvenirs en voie d’actualisation, filtrés par l’attention à la vie). Ne pas assimiler ces notions au refoulé freudien ; la confrontation avec Freud reste à faire."
     ],
     "interlude-prag": ["Comparaison","La Pensée et le mouvant contient un essai sur William James et la vérité. Bergson et James offrent des ressources pour interroger l’action et l’expérience, mais l’intuition de la durée ne se réduit pas à une théorie pragmatiste de la vérité. Étude primaire de l’essai à poursuivre."],
     "interlude-french-theory": [
@@ -14355,7 +14355,7 @@
   const bergsonCrossings=[
     ["Durée et liberté","Essai II–III","Ne pas décomposer le vécu en états juxtaposés ; l’acte peut mûrir avec l’histoire personnelle.","Le Bergsonisme I–II","Le principe de différence qualitative et la méthode de division sont systématisés par Deleuze."],
     ["Perception et action","Matière et mémoire I","Le corps fait partie des images et sélectionne ce qui intéresse son action.","Cinéma 1","Le plan des images-mouvement est une reconstruction philosophique pour le cinéma. Dans son cours du 10 novembre 1981 (p. 11), Deleuze distingue les conditions techniques de projection des mouvements effectivement perçus, en s’appuyant sur Matière et mémoire I et en reprenant la critique du dispositif dans L’Évolution créatrice IV."],
-    ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","La distinction entre action et survivance engage une lecture ontologique, pas une négation scientifique des mécanismes cérébraux."],
+    ["Deux mémoires","Matière et mémoire II","Le savoir-faire acquis et le souvenir d’un événement remplissent des fonctions distinctes.","Le Bergsonisme III","Le chapitre III distingue la mémoire-souvenir et la mémoire-contraction : ne pas les confondre avec l’habitude et le souvenir d’événement distingués par Bergson dans Matière et mémoire II. La lecture ontologique ne réfute pas les mécanismes cérébraux."],
     ["Passé et présent","Matière et mémoire III","Le passé pur ne se réduit pas à une image mentale ; son actualisation dépend du présent.","Différence et répétition II · Cinéma 2","Deleuze transforme ces matériaux en synthèse du passé et en problèmes de l’image-temps."],
     ["Corps et esprit","Matière et mémoire IV","Les rythmes de durée permettent de reformuler la distinction et l’union.","Le Bergsonisme IV","Le chapitre IV articule la distinction matière/mémoire et les degrés virtuels de la contraction ; Deleuze systématise aussi l’unité du temps explicitement défendue par Bergson dans Durée et simultanéité."],
     ["Devenir et création","L’Évolution créatrice I–IV · Le possible et le réel","Bergson critique le modèle de la nouveauté comme exécution d’un possible préalable ; l’événement créé permet la projection rétrospective de son possible.","Le Bergsonisme V (p. 96–103, trad. anglaise) · cours Foucault, 28 janvier 1986","Deleuze distingue le virtuel, déjà réel, de ce qui n’est que possible. Il rapproche l’actualisation par différenciation des lignes divergentes de l’élan vital ; c’est une lecture de Bergson, pas une théorie biologique."],
@@ -15411,8 +15411,353 @@
     const labs=bergsonDeleuzeTwoLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-two-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
     return "<section class=\"section-card\" data-a1-bergson-deleuze-two><h3>Le Bergsonisme II · durée et multiplicités</h3><div class=\"bodytext\"><p><b>Découvrir :</b> diviser douze mètres en trois longueurs égales ne transforme pas le métrage total. Mais décomposer un sentiment vécu peut changer le sentiment lui-même.</p><p><b>Assimiler :</b> Deleuze distingue les modes de division, plutôt qu'une opposition abstraite de l’un et du multiple. La durée est à la fois continue, hétérogène et simple ; sa simplicité n’exclut pas sa différenciation.</p><p><b>Approfondir :</b> une confrontation ciblée avec Riemann permet de distinguer le continu mathématique du continu qualitatif. La question ontologique de la durée des choses ouvre les chapitres III et IV ; elle ne se réduit pas à une psychologie ni à une théorie physique concurrente.</p><p>"+ext("https://catalogue.bnf.fr/ark:/12148/cb32977747x","Deleuze · notice PUF 1966")+' · '+ext("https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience/Chapitre_II","Bergson · Essai II")+' · '+ext("https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_IV","Bergson · Matière et mémoire IV")+' · '+ext("https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_I","Bergson · Évolution créatrice I")+' · '+ext("https://fr.wikisource.org/wiki/La_Pens%C3%A9e_et_le_mouvant/Introduction_%C3%A0_la_m%C3%A9taphysique","Bergson · Introduction à la métaphysique")+' · '+ext("https://fr.wikisource.org/wiki/Sur_les_hypoth%C3%A8ses_qui_servent_de_fondement_%C3%A0_la_g%C3%A9om%C3%A9trie","Riemann · leçon de 1854, A § I et C § III")+'</p><details class="a1kant-extra" data-a1-bergson-deleuze-two-guide><summary>Concordance des textes · 14 repères et 6 ateliers</summary>'+table("Deux régimes de multiplicité",["Critère","Numérique","Qualitative"],bergsonDeleuzeTwoContrasts,'data-a1-bergson-deleuze-two-contrast')+table("Confrontation ciblée : Riemann, Bergson et Deleuze",["Source","Question","Distinction critique"],bergsonDeleuzeTwoRiemann,'data-a1-bergson-deleuze-two-riemann')+table("Trois caractères solidaires de la durée",["Caractère","Fonction","Précaution"],bergsonDeleuzeTwoQualities,'data-a1-bergson-deleuze-two-quality')+table("Du vécu au problème ontologique",["Texte","Déplacement","Limite"],bergsonDeleuzeTwoTransition,'data-a1-bergson-deleuze-two-transition')+'<h4>Les quatorze repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Œuvre · Le Bergsonisme':'Auteur · textes originaux de Bergson')+bergsonLink('author-riemann','Auteur · Riemann')+'</div>'+"<p>Les quatre tableaux, les quatorze repères et les six ateliers sont des dispositifs originaux Atlas. Chapitre II vérifié dans la traduction Tomlinson–Habberjam (Zone Books, 1988, p. 37–49) et sur des passages du texte français numérisé (OCR imparfait, pas de collation philologique exhaustive). Les pages des repères sont celles de la traduction anglaise. Riemann : mémoire présenté en 1854, version française reprise dans les Œuvres mathématiques, Gauthier-Villars 1898, A § I et C § III. Cette vérification ciblée ne démontre ni une influence directe historiquement documentée ni les motifs de Bergson concernant Durée et simultanéité. Les transformations dans Différence et répétition et Cinéma restent à vérifier.</p></div></section>";
   }
+  const bergsonDeleuzeThreeUnits=[
+  [
+    "D.III.1",
+    "Les deux aspects de la mémoire",
+    "51–52",
+    "Matière et mémoire I et III",
+    "La durée conserve le passé tout en condensant la succession : Deleuze distingue mémoire-souvenir et mémoire-contraction.",
+    "Une phrase conserve les précédentes tout en donnant un sens d’ensemble à plusieurs sons.",
+    "Ne pas aligner cette distinction sur celle de la mémoire-habitude et de la mémoire des événements."
+  ],
+  [
+    "D.III.2",
+    "En droit et en fait",
+    "52",
+    "Matière et mémoire III · L’Évolution créatrice III",
+    "L’identité de durée et mémoire est posée en droit ; une autre enquête examine comment un souvenir devient effectif.",
+    "Avoir vécu une scène n’implique pas que son image soit immédiatement disponible à la conscience.",
+    "La coexistence philosophique ne garantit pas la fiabilité ni l’exhaustivité du rappel."
+  ],
+  [
+    "D.III.3",
+    "Les cinq aspects de la subjectivité",
+    "52–54",
+    "Matière et mémoire I",
+    "Le chapitre réarticule la sélection, l’intervalle corporel, l’affection et les deux aspects de la mémoire.",
+    "En préparant un plan, les besoins orientent l’attention ; une sensation corporelle et une connaissance ancienne modifient ensuite la réponse.",
+    "C’est une analyse philosophique, non un modèle neuronal en cinq états."
+  ],
+  [
+    "D.III.4",
+    "Le faux problème du lieu de conservation",
+    "54–55",
+    "Matière et mémoire I–III",
+    "Deleuze conteste le modèle du passé pur compris comme un objet conservé dans un contenant spatial.",
+    "Une archive matérielle d’un film ne se confond pas avec le fait que sa projection a eu lieu.",
+    "Les recherches sur l’encodage, les engrammes et la récupération des souvenirs dans le cerveau restent légitimes."
+  ],
+  [
+    "D.III.5",
+    "Être et agir",
+    "55–56",
+    "Matière et mémoire III",
+    "Le passé est pensé selon un mode d’être distinct de l’efficacité du présent.",
+    "Un événement révolu n’agit pas de la même façon que l’expérience actuelle de son souvenir.",
+    "Il ne s’agit pas de dire que le passé est un présent parallèle ou que les événements révolus se reproduisent physiquement."
+  ],
+  [
+    "D.III.6",
+    "Le saut dans le passé",
+    "56–58",
+    "Matière et mémoire III, passage sur l’appel au souvenir",
+    "Le rappel s’oriente d’abord vers un champ de passé, plutôt que de partir d’une image actuelle pour fabriquer son ancienneté.",
+    "Pour retrouver un nom, tu te replaces dans le contexte où tu l’as rencontré avant qu’une image précise surgisse.",
+    "Le saut est un geste de pensée chez Deleuze ; ce n’est pas un déplacement spatial ou un accès infaillible au passé."
+  ],
+  [
+    "D.III.7",
+    "Le sens comme horizon",
+    "56–57",
+    "Matière et mémoire II, compréhension de la parole",
+    "Deleuze rapproche l’appel au souvenir du travail d’interprétation du langage.",
+    "Un même mot entendu au cinéma prend un sens différent selon le contexte où l’on situe la conversation.",
+    "L’analogie ne constitue pas une théorie linguistique universelle ni une preuve que le sens serait indépendant de tout traitement cérébral."
+  ],
+  [
+    "D.III.8",
+    "La contemporanéité du passé et du présent",
+    "58–59",
+    "L’Énergie spirituelle V · Matière et mémoire III",
+    "La constitution du passé n’est pas repoussée à un moment ultérieur : sinon le passage du présent resterait à expliquer.",
+    "Quand la dernière note retentit, la phrase précédente n’attend pas une autre mélodie pour devenir passée.",
+    "Ne pas confondre coexistence virtuelle et simultanéité physique des événements."
+  ],
+  [
+    "D.III.9",
+    "Le cône et ses niveaux",
+    "59–61",
+    "Matière et mémoire III, schéma SAB",
+    "Deleuze lit les sections comme des degrés différents de tension de la totalité du passé.",
+    "Une même expérience de tournage peut être abordée à partir de l’exigence pratique d’un raccord ou d’une réflexion sur l’ensemble de sa vie.",
+    "Les sections ne cataloguent ni des périodes chronologiques séparées ni des emplacements anatomiques."
+  ],
+  [
+    "D.III.10",
+    "La répétition psychique",
+    "60–61",
+    "Matière et mémoire II–III",
+    "La succession vécue suppose, dans cette lecture, plusieurs rapports virtuels du passé à lui-même.",
+    "Une même histoire peut éclairer plusieurs problèmes actuels sans être répétée à l’identique.",
+    "Ne pas assimiler répétition virtuelle, répétition d’un geste habituel et retour du même contenu dans la conscience."
+  ],
+  [
+    "D.III.11",
+    "Trois dimensions du rappel",
+    "62–63",
+    "Matière et mémoire III",
+    "Le commentaire distingue l’appel à un niveau du passé, l’évocation d’une image et son efficacité corporelle.",
+    "Rechercher un souvenir, arriver à le visualiser et s’en servir pour retrouver un trajet sont trois opérations distinctes.",
+    "Il ne faut pas transformer ces distinctions de fonction en trois états obligatoirement successifs et mesurables."
+  ],
+  [
+    "D.III.12",
+    "La translation-contraction",
+    "63–65",
+    "Matière et mémoire III",
+    "L’actualisation resserre le rapport du souvenir au présent à partir d’un niveau donné.",
+    "Une anecdote devient pertinente à une décision précise, sans qu’il soit nécessaire de parcourir successivement toutes les périodes de vie.",
+    "Contraction psychologique et degré de contraction ontologique sont distincts."
+  ],
+  [
+    "D.III.13",
+    "Rotation, orientation et développement",
+    "65–67",
+    "Matière et mémoire III · L’Énergie spirituelle VI, L’Effort intellectuel",
+    "Deleuze formule une hypothèse : préciser l’orientation utile du souvenir implique le développement de la représentation en images distinctes.",
+    "Une impression vague d’un lieu se précise en façade, couleur et accès utiles pour le retrouver.",
+    "La rotation n’est pas un mouvement matériel ; le détail du passage est une reconstruction du commentateur."
+  ],
+  [
+    "D.III.14",
+    "Le rêve et l’automatisme",
+    "66–67",
+    "Matière et mémoire III · L’Énergie spirituelle IV",
+    "Deux limites éclairent par contraste la tension entre actualisation et action.",
+    "Imaginer sans objectif immédiat n’est pas répéter un geste devenu familier.",
+    "Ni le rêve ni le geste routinier ne prouvent ici une localisation du passé en sections, et l’analogie n’est pas un diagnostic."
+  ],
+  [
+    "D.III.15",
+    "Reconnaître de deux manières",
+    "67–69",
+    "Matière et mémoire II",
+    "Le schème moteur prolonge utilement la perception ; l’attention revient vers l’objet et l’éclaire par le souvenir.",
+    "Ouvrir machinalement une porte familière, puis s’arrêter pour comprendre pourquoi elle semble différente.",
+    "Les deux reconnaissances ne correspondent pas aux deux aspects mémoire-souvenir et mémoire-contraction."
+  ],
+  [
+    "D.III.16",
+    "Le statut des troubles historiques",
+    "68–70",
+    "Matière et mémoire II et III",
+    "Bergson et Deleuze interprètent différents troubles du langage et de la reconnaissance dans leur modèle de l’actualisation.",
+    "Distinguons conceptuellement l’impossibilité de reconnaître un mot, de le prononcer et d’évoquer une situation.",
+    "Les aphasies ont des causes cérébrales et affectent plusieurs fonctions du langage ; les hypothèses historiques ne constituent pas une explication clinique actuelle."
+  ],
+  [
+    "D.III.17",
+    "Les dimensions corporelles de l’actualisation",
+    "70–71",
+    "Matière et mémoire II–III",
+    "Deleuze articule l’attitude dynamique qui soutient le rappel et le schème moteur qui l’insère dans l’action.",
+    "Pour expliquer un ancien geste de métier, on peut se disposer à le montrer, puis le reproduire effectivement.",
+    "Il s’agit d’une distinction fonctionnelle dans le commentaire, pas d’un protocole de rééducation."
+  ],
+  [
+    "D.III.18",
+    "Le déplacement vers un nouveau présent",
+    "71",
+    "L’Énergie spirituelle V, Le Souvenir du présent et la fausse reconnaissance",
+    "Le souvenir doit devenir pertinent pour un présent autre que celui de l’expérience passée.",
+    "Se rappeler une première projection pendant une seconde projection aide à les comparer au lieu de les confondre.",
+    "La lecture bergsonienne du déjà-vu est historique et ne prouve ni prédiction ni retour réel dans le passé."
+  ],
+  [
+    "D.III.19",
+    "Les deux sens de l’inconscient",
+    "55–56 et 71–72",
+    "Matière et mémoire III · L’Énergie spirituelle V",
+    "Deleuze sépare le passé virtuel en soi des souvenirs en cours d’actualisation, soumis aux exigences pratiques du présent.",
+    "Ne pas avoir présentement en tête une scène et éprouver une tension de rappel sont deux descriptions différentes.",
+    "Ne pas identifier l’une ou l’autre à l’inconscient freudien sans confrontation conceptuelle avec Freud."
+  ],
+  [
+    "D.III.20",
+    "De la mémoire à la pluralité des durées",
+    "72 · ouverture IV p. 73",
+    "Matière et mémoire IV · Durée et simultanéité",
+    "Le retour conjoint de la perception et de l’image-souvenir appelle une enquête sur le rapport entre les deux lignes du réel.",
+    "La lecture de la mémoire conduit à interroger les rapports entre les rythmes corporels et ceux que nous percevons.",
+    "Le chapitre IV reprend cette difficulté ; elle ne permet pas de trancher par avance la question physique du temps."
+  ]
+];
+  const bergsonDeleuzeThreeLabs=[
+  [
+    "Atelier 1 · Qu’est-ce qui a cessé ?",
+    "Une projection est terminée. Son souvenir peut resurgir. Distingue la fin de l’événement, sa conservation philosophique et la récupération du souvenir.",
+    "L’événement n’est plus actuel, le passé est posé comme réel virtuellement chez Bergson, et le rappel est une opération présente. Ces descriptions n’établissent pas que le cerveau ne stocke aucune trace mnésique."
+  ],
+  [
+    "Atelier 2 · Le paradoxe de la contemporanéité",
+    "Si le présent ne devenait passé qu’après l’arrivée d’un second présent, qu’est-ce qui resterait à expliquer ?",
+    "Il faudrait expliquer comment le premier présent a pu passer pour laisser place au suivant. Deleuze pose le passé comme condition du passage lui-même ; c’est une proposition ontologique et non un deuxième temps physique."
+  ],
+  [
+    "Atelier 3 · Les niveaux du cône",
+    "Un souvenir très ancien resurgit soudain à cause d’un lieu familier. Est-il forcément situé plus loin du présent sur le cône qu’un souvenir récent ?",
+    "Non. Le niveau du cône varie avec le degré de contraction de la totalité du passé, non avec l’âge chronologique de l’événement. Les sections ne sont pas des tiroirs d’années."
+  ],
+  [
+    "Atelier 4 · Trois contractions",
+    "Distingue le regroupement des instants d’une mélodie, le rapport à un niveau du passé et le mouvement d’un souvenir vers une image actuelle.",
+    "Ce sont trois usages liés mais non identiques : contraction de la succession, contraction ontologique d’un niveau, contraction psychologique de l’actualisation. Les plans virtuels ne sont pas une suite d’étapes de rappel."
+  ],
+  [
+    "Atelier 5 · Reconnaissance et actualisation",
+    "En arrivant dans un lieu connu, tu agis presque automatiquement ; puis tu t’arrêtes pour reconnaître ce qui a changé. Que distingue Bergson ?",
+    "Le prolongement moteur de la perception et le retour attentif vers l’objet, enrichi de souvenirs-images. Ces deux gestes ne sont pas simplement les deux mémoires définies à l’ouverture du chapitre."
+  ],
+  [
+    "Atelier 6 · Le cerveau et le souvenir",
+    "Une personne ne peut plus trouver certains mots. Peut-on déduire avec certitude que tous ses souvenirs survivent virtuellement ?",
+    "Non. Le trouble a des dimensions neurologiques et langagières à examiner ; l’interprétation bergsonienne ne constitue pas une preuve expérimentale. Le passé pur est une thèse ontologique, et les engrammes sont étudiés expérimentalement."
+  ],
+  [
+    "Atelier 7 · Le faux souvenir du présent",
+    "Une scène semble inexplicablement déjà vécue. Comment la lire sans prendre l’impression pour une preuve ?",
+    "Bergson propose historiquement une hypothèse autour du souvenir contemporain de la perception et de son apparition inadéquate. Le phénomène n’autorise pas à conclure que l’événement s’est réellement produit auparavant ni qu’il est prédit."
+  ]
+];
+  const bergsonDeleuzeThreeParadoxes=[
+  [
+    "Saut",
+    "Le rappel présuppose une orientation vers le passé",
+    "Ne pas déduire le passé d’une image actuelle isolée."
+  ],
+  [
+    "Être",
+    "Le passé et le présent diffèrent dans leur mode d’être",
+    "Cesser d’agir n’équivaut pas à cesser d’être dans cette ontologie."
+  ],
+  [
+    "Contemporanéité",
+    "Le passé se constitue avec le présent dont il est le passé",
+    "Ne pas confondre avec deux événements simultanés."
+  ],
+  [
+    "Répétition psychique",
+    "Les niveaux du passé total coexistent virtuellement",
+    "Ne pas lire les sections en tranches chronologiques."
+  ]
+];
+  const bergsonDeleuzeThreeSubjectivity=[
+  [
+    "Besoin",
+    "Sélection de ce qui importe à l’action",
+    "Ne décrit pas toute la subjectivité."
+  ],
+  [
+    "Cerveau",
+    "Intervalle et choix de réaction dans le modèle",
+    "Ne nie pas les fonctions cérébrales établies."
+  ],
+  [
+    "Affection",
+    "Rapport du corps à ce qu’il éprouve",
+    "Ne se réduit pas à une image externe."
+  ],
+  [
+    "Souvenir",
+    "Insertion du passé dans l’intervalle",
+    "Distinguer existence virtuelle et rappel."
+  ],
+  [
+    "Contraction",
+    "Intégration qualitative de la succession",
+    "Ne pas confondre avec un étalon de temps."
+  ]
+];
+  const bergsonDeleuzeThreeContractions=[
+  [
+    "Mémoire-contraction",
+    "Succession condensée en qualité vécue",
+    "Une phrase entendue comme unité mouvante"
+  ],
+  [
+    "Contraction intensive / ontologique",
+    "Degré virtuel de tension de la totalité du passé",
+    "Plusieurs rapports virtuels au passé"
+  ],
+  [
+    "Translation-contraction / psychologique",
+    "Mouvement qui rend un souvenir pertinent pour le présent",
+    "Se remémorer une expérience dans une situation nouvelle"
+  ]
+];
+  const bergsonDeleuzeThreeActualisation=[
+  [
+    "Translation",
+    "Rapport du passé au présent",
+    "Psychique"
+  ],
+  [
+    "Rotation",
+    "Orienter et déployer les aspects pertinents",
+    "Psychique ; interprétation de Deleuze"
+  ],
+  [
+    "Mouvement dynamique",
+    "Attitude corporelle qui soutient l’articulation du rappel",
+    "Corporel"
+  ],
+  [
+    "Mouvement mécanique",
+    "Prolonger le souvenir dans l’action",
+    "Corporel"
+  ],
+  [
+    "Déplacement",
+    "Actualiser en fonction d’un autre présent",
+    "Condition transversale des quatre aspects"
+  ]
+];
+  const bergsonDeleuzeThreeDistinctions=[
+  [
+    "Mémoire-souvenir / mémoire-contraction",
+    "Deux aspects de la durée",
+    "Ni mémoire déclarative/procédurale au sens scientifique ni deux régions cérébrales."
+  ],
+  [
+    "Reconnaissance automatique / attentive",
+    "Deux rapports perception-mouvement",
+    "Ne pas confondre avec les deux aspects précédents."
+  ],
+  [
+    "Inconscient ontologique / psychologique",
+    "Virtuel en soi / actualisation et sélection",
+    "Ne pas identifier à deux instances freudiennes."
+  ],
+  [
+    "Souvenir pur / souvenir-image",
+    "Mode d’être du passé / image présente issue du rappel",
+    "Une distinction philosophique, non une description complète de la mémoire biologique."
+  ]
+];
+  function bergsonDeleuzeThreePanel(kind){
+    const table=(title,heads,rows,attr)=>'<div class="a1matrix-scroll" tabindex="0" role="region" aria-label="'+safe(title)+'"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+heads.length+'"><caption>'+safe(title)+'</caption><thead><tr>'+heads.map(h=>'<th scope="col">'+safe(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr '+attr+'><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(x=>'<td>'+safe(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+    const ext=(u,t)=>'<a href="'+safe(u)+'" target="_blank" rel="noopener noreferrer">'+safe(t)+'</a>';
+    const units=bergsonDeleuzeThreeUnits.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-three-unit="'+safe(r[0])+'"><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Repères :</b> Le Bergsonisme, trad. anglaise, p. '+safe(r[2])+' ; Bergson : '+safe(r[3])+'</p><p><b>Geste de Deleuze :</b> '+safe(r[4])+'</p><p><b>Expérience de lecture :</b> '+safe(r[5])+'</p><p><b>Distinction critique :</b> '+safe(r[6])+'</p></div></details>').join('');
+    const labs=bergsonDeleuzeThreeLabs.map(r=>'<details class="a1kant-extra" data-a1-bergson-deleuze-three-lab><summary>'+safe(r[0])+'</summary><p>'+safe(r[1])+'</p><details class="a1kant-extra"><summary>Proposition de réponse</summary><p>'+safe(r[2])+'</p></details></details>').join('');
+    return "<section class=\"section-card\" data-a1-bergson-deleuze-three><h3>Le Bergsonisme III · mémoire et coexistence virtuelle</h3><div class=\"bodytext\"><p><b>Découvrir :</b> se rappeler une projection ne la reproduit pas réellement. Distinguer le passage d’un événement, l’existence du passé et l’image présente du souvenir permet d’aborder la difficulté.</p><p><b>Assimiler :</b> les quatre paradoxes sont explicitement nommés par Deleuze. Le cône figure les degrés virtuels du passé entier, non des lieux de stockage ni des décennies. Le commentaire distingue les degrés du passé et les opérations par lesquelles le souvenir devient actuel.</p><p><b>Approfondir :</b> la distinction de l’inconscient ontologique et psychologique, les deux aspects de la mémoire, les reconnaissances automatique et attentive, les cinq aspects de subjectivité et ceux de l’actualisation ne désignent pas les mêmes opérations. L’hypothèse ontologique ne se substitue ni à la recherche sur les engrammes ni à la neurologie des aphasies.</p><p>"+ext("https://catalogue.bnf.fr/ark:/12148/cb32977747x","Deleuze · notice PUF 1966")+' · '+ext("https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_I","Bergson · Matière et mémoire I")+' · '+ext("https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_II","Bergson · Matière et mémoire II")+' · '+ext("https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire/Chapitre_III","Bergson · Matière et mémoire III")+' · '+ext("https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_V","Bergson · Le Souvenir du présent")+' · '+ext("https://fr.wikisource.org/wiki/L%E2%80%99%C3%89nergie_spirituelle/Chapitre_VI","Bergson · L’Effort intellectuel")+'</p><details class="a1kant-extra" data-a1-bergson-deleuze-three-guide><summary>Concordance des textes · 20 repères et 7 ateliers</summary>'+table("Les quatre paradoxes du passé",["Paradoxe","Geste de pensée","Distinction"],bergsonDeleuzeThreeParadoxes,'data-a1-bergson-deleuze-three-paradox')+table("Les cinq aspects de la subjectivité",["Aspect","Fonction","Précaution"],bergsonDeleuzeThreeSubjectivity,'data-a1-bergson-deleuze-three-subjectivity')+table("Trois emplois à distinguer du mot contraction",["Notion","Statut","Exemple Atlas"],bergsonDeleuzeThreeContractions,'data-a1-bergson-deleuze-three-contraction')+table("Les cinq aspects de l’actualisation",["Aspect","Fonction","Registre"],bergsonDeleuzeThreeActualisation,'data-a1-bergson-deleuze-three-actualisation')+table("Quatre distinctions qui ne se recouvrent pas",["Distinction","Question","Précaution"],bergsonDeleuzeThreeDistinctions,'data-a1-bergson-deleuze-three-distinction')+'<p>'+ext('https://pubmed.ncbi.nlm.nih.gov/31896692/','Repère scientifique · Josselyn et Tonegawa, Science 2020, engrammes')+' · '+ext('https://www.nidcd.nih.gov/health/aphasia','Repère clinique · NIDCD, aphasie')+'</p><h4>Les vingt repères critiques</h4>'+units+'<h4>Ateliers corrigés</h4>'+labs+'</details><div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Œuvre · Le Bergsonisme':'Auteur · textes originaux de Bergson')+'</div>'+"<p>Les cinq tableaux, les vingt repères et les sept ateliers sont des dispositifs originaux Atlas. Les quatre paradoxes et les cinq aspects de l’actualisation sont explicitement énumérés par Deleuze ; les tableaux en reformulent les fonctions. Chapitre III vérifié dans la traduction Tomlinson–Habberjam (Zone Books, 1988, p. 51–72) et sur des passages du texte français numérisé (OCR imparfait, pas de collation philologique exhaustive). Les pages des unités sont celles de la traduction anglaise. Les raccords avec Freud, Platon, Proust, Différence et répétition et Cinéma restent à vérifier dans leurs textes respectifs.</p></div></section>";
+  }
+  function bergsonDeleuzeNav(){
+    const links=[['one','I · Intuition'],['two','II · Durée'],['three','III · Mémoire'],['four','IV · Simultanéité'],['five','V · Élan vital']];
+    return '<div class="a1matrix-links" data-a1-bergson-deleuze-nav>'+links.map(([id,label])=>'<button type="button" class="a1matrix-jump" onclick="document.querySelector(\'[data-a1-bergson-deleuze-'+id+']\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'})">'+safe(label)+'</button>').join('')+'</div>';
+  }
   function bergsonCrossingPanel(kind){
-    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les chapitres I, II, IV et V du Bergsonisme et la note 2 de 1934 sont également confrontés dans les panneaux suivants. Le chapitre III et les autres œuvres publiées de Deleuze restent à collationner.</p>'+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
+    return '<section class="section-card" data-a1-bergson-crossings="'+safe(kind)+'"><h3>Bergson et Deleuze · deux niveaux de lecture</h3><p class="bodytext">Partir de la question dans le livre de Bergson, puis examiner ce que Deleuze en retient ou transforme. Ces raccords synthétisent les lectures acquises ; quatre ensembles de passages ciblés de Deleuze sont ici vérifiés : cinéma, 10 novembre 1981 ; Foucault, 28 janvier 1986 (possible et virtuel) ; cours de Saint-Cloud, 1960 (intuition, différence et degrés de durée) ; vérité et temps, 13 décembre 1983 (James, Bergson et création du vrai). Les cinq chapitres du Bergsonisme et la note 2 de 1934 sont confrontés dans les panneaux suivants. Les transformations dans les autres œuvres publiées de Deleuze restent à collationner.</p>'+bergsonDeleuzeNav()+bergsonCrossings.map(r=>'<details class="a1kant-extra" data-a1-bergson-crossing><summary>'+safe(r[0])+' · '+safe(r[1])+'</summary><div class="bodytext"><p><b>Bergson :</b> '+safe(r[2])+'</p><p><b>Raccord à '+safe(r[3])+' :</b> '+safe(r[4])+'</p>'+(r[0]==='Perception et action'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2019/06/Cinema-1-01b-101181-FR.pdf#page=11" target="_blank" rel="noopener noreferrer">Source primaire · cours cinéma, 10 novembre 1981</a></p>':r[0]==='Devenir et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/275" target="_blank" rel="noopener noreferrer">Source primaire · cours Foucault, 28 janvier 1986</a></p>':r[0]==='Intuition, différence et degrés de durée'?'<p><a data-a1-bergson-crossing-source href="https://deleuze.cla.purdue.edu/wp-content/uploads/2020/02/PUF_BARBA_2004_01_0166.pdf#page=22" target="_blank" rel="noopener noreferrer">Source primaire · cours Saint-Cloud, 9 mai 1960, p. 186–188</a></p>':r[0]==='Vérité, expérience et création'?'<p><a data-a1-bergson-crossing-source href="https://www.webdeleuze.com/textes/214" target="_blank" rel="noopener noreferrer">Source primaire · vérité et temps, 13 décembre 1983</a></p>':'')+'</div></details>').join('')+'<div class="a1matrix-links">'+bergsonLink(kind==='author'?'work-bergson':'author-bergson',kind==='author'?'Lire le commentaire de Deleuze':'Lire les œuvres originales de Bergson')+'</div></section>';
   }
   const bergsonOrientation={
     2:["Sommaire consulté · trois chapitres et appendice","Partir des ressorts du comique, puis distinguer situations, mots et caractères ; examiner enfin sa fonction sociale. Il faudra lire l’appendice méthodologique de l’édition numérisée.","https://fr.wikisource.org/wiki/Livre:Bergson_-_Le_Rire.djvu"],
@@ -18555,7 +18900,7 @@
   [
     "Œuvres",
     "Le Bergsonisme : 46 contextes de glossaire ; liens de retour sur 8 autres dossiers œuvres",
-    "Chapitres I–II, IV–V confrontés aux textes : 58 repères et 23 ateliers distincts du corpus original, dont la note de 1934 et la comparaison avec Riemann. Vérifier le chapitre III et les transformations dans Cinéma et Différence et répétition."
+    "Cinq chapitres confrontés aux textes : 78 repères et 30 ateliers distincts du corpus original, dont la note de 1934 et la comparaison avec Riemann. Vérifier les transformations dans Cinéma et Différence et répétition."
   ],
   [
     "Routes",
@@ -18653,7 +18998,7 @@
   ]
 ];
   function bergsonAuditPanel(table){
-    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.199 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
+    return '<details class="a1kant-extra" data-a1-bergson-audit><summary>Couverture du corpus et chantier transversal · 8/8 ouvrages</summary><div class="bodytext"><p>Inventaire V10.200 réalisé à partir des 147 dossiers rendus par les fonctions de page (contrôle simulé du code, non contrôle visuel). Les moments et ateliers sont des unités éditoriales d’Atlas ; ils ne sont pas des nombres de paragraphes originaux. Les neuf sections de conclusion de Matière et mémoire sont comptées séparément.</p>'+table('Couverture des textes originaux',['Ouvrage','Moments','Ateliers','Architecture'],bergsonAuditCoverage,'data-a1-bergson-audit-ouvrage')+table('Six dimensions · état et travail restant',['Dimension','Constat','À reprendre'],bergsonAuditDimensions,'data-a1-bergson-audit-dimension')+'<p>Ce bilan mesure une couverture, pas une validation intégrale des interprétations. Les cours, articles isolés et correspondance de Bergson restent hors de ce périmètre. La lecture des huit ouvrages est couverte ; la confrontation aux textes de Deleuze et l’harmonisation des six dimensions restent à conduire.</p></div></details>';
   }
   const bergsonDurationOneGroups=[
   [
@@ -21605,7 +21950,7 @@
       if(kind==='author'){
         html=html.replace('8. Le cerveau ne stocke pas le passé','8. Le rôle du cerveau selon Bergson').replace('Il ne produit ni le monde perçu ni le passé.','Dans cette hypothèse philosophique, il ne produit ni le monde perçu ni le passé pur.').replace(/Sa fonction est plus intéressante :[\s\S]*?<\/p>/,'La sélection corporelle permet, dans ce modèle, l’insertion du souvenir dans l’action. Bergson interprète certaines pathologies comme des troubles de l’actualisation ; cette lecture historique ne tranche pas les débats neuroscientifiques actuels.</p>').replace('9. Du dualisme méthodique au monisme du Temps','9. Du dualisme bergsonien au monisme du Temps chez Deleuze').replace('Le Temps unique n’est donc pas homogène : il est la coexistence virtuelle d’une infinité de niveaux et de flux.','Dans la reconstruction de Deleuze, le Temps unique n’est donc pas homogène : il désigne une coexistence virtuelle des niveaux et des flux.');
       }
-      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeOnePanel(kind)+bergsonDeleuzeTwoPanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+'</main>');
+      html=html.replace('</main>',bergsonCrossingPanel(kind)+bergsonDeleuzeOnePanel(kind)+bergsonDeleuzeTwoPanel(kind)+bergsonDeleuzeThreePanel(kind)+bergsonDeleuzeFourPanel(kind)+bergsonDeleuzeFivePanel(kind)+'</main>');
       html=html.replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/g,(m,h)=>{
         const n=Number(strip(h).match(/^(\d+)\./)?.[1]),r=bergsonEditorial[kind][n];
         return r?m+'<div class="bodytext" data-a1-bergson-'+kind+'="'+n+'"><p><b>'+safe(r[0])+' — </b>'+safe(r[1])+'</p><div class="source-note">Repère éditorial · Guide Bergsonisme, chap. '+safe(r[2])+'</div></div>':m;
@@ -21704,6 +22049,24 @@
     for(const [name,extra] of Object.entries(clarifications)){
       const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
       if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Le Bergsonisme II, traduction Tomlinson–Habberjam 1988, p. 37–49 ; confrontation Essai II, MM IV, EC I, PM introduction à la métaphysique et Riemann 1854 A § I, C § III.'});
+    }
+  }
+
+  // V10.200 — chapitre III : précisions sans doubler les contextes.
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const clarifications={
+  "Souvenir pur": "Le chapitre III le lit en termes ontologiques, non comme une image présente de faible intensité. La recherche empirique sur les traces cérébrales de la mémoire reste légitime.",
+  "Image-souvenir": "Le chapitre III distingue l’appel à un niveau du passé, son évocation en image et son insertion dans l’action. Leur analyse n’équivaut pas à une séquence neurologique d’étapes.",
+  "Cône": "Le chapitre III différencie explicitement les sections virtuelles du passé entier des plans de conscience par lesquels un souvenir s’actualise ; on ne traverse pas chaque section du cône par ordre chronologique.",
+  "Durée": "Le chapitre III distingue mémoire-souvenir et mémoire-contraction, puis reprend la succession vécue à la lumière de la coexistence virtuelle.",
+  "Virtuel": "Le chapitre III caractérise la conservation du passé en soi ; la contemporanéité du passé et du présent n’est pas une simultanéité de deux événements physiques.",
+  "Actualisation": "Le chapitre III distingue translation, rotation, attitude dynamique, schème moteur et déplacement vers un nouveau présent. Ces opérations concernent la mémoire, et ne doivent pas être confondues avec la différenciation ontologique analysée en V.",
+  "Contraction / détente": "Le chapitre III distingue la contraction intensive des niveaux virtuels et le mouvement psychologique qui rapproche un souvenir du présent, ainsi que l’intégration qualitative de la succession.",
+  "Différence de nature": "Le chapitre III distingue passé pur et présent, même si les images qui les actualisent peuvent apparaître sous des degrés voisins de vivacité."
+};
+    for(const [name,extra] of Object.entries(clarifications)){
+      const previous=GLOSS_CONTEXTS[name]?.[bergsonTitle];
+      if(previous)addGlossContext(name,bergsonTitle,{...previous,definition:previous.definition+' '+extra,sources:(previous.sources||'')+' · Le Bergsonisme III, traduction Tomlinson–Habberjam 1988, p. 51–72 ; confrontation MM I–III, ES V–VI.'});
     }
   }
 
