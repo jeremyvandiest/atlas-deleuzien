@@ -24317,19 +24317,540 @@
     }
   }
 
+
+  // V10.208 — chapitre II, p. 96–168 ; conserver la confrontation Bergson II déjà publiée.
+  const drTwoUnits=[
+  [
+    1,
+    96,
+    "Le paradoxe de Hume",
+    "Des occurrences AB, prises isolément, ne changent pas en se répétant. En revanche leur contraction produit une attente : A peut désormais annoncer B. La répétition devient inséparable d’une différence produite dans celui qui contemple.",
+    "Entendre plusieurs fois deux notes associées crée une anticipation à la première note.",
+    "L’attente ne prouve pas une liaison nécessaire dans les choses."
+  ],
+  [
+    2,
+    97,
+    "Le présent vivant",
+    "Les instants indépendants ne constituent pas encore une temporalité vécue. La contraction retient les instants précédents et anticipe ce qui suit dans un même présent doté d’épaisseur.",
+    "On entend une mélodie comme une phrase, non comme une collection de sons indépendants.",
+    "Le passé et le futur de cette synthèse sont des dimensions du présent, non encore le passé pur ou l’avenir de la troisième synthèse."
+  ],
+  [
+    3,
+    97,
+    "Passivité constituante",
+    "La synthèse se réalise avant la réflexion et la remémoration volontaires ; elle ne suppose donc pas un sujet actif déjà constitué qui déciderait d’associer les occurrences.",
+    "L’attente d’un rythme se forme avant que l’auditeur ne sache le décrire.",
+    "Passif ne veut pas dire inerte : la contraction produit une différence."
+  ],
+  [
+    4,
+    98,
+    "Synthèses passives et synthèses actives",
+    "Les occurrences contractées peuvent être distinguées à nouveau par la mémoire et l’entendement. La représentation explicite s’appuie sur la contraction sans en être la cause.",
+    "On peut compter après coup les temps d’un rythme que l’on percevait déjà.",
+    "La mémoire active ne se confond pas avec la deuxième synthèse passive."
+  ],
+  [
+    5,
+    100,
+    "Les contemplations organiques",
+    "Deleuze étend la contraction au-delà des actes conscients : différents niveaux organiques et perceptifs composent le sujet. Il propose ainsi une genèse de la réceptivité et du moi.",
+    "Une expérience corporelle comporte des rythmes et ajustements qui ne se réduisent pas à une décision réfléchie.",
+    "Il s’agit d’une construction philosophique, non d’une affirmation neuroscientifique sur des âmes cellulaires."
+  ],
+  [
+    6,
+    101,
+    "Deux sens de contraction",
+    "Il faut distinguer la contraction comme action physiologique et la contraction comme synthèse qui retient plusieurs phases successives. C’est la seconde qui définit philosophiquement l’habitude.",
+    "Une alternance tic-tac est différente de la rétention qui fait percevoir son rythme.",
+    "La contemplation deleuzienne n’est pas un exercice conscient de concentration."
+  ],
+  [
+    7,
+    103,
+    "Les moi locaux et l’action",
+    "Des synthèses locales composent l’action complexe ; elles ne sont pas simplement les opérations d’un moi souverain. Deleuze s’appuie sur elles pour penser des moi contemplatifs sous l’agent.",
+    "Un geste appris mobilise plusieurs coordinations sans que l’on commande séparément chacune d’elles.",
+    "Cela ne supprime pas l’existence des actions intentionnelles : cela interroge leurs conditions."
+  ],
+  [
+    8,
+    104,
+    "Tarde et la différence à travers la répétition",
+    "Deleuze retrouve chez Tarde des processus où des répétitions transforment la différence d’un ordre à l’autre. Ils invitent à chercher les variations et les relations élémentaires sous des ressemblances globales.",
+    "La diffusion d’une pratique peut en transformer la forme au lieu de multiplier des copies strictes.",
+    "La sociologie de Tarde n’est pas résumée par une simple psychologie individuelle."
+  ],
+  [
+    9,
+    105,
+    "La durée variable des présents",
+    "Chaque contraction comporte une portée et une durée ; des présents de différentes amplitudes peuvent coexister. La fatigue marque la limite d’une capacité de contraction.",
+    "Un rythme musical et l’attention portée à une phrase entière peuvent relever de temporalités imbriquées.",
+    "Ne pas déduire une recommandation médicale de la conceptualisation philosophique du besoin et de la fatigue."
+  ],
+  [
+    10,
+    108,
+    "De la fondation au fondement",
+    "La première synthèse construit un présent vivant, mais ce présent passe. L’habitude n’explique donc pas suffisamment le passage lui-même : une autre synthèse est requise.",
+    "La rétention d’une phrase rend celle-ci présente ; elle n’explique pas encore le caractère passé de ce qui cesse d’être présent.",
+    "Le vocabulaire fondation/fondement distingue deux fonctions, non deux couches physiques."
+  ],
+  [
+    11,
+    110,
+    "Mémoire active et passé pur",
+    "Le souvenir reproduit un ancien présent et réfléchit l’actuel. Cette synthèse active suppose un élément dans lequel le passé peut être visé : on ne peut le constituer à partir de la seule représentation du présent.",
+    "Se rappeler une date précise suppose un rapport au passé ; le rappel n’est pas identique à la condition qui permet de le viser.",
+    "Le passé pur ne désigne pas une collection d’images-souvenirs."
+  ],
+  [
+    12,
+    111,
+    "Paradoxe de la contemporanéité",
+    "Le présent ne pourrait pas passer si son passé ne se constituait qu’après son remplacement. Dans la reconstruction bergsonienne de Deleuze, passé et présent se constituent simultanément sous des modes différents.",
+    "Un événement cesse d’être actuel sans qu’un deuxième événement doive fabriquer son caractère passé.",
+    "Contemporanéité n’implique pas que le passé demeure actuel."
+  ],
+  [
+    13,
+    111,
+    "Coexistence et préexistence",
+    "Tout le passé coexiste avec le présent qui passe ; l’élément pur du passé est présupposé comme condition du passage. Il n’est donc pas un ancien présent reculé dans la chronologie.",
+    "On distingue les événements datables de la dimension du passé dans laquelle ces dates prennent sens.",
+    "Préexistence désigne une priorité ontologique, pas une antériorité sur un calendrier."
+  ],
+  [
+    14,
+    112,
+    "Les niveaux du cône et les deux contractions",
+    "La première synthèse contracte des instants successifs ; la seconde porte sur un passé tout entier dont les degrés de contraction coexistent. Le cône bergsonien rend intelligible cette différence.",
+    "Un même passé peut être recherché selon des orientations très différentes, sans être réduit à un rangement dans des cases successives.",
+    "Les niveaux ne sont pas des régions anatomiques ou un stockage matériel ; la lecture de Bergson demeure métaphysique."
+  ],
+  [
+    15,
+    113,
+    "Résonances plutôt que déterminisme linéaire",
+    "Les présents successifs peuvent être liés par des reprises qui ne se réduisent pas à des causes de proche en proche. Deleuze mobilise ces relations pour penser une répétition spirituelle à des niveaux différents.",
+    "Une œuvre reprend un problème à plusieurs moments sans que chaque scène soit une simple copie de la précédente.",
+    "Le destin deleuzien n’est pas une prédiction ni une preuve que les événements seraient imposés d’avance."
+  ],
+  [
+    16,
+    115,
+    "Proust, réminiscence et limite de Mnémosyne",
+    "La mémoire involontaire ne reproduit pas fidèlement l’ancien présent : elle ouvre, selon Deleuze, sur une dimension du passé irréductible aux deux présents. Mais la mémoire pure peut encore servir de fondement à une représentation élargie.",
+    "Une réminiscence littéraire révèle une qualité qui n’est pas un inventaire de détails remémorés.",
+    "Le Proust de Deleuze ne se confond pas avec une théorie expérimentale de la mémoire."
+  ],
+  [
+    17,
+    117,
+    "La fissure kantienne du Cogito",
+    "Deleuze distingue le Je déterminant, l’existence à déterminer et la forme temporelle dans laquelle le Moi se reçoit. La pensée ne peut conclure immédiatement à l’identité d’un sujet intemporel.",
+    "Pouvoir dire que je pense ne donne pas une connaissance exhaustive du moi dans toutes ses déterminations temporelles.",
+    "La fissure est transcendantale ; elle ne constitue pas un diagnostic psychologique."
+  ],
+  [
+    18,
+    119,
+    "L’insuffisance du fondement",
+    "La seconde synthèse fait passer le présent mais risque de reconstruire un cercle où le passé joue le rôle du modèle. La troisième interroge la forme du temps indépendamment des contenus et des mouvements qui le remplissent.",
+    "Un calendrier cyclique organise les événements mais n’épuise pas le caractère irréversible d’une transformation.",
+    "La critique de la seconde synthèse ne signifie pas que le passé pur serait annulé dans la vie empirique."
+  ],
+  [
+    19,
+    120,
+    "Ordre du temps et césure",
+    "Le temps n’est plus défini à partir de la mesure de cycles ; il distribue formellement un avant et un après inégaux autour d’une césure. La forme reste stable tandis que le changement qu’elle rend possible est radical.",
+    "Dans une tragédie, une rupture distribue différemment les moments qui la précèdent et qui la suivent.",
+    "La césure n’est ni n’importe quelle date marquante ni un simple événement traumatique."
+  ],
+  [
+    20,
+    120,
+    "Ordre, ensemble et série",
+    "Deleuze distingue l’ordre déterminé par la césure, l’image symbolique qui rassemble le temps, et la série des rapports à une action. Il n’identifie donc pas la troisième synthèse à une ligne chronologique vide.",
+    "Une tragédie articule une action, ce qui la rend possible, la transformation de l’agent et les conséquences de l’œuvre.",
+    "L’illustration littéraire est un dispositif conceptuel, pas une consigne d’action."
+  ],
+  [
+    21,
+    122,
+    "Défaut, métamorphose et excès",
+    "L’éternel retour concerne le nouveau produit : la condition antérieure et l’agent transformé ne sont plus les identités qui en garantissent le retour. Le troisième temps affirme l’autonomie du produit.",
+    "Un processus créatif peut aboutir à une œuvre dont la logique n’est pas réductible à l’intention de départ.",
+    "Il ne s’agit pas d’une loi physique disant que seuls certains événements reviendraient."
+  ],
+  [
+    22,
+    123,
+    "Marx : la répétition comme condition de l’action",
+    "Deleuze examine dans une note la répétition historique, comique et tragique. Plutôt qu’une analogie reconstruite par l’historien, il y cherche des conditions internes de métamorphose et de production du nouveau.",
+    "Des acteurs reprennent des formes historiques ; leur reprise peut demeurer imitation ou contribuer à une autre situation.",
+    "Cette proposition est la lecture philosophique de Marx par Deleuze, non une périodisation universelle."
+  ],
+  [
+    23,
+    125,
+    "Trois synthèses, trois fonctions de la répétition",
+    "Le présent vivant détourne des occurrences vers une attente ; le passé pur fonde le passage et permet des reprises ; la troisième synthèse fait de la répétition la production du nouveau. Chaque synthèse redistribue les dimensions temporelles.",
+    "Demander successivement comment une attente se forme, comment un présent passe et comment une transformation devient irréductible à son origine.",
+    "Ne pas assimiler ces synthèses à trois segments successifs d’une ligne passé-présent-futur."
+  ],
+  [
+    24,
+    126,
+    "Kierkegaard, Péguy et Nietzsche",
+    "Deleuze voit chez Kierkegaard et Péguy une tentative pour dépasser les répétitions de l’habitude et de la mémoire. Il distingue cependant leur horizon religieux de la répétition affirmative qu’il tire de Nietzsche.",
+    "Un engagement repris n’est pas nécessairement le rappel volontaire d’un engagement passé.",
+    "Le rapprochement n’abolit pas la singularité théologique des deux auteurs."
+  ],
+  [
+    25,
+    128,
+    "Du plaisir local au principe de plaisir",
+    "Deleuze ne demande pas seulement pourquoi le plaisir se produit, mais comment il acquiert le statut de principe organisateur. Il reprend chez Freud la liaison des excitations pour poser cette question génétique.",
+    "Distinguer une occurrence agréable du principe général qui organise une série de conduites.",
+    "Il s’agit d’une reconstruction de Freud, non d’une loi psychologique empiriquement démontrée."
+  ],
+  [
+    26,
+    129,
+    "La liaison comme Habitus",
+    "La liaison ne peut être expliquée par la recherche du plaisir si c’est elle qui rend possible la valeur de principe du plaisir. Deleuze y retrouve la première synthèse passive.",
+    "Une habitude permet d’attendre un résultat ; expliquer toute habitude par cette attente ferait présupposer ce qui doit être expliqué.",
+    "Ne pas assimiler la liaison freudienne à une simple technique de contrôle des émotions."
+  ],
+  [
+    27,
+    131,
+    "Intégration locale et synthèse active",
+    "À partir des synthèses passives, l’activité rapportée à des objets reconnus comme réels tend à intégrer les moi locaux et à unifier l’action. Deleuze distingue cette direction d’une autre, vers les objets virtuels.",
+    "Un geste coordonné autour d’un objet mobilise des contractions multiples et s’organise en action.",
+    "L’unité du moi est envisagée comme une intégration, non comme une preuve d’inexistence du sujet personnel."
+  ],
+  [
+    28,
+    133,
+    "Les deux séries d’objets",
+    "Deleuze distingue la série des objets réels et celle des objets virtuels, lesquelles s’alimentent réciproquement sans relever de la même nature. Le virtuel n’est pas une simple partie matérielle détachée de son tout.",
+    "Un objet dans une fiction peut à la fois jouer un rôle matériel et organiser des significations qui le dépassent.",
+    "L’analogie ne réduit pas l’objet virtuel à un symbole conscient ou à un souvenir enregistré."
+  ],
+  [
+    29,
+    134,
+    "L’objet virtuel et le passé pur",
+    "Deleuze reprend Bergson pour définir l’objet virtuel comme fragment du passé pur. Il n’est pas l’ancien présent dans lequel il aurait une place fixe, et son déplacement est constitutif de sa fonction.",
+    "Dans une narration, un objet peut organiser plusieurs séries en prenant une fonction différente chaque fois.",
+    "Ne pas confondre virtuel, irréel et possible ; l’objet virtuel de II n’est pas encore la théorie complète des Idées de IV."
+  ],
+  [
+    30,
+    135,
+    "Lacan et la lettre déplacée",
+    "La lecture lacanienne de Poe sert à penser un objet dont la fonction dépend de ses déplacements entre des positions et des séries. Ce n’est pas son identité matérielle seule qui détermine ces rapports.",
+    "Une lettre circule dans un récit et reconfigure les places des personnages sans que son contenu soit communiqué au lecteur.",
+    "Le rapprochement avec Lacan reste situé dans la lecture de Deleuze, non une synthèse complète du structuralisme lacanien."
+  ],
+  [
+    31,
+    137,
+    "Critique de la répétition psychique comme copie",
+    "Deleuze conteste le modèle qui pose un premier événement fixe, un automatisme de répétition et des déguisements ajoutés par le refoulement. Le modèle ferait de la différence un voile secondaire.",
+    "Deux scènes de fiction peuvent se reprendre sans que la seconde soit la reproduction déformée d’une scène originaire.",
+    "Cette objection ne nie pas les événements effectivement vécus ni leur importance."
+  ],
+  [
+    32,
+    139,
+    "La répétition et les déplacements constitutifs",
+    "Les séries temporellement distinctes coexistent relativement à l’objet virtuel qui les parcourt ; aucune ne possède intrinsèquement le privilège de l’origine. Les déguisements participent à la répétition elle-même.",
+    "Une œuvre fait circuler des fonctions et des rôles entre plusieurs personnages, sans version première à laquelle toutes les autres seraient mesurées.",
+    "Ne pas transformer la proposition sur le refoulement en règle de soin ou en méthode de recherche de souvenirs."
+  ],
+  [
+    33,
+    141,
+    "Le désir comme activité problématisante",
+    "Dans cette confrontation à la psychanalyse, Deleuze oppose à une conception du désir comme manque ou négation une puissance de recherche et de question. Les problèmes de l’inconscient ne sont pas des connaissances provisoirement incomplètes.",
+    "Un thème dramatique accompagne et organise plusieurs réponses différentes au lieu d’être le nom d’une réponse absente.",
+    "La théorie demeure celle du chapitre II ; ne pas la confondre avec toutes les élaborations ultérieures de Deleuze et Guattari."
+  ],
+  [
+    34,
+    143,
+    "Un inconscient différentiel",
+    "Deleuze préfère interroger les séries, leurs différences et leurs questions plutôt que réduire l’inconscient à un affrontement entre puissances opposées. Il relie cette option au non-être problématique établi au chapitre I.",
+    "Une pluralité de relations peut produire des contrastes que l’opposition de deux termes ne suffit pas à expliquer.",
+    "Ce modèle métapsychologique ne permet pas de diagnostiquer une personne."
+  ],
+  [
+    35,
+    145,
+    "Éros et la limite de la mémoire",
+    "Éros et Mnémosyne articulent les objets virtuels et le passé pur. Pourtant les deux séries peuvent encore être ordonnées dans un circuit qui rétablit une forme de fondement et de circularité.",
+    "Une série de souvenirs peut organiser un récit sans épuiser la possibilité qu’une nouvelle œuvre s’en détache.",
+    "Le vocabulaire érotique relève de l’élaboration freudienne transformée par Deleuze."
+  ],
+  [
+    36,
+    147,
+    "Thanatos et la forme vide du temps",
+    "Deleuze refuse de définir la troisième synthèse comme répétition matérielle ramenant le vivant à l’inanimé. Il interprète Thanatos en relation avec l’ordre temporel qui défait les identités de l’agent, du moi et de ses objets.",
+    "Le schème philosophique décrit la déprise d’une identité dans la genèse d’une œuvre, et non une conduite à accomplir.",
+    "L’instinct de mort n’est ici ni un désir conscient de mourir ni une prescription ; distinguer la spéculation philosophique de l’évaluation clinique."
+  ],
+  [
+    37,
+    150,
+    "Les trois synthèses dans la reconstruction de l’inconscient",
+    "Habitus établit le principe du plaisir ; Éros-Mnémosyne en conditionne l’application aux objets du moi ; Thanatos désigne une autre synthèse qui dépasse les deux précédentes. Deleuze soutient ainsi que l’inconscient opère temporellement autrement que la conscience représentative.",
+    "Reconstituer les trois fonctions, sans les traiter comme trois personnages intérieurs ou phases chronologiques.",
+    "Ce n’est ni un modèle neuroscientifique ni une thérapie."
+  ],
+  [
+    38,
+    153,
+    "Le jeu et l’affirmation du hasard",
+    "Deleuze distingue des jeux soumis à une règle préexistante et un jeu idéal où le hasard affecte également les règles. Borges rend sensible cette prolifération de séries divergentes.",
+    "Un récit à embranchements dont les règles se transforment avec les bifurcations figure cette différence.",
+    "C’est une construction philosophique et littéraire ; elle ne promet aucun gain dans un jeu réel."
+  ],
+  [
+    39,
+    155,
+    "Couplage, résonance, mouvement forcé",
+    "Les systèmes intensifs mettent en communication des séries hétérogènes ; le couplage fait apparaître une résonance, puis un mouvement dont l’amplitude excède les séries isolées. Ces mécanismes figurent une production par la différence.",
+    "Deux motifs sonores combinés peuvent engendrer un troisième effet absent de chacun considéré séparément.",
+    "Le transfert de ce vocabulaire physique vers l’art ou la pensée exige de distinguer les conditions propres de chaque système."
+  ],
+  [
+    40,
+    156,
+    "Dynamismes et sujets larvaires",
+    "Les séries et leurs communications ne suffisent pas : le système comporte aussi des dynamismes et des sujets locaux qui les subissent et les composent. La pensée peut être un événement de genèse, non la simple action d’un sujet achevé.",
+    "Un processus de création transforme simultanément ce qui est produit et celui qui crée.",
+    "Le sujet larvaire est une notion transcendantale, non une catégorie médicale."
+  ],
+  [
+    41,
+    157,
+    "Le sombre précurseur comme dispars",
+    "Le précurseur met les différences de deux séries en rapport par une différence de second degré. Son identité apparente est produite rétrospectivement par les effets du système, non posée comme un troisième terme invariant.",
+    "Un mot à double fonction peut faire communiquer deux récits dont la ressemblance devient visible après leur mise en relation.",
+    "Le sombre précurseur n’est ni une force cachée universelle ni une cause mystérieuse indépendante des séries."
+  ],
+  [
+    42,
+    160,
+    "Proust et la résonance des séries",
+    "Le Combray de la mémoire involontaire est, chez Deleuze, un différenciant qui rend possible la résonance de deux séries temporellement distinctes. Leur ressemblance est un effet de cette relation.",
+    "Une qualité littéraire commune à deux scènes peut surgir de leur rencontre sans que l’une copie l’autre.",
+    "Le rapprochement décrit l’esthétique proustienne telle que la lit Deleuze."
+  ],
+  [
+    43,
+    162,
+    "Joyce, les mots et la coexistence",
+    "Les mots-valises ou autres dispositifs littéraires peuvent faire communiquer des séries divergentes. Le système est problématique parce que leurs relations constituent ensemble l’œuvre, malgré l’ordre successif de la lecture.",
+    "Un réseau de motifs narratifs peut se déployer page après page tout en renvoyant à des rapports transversaux.",
+    "La coexistence systémique n’abolit pas matériellement le temps de lecture."
+  ],
+  [
+    44,
+    164,
+    "Origine, copie et coexistence des séries",
+    "Dans un système différentiel les séries s’expliquent par leurs rapports et non par le privilège intrinsèque d’un original. Même lorsqu’elles sont successives dans la représentation, elles peuvent être coexistantes relativement à leur différenciant.",
+    "Deux variantes contribuent ensemble à un système narratif qui n’a pas une version maîtresse.",
+    "Cette thèse n’efface ni la provenance historique ni les faits chronologiques."
+  ],
+  [
+    45,
+    167,
+    "Simulacres et phantasmes",
+    "Deleuze revient sur Platon pour préciser la différence entre copies et simulacres. Dans un simulacre, la ressemblance extérieure résulte d’une disparité interne ; le système n’a pas besoin d’une identité préalable pour produire ses effets.",
+    "Une œuvre polyphonique peut construire ses ressemblances par les écarts entre voix, plutôt que leur imposer une source unique.",
+    "Le simulacre n’est ni une contrefaçon simplement mensongère ni une négation du réel."
+  ]
+];
+  const drTwoLabs=[
+  [
+    "Contraction et attente",
+    "À chaque son A succède souvent un son B. Qu’est-ce qui a changé lorsque l’auditeur attend B ?",
+    "Les séquences peuvent être indépendantes. La contraction modifie la disposition de l’auditeur : un présent vivant retient les occasions antérieures et produit une attente. Elle ne démontre pas une causalité nécessaire."
+  ],
+  [
+    "Passif ne veut pas dire inactif",
+    "Pourquoi la perception d’un rythme peut-elle être une synthèse passive bien qu’elle produise quelque chose ?",
+    "La constitution de la continuité vécue ne suppose pas un acte réflexif décidé par le sujet ; le rythme peut déjà être éprouvé avant son comptage ou sa description. La passivité est constituante."
+  ],
+  [
+    "Les deux contractions",
+    "En quoi le présent le plus contracté de Bergson est-il distinct du présent vivant de la première synthèse ?",
+    "Dans la première, des occurrences successives sont contractées. Dans la seconde, le présent est le degré le plus contracté d’un passé tout entier qui coexiste avec lui. Les deux opérations n’ont pas le même objet ni le même statut."
+  ],
+  [
+    "Contemporanéité",
+    "Si le passé ne commençait qu’après le remplacement d’un présent par un nouveau, quelle difficulté surgit selon Deleuze ?",
+    "Il faudrait déjà expliquer le passage du premier présent pour constituer son caractère passé. La contemporanéité est posée comme condition du passage, non comme simultanéité de deux présents actuels."
+  ],
+  [
+    "Césure et chronologie",
+    "Dans une œuvre, une action transforme toutes les relations entre ce qui précède et ce qui suit. Quelle différence entre une césure et une simple date ?",
+    "La césure est le principe formel de redistribution d’un avant et d’un après non équivalents ; la date ne fait que situer un événement dans un ordre supposé déjà donné. L’image littéraire permet d’appréhender la différence."
+  ],
+  [
+    "Le nouveau dans l’éternel retour",
+    "Pourquoi le troisième temps ne se réduit-il pas au retour de l’agent initial transformé ?",
+    "La condition et l’agent sont des dimensions qui rendent possible la production ; Deleuze attribue le retour au nouveau comme produit, qui ne se ramène ni à sa condition ni à une identité de l’agent."
+  ],
+  [
+    "Principe et occurrence",
+    "Faire quelque chose avec plaisir suffit-il à expliquer que le plaisir devienne principe général de la vie psychique ?",
+    "Non selon la reconstruction de Deleuze : une occurrence agréable ne donne pas à elle seule une règle organisatrice. La synthèse passive de liaison est proposée comme condition du principe."
+  ],
+  [
+    "Objet réel et objet virtuel",
+    "Un élément traverse des scènes de roman en changeant les relations entre personnages. Pourquoi ne suffit-il pas de suivre son emplacement matériel ?",
+    "L’objet peut participer aux deux séries, mais sa fonction virtuelle dépend de ses déplacements et relations, et non de sa seule identité spatiale. L’analogie permet de distinguer le rôle matériel de la fonction différentielle."
+  ],
+  [
+    "Refoulement et répétition",
+    "Pourquoi Deleuze refuse-t-il de définir la répétition comme copie déformée d’un premier présent ?",
+    "Cela ferait de l’origine fixe et de la ressemblance les conditions de la répétition. Deleuze cherche une genèse où les déplacements des séries et les différences sont constitutifs. C’est son objection philosophique à un modèle de Freud, pas une vérité clinique générale."
+  ],
+  [
+    "Le différenciant",
+    "En quoi le sombre précurseur est-il autre chose qu’un élément commun identique à deux séries ?",
+    "Il rapporte les différences entre elles : il différencie les différences. La ressemblance résultante peut donner l’illusion qu’un terme commun identique devait préexister. Le modèle repose au contraire sur la disparité."
+  ],
+  [
+    "Simulacre et ressemblance",
+    "Pourquoi un effet de ressemblance n’implique-t-il pas un modèle commun dans un système différentiel ?",
+    "Les relations entre séries peuvent produire un effet ressemblant sans que les séries se soient constituées comme copies d’une source. Le statut de la ressemblance devient celui du résultat, et non de la condition."
+  ]
+];
+  const drTwoGroups=[
+    ['Habitus — la fondation du présent vivant',1,9],
+    ['Mnémosyne — le fondement du passage',10,16],
+    ['La forme vide du temps et l’avenir',17,24],
+    ['Reconstruire les synthèses dans la lecture de Freud',25,30],
+    ['Répétition, questionnement et Thanatos',31,37],
+    ['Systèmes différentiels, séries et simulacres',38,45]
+  ];
+  const drTwoLinks=[
+    ['author-hume','Hume','La contraction des occurrences et l’attente ouvrent la théorie de la première synthèse passive ; Deleuze étend ce problème au-delà de la psychologie empiriste.','96–103'],
+    ['author-tarde','Tarde','Les formes répétitives transforment la différence d’un ordre à un autre ; ce raccord concerne la lecture de Tarde par Deleuze.','104'],
+    ['author-bergson','Bergson','La seconde synthèse reprend les paradoxes du passé pur et les niveaux de contraction de Matière et mémoire III. La troisième synthèse ne s’y réduit pas.','108–115'],
+    ['author-proust','Proust','La réminiscence et la résonance des séries éclairent la différence entre la représentation d’un ancien présent et le passé pur, puis leur dépassement dans l’œuvre.','115, 160'],
+    ['author-kant','Kant','Le Je déterminant et le Moi réceptif ne se rejoignent qu’à travers la forme du temps ; Deleuze radicalise la fissure kantienne.','116–120'],
+    ['author-nietzsche','Nietzsche','L’éternel retour comme avenir concerne le nouveau produit et ne se ramène pas au recommencement du cycle.','121–126'],
+    ['author-marx','Marx','La note sur la répétition historique examine comment une reprise devient condition de l’action, et non simple ressemblance reconstruite après les faits.','123–124'],
+    ['author-kierkegaard','Kierkegaard','La critique de l’habitude et de la mémoire prépare une répétition tournée vers l’avenir, mais l’horizon religieux reste distinct de celui de Nietzsche.','126–127'],
+    ['author-peguy','Péguy','Deleuze rapproche Péguy de Kierkegaard dans leur recherche d’une répétition irréductible à l’habitude et à la mémoire.','126–127'],
+    ['author-freud','Freud','Les trois synthèses sont reprises à partir de la liaison, de l’objet virtuel, de la répétition et de la pulsion de mort. Cette reconstruction philosophique ne vaut pas validation clinique.','128–151'],
+    ['author-lacan','Lacan','La lecture de la lettre volée sert à distinguer le déplacement constitutif de l’objet virtuel d’une identité matérielle fixe.','134–139'],
+    ['author-joyce','Joyce','Les séries divergentes et les mots-valises éclairent la coexistence et la communication de séries dans un système problématique.','161–162'],
+    ['work-proust','Proust et les signes','La mémoire involontaire et la résonance engagent une comparaison avec les machines littéraires du dossier Proust, à reprendre dans le texte original du commentaire.','115, 160'],
+    ['route-time','Temps','L’habitude, le passé pur et la forme vide du temps ont chacun une fonction différente ; leur relation est génétique plutôt que chronologique.','96–128'],
+    ['route-subject','Sujet → impersonnel / préindividuel','Les moi locaux de l’habitude, le Je fêlé et les sujets larvaires de systèmes intensifs déplacent la présupposition d’un sujet déjà unifié.','100–103, 117, 156'],
+    ['interlude-psy','Psychanalyse','Deleuze transforme le schéma psychanalytique de la répétition par les trois synthèses, les séries et le caractère problématique de l’inconscient.','128–151']
+  ];
+  function drChapterTwoPanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-two-unit="'+r[0]+'"><summary>II.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
+    const map=drOneTable('Trois synthèses du temps',['Synthèse','Opération','Fonction du temps','Limite à penser'],[
+      ['Habitus','Contraction des occurrences successives.','Présent vivant : retient et attend.','Pourquoi le présent passe-t-il ?'],
+      ['Mnémosyne','Coexistence du passé pur à différents niveaux.','Fondement du passage du présent.','Le fondement peut rétablir un cercle.'],
+      ['Forme vide / avenir','Césure, avant et après, autonomie du nouveau.','Temps non subordonné aux mouvements du Même.','Ne pas la convertir en chronologie ou cycle physique.']
+    ]);
+    const active=drOneTable('Distinguer ce que font les synthèses',['Niveau','Ce qui se constitue','Erreur à éviter'],[
+      ['Contraction passive','Attente et présent vécu.','Présupposer un sujet qui décide de la liaison.'],
+      ['Mémoire et entendement actifs','Reproduction, réflexion, différenciation des cas.','Faire de l’acte réflexif la cause de la contraction.'],
+      ['Synthèse passive du passé','Élément qui rend possible la représentation du passé.','Confondre la mémoire pure avec le rappel volontaire.']
+    ]);
+    const past=drOneTable('Les quatre paradoxes du passé pur dérivés de Bergson',['Paradoxe','Enjeu'],[
+      ['Contemporanéité','Le passé se constitue en même temps que le présent dont il est le passé.'],
+      ['Coexistence','Le passé entier coexiste avec le présent actuel.'],
+      ['Préexistence','Le passé en général est une condition du passage, non un présent plus ancien.'],
+      ['Niveaux de contraction','Les degrés de contraction du passé coexistent, plutôt que de former des instants successifs.']
+    ]);
+    const caes=drOneTable('La série temporelle de la troisième synthèse',['Temps','Rapport à l’action','Fonction'],[
+      ['Avant','L’action excède les moyens de l’agent.','Condition par défaut.'],
+      ['Césure et métamorphose','L’agent se transforme à travers l’épreuve.','Présent de la transformation.'],
+      ['Après','Le produit acquiert une autonomie par rapport à la condition et à l’agent.','Avenir et répétition par excès.']
+    ]);
+    const freud=drOneTable('Le dédoublement des séries dans la lecture de Freud',['Registre','Fonction','Statut'],[
+      ['Objets réels','Organisent les actions et leur épreuve de réalité.','Synthèse active, appuyée sur la liaison passive.'],
+      ['Objets virtuels','Circulent et organisent déplacements et déguisements.','Synthèse passive approfondie, liée au passé pur.'],
+      ['Objet = x','Rapporte les positions et les séries sans identité assignable.','Fonction différentielle, non objet matériel caché.']
+    ]);
+    const repeat=drOneTable('Les trois reprises psychanalytiques du temps — p. 150–151',['Synthèse','Fonction dans la lecture de Freud','Figure littéraire'],[
+      ['Habitus','Liaison et établissement du principe de plaisir.','Lien : renouvellement.'],
+      ['Éros – Mnémosyne','Objets virtuels, déplacement et passé pur.','Tache : déplacement.'],
+      ['Thanatos','Forme du temps qui dépasse cette fondation et ce fondement.','Gomme : effacement.']
+    ]);
+    const systems=drOneTable('Genèse des systèmes différentiels',['Moment','Opération','Résultat à distinguer'],[
+      ['Séries hétérogènes','Différences internes et rapports entre différences.','Pas de modèle commun présupposé.'],
+      ['Couplage / sombre précurseur','Mise en communication des différences.','Le différenciant n’est pas une identité préalable.'],
+      ['Résonance et mouvement forcé','Rapports internes et amplitude excédant les séries isolées.','Les ressemblances peuvent résulter du fonctionnement.'],
+      ['Simulacre','Système construit sur disparité interne.','L’apparence de copie ne constitue plus son principe.']
+    ]);
+    const extras=[active,past,caes,freud,repeat,systems];
+    return '<section class="section-card" id="a1-dr-two" data-a1-dr-two><h3>Chapitre II — La répétition pour elle-même</h3><p class="bodytext">Comment la répétition constitue-t-elle une différence et la temporalité elle-même ? Deleuze élabore d’abord trois synthèses du temps, les reprend dans sa confrontation à Freud, puis construit les systèmes différentiels dans lesquels les séries entrent en communication et produisent leurs effets.</p><p class="bodytext">PUF, 1968, p. 96–168 : 45 repères de passages structurants, répartis en six mouvements pédagogiques Atlas. Les trois synthèses sont des distinctions de Deleuze ; les exemples et le découpage en repères ne sont pas les sous-titres du livre. Les développements métapsychologiques constituent une lecture philosophique et historique, non des conseils de soin ni des résultats expérimentaux.</p>'+map+'<p class="bodytext">La confrontation approfondie avec Bergson reste indépendante : '+drJump('[data-a1-bergson-dr-time]','Comparer Matière et mémoire et la seconde synthèse')+'</p><div class="a1matrix-links">'+drTwoGroups.map((r,i)=>drJump('#a1-dr-two-part-'+(i+1),r[0])).join('')+'</div>'+drTwoGroups.map((r,i)=>'<div id="a1-dr-two-part-'+(i+1)+'" data-a1-dr-two-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drTwoUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drTwoLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-two-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition ; ils distinguent cette lecture de celle des textes propres aux auteurs concernés.</p><div class="a1matrix-links">'+drTwoLinks.filter(r=>PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-two-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div><h4>Glossaire ciblé</h4><div class="a1matrix-links">'+['Synthèse passive','Passé pur','Forme vide du temps','Objet virtuel','Sombre précurseur','Résonance','Répétition-lien / répétition-gomme'].map(n=>bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function reviseDRChapterTwo(page,html){
+    const r=drTwoLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" data-a1-dr-two-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition II</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans la lecture de Deleuze, PUF 1968, p. '+safe(r[3])+'. Raccord distinct d’une vérification nouvelle du corpus original de l’auteur.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre II dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const w='Différence et répétition';
+    const extra=[
+      ['Synthèse passive','La synthèse passive ne désigne pas uniquement Habitus : le passé pur est lui aussi une synthèse passive, distincte de la reproduction active du passé. La première contracte des occurrences ; la seconde concerne l’élément pur du passé.','p. 96–112'],
+      ['Habitude','Distinguer la contraction comme action et la contraction comme synthèse de phases successives. Les présents vivants possèdent des durées et portées variables.','p. 101–105'],
+      ['Passé pur','Les quatre paradoxes sont contemporanéité, coexistence, préexistence et coexistence des niveaux du passé. Le cône ne représente pas quatre états successifs ni un lieu psychologique.','p. 111–112'],
+      ['Forme vide du temps','L’ordre, l’ensemble et la série sont trois aspects de la forme temporelle ; la césure redistribue formellement l’avant et l’après. L’avenir désigne le statut du nouveau, non le simple temps chronologique à venir.','p. 119–125'],
+      ['Je fêlé','La forme du déterminable (temps) sépare le Je qui détermine et le Moi réceptif ; Deleuze radicalise cette initiative de Kant en y discernant des synthèses passives.','p. 116–118'],
+      ['Répétition','Les trois synthèses reconfigurent le rapport répétition-différence : différence soutirée aux cas, reprises spirituelles du passé, production du nouveau. Dans la confrontation à Freud, le déguisement est constitutif, non ajouté à une répétition nue préalable.','p. 125–126, 137–139'],
+      ['Éternel retour','Dans le troisième temps le retour concerne le nouveau produit plutôt que le rétablissement de la condition ou de l’agent. Il s’oppose au recommencement du cycle.','p. 121–125'],
+      ['Objet virtuel','Les deux séries (objets réels et virtuels) se nourrissent mutuellement sans être deux versions d’une même série. L’objet virtuel ne possède pas un premier emplacement et sa fonction est liée au déplacement.','p. 133–139'],
+      ['Dispars','Le dispars est la différence au second degré qui rapporte entre elles les séries de différences ; le statut des éléments dépend de leurs rapports différentiels.','p. 154–157'],
+      ['Sombre précurseur','La voie par laquelle le précurseur couple les séries devient visible par les effets qu’il induit ; la ressemblance peut être rétrospective. Il ne faut pas substantialiser le précurseur en entité secrète indépendante du système.','p. 156–157'],
+      ['Problème','La reprise de Freud interroge la puissance questionnante du désir ; l’inconscient est conçu comme problématique et sériel. C’est une reconstruction métapsychologique, non une catégorie de diagnostic.','p. 140–145'],
+      ['Simulacre','Le chapitre II précise le simulacre comme système de séries disparates, avec différenciant, résonance et mouvement forcé. Une ressemblance extérieure peut résulter de cette disparité interne.','p. 154–168'],
+      ['Intensité','Les systèmes intensifs comportent différences de premier degré et rapports entre ces différences : couplage, résonance et mouvement forcé. Le chapitre V approfondira leur genèse sensible.','p. 154–156'],
+      ['Signe','Deleuze relie ici Habitus aux signes : la contraction peut s’interpréter et se développer dans les synthèses actives. Distinguer cette analyse du signe intensif de V.','p. 100, 105–106']
+    ];
+    for(const [name,addition,ref] of extra){
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, chap. II, '+ref+'.'});
+    }
+    if(!GLOSS_CONTEXTS['Résonance']?.[w])addGlossContext('Résonance',w,{hook:'Effet de communication de séries hétérogènes mises en rapport par un différenciant.',definition:'Le couplage met des différences en relation ; la résonance interne qui en découle contribue à un mouvement forcé dont l’amplitude peut excéder les séries de départ. Le cas de Combray relie cette structure aux séries du passé et du présent dans la lecture deleuzienne de Proust.',sources:'Différence et répétition, PUF 1968, chap. II, p. 154–157, 160.'});
+    if(!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']?.[w])addGlossContext('Répétition-lien / répétition-gomme',w,{hook:'Le chapitre II distingue trois figures : lien, tache et gomme.',definition:'La première figure évoque le renouvellement des liaisons (Habitus), la deuxième le déplacement des objets virtuels (Éros et Mnémosyne), la troisième l’effacement et la forme vide du temps (Thanatos). Deleuze les rapporte aux trois synthèses qui dépassent la simple présupposition du principe de plaisir. Ce contexte ne se confond pas avec celui du commentaire de Sacher-Masoch.',sources:'Différence et répétition, PUF 1968, chap. II, p. 150–151.'});
+  }
+
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
     const chapters=[
       ['Avant-propos','Pourquoi renverser le primat de l’identité ?','Lecture de passages structurants vérifiée',[['#a1-dr-preface','Lire']]],
       ['Introduction — Répétition et différence','Distinguer répétition, généralité et différence conceptuelle.','Lecture de passages structurants vérifiée',[['#a1-dr-intro','Lire']]],
       ['I — La différence en elle-même','Penser la différence indépendamment de la représentation.','Lecture de passages structurants vérifiée',[['#a1-dr-one','Lire le chapitre'],[sec(2),'Guide · représentation'],[sec(3),'Univocité'],[sec(4),'Infini'],[sec(5),'Simulacre']]],
-      ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Guide historique + confrontation Bergson',[[sec(6),'Temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
+      ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-two','Lire le chapitre'],[sec(6),'Guide · temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
       ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Guide historique à approfondir',[[sec(9),'Image dogmatique'],[sec(10),'Apprentissage']]],
       ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Guide historique + confrontation Bergson',[[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
       ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Guide historique à approfondir',[[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
       ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -36385,7 +36906,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))));
+    const revised=reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;

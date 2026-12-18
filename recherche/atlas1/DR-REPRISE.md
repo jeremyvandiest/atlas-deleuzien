@@ -33,3 +33,20 @@ Cumul de la lecture structurante propre à DR : 47 repères et 14 ateliers, 6 ta
 Source primaire : https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf (chapitre I, p. 43–95, décalage PDF +4). OCR complémentaire contrôlé sur les passages requis, notamment p. 52–59, 66–69, 78–82, 84–95 : https://pdfcoffee.com/deleuze-difference-et-repetition-french-pdf-free.html (OCR imparfait, à confronter à la pagination imprimée).
 
 Prochaine étape V10.208 : chapitre II, La répétition pour elle-même (p. 96–168), synthèses passives, Habitus, Mnémosyne, troisième synthèse, Freud, objets virtuels, séries, sombre précurseur. Conserver la confrontation Bergson II préexistante mais approfondir la structure entière du chapitre. Ne pas traiter les chapitres IV et II comme clos simplement parce que la confrontation Bergson est présente.
+
+
+## V10.208 — La répétition pour elle-même (18/12/2026)
+
+V10.207 : PR #147, 4 workflows réussis, fusion confirmée, commit 10fc38f0ecd75a2f57a5afed587e15cabf681327.
+
+Chapitre II p. 96–168, 45 repères de passages structurants, répartis en six mouvements Atlas : Habitus ; Mnémosyne ; forme vide du temps ; reconstruction des synthèses dans la lecture de Freud ; répétition, questionnement et Thanatos ; systèmes différentiels et simulacres. 11 ateliers corrigés et 7 tableaux pédagogiques, dont trois synthèses, quatre paradoxes du passé pur, distinction des synthèses actives et passives, césure et série temporelle, objets réels et virtuels, reprises freudiennes, systèmes différentiels.
+
+Les exemples ne sont pas des citations de l'auteur ; les reconstructions de la psychanalyse sont historiques et philosophiques, non des modèles cliniques ou neuroscientifiques établis. La lecture suit l’architecture et des passages structurants, pas tous les paragraphes. La confrontation Bergson II (14 repères) et IV (16 repères) est conservée à l’identique, reliée au chapitre II ; ne pas assimiler cette confrontation à l'intégralité du chapitre.
+
+16 raccords réciproques : 12 auteurs (Hume, Tarde, Bergson, Proust, Kant, Nietzsche, Marx, Kierkegaard, Péguy, Freud, Lacan, Joyce), 1 œuvre (Proust et les signes), 2 routes (Temps et Sujet), 1 interlude (Psychanalyse). Les raccords portent sur la lecture de Deleuze, pas sur une nouvelle collation de leurs corpus originaux. Glossaire : 14 contextes affinés et 2 contextes supplémentaires (Résonance ; Répétition-lien / répétition-gomme), sans perte des usages préexistants. Total 34 contextes DR.
+
+Cumul propre à DR : 92 repères, 25 ateliers, 13 tableaux, hors panneaux comparatifs Bergson et carte-mère historique. Simulation de 147 dossiers rendus : seuls 17 dossiers visés modifiés ; 36 cibles de navigation présentes ; guide DR historique, ouverture et chapitre I inchangés ; carte LOCK conservée ; 30 repères comparatifs conservés ; contextes antérieurs du glossaire préservés. Syntaxe JS et tests validée ; tests Chromium GitHub à confirmer.
+
+Sources : Deleuze, PUF 1968, p. 96–168, https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf (pagination PDF +4). OCR complémentaire contrôlé, notamment p. 100, 104–115, 123–126, 128–151 et 154–168 : https://pdfcoffee.com/deleuzedifferenceetrptition-pdf-free.html (bruit OCR ; repères imprimés vérifiés). 
+
+Prochaine étape V10.209 : chapitre III, L’image de la pensée. Reprendre en particulier la structure explicite des huit postulats ; distinguer la critique des présupposés, le sens commun, la récognition, la représentation, l’erreur, la proposition, les problèmes et leurs solutions, l’apprentissage et le savoir. Ne pas substituer une synthèse thématique au développement effectif.
