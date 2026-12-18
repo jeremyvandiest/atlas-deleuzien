@@ -2271,7 +2271,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.equal(await two.locator('[data-a1-dr-two-part]').count(),6);
       assert.equal(await two.locator('[data-a1-dr-two-lab]').count(),11);
       assert.equal(await two.locator('table').count(),7);
-      assert.equal(await two.locator('[data-a1-dr-two-link]').count(),16);
+      assert.equal(await two.locator('[data-a1-dr-two-link]').count(),29);
+      assert.equal(await two.locator('[data-a1-dr-two-link-group]').count(),4);
+      await two.locator('[data-a1-dr-two-link-group="author-"] > summary').click();
+      assert.ok(await two.locator('[data-a1-dr-two-link="author-holderlin"] button').isVisible());
       await page.locator('[data-a1-dr-chapter="3"]').getByRole('button',{name:'Lire le chapitre',exact:true}).click();
       assert.equal(await page.evaluate(()=>document.activeElement.id),'a1-dr-two');
       const past=two.locator('[data-a1-dr-two-unit="14"]');
@@ -2285,7 +2288,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await page.evaluate(()=>document.activeElement.hasAttribute('data-a1-bergson-dr-time')));
       // Les deux nouveaux contextes conservent les contextes historiques.
       assert.ok(await page.evaluate(()=>!!GLOSS_CONTEXTS['Résonance']['Proust et les signes']&&!!GLOSS_CONTEXTS['Résonance']['Différence et répétition']&&!!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']['Présentation de Sacher-Masoch']&&!!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']['Différence et répétition']));
-      for(const path of ['author-hume','author-tarde','author-bergson','author-proust','author-kant','author-nietzsche','author-marx','author-kierkegaard','author-peguy','author-freud','author-lacan','author-joyce','work-proust','route-time','route-subject','interlude-psy']){
+      for(const path of ["author-hume","author-tarde","author-bergson","author-proust","author-kant","author-nietzsche","author-marx","author-kierkegaard","author-peguy","author-freud","author-lacan","author-joyce","author-holderlin","author-beckett","author-blanchot","author-levi-strauss","author-platon","work-proust","work-es","work-bergson","work-nietzsche","work-kant","work-lds","route-time","route-subject","route-transc-genesis","route-difference","interlude-struct","interlude-psy"]){
         await page.evaluate(r=>go(r),path);
         const backlink=page.locator('[data-a1-dr-two-backlink="'+path+'"]');
         assert.equal(await backlink.count(),1);
