@@ -23954,19 +23954,382 @@
     ].map(r=>'<tr><th scope="row">'+safe(r[0])+'</th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div>';
     return '<section class="section-card" id="a1-dr-opening" data-a1-dr-opening><h3>Avant-propos et Introduction — construire le problème</h3>'+sources+map+'<h4 id="a1-dr-preface">Avant-propos</h4>'+drOpeningUnits.slice(0,2).map(unit).join('')+'<h4 id="a1-dr-intro">Introduction — Répétition et différence</h4>'+drOpeningUnits.slice(2).map(unit).join('')+'<h4>Ateliers corrigés</h4>'+drOpeningLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-opening-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations à poursuivre</h4><p class="bodytext">Les lectures ci-dessous sont des raccords internes ; leur présence ne certifie pas une nouvelle collation de leurs textes originaux.</p><div class="a1matrix-links">'+[['author-kierkegaard','Kierkegaard'],['author-nietzsche','Nietzsche'],['author-peguy','Péguy'],['author-hegel','Hegel'],['author-freud','Freud'],['route-difference','Route · représentation et différence']].filter(r=>PAGE_HANDLERS[r[0]]).map(r=>bergsonLink(r[0],r[1])).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
+
+  // V10.207 — lecture de passages structurants du chapitre I, édition PUF 1968, p. 43–95.
+  const drOneUnits=[
+  [
+    1,
+    43,
+    "De la diversité à la détermination",
+    "Comparer deux choses déjà formées ne suffit pas à penser comment une différence se constitue. L’image de l’éclair et du ciel indique une distinction asymétrique : la figure se détache sur un fond qu’elle emporte dans sa détermination.",
+    "Une forme apparaît en se distinguant d’un champ dont elle demeure dépendante.",
+    "La scène de l’éclair est une image philosophique, non une théorie météorologique."
+  ],
+  [
+    2,
+    45,
+    "Les quatre médiations",
+    "La représentation soumet la différence à des repères capables d’assurer la cohérence de la pensée : identité du concept, opposition de ses déterminations, analogie entre cadres généraux, ressemblance des objets perçus.",
+    "Classer des animaux mobilise simultanément des catégories communes, des traits contrastés et des ressemblances.",
+    "Il ne s’agit pas de supprimer les classifications mais de contester leur statut de principe génétique."
+  ],
+  [
+    3,
+    46,
+    "La sélection du grand et du petit",
+    "Deleuze reconstruit chez Aristote un privilège de la différence spécifique. Les écarts entre genres sont trop éloignés pour relever d’un même genre ; les différences entre individus sont trop proches pour être spécifiées de la même façon.",
+    "Distinguer deux espèces dans un genre paraît plus stable que distinguer chaque individu ou deux catégories fondamentales.",
+    "Les termes petit et grand désignent ici la portée conceptuelle des différences."
+  ],
+  [
+    4,
+    47,
+    "La productivité de la différence spécifique",
+    "La différence spécifique ne juxtapose pas simplement un attribut à un concept : elle compose l’espèce en déterminant son genre. Deleuze reconnaît cette productivité, tout en demandant si elle reste assujettie au genre.",
+    "Un genre logique prend des déterminations différentes selon la spécification opérée.",
+    "Reconnaître le rôle productif de la spécification empêche une caricature d’Aristote."
+  ],
+  [
+    5,
+    49,
+    "Pourquoi l’être n’est pas un genre",
+    "Un genre ne peut se prédiquer de ce qui le divise comme s’il s’agissait d’une espèce supplémentaire. Si l’être était un genre, les différences censées le déterminer devraient pourtant déjà être ; c’est la difficulté aristotélicienne reprise par Deleuze.",
+    "Un genre rassemble ses espèces, mais ce qui fait la distinction des espèces ne se range pas simplement parmi elles.",
+    "Refuser que l’être soit un genre n’oblige pas encore à accepter l’univocité deleuzienne."
+  ],
+  [
+    6,
+    50,
+    "Analogie, distribution, hiérarchie",
+    "Deleuze lit le rapport des catégories à l’être à travers un modèle analogique où le jugement répartit et mesure les termes selon leurs rapports. Cette structure dispense de poser un unique genre de l’être, sans libérer pleinement la différence.",
+    "Le même mot peut s’appliquer dans plusieurs registres selon des rapports et des fonctions distincts.",
+    "Le mot analogie caractérise cette reconstruction ; ce n’est pas une citation doctrinale d’Aristote sur l’être."
+  ],
+  [
+    7,
+    52,
+    "La différence comme concept réflexif",
+    "La représentation organique combine classification perceptive et distribution des catégories. La différence sert alors à reconduire la diversité vers des identités reconnaissables. Les ruptures de continuité signalent ce qui ne se laisse pas épuiser par cette opération.",
+    "Une anomalie dans un classement peut obliger à repenser les critères mêmes plutôt qu’à ajouter une case.",
+    "Un cas limite offre une difficulté pour la représentation, pas à lui seul une ontologie nouvelle."
+  ],
+  [
+    8,
+    53,
+    "Univocité : l’être et les différences individuantes",
+    "Deleuze déplace le modèle du jugement vers celui de la proposition et de l’expression. L’être n’est pas un genre commun ni une collection : son univocité implique un sens ontologique commun aux modalités qui diffèrent.",
+    "L’égalité du statut d’être ne rend pas les modalités égales ni interchangeables.",
+    "Il faut distinguer l’univocité de l’être d’une théorie d’un seul étant."
+  ],
+  [
+    9,
+    54,
+    "Distribution nomade",
+    "Le partage de l’espace attribue des domaines préalablement définis. Deleuze pense plutôt une répartition dans un champ ouvert : les choses déploient leurs modalités sans que l’être soit d’abord découpé en catégories hiérarchisées.",
+    "Des trajets se composent dans un espace sans qu’une grille de parcelles détermine à l’avance toutes leurs relations.",
+    "L’image spatiale éclaire la distribution ontologique ; elle ne constitue pas un programme politique concret."
+  ],
+  [
+    10,
+    55,
+    "Deux sens de la hiérarchie",
+    "Une hiérarchie mesure à partir d’un rang et de la proximité d’un modèle. Une autre considère le déploiement d’une puissance propre. L’univocité rend l’être également présent à des modes inégaux.",
+    "Un contraste de puissance n’implique pas que l’être de l’un soit moindre que l’être de l’autre.",
+    "Égalité ontologique et égalité empirique ne sont pas synonymes ; on ne déduit pas la dignité humaine d’une mesure de puissance."
+  ],
+  [
+    11,
+    56,
+    "Individuer avant de classer",
+    "Les différences individuantes ne sont pas les traits d’individus supposés déjà formés : elles sont les facteurs dynamiques par lesquels ceux-ci se constituent. Le principe d’individuation ne se confond donc pas avec l’identification.",
+    "Une cristallisation invite à distinguer le processus qui forme le cristal des critères permettant de le reconnaître après formation.",
+    "L’exemple est pédagogique ; la théorie de l’individuation sera approfondie au chapitre V."
+  ],
+  [
+    12,
+    57,
+    "Duns Scot : l’univocité pensée",
+    "Dans la généalogie de Deleuze, Scot établit un concept univoque qui n’est pas d’emblée attaché au fini ou à l’infini. La distinction formelle et la distinction modale permettent de rapporter cette unité à des différences non réductibles au nombre.",
+    "On peut distinguer formellement des aspects sans en faire plusieurs substances indépendantes.",
+    "Cette étape est présentée par Deleuze sous le signe de la neutralité ; le dossier Scot doit préserver son cadre théologique propre."
+  ],
+  [
+    13,
+    58,
+    "Spinoza : l’univocité affirmée",
+    "Deleuze interprète la substance unique, ses attributs et ses modes comme une affirmation expressive de l’être. L’écart entre attributs et modes ne signifie pas l’existence de substances séparées.",
+    "La même réalité se dit sous des attributs distincts et selon des modalités déterminées.",
+    "La généalogie est une interprétation de Deleuze, à confronter à l’Éthique et non à substituer à sa démonstration."
+  ],
+  [
+    14,
+    59,
+    "Nietzsche : le devenir et l’identité dérivée",
+    "Selon Deleuze, une difficulté subsiste chez Spinoza si les modes paraissent dépendre d’une substance pensée indépendamment d’eux. L’éternel retour permet à Deleuze de poser le devenir comme ce dont l’être se dit ; l’identité devient dérivée.",
+    "Les variations d’un processus ne sont plus jugées selon la reproduction d’une identité préalable.",
+    "Ne pas imputer à Spinoza le dépassement que Deleuze prétend opérer avec Nietzsche."
+  ],
+  [
+    15,
+    61,
+    "La sélection dans l’éternel retour",
+    "La répétition et la différence commencent à se nouer : la répétition procède du différent et la sélection n’est plus l’admission d’un écart dans les bornes d’une classification. Le retour est pensé comme épreuve affirmative.",
+    "Le problème n’est pas de retrouver la première forme d’un motif, mais ce que sa reprise peut transformer et soutenir.",
+    "Ce n’est ni la preuve d’un cycle cosmologique ni une règle selon laquelle seuls certains événements factuels se répètent."
+  ],
+  [
+    16,
+    62,
+    "Représentation organique et orgique",
+    "L’introduction de l’infini modifie la notion de limite. Dans la représentation organique elle borne la détermination ; dans l’orgique elle devient le processus où la détermination finie naît et s’évanouit en rapport à un fondement.",
+    "Au lieu de classer une courbe selon son aspect, on cherche le processus qui engendre ses déterminations.",
+    "Orgique désigne un régime philosophique de représentation infinie, pas un synonyme de désordre."
+  ],
+  [
+    17,
+    64,
+    "Hegel et la contradiction",
+    "Dans sa lecture de Hegel, Deleuze reconnaît une différence portée à l’infini : les déterminations ne restent pas simplement extérieures. Il objecte que cette productivité est pensée à partir du mouvement négatif et de la résolution dans un fondement.",
+    "Un rapport dialectique n’est pas une opposition statique de deux opinions.",
+    "L’objection est celle de Deleuze ; elle ne résume pas toute la logique hégélienne."
+  ],
+  [
+    18,
+    66,
+    "Leibniz et la vice-diction",
+    "La représentation infinitésimale introduit des rapports permettant de saisir la détermination dans le voisinage de points singuliers. Deleuze oppose ce procédé, qu’il nomme vice-diction, à la contradiction.",
+    "Approcher le voisinage d’un point remarquable peut renseigner davantage sur une courbe que constater une opposition entre deux valeurs.",
+    "Il ne s’agit pas d’une introduction au calcul différentiel moderne ; la reprise mathématique précise viendra au chapitre IV."
+  ],
+  [
+    19,
+    69,
+    "Séries convergentes et mondes compossibles",
+    "Dans l’analyse deleuzienne de Leibniz, la convergence permet de prolonger les séries dans un monde cohérent ; l’incompossibilité renvoie à leur divergence et ne se réduit pas à une contradiction logique. Le choix du monde le meilleur maintient toutefois un fondement sélectif.",
+    "Deux développements cohérents peuvent être incompatibles avec un même prolongement, sans que chacun soit contradictoire pris isolément.",
+    "La convergence ne caractérise pas n’importe quelle série numérique ; elle intervient ici dans une reconstruction métaphysique."
+  ],
+  [
+    20,
+    71,
+    "Le champ différentiel derrière les oppositions",
+    "Avant d’attribuer à des termes fixes une opposition ou une limite, Deleuze demande quels rapports différentiels et quelles disparités permettent qu’ils se déterminent. Il refuse de faire de l’opposition la source de ces rapports.",
+    "Un relief résulte d’une pluralité de forces et de déformations, qu’une seule opposition haut/bas ne génère pas.",
+    "Un exemple physique n’établit pas à lui seul la thèse transcendantale."
+  ],
+  [
+    21,
+    78,
+    "L’affirmation et sa genèse",
+    "L’option deleuzienne n’est pas d’invoquer une affirmation indéterminée contre le négatif. Elle cherche des éléments différentiels capables de produire simultanément une affirmation déterminée et sa différence ; la négation en devient une conséquence.",
+    "Identifier un contraste dans une composition ne suffit pas à expliquer les rapports qui ont produit ses intensités.",
+    "Affirmer n’est ni approuver toute situation ni ignorer les conflits."
+  ],
+  [
+    22,
+    79,
+    "Perspectives sans centre fixe",
+    "Multiplier les vues d’un objet représenté ne suffit pas si elles convergent toutes vers une identité privilégiée. Pour Deleuze le perspectivisme fort transforme les termes eux-mêmes à travers des séries divergentes.",
+    "Un récit à plusieurs voix peut se limiter à reconstruire la même histoire ou produire des séries dont les écarts sont constitutifs de l’œuvre.",
+    "L’argument ne signifie pas que toutes les interprétations se valent."
+  ],
+  [
+    23,
+    82,
+    "La fissure kantienne du sujet",
+    "Deleuze retient chez Kant une tension entre l’activité du Je et le Moi réceptif qui ne se détermine que sous la forme du temps. Il y voit une ouverture vers une pensée qui ne présuppose plus l’identité du sujet.",
+    "La conscience de penser ne suffit pas à livrer une connaissance intemporelle du moi qui reçoit ses déterminations.",
+    "Le développement de cette reprise et ses limites seront vérifiés dans le chapitre II."
+  ],
+  [
+    24,
+    84,
+    "Platon : la division comme sélection",
+    "Deleuze distingue la division platonicienne de la simple spécification aristotélicienne. Le problème est la légitimité des prétentions à représenter une Idée, dans une lignée où plusieurs rivaux se présentent.",
+    "Dans le Politique, plusieurs activités peuvent revendiquer la fonction de soin de la communauté ; la question est de discriminer les prétentions.",
+    "Cette lecture des dialogues est celle de Deleuze ; elle ne remplace pas leur lecture intégrale."
+  ],
+  [
+    25,
+    86,
+    "Le mythe et la participation",
+    "Deleuze analyse le mythe comme un élément interne de l’épreuve de sélection : il institue le modèle qui mesure la prétention et distribue ses degrés. Le fondement, ce qui est participé et les participants ne doivent pas être confondus.",
+    "Chez Platon, la qualité de juste et ceux qui y prétendent ne jouent pas le même rôle que le principe de Justice.",
+    "Éviter de traiter le mythe comme une décoration extérieure à l’argument."
+  ],
+  [
+    26,
+    89,
+    "Le non-être problématique",
+    "Le problème n’est pas un manque de connaissance qu’une réponse suffirait à effacer. En distinguant le non-être problématique de la négation, Deleuze lui confère une positivité propre et prépare la théorie des Idées.",
+    "Une construction géométrique est déterminée par des conditions dont la solution procède ; celles-ci ne disparaissent pas dans la réponse trouvée.",
+    "Le problème objectif n’est ni le néant ni l’existence d’une réponse cachée déjà toute formée."
+  ],
+  [
+    27,
+    90,
+    "Heidegger : une proximité et une réserve",
+    "La note de Deleuze retient le rapport entre différence ontologique et question. Mais elle demande si Heidegger a suffisamment soustrait l’étant à la primauté de l’identité, notamment dans son rapport à Nietzsche.",
+    "Deux démarches critiquant la représentation peuvent néanmoins avoir des exigences ontologiques différentes.",
+    "Il faut distinguer cette confrontation localisée d’une évaluation globale de Heidegger."
+  ],
+  [
+    28,
+    93,
+    "Le renversement du platonisme",
+    "Le simulacre ne désigne plus une imitation qui s’écarte d’un modèle. Deleuze retourne la sélection : il la rapporte à la différence interne et non à un fondement capable de hiérarchiser des copies. La conclusion du Sophiste devient l’occasion de ce retournement.",
+    "Une œuvre dont la pluralité n’est pas ordonnée par un original privilégié ne se définit pas par une fidélité moindre à celui-ci.",
+    "Le renversement procède d’une lecture créatrice de Platon ; ce n’est pas la thèse littérale du dialogue."
+  ],
+  [
+    29,
+    95,
+    "L’esthétique comme expérience réelle",
+    "La fin du chapitre lie la critique de la représentation à des œuvres décentrées qui jouent avec des séries divergentes. Deleuze invite à rechercher les conditions génétiques de ce qui arrive effectivement, plutôt que les seuls cadres de l’expérience possible.",
+    "Chez Joyce, les variations de lecture sont envisagées comme constitutives de l’œuvre, non comme simples vues secondaires d’une identité déjà fixée.",
+    "La philosophie de l’expérience réelle reste à construire ; la littérature en indique une voie sans en fournir seule la preuve."
+  ]
+];
+  const drOneLabs=[
+  [
+    "Déterminer ou comparer",
+    "Pourquoi l’éclair sert-il d’image de la différence en elle-même plutôt que de simple comparaison entre deux objets ?",
+    "Il se distingue du fond dont sa détermination reste inséparable. L’image suggère la priorité du processus de distinction, au lieu de présupposer deux termes indépendants."
+  ],
+  [
+    "Les quatre liens",
+    "Un zoologue classe des animaux en catégories, distingue deux espèces et compare leurs formes. Quels aspects de la représentation sont en jeu ?",
+    "L’identité du concept assure la catégorie, l’opposition distingue les déterminations, la ressemblance guide les rapprochements perceptifs, l’analogie organise les rapports entre catégories. La question de Deleuze concerne leur limite génétique, non leur inutilité descriptive."
+  ],
+  [
+    "Univocité sans uniformité",
+    "Si l’être se dit en un sens commun de deux modalités différentes, faut-il conclure que celles-ci ont la même nature ?",
+    "Non. Le sens ontologique commun ne fait pas des modalités deux copies identiques. La différence individuante est constitutive de ce dont l’être se dit."
+  ],
+  [
+    "Trois étapes de l’univocité",
+    "Pourquoi la lecture de Scot, Spinoza et Nietzsche forme-t-elle une progression chez Deleuze plutôt qu’une doctrine partagée à l’identique ?",
+    "Scot permet la pensée neutre de l’univocité, Spinoza son affirmation expressive, Nietzsche sa réalisation comme retour du devenir. La progression appartient à Deleuze : elle ne remplace pas les systèmes propres de ces auteurs."
+  ],
+  [
+    "Deux infinis",
+    "Pourquoi l’infiniment petit leibnizien ne constitue-t-il pas une petite version de la contradiction hégélienne ?",
+    "Les deux ouvrent la représentation sur l’infini ; Hegel privilégie le devenir interne de déterminations opposées, Leibniz les rapports et prolongements différentiels des séries. Pour Deleuze leur limite commune est le maintien d’un fondement de la représentation."
+  ],
+  [
+    "Opposition et genèse",
+    "Un contraste visuel paraît mettre deux couleurs en opposition. Pourquoi Deleuze demande-t-il ce qui produit cette opposition ?",
+    "L’opposition est un rapport déterminé, mais elle peut être engendrée par une organisation plus riche de gradations, de rapports et d’intensités. C’est cette condition différentielle qu’il faut penser."
+  ],
+  [
+    "Sélection ou classement",
+    "Qu’est-ce qui distingue la méthode platonicienne de division telle que la lit Deleuze, de la spécification aristotélicienne ?",
+    "La spécification détermine des espèces sous un genre ; la division est réinterprétée comme épreuve des prétentions à une Idée. Le mythe institue le fondement de cette sélection."
+  ],
+  [
+    "Le simulacre n’est pas une mauvaise copie",
+    "Une œuvre met en jeu plusieurs récits divergents, sans histoire première à reconstituer. Pourquoi est-ce un exemple utile ?",
+    "Le rapport entre les séries contribue à constituer l’œuvre. Une hiérarchie entre original et copie ne suffit plus à définir ce système. Cela n’implique ni l’arbitraire interprétatif ni la disparition de toutes les cohérences."
+  ]
+];
+  const drOneGroups=[
+    ['La différence sous les conditions de la représentation',1,7],
+    ['L’univocité de l’être et le devenir',8,15],
+    ['Hegel et Leibniz : deux représentations de l’infini',16,19],
+    ['La genèse affirmative et les centres de la représentation',20,23],
+    ['Platon, le problème et le simulacre',24,29]
+  ];
+  const drOneLinks=[
+    ['author-aristote','Aristote','Différence spécifique, genres et analogie : Deleuze reconnaît le rôle productif de la spécification, mais conteste sa subordination au genre.','45–52',1],
+    ['author-scot','Duns Scot','La première étape de la généalogie de l’univocité retient la neutralité du concept d’être et les distinctions formelles et modales.','57–58',2],
+    ['author-spinoza','Spinoza','L’univocité devient expressive et affirmative ; Deleuze pose ensuite une difficulté à partir du rapport substance-modes.','58–59',2],
+    ['author-nietzsche','Nietzsche','Deleuze interprète l’éternel retour comme affirmation de l’être du devenir, non comme retour d’une identité préalable.','59–61',2],
+    ['author-hegel','Hegel','La représentation infinie pense la production de la détermination à travers la contradiction ; Deleuze conteste le primat du négatif.','64–65, 71–78',3],
+    ['author-leibniz','Leibniz','Les rapports différentiels, la compossibilité et la convergence constituent une autre voie de la représentation infinie : la vice-diction.','65–69',3],
+    ['author-kant','Kant','La distinction du Je et du Moi sous la forme du temps ouvre pour Deleuze une fissure dans la représentation du sujet.','82',4],
+    ['author-platon','Platon','La division comme sélection des prétendants, puis le renversement du rapport modèle-copie, structurent la fin du chapitre.','84–95',5],
+    ['author-heidegger','Heidegger','Deleuze retient le rapport entre différence ontologique et question, tout en formulant une réserve sur la conversion de l’être vers le différent.','89–90, note',5],
+    ['author-joyce','Joyce','Finnegans Wake intervient à la fin du chapitre pour éclairer l’œuvre composée de séries divergentes et décentrées.','94–95',5],
+    ['route-difference','Représentation → différence','Comparer les deux limites : représentation finie (quatre médiations), représentation infinie (fondement) et leur dépassement dans la recherche des conditions de l’expérience réelle.','43–95',1],
+    ['route-being-immanence','Être → univocité → immanence','Le trajet Scot–Spinoza–Nietzsche est une généalogie construite par Deleuze, non une identité doctrinale.','52–61',2],
+    ['interlude-phenom','Phénoménologie','Une confrontation localisée avec Heidegger porte sur la différence et la question, sans assimiler toute phénoménologie à l’option deleuzienne.','89–90, note',5]
+  ];
+  function drOneTable(caption,cols,rows){
+    return '<div class="a1matrix-scroll" role="region" aria-label="'+safe(caption)+'" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-'+cols.length+'"><caption>'+safe(caption)+'</caption><thead><tr>'+cols.map(c=>'<th scope="col">'+safe(c)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr><th scope="row">'+safe(r[0])+'</th>'+r.slice(1).map(c=>'<td>'+safe(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+  }
+  function drChapterOnePanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-one-unit="'+r[0]+'"><summary>I.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
+    const map=drOneTable('Cinq mouvements de lecture — reconstruction Atlas',['Mouvement','Problème','Transformation'],[
+      ['Représentation finie','Comment la différence est-elle soumise à une identité ?','Distinguer comparaison et genèse.'],
+      ['Univocité','L’égalité de l’être abolit-elle les différences ?','L’être a un sens commun et les modes diffèrent.'],
+      ['Représentation infinie','Que changent contradiction et vice-diction ?','Reconnaître leur productivité, puis interroger leur fondement.'],
+      ['Affirmation','D’où viennent les oppositions et les négations ?','Chercher leurs conditions différentielles.'],
+      ['Renversement du platonisme','Comment sélectionner sans faire du modèle une norme première ?','Penser problème, simulacre et expérience réelle.']
+    ]);
+    const forms=drOneTable('Les quatre médiations de la représentation',['Médiation','Fonction','Limite pour Deleuze'],[
+      ['Identité','Un concept commun ordonne les déterminations.','Le principe identique est présupposé.'],
+      ['Opposition','Des déterminations contraires distinguent des espèces.','La différence se réduit au contraste.'],
+      ['Analogie','Les cadres généraux se rapportent les uns aux autres.','La différence reste soumise au jugement.'],
+      ['Ressemblance','Des objets sont rapprochés par leurs caractères sensibles.','Les différences sont mesurées à la similitude.']
+    ]);
+    const uni=drOneTable('Trois étapes de l’univocité selon Deleuze — p. 57–61',['Auteur','Apport dans cette généalogie','Limite ou déplacement'],[
+      ['Duns Scot','Univocité pensée ; distinctions formelle et modale.','Neutralité du concept d’être dans son cadre théologique.'],
+      ['Spinoza','Univocité affirmative et expressive, substance et modes.','Deleuze interroge le rapport des modes à la substance.'],
+      ['Nietzsche','Univocité réalisée comme retour du devenir.','L’identité devient effet, non préalable.']
+    ]);
+    const infinite=drOneTable('Trois régimes à ne pas confondre',['Régime','Ressort de la différence','Limite'],[
+      ['Organique · Aristote','Forme finie, spécification et analogie.','La différence est médiatisée par le concept.'],
+      ['Orgique · Hegel','Infini, contradiction et fondement.','La négativité demeure le moteur dans la lecture de Deleuze.'],
+      ['Orgique · Leibniz','Infinitésimal, vice-diction et convergence.','Le fondement sélectionne des séries compossibles.']
+    ]);
+    const plato=drOneTable('Quatre figures de la dialectique platonicienne — p. 90',['Figure','Fonction chez Platon selon Deleuze','Déplacement dans le renversement'],[
+      ['Sélection','Éprouver les prétendants à l’Idée.','Sélection affirmative des différences.'],
+      ['Cercle mythique','Mettre en scène l’épreuve et la distribution.','Retour sans identité première.'],
+      ['Fondation','Mesurer par rapport à un modèle.','Effondement du privilège du modèle.'],
+      ['Question-problème','Déterminer les prétentions et leurs réponses.','Affirmer la positivité du problématique.']
+    ]);
+    const extras=[forms,uni,infinite,'',plato];
+    return '<section class="section-card" id="a1-dr-one" data-a1-dr-one><h3>Chapitre I — La différence en elle-même</h3><p class="bodytext">Comment penser une différence qui ne suppose pas ce dont elle est la différence ? Le parcours part de la représentation, éprouve ses modèles finis puis infinis, et prépare une ontologie du devenir. Il n’est pas une histoire générale de toutes les doctrines mentionnées.</p><p class="bodytext">PUF, 1968, p. 43–95 : 29 repères reconstruits à partir de passages structurants. Les cinq mouvements et exemples sont des outils Atlas ; les quatre médiations de la représentation, les trois moments de l’univocité et les quatre figures de la dialectique sont des distinctions explicites de Deleuze.</p>'+map+'<div class="a1matrix-links">'+drOneGroups.map((r,i)=>drJump('#a1-dr-one-part-'+(i+1),r[0])).join('')+'</div>'+drOneGroups.map((r,i)=>'<div id="a1-dr-one-part-'+(i+1)+'" data-a1-dr-one-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drOneUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drOneLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-one-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition. Ils ne certifient pas une nouvelle lecture intégrale des penseurs cités.</p><div class="a1matrix-links">'+drOneLinks.filter(r=>PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-one-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function reviseDRChapterOne(page,html){
+    const r=drOneLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" data-a1-dr-one-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition I</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Lecture par Deleuze, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original de l’auteur.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre I dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'){
+    const w='Différence et répétition';
+    const extra=[
+      ['Différence','Chapitre I : la distinction unilatérale pose le problème de la détermination ; les quatre médiations du concept ne sont pas des conditions suffisantes de sa genèse.','p. 43–52'],
+      ['Univocité','Distinguer le sens commun de l’être et la différence des modalités individuantes. La distribution nomade et l’égalité ontologique n’abolissent pas les écarts de puissance.','p. 52–61'],
+      ['Immanence','L’égalité de l’être est compatible avec l’inégalité de ses modes ; aucune classification en genres n’est présupposée pour leur distribution.','p. 53–55'],
+      ['Éternel retour','Le chapitre I distingue l’affirmation de la différence et la sélection par le retour : l’identité devient dérivée du devenir. Il ne faut pas lire ces pages comme un modèle de récurrence cosmologique.','p. 59–61, 80'],
+      ['Vice-diction','Leibniz est lu comme une alternative à la contradiction : l’incompossibilité tient à la divergence des séries, mais leur convergence reste soumise au fondement sélectif du meilleur monde.','p. 65–69'],
+      ['Individuation','La différence individuante désigne le processus qui constitue l’individu, non une propriété ajoutée à un individu préalablement formé.','p. 56–57'],
+      ['Simulacre','Le renversement du platonisme part de la division comme sélection et transforme le critère même de légitimité ; le simulacre n’est pas une copie évaluée négativement.','p. 84–95'],
+      ['Problème','Le chapitre I lie le problème à la question ontologique : son objectivité ne dépend pas de notre ignorance ni de sa formulation en une proposition.','p. 88–90'],
+      ['?‑être','La note sur Heidegger et la lecture du Sophiste distinguent le non-être problématique de la négation ; la proximité entre les deux philosophes reste partielle.','p. 89–90'],
+      ['Je fêlé','Le chapitre I annonce la fissure kantienne par la relation entre le Je déterminant et le Moi réceptif ; le chapitre II développera précisément la question temporelle.','p. 82']
+    ];
+    for(const [name,addition,ref] of extra){
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · PUF 1968, chap. I, '+ref+'.'});
+    }
+  }
+
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
     const chapters=[
       ['Avant-propos','Pourquoi renverser le primat de l’identité ?','Lecture de passages structurants vérifiée',[['#a1-dr-preface','Lire']]],
       ['Introduction — Répétition et différence','Distinguer répétition, généralité et différence conceptuelle.','Lecture de passages structurants vérifiée',[['#a1-dr-intro','Lire']]],
-      ['I — La différence en elle-même','Penser la différence indépendamment de la représentation.','Guide historique à approfondir',[[sec(2),'Représentation'],[sec(3),'Univocité'],[sec(4),'Infini'],[sec(5),'Simulacre']]],
+      ['I — La différence en elle-même','Penser la différence indépendamment de la représentation.','Lecture de passages structurants vérifiée',[['#a1-dr-one','Lire le chapitre'],[sec(2),'Guide · représentation'],[sec(3),'Univocité'],[sec(4),'Infini'],[sec(5),'Simulacre']]],
       ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Guide historique + confrontation Bergson',[[sec(6),'Temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
       ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Guide historique à approfondir',[[sec(9),'Image dogmatique'],[sec(10),'Apprentissage']]],
       ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Guide historique + confrontation Bergson',[[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
       ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Guide historique à approfondir',[[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
       ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -36022,7 +36385,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))));
+    const revised=reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
