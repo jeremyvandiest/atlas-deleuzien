@@ -721,7 +721,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('author-bergson'));
   await page.locator('[data-a1-bergson-rhizome]').waitFor();
   assert.equal(await page.locator('[data-a1-bergson-author]').count(),11);
-  assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),28);
+  assert.equal(await page.locator('[data-a1-bergson-rhizome] button').count(),33);
   assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing]').count(),8);
   assert.equal(await page.locator('[data-a1-bergson-crossings="author"] [data-a1-bergson-crossing-source]').count(),4);
   assert.equal(await page.locator('[data-a1-bergson-deleuze-four]').count(),1);
@@ -741,10 +741,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await bergsonCorpus.waitFor();
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-corpus-row]').count(),8);
   assert.equal(await bergsonCorpus.locator('[data-a1-bergson-original]').count(),8);
+  // V10.205 — navigation by original book and glossary, without moving the LOCK table.
+  const reader=page.locator('[data-a1-bergson-reader="author"]');
+  assert.equal(await reader.count(),1);
+  assert.equal(await reader.locator('[data-a1-bergson-reader-books] button').count(),8);
+  assert.equal(await reader.locator('[data-a1-bergson-reader-comparison] button').count(),5);
+  assert.equal(await reader.locator('[data-a1-bergson-reader-transformations] button').count(),4);
+  assert.equal(await reader.locator('[data-a1-bergson-gloss-work]').count(),9);
+  assert.equal(await reader.locator('[data-a1-bergson-gloss-term]').count(),385);
+  assert.equal(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-bergson-target]')].every(b=>!!document.querySelector(b.dataset.a1BergsonTarget))),true);
+  const bergsonGlossCounts=await page.evaluate(()=>{
+    const works=["Essai sur les données immédiates de la conscience","Matière et mémoire","Le Rire","L’Évolution créatrice","L’Énergie spirituelle","Durée et simultanéité","Les Deux Sources de la morale et de la religion","La Pensée et le mouvant","Le Bergsonisme"];
+    return works.map(w=>{const entries=Object.entries(GLOSS_CONTEXTS).filter(([n,by])=>!!by[w]);return [entries.length,entries.every(([n,by])=>!!(GLOSS[n]&&by[w].hook&&by[w].definition&&by[w].sources)&&GLOSS_CONTEXT_AUTHORS[w]==='Bergson')];});
+  });
+  assert.deepEqual(bergsonGlossCounts,[[3,true],[9,true],[37,true],[25,true],[90,true],[68,true],[38,true],[69,true],[46,true]]);
+  const originalCoverage=await bergsonCorpus.evaluate(c=>{
+    const names=[...c.querySelectorAll('*')].flatMap(e=>e.getAttributeNames()).filter(a=>/^data-a1-bergson-.*-(?:unit|lab)$/.test(a));
+    return [names.filter(a=>a.endsWith('-unit')&&!a.includes('conclusion')).length,names.filter(a=>a==='data-a1-bergson-conclusion-unit').length,names.filter(a=>a.endsWith('-lab')).length];
+  });
+  assert.deepEqual(originalCoverage,[1336,9,298]);
+  await page.setViewportSize({width:390,height:900});
+  const directBook=bergsonCorpus.locator('[data-a1-bergson-original="0"]');
+  await reader.locator('[data-a1-bergson-reader-books] button').first().click();
+  assert.equal(await directBook.getAttribute('open'),'');
+  await page.waitForFunction(()=>{const el=document.querySelector('[data-a1-bergson-original="0"]');const r=el?.getBoundingClientRect();return r&&r.top<innerHeight&&r.bottom>0});
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await directBook.getByRole('button',{name:'Retour au choix de lecture',exact:true}).click();
+  await page.waitForFunction(()=>{const r=document.getElementById('a1-bergson-reader')?.getBoundingClientRect();return r&&r.top<innerHeight&&r.bottom>0});
+  await directBook.locator(':scope > summary').click();
+  await page.setViewportSize({width:1280,height:900});
   const corpusAudit=bergsonCorpus.locator('[data-a1-bergson-audit]');
   await corpusAudit.locator(':scope > summary').click();
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-ouvrage]').count(),9);
   assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-dimension]').count(),6);
+  assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-comparison]').count(),6);
+  assert.equal(await corpusAudit.locator('[data-a1-bergson-audit-theme]').count(),6);
+  assert.match(await corpusAudit.innerText(),/153/);
+  assert.match(await corpusAudit.innerText(),/33 raccords réciproques/);
   assert.match(await corpusAudit.innerText(),/1 336/);
   assert.match(await corpusAudit.innerText(),/298/);
   assert.match(await corpusAudit.innerText(),/385 contextes/);
@@ -2146,11 +2179,23 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const name of ["Intuition","Durée","Virtuel","Souvenir pur","Image-souvenir","Cône","Temps unique","Actualisation","Élan vital","Émotion créatrice","Fonction fabulatrice","Multiplicité","Différence de nature","Possible","Contraction / détente"]){
     assert.ok(await page.evaluate(n=>!!GLOSS_CONTEXTS[n]?.['Le Bergsonisme']?.definition,name),name);
   }
-  for(const route of ["author-hume","author-kant","author-nietzsche","author-hegel","author-riemann","work-es","work-kant","work-proust","work-dr","work-cinema","work-foucault","work-cc","work-qlp","route-transc-genesis","route-difference","route-image-thought","route-time","route-being-immanence","interlude-emp-rat","interlude-phenom","interlude-psy","interlude-french-theory","interlude-analytic","author-spinoza","author-leibniz","route-subject","route-history-becoming","interlude-prag"]){
+  const workReader=page.locator('[data-a1-bergson-reader="work"]');
+  assert.equal(await workReader.count(),1);
+  assert.equal(await workReader.locator('[data-a1-bergson-reader-comparison] button').count(),5);
+  assert.equal(await workReader.locator('[data-a1-bergson-reader-transformations] button').count(),4);
+  assert.equal(await workReader.locator('[data-a1-bergson-gloss-term]').count(),46);
+  const workGloss=workReader.locator('[data-a1-bergson-gloss-index]');
+  await workGloss.locator(':scope > summary').click();
+  await workGloss.locator('[data-a1-bergson-gloss-work] > summary').click();
+  await workGloss.getByRole('button',{name:'Durée',exact:true}).click();
+  await page.locator('#glossSearchInput').waitFor();
+  assert.equal(await page.locator('#glossSearchInput').inputValue(),'Durée');
+  for(const route of ["author-hume","author-kant","author-nietzsche","author-hegel","author-riemann","author-rossellini","author-ozu","author-welles","author-resnais","interlude-struct","work-es","work-kant","work-proust","work-dr","work-cinema","work-foucault","work-cc","work-qlp","route-transc-genesis","route-difference","route-image-thought","route-time","route-being-immanence","interlude-emp-rat","interlude-phenom","interlude-psy","interlude-french-theory","interlude-analytic","author-spinoza","author-leibniz","route-subject","route-history-becoming","interlude-prag"]){
     await page.evaluate(r=>go(r),route);
     const raccord=page.locator('[data-a1-bergson-return="'+route+'"]');
     await raccord.waitFor();
     assert.equal(await raccord.locator('button').count(),2,route);
+    assert.ok((await raccord.locator('[data-a1-bergson-evidence]').innerText()).trim().length>40,route);
     if(route==='author-riemann')assert.ok(await raccord.locator('[data-a1-bergson-riemann-source]').isVisible());
     if(route==='work-cinema'){
       const cinemaPanel=page.locator('[data-a1-bergson-cinema-one]');
