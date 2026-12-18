@@ -2576,6 +2576,61 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
     if(pastViewport)await page.setViewportSize(pastViewport);
   }
+
+  // V10.215 : lecture approfondie des deux premières séries de LDS et réseau réciproque.
+  {
+    await page.evaluate(()=>go('work-lds'));
+    const first=page.locator('[data-a1-lds-depth="1"]');
+    const second=page.locator('[data-a1-lds-depth="2"]');
+    await first.waitFor();
+    assert.equal(await first.locator('[data-a1-lds-depth-unit]').count(),8);
+    assert.equal(await second.locator('[data-a1-lds-depth-unit]').count(),14);
+    assert.equal(await page.locator('[data-a1-lds-depth-lab]').count(),6);
+    assert.equal(await page.locator('[data-a1-lds-depth-table]').count(),3);
+    assert.equal(await page.locator('.lds-depth-source').count(),22);
+    assert.equal(await page.locator('[data-a1-lds-related]').count(),15);
+    assert.equal(await page.locator('[data-a1-lds-gloss]').count(),12);
+    assert.equal(await page.locator('#a1-lock-work-lds tbody tr').count(),8);
+    assert.equal(await page.locator('[data-a1-lds-series]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-appendix]').count(),5);
+    await page.locator('[data-a1-lds-series="1"]').getByRole('button',{name:'Lire les arguments'}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-1');
+    await first.locator('[data-a1-lds-depth-unit="1"] summary').click();
+    assert.match(await first.locator('[data-a1-lds-depth-unit="1"]').innerText(),/température/);
+    await second.locator('[data-a1-lds-depth-lab="1"] summary').click();
+    assert.match(await second.locator('[data-a1-lds-depth-lab="1"]').innerText(),/deuxième fleur/);
+    const links=await page.locator('[data-a1-lds-related] [data-a1-lds-dest]').evaluateAll(nodes=>nodes.map(b=>[b.dataset.a1LdsDest,b.dataset.a1LdsFocus]));
+    assert.equal(links.length,15);
+    await second.locator('[data-a1-lds-related="author-stoiciens"] button').click();
+    const back=page.locator('#a1-lds-back-2-author-stoiciens');
+    await back.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-back-2-author-stoiciens');
+    assert.match(await page.locator('.main').innerText(),/temps, le lieu, le vide/);
+    await back.getByRole('button',{name:'Lire la série dans le dossier œuvre'}).click();
+    await second.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-2');
+    // Vérifier les cibles réciproques de chacun des dossiers (sans évaluer l'interface au moyen d'un simple comptage).
+    for(const [route,id] of links){
+      await page.evaluate(route=>go(route),route);
+      await page.locator('#'+id).waitFor();
+      assert.equal(await page.locator('#'+id+' [data-a1-lds-dest="work-lds"]').count(),1);
+    }
+    await page.evaluate(()=>go('work-lds'));
+    await second.waitFor();
+    await second.locator('[data-a1-lds-gloss="Incorporels"]').click();
+    const entry=page.locator('.glossary-item[data-name="incorporels"]');
+    await entry.waitFor();
+    assert.match(await entry.innerText(),/temps, le lieu et le vide/);
+    await entry.locator('[data-a1-lds-dest="work-lds"]').click();
+    await second.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-2');
+    assert.match(await page.evaluate(()=>GLOSS_CONTEXTS['Quasi-cause']['Logique du sens'].definition),/liaison causale des corps/);
+    const pastViewport=page.viewportSize();
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    assert.ok(await page.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
+    if(pastViewport)await page.setViewportSize(pastViewport);
+  }
   // V10.99 — Corpus original distinct du dossier des commentaires.
   await page.evaluate(()=>go('author-spinoza'));
   const synth=page.locator('#a1-spinoza-synthesis');
