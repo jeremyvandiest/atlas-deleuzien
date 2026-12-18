@@ -50,3 +50,10 @@ Cumul propre à DR : 92 repères, 25 ateliers, 13 tableaux, hors panneaux compar
 Sources : Deleuze, PUF 1968, p. 96–168, https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf (pagination PDF +4). OCR complémentaire contrôlé, notamment p. 100, 104–115, 123–126, 128–151 et 154–168 : https://pdfcoffee.com/deleuzedifferenceetrptition-pdf-free.html (bruit OCR ; repères imprimés vérifiés). 
 
 Prochaine étape V10.209 : chapitre III, L’image de la pensée. Reprendre en particulier la structure explicite des huit postulats ; distinguer la critique des présupposés, le sens commun, la récognition, la représentation, l’erreur, la proposition, les problèmes et leurs solutions, l’apprentissage et le savoir. Ne pas substituer une synthèse thématique au développement effectif.
+
+
+### V10.208a — Raccords transversaux complémentaires
+
+La PR #148 (V10.208) est confirmée fusionnée après quatre workflows réussis, commit 57a2e754d26edc052e5b46b15cbd8018b4b312b4. Une seconde lecture de passages structurants a repéré des raccords complémentaires qui manquaient dans le panneau II : 5 auteurs (Hölderlin, Beckett, Blanchot, Lévi-Strauss, Platon), 2 routes (genèse et différence), 1 interlude (structuralisme) et 5 œuvres (Empirisme et subjectivité, Le Bergsonisme, Nietzsche et la philosophie, La philosophie critique de Kant, Logique du sens). Ces 13 raccords s’ajoutent aux 16 existants, sans les remplacer. Quatre groupes repliables distinguent auteurs, œuvres, routes et interludes. Les 45 repères, 11 ateliers et 7 tableaux de la V10.208 sont inchangés ; aucune nouvelle lecture intégrale des corpus reliés n’est revendiquée. Le glossaire existant et les deux nouveaux contextes DR restent inchangés. Prochaine étape : chapitre III en V10.209.
+
+Simulation de la couche pédagogique (147 métadonnées et guide DR réels, corps des autres dossiers simulés) : 14 dossiers modifiés, aucune erreur simulée, 29 liens répartis dans 4 groupes, 45 repères et 11 ateliers préservés, glossaire identique. Syntaxe JS et test valide ; exécution réelle des workflows à confirmer.
