@@ -24747,24 +24747,182 @@
     ['Systèmes différentiels, séries et simulacres',38,45]
   ];
   const drTwoLinks=[
-    ['author-hume','Hume','La contraction des occurrences et l’attente ouvrent la théorie de la première synthèse passive ; Deleuze étend ce problème au-delà de la psychologie empiriste.','96–103'],
-    ['author-tarde','Tarde','Les formes répétitives transforment la différence d’un ordre à un autre ; ce raccord concerne la lecture de Tarde par Deleuze.','104'],
-    ['author-bergson','Bergson','La seconde synthèse reprend les paradoxes du passé pur et les niveaux de contraction de Matière et mémoire III. La troisième synthèse ne s’y réduit pas.','108–115'],
-    ['author-proust','Proust','La réminiscence et la résonance des séries éclairent la différence entre la représentation d’un ancien présent et le passé pur, puis leur dépassement dans l’œuvre.','115, 160'],
-    ['author-kant','Kant','Le Je déterminant et le Moi réceptif ne se rejoignent qu’à travers la forme du temps ; Deleuze radicalise la fissure kantienne.','116–120'],
-    ['author-nietzsche','Nietzsche','L’éternel retour comme avenir concerne le nouveau produit et ne se ramène pas au recommencement du cycle.','121–126'],
-    ['author-marx','Marx','La note sur la répétition historique examine comment une reprise devient condition de l’action, et non simple ressemblance reconstruite après les faits.','123–124'],
-    ['author-kierkegaard','Kierkegaard','La critique de l’habitude et de la mémoire prépare une répétition tournée vers l’avenir, mais l’horizon religieux reste distinct de celui de Nietzsche.','126–127'],
-    ['author-peguy','Péguy','Deleuze rapproche Péguy de Kierkegaard dans leur recherche d’une répétition irréductible à l’habitude et à la mémoire.','126–127'],
-    ['author-freud','Freud','Les trois synthèses sont reprises à partir de la liaison, de l’objet virtuel, de la répétition et de la pulsion de mort. Cette reconstruction philosophique ne vaut pas validation clinique.','128–151'],
-    ['author-lacan','Lacan','La lecture de la lettre volée sert à distinguer le déplacement constitutif de l’objet virtuel d’une identité matérielle fixe.','134–139'],
-    ['author-joyce','Joyce','Les séries divergentes et les mots-valises éclairent la coexistence et la communication de séries dans un système problématique.','161–162'],
-    ['work-proust','Proust et les signes','La mémoire involontaire et la résonance engagent une comparaison avec les machines littéraires du dossier Proust, à reprendre dans le texte original du commentaire.','115, 160'],
-    ['route-time','Temps','L’habitude, le passé pur et la forme vide du temps ont chacun une fonction différente ; leur relation est génétique plutôt que chronologique.','96–128'],
-    ['route-subject','Sujet → impersonnel / préindividuel','Les moi locaux de l’habitude, le Je fêlé et les sujets larvaires de systèmes intensifs déplacent la présupposition d’un sujet déjà unifié.','100–103, 117, 156'],
-    ['interlude-psy','Psychanalyse','Deleuze transforme le schéma psychanalytique de la répétition par les trois synthèses, les séries et le caractère problématique de l’inconscient.','128–151']
-  ];
-  function drChapterTwoPanel(){
+  [
+    "author-hume",
+    "Hume",
+    "La contraction des occurrences et l’attente ouvrent la théorie de la première synthèse passive ; Deleuze étend ce problème au-delà de la psychologie empiriste.",
+    "96–103"
+  ],
+  [
+    "author-tarde",
+    "Tarde",
+    "Les formes répétitives transforment la différence d’un ordre à un autre ; ce raccord concerne la lecture de Tarde par Deleuze.",
+    "104"
+  ],
+  [
+    "author-bergson",
+    "Bergson",
+    "La seconde synthèse reprend les paradoxes du passé pur et les niveaux de contraction de Matière et mémoire III. La troisième synthèse ne s’y réduit pas.",
+    "108–115"
+  ],
+  [
+    "author-proust",
+    "Proust",
+    "La réminiscence et la résonance des séries éclairent la différence entre la représentation d’un ancien présent et le passé pur, puis leur dépassement dans l’œuvre.",
+    "115, 160"
+  ],
+  [
+    "author-kant",
+    "Kant",
+    "Le Je déterminant et le Moi réceptif ne se rejoignent qu’à travers la forme du temps ; Deleuze radicalise la fissure kantienne.",
+    "116–120"
+  ],
+  [
+    "author-nietzsche",
+    "Nietzsche",
+    "L’éternel retour comme avenir concerne le nouveau produit et ne se ramène pas au recommencement du cycle.",
+    "121–126"
+  ],
+  [
+    "author-marx",
+    "Marx",
+    "La note sur la répétition historique examine comment une reprise devient condition de l’action, et non simple ressemblance reconstruite après les faits.",
+    "123–124"
+  ],
+  [
+    "author-kierkegaard",
+    "Kierkegaard",
+    "La critique de l’habitude et de la mémoire prépare une répétition tournée vers l’avenir, mais l’horizon religieux reste distinct de celui de Nietzsche.",
+    "126–127"
+  ],
+  [
+    "author-peguy",
+    "Péguy",
+    "Deleuze rapproche Péguy de Kierkegaard dans leur recherche d’une répétition irréductible à l’habitude et à la mémoire.",
+    "126–127"
+  ],
+  [
+    "author-freud",
+    "Freud",
+    "Les trois synthèses sont reprises à partir de la liaison, de l’objet virtuel, de la répétition et de la pulsion de mort. Cette reconstruction philosophique ne vaut pas validation clinique.",
+    "128–151"
+  ],
+  [
+    "author-lacan",
+    "Lacan",
+    "La lecture de la lettre volée sert à distinguer le déplacement constitutif de l’objet virtuel d’une identité matérielle fixe.",
+    "134–139"
+  ],
+  [
+    "author-joyce",
+    "Joyce",
+    "Les séries divergentes et les mots-valises éclairent la coexistence et la communication de séries dans un système problématique.",
+    "161–162"
+  ],
+  [
+    "author-holderlin",
+    "Hölderlin",
+    "La césure et la distribution du temps tragique permettent de penser avant, transformation et avenir irréductible au héros.",
+    "120–123"
+  ],
+  [
+    "author-beckett",
+    "Beckett",
+    "La pluralité des contractions constitutives est rapprochée de la fatigue et des inventaires de propriétés chez Beckett.",
+    "107"
+  ],
+  [
+    "author-blanchot",
+    "Blanchot",
+    "Deleuze confronte la disparition personnelle à une dimension impersonnelle de la mort pour remanier le concept freudien ; il s’agit de philosophie et de littérature.",
+    "148–150"
+  ],
+  [
+    "author-levi-strauss",
+    "Lévi-Strauss",
+    "Le rapport de différences entre deux séries permet d’interroger le primat traditionnel de la ressemblance.",
+    "153–154"
+  ],
+  [
+    "author-platon",
+    "Platon",
+    "Le simulacre achève ici une critique du privilège de l’identité du modèle déjà engagée au chapitre I.",
+    "165–168"
+  ],
+  [
+    "work-proust",
+    "Proust et les signes",
+    "La mémoire involontaire et la résonance engagent une comparaison avec les machines littéraires du dossier Proust, à reprendre dans le texte original du commentaire.",
+    "115, 160"
+  ],
+  [
+    "work-es",
+    "Empirisme et subjectivité",
+    "Comparer la constitution du sujet croyant dans le commentaire de Hume avec la première synthèse de DR, dont la portée ontologique est plus large.",
+    "96–107"
+  ],
+  [
+    "work-bergson",
+    "Le Bergsonisme",
+    "Comparer le passé pur et la différence des architectures des paradoxes grâce au panneau Bergson déjà présent.",
+    "108–115"
+  ],
+  [
+    "work-nietzsche",
+    "Nietzsche et la philosophie",
+    "Le retour comme affirmation et sélection est réarticulé à la troisième synthèse temporelle ; il faut distinguer les deux constructions argumentatives.",
+    "124–125, 165"
+  ],
+  [
+    "work-kant",
+    "La philosophie critique de Kant",
+    "Le rapport entre détermination, déterminable et temps est déplacé dans DR : ne pas confondre synthèse active kantienne et synthèses passives deleuziennes.",
+    "116–119"
+  ],
+  [
+    "work-lds",
+    "Logique du sens",
+    "Les séries, le déplacement de l’objet = x et le simulacre préparent une comparaison avec les problèmes du sens ; ceci est un raccord inter-œuvres et non une lecture suivie du livre de 1969.",
+    "153–168"
+  ],
+  [
+    "route-time",
+    "Temps",
+    "L’habitude, le passé pur et la forme vide du temps ont chacun une fonction différente ; leur relation est génétique plutôt que chronologique.",
+    "96–128"
+  ],
+  [
+    "route-subject",
+    "Sujet → impersonnel / préindividuel",
+    "Les moi locaux de l’habitude, le Je fêlé et les sujets larvaires de systèmes intensifs déplacent la présupposition d’un sujet déjà unifié.",
+    "100–103, 117, 156"
+  ],
+  [
+    "interlude-psy",
+    "Psychanalyse",
+    "Deleuze transforme le schéma psychanalytique de la répétition par les trois synthèses, les séries et le caractère problématique de l’inconscient.",
+    "128–151"
+  ],
+  [
+    "route-transc-genesis",
+    "Route · genèse",
+    "L’ordre de l’explication va des opérations constitutives vers leurs résultats représentables.",
+    "96–107, 155–157"
+  ],
+  [
+    "route-difference",
+    "Route · différence",
+    "La relation de différences à d’autres différences produit les identités apparentes ; elle prolonge le chapitre I.",
+    "153–168"
+  ],
+  [
+    "interlude-struct",
+    "Interlude · structuralisme",
+    "Le déplacement de l’objet et les séries différentielles éclairent ce que Deleuze reprend et transforme dans l’analyse structurale.",
+    "139, 153–157"
+  ]
+];
+    function drChapterTwoPanel(){
     const unit=r=>'<details class="a1kant-extra" data-a1-dr-two-unit="'+r[0]+'"><summary>II.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
     const map=drOneTable('Trois synthèses du temps',['Synthèse','Opération','Fonction du temps','Limite à penser'],[
       ['Habitus','Contraction des occurrences successives.','Présent vivant : retient et attend.','Pourquoi le présent passe-t-il ?'],
@@ -24804,7 +24962,7 @@
       ['Simulacre','Système construit sur disparité interne.','L’apparence de copie ne constitue plus son principe.']
     ]);
     const extras=[active,past,caes,freud,repeat,systems];
-    return '<section class="section-card" id="a1-dr-two" data-a1-dr-two><h3>Chapitre II — La répétition pour elle-même</h3><p class="bodytext">Comment la répétition constitue-t-elle une différence et la temporalité elle-même ? Deleuze élabore d’abord trois synthèses du temps, les reprend dans sa confrontation à Freud, puis construit les systèmes différentiels dans lesquels les séries entrent en communication et produisent leurs effets.</p><p class="bodytext">PUF, 1968, p. 96–168 : 45 repères de passages structurants, répartis en six mouvements pédagogiques Atlas. Les trois synthèses sont des distinctions de Deleuze ; les exemples et le découpage en repères ne sont pas les sous-titres du livre. Les développements métapsychologiques constituent une lecture philosophique et historique, non des conseils de soin ni des résultats expérimentaux.</p>'+map+'<p class="bodytext">La confrontation approfondie avec Bergson reste indépendante : '+drJump('[data-a1-bergson-dr-time]','Comparer Matière et mémoire et la seconde synthèse')+'</p><div class="a1matrix-links">'+drTwoGroups.map((r,i)=>drJump('#a1-dr-two-part-'+(i+1),r[0])).join('')+'</div>'+drTwoGroups.map((r,i)=>'<div id="a1-dr-two-part-'+(i+1)+'" data-a1-dr-two-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drTwoUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drTwoLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-two-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition ; ils distinguent cette lecture de celle des textes propres aux auteurs concernés.</p><div class="a1matrix-links">'+drTwoLinks.filter(r=>PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-two-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div><h4>Glossaire ciblé</h4><div class="a1matrix-links">'+['Synthèse passive','Passé pur','Forme vide du temps','Objet virtuel','Sombre précurseur','Résonance','Répétition-lien / répétition-gomme'].map(n=>bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+    return '<section class="section-card" id="a1-dr-two" data-a1-dr-two><h3>Chapitre II — La répétition pour elle-même</h3><p class="bodytext">Comment la répétition constitue-t-elle une différence et la temporalité elle-même ? Deleuze élabore d’abord trois synthèses du temps, les reprend dans sa confrontation à Freud, puis construit les systèmes différentiels dans lesquels les séries entrent en communication et produisent leurs effets.</p><p class="bodytext">PUF, 1968, p. 96–168 : 45 repères de passages structurants, répartis en six mouvements pédagogiques Atlas. Les trois synthèses sont des distinctions de Deleuze ; les exemples et le découpage en repères ne sont pas les sous-titres du livre. Les développements métapsychologiques constituent une lecture philosophique et historique, non des conseils de soin ni des résultats expérimentaux.</p>'+map+'<p class="bodytext">La confrontation approfondie avec Bergson reste indépendante : '+drJump('[data-a1-bergson-dr-time]','Comparer Matière et mémoire et la seconde synthèse')+'</p><div class="a1matrix-links">'+drTwoGroups.map((r,i)=>drJump('#a1-dr-two-part-'+(i+1),r[0])).join('')+'</div>'+drTwoGroups.map((r,i)=>'<div id="a1-dr-two-part-'+(i+1)+'" data-a1-dr-two-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drTwoUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drTwoLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-two-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Confrontations et routes</h4><p class="bodytext">Les raccords signalent les passages précis de Différence et répétition ; ils distinguent cette lecture de celle des textes propres aux auteurs concernés.</p>'+[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-two-link-group="'+prefix+'"><summary>'+label+' · '+drTwoLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drTwoLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-two-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+['Synthèse passive','Passé pur','Forme vide du temps','Objet virtuel','Sombre précurseur','Résonance','Répétition-lien / répétition-gomme'].map(n=>bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)).join('')+'</div><p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
   }
   function reviseDRChapterTwo(page,html){
     const r=drTwoLinks.find(r=>r[0]===page);
