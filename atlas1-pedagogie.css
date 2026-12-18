@@ -241,3 +241,18 @@
 #a1-lds-preface .a1kant-extra>summary{cursor:pointer;min-height:44px;padding:10px 12px;font:600 14px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
 #a1-lds-preface .a1kant-extra>.bodytext{padding:0 12px 10px}
 #a1-lds-preface .a1kant-extra>summary:focus-visible{outline:2px solid #346875;outline-offset:2px}
+
+/* V10.215 · lecture de Logique du sens : garder les arguments et les tableaux lisibles sur mobile. */
+.lds-depth-panel,.lds-depth-panel [id],[data-a1-lds-backlink]{scroll-margin-top:94px}
+.lds-depth-panel .lds-depth-units{display:grid;gap:8px;margin:12px 0}
+.lds-depth-panel .lds-depth-source{font:600 .85rem system-ui,sans-serif;color:var(--blue,#263f4a);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.lds-depth-table{margin:18px 0;min-width:0}
+.lds-depth-table-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--line,#d7ccba);border-radius:8px}
+.lds-depth-table table{width:100%;min-width:510px;border-collapse:collapse;font: .88rem/1.5 system-ui,sans-serif}
+.lds-depth-table :is(th,td){text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--softline,#e6ddcf);overflow-wrap:anywhere}
+.lds-depth-table thead th{background:var(--paper3,#efe7d9);color:var(--ink,#20282c)}
+.lds-depth-table tbody th{width:22%;font-weight:600}
+.lds-depth-relation{border-top:1px solid var(--softline,#e6ddcf);padding:11px 0;min-width:0}
+.lds-depth-reference{color:var(--muted,#6c7272);font: .84rem system-ui,sans-serif;white-space:nowrap}
+.lds-depth-panel :is(button,a,summary):focus-visible,[data-a1-lds-backlink] button:focus-visible{outline:2px solid #b28743;outline-offset:3px}
+@media(max-width:480px){.lds-depth-panel .a1matrix-links{flex-wrap:wrap}.lds-depth-table table{min-width:480px}}
