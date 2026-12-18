@@ -1,6 +1,19 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
-## État documentaire et éditorial
+
+## Point de reprise du 19 décembre — V10.215 candidate
+V10.214 validée : PR #155 fusionnée, main 4d0357d028fc5a03fe51b4afaca8d7502459306a. Quatre workflows réussis : 50410137647, 50410137706, 50410137616, 50410137679. Publication Pages de cette version non vérifiée durant cette reprise.
+ 
+Lecture des deux premières séries de LDS à partir du témoin Minuit 1969, p. 9–21 (consultation du texte numérisé et contrôles croisés avec le sommaire). Lecture suivie structurante, pas collation lettre à lettre. Les repères et les ateliers constituent des reconstructions éditoriales d'Atlas, non des citations.
+
+- Série 1, p. 9–12 : 8 repères, 3 exercices corrigés, 1 tableau. Distinction devenir/états mesurés, double direction, Philèbe et Parménide, copie/simulacre, identité infinie, nom propre, bon sens/sens commun. Raccords vers les dossiers Platon et Carroll, DR, routes sujet et image de la pensée.
+- Série 2, p. 13–21 : 14 repères, 3 exercices, 2 tableaux. Corps et effets incorporels, statut et temporalité de l'événement, causalité et quasi-causalité, comparaison avec Épicure et Lucrèce, déplacement du platonisme, dialectique, sorite, passage à la surface chez Carroll, Sylvie et Bruno. Distinction entre stoïcisme historique (temps, lieu, vide, lekta) et construction deleuzienne, cf. https://plato.stanford.edu/entries/stoicism/ ; ne pas assimiler liberté à absence de causes. Les caractérisations littéraires des enfants par genre p.20 ne valent pas une psychologie générale.
+- 15 raccords réciproques vers 12 dossiers (six auteurs, une œuvre, quatre routes, un interlude). 12 contextes de glossaire enrichis/créés, lien de retour à la série ; autres contextes conservés. Les liens ne valent pas une nouvelle collation de ces auteurs et œuvres.
+- Les cartes-mères DR et LDS, les 34 cartes des séries, l'avant-propos, les cinq appendices et les 349 blocs DR sont conservés.
+- Simulation incrémentale : 147 rendus de métadonnées du contrôle précédent (guides DR/LDS extraits, autres corps simulés) avec les nouvelles fonctions de rendu et de raccord ; 13 dossiers changent, 22 repères, 6 ateliers, 3 tableaux, 15 liens aller et 15 retours, aucune cible locale/réciproque manquante ni ID dupliqué. Les 22 renvois couvrent les pages 9 à 21 avec le calcul des cahiers PDF. Syntaxe des scripts et du test vérifiée. Le test Playwright de la candidate et la fusion restent à vérifier ; pas de test Safari ni lecteur novice réel.
+- Prochaine reprise : séries 3–4, p. 22–40 (proposition et dualités), éventuellement 5–6 selon profondeur disponible. Examiner le rapport entre désignation, manifestation, signification et sens, leur circularité et l'exprimable. Préserver les différences avec Frege, Husserl, Russell et les Stoïciens. Ne pas traiter les 32 séries restantes comme déjà rénovées.
+
+## État documentaire et éditorial — ouverture V10.214
 Gilles Deleuze, *Logique du sens*, Minuit, 1969. Témoin numérisé : https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf . Avant-propos p. 7–8, sommaire p. 387–392. Contrôle du plan et des intitulés par le sommaire imprimé. Les liens ouvrent le cahier de deux pages (indice PDF = partie entière de p/2), contrôlé par sondage : p. 7, 9, 13, 387 ; la totalité des cibles n'a pas été examinée visuellement.
 
 - Conservation du guide ancien et de sa carte LOCK ; correction des titres et ajout des pages dans les 34 cartes existantes.
