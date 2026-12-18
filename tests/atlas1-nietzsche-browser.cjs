@@ -2538,6 +2538,44 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     assert.ok(await page.evaluate(r=>current().split('/')[0]===r,route));
   }
+  // V10.214 : corrections du guide DR et ouverture du plan paginé de Logique du sens.
+  {
+    await page.evaluate(()=>go('work-dr'));
+    const same=page.locator('.dr-depth-card').filter({hasText:'Les trois sens du « Même »'});
+    await same.waitFor();
+    assert.match(await same.innerText(),/Illusion :/);
+    assert.match(await same.innerText(),/Erreur de la représentation :/);
+    assert.match(await same.innerText(),/projetés rétrospectivement/);
+    assert.match(await page.evaluate(()=>GLOSS_CONTEXTS['Passé pur']['Différence et répétition'].hook),/distinct d’un ancien présent/);
+    assert.match(await page.evaluate(()=>GLOSS_CONTEXTS['Synthèse passive']['Différence et répétition'].hook),/synthèse du passé pur/);
+    await page.evaluate(()=>go('work-lds'));
+    const preface=page.locator('[data-a1-lds-preface]');
+    await preface.waitFor();
+    assert.equal(await page.locator('#a1-lock-work-lds tbody tr').count(),8);
+    assert.equal(await preface.locator('[data-a1-lds-preface-unit]').count(),5);
+    assert.equal(await preface.locator('[data-a1-lds-preface-lab]').count(),1);
+    assert.equal(await page.locator('[data-a1-lds-series]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-block]').count(),7);
+    assert.equal(await page.locator('[data-a1-lds-appendix]').count(),5);
+    assert.equal(await page.locator('.lds-source-link').count(),44);
+    const pages=[9,13,22,36,41,50,57,63,67,74,83,92,101,115,122,133,142,152,159,167,175,180,190,198,208,212,217,228,236,245,253,261,268,279];
+    const published=await page.locator('[data-a1-lds-series]').evaluateAll(nodes=>nodes.map(el=>[+el.dataset.a1LdsSeries,+el.dataset.a1LdsPage,el.querySelector('a.lds-source-link').getAttribute('href')]));
+    assert.deepEqual(published,pages.map((p,i)=>[i+1,p,'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page='+Math.floor(p/2)]));
+    assert.deepEqual(await page.locator('[data-a1-lds-appendix]').evaluateAll(nodes=>nodes.map(e=>Number(e.dataset.a1LdsPage))),[292,307,325,350,373]);
+    assert.match(await page.locator('[data-a1-lds-series="7"] h4').innerText(),/mots ésotériques/);
+    await preface.locator('[data-a1-lds-preface-unit="2"] > summary').click();
+    assert.match(await preface.locator('[data-a1-lds-preface-unit="2"]').innerText(),/non-sens/);
+    assert.equal(await preface.locator('[data-a1-lds-preface-unit="2"] a').getAttribute('href'),'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=3');
+    await preface.getByRole('button',{name:'Lire les premières séries'}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-block-1');
+    await preface.getByRole('button',{name:'Retrouver les appendices'}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-appendices');
+    assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-lds-target]')].every(b=>document.getElementById(b.dataset.a1LdsTarget))));
+    const pastViewport=page.viewportSize();
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    if(pastViewport)await page.setViewportSize(pastViewport);
+  }
   // V10.99 — Corpus original distinct du dossier des commentaires.
   await page.evaluate(()=>go('author-spinoza'));
   const synth=page.locator('#a1-spinoza-synthesis');
