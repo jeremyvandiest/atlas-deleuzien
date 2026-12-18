@@ -24996,6 +24996,1026 @@
     if(!GLOSS_CONTEXTS['Répétition-lien / répétition-gomme']?.[w])addGlossContext('Répétition-lien / répétition-gomme',w,{hook:'Le chapitre II distingue trois figures : lien, tache et gomme.',definition:'La première figure évoque le renouvellement des liaisons (Habitus), la deuxième le déplacement des objets virtuels (Éros et Mnémosyne), la troisième l’effacement et la forme vide du temps (Thanatos). Deleuze les rapporte aux trois synthèses qui dépassent la simple présupposition du principe de plaisir. Ce contexte ne se confond pas avec celui du commentaire de Sacher-Masoch.',sources:'Différence et répétition, PUF 1968, chap. II, p. 150–151.'});
   }
 
+
+  // V10.209 — Chapitre III : huit postulats et genèse de l’acte de penser.
+  const drThreeUnits=[
+  [
+    1,
+    169,
+    "Le commencement philosophique",
+    "Éliminer les concepts présupposés ne suffit pas lorsqu’une philosophie conserve un accord implicite sur ce que penser, être et dire Je signifient. Deleuze distingue les prémisses explicites des évidences tacites.",
+    "Un raisonnement commence par « je pense » ; il faut encore demander ce qui est déjà compris par Je et penser.",
+    "La critique ne signifie pas que tout commencement est arbitraire."
+  ],
+  [
+    2,
+    169,
+    "Trois difficultés du commencement",
+    "Descartes écarte certaines définitions préalables, Hegel critique ce geste et Heidegger invoque une compréhension préontologique. Deleuze demande si ces points de départ maintiennent des présupposés subjectifs.",
+    "Changer le premier concept d’un système ne suffit pas si l’opération de pensée demeure tenue pour évidente.",
+    "C’est la confrontation construite par Deleuze, non une synthèse exhaustive des trois philosophes."
+  ],
+  [
+    3,
+    171,
+    "Le singulier qui ne se reconnaît pas",
+    "La figure de l’idiot qui ne partage pas les évidences communes, associée à Chestov, sert à contester le droit d’une pensée de parler au nom de tous.",
+    "Quelqu’un demande ce que signifie un mot que la discussion traite déjà comme évident.",
+    "Il ne s’agit pas d’une apologie de l’ignorance ou du refus systématique de toute raison."
+  ],
+  [
+    4,
+    171,
+    "Postulat I — pensée naturellement droite",
+    "Le présupposé de la pensée naturellement disposée au vrai se compose de deux propositions : la faculté serait bonne par nature, et celui qui l’exerce voudrait spontanément le vrai.",
+    "Un manuel présuppose qu’une fois les distractions éliminées, penser vrai va de soi.",
+    "Le postulat est une structure de légitimation, pas une enquête sur la psychologie réelle des penseurs."
+  ],
+  [
+    5,
+    172,
+    "La dimension morale de l’image",
+    "La référence à Nietzsche permet de mettre au jour la valeur accordée à l’alliance du vrai et du bien. Deleuze transforme le problème : quelles forces ou conditions produisent effectivement une pensée ?",
+    "Une conclusion exacte peut servir à confirmer sans examen un préjugé ; l’exactitude ne suffit pas à montrer que le problème a été pensé.",
+    "L’enjeu n’est pas de renoncer à la vérité mais d’examiner sa genèse."
+  ],
+  [
+    6,
+    173,
+    "Postulat II — droit et fait",
+    "Constater que nous nous trompons n’atteint pas encore le dogme selon lequel la pensée serait droite en droit. C’est la manière de constituer les conditions transcendantales qui est en question.",
+    "Un échec de raisonnement ne suffit pas à réfuter l’idée que l’erreur vient seulement de distractions extérieures.",
+    "Ne pas confondre l’objection empirique avec la critique du modèle qui rend l’expérience intelligible."
+  ],
+  [
+    7,
+    174,
+    "Le sens commun comme concordance",
+    "La concordance suppose un même objet offert à diverses facultés et leur rattachement à l’unité d’un sujet. La philosophie érige cette coordination en idéal de pensée.",
+    "Je vois une tasse, la reconnais, me souviens d’elle et la nomme : les opérations convergent.",
+    "Cette compétence quotidienne n’est pas fausse ; Deleuze conteste sa suffisance génétique."
+  ],
+  [
+    8,
+    175,
+    "Bon sens et sens commun",
+    "Le sens commun donne la forme d’identité et le bon sens répartit les contributions des facultés et qualifie l’objet dans des circonstances concrètes. Ces deux fonctions composent la doxa.",
+    "Reconnaître un outil et juger quel usage convient à cette situation mobilisent deux fonctions solidaires.",
+    "Bon sens ne désigne pas ici simplement la prudence populaire ; sens commun ne signifie pas consensus statistique."
+  ],
+  [
+    9,
+    176,
+    "Postulat III — la récognition érigée en modèle",
+    "La reconnaissance présuppose déjà un objet identifiable et une collaboration des facultés. Elle n’explique pas comment se constitue une pensée qui doit inventer ses déterminations.",
+    "Identifier une image familière n’est pas encore découvrir ce qui exige une nouvelle lecture de cette image.",
+    "Le problème est la généralisation philosophique du modèle, non la suppression de la reconnaissance."
+  ],
+  [
+    10,
+    176,
+    "Les deux limites de la récognition",
+    "Deleuze conteste à la fois son privilège spéculatif et sa fonction pratique : reconnaître les objets et les valeurs établies ne constitue pas par soi-même un acte créateur.",
+    "Un classement impeccable peut reproduire les catégories de départ et manquer le problème qui rendrait un autre classement nécessaire.",
+    "Reconnaître n’implique pas que toute reconnaissance soit conservatrice en toutes circonstances."
+  ],
+  [
+    11,
+    177,
+    "L’objection du décalque à Kant",
+    "La découverte du transcendantal est décisive, mais Deleuze reproche à Kant d’en reconstruire les synthèses à partir d’actes empiriques de reconnaissance, notamment dans l’analyse de la première édition de la Critique.",
+    "Si l’on prend une perception reconnue comme modèle, ses conditions risquent d’être définies à partir du résultat déjà constitué.",
+    "L’accusation de décalque appartient à Deleuze ; elle ne vaut pas démonstration autonome contre Kant."
+  ],
+  [
+    12,
+    178,
+    "Les ouvertures de la critique kantienne",
+    "L’illusion interne à la raison et la fracture du sujet ouvraient une voie au dépassement de l’erreur et de la bonne nature de la pensée. Selon Deleuze, les intérêts de la raison reconduisent néanmoins des formes distinctes d’accord des facultés.",
+    "Une faculté peut produire des illusions sans qu’un simple obstacle extérieur vienne perturber une opération normale.",
+    "Ne pas réduire Kant à une psychologie naïve : le diagnostic de Deleuze porte sur l’ambivalence de sa critique."
+  ],
+  [
+    13,
+    179,
+    "Postulat IV — la représentation comme élément",
+    "La représentation distribue la différence selon quatre médiations : identité conceptuelle, opposition des déterminations, analogie du jugement et ressemblance sensible. Elle suppose ainsi les coordonnées qui permettent de comparer.",
+    "Deux objets sont distingués parce qu’on les rapporte à une catégorie, un contraste ou une mesure commune.",
+    "Le chapitre I étudiait cet assujettissement ontologique ; le chapitre III en interroge le fonctionnement dans la pensée."
+  ],
+  [
+    14,
+    180,
+    "La comparaison ne constitue pas la différence",
+    "Une différence que l’on peut déjà comparer ne livre pas encore les conditions de formation des termes comparés. La représentation ne donne ainsi ni la genèse de la différence ni celle de la répétition.",
+    "Comparer deux styles de montage montre leurs contrastes ; expliquer la formation d’un style demande une autre enquête.",
+    "Les méthodes comparatives ont leur utilité sans valoir comme fondement exhaustif."
+  ],
+  [
+    15,
+    181,
+    "Le doute et la certitude ne suffisent pas",
+    "Certitude et doute peuvent tous deux rester orientés par un même idéal de reconnaissance. Une vérité disponible ne rend pas encore nécessaire l’acte qui la pense.",
+    "Connaître une règle géométrique ou douter de son application ne dit pas pourquoi s’impose un problème géométrique nouveau.",
+    "La critique ne vise ni l’exactitude d’une démonstration ni la valeur méthodique du doute."
+  ],
+  [
+    16,
+    182,
+    "Une rencontre contingente, une pensée nécessaire",
+    "La rencontre ne suppose pas que le penseur ait décidé de penser ce qu’elle lui impose. Son caractère contingent n’empêche pas la nécessité de la recherche qu’elle ouvre.",
+    "Un film réorganise soudain une perception habituelle ; le spectateur doit trouver de nouvelles catégories pour comprendre ce qu’il éprouve.",
+    "La contrainte est philosophique et involontaire : elle ne justifie ni violence réelle ni coercition pédagogique."
+  ],
+  [
+    17,
+    182,
+    "Le signe et le sentiendum",
+    "Le signe n’est pas seulement une qualité d’un objet reconnu ; il met la sensibilité au contact de sa limite propre. Deleuze distingue ce qui peut être également saisi par d’autres facultés et ce que seule la sensibilité peut éprouver dans son usage supérieur.",
+    "Un écart de rythme ou de tension fait problème avant de recevoir un nom ou une classification.",
+    "Le sentiendum n’est pas un stimulus plus intense au sens d'une quantité physique."
+  ],
+  [
+    18,
+    183,
+    "Mémoire empirique et mémorandum",
+    "Le rappel empirique retrouve quelque chose déjà rencontré. La mémoire dans son usage transcendant rencontre ce qui ne peut être repris comme une ancienne représentation disponible : une dimension du passé irréductible au rappel.",
+    "Une expérience peut déplacer ce que signifie pour nous une histoire ancienne, au-delà d’une scène remémorée.",
+    "Ne pas prendre ce vocabulaire philosophique pour une théorie clinique de la mémoire."
+  ],
+  [
+    19,
+    184,
+    "Cogitandum et discordance",
+    "La contrainte passe d’une faculté à l’autre sans que chacune appréhende une même chose sous la même forme. La pensée rencontre ainsi ce qui exige d’être pensé sans pouvoir être reconnu par avance.",
+    "Une sensation fait surgir une question ; sa reprise par la mémoire et sa formulation conceptuelle ne sont pas trois copies de la sensation.",
+    "Ce parcours ne prescrit pas une séquence cognitive universelle ni une hiérarchie psychométrique."
+  ],
+  [
+    20,
+    184,
+    "L’ambivalence platonicienne",
+    "Dans la République, certaines sensations mettent la pensée en difficulté et l’obligent à questionner. Deleuze reconnaît cette percée tout en montrant ses limites lorsque l’essence identique et le Bien gouvernent le parcours.",
+    "Une perception ambiguë déclenche une recherche, mais la recherche peut être aussitôt ramenée à un modèle idéal déjà donné.",
+    "Le geste critique de Deleuze ne se confond pas avec le propos littéral de Platon."
+  ],
+  [
+    21,
+    186,
+    "Une théorie différentielle des facultés",
+    "La discordance conduit chaque faculté vers sa limite spécifique : leur rapport est différentiel, et non simple désorganisation. Il faut étudier ces exercices selon leur condition réelle, au sein de l’expérience.",
+    "La perception, la mémoire et la conceptualisation peuvent se solliciter mutuellement sans partager un objet déjà reconnu.",
+    "Transcendant désigne ici un exercice-limite d’une faculté, pas l’accès à un monde surnaturel."
+  ],
+  [
+    22,
+    187,
+    "Le sublime kantien comme ouverture",
+    "L’analyse kantienne du sublime montre une mise en difficulté de l’imagination et une relation discordante avec la raison. Deleuze y repère une ouverture vers un autre régime de collaboration.",
+    "L’imagination peine à totaliser une grandeur, tandis qu’une exigence de la raison dépasse cette présentation.",
+    "Le sublime de Kant n’est pas en lui-même la théorie générale des facultés de DR."
+  ],
+  [
+    23,
+    188,
+    "L’intensif au départ de la pensée",
+    "Deleuze privilégie la sensibilité dans la rencontre : la différence intensive met en mouvement la recherche des conditions de ce qui arrive. L’intensité prépare ici le chapitre V.",
+    "Un contraste visuel qui déjoue une perception routinière peut rendre nécessaire l’examen de la composition.",
+    "Un choc émotionnel quelconque ne constitue pas automatiquement une pensée nouvelle."
+  ],
+  [
+    24,
+    190,
+    "Les Idées et le para-sens",
+    "Les Idées problématiques donnent les conditions d’un exercice divergent mais communicant des facultés. Elles ne constituent pas une faculté centrale qui rétablit leur accord sur un objet commun.",
+    "Le même problème de composition se manifeste par des signes sensibles et des questions qui ne coïncident pas terme à terme.",
+    "Le para-sens n’est ni le bon sens ni une communion mystique des facultés."
+  ],
+  [
+    25,
+    191,
+    "L’échange Artaud–Rivière",
+    "Rivière traite les difficultés de la pensée comme des obstacles à un pouvoir présupposé. Deleuze lit chez Artaud une difficulté qui tient à la production même de l’acte de penser.",
+    "Vouloir écrire un texte peut être moins décisif que parvenir à faire émerger ce qui, dans une expérience, requiert réellement une pensée.",
+    "Il s’agit d’une lecture philosophique des lettres, non d’un diagnostic médical ni d’une idéalisation de la souffrance."
+  ],
+  [
+    26,
+    192,
+    "Genèse contre innéité",
+    "La pensée n’est ni donnée comme faculté déjà exercée ni simplement rappelée. L’empirisme transcendantal demande à quelles conditions l’acte naît effectivement.",
+    "Réussir une formulation nouvelle requiert de transformer le problème qui rend cette formulation possible.",
+    "Créer une pensée ne veut pas dire inventer les faits ou rendre toute proposition vraie."
+  ],
+  [
+    27,
+    192,
+    "Postulat V — l’erreur comme seul négatif",
+    "Si les facultés sont naturellement coordonnées vers le vrai, le malheur de la pensée est ramené aux confusions ou erreurs accidentelles. Deleuze interroge ce cadre plutôt que l’existence réelle d’erreurs.",
+    "Prendre quelqu’un pour un autre est une erreur identifiable, mais cette confusion n’épuise pas toutes les manières de manquer un problème.",
+    "La critique ne nie pas les erreurs factuelles ni la nécessité de les corriger."
+  ],
+  [
+    28,
+    195,
+    "La variété des échecs de la pensée",
+    "Superstition, illusion interne, aliénation ou stupidité signalent des difficultés irréductibles à une proposition mal vérifiée. Deleuze réunit ici des indications de traditions distinctes.",
+    "Un raisonnement peut être cohérent et néanmoins sélectionner des questions dont les présupposés n’ont jamais été examinés.",
+    "Ne pas assimiler les théories de Spinoza, Kant, Hegel ou Schopenhauer à un concept unique."
+  ],
+  [
+    29,
+    196,
+    "La bêtise comme problème transcendantal",
+    "La bêtise est rapportée à la manière dont un individu se détermine sur un fond qu’il ne parvient pas à former. Le concept interroge une structure de pensée plutôt qu’une insuffisance individuelle.",
+    "Accumuler des informations exactes peut laisser intacte l’incapacité de former une question pertinente.",
+    "Ce n’est ni une mesure d’intelligence ni une insulte adressée à autrui."
+  ],
+  [
+    30,
+    197,
+    "Individuation et fond",
+    "Le fond intensif n’est pas un ensemble de propriétés personnelles ; l’individuation l’implique sans qu’elle se confonde avec un sujet fixe. Les facteurs d’individuation peuvent devenir des objets de pensée.",
+    "Une personne peut reprendre ce qui, dans sa manière de percevoir, constituait auparavant une limite inaperçue.",
+    "La notion de fond sera développée par le chapitre V ; elle n’est pas un substrat psychologique caché."
+  ],
+  [
+    31,
+    198,
+    "Postulat VI — primat de la désignation",
+    "La proposition peut être appréciée selon son rapport vrai ou faux à ce qu’elle désigne, mais cette appréciation ne suffit pas à constituer son sens. Deleuze distingue dimension désignative et dimension expressive.",
+    "« Le passage est ouvert » peut être vrai ou faux ; savoir quel passage et ce qu’ouvrir signifie relève déjà d’une organisation de sens.",
+    "Le sens ne remplace pas la vérification d’une proposition."
+  ],
+  [
+    32,
+    200,
+    "La condition génétique du vrai",
+    "Une condition de l’expérience réelle ne se contente pas d’autoriser logiquement la proposition. Elle explique la production de ce rapport à l’objet depuis le sens.",
+    "Une bonne question topographique détermine ce que peut désigner « le chemin le plus court », et quelles données permettent de le vérifier.",
+    "Produire la vérité n’est ni fabriquer une réalité à son gré ni confondre vérité et opinion."
+  ],
+  [
+    33,
+    201,
+    "Sens, signification et non-sens",
+    "Le sens n’est réductible ni à l’objet désigné, ni à l’expérience du locuteur, ni aux concepts généraux de la signification. L’organisation d’éléments peut produire un sens dont chaque élément n’est pas porteur à lui seul.",
+    "Des mots ordinaires composent une énigme dont la fonction ne réside dans aucun mot isolé.",
+    "Le concept de sens de DR n’est pas encore l’ensemble de la théorie de Logique du sens."
+  ],
+  [
+    34,
+    202,
+    "Prolifération et dédoublement",
+    "Si l’on traite le sens comme un nouvel énoncé qui explique le premier, on peut demander le sens de ce nouvel énoncé à l’infini. Un double neutralisé ne suffit pas non plus à en assurer la genèse.",
+    "Commenter successivement chaque phrase ne conduit pas nécessairement à la question qui donne leur sens aux phrases.",
+    "Ces paradoxes ne prouvent pas que la communication ou le langage soient impossibles."
+  ],
+  [
+    35,
+    203,
+    "Le sens dans le problème",
+    "Deleuze rattache le sens au champ complexe de problèmes et de questions auquel les propositions servent de réponses. La simple interrogation qui attend une réponse déjà connue n’épuise pas ce champ.",
+    "Demander une date est une interrogation ; chercher pourquoi une périodisation historique est pertinente engage un problème.",
+    "Le problème n’est pas un énoncé grammaticalement interrogatif par nature."
+  ],
+  [
+    36,
+    205,
+    "Postulat VII — privilège des solutions",
+    "Réduire le penser à la résolution de questions déjà formulées confie à d’autres le pouvoir de déterminer les problèmes. Deleuze restitue une autonomie à leur constitution.",
+    "Un examen évalue une réponse selon un problème posé ; une recherche doit aussi examiner la pertinence et les conditions du problème.",
+    "La capacité à résoudre un problème demeure importante : elle ne suffit pas à déterminer son statut."
+  ],
+  [
+    37,
+    207,
+    "Deux illusions du problème",
+    "La première ramène le problème à des propositions disponibles ; la seconde mesure sa vérité par une possibilité de résolution extérieure à sa constitution. Dans les deux cas, on dérive le problème du résultat.",
+    "Forcer une question nouvelle à entrer dans les catégories d’un formulaire existant peut éliminer les variables qui lui donnent sens.",
+    "Un problème difficile ou encore sans solution n’est pas nécessairement faux."
+  ],
+  [
+    38,
+    209,
+    "Vérité et fausseté des problèmes",
+    "Le problème est évalué d’après ses rapports internes, sa détermination et sa fécondité génétique. Le vrai et le faux des solutions dépendent aussi de la façon dont les conditions du problème sont déterminées.",
+    "Avant de calculer la meilleure vitesse d’un trajet, déterminer si le problème porte sur le temps, la distance, ou leur variation.",
+    "La qualité d’un problème ne se réduit ni à son intérêt personnel ni à l’efficacité commerciale d’une solution."
+  ],
+  [
+    39,
+    210,
+    "Universalité et singularités",
+    "Les Idées-problèmes réunissent des rapports et des points remarquables. Leur universalité n’efface donc pas les singularités dont la répartition oriente la genèse des solutions.",
+    "Une famille de courbes est gouvernée par des rapports généraux, mais ses points remarquables conditionnent les cas que l’on peut construire.",
+    "Il ne s’agit pas d’un exposé technique de la géométrie différentielle ; cette analogie prépare DR IV."
+  ],
+  [
+    40,
+    212,
+    "Persistance du problème dans ses solutions",
+    "Le problème est distinct de ses incarnations et cependant immanent à leurs conditions de formation. Il peut persister en plusieurs solutions produites.",
+    "La mise au point de différentes prises de vue résout chaque fois un problème de lumière et d’espace sans épuiser ses rapports.",
+    "Persister ne signifie pas qu’aucune solution ne soit satisfaisante ou qu’il faille rendre tout problème insoluble."
+  ],
+  [
+    41,
+    213,
+    "Postulat VIII — le savoir comme résultat souverain",
+    "La tradition peut reconnaître l’importance de l’apprentissage tout en le subordonnant au savoir achevé. Deleuze renverse cette priorité : les conditions de la pensée se cherchent dans le mouvement d’apprendre.",
+    "Connaître mentalement une règle d’équilibre n’est pas encore avoir acquis la manière de l’appliquer dans une situation réelle.",
+    "Le savoir n’est pas dévalorisé ; son statut de résultat n’épuise pas la genèse de la compétence."
+  ],
+  [
+    42,
+    214,
+    "Deux côtés de l’apprentissage",
+    "Apprendre consiste à investir l’objectivité d’un problème et à former les exercices des facultés qui y répondent. Le nageur constitue un rapport entre son corps et les singularités du milieu.",
+    "Acquérir un rythme de mouvement suppose de l’ajuster aux variations du milieu, pas de recopier mécaniquement un geste observé.",
+    "L’exemple est philosophique : il ne s’agit pas d’un guide de sécurité aquatique."
+  ],
+  [
+    43,
+    215,
+    "Culture et méthode",
+    "La méthode fixe une collaboration ordonnée vers des résultats ; la formation peut engager des rencontres non programmables qui transforment des facultés. Le parcours d’acquisition ne se déduit donc pas entièrement de la règle finale.",
+    "Deux apprenants découvrent la même relation mathématique par des situations différentes, même si leurs preuves finales sont comparables.",
+    "La critique du monopole de la méthode n’autorise ni brutalité pédagogique ni rejet des démarches structurées."
+  ],
+  [
+    44,
+    216,
+    "Platon, Hegel et le temps de l’apprendre",
+    "Deleuze reconnaît chez Platon et Hegel des analyses puissantes de l’apprentissage, mais critique sa soumission finale à la réminiscence ou au savoir absolu. La temporalité doit intervenir dans la constitution de la pensée elle-même.",
+    "Un résultat final ne restitue pas à lui seul les transformations nécessaires pour le rendre pensable.",
+    "Cette critique est une lecture de Deleuze ; elle ne résume pas à elle seule les philosophies de Platon et Hegel."
+  ],
+  [
+    45,
+    217,
+    "Une pensée sans image dogmatique",
+    "Les huit postulats érigent ensemble des faits représentatifs en droit de la pensée. Leur critique ouvre une conception génétique où rencontre, problème et apprentissage constituent l’acte de penser.",
+    "Au lieu de demander seulement si une réponse est correcte, on demande quel problème l’a rendue possible et comment sa recherche a transformé les conditions de pensée.",
+    "La pensée sans Image n’interdit ni les images mentales ni les supports visuels ; elle conteste le modèle dogmatique. Le chapitre IV précisera le statut de l’Idée-problème."
+  ]
+];
+  const drThreeGroups=[
+  [
+    "I — Le principe de la pensée naturelle",
+    1,
+    5
+  ],
+  [
+    "II — L’idéal du sens commun",
+    6,
+    8
+  ],
+  [
+    "III — Le modèle de récognition",
+    9,
+    12
+  ],
+  [
+    "IV — L’élément de la représentation et les facultés",
+    13,
+    26
+  ],
+  [
+    "V — Le négatif de l’erreur",
+    27,
+    30
+  ],
+  [
+    "VI — La proposition et le sens",
+    31,
+    35
+  ],
+  [
+    "VII — La modalité des solutions",
+    36,
+    40
+  ],
+  [
+    "VIII — Le savoir et l’apprentissage",
+    41,
+    45
+  ]
+];
+  const drThreeLabs=[
+  [
+    "Détecter un présupposé",
+    "Une définition de la pensée commence par « le sujet reconnaît un objet ». Que présuppose-t-elle ?",
+    "Elle suppose que l'identité de l'objet, son identifiabilité et l'unité du sujet sont déjà disponibles. Deleuze demande comment se constituent ces conditions et si elles épuisent la pensée."
+  ],
+  [
+    "Le droit n'est pas le fait",
+    "On objecte au premier postulat que les êtres humains se trompent souvent. Pourquoi cette objection ne suffit-elle pas ?",
+    "Le postulat concerne le droit supposé de la pensée, pas sa fiabilité empirique. Il faut donc interroger le modèle transcendantal lui-même, et non seulement multiplier les contre-exemples."
+  ],
+  [
+    "Deux sens du sens",
+    "Je reconnais un fruit comme une pomme et décide qu'il est mûr à partir de sa couleur, de sa texture et de son odeur. Comment distinguer les deux fonctions ?",
+    "Le sens commun donne la forme de l'objet identique reconnu par les facultés. Le bon sens distribue leurs contributions et détermine la qualification dans la situation concrète. La distinction appartient à la reconstruction de Deleuze."
+  ],
+  [
+    "Reconnaître ou rencontrer",
+    "Pourquoi la perception habituelle d'une table ne constitue-t-elle pas, à elle seule, le modèle de la pensée ?",
+    "L'identification présuppose un objet et des règles déjà disponibles. Une rencontre, au sens de Deleuze, rend nécessaire la détermination d'un problème inédit et engage la genèse de l'acte de penser."
+  ],
+  [
+    "Discordance sans chaos",
+    "Comment des facultés peuvent-elles communiquer si elles n'ont plus pour principe le même objet reconnu ?",
+    "La contrainte se transmet par un problème qui déplace chaque faculté vers sa limite propre. Leur différence de fonction constitue la communication : elles ne sont ni identiques ni isolées."
+  ],
+  [
+    "Lire Artaud",
+    "En quoi la conception de la difficulté d'écrire chez Rivière diffère-t-elle de celle que Deleuze retient chez Artaud ?",
+    "Rivière suppose la pensée déjà disponible et envisage des obstacles à son accomplissement. Deleuze lit chez Artaud une difficulté qui porte sur la naissance même de l'acte. Il ne faut pas transformer cette lecture en diagnostic."
+  ],
+  [
+    "Erreur ou bêtise",
+    "Une réponse est vérifiable et exacte, mais elle résout une question dont les présupposés sont absurdes. Que manque-t-il ?",
+    "L'exactitude n'épuise pas le rapport au problème. Le négatif de la pensée peut affecter les conditions selon lesquelles on forme les questions, plutôt que seulement les réponses. La bêtise est ici un concept et non une étiquette personnelle."
+  ],
+  [
+    "Sens et vérité",
+    "« Cette route est la meilleure » : que faut-il déterminer avant de pouvoir vérifier la proposition ?",
+    "Le problème qui donne sens à la comparaison : meilleure pour la durée, la fatigue, la distance, ou une autre exigence ? La détermination des critères conditionne ce qui sera vérifiable. Elle n'abolit pas la vérification des faits."
+  ],
+  [
+    "Un faux problème",
+    "Une entreprise veut optimiser un processus en accélérant chaque opération isolée, sans mesurer les attentes entre opérations. Comment déplacer le problème ?",
+    "Étudier d’abord les rapports entre opérations et les contraintes de l’ensemble. Le problème initial présupposait que chaque vitesse locale déterminait directement la performance globale. La solution pertinente dépend d'une détermination interne plus riche."
+  ],
+  [
+    "Apprendre à monter",
+    "Pourquoi recopier la durée des plans d'un montage ne garantit-il pas qu'on ait compris sa construction ?",
+    "L'apprentissage implique de pénétrer les rapports de rythme, d'espace et de sens auxquels ces durées répondent. La règle observée constitue un résultat ; elle ne remplace pas l'exploration du champ problématique."
+  ],
+  [
+    "Lien entre les trois chapitres",
+    "Comment les deux premiers chapitres préparent-ils la critique de la pensée représentative ?",
+    "I montre la subordination de la différence à des médiations identitaires ; II dégage des synthèses dont dérivent identités et sujets ; III déplace l'explication vers la rencontre et les conditions génétiques de ce qui pense. Le chapitre IV précisera l'Idée comme problème."
+  ]
+];
+  const drThreeTables=[
+  [
+    "Les huit postulats — récapitulation de Deleuze p. 216–217, reformulée",
+    [
+      "Postulat",
+      "Présupposé contesté",
+      "Déplacement génétique"
+    ],
+    [
+      [
+        "I · Principe",
+        "Disposition naturelle au vrai et bonne volonté.",
+        "Interroger ce qui fait naître l’acte de penser."
+      ],
+      [
+        "II · Idéal",
+        "Concordance des facultés et répartition de leurs apports.",
+        "Distinguer un accord présupposé de la rencontre qui transforme les facultés."
+      ],
+      [
+        "III · Modèle",
+        "Reconnaître le même objet ; traiter les confusions comme accidents.",
+        "Ne pas constituer le transcendantal à partir de la reconnaissance ordinaire."
+      ],
+      [
+        "IV · Élément",
+        "Différence ramenée aux médiations du même, du semblable, de l’opposé et de l’analogue.",
+        "Penser les rapports différentiels et l’exercice discordant des facultés."
+      ],
+      [
+        "V · Négatif",
+        "L’erreur résume les échecs de la pensée et vient de l’extérieur.",
+        "Interroger aussi les structures internes qui rendent une pensée incapable de former son problème."
+      ],
+      [
+        "VI · Fonction logique",
+        "Privilège du rapport désignatif ; sens réduit à un double de la proposition.",
+        "Distinguer le sens génétique et l’évaluation de la proposition."
+      ],
+      [
+        "VII · Modalité",
+        "Problèmes reconstruits depuis les propositions ou leur résolubilité.",
+        "Constituer et déterminer les problèmes à partir de leurs rapports internes."
+      ],
+      [
+        "VIII · Résultat",
+        "Apprendre subordonné au savoir ; la culture à la méthode.",
+        "Faire de l’apprentissage un lieu privilégié des conditions de la pensée."
+      ]
+    ]
+  ],
+  [
+    "Doxa : articuler les deux fonctions — p. 174–175",
+    [
+      "Fonction",
+      "Rôle",
+      "Limite"
+    ],
+    [
+      [
+        "Sens commun",
+        "Identité de l’objet et concordance des facultés.",
+        "Le même est traité comme point de départ."
+      ],
+      [
+        "Bon sens",
+        "Répartition et qualification dans un cas concret.",
+        "La règle de partage n’explique pas sa propre formation."
+      ],
+      [
+        "Récognition",
+        "Exercice coordonné sur un objet déjà reconnu.",
+        "L’identification ne suffit pas à produire une pensée nouvelle."
+      ]
+    ]
+  ],
+  [
+    "D’une faculté à l’autre — p. 182–188",
+    [
+      "Faculté",
+      "Objet-limite",
+      "Écart avec l’usage ordinaire"
+    ],
+    [
+      [
+        "Sensibilité",
+        "Sentiendum · ce que seule la sensibilité rencontre.",
+        "Non une qualité identifiée d’avance."
+      ],
+      [
+        "Imagination",
+        "Phantasteon · disparate du fantasme.",
+        "Non une image que l’on pourrait simplement reproduire."
+      ],
+      [
+        "Mémoire",
+        "Memorandum · dimension immémoriale.",
+        "Non un souvenir préalablement représenté."
+      ],
+      [
+        "Pensée",
+        "Cogitandum · ce qui demande effectivement d’être pensé.",
+        "Non une idée déjà disponible dont il suffirait de disposer."
+      ]
+    ]
+  ],
+  [
+    "Les négatifs de la pensée — p. 192–198",
+    [
+      "Type d’échec",
+      "Ce qui est en cause",
+      "Précaution"
+    ],
+    [
+      [
+        "Erreur",
+        "Une confusion ou une proposition fausse.",
+        "Elle existe réellement, sans épuiser le négatif."
+      ],
+      [
+        "Illusion interne",
+        "Une difficulté engendrée par l’exercice même de la raison.",
+        "Le rapprochement de Kant est partiel."
+      ],
+      [
+        "Bêtise",
+        "Rapport entre individuation, fond et formation du problème.",
+        "Ne pas étiqueter les individus ni produire un diagnostic."
+      ]
+    ]
+  ],
+  [
+    "La vérité : deux plans à distinguer — p. 198–205",
+    [
+      "Plan",
+      "Opération",
+      "Dépendance"
+    ],
+    [
+      [
+        "Désignation",
+        "Évaluer le rapport d’une proposition à ce dont elle parle.",
+        "Le vrai ou le faux de la réponse n’est pas arbitraire."
+      ],
+      [
+        "Sens",
+        "Constituer le problème et les rapports qui rendent la désignation possible.",
+        "Ne se réduit pas à une définition ou à un second énoncé."
+      ],
+      [
+        "Genèse",
+        "Déterminer les conditions de l’expérience réelle.",
+        "La vérité d’une solution dépend aussi des conditions du problème."
+      ]
+    ]
+  ],
+  [
+    "Problème, symbolisation et solution — p. 205–213",
+    [
+      "Niveau",
+      "Fonction",
+      "Distinction"
+    ],
+    [
+      [
+        "Idée-problème",
+        "Rapports différentiels et singularités.",
+        "Ne se réduit pas à l’ignorance d’un sujet."
+      ],
+      [
+        "Champ symbolique",
+        "Exprime et explore les conditions internes.",
+        "Ne doit pas enfermer le problème dans des propositions déjà disponibles."
+      ],
+      [
+        "Solutions",
+        "Incarnent des cas déterminés du problème.",
+        "Ne constituent pas à elles seules la raison du problème."
+      ]
+    ]
+  ],
+  [
+    "Apprentissage et savoir — p. 213–217",
+    [
+      "Régime",
+      "Fonction",
+      "Précaution"
+    ],
+    [
+      [
+        "Apprendre",
+        "Investir le champ problématique et transformer l’exercice des facultés.",
+        "Ne se déduit pas de la règle finale."
+      ],
+      [
+        "Savoir",
+        "Posséder une règle ou une solution formulable.",
+        "N’est pas inutile ; il est un résultat dont il faut expliquer la genèse."
+      ],
+      [
+        "Méthode / culture",
+        "Coordination selon la règle / formation par les rencontres.",
+        "La critique de la méthode exclusive ne recommande pas la coercition."
+      ]
+    ]
+  ]
+];
+  const drThreeLinks=[
+  [
+    "author-descartes",
+    "Descartes",
+    "Le chapitre distingue les présupposés explicites des évidences implicites du Cogito et interroge le modèle du doute et de la reconnaissance.",
+    "169–174, 181"
+  ],
+  [
+    "author-hegel",
+    "Hegel",
+    "Le commencement par l’être et la formation de la conscience sont relus à partir des présupposés et de la subordination de l’apprentissage au savoir absolu.",
+    "169–170, 215–216"
+  ],
+  [
+    "author-heidegger",
+    "Heidegger",
+    "Deleuze interroge d’abord la compréhension préontologique de l’être, puis rapproche la genèse de la pensée du problème de ce qui donne à penser.",
+    "169, 188"
+  ],
+  [
+    "author-nietzsche",
+    "Nietzsche",
+    "L’affinité pensée-vrai est interrogée à partir de ses valeurs ; la culture et les forces qui produisent la pensée prolongent ce déplacement.",
+    "172, 215"
+  ],
+  [
+    "author-kant",
+    "Kant",
+    "Les sens communs, la reconnaissance et le sublime révèlent une ambivalence de la critique : découverte du transcendantal, mais reconduction partielle du modèle représentatif.",
+    "176–179, 187"
+  ],
+  [
+    "author-platon",
+    "Platon",
+    "Les perceptions problématiques, la réminiscence et l’apprentissage ouvrent une voie que Deleuze estime cependant subordonnée à l’identité de l’essence.",
+    "174–176, 181–185, 215–216"
+  ],
+  [
+    "author-bergson",
+    "Bergson",
+    "Les deux formes de reconnaissance sont évoquées à p. 176 ; elles ne suffisent pas, dans cette lecture, à constituer un modèle de la pensée pure.",
+    "176"
+  ],
+  [
+    "author-artaud",
+    "Artaud",
+    "La correspondance avec Jacques Rivière devient un point d’appui pour une théorie de la genèse de la pensée. Elle ne constitue pas un diagnostic ni une lecture intégrale du corpus d’Artaud.",
+    "191–192"
+  ],
+  [
+    "author-spinoza",
+    "Spinoza",
+    "La superstition est citée comme figure dont la difficulté ne se réduit pas à l’erreur propositionnelle.",
+    "195"
+  ],
+  [
+    "author-lucrece",
+    "Lucrèce",
+    "Avec Spinoza, Lucrèce est mentionné dans la généalogie de la superstition, dont l’absurdité excède son contenu d’erreur.",
+    "195"
+  ],
+  [
+    "author-schopenhauer",
+    "Schopenhauer",
+    "La vulgarité et la stupidité sont évoquées comme possibilités de remanier le rapport volonté-entendement au-delà de l’erreur.",
+    "195"
+  ],
+  [
+    "author-stoiciens",
+    "Stoïciens",
+    "La stultitia est évoquée comme figure irréductible à la simple erreur de reconnaissance.",
+    "195"
+  ],
+  [
+    "author-aristote",
+    "Aristote",
+    "La distinction entre analytique et dialectique est discutée dans la critique du problème reconstruit d’après les formes possibles de ses solutions.",
+    "207–208"
+  ],
+  [
+    "author-riemann",
+    "Riemann",
+    "La géométrie différentielle sert de repère à une pensée des conditions internes des problèmes plutôt que de leur décalque sur des propositions.",
+    "209–210"
+  ],
+  [
+    "author-leibniz",
+    "Leibniz",
+    "Les événements idéels et l’exemple de la mer permettent de penser les rapports et singularités du problème, puis l’apprentissage.",
+    "212–214"
+  ],
+  [
+    "author-lautman",
+    "Lautman",
+    "Les problèmes irréductibles à leurs solutions et l’articulation de leur transcendance/immanence sont rapprochés de la recherche mathématique de Lautman.",
+    "213, note"
+  ],
+  [
+    "work-nietzsche",
+    "Nietzsche et la philosophie",
+    "Comparer la critique des présupposés moraux de la pensée avec le dossier du commentaire de 1962 sans assimiler ses trois thèses aux huit postulats de DR.",
+    "171–173, 215"
+  ],
+  [
+    "work-kant",
+    "La philosophie critique de Kant",
+    "Le dossier des trois Critiques permet de confronter la pluralité des accords des facultés et le libre accord discordant au déplacement opéré dans DR III.",
+    "176–179, 187"
+  ],
+  [
+    "work-proust",
+    "Proust et les signes",
+    "Le signe rencontré, l’exercice involontaire des facultés et l’apprentissage appellent une confrontation distincte avec le commentaire proustien.",
+    "181–188, 213–217"
+  ],
+  [
+    "work-lds",
+    "Logique du sens",
+    "La différence entre désignation, signification et sens, ainsi que les paradoxes de dédoublement, préparent la comparaison avec le livre de 1969.",
+    "198–205"
+  ],
+  [
+    "work-cc",
+    "Critique et clinique",
+    "Le déplacement de l’exercice des facultés et la lecture d’Artaud ouvrent une comparaison inter-œuvres ; il ne s’agit pas d’une équivalence entre concepts de 1968 et de 1993.",
+    "186–192"
+  ],
+  [
+    "work-qlp",
+    "Qu’est-ce que la philosophie ?",
+    "Confronter la genèse de penser et la critique de l’Image dogmatique au statut ultérieur du plan d’immanence, sans faire de 1991 une reprise à l’identique.",
+    "169–173, 217"
+  ],
+  [
+    "route-image-thought",
+    "Route · Image de la pensée",
+    "Les huit postulats et leur critique forment une architecture explicite de la transformation de la pensée dans DR.",
+    "169–217"
+  ],
+  [
+    "route-transc-genesis",
+    "Route · Condition et genèse",
+    "L’enquête transcendantale doit expliquer comment une expérience réelle se constitue, non extrapoler les propriétés d’un résultat empirique déjà donné.",
+    "176–177, 186–192, 200"
+  ],
+  [
+    "route-difference",
+    "Route · Représentation et différence",
+    "Les quatre médiations poussent la différence dans la représentation ; la rencontre et les facultés déplacent la question vers sa genèse.",
+    "179–188"
+  ],
+  [
+    "route-sense-event",
+    "Route · Sens, proposition et événement",
+    "Le sens comme problème génétique et l’événement idéel excèdent la forme de la proposition.",
+    "198–213"
+  ],
+  [
+    "route-subject",
+    "Route · Sujet et préindividuel",
+    "La genèse des facultés et le fond de l’individuation déplacent l’image d’un sujet unifié qui commanderait la pensée.",
+    "184–192, 196–198"
+  ],
+  [
+    "interlude-phenom",
+    "Interlude · Phénoménologie",
+    "Deleuze critique la persistance d’un modèle de doxa originaire en phénoménologie ; il ne faut pas réduire l’ensemble des phénoménologies à cette lecture.",
+    "179, note"
+  ],
+  [
+    "interlude-emp-rat",
+    "Interlude · Empirisme et rationalisme",
+    "Le problème des présupposés et la naissance effective de l’acte de penser reconfigurent l’opposition entre rationalisme et empirisme.",
+    "169–173, 186–192"
+  ],
+  [
+    "interlude-analytic",
+    "Interlude · Philosophie analytique",
+    "La distinction des dimensions de la proposition et les paradoxes du sens constituent un raccord avec les logiques discutées par Deleuze, non un rejet global de la logique.",
+    "198–205"
+  ]
+];
+  const drThreeExtraGloss=[
+  [
+    "Pensée forcée",
+    "Le contraste n’est pas entre volonté et absence de volonté, mais entre la pensée présupposée disponible et l’acte dont la nécessité naît d’une rencontre contingente.",
+    "181–192"
+  ],
+  [
+    "Signe",
+    "DR III distingue le signe comme objet de rencontre de la qualité reconnue : il expose la sensibilité à sa limite propre et met en jeu un problème.",
+    "182–183"
+  ],
+  [
+    "Accord discordant",
+    "La communication différentielle des facultés ne suppose plus leur exercice sur un objet commun ; la discordance fait de leur différence une condition de communication.",
+    "182–188"
+  ],
+  [
+    "Para-sens",
+    "Les Idées problématiques déterminent des conditions communes de communication entre exercices hétérogènes, sans reconstituer le sens commun de la récognition.",
+    "190–191"
+  ],
+  [
+    "Distinct-obscur / clair-confus",
+    "La détermination différentielle de l’Idée ne se confond pas avec la clarté d’un objet représenté ; l’obscurité ne signifie ni imprécision ni absence de rigueur.",
+    "190–191"
+  ],
+  [
+    "Je fêlé",
+    "Dans DR III, ce Je affecté par la forme du temps devient une condition de la pensée qui rencontre son propre impensable, et non le principe souverain qui ordonne des facultés convergentes.",
+    "188"
+  ],
+  [
+    "Idée-problème",
+    "Une Idée est un complexe de rapports et de singularités ; elle détermine les cas de solution sans se confondre avec l’un de ces cas.",
+    "203–213"
+  ],
+  [
+    "Problème",
+    "Les deux illusions consistent à reproduire les propositions disponibles et à mesurer la vérité du problème par une résolubilité extérieure. Deleuze demande ses conditions internes de genèse.",
+    "205–212"
+  ],
+  [
+    "Différence",
+    "Le quatrième postulat décrit la médiation de la différence par l’identité, l’opposition, l’analogie et la ressemblance. L’exercice discordant invite à rechercher une différence constituante.",
+    "179–188"
+  ],
+  [
+    "Répétition",
+    "La critique des huit postulats relie le commencement de la pensée à l’apprentissage et à la reprise de ses problèmes, plutôt qu’à la récognition du Même.",
+    "216–217"
+  ],
+  [
+    "Intensité",
+    "La différence intensive est privilégiée dans la rencontre qui éveille la sensibilité. La genèse du sensible sera développée au chapitre V.",
+    "187–188"
+  ],
+  [
+    "Individuation",
+    "La bêtise est rapportée à la relation d’un individu avec le fond impliqué par les facteurs intensifs d’individuation ; elle n’est pas un déficit intellectuel mesuré.",
+    "196–198"
+  ],
+  [
+    "Multiplicité",
+    "L’Idée problématique combine des rapports et des singularités ; son universalité n’abolit pas la singularité des conditions qui génèrent les solutions.",
+    "210–212"
+  ]
+];
+  const drThreeContextGloss=[
+  [
+    "Sens commun",
+    "L’accord des facultés ne vaut pas comme condition suffisante de la pensée nouvelle.",
+    "DR III distingue la forme d’identité et d’accord des facultés du bon sens, qui répartit leurs apports dans chaque cas. Deleuze conteste leur érection en idéal transcendantal, pas leur existence dans la reconnaissance ordinaire.",
+    "174–179"
+  ],
+  [
+    "Sens",
+    "Le sens engage le problème qui rend possible la désignation.",
+    "DR III distingue le sens exprimé de la relation désignative susceptible de vérité ou de fausseté. Le problème et ses conditions internes expliquent le sens des propositions et la genèse de leurs solutions. Ce régime n’est pas identique au sens-valeur de Nietzsche et la philosophie ni à la théorie de Logique du sens.",
+    "198–213"
+  ],
+  [
+    "Apprentissage",
+    "Le mouvement de formation ne se déduit pas de la règle finale.",
+    "Les actes d'apprendre investissent l’objectivité du problème, ses rapports et ses singularités, et transforment l’usage des facultés. Le savoir est un résultat dont cette genèse ne peut être déduite. Distinguer cette analyse de DR III de la formation du héros dans Proust et les signes.",
+    "213–217"
+  ],
+  [
+    "Exercice transcendant des facultés",
+    "Chaque faculté rencontre sa limite propre, dans un rapport de différence.",
+    "Deleuze étudie l'exercice par lequel une faculté atteint ce qu'elle seule peut saisir, dans la communication discordante des facultés. Transcendant désigne ici un exercice-limite au sein du réel et non le recours à un monde surnaturel.",
+    "182–192"
+  ],
+  [
+    "Transcendantal",
+    "La condition doit rendre intelligible une genèse effective.",
+    "DR III critique le décalque des conditions transcendantales sur des faits familiers de récognition. Il recherche des conditions de l’expérience réelle, notamment dans l’apprentissage et les problèmes, et les distingue d’une simple possibilité générale de l’expérience.",
+    "173–179, 200, 216"
+  ],
+  [
+    "Non-sens",
+    "Ne pas assimiler absence de sens et fausseté d’une proposition.",
+    "Les éléments d’une structure ne portent pas nécessairement par eux-mêmes le sens constitué par leurs rapports. Le non-sens et les paradoxes du sens ne se ramènent donc pas à une proposition factuellement fausse.",
+    "198–203"
+  ]
+];
+  const drThreeNewGloss=[
+  [
+    "Image dogmatique de la pensée",
+    "Le modèle tacite qui suppose déjà ce qu’il faudrait expliquer.",
+    "Les huit postulats recensés en DR III associent pensée naturellement droite, sens commun, reconnaissance, représentation, erreur, désignation, solutions et savoir. Deleuze interroge ces présupposés en cherchant les conditions de la genèse réelle de penser.",
+    "169–217",
+    "Ne pas confondre image dogmatique, image visuelle et toute conception philosophique de la pensée."
+  ],
+  [
+    "Bon sens",
+    "La fonction qui distribue les contributions des facultés.",
+    "Le bon sens est la norme du partage et de la qualification de l’objet dans le cas empirique. Il complète le sens commun, qui fournit la forme d’identité, dans la constitution de la doxa.",
+    "174–175",
+    "Ce n’est pas seulement une qualité personnelle de prudence ou de jugement."
+  ],
+  [
+    "Récognition",
+    "Reconnaître le même objet à travers plusieurs facultés.",
+    "La récognition repose sur un exercice concordant des facultés. Sa validité quotidienne n’explique pas encore la rencontre qui fait naître la pensée. La critique porte sur la promotion de la récognition en modèle transcendantal.",
+    "174–179",
+    "Reconnaissance n’est pas synonyme d’erreur ni nécessairement de conformité sociale."
+  ],
+  [
+    "Bêtise",
+    "Le problème philosophique d’un rapport au fond qui manque de forme.",
+    "DR III cherche un négatif de la pensée irréductible à l’erreur propositionnelle. La bêtise nomme un rapport entre l’individuation et le fond qu’elle fait surgir sans parvenir à le former.",
+    "195–198",
+    "Ce n’est ni une mesure de quotient intellectuel ni un diagnostic ou une insulte."
+  ]
+];
+
+  function drChapterThreePanel(){
+    const unit=r=>'<details class="a1kant-extra" data-a1-dr-three-unit="'+r[0]+'"><summary>III.'+r[0]+' · '+safe(r[2])+'</summary><p class="bodytext"><b>Argument.</b> '+safe(r[3])+'</p><p class="bodytext"><b>Pour comprendre.</b> '+safe(r[4])+'</p><p class="bodytext"><b>Distinction à préserver.</b> '+safe(r[5])+'</p><p class="bodytext"><a href="'+drSource+'#page='+(r[1]+4)+'" target="_blank" rel="noopener noreferrer">Repère dans le texte · p. '+r[1]+'</a></p></details>';
+    const table=i=>drOneTable(...drThreeTables[i]);
+    const extras=['',table(1),'',table(2),table(3),table(4),table(5),table(6)];
+    const refs=[['author-','Auteurs'],['work-','Œuvres'],['route-','Routes'],['interlude-','Interludes']].map(([prefix,label])=>'<details class="a1kant-extra" data-a1-dr-three-link-group="'+prefix+'"><summary>'+label+' · '+drThreeLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).length+'</summary><div class="a1matrix-links">'+drThreeLinks.filter(r=>r[0].startsWith(prefix)&&PAGE_HANDLERS[r[0]]).map(r=>'<span data-a1-dr-three-link="'+safe(r[0])+'">'+bergsonLink(r[0],r[1]+' · p. '+r[3])+'</span>').join('')+'</div></details>').join('');
+    const gloss=['Image dogmatique de la pensée','Sens commun','Bon sens','Récognition','Pensée forcée','Exercice transcendant des facultés','Accord discordant','Bêtise','Sens','Problème','Apprentissage','Idée-problème'].filter(n=>typeof GLOSS!=='undefined'&&GLOSS[n]).map(n=>'<span data-a1-dr-three-term="'+safe(n)+'">'+bergsonLink('glossary/'+encodeURIComponent(n).replace(/'/g,'%27'),n)+'</span>').join('');
+    return '<section class="section-card" id="a1-dr-three" data-a1-dr-three><h3>Chapitre III — L’image de la pensée</h3><p class="bodytext">Qu’est-ce qui nous fait véritablement penser ? Deleuze examine les postulats qui tiennent la pensée pour naturellement disposée à reconnaître, représenter et savoir. Il déplace l’enquête vers la rencontre, la discordance des facultés, la constitution des problèmes et l’acte d’apprendre. La pensée sans image ne désigne pas une pensée sans images visuelles.</p><p class="bodytext">PUF, 1968, p. 169–217 : 45 repères de passages structurants, répartis selon les huit postulats récapitulés par Deleuze p. 216–217. Les exemples, regroupements et formulations des déplacements sont des reconstructions Atlas, non des citations ni un découpage éditorial original. La confrontation avec Artaud et les analyses de la bêtise sont philosophiques, non cliniques.</p>'+table(0)+'<div class="a1matrix-links">'+drThreeGroups.map((r,i)=>drJump('#a1-dr-three-part-'+(i+1),r[0])).join('')+'</div>'+drThreeGroups.map((r,i)=>'<div id="a1-dr-three-part-'+(i+1)+'" data-a1-dr-three-part="'+(i+1)+'"><h4>'+safe(r[0])+'</h4>'+extras[i]+drThreeUnits.filter(u=>u[0]>=r[1]&&u[0]<=r[2]).map(unit).join('')+'</div>').join('')+'<h4>Ateliers corrigés</h4>'+drThreeLabs.map((r,i)=>'<details class="a1kant-extra" data-a1-dr-three-lab="'+(i+1)+'"><summary>'+safe(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+safe(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+safe(r[2])+'</p></details>').join('')+'<h4>Glossaire ciblé</h4><div class="a1matrix-links">'+gloss+'</div><h4>Confrontations et routes</h4><p class="bodytext">Les pages sont des repères dans DR III. Les raccords distinguent une référence explicite de Deleuze d’une comparaison éditoriale entre œuvres ; ils ne prétendent pas constituer une nouvelle lecture intégrale des corpus concernés.</p>'+refs+'<p>'+drJump('#a1-dr-original-map','Retour au plan du livre')+'</p></section>';
+  }
+  function reviseDRChapterThree(page,html){
+    const r=drThreeLinks.find(r=>r[0]===page);
+    if(!r)return html;
+    const card='<section class="section-card" data-a1-dr-three-backlink="'+safe(page)+'"><h4>Confrontation · Différence et répétition III</h4><p class="bodytext">'+safe(r[2])+'</p><p class="bodytext">Repère dans DR, PUF 1968, p. '+safe(r[3])+'. Raccord de lecture, distinct d’une vérification nouvelle du corpus original ou des autres œuvres.</p><div class="a1matrix-links">'+bergsonLink('work-dr','Lire le chapitre III dans le dossier œuvre')+'</div></section>';
+    return html.replace('</main>',card+'</main>');
+  }
+  if(typeof GLOSS_CONTEXTS!=='undefined'&&typeof GLOSS!=='undefined'){
+    const w='Différence et répétition';
+    const citation=p=>'PUF 1968, chap. III, p. '+p+'.';
+    for(const [name,addition,ref] of drThreeExtraGloss){
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      if(previous)addGlossContext(name,w,{...previous,definition:previous.definition+' '+addition,sources:previous.sources+' · '+citation(ref)});
+    }
+    for(const [name,hook,definition,ref] of drThreeContextGloss){
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      if(GLOSS[name])addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation(ref)}:{hook,definition,sources:citation(ref)});
+    }
+    for(const [name,hook,definition,ref,guardrail] of drThreeNewGloss){
+      if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[['Problème',hook],['Distinction',guardrail]],connections:[['DR III','La critique de l’image dogmatique et la genèse de l’acte de penser.']],guardrail,sources:citation(ref)};
+      const previous=GLOSS_CONTEXTS[name]?.[w];
+      addGlossContext(name,w,previous?{...previous,definition:previous.definition+' '+definition,sources:previous.sources+' · '+citation(ref)}:{hook,definition,sources:citation(ref)});
+    }
+  }
+
   function drOriginalMap(headings){
     const sec=n=>{const h=headings.find(h=>h.title.startsWith(n+'.'));return h?'#'+h.id:null;};
     const chapters=[
@@ -25003,12 +26023,12 @@
       ['Introduction — Répétition et différence','Distinguer répétition, généralité et différence conceptuelle.','Lecture de passages structurants vérifiée',[['#a1-dr-intro','Lire']]],
       ['I — La différence en elle-même','Penser la différence indépendamment de la représentation.','Lecture de passages structurants vérifiée',[['#a1-dr-one','Lire le chapitre'],[sec(2),'Guide · représentation'],[sec(3),'Univocité'],[sec(4),'Infini'],[sec(5),'Simulacre']]],
       ['II — La répétition pour elle-même','Reconstruire la répétition à partir des synthèses temporelles.','Lecture de passages structurants vérifiée + confrontation Bergson',[['#a1-dr-two','Lire le chapitre'],[sec(6),'Guide · temps'],[sec(7),'Freud'],[sec(8),'Séries'],['[data-a1-bergson-dr-time]','Bergson']]],
-      ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Guide historique à approfondir',[[sec(9),'Image dogmatique'],[sec(10),'Apprentissage']]],
+      ['III — L’image de la pensée','Comprendre ce qui fait réellement penser au-delà de la récognition.','Lecture de passages structurants vérifiée',[['#a1-dr-three','Lire le chapitre'],[sec(9),'Guide · Image dogmatique'],[sec(10),'Apprentissage']]],
       ['IV — Synthèse idéelle de la différence','Comprendre les Idées, leurs relations différentielles et l’actualisation.','Guide historique + confrontation Bergson',[[sec(11),'Idée'],[sec(12),'Virtuel'],['[data-a1-bergson-dr-idea]','Bergson']]],
       ['V — Synthèse asymétrique du sensible','Expliquer l’individuation et le sensible par la différence intensive.','Guide historique à approfondir',[[sec(13),'Intensité'],[sec(14),'Individuation'],[sec(15),'Virtuel et actuel']]],
       ['Conclusion — Différence et répétition','Faire converger les deux lignes de recherche du livre.','Guide historique à reprendre',[[sec(16),'Lire']]]
     ];
-    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel();
+    return '<section class="section-card" id="a1-dr-original-map" data-a1-dr-original-map><h3>Le plan du livre — huit entrées de lecture</h3><p class="bodytext">La carte-mère ci-dessus condense neuf opérations d’Atlas. Le présent plan suit l’avant-propos, l’introduction, les cinq chapitres et la conclusion de Deleuze ; les deux vues sont complémentaires. </p><div class="a1matrix-scroll" role="region" aria-label="Architecture de Différence et répétition" tabindex="0"><table class="a1matrix-table a1matrix-standard a1matrix-cols-3"><thead><tr><th scope="col">Partie</th><th scope="col">Question directrice</th><th scope="col">État de la lecture</th></tr></thead><tbody>'+chapters.map((r,i)=>'<tr data-a1-dr-chapter="'+i+'"><th scope="row">'+safe(r[0])+'<div class="a1matrix-rowlinks">'+r[3].filter(x=>x[0]).map(x=>drJump(...x)).join('')+'</div></th><td>'+safe(r[1])+'</td><td>'+safe(r[2])+'</td></tr>').join('')+'</tbody></table></div><p class="bodytext"><a href="https://bsf.spp.asso.fr/index.php?id=71879&amp;lvl=notice_display" target="_blank" rel="noopener noreferrer">Sommaire bibliographique</a> · <a href="'+drSource+'" target="_blank" rel="noopener noreferrer">Édition PUF 1968</a></p></section>'+drOpeningPanel()+drChapterOnePanel()+drChapterTwoPanel()+drChapterThreePanel();
   }
   if(typeof GLOSS_CONTEXTS!=='undefined'){
     const w='Différence et répétition';
@@ -37064,7 +38084,7 @@
     const guide=guides[page];
     const written=hasGuide&&!guide.provenance;
     const extracted=hasGuide&&!!guide.provenance;
-    const revised=reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body))))))));
+    const revised=reviseDRChapterThree(page,reviseDRChapterTwo(page,reviseDRChapterOne(page,reviseSpinozaCorpus(page,reviseBergsonTerritory(page,reviseKantTerritory(page,reviseHumeTerritory(page,reviseNietzscheWorks(page,reviseNietzscheTerritory(page,body)))))))));
     const original=reviseNietzscheBookAudit(page,reviseNietzscheSources(page,page==='work-nietzsche'?finishNietzscheReading(reviseNietzscheBody(revised)):reviseNietzscheRouteShort(page,revised)));
     const mainMarker='<main class="main">';
     if(!original.includes(mainMarker))return original;
