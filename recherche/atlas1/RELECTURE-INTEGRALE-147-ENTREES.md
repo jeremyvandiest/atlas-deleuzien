@@ -1,7 +1,11 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
-## Point de reprise actualisé — V10.219 (19 décembre 2026)
+## Point de reprise actualisé — V10.220 (19 décembre 2026)
+- V10.219 validée après correction : PR #160 fusionnée, main 69aede8299dc1e0629b7a91f57ec1192c657c029 ; head 19c89a37afb559b57343a832fd428a0e3ad7bcd7. Les quatre nouveaux workflows ont réussi : 50418332375, 50418332242, 50418332208, 50418332322. Première CI : erreur Atlas 1 (50417770839) causée par un bouton de glossaire automatique imbriqué dans le titre déroulant de l'avant-propos LDS. Auto-liaison exclue de ces titres LDS, assertion de l'ouverture ajoutée. Pas de suppression du test ; le glossaire dans le corps reste actif. Publication Pages et lecture humaine non vérifiées.
+- V10.220 candidate : séries 11–12 de Logique du sens, p.83–100 ; 28 repères, 8 ateliers, 4 tableaux, 18 raccords à 16 dossiers, 16 contextes. Cumul 1–12 : 177 repères, 49 ateliers, 28 tableaux, 115 raccords. Guide conservé, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Actualisation de la directive : profondeur utile et accessibilité plutôt que quantité. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 13–14.
+
+## Point de reprise V10.219 (19 décembre 2026)
 - V10.218 validée : PR #159 fusionnée, main 2e9cf8ec223198e8ab4f04337bce16cb57d5f60d. Quatre workflows réussis : 50416877857, 50416877869, 50416877783, 50416877913. Publication Pages et lecture humaine non vérifiées.
 - V10.219 candidate : séries 9–10 de Logique du sens, p.67–82 ; 39 repères, 10 ateliers, 6 tableaux, 22 raccords à 20 dossiers, 22 contextes. Cumul 1–10 : 149 repères, 41 ateliers, 24 tableaux, 97 raccords. Guide conservé, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 11–12.
 
