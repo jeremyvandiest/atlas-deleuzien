@@ -1,7 +1,11 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
-## Point de reprise actualisé — V10.221 (19 décembre 2026)
+## Point de reprise actualisé — V10.222 (19 décembre 2026)
+- V10.221 validée : PR #162 fusionnée, main 3f3357c0c59c771e424ddec24630203ce3ebea93 ; head be61b3d4eec0b7003f9bc422e528c58e53568d41. Quatre workflows réussis : 50523356881, 50523356780, 50523356866, 50523356804. Publication Pages et lecture humaine non vérifiées.
+- V10.222 candidate : LDS séries 15–16 p.122–141, 32 repères, 10 ateliers, 6 tableaux, 22 raccords vers 18 dossiers, 20 contextes. Cumul 1–16 : 238 repères, 67 ateliers, 39 tableaux, 155 raccords. Cinq caractères du champ et deux niveaux de la genèse ontologique ; distinguer Simondon, Nietzsche, Leibniz, Husserl et les transformations deleuziennes. Guide historique intact, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 17–18.
+
+## Point de reprise V10.221 (19 décembre 2026)
 - V10.220 validée : PR #161 fusionnée, main 942e32a847f262da54050d9a084bde7cf759face ; head 73037126d721f4bd61c61e5f6d980da162065b5c. Quatre workflows réussis : 50419102556, 50419101949, 50419101885, 50419101947. Publication Pages et lecture humaine non vérifiées.
 - V10.221 candidate : LDS séries 13–14 p.101–121, 29 repères, 8 ateliers, 5 tableaux, 18 raccords vers 17 dossiers, 16 contextes. Cumul 1–14 : 206 repères, 57 ateliers, 33 tableaux, 133 raccords. Guide historique intact, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Distinguer littérature, philosophie et descriptions cliniques historiques. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 15–16.
 
