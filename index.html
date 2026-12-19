@@ -1834,6 +1834,8 @@ function autoLinkPageTerms(content,page){
   while(walker.nextNode()){
     const node=walker.currentNode, parent=node.parentElement;
     if(!parent||parent.closest(blockedSelector)||!node.nodeValue.trim())continue;
+    // Les titres de détails LDS sont eux-mêmes des contrôles d’ouverture ; ne pas y imbriquer de bouton de glossaire.
+    if(page==='work-lds'&&parent.closest('summary'))continue;
     nodes.push(node);
   }
   const escRx=x=>x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
