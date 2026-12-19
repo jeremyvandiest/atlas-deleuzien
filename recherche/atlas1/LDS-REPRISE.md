@@ -3,7 +3,17 @@
 
 
 
-## Point de reprise du 19 décembre — V10.218 candidate
+## Point de reprise du 19 décembre — V10.219 candidate
+V10.218 validée : PR #159 fusionnée, main 2e9cf8ec223198e8ab4f04337bce16cb57d5f60d. Quatre workflows réussis : 50416877857, 50416877869, 50416877783, 50416877913. Publication Pages et lecture humaine non vérifiées.
+
+Lecture structurante Minuit 1969, p. 67–82 (passages des seize pages consultés). Les repères, tableaux et ateliers sont des reconstructions Atlas.
+- Série 9, p. 67–73 : 18 repères, 5 ateliers corrigés, 3 tableaux. Singularité ponctuelle distincte de l'individuel et du général ; explicitation de la note p. 67 sur la neutralité. Redistribution des singularités, Péguy et Novalis, événement/accident, Proclus, Lautman et la différence problème/solution, portée de Kant et déplacement deleuzien de l'Idée, Carroll et Joyce, question et point aléatoire. Raccord majeur DR IV. Lecture complémentaire : Lewis Carroll, A Tangled Tale, https://www.gutenberg.org/ebooks/29042 (notice et texte accessibles ; pas de lecture intégrale indépendante du recueil). Références à Proclus, Péguy et Lautman via les notes de la série 9.
+- Série 10, p. 74–82 : 21 repères, 5 ateliers, 3 tableaux. Quatre conditions des jeux ordinaires, leurs transformations dans le jeu idéal, Pascal et Leibniz, distribution nomade, hasard ramifié, pensée et art, Borges, Chronos et Aiôn, différence événement/effectuation et distinction des deux temporalités. Respect de la réserve historique de Deleuze p. 78 note 3 (Goldschmidt, deux temps mais non deux éternels retours directement attestés). Quatre fragments du Livre de Mallarmé selon Scherer, distincts du Coup de dés ; complément BnF sur l'édition de ce poème : https://www.bnf.fr/fr/mediatheque/stephane-mallarme-jamais-un-coup-de-des-nabolira-le-hasard. Les lectures de Borges et Mallarmé restent ciblées ; ne pas présenter le jeu idéal comme un dispositif de pari ou une théorie physique.
+- 22 raccords nouveaux, vers 20 dossiers, et 22 contributions contextuelles à 22 termes du glossaire. Cumul séries 1–10 : 149 repères, 41 ateliers, 24 tableaux, 97 raccords réciproques. Avant-propos en plus : 5 repères, 1 atelier. Carte historique des 34 séries et 5 appendices intégralement conservée.
+- Simulation incrémentale : 147 rendus de métadonnées (guide historique LDS extrait, autres corps simulés) ; 21 rendus modifiés ; 97 liens et retours, aucune cible manquante ni ID dupliqué. 149 sources vérifiées (nouveaux repères couvrant p. 67–82). 110 repères, 31 ateliers et 18 tableaux antérieurs identiques ; code hors bloc LDS inchangé. Syntaxe des scripts et tests contrôlée ; contrôle ancien glossaire Incorporels ciblé sur série 2 (nouveau renvoi série 10). CI, fusion et publication V10.219 à confirmer.
+- Suite : séries 11–12, non-sens et paradoxe (p. 83–99). 24 séries et cinq appendices restent à approfondir. Conserver la dette de raccord Meinong série 5 notée en V10.218.
+
+## Point de reprise du 19 décembre — V10.218 (historique)
 V10.217 validée : PR #158 fusionnée, main 8d9edd0339d5f2910e3a65105c88908bc46458cd. Quatre workflows réussis : 50413278280, 50413278145, 50413278045, 50413278100. Publication Pages et lecture humaine non vérifiées.
 
 Lecture structurante Minuit 1969, p. 57–66 (passages des dix pages consultés). Les repères, tableaux et ateliers sont des reconstructions Atlas, non des citations ni un substitut à la lecture intégrale.
