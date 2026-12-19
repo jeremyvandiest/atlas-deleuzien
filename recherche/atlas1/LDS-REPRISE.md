@@ -3,6 +3,17 @@
 
 
 
+## Point de reprise du 19 décembre — V10.224 candidate
+V10.223 validée : PR #164 fusionnée, main 0c8ef131eea80fd169e580d855668c39f38dfbf5 ; head 65740793c5a4640ea4e8d514403e0ef9207a3db0. Quatre workflows réussis : 50527449909, 50527449893, 50527449914, 50527449884. Publication Pages et lecture humaine non vérifiées.
+
+Lecture structurante Minuit 1969, p.159–173. Correction ciblée : la série 21 commence p.174 (non p.175), titre vérifié dans le fac-similé (PDF p.87). Les séries 1–18 restent inchangées.
+- Série 19, p.159–166 : 16 repères, 5 ateliers, 3 tableaux. L'humour comme opération et non simple comique ; déplacement de la signification à la désignation, puis refus de la profondeur comme fondement et dégagement de la surface ; vide, événement et Aïon ; rapprochement avec les kōans sans assimiler les traditions. Trois figures de l'ironie (socratique, classique, romantique), fond tragique comme menace interne et non quatrième figure ; trois registres du langage ; lecture kantienne de l'idéal transcendantal, citation du Concept d'ironie de Kierkegaard, Bréhier sur les incorporels. L'humour et la quatrième personne du singulier.
+- Série 20, p.167–173 : 16 repères, 5 ateliers, 3 tableaux. Analogie de l'œuf, articulation de la physique, de la logique et de l'éthique ; divination dans son contexte historique, connaissance des causes et usage des représentations ; Chronos/Aïon ; différence impression/assentiment, représenté/exprimé ; comparaison de Wittgenstein, archer, proairesis et quasi-causalité ; acteur et personnage, mime de l'événement. Préparation de la série 21 : se rapporter activement à ce qui arrive ne veut dire ni le causer, ni consentir à un tort, ni se dispenser d'agir concrètement. Exemples de la vitre, réunion et injustice : reconstructions pédagogiques Atlas.
+- Renvois au fac-similé https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=79 à #page=86 ; références complémentaires mentionnées par Deleuze : Diogène Laërce VII, Cicéron, Goldschmidt, Plutarque, Wittgenstein. Pas de lecture indépendante exhaustive de tous les textes cités. 
+- 20 raccords réciproques vers 18 dossiers distincts ; 20 contributions au glossaire. Cumul séries 1–20 : 303 repères, 87 ateliers, 51 tableaux, 197 raccords et 180 contributions, hors avant-propos (5 repères, 1 atelier). Carte historique : 34 séries et 5 appendices, amendée uniquement sur la pagination de la série 21.
+- Simulation des 147 rendus de métadonnées (guide LDS extrait, autres corps simulés) : 19 rendus modifiés, 197 retours réciproques, 303 repères paginés structurellement valides ; aucune cible locale manquante ni ID dupliqué. Vérification syntaxique JS. CI navigateur et fusion à confirmer. 
+- Suite : séries 21–22, morale de l'événement et temporalité ; relire les séries 14 et 20 pour préserver les distinctions causales. Ne pas traiter les tests techniques comme validation philosophique ou lecture humaine.
+
 ## Point de reprise du 19 décembre — V10.223 candidate
 V10.222 validée : PR #163 fusionnée, main 1f6c987b509e0720b91ce60ef7d8602a84f1edb1 ; head b5862152f099b7a3b8f27657c46b0c869ec7c364. Quatre workflows réussis : 50525926891, 50525927000, 50525926877, 50525926884. Publication Pages et lecture humaine non vérifiées.
 
