@@ -1,7 +1,11 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
-## Point de reprise actualisé — V10.222 (19 décembre 2026)
+## Point de reprise actualisé — V10.223 (19 décembre 2026)
+- V10.222 validée : PR #163 fusionnée, main 1f6c987b509e0720b91ce60ef7d8602a84f1edb1 ; head b5862152f099b7a3b8f27657c46b0c869ec7c364. Quatre workflows réussis : 50525926891, 50525927000, 50525926877, 50525926884. Publication Pages et lecture humaine non vérifiées.
+- V10.223 candidate : LDS séries 17–18 p.143–158 et complément p.142 série 16 (correction de la pagination du plan historique : série 17 commence p.143). 33 repères additionnels dont 32 des séries 17–18, 10 ateliers, 6 tableaux, 22 raccords vers 18 dossiers, 20 contextes. Cumul 1–18 : 271 repères, 77 ateliers, 45 tableaux, 177 raccords. Relais de genèse ontologique/logique et trois orientations philosophiques ; distinguer la géographie de Deleuze de l'histoire des doctrines et des descriptions cliniques. Guide historique intact hors correction, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 19–20.
+
+## Point de reprise V10.222 (19 décembre 2026)
 - V10.221 validée : PR #162 fusionnée, main 3f3357c0c59c771e424ddec24630203ce3ebea93 ; head be61b3d4eec0b7003f9bc422e528c58e53568d41. Quatre workflows réussis : 50523356881, 50523356780, 50523356866, 50523356804. Publication Pages et lecture humaine non vérifiées.
 - V10.222 candidate : LDS séries 15–16 p.122–141, 32 repères, 10 ateliers, 6 tableaux, 22 raccords vers 18 dossiers, 20 contextes. Cumul 1–16 : 238 repères, 67 ateliers, 39 tableaux, 155 raccords. Cinq caractères du champ et deux niveaux de la genèse ontologique ; distinguer Simondon, Nietzsche, Leibniz, Husserl et les transformations deleuziennes. Guide historique intact, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 17–18.
 
