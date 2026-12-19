@@ -1,7 +1,11 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
-## Point de reprise actualisé — V10.217 (19 décembre 2026)
+## Point de reprise actualisé — V10.218 (19 décembre 2026)
+- V10.217 validée : PR #158 fusionnée, main 8d9edd0339d5f2910e3a65105c88908bc46458cd. Quatre workflows réussis : 50413278280, 50413278145, 50413278045, 50413278100. Publication Pages et lecture humaine non vérifiées.
+- V10.218 candidate : séries 7–8 de Logique du sens, p.57–66 ; 28 repères, 8 ateliers, 5 tableaux, 18 raccords à 17 dossiers, 18 contextes. Cumul 1–8 : 110 repères, 31 ateliers, 18 tableaux, 75 raccords. Guide conservé, simulation incrémentale de 147 métadonnées réussie ; tests navigateur et fusion à confirmer. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 9–10.
+
+## Point de reprise V10.217 (19 décembre 2026)
 - V10.216 : quatre workflows réussis, PR #157 fusionnée, main 41509a07a55f99e510110369e64804c666334449.
 - V10.217 candidate : séries 5–6 de Logique du sens, p.41–56 ; 32 repères, 10 ateliers, 6 tableaux, 21 raccords à 18 dossiers et 19 contextes. Cumul séries 1–6 : 82 repères, 23 ateliers, 13 tableaux, 57 raccords. LOCK et guide conservés, simulation incrémentale réussie ; tests navigateur et fusion à confirmer. Lire [LDS-REPRISE.md](LDS-REPRISE.md) ; poursuivre séries 7–8.
 
