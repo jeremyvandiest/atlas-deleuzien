@@ -2984,6 +2984,65 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
     if(pastViewport)await page.setViewportSize(pastViewport);
   }
+
+  // V10.222 — Singularités et deux niveaux de la genèse ontologique.
+  {
+    await page.evaluate(()=>go('work-lds'));
+    const fifteenth=page.locator('[data-a1-lds-depth="15"]');
+    const sixteenth=page.locator('[data-a1-lds-depth="16"]');
+    const expanded=page.locator('[data-a1-lds-depth="15"],[data-a1-lds-depth="16"]');
+    const firstSixteen=page.locator('[data-a1-lds-depth="1"],[data-a1-lds-depth="2"],[data-a1-lds-depth="3"],[data-a1-lds-depth="4"],[data-a1-lds-depth="5"],[data-a1-lds-depth="6"],[data-a1-lds-depth="7"],[data-a1-lds-depth="8"],[data-a1-lds-depth="9"],[data-a1-lds-depth="10"],[data-a1-lds-depth="11"],[data-a1-lds-depth="12"],[data-a1-lds-depth="13"],[data-a1-lds-depth="14"],[data-a1-lds-depth="15"],[data-a1-lds-depth="16"]');
+    await fifteenth.waitFor();
+    assert.equal(await fifteenth.locator('[data-a1-lds-depth-unit]').count(),16);
+    assert.equal(await sixteenth.locator('[data-a1-lds-depth-unit]').count(),16);
+    assert.equal(await expanded.locator('[data-a1-lds-depth-lab]').count(),10);
+    assert.equal(await expanded.locator('[data-a1-lds-depth-table]').count(),6);
+    assert.equal(await expanded.locator('.lds-depth-source').count(),32);
+    assert.equal(await expanded.locator('[data-a1-lds-related]').count(),22);
+    assert.equal(await expanded.locator('[data-a1-lds-gloss]').count(),20);
+    assert.equal(await firstSixteen.locator('[data-a1-lds-depth-unit]').count(),238);
+    assert.equal(await firstSixteen.locator('[data-a1-lds-depth-lab]').count(),67);
+    assert.equal(await firstSixteen.locator('[data-a1-lds-depth-table]').count(),39);
+    assert.equal(await page.locator('#a1-lock-work-lds tbody tr').count(),8);
+    assert.equal(await page.locator('[data-a1-lds-series]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-appendix]').count(),5);
+    await page.locator('[data-a1-lds-series="15"]').getByRole('button',{name:'Lire les arguments'}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-15');
+    await fifteenth.locator('[data-a1-lds-depth-unit="6"] summary').click();
+    assert.match(await fifteenth.locator('[data-a1-lds-depth-unit="6"]').innerText(),/solution sursaturée/);
+    await sixteenth.locator('[data-a1-lds-depth-lab="4"] summary').click();
+    assert.match(await sixteenth.locator('[data-a1-lds-depth-lab="4"]').innerText(),/forme produite au deuxième niveau/);
+    const links=await expanded.locator('[data-a1-lds-related] [data-a1-lds-dest]').evaluateAll(nodes=>nodes.map(b=>[b.dataset.a1LdsDest,b.dataset.a1LdsFocus]));
+    await fifteenth.locator('[data-a1-lds-related="author-simondon"] button').click();
+    const back=page.locator('#a1-lds-back-15-author-simondon');
+    await back.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-back-15-author-simondon');
+    assert.match(await back.innerText(),/dette précise/);
+    await back.getByRole('button',{name:'Lire la série dans le dossier œuvre'}).click();
+    await fifteenth.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-15');
+    for(const [route,id] of links){
+      await page.evaluate(route=>go(route),route);
+      await page.locator('#'+id).waitFor();
+      assert.equal(await page.locator('#'+id+' [data-a1-lds-dest="work-lds"]').count(),1);
+    }
+    await page.evaluate(()=>go('work-lds'));
+    await sixteenth.waitFor();
+    await sixteenth.locator('[data-a1-lds-gloss="Signe ambigu"]').click();
+    const entry=page.locator('.glossary-item[data-name="signe ambigu"]');
+    await entry.waitFor();
+    assert.match(await entry.innerText(),/se complètent différemment/);
+    await entry.getByRole('button',{name:'Lire la série 16',exact:true}).click();
+    await sixteenth.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-16');
+    assert.equal(await sixteenth.locator('.lds-depth-source').last().getAttribute('href'),'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=70');
+    assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-lds-target]')].every(b=>document.getElementById(b.dataset.a1LdsTarget))));
+    const pastViewport=page.viewportSize();
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    assert.ok(await page.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
+    if(pastViewport)await page.setViewportSize(pastViewport);
+  }
   // V10.99 — Corpus original distinct du dossier des commentaires.
   await page.evaluate(()=>go('author-spinoza'));
   const synth=page.locator('#a1-spinoza-synthesis');
