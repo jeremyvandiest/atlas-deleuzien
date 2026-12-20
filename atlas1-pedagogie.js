@@ -41395,7 +41395,9 @@
     const reading=a1AssimilationChecks[page]?withLDS.replace('</main>',a1CheckPanel(page)+'</main>'):withLDS;
     const edited=reading.replace(/<h3\b([^>]*)>([\s\S]*?)<\/h3>/gi,(whole,attrs,inner)=>{
       const title=strip(inner);
-      if(!title||headings.length>=35)return whole;
+      // Les cartes-mères ont besoin de tous leurs ancrages, même après 35 titres.
+      // Le sommaire de découverte reste limité aux douze premiers titres.
+      if(!title||(!lockedMaps[page]&&headings.length>=35))return whole;
       const existing=attrs.match(/\bid\s*=\s*["']([^"']+)["']/i);
       const id=existing?existing[1]:'a1ped-'+slug+'-'+serial++;
       headings.push({title,id});
