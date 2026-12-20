@@ -3,6 +3,17 @@
 
 
 
+## Point de reprise du 20 décembre — V10.228 candidate
+V10.227 validée : PR #168 fusionnée, main fec1465326fe08c7f1d59493be347d9dbabfaa43 ; head 98c03428fe614e611290ac8363b12cc54b5d0d9a. Premier test Atlas 1 en échec (50647666901) sur carte-mère LDS : seuil de 35 titres corrigé ; les quatre workflows du nouveau passage réussis (50666064050, 50666064068, 50666064025, 50666064021). Publication Pages et lecture humaine non vérifiées.
+
+Lecture structurante Minuit 1969 p.217–235, témoin Archipress #page=108–117 et témoin apo33 en complément. Le plan du sommaire imprimé confirme les bornes. Citations des ouvrages tiers contextualisées à partir de LDS : pas de lecture indépendante exhaustive.
+
+- Série 27 : 18 repères, 5 ateliers, 2 tableaux. Genèse statique/dynamique, sons et expression, positions selon Klein et objection de Deleuze quant à l'introjection du bon objet, deux profondeurs (objets partiels / corps sans organes), émergence de la hauteur, double identification, objet perdu, idole et rapprochement avec Platon, voix familiale et paradoxe vocal, rêve (Bergson), confrontation à Wolfson. Ne pas identifier la position dépressive à la dépression clinique ni diagnostiquer les auteurs.
+- Série 28 : 16 repères, 4 ateliers, 2 tableaux. Stade/zone, double sens du partiel, contexte de Simondon et topologie des membranes, production des surfaces partielles, différenciation relative de la libido, image/simulacre, termes historiques de subversion/perversion, raccord voisin/distant/indirect et fonction générale, modèle œdipien et réparation. Aucune valeur normative ou diagnostique ; distinguer la surface corporelle de la surface métaphysique de la série 29. Les exemples et exercices Atlas sont des reconstructions conceptuelles, non des exercices cliniques.
+- Source complémentaire : https://melanie-klein-trust.org.uk/theory/paranoid-schizoid-position/ ; références au texte de Klein, Freud, Lacan, Simondon et Laplanche/Pontalis à partir des notes de Deleuze. Ne pas assimiler leurs doctrines.
+- Simulation des 147 rendus de métadonnées et corps réels (auto-liaisons DOM désactivées) : 14 dossiers changent, dont le dossier LDS ; 287 raccords aller et retour, aucune cible manquante ni ID dupliqué. 451 références de pages vérifiées par correspondance numérique, pages 217–235 toutes représentées. Les 26 séries approfondies précédentes, les 34 cartes du plan, les 5 appendices et la carte-mère LOCK sont préservés. Syntaxe JS vérifiée. Le test Playwright de la candidate et la fusion restent à confirmer ; pas de test Safari ni lecteur novice réel.
+- Suite : séries 29–30. Travailler la transition entre surface physique et métaphysique et le statut du phantasme, sans confondre discours psychanalytique, philosophie et clinique.
+
 ## Point de reprise du 20 décembre — V10.227 candidate
 V10.226 validée : PR #167 fusionnée, main ba152badcf79cb40efc3b90810196537af61108d ; head d4a8d7adfad99b8ca112c091c7141d9e7ea58929. Quatre workflows réussis : 50538360705, 50538360843, 50538360793, 50538360813. Publication Pages et lecture humaine non vérifiées.
 
