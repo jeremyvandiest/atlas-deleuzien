@@ -1,7 +1,17 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
+## Point de reprise du 20 décembre — V10.230 candidate
+V10.229 validée : PR #170 fusionnée, main c41933054bc30a0b94adfffe56edad8674f12e8e ; head 916b8d93807209c771069179cf6c0deabcb8f11c. Premier passage Atlas 1 en échec (50667626558) : cumul historique limité aux séries de sa version ; les quatre workflows du passage corrigé réussis (50688358598, 50688358597, 50688358585, 50688358581). Lecture humaine et publication Pages non vérifiées.
 
+V10.230 candidate : LDS séries 31–32, p.253–272 ; 49 repères, 11 ateliers, 6 tableaux, 29 raccords vers 25 dossiers distincts, 26 contextes de glossaire. Cumul séries 1–32 : 544 repères, 149 ateliers, 85 tableaux, 341 raccords, 311 contextes. Genèse de la pensée, reprise de l'origine dans le phantasme, sublimation et symbolisation, surface physique et métaphysique, événement au second degré ; connexion, conjonction, disjonction et passage de la voix à la parole, co-sens. Correction du repère de la série 33 : p.273 (et non 268, qui appartient à la série 32).
 
+- Série 31, p.253–260 : 19 repères, 5 ateliers, 3 tableaux. L'origine comme problème repris et non commencement absolu, couple et couplage dans le dispositif de pensée, différence entre sublimation et symbolisation, passage du résultat au phantasme sur une nouvelle surface, rectification du statut de l'événement ; topologie et induction (Simondon), distinction mort réelle et événement incorporel, Aïon. Les analogies biologiques et psychanalytiques sont des modèles historiques, non des preuves empiriques ou des normes.
+- Série 32, p.261–272 : 30 repères, 6 ateliers, 3 tableaux. Trois synthèses : connective (série homogène), conjonctive (séries hétérogènes convergentes), disjonctive (résonance des divergences). Couplage, objet paradoxal, phonèmes/morphèmes/sémantèmes dans le modèle ; seuils bruit, voix, parole, sens. Co-sens : ne pas confondre organisation corporelle et événement exprimé. Le rapprochement avec L'Anti-Œdipe est un raccord Atlas et non l'identification des deux dispositifs.
+- Sources principales : https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=126 à #page=136 ; complément https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf ; pagination imprimée contrôlée au début de la série 33 sur le même cahier #page=136. Le repère 268 encore consigné dans les versions historiques est supersédé.
+
+Simulation des 147 dossiers (auto-liaisons DOM désactivées) : 26 rendus changent dont le dossier LDS lui-même ; 121 inchangés. Carte-mère LOCK, guides historiques et contenus antérieurs hors LDS préservés ; 544 repères sourcés, aucune cible manquante. Vérification du navigateur et fusion à confirmer.
+
+Prochaine étape : séries 33–34, puis les cinq appendices et harmonisation transversale. Distinction systématique entre le texte de 1969, ses sources historiques et les reconstructions d'Atlas ; aucune portée clinique, diagnostique, normative ou prescriptive. Ne pas traiter les tests techniques comme une validation philosophique ou humaine.
 
 ## Point de reprise du 20 décembre — V10.229 candidate
 V10.228 validée : PR #169 fusionnée, main d5ea681f0cdc7c4570283e630a77e1ed03f4d94e ; head 37657c4d7e1bc9ac9132f30ccf984f2acb47b25a. Quatre workflows réussis : 50666784638, 50666784620, 50666784587, 50666784829. Publication Pages et lecture humaine non vérifiées.
