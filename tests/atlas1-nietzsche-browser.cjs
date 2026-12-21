@@ -704,7 +704,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const route of ['work-nietzsche','work-es','work-kant']){
     await page.evaluate(r=>go(r),route);
     const nav=page.locator('.a1-reading-stops');
-    await nav.waitFor();
+    try{await nav.waitFor();}catch(e){console.error('Navigation de lecture absente',route,await page.evaluate(()=>({hash:location.hash,heading:document.querySelector('.main h2')?.textContent,sections:[...document.querySelectorAll('.main .section-card')].map(n=>({id:n.id,title:n.querySelector('h3')?.textContent})).slice(0,40),readingStops:document.querySelectorAll('.a1-reading-stops').length,pedagogy:window.ATLAS1_PEDAGOGY_STATUS})));throw e;}
     assert.equal(await nav.locator('button').count(),6);
     assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-reading-target]')].every(b=>document.getElementById(b.dataset.a1ReadingTarget))));
     await page.setViewportSize({width:390,height:900});
@@ -4643,10 +4643,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const prAgenda=page.locator('[data-a1-proust-agenda]');
   await prAgenda.waitFor();
   assert.equal(await prAgenda.locator('[data-a1-proust-row]').count(),15);
-  assert.equal(await page.locator('[data-a1-proust-depth]').count(),9);
-  assert.equal(await page.locator('[data-a1-proust-unit]').count(),149);
-  assert.equal(await page.locator('[data-a1-proust-lab]').count(),59);
-  assert.equal(await page.locator('[data-a1-proust-depth] [data-a1-lds-depth-table]').count(),36);
+  assert.equal(await page.locator('[data-a1-proust-depth]').count(),11);
+  assert.equal(await page.locator('[data-a1-proust-unit]').count(),196);
+  assert.equal(await page.locator('[data-a1-proust-lab]').count(),77);
+  assert.equal(await page.locator('[data-a1-proust-depth] [data-a1-lds-depth-table]').count(),47);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await prAgenda.locator('[data-a1-proust-row="I1"] button').click();
@@ -4662,7 +4662,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-proust-depth-I1').waitFor();
   assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-proust-depth-I1');
   assert.equal(await page.evaluate(()=>A1_PROUST_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
-  assert.equal(await page.evaluate(()=>A1_PROUST_GLOSS.filter(([name,id,ref,definition])=>!!GLOSS_CONTEXTS[name]?.['Proust et les signes']?.definition.includes(definition)).length),89);
+  assert.equal(await page.evaluate(()=>A1_PROUST_GLOSS.filter(([name,id,ref,definition])=>!!GLOSS_CONTEXTS[name]?.['Proust et les signes']?.definition.includes(definition)).length),120);
   await page.locator('#a1-proust-depth-I2 [data-a1-proust-gloss="Rencontre"]').click();
   await page.locator('.glossary-item[data-name="rencontre"]').waitFor();
   assert.match(await page.locator('.glossary-item[data-name="rencontre"]').innerText(),/Proust et les signes/);
@@ -4690,7 +4690,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const prEssence=page.locator('.glossary-item[data-name="essence"]');
   await prEssence.waitFor();
   assert.equal(await prEssence.locator('[data-a1-proust-gloss-context]').count(),7);
-  assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),89);
+  assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),120);
   assert.match(await prEssence.locator('[data-a1-proust-gloss-context="I4"]').innerText(),/individualise/);
   await prEssence.locator('[data-a1-proust-gloss-context="I4"] button').click();
   await page.locator('#a1-proust-depth-I4').waitFor();
@@ -4773,6 +4773,35 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-proust-depth-IC').waitFor();
   assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-proust-depth-IC');
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+
+  // V10.242 : Antilogos et Les boîtes et les vases, deux tableaux directeurs, transversale.
+  assert.match(await page.locator('[data-a1-proust-progress]').innerText(),/11\/15 unités approfondies/);
+  for(const [id,rep,lab,rows] of [['II1',21,8,5],['II2',26,10,6]]){
+    await page.locator('[data-a1-proust-row="'+id+'"] button').click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-proust-depth-'+id);
+    const panel=page.locator('#a1-proust-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-proust-unit]').count(),rep);
+    assert.equal(await panel.locator('[data-a1-proust-lab]').count(),lab);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),rows);
+    assert.ok(await panel.evaluate(n=>!!(n.querySelector('[data-a1-lds-depth-table]').compareDocumentPosition(n.querySelector('[data-a1-proust-unit]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  assert.equal(await page.locator('#a1-proust-depth-II1 [data-a1-proust-unit]').first().locator('a').getAttribute('href'),'https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Proust-et-les-signes-PUF-1964.pdf#page=64');
+  assert.equal(await page.locator('#a1-proust-depth-II2 [data-a1-proust-unit]').first().locator('a').getAttribute('href'),'https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Proust-et-les-signes-PUF-1964.pdf#page=71');
+  await page.locator('#a1-proust-depth-II2 [data-a1-proust-dest="work-mp"]').click();
+  const prTransBack=page.locator('#a1-proust-back-II2-work-mp');
+  await prTransBack.waitFor();
+  await prTransBack.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-proust-depth-II2');
+  await page.locator('#a1-proust-depth-II2 [data-a1-proust-gloss="Transversale"]').click();
+  const prTrans=page.locator('.glossary-item[data-name="transversale"]');
+  await prTrans.waitFor();
+  assert.match(await prTrans.locator('[data-a1-proust-gloss-context="II2"]').innerText(),/dimension supplémentaire/);
+  await prTrans.locator('[data-a1-proust-gloss-context="II2"] button').click();
+  assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-proust-depth-II2');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  assert.equal(await page.evaluate(()=>A1_PROUST_LINKS.length),176);
 
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
