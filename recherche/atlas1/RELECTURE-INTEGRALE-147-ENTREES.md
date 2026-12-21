@@ -1,6 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
+## Point de reprise actualisé — V10.238 (21 décembre 2026)
+V10.237 validée et fusionnée : PR #176, main f3896c666e10b8ec9283061ae437be2493ff6a4f, head 17f03a3594b17fc0492641dc5f7417504a0c722c, quatre workflows réussis (50848616322, 50848616541, 50848616607, 50848616636). Logique du sens : 34/34 séries et 5/5 textes des appendices approfondis, puis harmonisation finale ; pas de nouvelle réécriture nécessaire. Publication Pages et lecture humaine non vérifiées.
+
+V10.238 candidate — retour aux œuvres qui ne disposent pas encore d'une nouvelle lecture suivie complète. Proust et les signes : guide historique de 18 sections et carte-mère LOCK préservés. Vérification du sommaire de l'état final (15 unités : avant-propos, 7 chapitres + conclusion, 5 chapitres + conclusion), premières lectures suivies : avant-propos, I.1 (p.9–22), I.2 (p.23–35), 25 repères argumentatifs avec références imprimées, 8 ateliers corrigés, 5 tableaux, 18 raccords réciproques vers 17 dossiers, 11 contextes du glossaire. Distinguer quatre régimes de signes et quatre lignes temporelles avec leurs chevauchements ; l'intelligence vient après la rencontre, non disparaît ; la contrainte du signe ne garantit pas la vérité de l'interprétation. Les formulations du roman sur la jalousie, l'homosexualité et les catégories historiques de genre ne valent ni diagnostic, ni preuve de trahison, ni loi universelle. La mémoire reste une occasion de formation, non son centre explicatif. Distinguer 1964/1970/1976 et le problème de la réception des signes de celui de leur production littéraire. Sources : https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Proust-et-les-signes-PUF-1964.pdf (scan Quadrige 1998, p.5 et 9–35) ; https://geographie.cuso.ch/fileadmin/geographie/Gilles-Deleuze-Proust-et-les-Signes.pdf#page=16 (sommaire) ; https://www.bnfa.fr/livre?biblionumber=21153 (sommaire) ; https://www.webdeleuze.com/textes/187 (éditions). Les questions directrices des autres passages sont des orientations pédagogiques, non une nouvelle collation de ces chapitres.
+
+Simulation des 147 dossiers : 18 changés (dont Proust), 129 identiques ; 18 raccords réciproques résolus et 11 contextes vérifiés, autres contextes historiques identiques, aucun titre du guide historique perdu, aucun échec. La carte chronologique est distincte de la carte-mère LOCK, avec indication explicite des passages restant à approfondir. Test navigateur étendu à la carte, au format mobile, aux panneaux, ateliers, liens de retour et glossaire. CI et fusion à confirmer. Prochaine étape : I.3 L'apprentissage et I.4 Les signes de l'art et l'Essence. Ensuite achever la lecture des 15 unités. Ne pas recommencer LDS ni DR ; les autres ouvrages restent à évaluer selon les preuves du registre, non la seule présence d'une carte-mère historique.
+
 ## Point de reprise actualisé — V10.237 (21 décembre 2026)
 V10.236 validée et fusionnée : PR #175, main 30b710a91310d66dda92144247f23ac1a27edec7, head 08f4b6f3084c4bf821166ad1a5a41c858e9d9656. Les quatre workflows ont réussi (50847202639, 50847202766, 50847202437, 50847202417). Les 34 séries et les 5 textes des appendices sont intégrés dans main ; publication Pages et appréciation par le lecteur non vérifiées.
 
@@ -190,13 +197,13 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Empirisme et subjectivité | `work-es` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Nietzsche et la philosophie | `work-nietzsche` | Passe éditoriale transversale close V10.92 ; 28 cellules LOCK et CI validées ; réserves documentaires/lecture novice conservées |
 | La philosophie critique de Kant | `work-kant` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Proust et les signes | `work-proust` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Proust et les signes | `work-proust` | V10.238 candidate : architecture 15 unités vérifiée, avant-propos et I.1–2 approfondis ; guide historique intact |
 | Le Bergsonisme | `work-bergson` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Présentation de Sacher-Masoch | `work-masoch` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cahiers de Royaumont — Nietzsche | `work-royaumont` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Spinoza selon Deleuze | `work-spinoza` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Différence et répétition | `work-dr` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Logique du sens | `work-lds` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Différence et répétition | `work-dr` | V10.213 validée : 276 repères, 73 ateliers, 165 raccords ; réserves documentaires/lecture novice conservées |
+| Logique du sens | `work-lds` | V10.237 validée : 34 séries + 5 appendices approfondis, harmonisation éditoriale ; réserves documentaires/lecture novice conservées |
 | L’Archéologie du savoir | `work-foucault-archeologie` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Anti-Œdipe | `work-ao` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Kafka. Pour une littérature mineure | `work-kafka` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
