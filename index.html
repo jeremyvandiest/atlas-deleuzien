@@ -3311,7 +3311,15 @@ const LDS_BLOCKS=[
 const LDS_SOURCE='https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf';
 const LDS_PRINT_PAGES=[0,9,13,22,36,41,50,57,63,67,74,83,92,101,115,122,133,143,152,159,167,174,180,190,198,208,212,217,228,236,245,253,261,273,279];
 function ldsSourceLink(p,label='Repère dans le texte'){return '<a class="lds-source-link" href="'+LDS_SOURCE+'#page='+Math.floor(p/2)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' · p. '+p+'</a>';}
-function ldsLocalJump(id,label){return '<button type="button" class="a1matrix-jump" data-a1-lds-target="'+esc(id)+'" onclick="const t=document.getElementById(this.dataset.a1LdsTarget);if(t){t.setAttribute(\'tabindex\',\'-1\');t.focus({preventScroll:true});t.scrollIntoView({block:\'start\'});}">'+esc(label)+'</button>';}
+function ldsOpenLocal(id){
+  const t=document.getElementById(id);if(!t)return;
+  for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+  const body=t.querySelector(':scope > [data-a1-lds-panel-body]');if(body)body.open=true;
+  t.setAttribute('tabindex','-1');t.focus({preventScroll:true});t.scrollIntoView({block:'start'});
+}
+function ldsLocalJump(id,label){return '<button type="button" class="a1matrix-jump" data-a1-lds-target="'+esc(id)+'" onclick="ldsOpenLocal(this.dataset.a1LdsTarget)">'+esc(label)+'</button>';}
+function ldsSetReadingMode(compact){document.querySelectorAll('[data-a1-lds-panel-body]').forEach(el=>{el.open=!compact;});}
+
 const LDS_PREFACE=[
   [
     "Carroll comme laboratoire du sens",
@@ -19816,7 +19824,7 @@ const LDS_DEPTH_META={
   ]
 };
 function ldsDepthFocus(route,id){
-  const focus=()=>{const t=document.getElementById(id);if(!t)return;for(let p=t.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;t.setAttribute('tabindex','-1');t.focus({preventScroll:true});t.scrollIntoView({block:'start'});};
+  const focus=()=>ldsOpenLocal(id);
   if(String(current()).split('/')[0]===route){focus();return;}
   window.addEventListener('hashchange',focus,{once:true});go(route);
 }
@@ -19828,6 +19836,469 @@ function ldsDepthPage(p){return '<a class="lds-depth-source" href="'+LDS_SOURCE+
 function ldsDepthTable(t){
   return '<div class="lds-depth-table" data-a1-lds-depth-table><h4>'+esc(t.title)+'</h4><div class="lds-depth-table-scroll" tabindex="0"><table><thead><tr>'+t.headers.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(r=>'<tr>'+r.map((v,i)=>i===0?'<th scope="row">'+esc(v)+'</th>':'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></div>';
 }
+const LDS_CROSS_PATHS=[
+  [
+    "event",
+    "L’événement : ce qui arrive et ce qui s’exprime",
+    "Comprendre pourquoi un changement corporel et son sens ne sont pas la même chose, puis comment l’effet acquiert une organisation propre.",
+    [
+      [
+        "1",
+        "Partir d’un devenir"
+      ],
+      [
+        "2",
+        "Distinguer corps et événements"
+      ],
+      [
+        "14",
+        "Cause et quasi-cause"
+      ],
+      [
+        "15",
+        "Singularités impersonnelles"
+      ],
+      [
+        "21",
+        "Effectuation et événement"
+      ],
+      [
+        "23",
+        "Aiôn"
+      ],
+      [
+        "25",
+        "Univocité"
+      ]
+    ],
+    [
+      "route-sense-event",
+      "route-being-immanence",
+      "author-stoiciens"
+    ]
+  ],
+  [
+    "langage",
+    "Comment le sens se produit",
+    "Partir d’une phrase ordinaire, puis repérer l’instance qui produit le sens à travers la proposition et le non-sens.",
+    [
+      [
+        "3",
+        "Dimensions de la proposition"
+      ],
+      [
+        "4",
+        "Choses et propositions"
+      ],
+      [
+        "5",
+        "Paradoxes du sens"
+      ],
+      [
+        "7",
+        "Mots-valises"
+      ],
+      [
+        "11",
+        "Non-sens productif"
+      ],
+      [
+        "17",
+        "Genèse logique"
+      ],
+      [
+        "26",
+        "Langage et événement"
+      ],
+      [
+        "34",
+        "Organisation secondaire"
+      ]
+    ],
+    [
+      "interlude-analytic",
+      "author-carroll",
+      "author-meinong"
+    ]
+  ],
+  [
+    "structure",
+    "La genèse des individus et des problèmes",
+    "Comprendre comment des séries et des singularités deviennent les conditions réelles d’un monde et d’un sujet individués, sans partir d’une conscience constituée.",
+    [
+      [
+        "6",
+        "Séries hétérogènes"
+      ],
+      [
+        "8",
+        "Structure"
+      ],
+      [
+        "9",
+        "Problème"
+      ],
+      [
+        "10",
+        "Jeu idéal"
+      ],
+      [
+        "15",
+        "Champ impersonnel"
+      ],
+      [
+        "16",
+        "Genèse ontologique"
+      ],
+      [
+        "17",
+        "Genèse logique"
+      ],
+      [
+        "24",
+        "Divergence affirmative"
+      ]
+    ],
+    [
+      "route-transc-genesis",
+      "route-subject",
+      "work-dr",
+      "interlude-struct",
+      "author-leibniz"
+    ]
+  ],
+  [
+    "temps",
+    "Temps, éthique et pensée de l’événement",
+    "Distinguer deux régimes du temps et rendre intelligible le geste de contre-effectuation sans transformer le malheur en idéal.",
+    [
+      [
+        "10",
+        "Deux lectures du temps"
+      ],
+      [
+        "18",
+        "Images de la philosophie"
+      ],
+      [
+        "19",
+        "Humour et parole"
+      ],
+      [
+        "20",
+        "Problème moral stoïcien"
+      ],
+      [
+        "21",
+        "Effectuation et contre-effectuation"
+      ],
+      [
+        "22",
+        "Fêlure et corps"
+      ],
+      [
+        "23",
+        "Chronos et Aiôn"
+      ],
+      [
+        "24",
+        "Communication des événements"
+      ]
+    ],
+    [
+      "route-time",
+      "route-image-thought",
+      "author-bousquet",
+      "author-fitzgerald",
+      "author-lowry"
+    ]
+  ],
+  [
+    "corps",
+    "Du corps au langage : genèse dynamique",
+    "Suivre le caractère fragile des surfaces et les étapes théoriques par lesquelles Deleuze articule voix, phantasme, pensée et langage. Les modèles psychanalytiques sont historiquement situés.",
+    [
+      [
+        "13",
+        "Artaud et Carroll"
+      ],
+      [
+        "27",
+        "Oralité et voix"
+      ],
+      [
+        "28",
+        "Surfaces physiques"
+      ],
+      [
+        "29",
+        "Charnière vers le sens"
+      ],
+      [
+        "30",
+        "Phantasme"
+      ],
+      [
+        "31",
+        "Genèse de la pensée"
+      ],
+      [
+        "32",
+        "Séries sexuelles"
+      ],
+      [
+        "33",
+        "Les aventures d’Alice"
+      ],
+      [
+        "34",
+        "Production du langage"
+      ]
+    ],
+    [
+      "interlude-psy",
+      "author-freud",
+      "author-klein",
+      "author-artaud",
+      "author-lacan"
+    ]
+  ],
+  [
+    "difference",
+    "Différence, simulacre et affirmation",
+    "Confronter la sélection platonicienne à la pluralité naturaliste et à l’éternel retour ; ne pas identifier les simulacres antiques et modernes.",
+    [
+      [
+        "12",
+        "Paradoxe et sens commun"
+      ],
+      [
+        "24",
+        "Synthèse disjonctive"
+      ],
+      [
+        "25",
+        "Univocité"
+      ],
+      [
+        "A1",
+        "Platon et le simulacre"
+      ],
+      [
+        "A2",
+        "Lucrèce et le simulacre"
+      ],
+      [
+        "A3",
+        "Klossowski et le retour différentiel"
+      ]
+    ],
+    [
+      "route-difference",
+      "work-nietzsche",
+      "author-nietzsche",
+      "author-platon",
+      "author-lucrece",
+      "author-klossowski"
+    ]
+  ],
+  [
+    "autrui",
+    "Autrui, désir et mondes possibles",
+    "Comprendre ce qui fait qu’un monde est partagé et que ses horizons restent perceptibles ; distinguer la personne réelle de la structure Autrui.",
+    [
+      [
+        "15",
+        "Singularité impersonnelle"
+      ],
+      [
+        "16",
+        "Monde et individu"
+      ],
+      [
+        "30",
+        "Phantasme"
+      ],
+      [
+        "A3",
+        "Corps-langage et identité"
+      ],
+      [
+        "A4",
+        "Autrui et le possible"
+      ],
+      [
+        "A5",
+        "Fêlure et appartenance à un milieu"
+      ]
+    ],
+    [
+      "interlude-phenom",
+      "author-sartre",
+      "author-tournier",
+      "work-proust"
+    ]
+  ],
+  [
+    "litterature",
+    "La littérature comme mode de pensée",
+    "Comparer les fonctions distinctes des œuvres littéraires dans la construction philosophique, sans réduire les auteurs à des exemples interchangeables.",
+    [
+      [
+        "1",
+        "Alice et le pur devenir"
+      ],
+      [
+        "13",
+        "Deux régimes du langage"
+      ],
+      [
+        "22",
+        "Fitzgerald et Lowry"
+      ],
+      [
+        "30",
+        "Phantasme"
+      ],
+      [
+        "33",
+        "Alice et les séries"
+      ],
+      [
+        "A3",
+        "Klossowski"
+      ],
+      [
+        "A4",
+        "Tournier"
+      ],
+      [
+        "A5",
+        "Zola"
+      ]
+    ],
+    [
+      "interlude-french-theory",
+      "author-zola",
+      "author-proust",
+      "work-ao"
+    ]
+  ]
+];
+const LDS_CROSS_DISTINCTIONS=[
+  [
+    "Sens et signification",
+    "Le sens comme exprimé et événement ne se réduit ni à la désignation d’un objet ni aux conditions générales d’une proposition.",
+    [
+      "3",
+      "4",
+      "5",
+      "17"
+    ]
+  ],
+  [
+    "Deux non-sens",
+    "Le non-sens de surface distribue le sens entre des séries ; l’effondrement en profondeur dissocie les fonctions du langage. Ne pas réduire cette distinction à des personnes saines ou malades.",
+    [
+      "11",
+      "13",
+      "27"
+    ]
+  ],
+  [
+    "Deux causalités",
+    "La causalité physique concerne les corps ; la quasi-causalité donne au sens une organisation propre. Les deux ne se substituent pas.",
+    [
+      "2",
+      "14",
+      "21"
+    ]
+  ],
+  [
+    "Aiôn et synthèses du temps",
+    "La ligne de l’événement chez LDS et les trois synthèses dans DR se répondent, mais Chronos et Aiôn ne correspondent pas terme à terme à ces synthèses.",
+    [
+      "10",
+      "23",
+      "25"
+    ]
+  ],
+  [
+    "Possible et virtuel",
+    "Le possible exprimé chez Tournier contribue à organiser un monde perceptif. Le virtuel de DR est un problème réel qui s’actualise par différenciation. Ce ne sont pas deux noms d’un même régime.",
+    [
+      "9",
+      "16",
+      "A4"
+    ]
+  ],
+  [
+    "Les trois usages du simulacre",
+    "Chez Platon, modèle/copie et sélection ; chez Lucrèce, émissions matérielles ; dans le renversement deleuzien et Klossowski, production différentielle. Distinguer les régimes antiques et modernes.",
+    [
+      "A1",
+      "A2",
+      "A3"
+    ]
+  ],
+  [
+    "Fêlure : Fitzgerald, Lowry et Zola",
+    "La série 22 distingue événement et processus corporels ; Zola construit une continuité épique de la fêlure dans le cycle romanesque. Aucun de ces registres n’est une lésion médicale cachée.",
+    [
+      "22",
+      "A5"
+    ]
+  ],
+  [
+    "Phantasme : genèse et littérature",
+    "Dans les séries finales, le phantasme articule la production du sens ; les appendices déplacent cette question à travers le double, les éléments et l’objet épique. Le terme ne désigne pas partout le même objet.",
+    [
+      "29",
+      "30",
+      "32",
+      "A3",
+      "A4",
+      "A5"
+    ]
+  ],
+  [
+    "Disjonction et éternel retour",
+    "La divergence devient relation affirmative, et non simple fusion des termes ou retour à une même identité. Klossowski éclaire le critère du retour.",
+    [
+      "24",
+      "25",
+      "A3"
+    ]
+  ],
+  [
+    "Vouloir l’événement et causalité réelle",
+    "La transformation du rapport au sens n’abolit ni la causalité corporelle ni le besoin de prévenir ou de soigner les dommages. Elle ne justifie pas la souffrance.",
+    [
+      "20",
+      "21",
+      "22"
+    ]
+  ],
+  [
+    "La psychanalyse dans LDS et après",
+    "LDS travaille avec des notions psychanalytiques de 1969 ; les reprises et critiques de L’Anti-Œdipe changent le problème. Ne pas lire rétrospectivement les deux œuvres comme un seul modèle.",
+    [
+      "27",
+      "28",
+      "29",
+      "30",
+      "34",
+      "A4",
+      "A5"
+    ]
+  ]
+];
+function ldsCrossPaths(){
+  return '<section class="section-card" id="a1-lds-cross-paths" data-a1-lds-cross-paths><h3>Choisir un fil de lecture</h3><p class="bodytext">Pour une première entrée, choisir une question et suivre les passages indiqués. Le plan chronologique reste disponible : ces parcours sont des reconstructions Atlas, pas de nouveaux chapitres de Deleuze.</p><div class="lds-cross-grid">'+LDS_CROSS_PATHS.map(([id,title,lead,stages])=>'<div class="lds-cross-card" id="a1-lds-cross-'+esc(id)+'" data-a1-lds-cross-path="'+esc(id)+'"><h4>'+esc(title)+'</h4><p class="bodytext">'+esc(lead)+'</p><ol class="lds-cross-steps">'+stages.map(([k,label])=>'<li>'+ldsLocalJump('a1-lds-depth-'+k,ldsDepthLabel(k)+' · '+label)+' <span class="lds-depth-reference">p. '+esc(LDS_DEPTH_META[k][1])+'</span></li>').join('')+'</ol></div>').join('')+'</div><div class="a1matrix-links"><button class="a1matrix-jump" type="button" data-a1-lds-mode="compact" onclick="ldsSetReadingMode(true)">Réduire les lectures détaillées</button><button class="a1matrix-jump" type="button" data-a1-lds-mode="expanded" onclick="ldsSetReadingMode(false)">Développer les lectures détaillées</button>'+ldsLocalJump('a1-lds-appendices','Accéder aux appendices')+'</div></section>';
+}
+function ldsCrossDistinctions(){
+  return '<section class="section-card" id="a1-lds-cross-distinctions" data-a1-lds-cross-distinctions><h3>Comparer les usages sans les confondre</h3><div class="lds-cross-dist-list">'+LDS_CROSS_DISTINCTIONS.map(([title,definition,ks],i)=>'<div class="lds-cross-dist" data-a1-lds-cross-dist="'+(i+1)+'"><h4>'+esc(title)+'</h4><p class="bodytext">'+esc(definition)+'</p><div class="a1matrix-links">'+ks.map(k=>ldsLocalJump('a1-lds-depth-'+k,ldsDepthLabel(k))).join('')+'</div></div>').join('')+'</div></section>';
+}
 function ldsIsAppendix(n){return /^A[1-5]$/.test(String(n));}
 function ldsDepthLabel(n){return ldsIsAppendix(n)?'Appendice '+String(n).slice(1):'Série '+n;}
 function ldsDepthPanel(n){
@@ -19836,14 +20307,23 @@ function ldsDepthPanel(n){
   const isAppendix=ldsIsAppendix(n);
   const neighbours=(isAppendix?['A'+(Number(n.slice(1))-1),'A'+(Number(n.slice(1))+1)]:[n-1,n+1]).filter(k=>LDS_DEPTH_META[k]).map(k=>ldsLocalJump('a1-lds-depth-'+k,ldsDepthLabel(k))).join('');
   const readingSources=n==='A5'?'<p class="bodytext"><b>Repères dans les textes cités.</b> Émile Zola, La Bête humaine, L’Assommoir, Nana, Thérèse Raquin et Le Docteur Pascal. Le texte rapproche la fêlure de Fitzgerald et Lowry (p. 373), la conception historique de l’hérédité dissimilaire de Charcot et Jacques Nassif (p. 377 n. 1), puis l’hommage de Céline à Zola (p. 379 n. 2). La p. 386 clôt le texte ; p. 387 commence la table des matières. Lecture des arguments de Deleuze, non édition critique des romans. Les théories médicales du XIXe siècle et le vocabulaire métapsychologique de l’Instinct de mort sont des références historiques et littéraires, non des connaissances génétiques actuelles ni des diagnostics. Les violences et les conduites dommageables mises en fiction ne sont pas valorisées ni à reproduire.</p>':n==='A4'?'<p class="bodytext"><b>Repères dans les textes cités.</b> Michel Tournier, Vendredi ou les limbes du Pacifique (1967) ; Daniel Defoe, Robinson Crusoé, et Pierre Macherey, Pour une théorie de la production littéraire (p. 352 n. 3) ; Proust et Albertine (p. 357) ; Sartre, L’Être et le Néant, et Leibniz (p. 356, 360 n. 11) ; Henri Michaux, Les Grandes Épreuves de l’esprit (p. 365 n. 20) ; Lacan, Jean Clavreul et Guy Rosolato, Le Désir et la perversion (p. 371 n. 26). <a class="lds-depth-ref" href="https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=177" target="_blank" rel="noopener noreferrer">Témoin complémentaire : p. 354–355</a>. La p. 350 est partagée avec Klossowski ; la p. 373 ouvre Zola. Les notions cliniques historiques et les transformations du désir sont étudiées comme construction littéraire et philosophique, non comme diagnostic actuel, modèle empirique ou manière de vivre à adopter. Les passages coloniaux sont contextualisés ; aucun type de personne n’est identifié à la fonction narrative que lui attribue Robinson.</p>':n==='A3'?'<p class="bodytext"><b>Repères dans les textes cités.</b> Klossowski, Les Lois de l’hospitalité (Roberte ce soir, La Révocation de l’édit de Nantes, Le Souffleur et postface) ; Le Bain de Diane (p. 327 n. 2), Un si funeste désir (p. 326, 332, 336, 338, 341), traduction de l’Énéide (p. 332), Le Baphomet (p. 338–347), Oubli et anamnèse dans l’expérience vécue de l’éternel retour du Même et La Période turinoise de Nietzsche (p. 346–348). Foucault, La Prose d’Actéon (p. 330 n. 7) ; Gombrowicz, La Pornographie (p. 336–337) ; Kant, Critique de la raison pure, l’Idéal (p. 343 n. 29). <a class="lds-depth-ref" href="https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=166" target="_blank" rel="noopener noreferrer">Témoin complémentaire : p. 332–333</a>. La p. 350 contient la fin de Klossowski et le début de Tournier. Les violences de la fiction et le vocabulaire clinique historique sont étudiés sous leur statut littéraire et philosophique, non comme normes, diagnostics ni pratiques à reproduire. Lecture des arguments de Deleuze, non édition critique des textes cités.</p>':n==='A2'?'<p class="bodytext"><b>Repères dans les textes cités.</b> Lucrèce, De rerum natura, livres I–VI : diversité (II, 342–376 et suiv.), minima (I, 599–634), clinamen (II, 243–250), figures (II, 483–499), mondes (II, 541–568), émissions, rêve et désir (IV), histoire des inventions et des croyances (V). Épicure, Lettre à Hérodote, 48, 61–62 et 79 ; Pensées, 20 et autres repères p. 316 n. 18 ; Cicéron, De fato (p. 312 n. 7) ; confrontation à Spinoza (p. 316), Hume (p. 319) et Nietzsche (p. 323). <a class="lds-depth-ref" href="https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=158" target="_blank" rel="noopener noreferrer">Témoin complémentaire : p. 316–317</a>. Lecture des arguments de Deleuze, non édition critique des textes anciens ; son atomisme n’est pas une théorie scientifique actuelle.</p>':n==='A1'?'<p class="bodytext"><b>Repères dans les textes cités.</b> Platon, Phèdre, Politique, Sophiste (notamment 236 b, 264 c) ; Philèbe ; Derrida, La Pharmacie de Platon (p. 296–297 n. 2) ; Althusser, Pour Marx, p. 101 (p. 300 n. 5) ; Eco, L’Œuvre ouverte et Gombrowicz, Cosmos (p. 301 n. 6) ; Blanchot, Le Rire des dieux (p. 303 n. 7) ; Nietzsche, Par-delà le bien et le mal, § 289 (p. 304 n. 8) ; Klossowski, Un si funeste désir (p. 305 n. 10). Lecture des arguments de Deleuze, non collation exhaustive des sources citées. La page 307 clôt ce texte et ouvre celui sur Lucrèce.</p>':n===3?'<p class="bodytext"><b>Lectures complémentaires.</b> <a class="lds-depth-ref" href="https://fair-use.org/mind/1895/04/what-the-tortoise-said-to-achilles" target="_blank" rel="noopener noreferrer">Carroll, dialogue original (1895)</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/husserl/" target="_blank" rel="noopener noreferrer">Husserl : interprétations du noème (SEP)</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/archives/fall2024/entries/frege/index.html" target="_blank" rel="noopener noreferrer">Frege : sens et référence (SEP)</a>.</p>':n===5?'<p class="bodytext"><b>Lectures complémentaires.</b> <a class="lds-depth-ref" href="https://home.sandiego.edu/~baber/metaphysics/readings/Frege.SenseAndReference.pdf" target="_blank" rel="noopener noreferrer">Frege, sens et référence</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/arabic-islamic-essence/" target="_blank" rel="noopener noreferrer">Avicenne : essence et existence (SEP)</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/meinong/" target="_blank" rel="noopener noreferrer">Meinong : théorie des objets (SEP)</a>.</p>':n===6?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://lacanianworksexchange.net/wp-content/uploads/2023/06/19880101MullerRichardsonLacansSeminaronThePurloinedLetterMapoftheTextp77-82.PDF-2.pdf" target="_blank" rel="noopener noreferrer">Muller et Richardson : analyse du séminaire sur la Lettre volée</a>.</p>':n===7?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://www.gutenberg.org/cache/epub/29888/pg29888-images.html" target="_blank" rel="noopener noreferrer">Carroll, The Hunting of the Snark : préface originale</a> (frumious et Rilchiam, à comparer avec les traductions).</p>':n===8?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://philosophie.universite.tours/documents/1950_Claude_Levi_Strauss.pdf#page=40" target="_blank" rel="noopener noreferrer">Lévi-Strauss, Introduction à l’œuvre de Marcel Mauss (1950), p. XLVII–LI</a>. Distinguer sa théorie symbolique du prolongement deleuzien.</p>':n===9?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://www.gutenberg.org/ebooks/29042" target="_blank" rel="noopener noreferrer">Carroll, A Tangled Tale : les dix nœuds du récit</a>. Les références à Péguy, Proclus et Lautman sont indiquées selon les notes du texte de Deleuze.</p>':n===10?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://www.bnf.fr/fr/mediatheque/stephane-mallarme-jamais-un-coup-de-des-nabolira-le-hasard" target="_blank" rel="noopener noreferrer">BnF : le Coup de dés et son édition originale</a> (distinct du projet du Livre commenté par Scherer). Pour le stoïcisme, voir LDS p. 78, note 3 et les réserves explicites de Deleuze.</p>':n===11?'<p class="bodytext"><b>Lectures complémentaires.</b> <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/russell-paradox/" target="_blank" rel="noopener noreferrer">Paradoxe de Russell et théorie des types (SEP)</a> · <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/camus/" target="_blank" rel="noopener noreferrer">Camus : le problème de l’absurde (SEP)</a>. Distinguer ces deux problèmes du non-sens producteur.</p>':n===12?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://www.gutenberg.org/ebooks/12" target="_blank" rel="noopener noreferrer">Carroll, Through the Looking-Glass</a> (Humpty Dumpty, les jumeaux). La lecture philosophique ne se substitue pas au texte narratif.</p>':n===13?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Artaud, lettres à Henri Parisot ; Wolfson, contribution parue dans Les Temps modernes (1964) ; Freud, « L’inconscient » (1915). Ces matériaux sont abordés à partir de la lecture de Deleuze, non comme expertise clinique ou lecture intégrale indépendante de ces textes.</p>':n===14?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Husserl, Idées I, quatrième section et commentaires de Ricœur et Fink ; Sartre, La Transcendance de l’Ego (1936–1937). <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/husserl/" target="_blank" rel="noopener noreferrer">Repères sur Husserl (SEP)</a>. Distinguer ces positions du prolongement deleuzien.</p>':n===15?'<p class="bodytext"><b>Lectures complémentaires.</b> <a class="lds-depth-ref" href="https://www.persee.fr/doc/bupsy_0007-4403_1967_num_20_252_7292_t1_0102_0000_2" target="_blank" rel="noopener noreferrer">Compte rendu de L’Individu et sa genèse physico-biologique (1967)</a> · Simondon, édition 1964, pp. 260–264, citée par Deleuze p. 126 note 3 ; Lautman, Le Problème du temps, pp. 41–42, cité p. 127 note 4. La référence à Nietzsche relève de la reconstruction de Deleuze, non d’une expertise biographique ou médicale.</p>':n===16?'<p class="bodytext"><b>Lecture complémentaire.</b> <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/Essais_de_Th%C3%A9odic%C3%A9e/Troisi%C3%A8me_partie" target="_blank" rel="noopener noreferrer">Leibniz, Essais de Théodicée, §§ 414–416 : le palais des destinées</a>. Distinguer la sélection divine du monde dans le texte de Leibniz et le problème deleuzien des divergences. Husserl, Méditations cartésiennes § 48, et Borges, Le Jardin aux sentiers qui bifurquent, sont également discutés par Deleuze. <a class="lds-depth-ref" href="https://www.gutenberg.org/ebooks/620" target="_blank" rel="noopener noreferrer">Carroll, Sylvie and Bruno</a> : la série se termine p. 142 par la comparaison avec Alice.</p>':n===17?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Hegel, préface de la Phénoménologie de l’esprit ; Leibniz, Nouveaux essais IV, ch. 1 (p. 147 n. 1) ; Husserl, Idées I §§ 114 et 124 ; Bordas-Demoulin, Le Cartésianisme (p. 148 n. 3) ; Apulée, De l’interprétation (p. 149 n. 4) et Plotin, II, 7, 1 (p. 150 n. 5). Les renvois servent à retrouver les confrontations, non à établir une lecture indépendante exhaustive.</p>':n===18?'<p class="bodytext"><b>Lectures complémentaires.</b> <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/La_R%C3%A9publique_%28trad._Chambry%29/Livre_VII" target="_blank" rel="noopener noreferrer">Platon, République VII</a> · Diogène Laërce, <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/Vies_et_doctrines_des_philosophes_de_l%E2%80%99Antiquit%C3%A9/Livre_VI" target="_blank" rel="noopener noreferrer">livre VI (Cyniques)</a> et <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/Vies_et_doctrines_des_philosophes_de_l%E2%80%99Antiquit%C3%A9/Livre_VII" target="_blank" rel="noopener noreferrer">livre VII (Stoïciens)</a> · repères historiques <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/empedocles/" target="_blank" rel="noopener noreferrer">Empédocle</a> et <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/stoicism/" target="_blank" rel="noopener noreferrer">Stoïcisme</a> (SEP). Les anecdotes anciennes et les images philosophiques ne sont pas des prescriptions ni des diagnostics.</p>':n===19?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Platon, Cratyle ; Kant, Critique de la raison pure, « De l’idéal transcendantal » (p. 163) ; Kierkegaard, Le Concept d’ironie (p. 164) ; Bréhier, La Théorie des incorporels dans l’ancien stoïcisme (p. 161). Les comparaisons avec le Zen, la littérature et le tragique appartiennent à cette reconstruction de Deleuze.</p>':n===20?'<p class="bodytext"><b>Confrontations et repères historiques.</b> Diogène Laërce, <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/Vies_et_doctrines_des_philosophes_de_l%E2%80%99Antiquit%C3%A9/Livre_VII" target="_blank" rel="noopener noreferrer">livre VII</a> ; Goldschmidt, Le Système stoïcien et l’idée de temps (1953) ; Cicéron, De la divination ; Plutarque et Wittgenstein sont également mobilisés par Deleuze. Voir <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/stoicism/" target="_blank" rel="noopener noreferrer">Stoïcisme (SEP)</a> pour situer la reconstruction. Les renvois aux sources citées ne constituent pas une lecture indépendante exhaustive.</p>':n===21?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Joe Bousquet, Les Capitales (p. 177 n. 2), René Nelli et Ferdinand Alquié, Cahiers du Sud n° 305 (1950), Maurice Blanchot, L’Espace littéraire (p. 178–179). Le rapprochement avec Nietzsche porte sur l’amor fati et le ressentiment. Ces renvois servent à retrouver les confrontations, non à établir une lecture indépendante exhaustive.</p>':n===22?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Francis Scott Fitzgerald, La Fêlure (The Crack-Up, 1936) ; Malcolm Lowry, Au-dessous du volcan et Choix de lettres ; Maurice Blanchot, L’Espace littéraire ; Günther Stein, « Pathologie de la liberté », Recherches philosophiques VI (1936–1937) ; William S. Burroughs (p. 189). La diversité des œuvres et le vocabulaire clinique historiquement situé ne doivent pas être confondus : ces pages demandent une lecture philosophique et littéraire, et ne proposent aucun conseil de santé.</p>':n===23?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Boèce, Consolation de la philosophie (prose 6, p. 190 n. 1), Diogène Laërce VII, 147 ; Marc Aurèle, Pensées VI, 7 et XII, 14 ; Platon, Parménide, deuxième et troisième hypothèses. <b>Confrontations Atlas :</b> Bergson, <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/Page%3ABergson_-_Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience.djvu/91" target="_blank" rel="noopener noreferrer">Essai, durée qualitative</a> ; Matière et mémoire, ch. III ; Deleuze, <a class="lds-depth-ref" href="https://mlav.land/uploads/pdfs/books/DELEUZE-1968-DifferenceEtRepetition.pdf#page=124" target="_blank" rel="noopener noreferrer">Différence et répétition, p. 120</a>, forme vide et césure. Ces rapprochements pédagogiques sont distincts des citations de la série 23.</p>':n===24?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Cicéron, De fato, § 8 ; Canguilhem, Le Normal et le pathologique (éd. 1966, p. 90, cité p. 199 n. 3) ; Leibniz, théorie de la compossibilité ; Hegel, Science de la logique, contradiction (p. 202 n. 4) ; Nietzsche, Ecce Homo (p. 203 n. 5) ; Klossowski, « Oubli et anamnèse dans l’expérience vécue de l’éternel retour du même » et Les Lois de l’hospitalité (p. 206 n. 7), appendice III de LDS. Ces renvois servent à retrouver les confrontations et ne valent pas une lecture indépendante exhaustive de chaque ouvrage.</p>':n===25?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Klossowski, « La période turinoise de Nietzsche » (p. 209 n. 1), Borges, Le Jardin aux sentiers qui bifurquent (p. 210 n. 2), Bernard Groethuysen, « De quelques aspects du temps », Recherches philosophiques V, 1935–1936, et Joe Bousquet, Les Capitales (p. 211 n. 3). <b>Confrontations Atlas :</b> Différence et répétition, ch. I p. 57–61 ; <a class="lds-depth-ref" href="https://plato.stanford.edu/entries/duns-scotus/" target="_blank" rel="noopener noreferrer">Duns Scot, concept univoque de l’être (SEP)</a> ; <a class="lds-depth-ref" href="https://fr.wikisource.org/wiki/%C3%89thique/Partie_I" target="_blank" rel="noopener noreferrer">Spinoza, Éthique I, propositions 14–15</a>. La généalogie de DR ne signifie pas une doctrine identique chez les trois philosophes ; elle est distinguée de la lecture propre à LDS 25.</p>':n===26?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Gustave Guillaume, « Époques et niveaux temporels dans le système de la conjugaison française », Cahiers de linguistique structurale n° 4, et Emmanuel Ortigues, Le Discours et le symbole (Aubier, 1962), p. 215 n. 1. Le contraste entre Épicuriens et Stoïciens est reconstruit par Deleuze pour poser le problème du langage. Ces repères bibliographiques ne constituent pas une lecture indépendante exhaustive des ouvrages cités ; les rapprochements linguistiques sont historiquement situés.</p>':n===27?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Mélanie Klein, La Psychanalyse des enfants (1932) et Développements de la psychanalyse (1952) ; Bergson, L’Énergie spirituelle, p. 101–102 (LDS p. 226 n. 6). <a class="lds-depth-ref" href="https://melanie-klein-trust.org.uk/theory/paranoid-schizoid-position/" target="_blank" rel="noopener noreferrer">Klein Trust : position paranoïde-schizoïde</a>. Distinguer les hypothèses métapsychologiques historiques, la reprise critique de Deleuze et les connaissances cliniques actuelles.</p>':n===28?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Simondon (p. 229 n. 1), Klein, La Psychanalyse des enfants (p. 230 n. 2), Laplanche et Pontalis, Vocabulaire de la psychanalyse (p. 232 n. 3), et le stade du miroir de Lacan. Le vocabulaire sexuel et les normes de développement invoquées sont ceux d’un modèle historique ; ils ne constituent ni prescriptions ni conclusions cliniques validées.</p>':n===29?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Freud, Au-delà du principe de plaisir, ch. 4 (LDS p. 237 n. 1), Le Moi et le Ça, ch. 4 (p. 243 n. 3) ; Hölderlin, interprétation du retrait (p. 240 n. 2). La distinction des surfaces est la construction philosophique de Deleuze, non une norme clinique ou un modèle anatomique.</p>':n===30?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Freud, Cinq psychanalyses, L’Homme aux loups, V (p. 245 n. 1) ; Laplanche et Pontalis, Fantasme originaire, fantasmes des origines, origine du fantasme (p. 247–248) ; Benveniste, Remarques sur la fonction du langage dans la découverte freudienne (p. 248–249 n. 3) ; Luce Irigaray, Du Fantasme et du verbe, L’Arc n° 34, 1968 (p. 250–251 n. 4) ; Susan Isaacs, Nature et fonction du phantasme (p. 252 n. 5). Ces textes sont contextualisés à partir de la lecture de Deleuze, non collationnés intégralement.</p>':n===31?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Laplanche et Pontalis, Fantasme originaire... (p. 253 n. 1), Klossowski, Avertissement et Postface aux Lois de l’hospitalité (p. 255 n. 2), Edmond Perrier, L’Origine des embranchements du règne animal, Scientia, mai 1918 ; Freud, Au-delà du principe de plaisir, ch. 4, et Simondon (p. 259 n. 3). Les analogies topologiques ne sont pas un modèle neurologique contemporain ni une norme clinique.</p>':n===32?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Laplanche et Pontalis, Fantasme originaire... (p. 263 n. 2) ; Lacan, Le Mythe individuel du névrosé (p. 266) ; Proust, La Recherche (p. 266) ; Robert Pujol, Approche théorique du fantasme (p. 268 n. 5) ; Serge Leclaire, Psychanalyser, Seuil, 1968 (p. 269 n. 6 et p. 270 n. 7), et Note sur l’objet de la psychanalyse, Cahiers pour l’analyse n° 2. Les rapprochements psychanalytiques et linguistiques de 1969 sont des hypothèses historiquement situées ; la série 32 se termine bien p. 272, comme le confirme l’intitulé de la série 33 à la page suivante.</p>':n===33?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Carroll, Alice au pays des merveilles, De l’autre côté du miroir, Sylvie et Bruno et The Three Voices (p. 274 n. 1) ; Blanchot (p. 277) ; Lasègue, Études médicales (p. 277 n. 2). La lecture d’Atlas porte sur la composition de l’œuvre et ne propose aucune qualification clinique de Carroll ou de ses personnages.</p>':n===34?'<p class="bodytext"><b>Lectures citées dans le texte.</b> Renvoi de Deleuze à l’appendice I (p. 280 n. 1), à la discussion lacanienne rapportée par Laplanche et Leclaire (p. 289 n. 5), et à la composition musicale finale (p. 290). <a class="lds-depth-ref" href="https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=142" target="_blank" rel="noopener noreferrer">Témoin complémentaire : p. 284–285</a> · <a class="lds-depth-ref" href="https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=145" target="_blank" rel="noopener noreferrer">Conclusion p. 290</a>. Les positions historiques n’ont ni valeur diagnostique ni portée prescriptive.</p>':'';
-  return '<section class="section-card lds-depth-panel" id="a1-lds-depth-'+n+'" '+(isAppendix?'data-a1-lds-appendix-depth':'data-a1-lds-depth')+'="'+n+'"><h3 id="a1-lds-depth-title-'+n+'">Lecture approfondie · '+ldsDepthLabel(n)+' — '+title+'</h3><p class="bodytext"><b>'+lead+'</b></p><p class="bodytext">Minuit 1969 · p. '+pages+'. Repères de lecture et exemples reconstruits par Atlas.'+qualifier+'</p><div class="a1matrix-links">'+ldsLocalJump(isAppendix?'a1-lds-appendices':'a1-lds-series-'+n,'Retour au plan')+neighbours+'</div>'+readingSources+'<div class="lds-depth-units">'+LDS_DEPTH_UNITS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-unit="'+(i+1)+'"><summary>'+esc(r[1])+'</summary><p class="bodytext">'+esc(r[2])+'</p><p class="bodytext"><b>Distinction à garder.</b> '+esc(r[3])+'</p><p>'+ldsDepthPage(r[0])+'</p></details>').join('')+'</div>'+LDS_DEPTH_TABLES[n].map(ldsDepthTable).join('')+'<h4>Comprendre sans réciter</h4>'+LDS_DEPTH_LABS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-lab="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+esc(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+esc(r[2])+'</p></details>').join('')+'<h4>Notions à retrouver</h4><div class="a1matrix-links">'+LDS_DEPTH_GLOSS.filter(r=>r[4]===n).map(r=>'<button class="a1matrix-jump" type="button" data-a1-lds-gloss="'+esc(r[0])+'" onclick="go(\'glossary/\'+encodeURIComponent(this.dataset.a1LdsGloss))">'+esc(r[0])+'</button>').join('')+'</div><h4>Confrontations et prolongements</h4>'+LDS_DEPTH_LINKS.filter(r=>r[0]===n).map(r=>'<div class="lds-depth-relation" data-a1-lds-related="'+esc(r[1])+'"><b>'+esc(r[2])+'</b><p class="bodytext">'+esc(r[3])+' <span class="lds-depth-reference">p. '+esc(r[4])+'</span></p>'+ldsFocusLink(r[1],ldsBackId(n,r[1]),'Retrouver dans le dossier')+'</div>').join('')+'<p class="transition"><b>Transition.</b> '+end+'</p></section>';
+  return '<section class="section-card lds-depth-panel" id="a1-lds-depth-'+n+'" '+(isAppendix?'data-a1-lds-appendix-depth':'data-a1-lds-depth')+'="'+n+'"><h3 id="a1-lds-depth-title-'+n+'">Lecture approfondie · '+ldsDepthLabel(n)+' — '+title+'</h3><p class="bodytext"><b>'+lead+'</b></p><p class="bodytext">Minuit 1969 · p. '+pages+'. Repères de lecture et exemples reconstruits par Atlas.'+qualifier+'</p><div class="a1matrix-links">'+ldsLocalJump(isAppendix?'a1-lds-appendices':'a1-lds-series-'+n,'Retour au plan')+neighbours+'</div><details class="lds-reading-body" data-a1-lds-panel-body="'+n+'" open><summary>Repères, tableaux, ateliers et confrontations</summary>'+readingSources+'<div class="lds-depth-units">'+LDS_DEPTH_UNITS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-unit="'+(i+1)+'"><summary>'+esc(r[1])+'</summary><p class="bodytext">'+esc(r[2])+'</p><p class="bodytext"><b>Distinction à garder.</b> '+esc(r[3])+'</p><p>'+ldsDepthPage(r[0])+'</p></details>').join('')+'</div>'+LDS_DEPTH_TABLES[n].map(ldsDepthTable).join('')+'<h4>Comprendre sans réciter</h4>'+LDS_DEPTH_LABS[n].map((r,i)=>'<details class="a1kant-extra" data-a1-lds-depth-lab="'+(i+1)+'"><summary>'+esc(r[0])+'</summary><p class="bodytext"><b>Question.</b> '+esc(r[1])+'</p><p class="bodytext"><b>Correction.</b> '+esc(r[2])+'</p></details>').join('')+'<h4>Notions à retrouver</h4><div class="a1matrix-links">'+LDS_DEPTH_GLOSS.filter(r=>r[4]===n).map(r=>'<button class="a1matrix-jump" type="button" data-a1-lds-gloss="'+esc(r[0])+'" onclick="go(\'glossary/\'+encodeURIComponent(this.dataset.a1LdsGloss))">'+esc(r[0])+'</button>').join('')+'</div><h4>Confrontations et prolongements</h4>'+LDS_DEPTH_LINKS.filter(r=>r[0]===n).map(r=>'<div class="lds-depth-relation" data-a1-lds-related="'+esc(r[1])+'"><b>'+esc(r[2])+'</b><p class="bodytext">'+esc(r[3])+' <span class="lds-depth-reference">p. '+esc(r[4])+'</span></p>'+ldsFocusLink(r[1],ldsBackId(n,r[1]),'Retrouver dans le dossier')+'</div>').join('')+'</details><p class="transition"><b>Transition.</b> '+end+'</p></section>';
 }
 function ldsDepthBacklinks(page){
-  return LDS_DEPTH_LINKS.filter(r=>r[1]===page).map(r=>'<section class="section-card" id="'+ldsBackId(r[0],page)+'" data-a1-lds-backlink="'+r[0]+'"><h4>Confrontation · Logique du sens — '+ldsDepthLabel(r[0])+'</h4><p class="bodytext">'+esc(r[3])+'</p><p class="bodytext">LDS, Minuit 1969, p. '+esc(r[4])+'. Raccord à partir de la lecture de Deleuze ; ne vaut pas une nouvelle étude complète de ce dossier.</p><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+r[0],ldsIsAppendix(r[0])?'Lire l’appendice dans le dossier œuvre':'Lire la série dans le dossier œuvre')+'</div></section>').join('');
+  const rows=LDS_DEPTH_LINKS.filter(r=>r[1]===page);
+  const relatedPaths=LDS_CROSS_PATHS.filter(r=>r[4].includes(page));
+  const index=rows.length>3||relatedPaths.length?'<section class="section-card" id="a1-lds-backindex-'+esc(page)+'" data-a1-lds-backindex="'+esc(page)+'"><h4>Parcourir les raccords à Logique du sens</h4>'+(relatedPaths.length?'<div class="a1matrix-links">'+relatedPaths.map(r=>ldsFocusLink('work-lds','a1-lds-cross-'+r[0],r[1])).join('')+'</div>':'')+(rows.length>3?'<details class="lds-reading-body"><summary>Index des '+rows.length+' confrontations</summary><div class="a1matrix-links">'+rows.map(r=>ldsLocalJump(ldsBackId(r[0],page),ldsDepthLabel(r[0])+' · '+LDS_DEPTH_META[r[0]][0])).join('')+'</div></details>':'')+'</section>':'';
+  return index+rows.map(r=>'<section class="section-card" id="'+ldsBackId(r[0],page)+'" data-a1-lds-backlink="'+r[0]+'"><h4>Confrontation · Logique du sens — '+ldsDepthLabel(r[0])+'</h4><p class="bodytext">'+esc(r[3])+'</p><p class="bodytext">LDS, Minuit 1969, p. '+esc(r[4])+'. Raccord à partir de la lecture de Deleuze ; ne vaut pas une nouvelle étude complète de ce dossier.</p><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+r[0],ldsIsAppendix(r[0])?'Lire l’appendice dans le dossier œuvre':'Lire la série dans le dossier œuvre')+'</div></section>').join('');
 }
 function ldsGlossMarkup(name,c){
   const rows=LDS_DEPTH_GLOSS.filter(r=>r[0]===name);if(!rows.length)return '';
-  return '<div class="gloss-definition"><b>'+esc(c.hook||'')+'</b><br>'+esc(c.definition||'')+'</div><div class="gloss-source">Repères · '+esc(c.sources||'')+'</div><div class="a1matrix-links">'+rows.map(row=>ldsFocusLink('work-lds','a1-lds-depth-'+row[4],ldsIsAppendix(row[4])?'Lire l’appendice '+String(row[4]).slice(1):'Lire la série '+row[4])).join('')+'</div>';
+  const citation=row=>'Minuit 1969, '+(ldsIsAppendix(row[4])?'appendice '+String(row[4]).slice(1):'série '+row[4])+', p. '+row[3]+'.';
+  const suffix=rows.map(row=>row[2]).join(' ');
+  const suffixSources=rows.map(citation).join(' · ');
+  const combined=c.definition||'',sources=c.sources||'';
+  const prior=combined.endsWith(suffix)?combined.slice(0,-suffix.length).trim():combined;
+  const priorSources=sources.endsWith(suffixSources)?sources.slice(0,-suffixSources.length).replace(/\s*·\s*$/,'').trim():sources;
+  return (prior||priorSources?'<div class="gloss-definition" data-a1-lds-gloss-base><b>'+esc(c.hook||'')+'</b><br>'+esc(prior)+'</div><div class="gloss-source">'+esc(priorSources)+'</div>':'')+rows.map(row=>'<div class="lds-gloss-context" data-a1-lds-gloss-context="'+esc(row[4])+'"><div class="gloss-source">'+esc(ldsDepthLabel(row[4])+' — '+LDS_DEPTH_META[row[4]][0])+' · p. '+esc(row[3])+'</div><div class="gloss-definition"><b>'+esc(row[1])+'</b><br>'+esc(row[2])+'</div><div class="gloss-source">'+esc(citation(row))+'</div><div class="a1matrix-links">'+ldsFocusLink('work-lds','a1-lds-depth-'+row[4],ldsIsAppendix(row[4])?'Lire l’appendice '+String(row[4]).slice(1):'Lire la série '+row[4])+'</div></div>').join('');
 }
 
 function workLDS(){return shell(`
@@ -19851,7 +20331,7 @@ function workLDS(){return shell(`
 <section class="section-card"><h3>0. Lire la machine sans la réduire à 34 résumés</h3><div class="leadtext">Les séries ne sont pas des chapitres autonomes. Chaque série corrige, déplace ou génère la suivante. Deux mouvements s’entrecroisent : <b>genèse statique</b> et <b>genèse dynamique</b>. La première demande comment un champ de singularités produit individus, personnes et propositions ; la seconde demande comment un corps profond construit une surface capable de porter le sens.</div>
 <div class="lds-axis"><div class="lds-axis-card"><h4>Profondeur</h4><p>Corps, mélanges, action et passion. Quand la surface s’effondre, le mot peut redevenir cri, souffle et souffrance — Artaud en est la figure-limite.</p></div><div class="lds-axis-card"><h4>Hauteur</h4><p>Essences, modèles, jugement et idéalisation. Platon représente le geste dominant d’une philosophie qui mesure depuis un principe supérieur.</p></div><div class="lds-axis-card"><h4>Surface</h4><p>Événements incorporels, sens, paradoxes, infinitifs. Les Stoïciens et Carroll rendent possible une philosophie qui ne monte ni ne plonge.</p></div></div>
 <div class="callout"><b>Formule.</b> Le sens est l’effet incorporel qui subsiste à la frontière des choses et des propositions. Le non-sens n’est pas son contraire : l’instance paradoxale qui circule entre séries agit comme quasi-cause et distribue le sens.</div></section>
-${ldsPrefacePanel()}<section class="section-card"><h3>1. Les 34 séries — carte traversable</h3><div class="bodytext"><p>Chaque carte répond à deux questions : <b>pourquoi cette série devient nécessaire</b>, et <b>ce qu’elle transforme</b>. Les sept blocs des séries et le huitième bloc consacré aux appendices sont des repères Atlas, non des divisions originales. Les pages de départ sont relevées dans le sommaire de Minuit 1969 (p. 387–392) et corrigées au besoin par les titres du texte imprimé : la série 33 commence p. 273, après la fin de la série 32 p. 272. Les liens ouvrent le cahier numérisé correspondant. Les 34 séries et les cinq textes des appendices disposent désormais d’une lecture approfondie. Choisir un bloc pour suivre l’argument, ou un appendice pour confronter la philosophie à ses interlocuteurs.</p><div class="a1matrix-links">${LDS_BLOCKS.map(b=>ldsLocalJump('a1-lds-block-'+b.items[0][0],b.range)).join('')}${ldsLocalJump('a1-lds-appendices','Les cinq appendices')}</div></div><div class="lds-blocks">${LDS_BLOCKS.map(ldsSeriesBlock).join('')}</div></section>
+${ldsPrefacePanel()}${ldsCrossPaths()}<section class="section-card"><h3>1. Les 34 séries — carte traversable</h3><div class="bodytext"><p>Chaque carte répond à deux questions : <b>pourquoi cette série devient nécessaire</b>, et <b>ce qu’elle transforme</b>. Les sept blocs des séries et le huitième bloc consacré aux appendices sont des repères Atlas, non des divisions originales. Les pages de départ sont relevées dans le sommaire de Minuit 1969 (p. 387–392) et corrigées au besoin par les titres du texte imprimé : la série 33 commence p. 273, après la fin de la série 32 p. 272. Les liens ouvrent le cahier numérisé correspondant. Les 34 séries et les cinq textes des appendices disposent désormais d’une lecture approfondie. Choisir un bloc pour suivre l’argument, ou un appendice pour confronter la philosophie à ses interlocuteurs.</p><div class="a1matrix-links">${LDS_BLOCKS.map(b=>ldsLocalJump('a1-lds-block-'+b.items[0][0],b.range)).join('')}${ldsLocalJump('a1-lds-appendices','Les cinq appendices')}</div></div><div class="lds-blocks">${LDS_BLOCKS.map(ldsSeriesBlock).join('')}</div></section>
 <section class="section-card"><h3>2. Chronos et Aiôn — deux temps incompatibles</h3><div class="lds-two"><div class="lds-panel"><h4>Chronos</h4><p><b>Ce qu’il mesure :</b> corps, actions, passions et mélanges. Le présent vivant est son centre.</p><p>Passé et futur y sont relatifs au présent. Même son dérèglement dans les profondeurs reste une aventure du présent corporel.</p></div><div class="lds-panel"><h4>Aiôn</h4><p><b>Ce qu’il distribue :</b> événements incorporels. L’instant n’a pas d’épaisseur et se partage indéfiniment en passé et futur.</p><p>Aiôn est une ligne sans centre. Il rend possible le jeu idéal, la contre-effectuation, la communication des événements et l’éternel retour du divergent.</p></div></div><div class="transition"><b>Pourquoi cette distinction commande le livre :</b> le même « événement » possède une effectuation corporelle dans Chronos et une vérité impersonnelle sur Aiôn. Les confondre détruirait précisément la différence entre corps et événement.</div></section>
 <section class="section-card"><h3>3. Genèse statique / genèse dynamique — la charnière du livre</h3><div class="lds-two"><div class="lds-panel"><h4>Genèse statique · séries 1–26</h4><p>Elle part d’un champ problématique de singularités et d’événements. Elle explique comment se constituent ensuite mondes compossibles, individus, personnes et dimensions de la proposition.</p><p><b>Mouvement :</b> le problème distribue des singularités ; celles-ci définissent l’événement et le sens ; leur effectuation engendre ensuite des individus et des personnes, tandis que leur expression engendre les dimensions de la proposition.</p></div><div class="lds-panel"><h4>Genèse dynamique · séries 27–34</h4><p>Elle repart des états de corps : profondeur, oralité, sexualité, surfaces physiques, phantasme, parole et verbe.</p><p><b>Mouvement :</b> la genèse part du corps profond et de ses bruits ; elle détache une voix, construit des surfaces sexuelles, fait du phantasme l’opérateur de leur résonance, puis atteint la surface métaphysique où le verbe et le langage deviennent possibles.</p></div></div><div class="callout"><b>Le point de rencontre est la série 29.</b> La surface physique issue du corps et la surface métaphysique du sens se raccordent. Le guide insiste sur une réserve : Deleuze laisse une part de « mystère » dans ce saut ; l’Atlas ne doit pas prétendre le mécaniser davantage que le texte.</div>
 <h4 style="margin-top:18px">Comment fonctionne la genèse statique ?</h4><div class="lds-genesis">
@@ -19904,8 +20384,8 @@ ${Object.keys(LDS_DEPTH_META).filter(ldsIsAppendix).map(ldsDepthPanel).join("")}
 <div class="lds-dist-row"><b>Genèse statique</b><b>Genèse dynamique</b><span>Du problème vers individu/proposition ; du corps vers surface/phantasme/langage.</span></div>
 <div class="lds-dist-row"><b>Copie</b><b>Simulacre</b><span>Participation interne au modèle contre puissance qui fait s’effondrer la distinction modèle/copie.</span></div>
 <div class="lds-dist-row"><b>Refoulement primaire</b><b>Refoulement secondaire</b><span>Le premier est constitutif de la surface ; le second censure des contenus déjà formés.</span></div>
-</div></section><section class="section-card"><h3>Raccord tardif — L’Épuisé</h3><div class="bodytext"><p>La combinatoire beckettienne reprend une logique de <b>disjonction non exclusive</b> : les termes peuvent être parcourus à travers leur distance sans être rabattus sur le choix d’un terme privilégié. <i>L’Épuisé</i> en fait une opération d’exhaustivité qui neutralise la préférence.</p></div><button class="work-link" onclick="go('work-epuise')"><b>L’Épuisé</b><span>De la disjonction à l’exhaustivité du possible.</span></button></section>
-<section class="section-card"><h3>Raccords du rhizome</h3><div class="relation-grid"><div class="relation-card"><span class="relation-type">Gottlob Frege · éclairage</span><h4><button class="term-link" onclick="go('interlude-analytic')">Gottlob Frege</button></h4><p>Situer la question du sens dans la logique moderne sans faire de Frege la source unique de LDS.</p></div><div class="relation-card"><span class="relation-type">Épicure · généalogie</span><h4><button class="term-link" onclick="go('author-epicure')">Épicure</button></h4><p>Fournir un pluralisme atomiste et une critique des totalités comme arrière-plan de la logique des rencontres.</p></div></div></section>`,{title:'Logique du sens',sub:'34 séries · 5 annexes · événement, surface et double genèse'})}
+</div></section>${ldsCrossDistinctions()}<section class="section-card"><h3>Raccord tardif — L’Épuisé</h3><div class="bodytext"><p>La combinatoire beckettienne reprend une logique de <b>disjonction non exclusive</b> : les termes peuvent être parcourus à travers leur distance sans être rabattus sur le choix d’un terme privilégié. <i>L’Épuisé</i> en fait une opération d’exhaustivité qui neutralise la préférence.</p></div><button class="work-link" onclick="go('work-epuise')"><b>L’Épuisé</b><span>De la disjonction à l’exhaustivité du possible.</span></button></section>
+<section class="section-card"><h3>Raccords du rhizome</h3><div class="relation-grid"><div class="relation-card"><span class="relation-type">Gottlob Frege · éclairage</span><h4><button class="term-link" onclick="go('interlude-analytic')">Gottlob Frege</button></h4><p>Situer la question du sens dans la logique moderne sans faire de Frege la source unique de LDS.</p></div><div class="relation-card"><span class="relation-type">Épicure · généalogie</span><h4><button class="term-link" onclick="go('author-epicure')">Épicure</button></h4><p>Fournir un pluralisme atomiste et une critique des totalités comme arrière-plan de la logique des rencontres.</p></div></div></section>`,{title:'Logique du sens',sub:'34 séries · 5 appendices · événement, surface et double genèse'})}
 
 function ldsAuthorPage(name,sub,sections){return shell(`<section class="work-hero"><div class="eyebrow">Auteur / intercesseur</div><h2>${esc(name)}</h2><div class="tagline">${esc(sub)}</div></section>${sections.map((x,i)=>`<section class="section-card"><h3>${i+1}. ${esc(x[0])}</h3><div class="bodytext"><p>${x[1]}</p></div></section>`).join('')}<section class="section-card"><button class="work-link" onclick="go('work-lds')"><b>Logique du sens</b><span>Voir la machine complète et la fonction de cet auteur dans les séries.</span></button></section>`,{title:name,sub:'Ce que Deleuze en extrait dans Logique du sens'})}
 function authorBousquet(){return ldsAuthorPage('Joë Bousquet','Blessure · événement pur · quasi-cause · humour · Amor fati',[
