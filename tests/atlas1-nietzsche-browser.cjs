@@ -3878,6 +3878,67 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await appendix.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
     if(pastViewport)await page.setViewportSize(pastViewport);
   }
+  // V10.237 — Harmonisation transversale : les 39 panneaux, parcours et régimes du glossaire.
+  {
+    await page.evaluate(()=>go('work-lds'));
+    const paths=page.locator('[data-a1-lds-cross-paths]');
+    await paths.waitFor();
+    assert.equal(await paths.locator('[data-a1-lds-cross-path]').count(),8);
+    assert.equal(await page.locator('[data-a1-lds-cross-dist]').count(),11);
+    assert.equal(await page.locator('[data-a1-lds-panel-body]').count(),39);
+    assert.equal(await page.locator('[data-a1-lds-depth-unit]').count(),812);
+    assert.equal(await page.locator('[data-a1-lds-depth-lab]').count(),210);
+    assert.equal(await page.locator('[data-a1-lds-depth-table]').count(),130);
+    assert.equal(await page.locator('[data-a1-lds-related]').count(),488);
+    assert.equal(await page.locator('[data-a1-lds-gloss]').count(),451);
+    assert.equal(await page.locator('#a1-lock-work-lds tbody tr').count(),8);
+    const targets=await paths.locator('[data-a1-lds-cross-path] [data-a1-lds-target]').evaluateAll(nodes=>[...new Set(nodes.map(x=>x.dataset.a1LdsTarget))]);
+    assert.equal(targets.length,39);
+    assert.ok(await page.evaluate(ids=>ids.every(id=>document.getElementById(id)),targets));
+    await paths.locator('[data-a1-lds-mode="compact"]').click();
+    assert.equal(await page.locator('[data-a1-lds-panel-body][open]').count(),0);
+    const panel=page.locator('[data-a1-lds-panel-body="22"]');
+    await paths.locator('[data-a1-lds-cross-path="temps"] [data-a1-lds-target="a1-lds-depth-22"]').click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-22');
+    assert.equal(await panel.getAttribute('open'),'');
+    assert.equal(await page.locator('[data-a1-lds-panel-body][open]').count(),1);
+    // Le renvoi au panneau suivant doit rouvrir son corps même en mode compact.
+    await page.locator('#a1-lds-depth-22 [data-a1-lds-target="a1-lds-depth-23"]').click();
+    assert.equal(await page.locator('[data-a1-lds-panel-body="23"]').getAttribute('open'),'');
+    await paths.locator('[data-a1-lds-mode="expanded"]').click();
+    assert.equal(await page.locator('[data-a1-lds-panel-body][open]').count(),39);
+    // L'index de raccords sur la route doit conserver les anciennes cibles et permettre un accès direct au parcours.
+    await page.evaluate(()=>go('route-sense-event'));
+    const index=page.locator('[data-a1-lds-backindex="route-sense-event"]');
+    await index.waitFor();
+    assert.ok(await index.locator('[data-a1-lds-target]').count()>10);
+    await index.locator('details > summary').click();
+    const jump=index.locator('[data-a1-lds-target]').first();
+    const id=await jump.getAttribute('data-a1-lds-target');
+    await jump.click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),id);
+    await index.locator('[data-a1-lds-focus="a1-lds-cross-event"]').click();
+    await paths.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-cross-event');
+    // La fêlure de Zola ne doit plus se fondre dans le contexte Fitzgerald/Lowry.
+    await page.evaluate(()=>go('glossary/'+encodeURIComponent('Fêlure')));
+    const term=page.locator('.glossary-item[data-name="felure"]');
+    await term.waitFor();
+    const c22=term.locator('[data-a1-lds-gloss-context="22"]');
+    const c5=term.locator('[data-a1-lds-gloss-context="A5"]');
+    assert.equal(await c22.count(),1);
+    assert.equal(await c5.count(),1);
+    assert.match(await c5.innerText(),/Deleuze distingue chez Zola la fêlure et les atteintes corporelles/);
+    assert.equal(await c5.getByRole('button',{name:'Lire l’appendice 5',exact:true}).count(),1);
+    await c5.getByRole('button',{name:'Lire l’appendice 5',exact:true}).click();
+    await paths.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A5');
+    const viewport=page.viewportSize();
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    assert.ok(await paths.locator('[data-a1-lds-cross-path]').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
+    if(viewport) await page.setViewportSize(viewport);
+  }
   // V10.99 — Corpus original distinct du dossier des commentaires.
   await page.evaluate(()=>go('author-spinoza'));
   const synth=page.locator('#a1-spinoza-synthesis');
