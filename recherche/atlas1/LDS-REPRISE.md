@@ -1,5 +1,18 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
+## Point de reprise du 20 décembre — V10.231 candidate
+V10.230 validée : PR #171 fusionnée, main 1af78e63686473f1428d730d2403187bf0c0445a ; head f894697cf9419864fb221a2b26a870bacea942de. Quatre workflows réussis : 50689385321, 50689385268, 50689385251, 50689385324. Publication Pages et lecture humaine non vérifiées.
+
+V10.231 candidate : LDS séries 33–34, p.273–290 ; 47 repères, 13 ateliers, 8 tableaux, 27 raccords vers 20 dossiers distincts, 28 contextes du glossaire. Cumul séries 1–34 : 591 repères, 162 ateliers, 93 tableaux, 368 raccords, 339 contextes. Les 34 séries disposent d'une lecture approfondie ; les cinq appendices restent à traiter. Répétition décalée des deux Alice, art et symptomatologie, contre-effectuation, structure pendulaire, quatre séries et deux mouvements, du bruit au verbe, articulation des genèses, refoulement et dimensions, humour et univocité.
+
+- Série 33, p.273–278 : 18 repères, 5 ateliers, 3 tableaux. Trois groupes de chapitres du premier récit, déplacement de la hauteur et de la surface, miroir/échiquier, pluralité des paroles, fragilité de la surface, méthode de lecture et symptomatologie, effectuation et contre-effectuation. Distinguer analyse de composition et diagnostic biographique ; aucune justification de comportements préjudiciables.
+- Série 34, p.279–290 : 29 repères, 8 ateliers, 5 tableaux. Commencements extrinsèque et intrinsèque, résonance et mouvement forcé, quatre séries, verbe et événement, point-ligne-surface, raccord des genèses, co-sens, refoulement topologique, retour et réinvestissement, ordonnance tertiaire, satire/ironie/humour, distinction univocité ontologique et monosémie (note 5), travail de l'art. L'hypothèse psychanalytique historique ne constitue pas un modèle clinique.
+- Sources principales : https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=136 à #page=145 ; compléter les p. 284–285 et 290 avec https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=142 et #page=145. Lecture structurante par repères imprimés, non collation mot à mot ni lecture exhaustive indépendante des textes cités. Les formulations du modèle sont distinguées des exemples Atlas.
+
+Simulation des 147 dossiers (auto-liaisons DOM désactivées) : 21 rendus changent dont le dossier LDS lui-même ; 126 inchangés. Carte-mère LOCK préservée, 591 repères sourcés, aucune cible manquante. CI et fusion à confirmer.
+
+Prochaine étape : les cinq appendices, en commençant par Platon et le simulacre, puis Lucrèce et le simulacre ; articuler ensuite les six dimensions et superviser l'affichage. Ne pas traiter les tests techniques comme une validation philosophique ou humaine. Les thèses psychanalytiques de 1969 sont historiques et non des conseils cliniques ou normatifs.
+
 ## Point de reprise du 20 décembre — V10.230 candidate
 V10.229 validée : PR #170 fusionnée, main c41933054bc30a0b94adfffe56edad8674f12e8e ; head 916b8d93807209c771069179cf6c0deabcb8f11c. Premier passage Atlas 1 en échec (50667626558) : cumul historique limité aux séries de sa version ; les quatre workflows du passage corrigé réussis (50688358598, 50688358597, 50688358585, 50688358581). Lecture humaine et publication Pages non vérifiées.
 
