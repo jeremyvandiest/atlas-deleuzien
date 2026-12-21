@@ -1,5 +1,16 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
+## Point de reprise du 21 décembre — V10.233 candidate
+V10.232 : PR #173 ouverte, head a256509a066b6081f4d1fa027af4779a67bb0c09. Trois workflows réussis (50834106026, 50834106130, 50834106172), Atlas 1 browser 50834106260 en échec sur un sélecteur trop large (le clic sur la relation Platon cible aussi les boutons auto-liés du glossaire). La V10.233 corrige le sélecteur en ciblant data-a1-lds-dest et poursuit sur la même branche. Validation et fusion des deux appendices à confirmer ; main préserve V10.231.
+
+V10.233 candidate : Lucrèce et le simulacre, p.307–324 ; 48 repères, 10 ateliers, 8 tableaux, 24 raccords vers 24 dossiers distincts, 22 contextes du glossaire. Cumul séries et appendices approfondis : 675 repères, 181 ateliers, 107 tableaux, 412 raccords, 381 contextes. 34/34 séries et 2/5 textes des appendices. Triple diversité, somme non totalisée, atome et minima, huit déterminations du principe de causalité, clinamen comme détermination originaire de direction dans la lecture de Deleuze, comparaison avec le destin stoïcien, milieu, vrai/faux infini, émissions matérielles et phantasmes, différence de statut de l'événement, nature, convention et démystification.
+
+- Pagination vérifiée : la p.307 contient la conclusion de Platon et l'ouverture de Lucrèce ; p.324 se termine le naturalisme ; p.325 ouvre Phantasme et littérature moderne, Klossowski. Sources principales : https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=153 à #page=162 ; complément https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=158 (p.316–317). Lecture structurante des arguments de Deleuze ; non collation mot à mot ni lecture exhaustive indépendante des textes antiques cités. Les concepts d'atome, de minima, de simulacre et d'événement sont définis sous leur régime historique propre.
+
+Simulation des 147 dossiers (auto-liaisons DOM désactivées) : 25 rendus changent dont le dossier LDS lui-même ; 122 inchangés. Carte-mère LOCK et six jeux de données antérieurs préservés, aucune cible manquante, 675 repères sourcés. La navigation entre appendices 1–2 est active, le clic réel de Platon est corrigé et le nouveau contrôle cible explicitement la destination. CI navigateur et fusion à confirmer.
+
+Prochaine étape : Klossowski ou les corps-langage (p.325), Tournier, Zola, puis harmonisation finale. Les atomismes anciens sont des constructions philosophiques historiques, non des théories scientifiques contemporaines ; distinguer la critique des croyances de toute généralisation visant les personnes qui les professent. Les mentions d'Empédocle, d'Anaxagore et de Démocrite sont contextualisées dans les repères sans créer de dossiers auteurs supplémentaires.
+
 ## Point de reprise du 21 décembre — V10.232 candidate
 V10.231 validée : PR #172 fusionnée, main b8d80fd9cbc61cb294561e0b348f90976a7cc0f4 ; head 48be663a19855951f4aa284a2704c712bf079b0e. Quatre workflows réussis : 50690088881, 50690088759, 50690088791, 50690088769. Publication Pages et lecture humaine non vérifiées.
 

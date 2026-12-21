@@ -3612,7 +3612,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await appendix.locator('[data-a1-lds-depth-lab="3"] summary').click();
     assert.match(await appendix.locator('[data-a1-lds-depth-lab="3"]').innerText(),/changement de nature/);
     const links=await appendix.locator('[data-a1-lds-related] [data-a1-lds-dest]').evaluateAll(nodes=>nodes.map(b=>[b.dataset.a1LdsDest,b.dataset.a1LdsFocus]));
-    await appendix.locator('[data-a1-lds-related="author-platon"] button').click();
+    await appendix.locator('[data-a1-lds-related="author-platon"] button[data-a1-lds-dest="author-platon"]').click();
     const back=page.locator('#a1-lds-back-A1-author-platon');
     await back.waitFor();
     assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-back-A1-author-platon');
@@ -3633,6 +3633,64 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.match(await entry.innerText(),/changement doit être de nature/);
     await entry.getByRole('button',{name:'Lire l’appendice 1',exact:true}).click();
     await appendix.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A1');
+    assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-lds-target]')].every(b=>document.getElementById(b.dataset.a1LdsTarget))));
+    const pastViewport=page.viewportSize();
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    assert.ok(await appendix.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
+    if(pastViewport)await page.setViewportSize(pastViewport);
+  }
+
+  // V10.233 — Lucrèce : distinguer la pluralité des causes, le clinamen et les images.
+  {
+    await page.evaluate(()=>go('work-lds'));
+    const appendix=page.locator('[data-a1-lds-appendix-depth="A2"]');
+    await appendix.waitFor();
+    assert.equal(await page.locator('[data-a1-lds-depth]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-series]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-appendix]').count(),5);
+    assert.equal(await appendix.locator('[data-a1-lds-depth-unit]').count(),48);
+    assert.equal(await appendix.locator('[data-a1-lds-depth-lab]').count(),10);
+    assert.equal(await appendix.locator('[data-a1-lds-depth-table]').count(),8);
+    assert.equal(await appendix.locator('[data-a1-lds-related]').count(),24);
+    assert.equal(await appendix.locator('[data-a1-lds-gloss]').count(),22);
+    assert.equal(await appendix.locator('.lds-depth-source').count(),48);
+    assert.equal(await appendix.locator('.lds-depth-source').first().getAttribute('href'),'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=153');
+    assert.equal(await appendix.locator('.lds-depth-source').last().getAttribute('href'),'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=162');
+    assert.equal(await page.locator('#a1-lock-work-lds tbody tr').count(),8);
+    await page.locator('[data-a1-lds-appendix="2"]').getByRole('button',{name:'Lire les arguments'}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A2');
+    await appendix.locator('[data-a1-lds-depth-unit="15"] summary').click();
+    assert.match(await appendix.locator('[data-a1-lds-depth-unit="15"]').innerText(),/détermine originairement/);
+    await appendix.locator('[data-a1-lds-depth-lab="4"] summary').click();
+    assert.match(await appendix.locator('[data-a1-lds-depth-lab="4"]').innerText(),/pluralité des séries causales/);
+    // Le lien de navigation doit être identifié par sa destination, jamais par un button générique
+    // (le rendu réel ajoute des boutons de renvoi au glossaire dans les paragraphes).
+    const links=await appendix.locator('[data-a1-lds-related] [data-a1-lds-dest]').evaluateAll(nodes=>nodes.map(b=>[b.dataset.a1LdsDest,b.dataset.a1LdsFocus]));
+    await appendix.locator('[data-a1-lds-related="author-epicure"] button[data-a1-lds-dest="author-epicure"]').click();
+    const back=page.locator('#a1-lds-back-A2-author-epicure');
+    await back.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-back-A2-author-epicure');
+    assert.match(await back.innerText(),/minima pensables/);
+    await back.getByRole('button',{name:'Lire l’appendice dans le dossier œuvre'}).click();
+    await appendix.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A2');
+    for(const [route,id] of links){
+      await page.evaluate(route=>go(route),route);
+      await page.locator('#'+id).waitFor();
+      assert.equal(await page.locator('#'+id+' [data-a1-lds-dest="work-lds"]').count(),1);
+    }
+    await page.evaluate(()=>go('work-lds'));
+    await appendix.waitFor();
+    await appendix.locator('[data-a1-lds-gloss="Clinamen"]').click();
+    const entry=page.locator('.glossary-item[data-name="clinamen"]');
+    await entry.waitFor();
+    assert.match(await entry.innerText(),/hasard chronologique/);
+    await entry.getByRole('button',{name:'Lire l’appendice 2',exact:true}).click();
+    await appendix.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A2');
+    await appendix.getByRole('button',{name:'Appendice 1',exact:true}).click();
     assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A1');
     assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-lds-target]')].every(b=>document.getElementById(b.dataset.a1LdsTarget))));
     const pastViewport=page.viewportSize();
