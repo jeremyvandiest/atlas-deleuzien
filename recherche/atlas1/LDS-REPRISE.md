@@ -1,5 +1,7 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
+**Validation V10.237 :** PR #176 fusionnée sur main f3896c666e10b8ec9283061ae437be2493ff6a4f ; quatre workflows réussis. L'étape suivante est la nouvelle lecture de Proust, non la réécriture de LDS. Publication Pages et lecture humaine non vérifiées.
+
 ## Point de reprise du 21 décembre — V10.237 candidate
 V10.236 validée et fusionnée : PR #175, main 30b710a91310d66dda92144247f23ac1a27edec7, head 08f4b6f3084c4bf821166ad1a5a41c858e9d9656. Les quatre workflows ont réussi (50847202639, 50847202766, 50847202437, 50847202417). Les 34 séries et les 5 textes des appendices sont intégrés dans main ; publication Pages et appréciation par le lecteur non vérifiées.
 
