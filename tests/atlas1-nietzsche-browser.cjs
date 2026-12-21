@@ -3699,6 +3699,63 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await appendix.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
     if(pastViewport)await page.setViewportSize(pastViewport);
   }
+  // V10.234 — Klossowski : articulation corps-langage, répétition et disjonction affirmative.
+  {
+    await page.evaluate(()=>go('work-lds'));
+    const appendix=page.locator('[data-a1-lds-appendix-depth="A3"]');
+    await appendix.waitFor();
+    assert.equal(await page.locator('[data-a1-lds-depth]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-series]').count(),34);
+    assert.equal(await page.locator('[data-a1-lds-appendix]').count(),5);
+    assert.equal(await appendix.locator('[data-a1-lds-depth-unit]').count(),50);
+    assert.equal(await appendix.locator('[data-a1-lds-depth-lab]').count(),10);
+    assert.equal(await appendix.locator('[data-a1-lds-depth-table]').count(),8);
+    assert.equal(await appendix.locator('[data-a1-lds-related]').count(),26);
+    assert.equal(await appendix.locator('[data-a1-lds-gloss]').count(),26);
+    assert.equal(await appendix.locator('.lds-depth-source').count(),50);
+    assert.equal(await appendix.locator('.lds-depth-source').first().getAttribute('href'),'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=162');
+    assert.equal(await appendix.locator('.lds-depth-source').last().getAttribute('href'),'https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=175');
+    assert.equal(await page.locator('#a1-lock-work-lds tbody tr').count(),8);
+    await page.locator('[data-a1-lds-appendix="3"]').getByRole('button',{name:'Lire les arguments'}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A3');
+    await appendix.locator('[data-a1-lds-depth-unit="15"] summary').click();
+    assert.match(await appendix.locator('[data-a1-lds-depth-unit="15"]').innerText(),/réciprocité/);
+    await appendix.locator('[data-a1-lds-depth-lab="4"] summary').click();
+    assert.match(await appendix.locator('[data-a1-lds-depth-lab="4"]').innerText(),/singularité/);
+    // Le lien de navigation doit être identifié par sa destination, jamais par un button générique
+    // (le rendu réel ajoute des boutons de renvoi au glossaire dans les paragraphes).
+    const links=await appendix.locator('[data-a1-lds-related] [data-a1-lds-dest]').evaluateAll(nodes=>nodes.map(b=>[b.dataset.a1LdsDest,b.dataset.a1LdsFocus]));
+    await appendix.locator('[data-a1-lds-related="author-klossowski"] button[data-a1-lds-dest="author-klossowski"]').click();
+    const back=page.locator('#a1-lds-back-A3-author-klossowski');
+    await back.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-back-A3-author-klossowski');
+    assert.match(await back.innerText(),/différence intensive/);
+    await back.getByRole('button',{name:'Lire l’appendice dans le dossier œuvre'}).click();
+    await appendix.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A3');
+    for(const [route,id] of links){
+      await page.evaluate(route=>go(route),route);
+      await page.locator('#'+id).waitFor();
+      assert.equal(await page.locator('#'+id+' [data-a1-lds-dest="work-lds"]').count(),1);
+    }
+    await page.evaluate(()=>go('work-lds'));
+    await appendix.waitFor();
+    await appendix.locator('[data-a1-lds-gloss="Synthèse disjonctive"]').click();
+    const entry=page.locator('.glossary-item[data-name="synthese disjonctive"]');
+    await entry.waitFor();
+    assert.match(await entry.innerText(),/Communication affirmative/);
+    await entry.getByRole('button',{name:'Lire l’appendice 3',exact:true}).click();
+    await appendix.waitFor();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A3');
+    await appendix.getByRole('button',{name:'Appendice 2',exact:true}).click();
+    assert.equal(await page.evaluate(()=>document.activeElement?.id),'a1-lds-depth-A2');
+    assert.ok(await page.evaluate(()=>[...document.querySelectorAll('[data-a1-lds-target]')].every(b=>document.getElementById(b.dataset.a1LdsTarget))));
+    const pastViewport=page.viewportSize();
+    await page.setViewportSize({width:390,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+    assert.ok(await appendix.locator('.lds-depth-table-scroll').evaluateAll(nodes=>nodes.every(el=>el.clientWidth<=innerWidth)));
+    if(pastViewport)await page.setViewportSize(pastViewport);
+  }
   // V10.99 — Corpus original distinct du dossier des commentaires.
   await page.evaluate(()=>go('author-spinoza'));
   const synth=page.locator('#a1-spinoza-synthesis');

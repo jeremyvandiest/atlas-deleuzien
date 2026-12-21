@@ -1,5 +1,14 @@
 # Atlas 1 — Logique du sens : reprise V10.214
 
+## Point de reprise du 21 décembre — V10.234 candidate
+V10.233 validée et fusionnée : PR #173, main c78720362ede7ef95558248c765ffa51590d896b, head e9b6261011efa6534599cd2adf12fbfcab33aaae. Quatre workflows réussis (50836044320, 50836044410, 50836044373, 50836044382). Les deux premiers textes des appendices sont intégrés ; publication Pages et lecture humaine non vérifiées.
+
+V10.234 candidate : Klossowski ou les corps-langage, p.325–350 (p.350 partagée avec Tournier) ; 50 repères, 10 ateliers, 8 tableaux, 26 raccords réciproques vers 26 dossiers distincts, 26 contextes du glossaire. Cumul séries et appendices approfondis : 725 repères, 191 ateliers, 115 tableaux, 438 raccords, 407 contextes. 34/34 séries et 3/5 textes des appendices. Six mouvements : corps et discours, solécisme et flexion ; répétition et échange ; deux régimes théologiques de l'identité ; critique du syllogisme disjonctif à partir de Kant ; singularités, intensités et valeur expressive du langage ; éternel retour et distribution du sens. Distinguer analyse littéraire, critique du fondement de l'identité et théorie du sens. Les violences de la fiction ne sont ni légitimées ni prescriptives ; le lexique historique de la perversion ou de la dissolution du moi n'établit aucun diagnostic.
+
+Confrontation au texte de Deleuze : https://www.archipress.org/docs/pdf/Deleuze_Logique_du_sens.pdf#page=162 à #page=175 ; complément https://www.apo33.org/pub/PDF/Philosophie/12296533-Deleuze-Logique-Du-Sens.pdf#page=165 et #page=166 (p.330–333). Lecture structurante, non collation mot à mot ni étude indépendante exhaustive des romans et des ouvrages cités. Les renvois complémentaires vers Artaud, Lacan, Blanchot, Masoch et L'Anti-Œdipe sont explicitement comparatifs.
+
+Simulation des 147 dossiers (auto-liaisons DOM désactivées) : 27 rendus changent dont le dossier LDS lui-même ; 120 inchangés. Carte-mère LOCK et six jeux de données antérieurs préservés, aucune cible manquante, 725 repères sourcés. La nouvelle navigation locale, les raccrochements de glossaire et les liens réciproques sont contrôlés en simulation ; ajout d'un contrôle navigateur sur l'appendice 3, y compris les 26 destinations et l'affichage mobile. CI navigateur et fusion à confirmer. Prochaine étape : Michel Tournier et le monde sans autrui (p.350), puis Zola et harmonisation finale.
+
 ## Point de reprise du 21 décembre — V10.233 candidate
 V10.232 : PR #173 ouverte, head a256509a066b6081f4d1fa027af4779a67bb0c09. Trois workflows réussis (50834106026, 50834106130, 50834106172), Atlas 1 browser 50834106260 en échec sur un sélecteur trop large (le clic sur la relation Platon cible aussi les boutons auto-liés du glossaire). La V10.233 corrige le sélecteur en ciblant data-a1-lds-dest et poursuit sur la même branche. Validation et fusion des deux appendices à confirmer ; main préserve V10.231.
 
