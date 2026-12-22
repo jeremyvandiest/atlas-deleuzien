@@ -4920,11 +4920,62 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-proust-depth-IC [data-a1-proust-gloss="Recognition"]').click();
   const prRecogn=page.locator('.glossary-item[data-name="recognition"]');
   await prRecogn.waitFor();
+  assert.equal(await prRecogn.count(),1);
   assert.match(await prRecogn.locator('button').first().innerText(),/Récognition/);
+  assert.equal(await prRecogn.locator('[data-a1-dr-gloss-course="Récognition"]').count(),1);
+  assert.equal(await prRecogn.locator('[data-a1-proust-gloss-context="IC"]').count(),1);
+  assert.equal(await prRecogn.locator('.regime-heading').filter({hasText:'Différence et répétition'}).count(),1);
+  assert.equal(await prRecogn.locator('.regime-heading').filter({hasText:'Proust et les signes'}).count(),1);
   assert.equal(await page.locator('[data-a1-proust-distinction]').count(),13);
   assert.match(await prRecogn.locator('[data-a1-proust-distinction]').innerText(),/libellé français/);
   await prRecogn.locator('[data-a1-proust-gloss-context="IC"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-proust-depth-IC');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+
+  // V10.246 : ouverture de L'Anti-Œdipe, deux sections et architecture de 32 unités.
+  await page.evaluate(()=>go('work-ao'));
+  const aoAgenda=page.locator('[data-a1-ao-agenda]');
+  await aoAgenda.waitFor();
+  assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
+  assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
+  assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/2\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),2);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),48);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),17);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),10);
+  assert.equal(await page.locator('.a1matrix-card').count(),1);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),31);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
+    await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
+    await page.waitForFunction(expected=>document.activeElement?.id===expected,'a1-ao-depth-'+id);
+    const panel=page.locator('#a1-ao-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-ao-unit]').count(),rep);
+    assert.equal(await panel.locator('[data-a1-ao-lab]').count(),lab);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),rows);
+    assert.ok(await panel.evaluate(n=>!!(n.querySelector('[data-a1-lds-depth-table]').compareDocumentPosition(n.querySelector('[data-a1-ao-unit]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.equal(await panel.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://excerpts.numilog.com/books/9782707300676.pdf#page='+pg);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  await page.locator('#a1-ao-depth-I2 [data-a1-ao-dest="author-marx"]').click();
+  const aoMarxBack=page.locator('#a1-ao-back-I2-author-marx');
+  await aoMarxBack.waitFor();
+  await aoMarxBack.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-I2');
+  await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
+  const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
+  await aoCsO.waitFor();
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),29);
+  assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
+  assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
+  assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
+  await aoCsO.locator('[data-a1-ao-gloss-context="I2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-I2');
+  await page.locator('#a1-ao-depth-I2 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-I2 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
