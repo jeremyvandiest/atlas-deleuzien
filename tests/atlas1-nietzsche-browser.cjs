@@ -711,6 +711,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
     const jump=nav.locator('button').filter({hasText:'Vérifier ma compréhension'});
     const target=await jump.getAttribute('data-a1-reading-target');
+    assert.ok(await nav.locator('button').evaluateAll(bs=>new Set(bs.map(b=>b.dataset.a1ReadingTarget)).size===6),'Six destinations distinctes '+route);
+    assert.ok(await page.locator('#'+target+' + .a1-reading-back').count()===1,'Retour unique '+route);
     await jump.click();
     await page.waitForFunction(id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top>=-5&&r.top<innerHeight/2},target);
     await page.locator('#'+target+' + .a1-reading-back').click();

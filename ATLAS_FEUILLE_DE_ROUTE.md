@@ -1,5 +1,8 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### Correctif technique V10.242a — 22 décembre 2026
+Le workflow Atlas 1 Nietzsche browser (50866040594, job 157000244062) a échoué sur work-nietzsche au contrôle .a1-reading-stops. Le hash, le titre, la carte-mère et les sections historiques existent ; aucun raccourci de lecture n'est rendu. Les trois workflows Atlas 3 (50866040657, 50866040642, 50866040786) ont réussi. Ajout d'une restauration DOM ciblée sur Nietzsche, Hume, Kant et Bergson, uniquement en l'absence du parcours natif : six destinations existantes et distinctes, retour à la carte-mère, libellés accessibles, passage responsive, observation des changements de page sans modifier les contenus ni les cartes. Le test ancien reste intact et deux contrôles (destinations distinctes, retour unique) sont ajoutés. Analyse syntaxique OK, CI à relancer, aucune fusion réclamée avant validation.
+
 ## Atlas 1 — Point de reprise V10.242
 V10.241 : PR #180 ouverte, head 965c352d41d98b56cba6c5c7356228d7add635d2. Trois workflows réussis (50860348273, 50860348338, 50860348411) ; Atlas 1 Nietzsche browser (50860348320) échoue deux fois au contrôle ancien des raccourcis .a1-reading-stops, ligne 707. Ne pas fusionner avant résolution. Le prochain essai conserve le contrôle et ajoute un diagnostic de route, hash, titres et statut du moteur pédagogique ; aucune suppression ni assouplissement du test.
 

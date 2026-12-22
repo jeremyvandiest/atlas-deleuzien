@@ -1,4 +1,7 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
+
+### Correctif technique V10.242a — 22 décembre 2026
+Le workflow Atlas 1 Nietzsche browser (50866040594, job 157000244062) a échoué sur work-nietzsche au contrôle .a1-reading-stops. Le hash, le titre, la carte-mère et les sections historiques existent ; aucun raccourci de lecture n'est rendu. Les trois workflows Atlas 3 (50866040657, 50866040642, 50866040786) ont réussi. Ajout d'une restauration DOM ciblée sur Nietzsche, Hume, Kant et Bergson, uniquement en l'absence du parcours natif : six destinations existantes et distinctes, retour à la carte-mère, libellés accessibles, passage responsive, observation des changements de page sans modifier les contenus ni les cartes. Le test ancien reste intact et deux contrôles (destinations distinctes, retour unique) sont ajoutés. Analyse syntaxique OK, CI à relancer, aucune fusion réclamée avant validation.
 3 décembre 2026. Demande utilisateur : refaire tout Atlas 1 et rendre le texte général compréhensible pour un non-initié, sans perdre la profondeur, les cartes originales ni les rapports du rhizome. Atlas 3 reste en pause, cf. son mémo. Ne pas traiter ce chantier comme un pilote ni reconstruire les corpus à partir de zéro.
 
 ## Point de reprise actualisé — V10.242 (21 décembre 2026)

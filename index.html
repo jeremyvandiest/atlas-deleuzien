@@ -23617,5 +23617,56 @@ if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostn
 <script src="./atlas-hub.js"></script>
 <script src="./atlas3-content.js"></script>
 <script src="./atlas3-reader.js"></script>
+<style>
+.a1-reading-recovered{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--paper2);}
+.a1-reading-recovered button{max-width:100%;white-space:normal;overflow-wrap:anywhere;min-height:44px;}
+.a1-reading-recovered-back{display:inline-flex;margin:0 0 14px;min-height:44px;align-items:center;}
+</style>
+<script>
+/* Atlas 1 — secours ciblé des six raccourcis de lecture. Le parcours historique reste prioritaire. */
+(function(){
+  'use strict';
+  const guide={
+    'work-nietzsche':{card:'a1-nietzsche-matrix',map:/carte.mère.*typologie/i,sections:[/^1\./,/^4\./,/^23\./,/^24\./,/^22\./]},
+    'work-es':{card:'a1-lock-work-es',map:/carte.mère|quatorze moments/i,sections:[/^1\./,/^6\./,/^7\./,/^8\./,/^9\./]},
+    'work-kant':{card:'a1-lock-work-kant',map:/carte.mère|architecture.*régimes/i,sections:[/^1\./,/^5\./,/^6\./,/^7\./,/^8\./]},
+    'work-bergson':{card:'a1-lock-work-bergson',map:/carte.mère|architecture.*bergsonienne/i,sections:[/^1\./,/^4\./,/^8\./,/^9\./,/^10\.|^raccords avec/i]}
+  };
+  const labels=['Entrer dans l’œuvre','Lire la carte-mère','Suivre l’argumentation','Vérifier ma compréhension','Consulter les concepts','Explorer les raccords'];
+  const root=document.getElementById('root');if(!root)return;
+  function reveal(target){
+    if(!target||!target.isConnected)return;
+    target.setAttribute('tabindex','-1');target.focus({preventScroll:true});
+    const topbar=document.querySelector('.topbar');
+    window.scrollTo({top:Math.max(0,window.scrollY+target.getBoundingClientRect().top-(topbar?topbar.getBoundingClientRect().height:0)-12),behavior:'smooth'});
+  }
+  function recover(){
+    const route=location.hash.replace(/^#\//,'').split('/')[0],config=guide[route];
+    if(!config)return;
+    const main=root.querySelector('.main');if(!main||main.querySelector('.a1-reading-stops'))return;
+    const sections=[...main.querySelectorAll('.section-card')].filter(n=>!n.closest('.a1-reading-stops'));
+    const title=n=>n.querySelector('h3')?.textContent?.trim()||'';
+    const find=rx=>sections.find(n=>rx.test(title(n)));
+    const matrix=document.getElementById(config.card)||find(config.map);
+    const slots=config.sections.map(find);
+    if(!matrix||!slots.every(Boolean))return;
+    const targets=[slots[0],matrix,slots[1],slots[2],slots[3],slots[4]];
+    if(new Set(targets).size!==6)return;
+    const nav=document.createElement('nav');nav.className='a1-reading-stops a1-reading-recovered';nav.setAttribute('aria-label','Raccourcis de lecture');
+    targets.forEach((section,i)=>{
+      if(!section.id)section.id='a1-read-'+route+'-'+i;
+      const button=document.createElement('button');button.type='button';button.className='a1matrix-jump';button.dataset.a1ReadingTarget=section.id;button.textContent=labels[i];button.addEventListener('click',()=>reveal(section));nav.append(button);
+      if(section===matrix)return;
+      if(section.nextElementSibling?.classList.contains('a1-reading-back'))return;
+      const back=document.createElement('button');back.type='button';back.className='a1-reading-back a1-reading-recovered-back a1matrix-jump';back.textContent='Retour à la carte-mère';back.addEventListener('click',()=>reveal(matrix));section.insertAdjacentElement('afterend',back);
+    });
+    matrix.insertAdjacentElement('afterend',nav);
+  }
+  let pending=false;
+  function schedule(){if(pending)return;pending=true;requestAnimationFrame(()=>{pending=false;recover();});}
+  const watcher=new MutationObserver(schedule);watcher.observe(root,{childList:true,subtree:true});
+  window.addEventListener('hashchange',schedule);schedule();
+})();
+</script>
 </body>
 </html>
