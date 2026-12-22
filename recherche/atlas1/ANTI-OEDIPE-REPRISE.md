@@ -1,5 +1,15 @@
 # L’Anti-Œdipe — Mémo de reprise
 
+## Atlas 1 — V10.252 candidate (22 décembre 2026) — L’Anti-Œdipe, chapitre II complet
+
+V10.251 validée : PR #186 fusionnée à main 3cfda5512a3a47e28735645c0b2e8667184fc09e ; quatre tests navigateur réussis : Atlas 1 51181694725, Atlas 3 Navigation 51181694606, Artaud 51181694684, Bataille 51181694642. Publication Pages et lecture humaine non contrôlées.
+
+II.7 (fac-similé Minuit 1972 p. 134–145 ; sommaire éditeur p. 137) : répression, refoulement, délégation, représentation refoulante/représentant refoulé/représenté déplacé, quatrième paralogisme. II.8 (fac-similé p. 145–155 ; sommaire p. 148) : lectures de Freud, caractère historique des catégories psychiatriques, insuffisance du critère familial, facteur actuel et critique de l’universalisation de l’après-coup (cinquième paralogisme). II.9 (fac-similé p. 155–162 ; sommaire p. 158) : processus/limite, art et littérature, interruption et transition au socius. Lecture de la transcription indexée du fac-similé (https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf), sans collation exhaustive image par image. Contrepoints ciblés Freud 1924 (https://lutecium.org/ftp/Freud/pdf/1924_neurosis_and_psychosis.pdf#page=1 et https://www.freudedition.net/en/werke/der-realitatsverlust-bei-neurose-und-psychose/druckschrift-0), et Turner (https://www.museunacional.cat/en/turner-light-colour). Les catégories psychiatriques historiques, le processus philosophique et la souffrance clinique sont distingués ; aucune prescription ni diagnostic.
+
+Nouvelle carte directrice du chapitre II (9 moments, 4 colonnes, navigation directe) et tableau comparatif des cinq paralogismes : les deux derniers interrogent les conditions effectives des usages et ne constituent pas deux synthèses supplémentaires. Carte du chapitre I et carte-mère de l’œuvre conservées. Ajouts : 83 repères argumentatifs, 30 ateliers corrigés, 17 tableaux locaux, 53 confrontations réciproques et 46 contextes du glossaire. Bilan : 15/32 unités (I 6/6 ; II 9/9) ; 441 repères, 157 ateliers, 92 tableaux locaux, 292 raccords vers 62 dossiers, 261 contextes sur 127 termes. Simulation 147 dossiers sans erreur (autolien automatique neutralisé pour ce contrôle), cartes-mères, définitions historiques, contexte extérieur à l’œuvre et Proust inchangés. Tests navigateur étendus aux nouveaux passages, liens de retour, glossaire, sources et cartes ; CI et fusion à confirmer.
+
+Prochaine étape : chapitre III, Sauvages, barbares, civilisés (III.1–2 : socius inscripteur et machine territoriale primitive). Poursuivre la lecture suivie, puis les comparaisons entre régimes sociaux et la critique du capitalisme.
+
 ## Atlas 1 — V10.251 candidate (22 décembre 2026) — L’Anti-Œdipe, synthèse conjonctive et tableau maître des usages
 
 V10.250 validée : PR #185 fusionnée à main 0d0191acd044db59fb81795ab192c2f7fc6377dd ; quatre tests navigateur réussis : Atlas 1 51178312795, Atlas 3 Navigation 51178312911, Artaud 51178312743, Bataille 51178312914. Publication Pages et lecture humaine non contrôlées.
