@@ -4940,13 +4940,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
   assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
   assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
-  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/12\/32 unités approfondies/);
-  assert.equal(await page.locator('[data-a1-ao-depth]').count(),12);
-  assert.equal(await page.locator('[data-a1-ao-unit]').count(),358);
-  assert.equal(await page.locator('[data-a1-ao-lab]').count(),127);
-  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),75);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/15\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),15);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),441);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),157);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),92);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
-  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),239);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),292);
   assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
@@ -4968,7 +4968,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
   const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
   await aoCsO.waitFor();
-  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),215);
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),261);
   assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
   assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
   assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
@@ -5080,7 +5080,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   // V10.249 : ouverture du chapitre II, trois lectures de Freud, distinction des sources.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="II"] summary').innerText(),/6\/9/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="II"] summary').innerText(),/9\/9/);
   if(!await aoAgenda.locator('[data-a1-ao-part="II"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="II"] summary').click();
   for(const [id,rep,lab,tables,pg] of [['II1',20,8,5,60],['II2',35,12,7,66]]){
     await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
@@ -5198,6 +5198,56 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II6');
   await page.locator('#a1-ao-depth-II6 [data-a1-ao-lab]').first().locator('summary').click();
   assert.ok(await page.locator('#a1-ao-depth-II6 [data-a1-ao-lab]').first().locator('p').last().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+  
+  // V10.252 : chapitre II complet, carte directrice et cinq paralogismes.
+  const aoChapterII=page.locator('[data-a1-ao-chapter="II"]');
+  assert.equal(await aoChapterII.count(),1);
+  assert.equal(await aoChapterII.locator('[data-a1-ao-chapter-row]').count(),9);
+  assert.equal(await aoChapterII.locator('[data-a1-ao-chapter-table] thead th').count(),4);
+  assert.equal(await aoChapterII.locator('[data-a1-ao-paralogisms] tbody tr').count(),5);
+  for(const term of ['Extrapolation','Double contrainte','Application','Déplacement','Après-coup'])assert.ok((await aoChapterII.locator('[data-a1-ao-paralogisms]').innerText()).includes(term));
+  await aoChapterII.locator('[data-a1-ao-chapter-row="II7"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II7');
+  if(!await aoAgenda.locator('[data-a1-ao-part="II"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="II"] summary').click();
+  for(const [id,rep,lab,tables,rows,pg] of [['II7',30,10,6,5,134],['II8',29,11,6,5,145],['II9',24,9,5,5,155]]){
+    await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
+    await page.waitForFunction(expected=>document.activeElement?.id===expected,'a1-ao-depth-'+id);
+    const panel=page.locator('#a1-ao-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-ao-unit]').count(),rep);
+    assert.equal(await panel.locator('[data-a1-ao-lab]').count(),lab);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').count(),tables);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),rows);
+    assert.ok(await panel.evaluate(n=>!!(n.querySelector('[data-a1-lds-depth-table]').compareDocumentPosition(n.querySelector('[data-a1-ao-unit]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.equal(await panel.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page='+pg);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  assert.equal(await page.locator('[data-a1-ao-freud24-source]').getAttribute('href'),'https://lutecium.org/ftp/Freud/pdf/1924_neurosis_and_psychosis.pdf#page=1');
+  assert.equal(await page.locator('[data-a1-ao-freud24-loss-source]').getAttribute('href'),'https://www.freudedition.net/en/werke/der-realitatsverlust-bei-neurose-und-psychose/druckschrift-0');
+  assert.equal(await page.locator('[data-a1-ao-turner-source]').getAttribute('href'),'https://www.museunacional.cat/en/turner-light-colour');
+  await page.locator('#a1-ao-depth-II7 [data-a1-ao-dest="author-reich"]').click();
+  const aoReichII7=page.locator('#a1-ao-back-II7-author-reich');
+  await aoReichII7.waitFor();
+  await aoReichII7.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II7');
+  await page.locator('#a1-ao-depth-II7 [data-a1-ao-gloss="Paralogisme"]').click();
+  const aoParalII7=page.locator('.glossary-item[data-name="paralogisme"]');
+  await aoParalII7.waitFor();
+  assert.equal(await aoParalII7.count(),1);
+  assert.match(await aoParalII7.locator('[data-a1-ao-gloss-context="II7"]').innerText(),/Quatrième paralogisme/);
+  assert.match(await aoParalII7.locator('[data-a1-ao-gloss-context="II8"]').innerText(),/Cinquième paralogisme/);
+  await aoParalII7.locator('[data-a1-ao-gloss-context="II8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II8');
+  await page.locator('#a1-ao-depth-II8 [data-a1-ao-gloss="Facteur actuel"]').click();
+  const aoFacteur=page.locator('.glossary-item[data-name="facteur actuel"]');
+  await aoFacteur.waitFor();
+  assert.equal(await aoFacteur.count(),1);
+  assert.match(await aoFacteur.locator('[data-a1-ao-gloss-context="II8"]').innerText(),/rapport effectif/);
+  await aoFacteur.locator('[data-a1-ao-gloss-context="II8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II8');
+  await page.locator('#a1-ao-depth-II8 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-II8 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
