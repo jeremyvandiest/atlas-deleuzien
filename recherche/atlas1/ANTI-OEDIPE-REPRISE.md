@@ -1,5 +1,14 @@
 # L’Anti-Œdipe — Mémo de reprise
 
+## V10.258 — La représentation capitaliste (23 décembre 2026)
+
+- V10.257 : PR #192, quatre workflows réussis (Atlas 1 51194251225, Navigation 51194251264, Artaud 51194251209, Bataille 51194251223), fusion confirmée `9b75850448dcdafb7ffe8236b7f2e8ee6754adc1`.
+- III.10 : 53 repères argumentatifs, 19 ateliers corrigés, 12 tableaux, 30 liens réciproques, 50 contextes du glossaire. Sémiotique, Hjelmslev, Lyotard, signes et figures, limite relative/absolue, code/axiomatique, État moderne et Urstaat, classe et hors-classe, groupe et intérêt/désir, reterritorialisations, deux pôles, récapitulation des trois machines et identité de nature/différence de régime.
+- Témoin [traduction anglaise Minnesota 1983](https://files.libcom.org/files/Anti-Oedipus.pdf#page=263), pages imprimées 240–262. [Sommaire français](https://excerpts.numilog.com/books/9782707300676.pdf#page=29) : III.10 p. 289, III.11 p. 316. **Décision éditoriale :** pas de conversion conjecturale de pagination ; les repères de III.10 indiquent la traduction anglaise, liens ajustés (+23 dans le PDF). Le français intégral reste à collationner. Contrepoints : [Lyotard, notice éditeur](https://www.klincksieck.com/livre/9782252033685/discours-figure) ; [Marx, introduction des Grundrisse](https://www.marxists.org/archive/marx/works/1857/grundrisse/ch01.htm), traduction anglaise. Les autres références sont contextualisées localement, pas des lectures indépendantes exhaustives.
+- Cumul : 25/32 unités (I 6/6, II 9/9, III 10/11), 788 repères, 279 ateliers, 169 tableaux, 510 liens / 73 dossiers, 555 contextes / 239 termes.
+- Simulation des 147 dossiers sans erreur (rendu HTML sans DOM, donc sans auto-liage ni interactions) : toutes les anciennes pages hors AO identiques après retrait des seuls nouveaux liens ; 24 panneaux AO historiques, cartes-mères LOCK, Proust, définitions historiques et autres contextes du glossaire préservés. Syntaxe des tests validée ; nouveaux contrôles navigateur, fusion et publication à confirmer.
+- Suite III.11 Œdipe enfin, puis IV et appendice.
+
 ## V10.257 — La machine capitaliste (22 décembre 2026)
 
 - V10.256 : PR #191, 4 workflows réussis (Atlas 1, navigation, Artaud et Bataille), fusion confirmée `242a82a755854f79b14fdf319b8159c441b917ee`.
