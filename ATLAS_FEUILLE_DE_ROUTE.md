@@ -1,5 +1,15 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.255 — Représentation territoriale et machine despotique (22 décembre 2026)
+
+- V10.254 : PR #189, quatre workflows réussis (Navigation 51188475921, Bataille 51188475198, Artaud 51188475161, Atlas 1 51188475498), fusion confirmée `f22a3f8203e957beb9bfd72586db33ec82152312`.
+- III.5 et III.6 approfondies : 26 + 26 repères, 10 + 10 ateliers corrigés, 6 + 6 tableaux, 35 raccords réciproques et 45 contextes du glossaire.
+- Cinq postulats de la conception échangiste : dérivation des alliances, combinatoire logique, équilibre premier, clôture statistique, réduction de la reproduction à la circulation. Distinction méthodologique avec Mauss, Lévi-Strauss, Leach et Nietzsche ; triangle voix/graphisme/regard, sans prescription de cruauté. III.6 : nouvelle alliance, filiation directe, communautés et unité supérieure, blocs/briques, double inscription, dette infinie et surcodage. Le lexique de 1972 ne constitue ni une échelle des peuples ni un diagnostic psychiatrique.
+- Sources : [sommaire Minuit](https://excerpts.numilog.com/books/9782707300676.pdf#page=28), III.5 p. 221 et III.6 p. 231 ; [traduction anglaise Minnesota 1983](https://files.libcom.org/files/Anti-Oedipus.pdf#page=210), p. 184–200, comparaison des cinq postulats et du surcodage avec [extraits français OCR](https://epdf.mx/lanti-oedipe.html) ; repères français p. 218–228 puis 228–237 (témoin distinct), intervalles thématiques et non collation visuelle exhaustive. Contrepoints [Janvier](https://orbi.uliege.be/handle/2268/140986), [Nietzsche, Généalogie II](https://fr.wikisource.org/wiki/La_G%C3%A9n%C3%A9alogie_de_la_morale/Deuxi%C3%A8me_dissertation). Marx et Kafka interprétés selon leur mobilisation dans l'ouvrage, pas de validation empirique des catégories historiques.
+- Cumul : 21/32 unités (I 6/6, II 9/9, III 6/11), 609 repères, 215 ateliers, 129 tableaux locaux, 409 liens vers 70 dossiers, 390 contextes de glossaire pour 182 termes.
+- Simulation de rendu des 147 dossiers : aucune erreur ; cartes LOCK inchangées, données Proust et anciennes données AO identiques, définitions historiques et autres contextes du glossaire inchangés, 609 repères et 390 contextes rendus. Tests ajoutés : compteurs, cinq postulats, double inscription, navigation réciproque, glossaire dette/surcodage, affichage et atelier. Tests navigateur et fusion de V10.255 à confirmer.
+- Suite : III.7 (représentation impériale), III.8 (Urstaat), puis III.9–11 ; ne pas recommencer les 21 unités traitées.
+
 ## Atlas 1 — V10.254 candidate (22 décembre 2026) — L’Anti-Œdipe, problème d’Œdipe et ethnologie
 
 V10.253 validée : PR #188 fusionnée à main 836a372c8043819da92c907911547bb28548a6ad ; 4 tests navigateur réussis : Atlas 1 51185653350, Atlas 3 Navigation 51185653307, Artaud 51185653263, Bataille 51185653191. Publication Pages et lecture humaine non contrôlées.
