@@ -1,5 +1,14 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.257 — La machine capitaliste (22 décembre 2026)
+
+- V10.256 : PR #191, 4 workflows réussis (Atlas 1, navigation, Artaud et Bataille), fusion confirmée `242a82a755854f79b14fdf319b8159c441b917ee`.
+- III.9 : 66 repères, 22 ateliers corrigés, 13 tableaux, 29 raccords réciproques, 57 contextes. Genèse contingente, capital filiatif/d'alliance, distinction Marx/D&G, deux fonctions de la monnaie, deux taux schématiques, théorie contestée de plus-value machinique, deux triplicités de l'immanence.
+- Sources : [sommaire](https://excerpts.numilog.com/books/9782707300676.pdf#page=29) III.9 p. 267, [traduction](https://files.libcom.org/files/Anti-Oedipus.pdf#page=245) p. 222–240 ; [cours du 22 février 1972](https://deleuze.cla.purdue.edu/lecture/lecture-07-9/) ; [Capital I, section II](https://fr.wikisource.org/wiki/Le_Capital/Livre_I/Section_2), sections III et VIII, III chapitres XIII/XIV ; contrepoint Bank of England 2014. Repères FR 263–285 thématiques, sans collation exhaustive du fac-similé français. Distinction du modèle philosophique et de la banque contemporaine ; références économiques du texte non exhaustivement contrôlées indépendamment.
+- Cumul : 24/32 (I 6/6, II 9/9, III 9/11), 735 repères, 260 ateliers, 157 tableaux, 480 liens / 73 dossiers, 505 contextes / 229 termes.
+- Simulation 147 dossiers sans erreur, cartes LOCK, anciennes annotations AO, Proust, définitions historiques (Conjonction) et autres contextes inchangés. Tests navigateur et fusion à confirmer.
+- Suite III.10 représentation capitaliste ; III.11 Œdipe enfin, puis IV et appendice.
+
 ## V10.256 — Représentation impériale et Urstaat (22 décembre 2026)
 
 - V10.255 : PR #190, quatre workflows réussis (Navigation 51190366400, Bataille 51190366246, Artaud 51190366498, Atlas 1 51190366287), fusion confirmée `67058a0fabe506a6796055db1794962d645524b7`.
