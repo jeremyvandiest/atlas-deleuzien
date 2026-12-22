@@ -1,5 +1,15 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## Atlas 1 — V10.250 candidate (22 décembre 2026) — L’Anti-Œdipe, deux premiers paralogismes
+
+V10.249 validée : PR #184 fusionnée à main 31cfcde7cdb51be996152bd6fe64ee9df21973aa ; quatre tests navigateur réussis : Atlas 1 51173635697, Atlas 3 Navigation 51173635784, Artaud 51173635288, Bataille 51173635382. Publication Pages et lecture humaine non contrôlées.
+
+II.3 (fac-similé Minuit 1972 p. 80–89 ; sommaire éditeur p. 83) : lecture proustienne, nébuleuse / séries personnelles / transversalité moléculaire, rapport réciproque connexion-inscription, conjugaison et alliance, détachable/détaché, premier paralogisme, anœdipien/pré-œdipien, déplacement matérialiste du problème kantien. II.4 (fac-similé p. 89–100 ; sommaire p. 92) : affirmation des distances contre la limitation exclusive, distinction d'une confusion des contraires, Kant, Beckett, Klossowski ; second paralogisme, double contrainte et alternative construite, imaginaire/symbolique et lecture ambivalente de Lacan. Lecture de la transcription indexée du fac-similé (https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=83) ; pas de collation visuelle exhaustive ni de collation intégrale des références. Contrepoints primaires limités : Kant, Critique de la raison pure, idéal transcendantal, traduction anglaise https://web.stanford.edu/class/history34q/readings/Kant/CritiqueIdeals.html ; Bateson, Jackson, Haley, Weakland (1956), https://onlinelibrary.wiley.com/doi/pdf/10.1002/bs.3830010402. La double contrainte ne fournit ni un diagnostic ni une causalité clinique établie ; distinguer la reprise de 1972 de l'hypothèse historique. Les catégories sexuelles et psychiatriques historiques ne sont pas des normes ou des descriptions contemporaines des identités.
+
+Ajouts : 65 repères, 21 ateliers corrigés, 15 tableaux, 41 confrontations réciproques, 38 contextes de glossaire. Total : 10/32 unités, chapitre I 6/6 et II 4/9 ; 281 repères, 102 ateliers, 61 tableaux locaux + carte du chapitre I, 191 liens vers 54 dossiers, 169 contextes sur 94 notions. Simulation JS : 147 dossiers rendus sans erreur ; cartes-mères historiques, définitions générales existantes, contextes hors Anti-Œdipe, lecture suivie Proust et données antérieures Anti-Œdipe inchangés. Tests navigateur étendus aux deux sections, sources, navigation réciproque et glossaire ; exécution CI et fusion à confirmer.
+
+Prochaine étape : II.5–II.6 — synthèse conjonctive, troisième paralogisme, récapitulation des usages, sans confondre processus et identification.
+
 ## Atlas 1 — V10.249 candidate (22 décembre 2026) — L’Anti-Œdipe, deux ouvertures du chapitre II
 
 V10.248 validée : PR #183 fusionnée à main 11e79264d27441db9ab70807110304f2cdd4f8a9 ; quatre tests navigateur réussis : Atlas 1 51151241504, Atlas 3 Navigation 51151241563, Artaud 51151241474, Bataille 51151241497. Publication Pages et lecture humaine non contrôlées.

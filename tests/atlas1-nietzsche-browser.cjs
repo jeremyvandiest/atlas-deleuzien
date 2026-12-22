@@ -4940,13 +4940,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
   assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
   assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
-  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/8\/32 unités approfondies/);
-  assert.equal(await page.locator('[data-a1-ao-depth]').count(),8);
-  assert.equal(await page.locator('[data-a1-ao-unit]').count(),216);
-  assert.equal(await page.locator('[data-a1-ao-lab]').count(),81);
-  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),46);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/10\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),10);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),281);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),102);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),61);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
-  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),150);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),191);
   assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
@@ -4968,7 +4968,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
   const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
   await aoCsO.waitFor();
-  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),131);
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),169);
   assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
   assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
   assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
@@ -5080,7 +5080,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   // V10.249 : ouverture du chapitre II, trois lectures de Freud, distinction des sources.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="II"] summary').innerText(),/2\/9/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="II"] summary').innerText(),/4\/9/);
   if(!await aoAgenda.locator('[data-a1-ao-part="II"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="II"] summary').click();
   for(const [id,rep,lab,tables,pg] of [['II1',20,8,5,60],['II2',35,12,7,66]]){
     await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
@@ -5109,6 +5109,51 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II2');
   await page.locator('#a1-ao-depth-II2 [data-a1-ao-lab]').first().locator('summary').click();
   assert.ok(await page.locator('#a1-ao-depth-II2 [data-a1-ao-lab]').first().locator('p').last().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+  // V10.250 : les deux usages des synthèses connective et disjonctive.
+  if(!await aoAgenda.locator('[data-a1-ao-part="II"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="II"] summary').click();
+  for(const [id,rep,lab,tables,pg] of [['II3',31,10,7,80],['II4',34,11,8,89]]){
+    await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
+    await page.waitForFunction(expected=>document.activeElement?.id===expected,'a1-ao-depth-'+id);
+    const panel=page.locator('#a1-ao-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-ao-unit]').count(),rep);
+    assert.equal(await panel.locator('[data-a1-ao-lab]').count(),lab);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').count(),tables);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),4);
+    assert.ok(await panel.evaluate(n=>!!(n.querySelector('[data-a1-lds-depth-table]').compareDocumentPosition(n.querySelector('[data-a1-ao-unit]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.equal(await panel.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page='+pg);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  assert.equal(await page.locator('[data-a1-ao-kant-source]').getAttribute('href'),'https://web.stanford.edu/class/history34q/readings/Kant/CritiqueIdeals.html');
+  assert.equal(await page.locator('[data-a1-ao-bateson-source]').getAttribute('href'),'https://onlinelibrary.wiley.com/doi/pdf/10.1002/bs.3830010402');
+  await page.locator('#a1-ao-depth-II3 [data-a1-ao-dest="work-proust"]').click();
+  const aoProustII3Back=page.locator('#a1-ao-back-II3-work-proust');
+  await aoProustII3Back.waitFor();
+  await aoProustII3Back.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II3');
+  await page.locator('#a1-ao-depth-II3 [data-a1-ao-gloss="Paralogisme"]').click();
+  const aoParal=page.locator('.glossary-item[data-name="paralogisme"]');
+  await aoParal.waitFor();
+  assert.equal(await aoParal.count(),1);
+  assert.match(await aoParal.locator('[data-a1-ao-gloss-context="II3"]').innerText(),/Premier paralogisme/);
+  assert.match(await aoParal.locator('[data-a1-ao-gloss-context="II4"]').innerText(),/Deuxième paralogisme/);
+  await aoParal.locator('[data-a1-ao-gloss-context="II4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II4');
+  await page.locator('#a1-ao-depth-II4 [data-a1-ao-dest="author-bateson"]').click();
+  const aoBatesonBack=page.locator('#a1-ao-back-II4-author-bateson');
+  await aoBatesonBack.waitFor();
+  await aoBatesonBack.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II4');
+  await page.locator('#a1-ao-depth-II4 [data-a1-ao-gloss="Double contrainte"]').click();
+  const aoDouble=page.locator('.glossary-item[data-name="double contrainte"]');
+  await aoDouble.waitFor();
+  assert.equal(await aoDouble.count(),1);
+  assert.match(await aoDouble.locator('[data-a1-ao-gloss-context="II4"]').innerText(),/choix imposé/);
+  await aoDouble.locator('[data-a1-ao-gloss-context="II4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II4');
+  await page.locator('#a1-ao-depth-II4 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-II4 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
