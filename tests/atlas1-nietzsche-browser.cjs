@@ -4940,13 +4940,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
   assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
   assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
-  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/10\/32 unités approfondies/);
-  assert.equal(await page.locator('[data-a1-ao-depth]').count(),10);
-  assert.equal(await page.locator('[data-a1-ao-unit]').count(),281);
-  assert.equal(await page.locator('[data-a1-ao-lab]').count(),102);
-  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),61);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/12\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),12);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),358);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),127);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),75);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
-  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),191);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),239);
   assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
@@ -4968,7 +4968,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
   const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
   await aoCsO.waitFor();
-  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),169);
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),215);
   assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
   assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
   assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
@@ -5080,7 +5080,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   // V10.249 : ouverture du chapitre II, trois lectures de Freud, distinction des sources.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="II"] summary').innerText(),/4\/9/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="II"] summary').innerText(),/6\/9/);
   if(!await aoAgenda.locator('[data-a1-ao-part="II"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="II"] summary').click();
   for(const [id,rep,lab,tables,pg] of [['II1',20,8,5,60],['II2',35,12,7,66]]){
     await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
@@ -5154,6 +5154,50 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II4');
   await page.locator('#a1-ao-depth-II4 [data-a1-ao-lab]').first().locator('summary').click();
   assert.ok(await page.locator('#a1-ao-depth-II4 [data-a1-ao-lab]').first().locator('p').last().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+  // V10.251 : synthèse conjonctive, application et récapitulation des trois usages.
+  if(!await aoAgenda.locator('[data-a1-ao-part="II"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="II"] summary').click();
+  for(const [id,rep,lab,tables,rows,pg] of [['II5',54,15,9,5,100],['II6',23,10,5,3,126]]){
+    await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
+    await page.waitForFunction(expected=>document.activeElement?.id===expected,'a1-ao-depth-'+id);
+    const panel=page.locator('#a1-ao-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-ao-unit]').count(),rep);
+    assert.equal(await panel.locator('[data-a1-ao-lab]').count(),lab);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').count(),tables);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),rows);
+    assert.ok(await panel.evaluate(n=>!!(n.querySelector('[data-a1-lds-depth-table]').compareDocumentPosition(n.querySelector('[data-a1-ao-unit]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.equal(await panel.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page='+pg);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  const aoSynthTable=page.locator('#a1-ao-depth-II6 [data-a1-lds-depth-table]').first();
+  assert.equal(await aoSynthTable.locator('thead th').count(),5);
+  for(const term of ['Extrapolation','Double contrainte','Application'])assert.ok((await aoSynthTable.innerText()).includes(term));
+  assert.equal(await page.locator('[data-a1-ao-bergson-source]').getAttribute('href'),'https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice/Chapitre_I');
+  assert.equal(await page.locator('[data-a1-ao-fanon-source]').getAttribute('href'),'https://hurlus.fr/fanon1961_damnes/fanon1961_damnes.pdf#page=68');
+  await page.locator('#a1-ao-depth-II5 [data-a1-ao-dest="author-fanon"]').click();
+  const aoFanonBack=page.locator('#a1-ao-back-II5-author-fanon');
+  await aoFanonBack.waitFor();
+  await aoFanonBack.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II5');
+  await page.locator('#a1-ao-depth-II5 [data-a1-ao-gloss="Application"]').click();
+  const aoApp=page.locator('.glossary-item[data-name="application"]');
+  await aoApp.waitFor();
+  assert.equal(await aoApp.count(),1);
+  assert.match(await aoApp.locator('[data-a1-ao-gloss-context="II5"]').innerText(),/équivalences familiales/);
+  assert.match(await aoApp.locator('[data-a1-ao-gloss-context="II6"]').innerText(),/ensemble d’arrivée|ensemble d'arrivée/i);
+  await aoApp.locator('[data-a1-ao-gloss-context="II6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II6');
+  await page.locator('#a1-ao-depth-II6 [data-a1-ao-gloss="Synthèse conjonctive"]').click();
+  const aoConjRecap=page.locator('.glossary-item[data-name="synthese conjonctive"]');
+  await aoConjRecap.waitFor();
+  assert.equal(await aoConjRecap.count(),1);
+  assert.equal(await aoConjRecap.locator('.regime-heading').filter({hasText:'Logique du sens'}).count(),1);
+  assert.match(await aoConjRecap.locator('[data-a1-ao-gloss-context="II6"]').innerText(),/application/);
+  await aoConjRecap.locator('[data-a1-ao-gloss-context="II6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II6');
+  await page.locator('#a1-ao-depth-II6 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-II6 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
