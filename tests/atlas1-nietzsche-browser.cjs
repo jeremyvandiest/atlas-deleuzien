@@ -4940,13 +4940,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
   assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
   assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
-  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/21\/32 unités approfondies/);
-  assert.equal(await page.locator('[data-a1-ao-depth]').count(),21);
-  assert.equal(await page.locator('[data-a1-ao-unit]').count(),609);
-  assert.equal(await page.locator('[data-a1-ao-lab]').count(),215);
-  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),129);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/23\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),23);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),669);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),238);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),144);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
-  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),409);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),451);
   assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
@@ -4968,7 +4968,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
   const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
   await aoCsO.waitFor();
-  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),390);
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),448);
   assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
   assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
   assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
@@ -5252,7 +5252,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
   
   // V10.253 : socius inscripteur, machine territoriale et distinction filiation/alliance.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="III"] summary').innerText(),/6\/11/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="III"] summary').innerText(),/8\/11/);
   if(!await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="III"] summary').click();
   for(const [id,rep,lab,tables,rows,pg] of [['III1',23,8,6,6,163],['III2',29,10,6,6,170]]){
     await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
@@ -5399,6 +5399,63 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III6');
   await page.locator('#a1-ao-depth-III6 [data-a1-ao-lab]').first().locator('summary').click();
   assert.ok(await page.locator('#a1-ao-depth-III6 [data-a1-ao-lab]').first().locator('p').last().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+  
+  // V10.256 : représentation impériale, migration d'Œdipe et Urstaat.
+  if(!await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="III"] summary').click();
+  for(const [id,rep,lab,tables,rows,pg] of [['III7',38,14,9,7,237],['III8',22,9,6,7,257]]){
+    await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
+    await page.waitForFunction(expected=>document.activeElement?.id===expected,'a1-ao-depth-'+id);
+    const panel=page.locator('#a1-ao-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-ao-unit]').count(),rep);
+    assert.equal(await panel.locator('[data-a1-ao-lab]').count(),lab);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').count(),tables);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),rows);
+    assert.ok(await panel.evaluate(n=>!!(n.querySelector('[data-a1-lds-depth-table]').compareDocumentPosition(n.querySelector('[data-a1-ao-unit]'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+    assert.equal(await panel.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page='+pg);
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  const aoMigration256=page.locator('#a1-ao-depth-III7 [data-a1-lds-depth-table]').nth(2);
+  assert.equal(await aoMigration256.locator('tbody tr').count(),3);
+  assert.match(await aoMigration256.innerText(),/Représentation refoulante/);
+  const aoFiveImperial256=page.locator('#a1-ao-depth-III7 [data-a1-lds-depth-table]').nth(6);
+  assert.equal(await aoFiveImperial256.locator('tbody tr').count(),5);
+  for(const term of ['Extrapolation','Double contrainte','Application','Déplacement','Après-coup'])assert.ok((await aoFiveImperial256.innerText()).includes(term));
+  const aoOrigin256=page.locator('#a1-ao-depth-III8 [data-a1-lds-depth-table]').nth(1);
+  assert.equal(await aoOrigin256.locator('tbody tr').count(),3);
+  assert.match(await aoOrigin256.innerText(),/Commencement/);
+  assert.equal(await page.locator('[data-a1-ao-imperial256-source]').getAttribute('href'),'https://files.libcom.org/files/Anti-Oedipus.pdf#page=223');
+  assert.equal(await page.locator('[data-a1-ao-urstate256-source]').getAttribute('href'),'https://files.libcom.org/files/Anti-Oedipus.pdf#page=240');
+  await page.locator('#a1-ao-depth-III7 [data-a1-ao-dest="author-lacan"]').click();
+  const aoLacanIII7=page.locator('#a1-ao-back-III7-author-lacan');
+  await aoLacanIII7.waitFor();
+  await aoLacanIII7.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III7');
+  await page.locator('#a1-ao-depth-III7 [data-a1-ao-gloss="Représentation refoulante"]').click();
+  const aoRefoulante256=page.locator('.glossary-item[data-name="representation refoulante"]');
+  await aoRefoulante256.waitFor();
+  assert.equal(await aoRefoulante256.count(),1);
+  assert.match(await aoRefoulante256.locator('[data-a1-ao-gloss-context="III7"]').innerText(),/dispositif impérial/);
+  await aoRefoulante256.locator('[data-a1-ao-gloss-context="III7"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III7');
+  await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open|| (n.open=true));
+  await aoAgenda.locator('[data-a1-ao-row="III8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III8');
+  await page.locator('#a1-ao-depth-III8 [data-a1-ao-dest="author-simondon"]').click();
+  const aoSimonIII8=page.locator('#a1-ao-back-III8-author-simondon');
+  await aoSimonIII8.waitFor();
+  await aoSimonIII8.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III8');
+  await page.locator('#a1-ao-depth-III8 [data-a1-ao-gloss="Urstaat"]').click();
+  const aoUrstaat256=page.locator('.glossary-item[data-name="urstaat"]');
+  await aoUrstaat256.waitFor();
+  assert.equal(await aoUrstaat256.count(),1);
+  assert.match(await aoUrstaat256.locator('[data-a1-ao-gloss-context="III8"]').innerText(),/unité abstraite/);
+  await aoUrstaat256.locator('[data-a1-ao-gloss-context="III8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III8');
+  await page.locator('#a1-ao-depth-III8 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-III8 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
