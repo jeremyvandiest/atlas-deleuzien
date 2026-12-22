@@ -1,5 +1,15 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## Atlas 1 — V10.249 candidate (22 décembre 2026) — L’Anti-Œdipe, deux ouvertures du chapitre II
+
+V10.248 validée : PR #183 fusionnée à main 11e79264d27441db9ab70807110304f2cdd4f8a9 ; quatre tests navigateur réussis : Atlas 1 51151241504, Atlas 3 Navigation 51151241563, Artaud 51151241474, Bataille 51151241497. Publication Pages et lecture humaine non contrôlées.
+
+II.1 (p. 60–66 du fac-similé Minuit 1972 ; sommaire éditeur p. 63) : triangle restreint, série, groupe, structure ; genèse contre invariant présupposé ; association, usine/théâtre représentatif, roman familial, contrat et analogie du capital. II.2 (p. 66–80 ; sommaire éditeur p. 69) : cas Schreber 1911, Un enfant est battu 1919, Analyse terminée et analyse interminable 1937 ; distinguer matériau, Freud et critique de Deleuze et Guattari ; fantasme de groupe, disjonction exclusive, castration, groupes-sujets/assujettis, énonciation et limites. Repères tirés de la transcription indexée du fac-similé : https://arsmagica.fr/sites/default/files/Textes/Deleuze_Guattari_LAnti-Oedipe_1972.pdf#page=60 ; pas de collation visuelle exhaustive ni de collation intégrale des trois textes de Freud. Contrepoint primaire limité : https://www.loc.gov/exhibits/freud/ex/58a.html (Freud ne vise pas la normalisation uniforme ni la disparition de tous les conflits). Exemples et ateliers distincts du texte ; catégories historiques, pas de diagnostic ni de recommandation thérapeutique.
+
+Ajouts : 55 repères, 20 ateliers, 12 tableaux, 34 confrontations réciproques, 32 contextes de glossaire. Total : 8/32 unités, chapitre I 6/6 et II 2/9 ; 216 repères, 81 ateliers, 46 tableaux locaux + carte du chapitre I, 150 liens vers 52 dossiers, 131 contextes sur 84 notions. Simulation JS : 147 dossiers rendus sans erreur, cartes-mères historiques, définitions générales existantes, contextes hors Anti-Œdipe, lecture suivie Proust et données antérieures Anti-Œdipe inchangés. Tests navigateur étendus aux deux sections, à la source primaire, à la navigation réciproque, au glossaire et au débordement ; exécution CI et fusion à confirmer.
+
+Prochaine étape : II.3–II.4, usages des synthèses connective et disjonctive (puis conjonctive), en conservant la distinction entre production, inscription et attribution subjective.
+
 ## Atlas 1 — V10.248 candidate (22 décembre 2026) — L’Anti-Œdipe, chapitre I complet
 
 V10.247 validée : PR #182 fusionnée à main 2618f48211763a3d770573895d4c5104d9d30076 (head a77ce98cc1ce402caf5611bde32d24c8edac2f95), quatre tests navigateur réussis : Atlas 1 51149205289, Atlas 3 Navigation 51149205588, Artaud 51149205113, Bataille 51149205167. Publication Pages et lecture humaine non contrôlées.
