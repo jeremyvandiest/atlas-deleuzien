@@ -1,5 +1,17 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## Atlas 1 — V10.253 candidate (22 décembre 2026) — L’Anti-Œdipe, socius et machine territoriale
+
+V10.252 validée : PR #187 fusionnée à main 9e3b052df85bc5e9ae699209e863f37687e3e381 ; 4 tests navigateur réussis : Atlas 1 51183813982, Atlas 3 Navigation 51183814082, Artaud 51183814152, Bataille 51183814063. Publication Pages et lecture humaine non contrôlées.
+
+III.1 (fac-similé Minuit 1972 p. 163–170 ; sommaire éditeur p. 167) : rétrospection non téléologique, contingence, rencontre des flux décodés, terre/corps plein/quasi-cause, codage et trois coupures, machine sociale et technique, Fortes, investissements du corps et privatisation. III.2 (fac-similé p. 170–180 ; sommaire p. 174) : inscriptions et mémoire, territorialité et résidence, filiation/alliance, stock et circulation, dominance/détermination, dette et échange, critique structurale, Leach et anthropologie marxiste, segmentation, fusion/scission, limites de l’autorité, distinction rangs/castes/classes. Les repères se fondent sur extraits indexés et recoupements, pas sur une collation exhaustive image par image : les pages 173–177 sont commentées par intervalle car la vérification page à page demeure incomplète. Les catégories historiques du titre sont des modèles théoriques à contextualiser, pas une hiérarchie des peuples ou une taxonomie anthropologique actuelle.
+
+Contrepoints ciblés : Marx, Formes antérieures à la production capitaliste (Grundrisse, trad. Dangeville, https://www.persee.fr/doc/homso_0018-4306_1966_num_1_1_951) ; Nietzsche, Généalogie de la morale, seconde dissertation (trad. Henri Albert, https://fr.wikisource.org/wiki/La_G%C3%A9n%C3%A9alogie_de_la_morale/Deuxi%C3%A8me_dissertation) ; Antoine Janvier, Actuel Marx 52 (2012), p. 92–107 (notice et résumé, https://orbi.uliege.be/handle/2268/140986, lecture intégrale à faire). Les autres sources anthropologiques sont des références rapportées par les auteurs et non des lectures primaires intégrales. Exemples et ateliers pédagogiques explicitement distincts des sources ; violence historique étudiée sans prescription.
+
+Ajouts : 52 repères argumentatifs, 18 ateliers corrigés, 12 tableaux locaux, 37 confrontations réciproques, 40 contextes du glossaire. Bilan : 17/32 unités (I 6/6 ; II 9/9 ; III 2/11) ; 493 repères, 175 ateliers, 104 tableaux locaux, 329 liens vers 68 dossiers, 301 contextes sur 151 termes. La dette conserve sa définition historique plurielle (Nietzsche, Critique et clinique, Anti-Œdipe), avec extension locale. Simulation des 147 dossiers sans erreur (autolien automatique neutralisé pour ce contrôle) ; toutes cartes-mères, définitions historiques, contextes hors œuvre et contenus antérieurs préservés. Navigation, glossaire, sources, retour réciproque et affichage contrôlés par nouveaux tests à exécuter. CI/fusion à confirmer.
+
+Prochaine étape : III.3 « Problème d’Œdipe » et III.4 « Psychanalyse et ethnologie ». Approfondir les régimes de l’interdit et le contexte colonial sans présenter les catégories de 1972 comme des diagnostics ni comme des classifications de peuples.
+
 ## Atlas 1 — V10.252 candidate (22 décembre 2026) — L’Anti-Œdipe, chapitre II complet
 
 V10.251 validée : PR #186 fusionnée à main 3cfda5512a3a47e28735645c0b2e8667184fc09e ; quatre tests navigateur réussis : Atlas 1 51181694725, Atlas 3 Navigation 51181694606, Artaud 51181694684, Bataille 51181694642. Publication Pages et lecture humaine non contrôlées.
