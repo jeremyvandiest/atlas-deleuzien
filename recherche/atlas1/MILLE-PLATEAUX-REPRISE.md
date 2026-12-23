@@ -1,5 +1,24 @@
 # Atlas 1 — Mille plateaux : registre de reprise
 
+## V10.291 — Mille plateaux : plateau 15, Règles concrètes et machines abstraites (23 décembre 2026)
+
+- Première passe argumentative des quinze plateaux achevée sur la branche candidate ; V10.290 et V10.291 regroupées dans une PR pour une validation conjointe, sans clôturer l'audit documentaire.
+- Témoin français indexé : Minuit, p. 626–641 (PDF 620–635), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf ; p. 641 repérée entre 640 et la table des reproductions p. 642.
+- 21 repères, 8 ateliers corrigés, 7 tableaux (dont synthèse des 15 plateaux), 20 raccords réciproques, 23 contextes et 4 nouvelles définitions.
+- Strates, double articulation, tétravalence des agencements, lignes, plan de consistance et sélection prudente, déterritorialisation relative/absolue, diagramme et phylum, trois types de machines abstraites et mécanosphère.
+- Bilan candidat : 15/15 plateaux, 802 repères des plateaux + 4 d’avant-propos = 806 ; 163 ateliers, 103 tableaux, 260 raccords, 347 contextes notionnels. Les contextes et raccords sont des occurrences situées, non des notions/dossiers uniques.
+- Simulation comparative : 160 routes, aucune erreur, 21 sorties attendues modifiées hors audit pour le plateau XV, 11 sections historiques et définitions antérieures inchangées. Tests navigateur et fusion à confirmer.
+- Dette documentaire : collation visuelle du fac-similé, illustration liminaire et sources originales ; vérifier les p. 22–23 de Rhizome et les pages à marqueurs reconstitués. La première relecture ne dispense pas de l'harmonisation auteur, œuvre, routes, interludes, glossaire et rhizome, ni du contrôle de lisibilité réel.
+- Prochaine étape : audit transversal de Mille plateaux et validation finale de l’expérience de lecture (novice et approfondie), avant de clore le chantier.
+
+## V10.290 — Mille plateaux : plateau 14, Le lisse et le strié (23 décembre 2026)
+
+- Témoin français indexé : Minuit, p. 592–625 (PDF 586–619), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 34 repères, 8 ateliers corrigés, 7 tableaux, 15 raccords réciproques, 18 contextes et 8 nouvelles définitions.
+- Six modèles : textile, musical, maritime, mathématique, physique et esthétique ; conversions entre lisse et strié, distinction de types de multiplicités, haptique/optique et ligne abstraite. Aucun régime n’est libérateur ou oppressif par définition.
+- Bilan intermédiaire : 14/15, 785 repères dont quatre d’avant-propos, 155 ateliers, 96 tableaux, 240 raccords, 324 contextes.
+- Simulation comparative : 160 routes, 16 sorties attendues modifiées hors audit ; guide et définitions conservés. Collation visuelle du quilt, des figures mathématiques et des sources originales à vérifier ; tests navigateur conjoints V10.291.
+
 ## V10.289 — Mille plateaux : plateau 13, Appareil de capture (23 décembre 2026)
 
 - V10.288 validée 4/4 et fusionnée dans main (PR #223, 411d41eb1f34ef1832ada6793ef5afa7d7455050).
