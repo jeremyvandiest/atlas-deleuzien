@@ -5617,7 +5617,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
   
   // V10.260 : IV.1 — champ social.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="IV"] summary').innerText(),/4\/5/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="IV"] summary').innerText(),/5\/5/);
   if(!await aoAgenda.locator('[data-a1-ao-part="IV"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="IV"] summary').click();
   await aoAgenda.locator('[data-a1-ao-row="IV1"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-IV1');

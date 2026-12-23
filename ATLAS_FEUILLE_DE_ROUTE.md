@@ -1,5 +1,7 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+V10.264a — Correctif du contrôle de progression : le workflow Atlas 1 51236602628 a échoué à la ligne 5620 car il attendait encore 4/5, alors que le nouveau sommaire affiche 5/5. Les 3 workflows Atlas 3 ont réussi. Assertion actualisée (sans suppression ni assouplissement) ; V10.263 validée et fusionnée `8b994a32663e7b07cdb5029413f73175b1c706c3`. Tests relancés, fusion non confirmée.
+
 ## V10.264 — Seconde tâche positive de la schizo-analyse, IV.5 (23 décembre 2026)
 
 - V10.263 PR #198 : trois workflows Atlas 3 réussis, Atlas 1 51235039357 encore en cours à la rédaction. La candidate V10.264 dépend de son commit `2fd060067f6991f3099f9ac9bfdffe93bcdc184e`. Ne pas fusionner V10.264 avant la validation de la précédente et de ses propres tests.
