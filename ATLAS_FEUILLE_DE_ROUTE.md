@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### V10.275 — Kafka : chapitre IX, Qu’est-ce qu’un agencement ? (23/12/2026)
+- V10.274 : 4/4 workflows réussis, PR #209 fusionnée sur main (43fefa2899b4e5b4b5e4c5c7243b4c3aa87511f1).
+- Chapitre IX : 50 repères, 16 ateliers corrigés, 7 tableaux pédagogiques, 36 raccords réciproques et 35 contextes. Cumul 9/9 chapitres, 349 repères, 112 ateliers, 54 tableaux, 245 raccords et 242 contextes.
+- Français indexé, doubles pages 72–78 (p. 145–157, conclusion p. 157 ; p. 158 non inspectée), https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=72 ; traduction Dana Polan, p. 81–88, consultée en comparaison. Contrôle visuel et collation indépendante des œuvres, variantes, données biographiques et références historiques à effectuer.
+- Deux faces (contenu et expression), deux tendances (segmentation et déterritorialisation), technique et énonciation réglée, fonction K et communauté virtuelle, primat opératoire de l’expression, deux sens de machine abstraite, quatre critères qualitatifs de la conclusion. Tableau de retour aux neuf chapitres. Les tableaux et ateliers constituent des reconstructions pédagogiques ; les axes ne sont pas un tableau canonique de 1975. Les hypothèses littéraires et historiques n’impliquent ni prédiction ni diagnostic, ni adhésion volontaire des personnes contraintes, ni justification de la violence.
+- Simulation hors DOM : 160 routes rendables, 37 modifiées (Kafka et 36 confrontations), 242 contextes dont 3 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les huit lectures antérieures préservées. Tests navigateur ajoutés, fusion V10.275 à confirmer. Prochaine étape : harmonisation transversale finale de Kafka, consolidation de la carte-mère, audit des références, des parcours et retours du glossaire, du dossier auteur et du rhizome. La lecture suivie couvre les neuf chapitres ; la collation des témoins signalés reste ouverte.
+
 ### V10.274 — Kafka : chapitre VIII, Blocs, séries, intensités (23/12/2026)
 - V10.273 : 4/4 workflows réussis, PR #208 fusionnée sur main (f458e866a44f4ab8a96139cd6574ba2a15aa217b).
 - Chapitre VIII : 42 repères, 13 ateliers corrigés, 6 tableaux pédagogiques, 31 raccords réciproques et 30 contextes. Cumul 8/9 chapitres, 299 repères, 96 ateliers, 47 tableaux, 209 raccords et 207 contextes.
