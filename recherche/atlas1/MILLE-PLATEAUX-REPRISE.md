@@ -2,7 +2,7 @@
 
 ## V10.287 — Mille plateaux : plateau 11, De la ritournelle (23 décembre 2026)
 
-- V10.285 (PR #220) validée 4/4 et fusionnée dans main (7058ce3108f03a790834f154864077f43bfad9ff) ; V10.286 (PR #221) re-ciblée vers main, contrôles relancés. V10.287 poursuit cette branche.
+- V10.286 (PR #221) validée 4/4 et fusionnée dans main (c7b9d191e0b60042652bdf4d87792236b6bcd1f5). V10.287 re-ciblée vers main ; ses contrôles restent à confirmer.
 - Témoin français indexé : Minuit, p. 381–433 (PDF 375–427), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
 - 53 repères page à page, 11 ateliers corrigés, 8 tableaux, 18 raccords réciproques, 27 contextes, 14 nouvelles définitions.
 - Trois fonctions de la ritournelle, milieu et rythme, genèse expressive du territoire, signature et style, motifs et contrepoints, infra/intra/inter-agencement, consistance et consolidation, natal, machine et ouvertures/fermetures, classique-romantique-moderne, matériau-forces, peuple à venir, cristal de temps et transformation musicale.
