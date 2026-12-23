@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+### V10.266 — Harmonisation transversale de L’Anti-Œdipe (23/12/2026)
+- V10.264a et V10.265 : 4/4 workflows réussis et PR #199/#200 fusionnées. Lecture suivie complète : 32 unités (31 + appendice), 1 104 repères, 407 ateliers et 232 tableaux conservés ; 846 contextes de glossaire pour 329 notions.
+- 10 raccords nouveaux, 781 au total vers 86 dossiers ; couverture des 10 routes, 7 interludes et 6 transversaux. Les liens sont des confrontations explicites et réciproques ; ni filiation affirmée sans preuve ni identité de doctrines. 13 comparaisons conceptuelles consultables depuis l’œuvre et les deux entrées du glossaire, sans réécrire leurs contextes.
+- Entrées par chapitre ou problème ; lectures repliées initialement, dépliage automatique par lien, commandes de lecture intégrale et compacte ; index par famille et regroupement des retours par chapitre. Le guide historique et les contenus précédents sont conservés. Témoin de lecture affiché à côté de la page Minuit ; III.2 inclut la charnière p. 169–170 ; les pages Minnesota et Semiotext(e) ne sont pas converties conjecturalement.
+- Une collation française des derniers passages et de l’appendice reste une dette documentaire : la lecture s’appuie sur les témoins distingués dans le guide. Simulation hors DOM : 160 routes rendues sans erreur, dont les 147 dossiers et les six transversaux ; la route audit nécessite son DOM, hors simulation. Les 771 anciennes cartes de retour restent identiques, les définitions et contextes précédents inchangés. Validation navigateur V10.266 et fusion à confirmer. Prochaine œuvre : Kafka, Pour une littérature mineure, vérifier d’abord le guide historique et la carte-mère, sans recréer de dossier.
+
+
 ## V10.265 — Appendice : Bilan-programme pour machines désirantes (23 décembre 2026)
 
 - V10.263 PR #198 : 4/4 workflows réussis, fusion `8b994a32663e7b07cdb5029413f73175b1c706c3`. V10.264 PR #199 : trois suites Atlas 3 réussies ; Atlas 1 51236602628 a échoué à l'assertion de progression ligne 5620 (ancienne attente 4/5, sommaire réellement à 5/5). Correctif V10.264a `e10653cd6dd71b16c4f72bf4cc31d22d765f7147`, sans suppression d'assertion ; tests à confirmer. V10.265 dépend du correctif ; ne fusionner qu'après validation des deux versions.
