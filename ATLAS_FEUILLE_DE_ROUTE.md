@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### V10.274 — Kafka : chapitre VIII, Blocs, séries, intensités (23/12/2026)
+- V10.273 : 4/4 workflows réussis, PR #208 fusionnée sur main (f458e866a44f4ab8a96139cd6574ba2a15aa217b).
+- Chapitre VIII : 42 repères, 13 ateliers corrigés, 6 tableaux pédagogiques, 31 raccords réciproques et 30 contextes. Cumul 8/9 chapitres, 299 repères, 96 ateliers, 47 tableaux, 209 raccords et 207 contextes.
+- Français indexé, doubles pages 65–72 (p. 131–144), https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=65 ; traduction Dana Polan, p. 72–80, consultée en comparaison. Contrôle visuel du fac-similé, notamment les diagrammes, et collation indépendante des œuvres et références historiques restent à effectuer.
+- Deux architectures coexistantes : centre transcendant et relations locales, différence des distances fonctionnelles, réactivation de formes anciennes, Welles et Khlebnikov. Cinq régimes de blocs : arcs, segments, séries, intensités, enfance ; seuils, mémoire et transport dans le temps, deux maniérismes, rapprochement avec Proust. Distinction de composition, non classement des auteurs ni modèle psychologique. Les analyses de l’enfance et le vocabulaire psychiatrique historiquement situés ne constituent ni prescriptions ni diagnostics et ne justifient aucun abus. Les ateliers et tableaux sont des reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 32 modifiées (Kafka et 31 confrontations), 207 contextes dont 11 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les sept lectures antérieures préservées. Tests navigateur ajoutés, fusion V10.274 à confirmer. Prochaine étape : chapitre IX, Qu’est-ce qu’un agencement ?, p. 145–158.
+
 ### V10.273 — Kafka : chapitre VII, Les connecteurs (23/12/2026)
 - Chapitre VII : 39 repères, 13 ateliers corrigés, 6 tableaux pédagogiques, 30 raccords réciproques et 28 contextes. Cumul 7/9 chapitres, 257 repères, 83 ateliers, 41 tableaux, 178 raccords et 177 contextes.
 - Français indexé, doubles pages 57–65 (p. 115–130), https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=57. Contrôle visuel et collation indépendante des œuvres, variantes et références historiques restent à effectuer.
