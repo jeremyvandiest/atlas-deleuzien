@@ -1,5 +1,16 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.283 — Mille plateaux : plateau 7, Année zéro — Visagéité (23 décembre 2026)
+
+- V10.282 validée 4/4 et fusionnée dans main (PR #217, ea4c138ababe12d60625b07d25adc48de2a6a7f3).
+- Lecture de l’index du texte français, Minuit p. 205–234 (PDF 199–228) : https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- Intégration de 44 repères, 12 ateliers corrigés, 6 tableaux, 15 raccords réciproques, 21 contextes et 6 nouvelles entrées du glossaire.
+- Distinctions : corps/tête/visage, machine et produit, catégorisation et sélection, deux figures-limites, déterritorialisation positive et négative, transformation sans retour ni destruction. Les modèles anthropologiques et généalogiques sont des constructions situées ; aucune lecture physiognomonique, prescription clinique ou corporelle. Raccords au travail artistique d’Artaud et à la critique de la subjectivation sans confusion des démarches.
+- Bilan : 7/15 plateaux, 370 repères, 84 ateliers, 45 tableaux, 123 raccords, 156 contextes.
+- Simulation comparative du script principal : 160 routes, aucune erreur, 16 sorties attendues modifiées, aucun autre changement de sortie ; 11 sections historiques et toutes les définitions antérieures inchangées. Ce contrôle avec DOM simulé ne remplace pas Playwright. Tests navigateur et fusion à confirmer.
+- Collation visuelle du fac-similé et des schémas p. 225–226, sources originales citées et vérification humaine à poursuivre.
+- Prochain plateau : VIII, Trois nouvelles ou « qu’est-ce qui s’est passé ? », p. 235–252.
+
 ## V10.282 — Mille plateaux : plateau 6, Corps sans Organes (23 décembre 2026)
 
 - V10.281 validée 4/4 et fusionnée dans main (PR #216, 55a0d6a7681ffd9b9f67e53c59409d3cb00151b9).
