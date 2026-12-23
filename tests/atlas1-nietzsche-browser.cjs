@@ -6907,6 +6907,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement accès Mille plateaux '+width);
   }
 
+
+  // V10.293 : architecture et six chapitres de Logique de la sensation.
+  await page.evaluate(()=>go('work-bacon'));
+  const baconAgenda293=page.locator('[data-a1-bacon-agenda]');
+  await baconAgenda293.waitFor();
+  assert.equal(await baconAgenda293.locator('tbody tr').count(),17);
+  assert.match(await baconAgenda293.locator('[data-a1-bacon-progress]').innerText(),/6\/17/);
+  assert.equal(await page.locator('[data-a1-bacon-depth]').count(),6);
+  assert.equal(await page.locator('[data-a1-bacon-unit]').count(),40);
+  assert.equal(await page.locator('[data-a1-bacon-lab]').count(),12);
+  await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-history"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-history');
+  await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-1');
+  const baconOne293=page.locator('#a1-bacon-depth-1');
+  assert.equal(await baconOne293.locator('[data-a1-bacon-unit]').count(),7);
+  await baconOne293.locator('[data-a1-bacon-lab] summary').first().click();
+  assert.ok(await baconOne293.locator('[data-a1-bacon-lab]').first().locator('p').last().isVisible());
+  await baconOne293.locator('[data-a1-bacon-dest="author-bacon"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-back-1-author-bacon');
+  await page.locator('#a1-bacon-back-1-author-bacon button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-1');
+  await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-6');
+  await page.locator('#a1-bacon-depth-6 [data-a1-bacon-term="Sensation"]').click();
+  const baconGloss293=page.locator('.glossary-item[data-name="sensation"]');
+  await baconGloss293.waitFor();
+  assert.equal(await baconGloss293.locator('[data-a1-bacon-gloss-base]').count(),1);
+  await baconGloss293.locator('[data-a1-bacon-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-6');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Bacon '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
