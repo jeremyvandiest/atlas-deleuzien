@@ -1,5 +1,16 @@
 # Atlas 1 — Mille plateaux : registre de reprise
 
+## V10.285 — Mille plateaux : plateau 9, Micropolitique et segmentarité (23 décembre 2026)
+
+- V10.284 (PR #219) : 4/4 tests navigateur réussis, fusion main confirmée (20b64c53784924fc094c8e2d46ef047aac4d3142). V10.285 re-ciblée vers main ; ses propres tests restent à confirmer.
+- Témoin français indexé : Minuit p. 253–283 (PDF 247–277) ; https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 40 repères, 8 ateliers corrigés, 5 tableaux, 12 raccords réciproques, 17 contextes, 6 nouvelles définitions.
+- Segmentarité binaire/circulaire/linéaire, molaire et moléculaire, Tarde, flux/segments, connexion/conjugaison, centres de pouvoir et quatre dangers. Critique des formes de domination et de destruction ; aucun usage tactique, médical ou clinique. L’histoire et les modèles économiques restent à confronter à leurs sources propres.
+- Bilan : 9/15 plateaux, 443 repères, 100 ateliers, 55 tableaux, 147 raccords, 188 contextes.
+- Simulation comparative : 160 routes, aucune erreur, 13 sorties attendues modifiées, guide historique de 11 sections et définitions antérieures inchangés. Tests navigateur et fusion à confirmer.
+- Collation visuelle du fac-similé, illustration initiale et sources originales à vérifier.
+- Prochain plateau : X, Devenir-intense, devenir-animal, devenir-imperceptible (p. 284–380).
+
 ## V10.284 — Mille plateaux : plateau 8, Trois nouvelles (23 décembre 2026)
 
 - V10.283 validée 4/4 et fusionnée dans main (PR #218, 3db13f2741161c9ffb0c272e781e43fb59306902).
