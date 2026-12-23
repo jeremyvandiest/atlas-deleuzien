@@ -1,5 +1,15 @@
 # L’Anti-Œdipe — Mémo de reprise
 
+## V10.259 — Œdipe enfin : clôture de la lecture du chapitre III (23 décembre 2026)
+
+- V10.258 : PR #193, trois workflows Atlas 3 réussis ; le test Atlas 1 a échoué au premier clic III.10, car le sommaire III se referme lors d'un retour de navigation. Correctif `06128f32b1a8bae7dce065a52a8c26ec148b0ce7` : rouvrir le sommaire avant le clic, sans supprimer ni affaiblir le contrôle. Nouvelle exécution : quatre workflows réussis (Atlas 1 51204517755, Navigation 51204517726, Artaud 51204519136, Bataille 51204522983), fusion confirmée `7a93483077e1947984ef38959790e9bc0077e379`.
+- III.11 : 38 repères, 14 ateliers corrigés, 9 tableaux, 27 raccords réciproques, 40 contextes de glossaire. Reproduction sociale/humaine, privatisation, deux ordres d'images, application et rabattement, limite déplacée, trois statuts historiques, symbolique/imaginaire, mauvaise conscience, rapprochement Luther–Smith–Freud, autocritique et transition vers la schizo-analyse.
+- Carte directrice nouvelle du chapitre III : 11 sections, question/déplacement/distinction à conserver, tableau des trois machines et statuts de la limite. Les cartes des chapitres I et II et le guide historique sont préservés.
+- Témoin [traduction anglaise Minnesota 1983](https://files.libcom.org/files/Anti-Oedipus.pdf#page=285), pages imprimées 262–271 ; [sommaire Minuit](https://excerpts.numilog.com/books/9782707300676.pdf#page=29) III.11 p. 316, IV p. 329. Repères anglais vérifiables, sans conversion conjecturale en français. Contrepoints : [Marx, troisième manuscrit de 1844](https://www.marxists.org/archive/marx/works/1844/manuscripts/third.htm) et [Library of Congress, Trois essais de Freud](https://loc.gov/exhibits/freud/ex/79.html) (notice/manuscrit, non collation intégrale des éditions). Relire les sources françaises et les autres auteurs intégralement si nécessaire ; garde-fous sur réalité des abus, diversité des familles et portée non clinique du modèle.
+- Cumul : 26/32 (I 6/6, II 9/9, III 11/11), 826 repères, 293 ateliers, 178 tableaux locaux (hors cartes directrices), 537 raccords / 73 dossiers, 595 contextes / 248 termes. Trois cartes directrices complètes.
+- Rendu simulé des 147 dossiers sans DOM/auto-liage : aucune erreur ; 25 panneaux historiques inchangés, cartes LOCK et Proust inchangés, pages liées identiques après retrait des nouveaux retours, définitions historiques et autres contextes du glossaire inchangés. Syntaxe des tests validée, navigateur et fusion à confirmer.
+- Suite IV.1 Le champ social, puis IV.2–IV.5 et appendice.
+
 ## V10.258 — La représentation capitaliste (23 décembre 2026)
 
 - V10.257 : PR #192, quatre workflows réussis (Atlas 1 51194251225, Navigation 51194251264, Artaud 51194251209, Bataille 51194251223), fusion confirmée `9b75850448dcdafb7ffe8236b7f2e8ee6754adc1`.
