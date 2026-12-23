@@ -4940,13 +4940,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
   assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
   assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
-  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/24\/32 unités approfondies/);
-  assert.equal(await page.locator('[data-a1-ao-depth]').count(),24);
-  assert.equal(await page.locator('[data-a1-ao-unit]').count(),735);
-  assert.equal(await page.locator('[data-a1-ao-lab]').count(),260);
-  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),157);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/25\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),25);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),788);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),279);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),169);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
-  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),480);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),510);
   assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
@@ -4968,7 +4968,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
   const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
   await aoCsO.waitFor();
-  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),505);
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),555);
   assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
   assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
   assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
@@ -5252,7 +5252,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
   
   // V10.253 : socius inscripteur, machine territoriale et distinction filiation/alliance.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="III"] summary').innerText(),/9\/11/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="III"] summary').innerText(),/10\/11/);
   if(!await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="III"] summary').click();
   for(const [id,rep,lab,tables,rows,pg] of [['III1',23,8,6,6,163],['III2',29,10,6,6,170]]){
     await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
@@ -5511,6 +5511,58 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III9');
   await page.locator('#a1-ao-depth-III9 [data-a1-ao-lab]').first().locator('summary').click();
   assert.ok(await page.locator('#a1-ao-depth-III9 [data-a1-ao-lab]').first().locator('p').last().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+  
+  // V10.258 : III.10, représentation capitaliste (repères vérifiés dans la traduction anglaise).
+  if(!await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="III"] summary').click();
+  await aoAgenda.locator('[data-a1-ao-row="III10"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
+  const aoRepresentation258=page.locator('#a1-ao-depth-III10');
+  assert.equal(await aoRepresentation258.locator('[data-a1-ao-unit]').count(),53);
+  assert.equal(await aoRepresentation258.locator('[data-a1-ao-lab]').count(),19);
+  assert.equal(await aoRepresentation258.locator('[data-a1-lds-depth-table]').count(),12);
+  assert.equal(await aoRepresentation258.locator('[data-a1-ao-dest]').count(),31);
+  assert.equal(await aoRepresentation258.locator('[data-a1-ao-gloss]').count(),50);
+  assert.equal(await aoRepresentation258.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://files.libcom.org/files/Anti-Oedipus.pdf#page=263');
+  assert.equal(await aoRepresentation258.locator('[data-a1-ao-unit]').last().locator('a').getAttribute('href'),'https://files.libcom.org/files/Anti-Oedipus.pdf#page=285');
+  assert.match(await aoRepresentation258.locator('[data-a1-ao-unit]').first().innerText(),/traduction anglaise/);
+  assert.equal(await aoRepresentation258.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),8);
+  const aoCode258=aoRepresentation258.locator('[data-a1-lds-depth-table]').nth(4);
+  assert.equal(await aoCode258.locator('tbody tr').count(),6);
+  assert.match(await aoCode258.innerText(),/Quantités abstraites en relation/);
+  const aoTypes258=aoRepresentation258.locator('[data-a1-lds-depth-table]').nth(9);
+  assert.equal(await aoTypes258.locator('tbody tr').count(),3);
+  assert.match(await aoTypes258.innerText(),/Décodage, axiomatique, reterritorialisation/);
+  assert.equal(await page.locator('[data-a1-ao-sommaire258-source]').getAttribute('href'),'https://excerpts.numilog.com/books/9782707300676.pdf#page=29');
+  assert.equal(await page.locator('[data-a1-ao-marx258-source]').getAttribute('href'),'https://www.marxists.org/archive/marx/works/1857/grundrisse/ch01.htm');
+  await aoRepresentation258.locator('[data-a1-ao-dest="author-hjelmslev"]').click();
+  const aoHjelm258=page.locator('#a1-ao-back-III10-author-hjelmslev');
+  await aoHjelm258.waitFor();
+  await aoHjelm258.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
+  await page.locator('#a1-ao-depth-III10 [data-a1-ao-gloss="Signe asignifiant"]').click();
+  const aoSign258=page.locator('.glossary-item[data-name="signe asignifiant"]');
+  await aoSign258.waitFor();
+  assert.equal(await aoSign258.count(),1);
+  assert.match(await aoSign258.locator('[data-a1-ao-gloss-context="III10"]').innerText(),/déclencher, interrompre ou redistribuer/);
+  await aoSign258.locator('[data-a1-ao-gloss-context="III10"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
+  await page.locator('#a1-ao-depth-III10 [data-a1-ao-gloss="Axiomatique capitaliste"]').click();
+  const aoAxiom258=page.locator('.glossary-item[data-name="axiomatique capitaliste"]');
+  await aoAxiom258.waitFor();
+  assert.equal(await aoAxiom258.count(),1);
+  assert.ok(await aoAxiom258.locator('[data-a1-ao-gloss-context]').count()>1);
+  assert.match(await aoAxiom258.locator('[data-a1-ao-gloss-context="III10"]').innerText(),/déplacent les limites/);
+  await aoAxiom258.locator('[data-a1-ao-gloss-context="III10"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
+  await page.locator('#a1-ao-depth-III10 [data-a1-ao-dest="route-capital-control"]').click();
+  const aoRoute258=page.locator('#a1-ao-back-III10-route-capital-control');
+  await aoRoute258.waitFor();
+  await aoRoute258.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
+  await page.locator('#a1-ao-depth-III10 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-III10 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
