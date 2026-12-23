@@ -1,5 +1,16 @@
 # Atlas 1 — Mille plateaux : registre de reprise
 
+## V10.288 — Mille plateaux : plateau 12, Traité de nomadologie (23 décembre 2026)
+
+- V10.286 et V10.287 validées 4/4 et fusionnées dans main (PR #221–222, 84038a0ea612ca19eb4d6668c0046d08a9520a37).
+- Témoin français indexé : Minuit, p. 434–527 (PDF 428–521), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf ; pagination 437 reconstituée entre deux marqueurs.
+- 94 repères, 12 ateliers corrigés, 9 tableaux, 22 raccords réciproques, 29 contextes, 15 nouvelles définitions.
+- Axes : souveraineté, extériorité, Clastres, sciences mineures, noologie, espace, nombre, agencement, affects, matière-flux, phylum et hylémorphisme, capture et différence entre composition créatrice et destruction. Aucune reconstruction tactique, technique militaire ou légitimation de violence.
+- Bilan candidat : 12/15 plateaux, 687 repères, 136 ateliers, 81 tableaux, 207 raccords, 275 contextes.
+- Simulation comparative : 160 routes, aucune erreur, 23 sorties attendues modifiées hors audit, guide historique de 11 sections et définitions antérieures inchangés. Tests navigateur et fusion à confirmer.
+- Collation visuelle du fac-similé (illustration et tableau p. 518) et textes originaux à vérifier ; sciences et anthropologie situées historiquement.
+- Prochain plateau : XIII, Appareil de capture (p. 528–591).
+
 ## V10.287 — Mille plateaux : plateau 11, De la ritournelle (23 décembre 2026)
 
 - V10.286 (PR #221) validée 4/4 et fusionnée dans main (c7b9d191e0b60042652bdf4d87792236b6bcd1f5). V10.287 re-ciblée vers main ; ses contrôles restent à confirmer.
