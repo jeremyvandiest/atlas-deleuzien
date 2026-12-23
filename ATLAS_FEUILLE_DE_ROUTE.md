@@ -1,5 +1,16 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.284 — Mille plateaux : plateau 8, Trois nouvelles (23 décembre 2026)
+
+- V10.283 validée 4/4 et fusionnée dans main (PR #218, 3db13f2741161c9ffb0c272e781e43fb59306902).
+- Lecture de l’index du texte français, Minuit p. 235–252 (PDF 229–246) : https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 33 repères, 8 ateliers corrigés, 5 tableaux, 12 raccords réciproques, 15 contextes notionnels, 3 nouvelles définitions.
+- Henry James, Fitzgerald, Fleutiaux : trois lignes immanentes, temporalité de la nouvelle, coupure, fêlure, rupture, cartographies et dangers propres. La ligne de fuite ne vaut pas nécessairement mieux que les autres ; aucun exercice corporel ou clinique.
+- Bilan : 8/15 plateaux, 403 repères, 92 ateliers, 50 tableaux, 135 raccords, 171 contextes.
+- Simulation comparative au script principal : 160 routes, aucune erreur, 13 sorties attendues modifiées ; 11 sections historiques et toutes les définitions antérieures inchangées. Tests navigateur et fusion à confirmer.
+- Collation visuelle et textes originaux (James, Fitzgerald, Fleutiaux, Deligny) restent à vérifier.
+- Prochain plateau : IX, Micropolitique et segmentarité, p. 253–283.
+
 ## V10.283 — Mille plateaux : plateau 7, Année zéro — Visagéité (23 décembre 2026)
 
 - V10.282 validée 4/4 et fusionnée dans main (PR #217, ea4c138ababe12d60625b07d25adc48de2a6a7f3).
