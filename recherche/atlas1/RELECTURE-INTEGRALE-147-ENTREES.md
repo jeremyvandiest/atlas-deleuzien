@@ -1,5 +1,16 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.286 — Mille plateaux : plateau 10, Devenir-intense, devenir-animal, devenir-imperceptible (23 décembre 2026)
+
+- V10.284 validée 4/4 et fusionnée dans main (PR #219, 20b64c53784924fc094c8e2d46ef047aac4d3142). V10.285 (PR #220) re-ciblée vers main, contrôles relancés ; V10.286 poursuit cette branche.
+- Témoin français indexé : Minuit, p. 284–380 (PDF 278–374), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 97 repères page à page, 13 ateliers corrigés, 9 tableaux, 20 raccords réciproques, 31 contextes et 7 nouvelles définitions.
+- Devenir sans imitation ni filiation ; meute, alliance et anomal ; éthologie spinoziste, longitude et latitude ; heccéités et Aiôn ; deux plans et prudence ; devenir moléculaire, femme, enfant, imperceptible et minoritaire ; blocs, lignes, mémoire ; musique et ritournelle ; théorèmes 5–8 de double déterritorialisation.
+- Bilan candidat : 10/15 plateaux, 540 repères, 113 ateliers, 64 tableaux, 167 raccords, 219 contextes.
+- Simulation comparative : 160 routes, aucune erreur, 21 sorties attendues modifiées hors audit, guide historique de 11 sections et définitions antérieures inchangés. Tests navigateur et fusion à confirmer.
+- Collation visuelle de l’illustration liminaire, fin de plateau et pages du fac-similé à effectuer ; textes originaux à confronter. Les rapprochements scientifiques et historiques sont situés en 1980. Les ateliers reconstruisent des relations artistiques et philosophiques, non des pratiques cliniques ou corporelles.
+- Prochain plateau : XI, De la ritournelle (p. 381–433).
+
 ## V10.285 — Mille plateaux : plateau 9, Micropolitique et segmentarité (23 décembre 2026)
 
 - Suite de V10.284 (PR #219), base technique à valider avant intégration à main.
