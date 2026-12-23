@@ -2,7 +2,7 @@
 
 ## V10.286 — Mille plateaux : plateau 10, Devenir-intense, devenir-animal, devenir-imperceptible (23 décembre 2026)
 
-- V10.284 validée 4/4 et fusionnée dans main (PR #219, 20b64c53784924fc094c8e2d46ef047aac4d3142). V10.285 (PR #220) re-ciblée vers main, contrôles relancés ; V10.286 poursuit cette branche.
+- V10.284 et V10.285 validées 4/4 et fusionnées dans main (PR #219 et #220, 7058ce3108f03a790834f154864077f43bfad9ff). V10.286 re-ciblée vers main ; ses contrôles restent à confirmer.
 - Témoin français indexé : Minuit, p. 284–380 (PDF 278–374), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
 - 97 repères page à page, 13 ateliers corrigés, 9 tableaux, 20 raccords réciproques, 31 contextes et 7 nouvelles définitions.
 - Devenir sans imitation ni filiation ; meute, alliance et anomal ; éthologie spinoziste, longitude et latitude ; heccéités et Aiôn ; deux plans et prudence ; devenir moléculaire, femme, enfant, imperceptible et minoritaire ; blocs, lignes, mémoire ; musique et ritournelle ; théorèmes 5–8 de double déterritorialisation.
