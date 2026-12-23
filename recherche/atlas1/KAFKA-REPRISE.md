@@ -1,5 +1,12 @@
 # Kafka. Pour une littérature mineure — registre de reprise
 
+### V10.272 — Kafka : chapitre VI, Prolifération des séries (23/12/2026)
+- V10.271 : 4/4 workflows réussis, PR #206 fusionnée sur main (065964e76ede3498b9661963830cc168c19ab40c).
+- Chapitre VI : 42 repères, 14 ateliers corrigés, 7 tableaux pédagogiques, 31 raccords réciproques et 30 contextes. Cumul 6/9 chapitres, 218 repères, 70 ateliers, 35 tableaux, 148 raccords et 149 contextes.
+- Français indexé, doubles pages 48–56 (p. 97–113 ; chapitre VII p. 115) : https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=48. Vérification du témoin : sur la même double page 48, p. 96 française retrouvée, confirmant la fin du chapitre V ; lien ajouté, références Polan conservées. La p. 114 n’a pas été inspectée, le contrôle visuel et la collation indépendante des œuvres et références historiques restent à faire.
+- Passage des doubles et triangles à des séries extensibles ; segment comme composition locale ; pouvoir et désir déterminés, sans réduction à un désir conscient de domination ou consentement des personnes contraintes. Deux mouvements coexistants de fixation et transformation, adjacence et ligne ; distinguer accélération littéraire et politique du pire, concepts historiques de loi-schize et loi paranoïaque et diagnostics. Retour aux photos et postures, charnière vers les connecteurs. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 32 modifiées (Kafka et 31 confrontations), 149 contextes dont 8 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les cinq lectures antérieures préservées (seules les références du chapitre V ont été complétées). Tests navigateur ajoutés, fusion V10.272 à confirmer. Prochaine étape : chapitre VII, Les connecteurs, p. 115–130.
+
 ### V10.271 — Kafka : chapitre V, Immanence et désir (23/12/2026)
 - V10.270 : 4/4 workflows réussis, PR #205 fusionnée sur main (99e1d0e67934a9ddd1b2ed64330967a1539a86d7).
 - Chapitre V (Minuit, p. 79–96) : 38 repères, 13 ateliers corrigés, 6 tableaux, 29 raccords réciproques et 28 contextes. Cumul 5/9 chapitres, 176 repères, 56 ateliers, 28 tableaux, 117 raccords et 119 contextes.
@@ -42,8 +49,8 @@
 - 2. Un Œdipe trop gros, p. 17 — Comment la famille devient-elle un relais vers des rapports sociaux et des devenirs ? Guide historique : §3, §6. Lecture suivie codée.
 - 3. Qu’est-ce qu’une littérature mineure ?, p. 29 — Comment une langue dominante devient-elle le lieu d’une expression politique et collective ? Guide historique : §4, §5. Lecture suivie codée.
 - 4. Les composantes de l’expression, p. 51 — Pourquoi les lettres, les récits brefs et les romans fonctionnent-ils différemment ? Guide historique : §6, §7. Lecture suivie codée sur deux témoins (fin française à collationner).
-- 5. Immanence et désir, p. 79 — Comment le réseau concret de la justice déplace-t-il l’image d’une loi transcendante ? Guide historique : §8. Lecture suivie codée sur deux témoins (fin française à collationner).
-- 6. Prolifération des séries, p. 97 — Comment le désir circule-t-il dans les segments du pouvoir ? Guide historique : §9, §10. Approfondissement à venir.
+- 5. Immanence et désir, p. 79 — Comment le réseau concret de la justice déplace-t-il l’image d’une loi transcendante ? Guide historique : §8. Lecture suivie codée sur deux témoins ; fin française p. 96 retrouvée V10.272.
+- 6. Prolifération des séries, p. 97 — Comment le désir circule-t-il dans les segments du pouvoir ? Guide historique : §9, §10. Lecture suivie codée.
 - 7. Les connecteurs, p. 115 — Comment certains personnages et activités font-ils communiquer des séries distinctes ? Guide historique : §10. Approfondissement à venir.
 - 8. Blocs, séries, intensités, p. 131 — Comment les transformations de l’espace romanesque modifient-elles les relations et les intensités ? Guide historique : §11, §12. Approfondissement à venir.
 - 9. Qu’est-ce qu’un agencement ?, p. 145 — Comment les opérations matérielles et les positions d’énonciation forment-elles une composition ? Guide historique : §13. Approfondissement à venir.
