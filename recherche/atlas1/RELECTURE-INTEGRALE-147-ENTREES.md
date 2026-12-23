@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.282 — Mille plateaux : plateau 6, Corps sans Organes (23 décembre 2026)
+
+- V10.281 validée 4/4 et fusionnée dans main (PR #216, 55a0d6a7681ffd9b9f67e53c59409d3cb00151b9).
+- Lecture suivie du plateau 6, p. 185–204 (PDF 179–198), témoin UPenn indexé : https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 49 repères, 12 ateliers corrigés, 7 tableaux pédagogiques, 21 confrontations réciproques, 26 contextes (7 nouvelles définitions). Précautions : distinction organe/organisme, intensité zéro non physiologique, prudence, trois figures conceptuelles, désir productif non nécessairement émancipateur. Ateliers éditoriaux ou artistiques, aucune mise en pratique extrême.
+- Bilan de la rénovation Mille plateaux : 6/15 plateaux, 326 repères, 72 ateliers, 39 tableaux, 108 raccords, 135 contextes. Guide historique intégralement préservé (11 sections).
+- Simulation : 160 routes, aucune erreur, 22 sorties attendues modifiées, aucun autre changement de sortie ; glossaire historique préservé. Tests navigateur et fusion V10.282 en attente.
+- Collation visuelle intégrale (dont illustration d’ouverture) et sources originales citées restent à vérifier.
+- Prochain plateau : Année zéro — Visagéité, p. 205–234.
+
 ### V10.281 — Mille plateaux : Sur quelques régimes de signes (23/12/2026)
 - V10.280 validée 4/4 et fusionnée dans main (PR #215, d1306308ed517f449805ac4d9fec190dcdd40598).
 - Plateau 5 : 66 repères répartis sur les 45 pages imprimées 140–184 (PDF 134–178), 15 ateliers corrigés, 8 tableaux pédagogiques, 24 raccords réciproques, 32 contextes de notions ; onze entrées nouvelles (Régime de signes, Sémiotique présignifiante, Sémiotique contre-signifiante, Sémiotique post-signifiante, Point de subjectivation, Redondance signifiante / subjective, Traduction sémiotique, et les quatre composantes de la pragmatique). Témoin français UPenn indexé OCR : https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf#page=134 ; continuité des lignes OCR 4863–6524. La collation visuelle intégrale (dont le schéma p. 170) et les textes originaux de Peirce, Clastres, Lévi-Strauss, Benveniste, Descartes, Althusser, Foucault et psychiatres cités restent à confronter. Les lectures religieuses, anthropologiques et nosologiques sont des constructions philosophiques historiques ; ni description exhaustive de peuples ou religions ni catégories cliniques actuelles.
