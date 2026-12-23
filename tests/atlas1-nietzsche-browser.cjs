@@ -5664,7 +5664,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   
-  // V10.261 : IV.2 — inconscient moléculaire.
+  // V10.261 : IV.2 — inconscient moléculaire. Le retour depuis un dossier recrée le sommaire fermé.
+  if(!await aoAgenda.locator('[data-a1-ao-part="IV"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="IV"] summary').click();
   await aoAgenda.locator('[data-a1-ao-row="IV2"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-IV2');
   const aoMolecule261=page.locator('#a1-ao-depth-IV2');
