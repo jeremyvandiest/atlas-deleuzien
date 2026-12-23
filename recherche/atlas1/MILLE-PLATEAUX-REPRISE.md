@@ -1,5 +1,16 @@
 # Atlas 1 — Mille plateaux : registre de reprise
 
+## V10.287 — Mille plateaux : plateau 11, De la ritournelle (23 décembre 2026)
+
+- V10.285 (PR #220) validée 4/4 et fusionnée dans main (7058ce3108f03a790834f154864077f43bfad9ff) ; V10.286 (PR #221) re-ciblée vers main, contrôles relancés. V10.287 poursuit cette branche.
+- Témoin français indexé : Minuit, p. 381–433 (PDF 375–427), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 53 repères page à page, 11 ateliers corrigés, 8 tableaux, 18 raccords réciproques, 27 contextes, 14 nouvelles définitions.
+- Trois fonctions de la ritournelle, milieu et rythme, genèse expressive du territoire, signature et style, motifs et contrepoints, infra/intra/inter-agencement, consistance et consolidation, natal, machine et ouvertures/fermetures, classique-romantique-moderne, matériau-forces, peuple à venir, cristal de temps et transformation musicale.
+- Bilan candidat : 11/15 plateaux, 593 repères, 124 ateliers, 72 tableaux, 185 raccords, 246 contextes.
+- Simulation comparative : 160 routes, aucune erreur, 19 sorties attendues modifiées hors audit, guide historique de 11 sections et définitions antérieures inchangés. Tests navigateur et fusion à confirmer.
+- Collation visuelle du fac-similé (dont Klee) et textes originaux à vérifier. Les sciences, l’histoire des arts et les références historiques sont des constructions situées ; les ateliers sont des analogies non tactiques, non cliniques.
+- Prochain plateau : XII, Traité de nomadologie : la machine de guerre (p. 434–527).
+
 ## V10.286 — Mille plateaux : plateau 10, Devenir-intense, devenir-animal, devenir-imperceptible (23 décembre 2026)
 
 - V10.284 et V10.285 validées 4/4 et fusionnées dans main (PR #219 et #220, 7058ce3108f03a790834f154864077f43bfad9ff). V10.286 re-ciblée vers main ; ses contrôles restent à confirmer.
