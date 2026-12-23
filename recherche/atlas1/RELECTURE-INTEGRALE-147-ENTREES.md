@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.260 — Le champ social, IV.1 (23 décembre 2026)
+
+- V10.259 : PR #194, quatre workflows réussis (Atlas 1 51205767269, Navigation 51205767438, Artaud 51205767101, Bataille 51205767409), fusion confirmée `a7e2e9de8946912f9cab41c10aab5e1465544724`.
+- IV.1 : 37 repères argumentatifs, 16 ateliers corrigés, 9 tableaux, 30 liens réciproques, 40 contextes de glossaire. Primauté explicative du champ social, régression/cycle/communauté, trois fonctions de la famille, deux pôles d'investissement, molaire/moléculaire, groupes, limite du socius et corps sans organes. Distinction de régime et non de taille ou individu/collectif ; ni typologie clinique ni prescription.
+- Témoin [traduction anglaise Minnesota 1983](https://files.libcom.org/files/Anti-Oedipus.pdf#page=296), pages imprimées 273–282 ; [schéma original](https://files.libcom.org/files/Anti-Oedipus.pdf#page=305) vérifié visuellement ; reconstruction pédagogique originale sous forme de tableau, non reproduction du dessin. [Sommaire Minuit](https://excerpts.numilog.com/books/9782707300676.pdf#page=30) IV.1 p. 329, IV.2 p. 340. Pagination anglaise explicite (+23 dans le PDF), collation française intégrale non réalisée. Contrepoints [Nicholas Ray, Bigger Than Life, notice Criterion](https://www.criterion.com/films/1929-bigger-than-life) ; [Spinoza, lettre 17 à Balling](https://hyperspinoza.caute.lautre.net/Lettre-17-Spinoza-a-Pierre-Balling-20-juillet-1664). Les autres références sont contextualisées localement plutôt que collationnées indépendamment.
+- Cumul : 27/32 (I 6/6, II 9/9, III 11/11, IV 1/5), 863 repères, 309 ateliers, 187 tableaux locaux, 567 raccords / 73 dossiers, 635 contextes / 267 termes.
+- Simulation 147 dossiers sans DOM/auto-liage : aucune erreur ; 26 panneaux historiques et cartes-mères LOCK inchangés, Proust et définitions historiques préservés, anciens retours et autres contextes inchangés. Syntaxe des tests validée, navigateur et fusion à confirmer.
+- Suite IV.2 L'inconscient moléculaire, puis IV.3–IV.5 et appendice.
+
 ## V10.259 — Œdipe enfin : clôture de la lecture du chapitre III (23 décembre 2026)
 
 - V10.258 : PR #193, trois workflows Atlas 3 réussis ; le test Atlas 1 a échoué au premier clic III.10, car le sommaire III se referme lors d'un retour de navigation. Correctif `06128f32b1a8bae7dce065a52a8c26ec148b0ce7` : rouvrir le sommaire avant le clic, sans supprimer ni affaiblir le contrôle. Nouvelle exécution : quatre workflows réussis (Atlas 1 51204517755, Navigation 51204517726, Artaud 51204519136, Bataille 51204522983), fusion confirmée `7a93483077e1947984ef38959790e9bc0077e379`.
