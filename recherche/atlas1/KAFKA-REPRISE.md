@@ -1,5 +1,11 @@
 # Kafka. Pour une littérature mineure — registre de reprise
 
+### V10.273 — Kafka : chapitre VII, Les connecteurs (23/12/2026)
+- Chapitre VII : 39 repères, 13 ateliers corrigés, 6 tableaux pédagogiques, 30 raccords réciproques et 28 contextes. Cumul 7/9 chapitres, 257 repères, 83 ateliers, 41 tableaux, 178 raccords et 177 contextes.
+- Français indexé, doubles pages 57–65 (p. 115–130), https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=57. Contrôle visuel et collation indépendante des œuvres, variantes et références historiques restent à effectuer.
+- Trois niveaux : séries ordinaires, remarquable des personnages connecteurs et singulière de l’artiste. Fonction d’ouverture, de terminaison et de rupture ; contiguïté, portée sociale du désir, points sensibles de connexion, Le Substitut, anti-esthétisme et machine célibataire. Les catégories sociales, sexuelles et psychiatriques de 1975 sont présentées comme des constructions polémiques de lecture, ni des catégories naturelles ni des diagnostics ou prescriptions. La fonction littéraire de scènes abusives ne justifie aucune violence et n’implique pas de consentement. La machine célibataire ne prescrit ni célibat ni isolement. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 31 modifiées (Kafka et 30 confrontations), 177 contextes dont 11 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les six lectures antérieures préservées. Tests navigateur ajoutés, fusion V10.273 à confirmer. Prochaine étape : chapitre VIII, Blocs, séries, intensités, p. 131–144.
+
 ### V10.272 — Kafka : chapitre VI, Prolifération des séries (23/12/2026)
 - V10.271 : 4/4 workflows réussis, PR #206 fusionnée sur main (065964e76ede3498b9661963830cc168c19ab40c).
 - Chapitre VI : 42 repères, 14 ateliers corrigés, 7 tableaux pédagogiques, 31 raccords réciproques et 30 contextes. Cumul 6/9 chapitres, 218 repères, 70 ateliers, 35 tableaux, 148 raccords et 149 contextes.
@@ -51,6 +57,6 @@
 - 4. Les composantes de l’expression, p. 51 — Pourquoi les lettres, les récits brefs et les romans fonctionnent-ils différemment ? Guide historique : §6, §7. Lecture suivie codée sur deux témoins (fin française à collationner).
 - 5. Immanence et désir, p. 79 — Comment le réseau concret de la justice déplace-t-il l’image d’une loi transcendante ? Guide historique : §8. Lecture suivie codée sur deux témoins ; fin française p. 96 retrouvée V10.272.
 - 6. Prolifération des séries, p. 97 — Comment le désir circule-t-il dans les segments du pouvoir ? Guide historique : §9, §10. Lecture suivie codée.
-- 7. Les connecteurs, p. 115 — Comment certains personnages et activités font-ils communiquer des séries distinctes ? Guide historique : §10. Approfondissement à venir.
+- 7. Les connecteurs, p. 115 — Comment certains personnages et activités font-ils communiquer des séries distinctes ? Guide historique : §10. Lecture suivie codée.
 - 8. Blocs, séries, intensités, p. 131 — Comment les transformations de l’espace romanesque modifient-elles les relations et les intensités ? Guide historique : §11, §12. Approfondissement à venir.
 - 9. Qu’est-ce qu’un agencement ?, p. 145 — Comment les opérations matérielles et les positions d’énonciation forment-elles une composition ? Guide historique : §13. Approfondissement à venir.
