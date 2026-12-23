@@ -2,7 +2,7 @@
 
 ## V10.285 — Mille plateaux : plateau 9, Micropolitique et segmentarité (23 décembre 2026)
 
-- Suite de V10.284 (PR #219), base technique à valider avant intégration à main.
+- V10.284 (PR #219) : 4/4 tests navigateur réussis, fusion main confirmée (20b64c53784924fc094c8e2d46ef047aac4d3142). V10.285 re-ciblée vers main ; ses propres tests restent à confirmer.
 - Témoin français indexé : Minuit p. 253–283 (PDF 247–277) ; https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
 - 40 repères, 8 ateliers corrigés, 5 tableaux, 12 raccords réciproques, 17 contextes, 6 nouvelles définitions.
 - Segmentarité binaire/circulaire/linéaire, molaire et moléculaire, Tarde, flux/segments, connexion/conjugaison, centres de pouvoir et quatre dangers. Critique des formes de domination et de destruction ; aucun usage tactique, médical ou clinique. L’histoire et les modèles économiques restent à confronter à leurs sources propres.
