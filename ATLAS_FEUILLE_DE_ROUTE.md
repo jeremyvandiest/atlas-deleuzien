@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### V10.272 — Kafka : chapitre VI, Prolifération des séries (23/12/2026)
+- V10.271 : 4/4 workflows réussis, PR #206 fusionnée sur main (065964e76ede3498b9661963830cc168c19ab40c).
+- Chapitre VI : 42 repères, 14 ateliers corrigés, 7 tableaux pédagogiques, 31 raccords réciproques et 30 contextes. Cumul 6/9 chapitres, 218 repères, 70 ateliers, 35 tableaux, 148 raccords et 149 contextes.
+- Français indexé, doubles pages 48–56 (p. 97–113 ; chapitre VII p. 115) : https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=48. Vérification du témoin : sur la même double page 48, p. 96 française retrouvée, confirmant la fin du chapitre V ; lien ajouté, références Polan conservées. La p. 114 n’a pas été inspectée, le contrôle visuel et la collation indépendante des œuvres et références historiques restent à faire.
+- Passage des doubles et triangles à des séries extensibles ; segment comme composition locale ; pouvoir et désir déterminés, sans réduction à un désir conscient de domination ou consentement des personnes contraintes. Deux mouvements coexistants de fixation et transformation, adjacence et ligne ; distinguer accélération littéraire et politique du pire, concepts historiques de loi-schize et loi paranoïaque et diagnostics. Retour aux photos et postures, charnière vers les connecteurs. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 32 modifiées (Kafka et 31 confrontations), 149 contextes dont 8 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les cinq lectures antérieures préservées (seules les références du chapitre V ont été complétées). Tests navigateur ajoutés, fusion V10.272 à confirmer. Prochaine étape : chapitre VII, Les connecteurs, p. 115–130.
+
 ### V10.271 — Kafka : chapitre V, Immanence et désir (23/12/2026)
 - V10.270 : 4/4 workflows réussis, PR #205 fusionnée sur main (99e1d0e67934a9ddd1b2ed64330967a1539a86d7).
 - Chapitre V (Minuit, p. 79–96) : 38 repères, 13 ateliers corrigés, 6 tableaux, 29 raccords réciproques et 28 contextes. Cumul 5/9 chapitres, 176 repères, 56 ateliers, 28 tableaux, 117 raccords et 119 contextes.
