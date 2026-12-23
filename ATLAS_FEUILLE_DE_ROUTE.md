@@ -1,5 +1,15 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.293 — Francis Bacon : architecture des 17 chapitres, I–VI (23 décembre 2026)
+
+- V10.292 validée 4/4 et fusionnée dans main, PR #226, 29ce2506463472b1b8e3ace4dfd07d5b469694b8. Première passe des 15 plateaux et harmonisation locale achevées ; collation intégrale du texte et des sources originales reste ouverte.
+- Ouverture de Logique de la sensation : carte des dix-sept chapitres de l’édition de 1981 rééditée en 2002. Distinguer édition originale en deux volumes (texte et images), réédition et préface de Badiou/Cassin, avant-propos de Deleuze. Sommaire, avant-propos et chapitres I–VI lus sur transcription française indexée non paginée : https://pdfcoffee.com/deleuze-gilles-francis-bacon-logique-de-la-sensation-2002-seuil-9782021010640-pdf-free.html ; bibliographie de l’Estate of Francis Bacon : https://www.francis-bacon.com/publication/francis-bacon-logique-de-la-sensation.
+- 6/17 chapitres : 40 repères argumentatifs originaux, 12 ateliers corrigés, 6 tableaux, 23 raccords réciproques vers 15 dossiers, 17 contextes de 12 notions existantes. Aucune modification des définitions générales ; contexte historique de Sensation préservé. Le guide de 12 sections demeure identique hors ajout de son identifiant de navigation.
+- Fil directeur : isolation et fait pictural (I), historicité de la figuration (II), deux tensions du contour (III), tête et visage, vulnérabilité commune et devenir-animal (IV), coexistence des fonctions et périodes (V), pluralité des niveaux de sensation et rythme (VI). Les ateliers portent sur des situations de perception et de lecture, pas sur l’expérimentation corporelle.
+- Deux notices indépendantes d’œuvres : Painting (1946), MoMA, https://www.moma.org/collection/works/79204 ; Painting (1978), catalogue raisonné de l’Estate, https://www.francis-bacon.com/node/7427. Placées dans trois chapitres, sans reproduire les images ; les lectures historiques et philosophiques ne sont pas assimilées.
+- Simulation comparative : 160 routes hors audit DOM ; 16 sorties attendues modifiées, toutes préservées hors ajouts de navigation et de contexte. 23 raccords présents ; aucune erreur de simulation. Tests navigateur et fusion à confirmer.
+- Réserves : pagination imprimée, entretien de Sylvester, œuvres et auteurs mentionnés à collationner par sources originales ; vérifier les illustrations au fil de la lecture (sans reproduire les œuvres), distinguer vocabulaire philosophique de psychologie/neurologie actuelle. Prochaine étape : chapitre VII, L’hystérie, puis Peindre les forces, couples et triptyques.
+
 ## V10.292 — Mille plateaux : harmonisation transversale et accès à la lecture (23 décembre 2026)
 
 - V10.289 fusionnée 4/4 (PR #224, a28665c0098c2937d8158f9e7bf6a62340c38d52) ; V10.290–V10.291 fusionnées 4/4 (PR #225, cc8e92525018375692a0f035740e2dbaa513e128).
