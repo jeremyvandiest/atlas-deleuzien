@@ -4940,13 +4940,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await aoAgenda.locator('[data-a1-ao-row]').count(),32);
   assert.equal(await aoAgenda.locator('[data-a1-ao-part]').count(),5);
   assert.deepEqual(await aoAgenda.locator('[data-a1-ao-part]').evaluateAll(nodes=>nodes.map(n=>n.querySelectorAll('[data-a1-ao-row]').length)),[6,9,11,5,1]);
-  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/25\/32 unités approfondies/);
-  assert.equal(await page.locator('[data-a1-ao-depth]').count(),25);
-  assert.equal(await page.locator('[data-a1-ao-unit]').count(),788);
-  assert.equal(await page.locator('[data-a1-ao-lab]').count(),279);
-  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),169);
+  assert.match(await page.locator('[data-a1-ao-progress]').innerText(),/26\/32 unités approfondies/);
+  assert.equal(await page.locator('[data-a1-ao-depth]').count(),26);
+  assert.equal(await page.locator('[data-a1-ao-unit]').count(),826);
+  assert.equal(await page.locator('[data-a1-ao-lab]').count(),293);
+  assert.equal(await page.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),178);
   assert.equal(await page.locator('.a1matrix-card').count(),1);
-  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),510);
+  assert.equal(await page.evaluate(()=>A1_AO_LINKS.length),537);
   assert.equal(await page.evaluate(()=>A1_AO_LINKS.filter(([id,p])=>typeof PAGE_HANDLERS[p]!=='function').length),0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   for(const [id,rep,lab,rows,pg] of [['I1',23,8,3,9],['I2',25,9,4,16]]){
@@ -4968,7 +4968,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-ao-depth-I2 [data-a1-ao-gloss="Corps sans organes"]').click();
   const aoCsO=page.locator('.glossary-item[data-name="corps sans organes"]');
   await aoCsO.waitFor();
-  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),555);
+  assert.equal(await page.locator('[data-a1-ao-gloss-context]').count(),595);
   assert.equal(await page.locator('[data-a1-proust-gloss-context]').count(),178);
   assert.match(await aoCsO.locator('[data-a1-ao-gloss-context="I2"]').innerText(),/Surface qui résiste/);
   assert.equal(await aoCsO.locator('[data-a1-proust-gloss-context="IIC"]').count(),1);
@@ -5252,7 +5252,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
   
   // V10.253 : socius inscripteur, machine territoriale et distinction filiation/alliance.
-  assert.match(await aoAgenda.locator('[data-a1-ao-part="III"] summary').innerText(),/10\/11/);
+  assert.match(await aoAgenda.locator('[data-a1-ao-part="III"] summary').innerText(),/11\/11/);
   if(!await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="III"] summary').click();
   for(const [id,rep,lab,tables,rows,pg] of [['III1',23,8,6,6,163],['III2',29,10,6,6,170]]){
     await aoAgenda.locator('[data-a1-ao-row="'+id+'"] button').click();
@@ -5563,6 +5563,56 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
   await page.locator('#a1-ao-depth-III10 [data-a1-ao-lab]').first().locator('summary').click();
   assert.ok(await page.locator('#a1-ao-depth-III10 [data-a1-ao-lab]').first().locator('p').last().isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+
+  
+  // V10.259 : fermeture du chapitre III et carte directrice.
+  const aoChapterIII=page.locator('[data-a1-ao-chapter="III"]');
+  assert.equal(await aoChapterIII.locator('[data-a1-ao-chapter-row]').count(),11);
+  assert.equal(await aoChapterIII.locator('[data-a1-ao-chapter-table] thead th').count(),4);
+  assert.equal(await aoChapterIII.locator('[data-a1-ao-chapter-III-recap] tbody tr').count(),3);
+  assert.match(await aoChapterIII.locator('[data-a1-ao-chapter-III-recap]').innerText(),/Limite vécue dans les images privées/);
+  await aoChapterIII.locator('[data-a1-ao-chapter-row="III11"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III11');
+  const aoOedipe259=page.locator('#a1-ao-depth-III11');
+  assert.equal(await aoOedipe259.locator('[data-a1-ao-unit]').count(),38);
+  assert.equal(await aoOedipe259.locator('[data-a1-ao-lab]').count(),14);
+  assert.equal(await aoOedipe259.locator('[data-a1-lds-depth-table]').count(),9);
+  assert.equal(await aoOedipe259.locator('[data-a1-ao-dest]').count(),28);
+  assert.equal(await aoOedipe259.locator('[data-a1-ao-gloss]').count(),40);
+  assert.equal(await aoOedipe259.locator('[data-a1-ao-unit]').first().locator('a').getAttribute('href'),'https://files.libcom.org/files/Anti-Oedipus.pdf#page=285');
+  assert.equal(await aoOedipe259.locator('[data-a1-ao-unit]').last().locator('a').getAttribute('href'),'https://files.libcom.org/files/Anti-Oedipus.pdf#page=294');
+  assert.equal(await aoOedipe259.locator('[data-a1-lds-depth-table]').first().locator('tbody tr').count(),6);
+  assert.equal(await aoOedipe259.locator('[data-a1-lds-depth-table]').nth(2).locator('tbody tr').count(),4);
+  assert.match(await aoOedipe259.locator('[data-a1-lds-depth-table]').nth(4).innerText(),/Symboliquement occupée/);
+  assert.equal(await page.locator('[data-a1-ao-marx259-source]').getAttribute('href'),'https://www.marxists.org/archive/marx/works/1844/manuscripts/third.htm');
+  assert.equal(await page.locator('[data-a1-ao-freud259-source]').getAttribute('href'),'https://loc.gov/exhibits/freud/ex/79.html');
+  await aoOedipe259.locator('[data-a1-ao-dest="author-freud"]').click();
+  const aoFreud259=page.locator('#a1-ao-back-III11-author-freud');
+  await aoFreud259.waitFor();
+  await aoFreud259.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III11');
+  await page.locator('#a1-ao-depth-III11 [data-a1-ao-gloss="Image de second ordre"]').click();
+  const aoImage259=page.locator('.glossary-item[data-name="image de second ordre"]');
+  await aoImage259.waitFor();
+  assert.equal(await aoImage259.count(),1);
+  assert.match(await aoImage259.locator('[data-a1-ao-gloss-context="III11"]').innerText(),/Image privée dérivée des images sociales/);
+  await aoImage259.locator('[data-a1-ao-gloss-context="III11"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III11');
+  await page.locator('#a1-ao-depth-III11 [data-a1-ao-gloss="Limite déplacée"]').click();
+  const aoLimit259=page.locator('.glossary-item[data-name="limite deplacee"]');
+  await aoLimit259.waitFor();
+  assert.equal(await aoLimit259.count(),1);
+  assert.match(await aoLimit259.locator('[data-a1-ao-gloss-context="III11"]').innerText(),/Réduction interne/);
+  await aoLimit259.locator('[data-a1-ao-gloss-context="III11"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III11');
+  await page.locator('#a1-ao-depth-III11 [data-a1-ao-dest="route-capital-control"]').click();
+  const aoCapital259=page.locator('#a1-ao-back-III11-route-capital-control');
+  await aoCapital259.waitFor();
+  await aoCapital259.getByRole('button',{name:'Revenir au passage commenté',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III11');
+  await page.locator('#a1-ao-depth-III11 [data-a1-ao-lab]').first().locator('summary').click();
+  assert.ok(await page.locator('#a1-ao-depth-III11 [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
   await page.setViewportSize({width:1280,height:900});
