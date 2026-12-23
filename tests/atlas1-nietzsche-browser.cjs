@@ -6390,7 +6390,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await mpAgenda277.waitFor();
   assert.equal(await page.evaluate(()=>document.querySelector('.main .section-card')?.id),'a1-lock-work-mp');
   assert.equal(await mpAgenda277.locator('[data-a1-mp-row]').count(),16);
-  assert.match(await mpAgenda277.locator('[data-a1-mp-progress]').innerText(),/1\/15/);
+  assert.match(await mpAgenda277.locator('[data-a1-mp-progress]').innerText(),/2\/15/);
   assert.equal(await mpAgenda277.locator('[data-a1-mp-row="15"] td').first().innerText(),'626');
   assert.equal(await page.locator('[id^="a1-mp-history-"]').count(),11);
   await mpAgenda277.locator('[data-a1-mp-row="2"] [data-a1-mp-focus="a1-mp-history-1"]').click();
@@ -6403,7 +6403,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await mpOpening277.locator('[data-a1-mp-panel-body] [data-a1-mp-focus="a1-mp-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-1');
   const mpRhizome277=page.locator('#a1-mp-depth-1');
-  assert.equal(await mpRhizome277.locator('[data-a1-mp-unit]').count(),37);
+  assert.equal(await mpRhizome277.locator('[data-a1-mp-unit]').count(),40);
   assert.equal(await mpRhizome277.locator('[data-a1-mp-lab]').count(),8);
   assert.equal(await mpRhizome277.locator('[data-a1-lds-depth-table]').count(),4);
   assert.equal(await mpRhizome277.locator('[data-a1-mp-gloss]').count(),10);
@@ -6426,6 +6426,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Rhizome '+width);
+  }
+
+  // V10.278 : passage manquant de Rhizome, plateau 2 et contextes multiples.
+  assert.equal(await mpRhizome277.locator('[data-a1-mp-unit] a[href="https://www.academia.edu/1652129/A_thousand_plateaus_Capitalism_and_schizophrenia"]').count(),3);
+  assert.match(await mpRhizome277.locator('.transition').innerText(),/transcription française secondaire/);
+  await mpRhizome277.locator('[data-a1-mp-panel-body] [data-a1-mp-focus="a1-mp-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-2');
+  const mpWolves278=page.locator('#a1-mp-depth-2');
+  assert.ok(await mpWolves278.locator('[data-a1-mp-panel-body]').evaluate(n=>n.open));
+  assert.equal(await mpWolves278.locator('[data-a1-mp-unit]').count(),39);
+  assert.equal(await mpWolves278.locator('[data-a1-mp-lab]').count(),10);
+  assert.equal(await mpWolves278.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await mpWolves278.locator('[data-a1-mp-gloss]').count(),18);
+  assert.equal(await mpWolves278.locator('[data-a1-mp-panel-body] .relation-card').count(),14);
+  assert.equal(await mpWolves278.locator('[data-a1-mp-unit] a').first().getAttribute('href'),'https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf#page=32');
+  assert.equal(await mpWolves278.locator('[data-a1-mp-unit] a').last().getAttribute('href'),'https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf#page=46');
+  assert.match(await mpWolves278.locator('.transition').innerText(),/p\. 38–52/);
+  await mpWolves278.locator('[data-a1-mp-lab] summary').nth(3).click();
+  assert.ok(await mpWolves278.locator('[data-a1-mp-lab]').nth(3).locator('p').last().isVisible());
+  await mpWolves278.locator('[data-a1-mp-dest="author-riemann"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-back-2-author-riemann');
+  await page.locator('#a1-mp-back-2-author-riemann button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-2');
+  await mpWolves278.locator('[data-a1-mp-dest="work-kafka"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-back-2-work-kafka');
+  assert.equal(await page.locator('#a1-mp-back-1-work-kafka').count(),1);
+  await page.locator('#a1-mp-back-2-work-kafka button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-2');
+  await mpWolves278.locator('[data-a1-mp-gloss="Multiplicité"]').click();
+  const mpMulti278=page.locator('.glossary-item[data-name="multiplicite"]');
+  await mpMulti278.waitFor();
+  assert.equal(await mpMulti278.locator('[data-a1-mp-gloss-context="1"]').count(),1);
+  assert.equal(await mpMulti278.locator('[data-a1-mp-gloss-context="2"]').count(),1);
+  assert.equal(await mpMulti278.locator('[data-a1-mp-gloss-base]').count(),1);
+  await mpMulti278.locator('[data-a1-mp-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement plateau 2 '+width);
   }
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
