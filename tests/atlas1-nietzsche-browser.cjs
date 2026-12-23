@@ -6000,7 +6000,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const kafkaAgenda267=page.locator('[data-a1-kafka-agenda]');
   await kafkaAgenda267.waitFor();
   assert.equal(await kafkaAgenda267.locator('[data-a1-kafka-row]').count(),9);
-  assert.match(await kafkaAgenda267.locator('[data-a1-kafka-progress]').innerText(),/1\/9/);
+  assert.match(await kafkaAgenda267.locator('[data-a1-kafka-progress]').innerText(),/2\/9/);
   assert.deepEqual(await kafkaAgenda267.locator('[data-a1-kafka-row] > td:first-of-type').allTextContents(),['7','17','29','51','79','97','115','131','145']);
   assert.equal(await page.locator('[id^="a1-kafka-history-"]').count(),16);
   await kafkaAgenda267.locator('[data-a1-kafka-row="9"] [data-a1-kafka-focus="a1-kafka-history-13"]').click();
@@ -6027,7 +6027,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await kafkaChapter267.locator('[data-a1-kafka-gloss="Déterritorialisation"]').click();
   const kafkaGloss267=page.locator('.glossary-item[data-name="deterritorialisation"]');
   await kafkaGloss267.waitFor();
-  assert.equal(await page.locator('[data-a1-kafka-gloss-context]').count(),16);
+  assert.equal(await page.locator('[data-a1-kafka-gloss-context]').count(),36);
   assert.equal(await kafkaGloss267.locator('[data-a1-kafka-gloss-base]').count(),1);
   assert.match(await kafkaGloss267.locator('[data-a1-kafka-gloss-context="1"]').innerText(),/coordonnées et de fonction/);
   await kafkaGloss267.locator('[data-a1-kafka-gloss-context="1"] button').click();
@@ -6036,6 +6036,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Kafka chapitre I '+width);
+  }
+
+  // V10.268 : double dépassement d’Œdipe, deux témoins et retours du glossaire.
+  await kafkaAgenda267.locator('[data-a1-kafka-row="2"] [data-a1-kafka-focus="a1-kafka-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-depth-2');
+  const kafkaChapter268=page.locator('#a1-kafka-depth-2');
+  assert.ok(await kafkaChapter268.locator('[data-a1-kafka-panel-body]').evaluate(n=>n.open));
+  assert.equal(await page.locator('[data-a1-kafka-depth]').count(),2);
+  assert.equal(await page.locator('[data-a1-kafka-unit]').count(),52);
+  assert.equal(await kafkaChapter268.locator('[data-a1-kafka-unit]').count(),30);
+  assert.equal(await kafkaChapter268.locator('[data-a1-kafka-lab]').count(),10);
+  assert.equal(await kafkaChapter268.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await kafkaChapter268.locator('[data-a1-kafka-gloss]').count(),20);
+  assert.equal(await kafkaChapter268.locator('[data-a1-kafka-panel-body] [data-a1-kafka-dest]').count(),20);
+  const witness268='https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf';
+  assert.equal(await kafkaChapter268.locator('[data-a1-kafka-unit] a').first().getAttribute('href'),witness268+'#page=8');
+  assert.equal(await kafkaChapter268.locator('[data-a1-kafka-unit] a').last().getAttribute('href'),witness268+'#page=14');
+  assert.match(await kafkaChapter268.locator('[data-a1-kafka-unit] a').first().innerText(),/texte indexé/);
+  assert.match(await kafkaChapter268.locator('[data-a1-kafka-unit]').last().innerText(),/charnière/);
+  await kafkaChapter268.locator('[data-a1-kafka-lab] summary').last().click();
+  assert.ok(await kafkaChapter268.locator('[data-a1-kafka-lab]').last().locator('p').last().isVisible());
+  await kafkaChapter268.locator('[data-a1-kafka-dest="author-freud"]').click();
+  const kafkaFreud268=page.locator('#a1-kafka-back-2-author-freud');
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-back-2-author-freud');
+  await kafkaFreud268.locator('button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-depth-2');
+  await kafkaChapter268.locator('[data-a1-kafka-gloss="Déterritorialisation"]').click();
+  await kafkaGloss267.waitFor();
+  assert.equal(await kafkaGloss267.locator('[data-a1-kafka-gloss-base]').count(),1);
+  assert.equal(await kafkaGloss267.locator('[data-a1-kafka-gloss-context]').count(),2);
+  assert.match(await kafkaGloss267.locator('[data-a1-kafka-gloss-context="2"]').innerText(),/déplacements historiques relatifs/);
+  assert.equal(await kafkaGloss267.locator('[data-a1-kafka-gloss-context="2"] a').getAttribute('href'),witness268+'#page=11');
+  await kafkaGloss267.locator('[data-a1-kafka-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Kafka chapitre II '+width);
   }
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
