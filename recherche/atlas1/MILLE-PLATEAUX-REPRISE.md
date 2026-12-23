@@ -1,5 +1,15 @@
 # Atlas 1 — Mille plateaux : registre de reprise
 
+## V10.292 — Mille plateaux : harmonisation transversale et accès à la lecture (23 décembre 2026)
+
+- V10.289 fusionnée 4/4 (PR #224, a28665c0098c2937d8158f9e7bf6a62340c38d52) ; V10.290–V10.291 fusionnées 4/4 (PR #225, cc8e92525018375692a0f035740e2dbaa513e128).
+- L’architecture originale et les 11 sections historiques restent présentes. Avant-propos + 15/15 plateaux : 806 repères, 163 ateliers, 103 tableaux, 260 raccords vers 85 dossiers distincts (53 auteurs, 15 œuvres, 10 routes, 4 interludes, 3 dossiers transversaux) et 347 contextes pour 203 notions distinctes.
+- Six dimensions : accès au dossier du coauteur Guattari, parcours par problème (multiplicité ; corps et désir ; signes et sujet ; pouvoir et organisation ; art, rythme et espace), index des 85 dossiers et accès de retour local à leurs plateaux, glossaire classé par plateau, 3 interludes supplémentaires avec comparaisons de périmètre (empirisme/rationalisme, analytique, French Theory). Les 7 interludes sont ainsi examinés sans créer artificiellement une filiation.
+- Collation visuelle ciblée : 15 ouvertures des plateaux et 6 pages complémentaires (170, 225, 226, 515, 518, 608) ; 21 repères iconographiques originaux Atlas avec liens vers le fac-similé, sans reproduction des images. P. 437 vérifiée malgré marqueur dégradé ; p. 380 et 641 contrôlées visuellement ; p. 641 sans numéro imprimé dans ce scan. Corrections des titres des plateaux 3 (sous-titre) et 5 (intervalle daté). P. 22–23 physiquement absentes des fac-similés consultés : le passage est déjà couvert par trois repères sur transcription française secondaire, corroborée notamment par l’article « Pédagogie poétique de Fernand Deligny » (Communications 71, 2001, référence p. 22–23 ; https://www.persee.fr/doc/comm_0588-8018_2001_num_71_1_2087). La transcription non paginée ne remplace pas l’exemplaire complet.
+- Témoin visuel : https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf (pagination imprimée distincte du numéro de vue PDF).
+- Contrôle comparatif de 160 routes, hors audit DOM : 89 sorties attendues modifiées (œuvre, 85 dossiers reliés, 3 interludes) par ajout de navigation ; 11 sections historiques préservées, définitions de base inchangées. Huit garde-fous documentaires corrigés après collation ; ateliers, tableaux, raccords et contextes inchangés hors titres corrigés. Vérification navigateur et fusion à confirmer.
+- Dette documentaire résiduelle : collation visuelle intégrale du texte et des sources originales, exemplaire français paginé pour p. 22–23 ; évaluation par des lecteurs novices et approfondis. Les quatre contrôles navigateur portent sur la navigation et la stabilité, pas sur la fidélité interprétative exhaustive ni sur l’assimilation effective.
+
 ## V10.291 — Mille plateaux : plateau 15, Règles concrètes et machines abstraites (23 décembre 2026)
 
 - Première passe argumentative des quinze plateaux achevée sur la branche candidate ; V10.290 et V10.291 regroupées dans une PR pour une validation conjointe, sans clôturer l'audit documentaire.

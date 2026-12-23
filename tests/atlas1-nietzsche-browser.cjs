@@ -6857,6 +6857,56 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   await mpConc291.locator('[data-a1-mp-panel-body] [data-a1-mp-focus="a1-mp-history-10"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-history-10');
+
+  // V10.292 : parcours, index, collation iconographique et liens réciproques.
+  const mpStart292=page.locator('[data-a1-mp-start]');
+  const mpPaths292=page.locator('[data-a1-mp-paths]');
+  const mpNetwork292=page.locator('[data-a1-mp-network-index]');
+  const mpGloss292=page.locator('[data-a1-mp-gloss-index]');
+  assert.equal(await mpStart292.count(),1);
+  assert.equal(await mpPaths292.locator('[data-a1-mp-path]').count(),5);
+  assert.equal(await mpNetwork292.locator('[data-a1-mp-network-item]').count(),85);
+  assert.equal(await mpGloss292.locator('[data-a1-mp-gloss-group]').count(),15);
+  assert.equal(await mpGloss292.locator('[data-a1-mp-gloss]').count(),347);
+  assert.equal(await page.locator('[data-a1-mp-visual-note]').count(),21);
+  assert.equal(await page.locator('[data-a1-mp-unit]').count(),806);
+  assert.equal(await page.locator('[data-a1-mp-lab]').count(),163);
+  await mpStart292.locator('[data-a1-mp-focus="a1-mp-paths"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-paths');
+  await mpPaths292.locator('[data-a1-mp-path="1"] summary').click();
+  await mpPaths292.locator('[data-a1-mp-path="1"] [data-a1-mp-focus="a1-mp-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-6');
+  await page.locator('[data-a1-mp-visual="6"] summary').click();
+  assert.ok(await page.locator('[data-a1-mp-visual="6"] [data-a1-mp-visual-note]').isVisible());
+  await mpStart292.locator('[data-a1-mp-focus="a1-mp-network-index"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-network-index');
+  await mpNetwork292.locator('[data-a1-mp-network-group="author-"] summary').click();
+  await mpNetwork292.locator('[data-a1-mp-network-item="author-guattari"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-network-author-guattari');
+  const mpGuattari292=page.locator('#a1-mp-network-author-guattari');
+  assert.match(await mpGuattari292.innerText(),/coauteur/);
+  await mpGuattari292.locator('summary').click();
+  await mpGuattari292.locator('details button').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id.startsWith('a1-mp-back-'));
+  await mpGuattari292.locator('[data-a1-mp-focus="a1-mp-network-index"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-network-index');
+  await mpNetwork292.locator('[data-a1-mp-reserves] summary').click();
+  await mpNetwork292.locator('[data-a1-mp-reserves] [data-a1-mp-dest="interlude-french-theory"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-reserve-interlude-french-theory');
+  await page.locator('#a1-mp-reserve-interlude-french-theory [data-a1-mp-focus="a1-mp-network-index"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-network-index');
+  await mpStart292.locator('[data-a1-mp-focus="a1-mp-gloss-index"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-gloss-index');
+  await mpGloss292.locator('[data-a1-mp-gloss-group="6"] summary').click();
+  await mpGloss292.locator('[data-a1-mp-gloss-group="6"] [data-a1-mp-gloss="Corps sans organes"]').click();
+  await page.locator('.glossary-item[data-name="corps sans organes"]').waitFor();
+  await page.locator('.glossary-item[data-name="corps sans organes"] [data-a1-mp-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-6');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement accès Mille plateaux '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
