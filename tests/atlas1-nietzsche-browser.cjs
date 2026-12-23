@@ -6595,7 +6595,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-mp-back-6-author-artaud button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-6');
   await mpCso282.locator('[data-a1-mp-gloss="Intensité zéro"]').click();
-  const mpZero282=page.locator('.glossary-item[data-name="intensité zéro"]');
+  const mpZero282=page.locator('.glossary-item[data-name="intensite zero"]');
   await mpZero282.waitFor();
   await mpZero282.locator('[data-a1-mp-gloss-context="6"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mp-depth-6');
