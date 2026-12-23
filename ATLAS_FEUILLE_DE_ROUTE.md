@@ -1,5 +1,14 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.261 — L'inconscient moléculaire, IV.2 (23 décembre 2026)
+
+- V10.260 : PR #195, quatre workflows réussis (Atlas 1 51228758744, Navigation 51228758840, Artaud 51228758965, Bataille 51228758865), fusion confirmée `c04eb9bd569b255d9516ee1a9ab1dca512d5eae5`.
+- IV.2 : 42 repères argumentatifs, 18 ateliers corrigés, 10 tableaux, 37 raccords réciproques, 46 contextes de glossaire. Genèse et fonctionnement, Butler et critique du mécanisme/vitalisme, deux états du procès, fonctionnalisme moléculaire, synthèses, sélection, limites de Szondi et Reich, rapports entre libido et champ social, critique de la représentation et n sexes. Reconstructions originales ; exemples de transmission et limites empiriques explicites.
+- Témoin [Minnesota 1983, traduction anglaise](https://files.libcom.org/files/Anti-Oedipus.pdf#page=306), pages imprimées 283–296 (p. 296 partagée avec IV.3). [Sommaire Minuit](https://excerpts.numilog.com/books/9782707300676.pdf#page=30) IV.2 p. 340, IV.3 p. 356 ; collation française intégrale non réalisée. Contrepoints [Butler, Erewhon](https://www.gutenberg.org/ebooks/1906), [Monod, conférence Nobel de 1965](https://www.nobelprize.org/uploads/2018/06/monod-lecture.pdf#page=17), [Marx, Manuscrits de 1844](https://www.marxists.org/archive/marx/works/1844/manuscripts/comm.htm). Les autres références sont contextualisées localement ; ne pas assimiler les hypothèses historiques (orgone, tests héréditaires) à des faits établis. La multiplicité désirante n'est pas un décompte biologique, une nomenclature de genre ni une prescription.
+- Cumul : 28/32 (I 6/6, II 9/9, III 11/11, IV 2/5), 905 repères, 327 ateliers, 197 tableaux locaux, 604 raccords / 76 dossiers, 681 contextes / 284 termes.
+- Simulation 147 dossiers + 6 ensembles transversaux sans DOM/auto-liage : aucune erreur ; 27 sections historiques inchangées, cartes-mères LOCK intactes, Proust et définitions historiques préservés, aucune modification hors enrichissements prévus. 46 contextes IV.2 distincts, tous les raccords ont une destination. Syntaxe des tests validée ; navigateur et fusion à confirmer.
+- Suite IV.3 Psychanalyse et capitalisme, IV.4–IV.5 et appendice.
+
 ## V10.260 — Le champ social, IV.1 (23 décembre 2026)
 
 - V10.259 : PR #194, quatre workflows réussis (Atlas 1 51205767269, Navigation 51205767438, Artaud 51205767101, Bataille 51205767409), fusion confirmée `a7e2e9de8946912f9cab41c10aab5e1465544724`.
