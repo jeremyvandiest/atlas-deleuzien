@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### V10.270 — Kafka : chapitre IV, Les composantes de l’expression (23/12/2026)
+- V10.269 : 4/4 workflows réussis, PR #204 fusionnée sur main (1ec0e4c5b2dbdc09ea8161c1e1e8b9453ed7b6c4).
+- Chapitre IV (Minuit, p. 51–78) : 38 repères, 12 ateliers corrigés, 6 tableaux, 25 raccords réciproques et 25 contextes. Cumul 4/9 chapitres, 138 repères, 43 ateliers, 22 tableaux, 88 raccords et 91 contextes.
+- Deux témoins explicitement distingués : français indexé jusqu’à p. 73 (doubles pages 25–36), puis traduction de Dana Polan, University of Minnesota Press, 1986, p. 40–42, https://iberian-connections.yale.edu/wp-content/uploads/2020/02/Kafka-Toward-a-Minor-Literature-by-Gilles-Deleuze-Felix-Guattari-z-lib.org_.pdf#page=71. La collation des p. 74–78 françaises et le contrôle visuel du fac-similé restent à faire ; les œuvres de Kafka citées ne sont pas collationnées indépendamment.
+- Trois composantes fonctionnelles, non une hiérarchie générique : lettres et circuit épistolaire, nouvelles et devenirs-animaux, romans et agencements. Les cinq cas d’écriture sont des hypothèses locales, non des lois universelles. Distinction entre appareil et réseau, entre devenir et imitation, entre ouverture et garantie, entre expérience de la culpabilité et jugement. Les figures corporelles et épistolaires n’impliquent aucune prescription de santé ou de relation. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 26 modifiées (Kafka et 25 confrontations), 91 contextes et 4 nouvelles entrées ; aucune erreur, toutes les définitions historiques et les trois lectures antérieures préservées. Tests navigateur ajoutés ; résultat navigateur et fusion V10.270 à confirmer. Prochaine étape : chapitre V, Immanence et désir, p. 79–96, avec témoin vérifié.
+
 ### V10.269 — Kafka : chapitre III, Qu’est-ce qu’une littérature mineure ? (23/12/2026)
 - V10.268 : 4/4 workflows réussis, PR #203 fusionnée sur main (894aeab5fbd61ba4ca3177dadf3bad962fa9e42e).
 - Chapitre III, p. 29–50 et charnière p. 51 : 48 nouveaux repères, 13 ateliers corrigés, 7 tableaux pédagogiques, 29 raccords réciproques, 30 contextes dont dix nouvelles entrées (Littérature mineure, Devenir-mineur, Agencement collectif d’énonciation, Intensif / tenseur, Usage extensif, Usage intensif, et les quatre fonctions de langue). Cumul 3/9 chapitres, 100 repères, 31 ateliers, 16 tableaux, 63 raccords et 66 contextes. Chapitres I et II conservés intégralement.
