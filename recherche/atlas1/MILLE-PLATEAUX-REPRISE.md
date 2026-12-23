@@ -1,5 +1,16 @@
 # Atlas 1 — Mille plateaux : registre de reprise
 
+## V10.289 — Mille plateaux : plateau 13, Appareil de capture (23 décembre 2026)
+
+- V10.288 validée 4/4 et fusionnée dans main (PR #223, 411d41eb1f34ef1832ada6793ef5afa7d7455050).
+- Témoin français indexé : Minuit, p. 528–591 (PDF 522–585), https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf
+- 64 repères, 11 ateliers corrigés, 8 tableaux, 18 raccords réciproques, 31 contextes, 15 nouvelles définitions.
+- Souveraineté et État, coexistence des formations, cinq processus machiniques, seuil et stock, rente/profit/impôt, comparaison et appropriation, assujettissement et asservissement machinique, axiomatique et sept problèmes. Lectures historiques et économiques, non prescriptions contemporaines.
+- Bilan candidat : 13/15 plateaux, 751 repères, 147 ateliers, 89 tableaux, 225 raccords, 306 contextes.
+- Simulation comparative : 160 routes, aucune erreur, 19 sorties attendues modifiées hors audit, guide historique de 11 sections et définitions antérieures inchangés. Tests navigateur et fusion à confirmer.
+- Collation visuelle et textes originaux à vérifier, dont Marx, Mumford, Clastres, Ricardo, Will, Schmitt, Braudel, Amin.
+- Prochain plateau : XIV, Le lisse et le strié (p. 592–625).
+
 ## V10.288 — Mille plateaux : plateau 12, Traité de nomadologie (23 décembre 2026)
 
 - V10.286 et V10.287 validées 4/4 et fusionnées dans main (PR #221–222, 84038a0ea612ca19eb4d6668c0046d08a9520a37).
