@@ -1,5 +1,13 @@
 # Kafka. Pour une littérature mineure — registre de reprise
 
+### V10.269 — Kafka : chapitre III, Qu’est-ce qu’une littérature mineure ? (23/12/2026)
+- V10.268 : 4/4 workflows réussis, PR #203 fusionnée sur main (894aeab5fbd61ba4ca3177dadf3bad962fa9e42e).
+- Chapitre III, p. 29–50 et charnière p. 51 : 48 nouveaux repères, 13 ateliers corrigés, 7 tableaux pédagogiques, 29 raccords réciproques, 30 contextes dont dix nouvelles entrées (Littérature mineure, Devenir-mineur, Agencement collectif d’énonciation, Intensif / tenseur, Usage extensif, Usage intensif, et les quatre fonctions de langue). Cumul 3/9 chapitres, 100 repères, 31 ateliers, 16 tableaux, 63 raccords et 66 contextes. Chapitres I et II conservés intégralement.
+- Témoin : texte français indexé du fac-similé, doubles pages 14–25 (p. 28–51), https://www.tierslivre.net/ateliers-ressources/scans_indisponibles/Deleuze-Felix-Guattari-Kafka-Pour-une-litterature-mineure.pdf#page=14. Contrôle visuel du PDF et collation indépendante des récits, lettres, journaux de Kafka et des travaux cités (Gobard, Sephiha, Wagenbach) restent à réaliser. Distinction du témoin Minuit extrait au chapitre I.
+- Trois critères distincts mais articulés, mineur comme usage et non démographie ; collectif sans consensus, communauté potentielle distincte d’un mandat de représentation. Deux voies expressives et comparaison située Joyce/Beckett ; neutralisation relative du sens, métamorphose et métaphore ; intensifs ou tenseurs ; modèle tétralinguistique de Gobard (fonctions mobiles et non quatre classes d’idiomes). L’usage du yiddish et autres rapports historiques sont contextualisés sans essentialisation ; le motif littéraire du jeûne n’est pas une recommandation de privation. La charnière p. 51 prépare les composantes de l’expression.
+- Simulation hors DOM : 160 routes, 30 modifiées (Kafka et 29 dossiers), aucune erreur ; 34 anciens retours réciproques et 36 précédents contextes conservés, autres régimes inchangés. Tests navigateur ajoutés ; validation et fusion restent à confirmer. Prochaine étape : chapitre IV, p. 51–78, les lettres, nouvelles et romans dans le dispositif de l’expression.
+
+
 ### V10.268 — Kafka : chapitre II, Un Œdipe trop gros (23/12/2026)
 - V10.267 : 4/4 workflows réussis, PR #202 fusionnée sur main (11829c858d589542b1ec37081e4ae5fedf96ae86).
 - Lecture suivie du chapitre II, p. 17–28, avec charnière p. 29 : 30 nouveaux repères, 10 ateliers corrigés, 5 tableaux, 20 raccords réciproques, 20 contextes dont deux nouvelles entrées (Micropolitique et Impasse). Cumul 2/9 chapitres, 52 repères, 18 ateliers, 9 tableaux, 34 raccords, 36 contextes. Chapitre I, carte LOCK et guide conservés.
@@ -18,7 +26,7 @@
 ## Repères du suivi
 - 1. Contenu et expression, p. 7 — Comment lire les connexions d’une œuvre plutôt que la ramener à un sens caché ? Guide historique : §1, §2, §12. Lecture suivie codée.
 - 2. Un Œdipe trop gros, p. 17 — Comment la famille devient-elle un relais vers des rapports sociaux et des devenirs ? Guide historique : §3, §6. Lecture suivie codée.
-- 3. Qu’est-ce qu’une littérature mineure ?, p. 29 — Comment une langue dominante devient-elle le lieu d’une expression politique et collective ? Guide historique : §4, §5. Approfondissement à venir.
+- 3. Qu’est-ce qu’une littérature mineure ?, p. 29 — Comment une langue dominante devient-elle le lieu d’une expression politique et collective ? Guide historique : §4, §5. Lecture suivie codée.
 - 4. Les composantes de l’expression, p. 51 — Pourquoi les lettres, les récits brefs et les romans fonctionnent-ils différemment ? Guide historique : §6, §7. Approfondissement à venir.
 - 5. Immanence et désir, p. 79 — Comment le réseau concret de la justice déplace-t-il l’image d’une loi transcendante ? Guide historique : §8. Approfondissement à venir.
 - 6. Prolifération des séries, p. 97 — Comment le désir circule-t-il dans les segments du pouvoir ? Guide historique : §9, §10. Approfondissement à venir.
