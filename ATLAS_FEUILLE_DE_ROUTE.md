@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### V10.277 — Mille plateaux : architecture originale et Rhizome (23/12/2026)
+- V10.276 Kafka : correction de l’ordre d’affichage carte LOCK / raccourcis ; 4/4 workflows réussis, PR #211 fusionnée sur main (90355bf57eeeb999b6d70e27b033ce8542ffd0f6).
+- Avant-propos p. 8 ; 15 plateaux, sommaire de 1980 p. 7, pages de début vérifiées : 9, 38, 53, 95, 140, 185, 205, 235, 253, 284, 381, 434, 528, 592, 626. Le sommaire original et la carte historique sont complémentaires.
+- Avant-propos : 4 repères. Plateau 1 : 37 repères argumentatifs, 8 ateliers corrigés, 4 tableaux, 11 raccords réciproques, 10 notions contextualisées. Distinction arbre/radicelle/rhizome, pluralisme et immanence, six principes, carte/calque, intensité et forme du livre.
+- Source : fac-similé français diffusé par University of Pennsylvania (https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf), p. 8–21 et 24–37 indexées. P. 22–23 absentes du texte indexé ; collation visuelle à effectuer, références scientifiques et historiques non vérifiées indépendamment. Titres contrôlés aussi via BNFA (https://www.bnfa.fr/livre?biblionumber=74215). Les ateliers, problèmes directeurs et raccords comparatifs sont des reconstructions Atlas.
+- 160 sorties de routes simulées (audit technique DOM non inclus), aucune erreur, 12 sorties de dossiers modifiées, guide historique de Mille plateaux identique après retrait des seuls nouveaux panneaux et identifiants. Les tests navigateur sont ajoutés ; résultat et fusion à confirmer.
+- Suite : compléter la réserve documentaire de Rhizome et plateau 2 (p. 38–52), puis lectures intégrales des autres plateaux et harmonisation des six dimensions.
+
 ### V10.276 — Kafka : harmonisation transversale des six dimensions (23/12/2026)
 - V10.275 : 4/4 workflows réussis, PR #210 fusionnée sur main (99a27079d3aca000bae87aad4081852b1443cc2e).
 - Auteur : entrée distincte de l’écrivain historique, de la lecture philosophique de 1975 et des reconstructions Atlas. Repères vérifiés par le Franz Kafka Museum (https://kafkamuseum.cz/en/biography) et les Bodleian Libraries (https://visit.bodleian.ox.ac.uk/franz-kafka-and-the-bodleian-libraries) ; dossier Max Brod corrigé par l’ajout de son rôle éditorial. Nuance linguistique sur l’allemand de Prague et le yiddish, avec renvoi au dossier universitaire Lyon 3 et aux travaux de Marek Nekula (https://facdeshumanites.univ-lyon3.fr/seminaire-inter-laboratoires-lespace-litteraire-de-berlin-a-vladivostok-8e-edition) : ne pas confondre construction de 1975 et étude de compétence linguistique.

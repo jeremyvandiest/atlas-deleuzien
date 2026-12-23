@@ -1,0 +1,38 @@
+# Atlas 1 — Mille plateaux : registre de reprise
+
+### V10.277 — Mille plateaux : architecture originale et Rhizome (23/12/2026)
+- V10.276 Kafka : correction de l’ordre d’affichage carte LOCK / raccourcis ; 4/4 workflows réussis, PR #211 fusionnée sur main (90355bf57eeeb999b6d70e27b033ce8542ffd0f6).
+- Avant-propos p. 8 ; 15 plateaux, sommaire de 1980 p. 7, pages de début vérifiées : 9, 38, 53, 95, 140, 185, 205, 235, 253, 284, 381, 434, 528, 592, 626. Le sommaire original et la carte historique sont complémentaires.
+- Avant-propos : 4 repères. Plateau 1 : 37 repères argumentatifs, 8 ateliers corrigés, 4 tableaux, 11 raccords réciproques, 10 notions contextualisées. Distinction arbre/radicelle/rhizome, pluralisme et immanence, six principes, carte/calque, intensité et forme du livre.
+- Source : fac-similé français diffusé par University of Pennsylvania (https://web.english.upenn.edu/~cavitch/pdf-library/Deleuze_and_Guattari_Mille_Plateaux.pdf), p. 8–21 et 24–37 indexées. P. 22–23 absentes du texte indexé ; collation visuelle à effectuer, références scientifiques et historiques non vérifiées indépendamment. Titres contrôlés aussi via BNFA (https://www.bnfa.fr/livre?biblionumber=74215). Les ateliers, problèmes directeurs et raccords comparatifs sont des reconstructions Atlas.
+- 160 sorties de routes simulées (audit technique DOM non inclus), aucune erreur, 12 sorties de dossiers modifiées, guide historique de Mille plateaux identique après retrait des seuls nouveaux panneaux et identifiants. Les tests navigateur sont ajoutés ; résultat et fusion à confirmer.
+- Suite : compléter la réserve documentaire de Rhizome et plateau 2 (p. 38–52), puis lectures intégrales des autres plateaux et harmonisation des six dimensions.
+
+## Audit du guide historique
+
+La page existante comporte une entrée générale, dix machines transversales, dix regroupements de plateaux, ramifications d’auteurs, carte de contrôle, raccords du rhizome et nœuds transversaux. Les six cartes Proust, le hub de 27 confrontations de L’Anti-Œdipe et le hub de neuf confrontations Kafka sont également préservés. Le nouveau tableau original complète cette couverture sans la réécrire. Le tableau distingue 0 (avant-propos) des 15 plateaux numérotés et renvoie à la section historique correspondante.
+
+## Registre des problèmes directeurs
+
+| Partie | Début Minuit | Problème |
+|---|---:|---|
+| Avant-propos | 8 | Comprendre comment lire les plateaux, et pourquoi la conclusion constitue une exception. |
+| 1. Introduction : Rhizome | 9 | Comment faire exister la multiplicité sans la ramener à une unité supérieure ? |
+| 2. 1914 — Un seul ou plusieurs loups ? | 38 | Comment penser l’inconscient à partir des multiplicités, plutôt que d’une scène familiale unique ? |
+| 3. 10 000 av. J.-C. — La géologie de la morale | 53 | Comment des matières, des formes et des fonctions prennent-elles consistance dans des strates ? |
+| 4. 20 novembre 1923 — Postulats de la linguistique | 95 | Comment le langage intervient-il dans des agencements sociaux et pragmatiques ? |
+| 5. 587 av. J.-C. — Sur quelques régimes de signes | 140 | Comment distinguer et transformer les régimes sémiotiques ? |
+| 6. 28 novembre 1947 — Comment se faire un Corps sans Organes ? | 185 | Comment expérimenter des intensités sans confondre désorganisation et destruction ? |
+| 7. Année zéro — Visagéité | 205 | Comment le visage se produit-il comme dispositif sémiotique et politique ? |
+| 8. 1874 — Trois nouvelles ou « qu’est-ce qui s’est passé ? » | 235 | Comment la vie est-elle traversée par des lignes que les récits permettent de discerner ? |
+| 9. 1933 — Micropolitique et segmentarité | 253 | Comment les segments molaires et les mouvements moléculaires s’articulent-ils ? |
+| 10. 1730 — Devenir-intense, devenir-animal, devenir-imperceptible… | 284 | Comment décrire un devenir sans le confondre avec imitation ou filiation ? |
+| 11. 1837 — De la ritournelle | 381 | Comment le rythme territorialise-t-il et ouvre-t-il un territoire ? |
+| 12. 1227 — Traité de nomadologie : la machine de guerre | 434 | Comment penser une machine extérieure à la forme-État et son appropriation possible ? |
+| 13. 7 000 av. J.-C. — Appareil de capture | 528 | Comment les formes étatiques et capitalistes capturent-elles des flux et activités ? |
+| 14. 1440 — Le lisse et le strié | 592 | Comment différents régimes spatiaux se distinguent-ils et se convertissent-ils ? |
+| 15. Conclusion : Règles concrètes et machines abstraites | 626 | Comment reconstruire les rapports entre les opérateurs du livre sans les transformer en système clos ? |
+
+## Protocole
+
+Vérifier la pagination imprimée et les témoins, reconstruire l’argumentation sans reproduire le texte ; ajouter ateliers et tableaux originaux, confrontations distinctes des filiations, sens locaux dans le glossaire. Garder les anciennes sections à l’identique. Après la lecture suivie, examiner auteur, œuvres, routes, interludes, glossaire et rhizome. La lecture non linéaire est compatible avec un ordre d’étude ; la conclusion reste réservée à la fin.
