@@ -5515,6 +5515,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
   
   // V10.258 : III.10, représentation capitaliste (repères vérifiés dans la traduction anglaise).
+  if(!await aoAgenda.locator('[data-a1-ao-part="III"]').evaluate(n=>n.open))await aoAgenda.locator('[data-a1-ao-part="III"] summary').click();
   await aoAgenda.locator('[data-a1-ao-row="III10"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-III10');
   const aoRepresentation258=page.locator('#a1-ao-depth-III10');
