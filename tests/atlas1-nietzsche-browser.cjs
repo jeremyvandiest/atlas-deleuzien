@@ -5991,6 +5991,52 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.ok(await page.locator('#a1-ao-depth-A [data-a1-ao-lab]').first().locator('p').last().isVisible());
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
 
+
+  // V10.267 : conservation de la carte LOCK et correspondance des neuf chapitres.
+  await page.evaluate(()=>go('work-kafka'));
+  const kafkaLock267=page.locator('#a1-lock-work-kafka');
+  await kafkaLock267.waitFor();
+  assert.equal(await kafkaLock267.locator('tbody tr').count(),10);
+  const kafkaAgenda267=page.locator('[data-a1-kafka-agenda]');
+  await kafkaAgenda267.waitFor();
+  assert.equal(await kafkaAgenda267.locator('[data-a1-kafka-row]').count(),9);
+  assert.match(await kafkaAgenda267.locator('[data-a1-kafka-progress]').innerText(),/1\/9/);
+  assert.deepEqual(await kafkaAgenda267.locator('[data-a1-kafka-row] > td:first-of-type').allTextContents(),['7','17','29','51','79','97','115','131','145']);
+  assert.equal(await page.locator('[id^="a1-kafka-history-"]').count(),16);
+  await kafkaAgenda267.locator('[data-a1-kafka-row="9"] [data-a1-kafka-focus="a1-kafka-history-13"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-history-13');
+  await kafkaAgenda267.locator('[data-a1-kafka-row="1"] [data-a1-kafka-focus="a1-kafka-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-depth-1');
+  const kafkaChapter267=page.locator('#a1-kafka-depth-1');
+  assert.ok(await kafkaChapter267.locator('[data-a1-kafka-panel-body]').evaluate(n=>n.open));
+  assert.equal(await kafkaChapter267.locator('[data-a1-kafka-unit]').count(),22);
+  assert.equal(await kafkaChapter267.locator('[data-a1-kafka-lab]').count(),8);
+  assert.equal(await kafkaChapter267.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.equal(await kafkaChapter267.locator('[data-a1-kafka-gloss]').count(),16);
+  assert.equal(await kafkaChapter267.locator('[data-a1-kafka-panel-body] [data-a1-kafka-dest]').count(),14);
+  assert.equal(await kafkaChapter267.locator('[data-a1-kafka-unit] a').first().getAttribute('href'),'https://excerpts.numilog.com/books/9782707300584.pdf#page=7');
+  assert.equal(await kafkaChapter267.locator('[data-a1-kafka-unit] a').last().getAttribute('href'),'https://excerpts.numilog.com/books/9782707300584.pdf#page=16');
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await kafkaChapter267.locator('[data-a1-kafka-lab] summary').first().click();
+  assert.ok(await kafkaChapter267.locator('[data-a1-kafka-lab]').first().locator('p').last().isVisible());
+  await kafkaChapter267.locator('[data-a1-kafka-dest="interlude-struct"]').click();
+  const kafkaBack267=page.locator('#a1-kafka-back-1-interlude-struct');
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-back-1-interlude-struct');
+  await kafkaBack267.locator('button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-depth-1');
+  await kafkaChapter267.locator('[data-a1-kafka-gloss="Déterritorialisation"]').click();
+  const kafkaGloss267=page.locator('.glossary-item[data-name="deterritorialisation"]');
+  await kafkaGloss267.waitFor();
+  assert.equal(await page.locator('[data-a1-kafka-gloss-context]').count(),16);
+  assert.equal(await kafkaGloss267.locator('[data-a1-kafka-gloss-base]').count(),1);
+  assert.match(await kafkaGloss267.locator('[data-a1-kafka-gloss-context="1"]').innerText(),/coordonnées et de fonction/);
+  await kafkaGloss267.locator('[data-a1-kafka-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-kafka-depth-1');
+  assert.ok(await kafkaChapter267.locator('[data-a1-kafka-panel-body]').evaluate(n=>n.open));
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Kafka chapitre I '+width);
+  }
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();

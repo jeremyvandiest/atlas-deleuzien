@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+### V10.267 — Kafka : architecture et chapitre I (23/12/2026)
+- V10.266 validée : PR #201, 4/4 workflows, fusion confirmée sur main. Le chantier historique de L’Anti-Œdipe reste conservé, réserve de collation française maintenue.
+- Kafka : la carte LOCK historique en dix opérations existe et reste intacte, de même que les 16 sections du guide. Nouveau tableau directeur des neuf chapitres, débuts Minuit 7, 17, 29, 51, 79, 97, 115, 131, 145 ; liens vers sections historiques et lectures suivies. Source : extrait Minuit, ISBN 9782707300584, https://excerpts.numilog.com/books/9782707300584.pdf#page=17 (sommaire imprimé p. 159).
+- Chapitre I, p. 7–16 : 22 repères argumentatifs, 8 ateliers corrigés, 4 tableaux, 14 raccords réciproques, 16 contextes dont 3 entrées nouvelles. Le passage de l’opposition des formes à une matière expressive qui entraîne les termes est central ; le bloc d’enfance et le désir-processus ne se réduisent ni à une interprétation biographique ni à un mode d’emploi. Les récits kafkaïens sont rapportés par D&G, sans collation indépendante. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 15 modifiées (Kafka et 14 dossiers de confrontation), anciennes définitions et anciens contextes préservés, aucune erreur ; la route audit nécessite son DOM. Carte LOCK et quatre largeurs testées par nouveau scénario CI, résultat navigateur et fusion V10.267 à confirmer. Prochaine étape : chapitre II, p. 17–28, texte français à vérifier.
+
+
 ### V10.266 — Harmonisation transversale de L’Anti-Œdipe (23/12/2026)
 - V10.264a et V10.265 : 4/4 workflows réussis et PR #199/#200 fusionnées. Lecture suivie complète : 32 unités (31 + appendice), 1 104 repères, 407 ateliers et 232 tableaux conservés ; 846 contextes de glossaire pour 329 notions.
 - 10 raccords nouveaux, 781 au total vers 86 dossiers ; couverture des 10 routes, 7 interludes et 6 transversaux. Les liens sont des confrontations explicites et réciproques ; ni filiation affirmée sans preuve ni identité de doctrines. 13 comparaisons conceptuelles consultables depuis l’œuvre et les deux entrées du glossaire, sans réécrire leurs contextes.
