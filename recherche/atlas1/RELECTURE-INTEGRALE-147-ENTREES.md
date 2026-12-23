@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+### V10.271 — Kafka : chapitre V, Immanence et désir (23/12/2026)
+- V10.270 : 4/4 workflows réussis, PR #205 fusionnée sur main (99e1d0e67934a9ddd1b2ed64330967a1539a86d7).
+- Chapitre V (Minuit, p. 79–96) : 38 repères, 13 ateliers corrigés, 6 tableaux, 29 raccords réciproques et 28 contextes. Cumul 5/9 chapitres, 176 repères, 56 ateliers, 28 tableaux, 117 raccords et 119 contextes.
+- Français indexé, doubles pages 39–47 (p. 79–95), complété par Dana Polan, University of Minnesota Press, 1986, p. 48 et 52, https://iberian-connections.yale.edu/wp-content/uploads/2020/02/Kafka-Toward-a-Minor-Literature-by-Gilles-Deleuze-Felix-Guattari-z-lib.org_.pdf#page=79. Collation p. 96 française et contrôle visuel du scan à faire ; œuvres originales de Kafka non collationnées indépendamment.
+- Renversement du modèle de la loi transcendante, trois démontages (culpabilité, inconnaissable, énonciation), trois tonalités affectives, niveaux indice/machine/agencement, contiguïté des bureaux et polyvocité. Le tableau de Titorelli distingue acquittement définitif, apparent (infini, limité, discontinu) et atermoiement illimité (fini, illimité, continu). Analyse littéraire et philosophique, non guide de droit positif. Aucune implication de consentement ou d’égalité des responsabilités dans l’immanence du désir. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 30 modifiées (Kafka et 29 confrontations), 119 contextes dont 9 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les quatre lectures antérieures préservées. Tests navigateur ajoutés, fusion V10.271 à confirmer. Prochaine étape : chapitre VI, Prolifération des séries, p. 97–114.
+
 ### V10.270 — Kafka : chapitre IV, Les composantes de l’expression (23/12/2026)
 - V10.269 : 4/4 workflows réussis, PR #204 fusionnée sur main (1ec0e4c5b2dbdc09ea8161c1e1e8b9453ed7b6c4).
 - Chapitre IV (Minuit, p. 51–78) : 38 repères, 12 ateliers corrigés, 6 tableaux, 25 raccords réciproques et 25 contextes. Cumul 4/9 chapitres, 138 repères, 43 ateliers, 22 tableaux, 88 raccords et 91 contextes.

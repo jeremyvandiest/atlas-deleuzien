@@ -1,5 +1,12 @@
 # Kafka. Pour une littérature mineure — registre de reprise
 
+### V10.271 — Kafka : chapitre V, Immanence et désir (23/12/2026)
+- V10.270 : 4/4 workflows réussis, PR #205 fusionnée sur main (99e1d0e67934a9ddd1b2ed64330967a1539a86d7).
+- Chapitre V (Minuit, p. 79–96) : 38 repères, 13 ateliers corrigés, 6 tableaux, 29 raccords réciproques et 28 contextes. Cumul 5/9 chapitres, 176 repères, 56 ateliers, 28 tableaux, 117 raccords et 119 contextes.
+- Français indexé, doubles pages 39–47 (p. 79–95), complété par Dana Polan, University of Minnesota Press, 1986, p. 48 et 52, https://iberian-connections.yale.edu/wp-content/uploads/2020/02/Kafka-Toward-a-Minor-Literature-by-Gilles-Deleuze-Felix-Guattari-z-lib.org_.pdf#page=79. Collation p. 96 française et contrôle visuel du scan à faire ; œuvres originales de Kafka non collationnées indépendamment.
+- Renversement du modèle de la loi transcendante, trois démontages (culpabilité, inconnaissable, énonciation), trois tonalités affectives, niveaux indice/machine/agencement, contiguïté des bureaux et polyvocité. Le tableau de Titorelli distingue acquittement définitif, apparent (infini, limité, discontinu) et atermoiement illimité (fini, illimité, continu). Analyse littéraire et philosophique, non guide de droit positif. Aucune implication de consentement ou d’égalité des responsabilités dans l’immanence du désir. Ateliers et tableaux signalés comme reconstructions pédagogiques.
+- Simulation hors DOM : 160 routes rendables, 30 modifiées (Kafka et 29 confrontations), 119 contextes dont 9 nouvelles entrées pour ce chapitre ; aucune erreur, toutes les définitions historiques et les quatre lectures antérieures préservées. Tests navigateur ajoutés, fusion V10.271 à confirmer. Prochaine étape : chapitre VI, Prolifération des séries, p. 97–114.
+
 ### V10.270 — Kafka : chapitre IV, Les composantes de l’expression (23/12/2026)
 - V10.269 : 4/4 workflows réussis, PR #204 fusionnée sur main (1ec0e4c5b2dbdc09ea8161c1e1e8b9453ed7b6c4).
 - Chapitre IV (Minuit, p. 51–78) : 38 repères, 12 ateliers corrigés, 6 tableaux, 25 raccords réciproques et 25 contextes. Cumul 4/9 chapitres, 138 repères, 43 ateliers, 22 tableaux, 88 raccords et 91 contextes.
@@ -35,7 +42,7 @@
 - 2. Un Œdipe trop gros, p. 17 — Comment la famille devient-elle un relais vers des rapports sociaux et des devenirs ? Guide historique : §3, §6. Lecture suivie codée.
 - 3. Qu’est-ce qu’une littérature mineure ?, p. 29 — Comment une langue dominante devient-elle le lieu d’une expression politique et collective ? Guide historique : §4, §5. Lecture suivie codée.
 - 4. Les composantes de l’expression, p. 51 — Pourquoi les lettres, les récits brefs et les romans fonctionnent-ils différemment ? Guide historique : §6, §7. Lecture suivie codée sur deux témoins (fin française à collationner).
-- 5. Immanence et désir, p. 79 — Comment le réseau concret de la justice déplace-t-il l’image d’une loi transcendante ? Guide historique : §8. Approfondissement à venir.
+- 5. Immanence et désir, p. 79 — Comment le réseau concret de la justice déplace-t-il l’image d’une loi transcendante ? Guide historique : §8. Lecture suivie codée sur deux témoins (fin française à collationner).
 - 6. Prolifération des séries, p. 97 — Comment le désir circule-t-il dans les segments du pouvoir ? Guide historique : §9, §10. Approfondissement à venir.
 - 7. Les connecteurs, p. 115 — Comment certains personnages et activités font-ils communiquer des séries distinctes ? Guide historique : §10. Approfondissement à venir.
 - 8. Blocs, séries, intensités, p. 131 — Comment les transformations de l’espace romanesque modifient-elles les relations et les intensités ? Guide historique : §11, §12. Approfondissement à venir.
