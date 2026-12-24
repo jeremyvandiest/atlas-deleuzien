@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.302 — Cinéma 2 : composantes de l’image, conclusions et synthèse (24 décembre 2026)
+
+- V10.301 fusionnée, quatre contrôles navigateur réussis (PR #235, 9cd7ce1995e2f719adae9298db99b48bf1457b9b).
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas : IX–X, PDF 334–419 (chapitres et notes). Repères référencés par section et pages PDF ; exemples et ateliers originaux. 60 repères, 12 ateliers corrigés, 2 tableaux de chapitre, 29 raccords réciproques vers 24 dossiers, 33 contextes pour 28 notions dont 11 nouvelles entrées.
+- IX : muet et intertitre, premier parlant et interactions, continuum sonore, deux hors-champs et non-redondance ; musique et tout indirect/direct (Eisenstein, Nietzsche, Jansen, Eisler) ; second parlant, parole autonome, lisibilité stratigraphique, cadrage sonore, coupure irrationnelle et images héautonomes (Rossellini, Straub-Huillet, Duras). L'héautonomie n'est pas l'absence de relation et le contraste musical n'est pas encore l'image-temps audiovisuelle.
+- X : matière prélinguistique, sémiotique, automate spirituel/psychologique, information et création ; temps indirect/direct, opsignes/sonsignes, hyalosignes, chronosignes (ordre et série, génésignes), noosignes et lectosignes ; la théorie comme pratique des concepts. Ne pas traiter la classification comme un classement exclusif des films ni confondre création et falsification.
+- Couverture éditoriale : 22/22 chapitres (12/12 + 10/10), 404 repères, 101 ateliers, 22 tableaux de chapitre, 193 raccords vers 60 dossiers, 223 contextes pour 150 notions. Nouvelle synthèse transversale en huit axes et seize liens directs entre chapitres des deux volumes ; retour de la conclusion à la synthèse, sans invitation erronée à un chapitre futur.
+- Audit structurel : 160 routes simulées sans régression historique ; 22 chapitres, 193 raccords et 223 contextes vérifiés dans les deux sens ; références PDF des 404 repères cohérentes avec les plages des chapitres (avant-propos du premier volume distingué), aucun doublon de dossier ou de notion dans un chapitre ; anciennes définitions et anciens contextes préservés. Un tableau transversal supplémentaire, distinct des 22 tableaux de chapitre.
+- Tests navigateur V10.302, fusion, collation visuelle exhaustive des deux PDF et visionnage des films restent à confirmer. Prochaine étape : validation technique puis audit éditorial transversal qualitatif final (fluidité, notions en contexte, affichage, raccords auteurs/œuvres/routes/interludes/rhizome).
+
 ## V10.301 — Cinéma 2 : pensée, corps, cerveau et politique (24 décembre 2026)
 
 - V10.300 fusionnée, quatre contrôles navigateur réussis (PR #234, e70b0e308019b8fce7314c415b8f896eb3aaaf3c).
@@ -772,7 +782,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | V10.301 candidate : I–XII du premier volume et I–VIII du second, 20/22 chapitres, 344 repères ; tests et fusion à confirmer |
+| Cinéma | `work-cinema` | V10.302 candidate : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse transversale et audit structurel réalisés ; tests et fusion à confirmer |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
