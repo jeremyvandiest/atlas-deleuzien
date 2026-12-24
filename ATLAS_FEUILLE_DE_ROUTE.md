@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.309 — Foucault : mort de l’homme, surhomme et synthèse transversale (24 décembre 2026)
+
+- V10.308 validée 4/4 et fusionnée (PR #242, 6209a7130bb0b976189da34e194c0e9eea104a3d).
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet, « Sur la mort de l’homme et le surhomme », imprimé p. 131–141, PDF 65–70, relu visuellement. Les exemples et formulations de synthèse sont des reconstructions pédagogiques ; pas de citation longue du texte. Guide historique conservé.
+- Annexe : 26 repères, 8 ateliers corrigés, 4 tableaux, 23 raccords réciproques, 25 contextes et 6 nouvelles notices. Force et forme ; élévation à l’infini et forme-Dieu ; dépli et tableaux ; deux moments de la finitude et forme-Homme ; Cuvier/Geoffroy/Darwin ; prudence prospective, fini-illimité et surpli. La mort de l’homme n’est ni la disparition des personnes ni la négation de leurs droits ; la nouvelle forme possible n'implique pas de supériorité humaine ou technique.
+- Synthèse distincte de l'annexe : deux tableaux (savoir/pouvoir/subjectivation ; formes d’extériorité/extérieur/dehors), six raccourcis vers les chapitres, cas pratique et six notions charnières. La lecture suivie couvre les cinq chapitres et l’annexe ; l’avant-propos n’a pas fait l’objet d’un développement autonome.
+- Cumul : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux de chapitre (+ 2 de synthèse), 153 raccords vers 65 dossiers distincts, 194 contextes pour 130 notions, 75 nouvelles notices cumulées. Les 160 routes ont été simulées, toutes les confrontations ajoutées sont réciproques, le guide historique est conservé. Tests navigateur et fusion à confirmer. Prochaine œuvre chronologique proposée : Le Pli. Leibniz et le baroque, sous réserve d’accès au texte source.
+
 ## V10.308 — Foucault : les plissements, le dedans de la pensée et la subjectivation (24 décembre 2026)
 
 - V10.307 validée 4/4 après correction du contrôle cumulatif du glossaire (PR #241, d55352090fe5db20dbf38ce88a2e8e567e4a1dd2), fusion confirmée ; le correctif n’a pas modifié le contenu philosophique.

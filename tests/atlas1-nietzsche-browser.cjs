@@ -7270,7 +7270,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const foucaultAgenda304=page.locator('[data-a1-foucault-agenda]');
   await foucaultAgenda304.waitFor();
   assert.equal(await foucaultAgenda304.locator('tbody tr').count(),6);
-  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/5\/6.*203 repères.*55 ateliers.*22 tableaux/);
+  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/6\/6.*229 repères.*63 ateliers.*26 tableaux/);
   assert.equal(await page.locator('#a1-foucault-history').count(),1);
   await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
@@ -7440,6 +7440,49 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Plissements '+width);
   }
+
+  // V10.309 — Annexe et synthèse transversale.
+  await foucaultFive308.locator('[data-a1-foucault-focus="a1-foucault-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-6');
+  const foucaultSix309=page.locator('#a1-foucault-depth-6');
+  assert.equal(await foucaultSix309.locator('[data-a1-foucault-unit]').count(),26);
+  assert.equal(await foucaultSix309.locator('[data-a1-foucault-lab]').count(),8);
+  assert.equal(await foucaultSix309.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.equal(await foucaultSix309.locator('[data-a1-foucault-term]').count(),25);
+  await foucaultSix309.locator('[data-a1-foucault-lab] summary').last().click();
+  assert.ok(await foucaultSix309.locator('[data-a1-foucault-lab]').last().locator('p').last().isVisible());
+  await foucaultSix309.locator('[data-a1-foucault-dest="author-geoffroy"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-back-6-author-geoffroy');
+  await page.locator('#a1-foucault-back-6-author-geoffroy button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-6');
+  await foucaultSix309.locator('[data-a1-foucault-term="Forme-Homme"]').click();
+  const homme309=page.locator('.glossary-item[data-name="forme-homme"]');
+  await homme309.waitFor();
+  await homme309.locator('[data-a1-foucault-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-6');
+  await foucaultSix309.locator('[data-a1-foucault-term="Diagramme"]').click();
+  const diagramme309=page.locator('.glossary-item[data-name="diagramme"]');
+  await diagramme309.waitFor();
+  for(const id of ['2','3','4','5','6']) assert.equal(await diagramme309.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await diagramme309.locator('[data-a1-foucault-gloss-base]').isVisible());
+  await diagramme309.locator('[data-a1-foucault-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-6');
+  await foucaultSix309.locator('[data-a1-foucault-focus="a1-foucault-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-synthesis');
+  const synth309=page.locator('[data-a1-foucault-synthesis]');
+  assert.equal(await synth309.locator('[data-a1-lds-depth-table]').count(),2);
+  assert.equal(await synth309.locator('[data-a1-foucault-term]').count(),6);
+  assert.ok((await synth309.textContent()).includes('Appliquer les trois axes'));
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement annexe et synthèse '+width);
+  }
+  await synth309.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
+  await page.locator('#a1-foucault-depth-1 [data-a1-foucault-focus="a1-foucault-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-agenda');
+  await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-synthesis');
 
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
