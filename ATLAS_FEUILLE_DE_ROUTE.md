@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.308 — Foucault : les plissements, le dedans de la pensée et la subjectivation (24 décembre 2026)
+
+- V10.307 validée 4/4 après correction du contrôle cumulatif du glossaire (PR #241, d55352090fe5db20dbf38ce88a2e8e567e4a1dd2), fusion confirmée ; le correctif n’a pas modifié le contenu philosophique.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet, « Les plissements ou le dedans de la pensée (Subjectivation) », imprimé p. 101–130, PDF 50–65, relu visuellement. Le schéma p. 128 est expliqué dans un tableau textuel original de l’Atlas et n’est pas reproduit. Le guide LOCK historique et son ordre propre sont conservés.
+- 55 nouveaux repères argumentatifs avec pages imprimées, 15 ateliers corrigés, 6 tableaux de chapitre, 40 raccords réciproques, 50 contextes de glossaire et 25 nouvelles notices. Le dedans comme pli du dehors, double décrochage et rapport à soi, subjectivation et assujettissement, quatre plis (matière, rapport de forces, savoir/vérité, dehors/finalité), mémoire et auto-affection, confrontation avec Kant, Heidegger et phénoménologie, ontologies historiques, actualité, topologie de la pensée. Les exemples historiques ne sont pas des prescriptions ; les exercices sont des constructions pédagogiques Atlas. Le rapport au dehors n’est pas une invitation à des conduites dangereuses.
+- Cumul : 5/6 ensembles approfondis, 203 repères, 55 ateliers, 22 tableaux de chapitre, 130 raccords vers 60 dossiers distincts, 169 contextes pour 119 notions, 69 nouvelles notices cumulées. Les 160 routes ont été simulées sans erreur ni changement non prévu ; guide historique, contextes antérieurs et définitions générales existantes conservés. Tests navigateur et fusion à confirmer. Prochaine lecture : annexe « Sur la mort de l’homme et le surhomme », p. 131–141, puis synthèse transversale.
+
 ## V10.307 — Foucault : les stratégies, le non-stratifié et le dehors (24 décembre 2026)
 
 - V10.306 validée 4/4 et fusionnée (PR #240, 0671cb0753be7e552f397a4735bd798160af1852). L’analyse des strates est intégrée à main.

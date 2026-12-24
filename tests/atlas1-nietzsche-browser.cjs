@@ -7270,7 +7270,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const foucaultAgenda304=page.locator('[data-a1-foucault-agenda]');
   await foucaultAgenda304.waitFor();
   assert.equal(await foucaultAgenda304.locator('tbody tr').count(),6);
-  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/4\/6.*148 repères.*40 ateliers.*16 tableaux/);
+  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/5\/6.*203 repères.*55 ateliers.*22 tableaux/);
   assert.equal(await page.locator('#a1-foucault-history').count(),1);
   await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
@@ -7402,6 +7402,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stratégies '+width);
+  }
+
+  // V10.308 — Les plissements : quatre plis, rapport à soi et topologie.
+  await foucaultFour307.locator('[data-a1-foucault-focus="a1-foucault-depth-5"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-5');
+  const foucaultFive308=page.locator('#a1-foucault-depth-5');
+  assert.equal(await foucaultFive308.locator('[data-a1-foucault-unit]').count(),55);
+  assert.equal(await foucaultFive308.locator('[data-a1-foucault-lab]').count(),15);
+  assert.equal(await foucaultFive308.locator('[data-a1-lds-depth-table]').count(),6);
+  assert.equal(await foucaultFive308.locator('[data-a1-foucault-term]').count(),50);
+  assert.equal(await foucaultFive308.locator('[data-a1-foucault-entry]').count(),1);
+  await foucaultFive308.locator('[data-a1-foucault-lab] summary').last().click();
+  assert.ok(await foucaultFive308.locator('[data-a1-foucault-lab]').last().locator('p').last().isVisible());
+  await foucaultFive308.locator('[data-a1-foucault-dest="work-pli"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-back-5-work-pli');
+  await page.locator('#a1-foucault-back-5-work-pli button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-5');
+  await foucaultFive308.locator('[data-a1-foucault-term="Quatre plis de la subjectivation"]').click();
+  const plis308=page.locator('.glossary-item[data-name="quatre plis de la subjectivation"]');
+  await plis308.waitFor();
+  await plis308.locator('[data-a1-foucault-gloss-context="5"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-5');
+  await foucaultFive308.locator('[data-a1-foucault-term="Diagramme"]').click();
+  const diagramme308=page.locator('.glossary-item[data-name="diagramme"]');
+  await diagramme308.waitFor();
+  for(const id of ['2','3','4','5']) assert.equal(await diagramme308.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await diagramme308.locator('[data-a1-foucault-gloss-base]').isVisible());
+  await diagramme308.locator('[data-a1-foucault-gloss-context="5"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-5');
+  await foucaultFive308.locator('[data-a1-foucault-term="Subjectivation"]').click();
+  const subjectivation308=page.locator('.glossary-item[data-name="subjectivation"]');
+  await subjectivation308.waitFor();
+  await subjectivation308.locator('[data-a1-foucault-gloss-context="5"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-5');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Plissements '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
