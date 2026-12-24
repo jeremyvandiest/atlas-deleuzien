@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/6\/9.*299 repères.*82 ateliers.*31 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/7\/9.*367 repères.*100 ateliers.*38 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7699,6 +7699,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Événement '+width);
+  }
+
+  // V10.316 — La perception dans les plis.
+  await pliSix315.locator('[data-a1-pli-focus="a1-pli-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-7');
+  const pliSeven316=page.locator('#a1-pli-depth-7');
+  assert.equal(await pliSeven316.locator('[data-a1-pli-unit]').count(),68);
+  assert.equal(await pliSeven316.locator('[data-a1-pli-lab]').count(),18);
+  assert.equal(await pliSeven316.locator('[data-a1-lds-depth-table]').count(),7);
+  assert.equal(await pliSeven316.locator('[data-a1-pli-term]').count(),47);
+  const body316=pliSeven316.locator('[data-a1-lds-depth-table]').first();
+  assert.equal(await body316.locator('tbody tr').count(),3);
+  assert.ok((await body316.textContent()).includes('Zone claire'));
+  assert.ok((await pliSeven316.locator('[data-a1-lds-depth-table]').nth(5).textContent()).includes('Intrinsèque'));
+  await pliSeven316.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliSeven316.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliSeven316.locator('[data-a1-pli-dest="author-maimon"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-7-author-maimon');
+  await page.locator('#a1-pli-back-7-author-maimon button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-7');
+  await pliSeven316.locator('[data-a1-pli-term="Différentielles de la conscience"]').click();
+  const diff316=page.locator('.glossary-item[data-name="differentielles de la conscience"]');
+  await diff316.waitFor();
+  await diff316.locator('[data-a1-pli-gloss-context="7"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-7');
+  await pliSeven316.locator('[data-a1-pli-term="Monade"]').click();
+  const monade316=page.locator('.glossary-item[data-name="monade"]');
+  await monade316.waitFor();
+  for(const id of ['1','2','3','4','5','6','7']) assert.equal(await monade316.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await monade316.locator('[data-a1-pli-gloss-base]').isVisible());
+  await monade316.locator('[data-a1-pli-gloss-context="7"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-7');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Perception dans les plis '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
