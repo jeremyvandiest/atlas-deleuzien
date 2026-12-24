@@ -7357,7 +7357,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await foucaultThree306.locator('[data-a1-foucault-term="Savoir (Foucault)"]').click();
   const savoir306=page.locator('.glossary-item[data-name="savoir (foucault)"]');
   await savoir306.waitFor();
-  assert.equal(await savoir306.locator('[data-a1-foucault-gloss-context]').count(),3);
+  // Les contextes s’accumulent au fil des chapitres ; vérifier les identifiants attendus sans interdire les suivants.
+  for(const id of ['1','2','3','4']) assert.equal(await savoir306.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
   assert.match(await savoir306.textContent(),/combinaison historique de visibilités et d’énoncés/i);
   await savoir306.locator('[data-a1-foucault-gloss-context="3"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-3');
@@ -7389,7 +7390,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await foucaultFour307.locator('[data-a1-foucault-term="Diagramme"]').click();
   const diagramme307=page.locator('.glossary-item[data-name="diagramme"]');
   await diagramme307.waitFor();
-  assert.equal(await diagramme307.locator('[data-a1-foucault-gloss-context]').count(),3);
+  for(const id of ['2','3','4']) assert.equal(await diagramme307.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
   assert.ok(await diagramme307.locator('[data-a1-foucault-gloss-base]').isVisible());
   await diagramme307.locator('[data-a1-foucault-gloss-context="4"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-4');
