@@ -7270,7 +7270,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const foucaultAgenda304=page.locator('[data-a1-foucault-agenda]');
   await foucaultAgenda304.waitFor();
   assert.equal(await foucaultAgenda304.locator('tbody tr').count(),6);
-  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/3\/6.*104 repères.*28 ateliers.*11 tableaux/);
+  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/4\/6.*148 repères.*40 ateliers.*16 tableaux/);
   assert.equal(await page.locator('#a1-foucault-history').count(),1);
   await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
@@ -7357,13 +7357,51 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await foucaultThree306.locator('[data-a1-foucault-term="Savoir (Foucault)"]').click();
   const savoir306=page.locator('.glossary-item[data-name="savoir (foucault)"]');
   await savoir306.waitFor();
-  assert.equal(await savoir306.locator('[data-a1-foucault-gloss-context]').count(),3);
+  // Les contextes s’accumulent au fil des chapitres ; vérifier les identifiants attendus sans interdire les suivants.
+  for(const id of ['1','2','3','4']) assert.equal(await savoir306.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
   assert.match(await savoir306.textContent(),/combinaison historique de visibilités et d’énoncés/i);
   await savoir306.locator('[data-a1-foucault-gloss-context="3"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-3');
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Strates '+width);
+  }
+
+  // V10.307 — Les stratégies : non-stratifié, diagramme, biopouvoir et résistance.
+  await foucaultThree306.locator('[data-a1-foucault-focus="a1-foucault-depth-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-4');
+  const foucaultFour307=page.locator('#a1-foucault-depth-4');
+  assert.equal(await foucaultFour307.locator('[data-a1-foucault-unit]').count(),44);
+  assert.equal(await foucaultFour307.locator('[data-a1-foucault-lab]').count(),12);
+  assert.equal(await foucaultFour307.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await foucaultFour307.locator('[data-a1-foucault-term]').count(),39);
+  assert.equal(await foucaultFour307.locator('[data-a1-foucault-entry]').count(),1);
+  await foucaultFour307.locator('[data-a1-foucault-lab] summary').last().click();
+  assert.ok(await foucaultFour307.locator('[data-a1-foucault-lab]').last().locator('p').last().isVisible());
+  await foucaultFour307.locator('[data-a1-foucault-dest="author-lautman"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-back-4-author-lautman');
+  await page.locator('#a1-foucault-back-4-author-lautman button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-4');
+  await foucaultFour307.locator('[data-a1-foucault-term="Primat de la résistance"]').click();
+  const resistance307=page.locator('.glossary-item[data-name="primat de la resistance"]');
+  await resistance307.waitFor();
+  await resistance307.locator('[data-a1-foucault-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-4');
+  await foucaultFour307.locator('[data-a1-foucault-term="Diagramme"]').click();
+  const diagramme307=page.locator('.glossary-item[data-name="diagramme"]');
+  await diagramme307.waitFor();
+  for(const id of ['2','3','4']) assert.equal(await diagramme307.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await diagramme307.locator('[data-a1-foucault-gloss-base]').isVisible());
+  await diagramme307.locator('[data-a1-foucault-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-4');
+  await foucaultFour307.locator('[data-a1-foucault-term="Biopouvoir"]').click();
+  const biopouvoir307=page.locator('.glossary-item[data-name="biopouvoir"]');
+  await biopouvoir307.waitFor();
+  await biopouvoir307.locator('[data-a1-foucault-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-4');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stratégies '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});

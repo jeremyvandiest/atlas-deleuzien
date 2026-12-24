@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.307 — Foucault : les stratégies, le non-stratifié et le dehors (24 décembre 2026)
+
+- V10.306 validée 4/4 et fusionnée (PR #240, 0671cb0753be7e552f397a4735bd798160af1852). L’analyse des strates est intégrée à main.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet, « Les stratégies ou le non-stratifié : la pensée du dehors (Pouvoir) », imprimé p. 77–99, PDF 38–49, relu visuellement. Le guide LOCK historique et son ordre propre sont conservés.
+- 44 nouveaux repères argumentatifs avec pages imprimées, 12 ateliers corrigés, 5 tableaux de chapitre, 29 raccords réciproques, 39 contextes de glossaire et 14 nouvelles notices. Force et affect, anatomo-politique et biopolitique, intégration et différenciation, gouvernement et étatisation, rapprochement Lautman (singularités/courbes), courbe-énoncé et tableau-description, primat du pouvoir et présupposition, devenir des diagrammes et dehors, résistance, composition de la forme-Homme, intellectuel spécifique et vitalisme de la résistance. Les analogies n’impliquent pas identité des régimes ; les exercices sont des constructions pédagogiques Atlas. La mort de l’homme est une transformation de la forme historique, non des personnes ni de leurs droits.
+- Cumul : 4/6 ensembles approfondis, 148 repères, 40 ateliers, 16 tableaux de chapitre, 90 raccords vers 48 dossiers distincts, 119 contextes pour 85 notions, 44 nouvelles notices cumulées. Les 160 routes ont été simulées sans erreur ni changement non prévu ; guide historique, contextes antérieurs et définitions générales existantes conservés. Tests navigateur et fusion à confirmer. Prochaine lecture : « Les plissements ou le dedans de la pensée (Subjectivation) », p. 101–130.
+
 ## V10.306 — Foucault : les strates, le visible et l’énonçable (24 décembre 2026)
 
 - V10.304 validée 4/4 et fusionnée (PR #238, 6f681977065b8a0d58aaaa138f829bcab41e1f42) ; V10.305 validée 4/4 et fusionnée (PR #239, 6bf274aebec3c9644a7ce06076cd363b26e03595). La première partie est intégrée à main.
