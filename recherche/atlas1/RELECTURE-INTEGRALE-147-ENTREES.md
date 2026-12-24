@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.307 — Foucault : les stratégies, le non-stratifié et le dehors (24 décembre 2026)
+
+- V10.306 validée 4/4 et fusionnée (PR #240, 0671cb0753be7e552f397a4735bd798160af1852). L’analyse des strates est intégrée à main.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet, « Les stratégies ou le non-stratifié : la pensée du dehors (Pouvoir) », imprimé p. 77–99, PDF 38–49, relu visuellement. Le guide LOCK historique et son ordre propre sont conservés.
+- 44 nouveaux repères argumentatifs avec pages imprimées, 12 ateliers corrigés, 5 tableaux de chapitre, 29 raccords réciproques, 39 contextes de glossaire et 14 nouvelles notices. Force et affect, anatomo-politique et biopolitique, intégration et différenciation, gouvernement et étatisation, rapprochement Lautman (singularités/courbes), courbe-énoncé et tableau-description, primat du pouvoir et présupposition, devenir des diagrammes et dehors, résistance, composition de la forme-Homme, intellectuel spécifique et vitalisme de la résistance. Les analogies n’impliquent pas identité des régimes ; les exercices sont des constructions pédagogiques Atlas. La mort de l’homme est une transformation de la forme historique, non des personnes ni de leurs droits.
+- Cumul : 4/6 ensembles approfondis, 148 repères, 40 ateliers, 16 tableaux de chapitre, 90 raccords vers 48 dossiers distincts, 119 contextes pour 85 notions, 44 nouvelles notices cumulées. Les 160 routes ont été simulées sans erreur ni changement non prévu ; guide historique, contextes antérieurs et définitions générales existantes conservés. Tests navigateur et fusion à confirmer. Prochaine lecture : « Les plissements ou le dedans de la pensée (Subjectivation) », p. 101–130.
+
 ## V10.306 — Foucault : les strates, le visible et l’énonçable (24 décembre 2026)
 
 - V10.304 validée 4/4 et fusionnée (PR #238, 6f681977065b8a0d58aaaa138f829bcab41e1f42) ; V10.305 validée 4/4 et fusionnée (PR #239, 6bf274aebec3c9644a7ce06076cd363b26e03595). La première partie est intégrée à main.
@@ -813,7 +820,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
-| Foucault | `work-foucault` | V10.306 candidate : 3/6 ensembles approfondis, 104 repères, 28 ateliers, 11 tableaux ; première partie fusionnée 4/4, guide historique préservé ; validation V10.306 à confirmer |
+| Foucault | `work-foucault` | V10.307 candidate : 4/6 ensembles approfondis, 148 repères, 40 ateliers, 16 tableaux ; V10.306 fusionnée 4/4, guide historique préservé ; validation V10.307 à confirmer |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
