@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.295 — Logique de la sensation : harmonisation transversale (24 décembre 2026)
+
+- À partir de V10.294 et de son correctif de test Haptique (PR #228, commit 3c1e39f2ba7f6912a6d73e647103b2e0724b0e16). Trois premiers contrôles réussis ; le contrôle Atlas 1 avait échoué sur une assertion de présence d'une notice historique locale inexistante pour Haptique. Le test vérifie désormais la définition générale, les cinq contextes et l'absence de notice locale antérieure. Relance en cours au moment de la préparation de V10.295 ; aucune fusion présumée.
+- Six parcours transversaux : Figure, corps, rythme, diagramme, couleur, rapports aux autres œuvres. Chacun possède une situation concrète, le problème approfondi, un atelier corrigé et des accès directs aux chapitres et dossiers. Carte comparative de six opérations et porte documentaire séparée. L'ensemble s'ajoute à la carte directrice des 17 chapitres et au guide existant sans réécriture.
+- 22 confrontations ciblées dont les retours pointent vers le parcours exact. Ajouts spécifiques Artaud (auteur), Messiaen, Kant, Riegl, Worringer, Maldiney, Cézanne, Kandinsky, Pollock, Michel-Ange, Bacon, Théâtre et son Double, Différence et répétition, Mille Plateaux, Foucault, Cinéma, Qu’est-ce que la philosophie ?, routes différence/image de pensée/temps/histoire-devenir et interlude phénoménologie. Dix comparaisons du glossaire (Figure, Sensation, CsO, Diagramme, Haptique, Haptique / optique, Rythme, Intensité, Modulation, Hasard) sans changement des définitions ni des 61 contextes de V10.294.
+- Sources de contrôle bibliographique et muséal : MoMA (Painting 1946 et procédés de Pollock), Estate of Francis Bacon (David Sylvester, triptyques), Metropolitan Museum (lettre de Cézanne à Bernard de 1904), Bauhaus-Archiv (Kandinsky 1926), Macula (Riegl 1901), Rijksmuseum (Worringer 1911), Cerf (Maldiney 1973), BnF (Artaud 1938), Musées du Vatican (conservation de Michel-Ange). Les liens distinguent notice, texte et observation proposée ; aucune analyse exhaustive des textes ou reproductions n'est revendiquée.
+- Simulation 160 routes hors audit DOM : 23 sorties enrichies, toutes identiques après retrait des ajouts ; 139 repères, 44 ateliers de chapitre, 17 tableaux de chapitre, 73 raccords et 61 contextes historiques conservés. Les contrôles de navigation, des six parcours, du retour depuis Riegl, du glossaire et de l'accès aux sources sont ajoutés au test navigateur. Fusion et rendu réel à confirmer.
+- Le passage à l'œuvre suivante est possible après validation technique. Les limites documentaires demeurent explicitement ouvertes : confrontation sur exemplaire paginé 1981/2002, lecture intégrale des entretiens Sylvester et vérification visuelle de toutes les œuvres référencées. La première passe pédagogique est terminée, non une édition critique définitive.
+
 ## V10.294 — Francis Bacon : lecture approfondie des XVII chapitres (24 décembre 2026)
 
 - V10.293 : 4/4 tests navigateur réussis après relance du contrôle Bataille initialement annulé ; fusion confirmée PR #227, 311d3983b9091a3f9fe3bc70208517fbd5597a15.
@@ -715,7 +724,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | L’Anti-Œdipe | `work-ao` | V10.263 validée 30/32 ; V10.264a 31/32 en validation ; V10.265 candidate 32/32, 1 104 repères cumulés et guide historique préservé ; navigateur, fusion et harmonisation finale à confirmer |
 | Kafka. Pour une littérature mineure | `work-kafka` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
-| Francis Bacon. Logique de la sensation | `work-bacon` | V10.293 candidate : carte des 17 chapitres, 6/17 approfondis, 40 repères ; tests et fusion à confirmer |
+| Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 : 17/17 chapitres approfondis, 139 repères, 44 ateliers, 17 tableaux ; V10.295 : six parcours, harmonisation locale, dix distinctions transversales ; tests/fusion et collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
@@ -734,7 +743,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Henri Bergson | `author-bergson` | À relire ; acquis historiques conservés |
 | Marcel Proust | `author-proust` | V10.245 candidate : accès thématique, précision du commentaire deleuzien et raccords réciproques ; tests à confirmer |
 | Franz Kafka | `author-kafka` | À relire ; acquis historiques conservés |
-| Francis Bacon | `author-bacon` | À relire ; acquis historiques conservés |
+| Francis Bacon | `author-bacon` | Raccords de chapitre V10.293–294 et confrontation ciblée V10.295 ; acquis historiques conservés, contrôle exhaustif documentaire ouvert |
 | Alfred Hitchcock | `author-hitchcock` | À relire ; acquis historiques conservés |
 | Sergueï Eisenstein | `author-eisenstein` | À relire ; acquis historiques conservés |
 | Orson Welles | `author-welles` | À relire ; acquis historiques conservés |
