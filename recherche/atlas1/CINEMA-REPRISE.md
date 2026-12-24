@@ -1,5 +1,13 @@
 # Atlas 1 — Cinéma 1 et Cinéma 2 : registre de reprise
 
+## V10.298 — Cinéma 1 : action, figures et crise (24 décembre 2026)
+
+- V10.297 fusionnée, quatre contrôles navigateur réussis (PR #231, 9639374433276f238cdcfd5e348080e01a7fa9f9).
+- Lecture suivie directe de L’Image-mouvement, édition électronique Minuit 2013 de la bibliothèque Atlas : IX–XII, PDF 221–327, et glossaire PDF 328–330. Les repères donnent les références par section et pages ; ateliers originaux.
+- 62 repères, 16 ateliers corrigés, 4 tableaux, 30 raccords réciproques vers 18 dossiers, 34 contextes pour 25 notions, dont 15 nouvelles entrées. Première passe du premier volume achevée : 12/12 chapitres (12/22 du diptyque), 171 repères, 47 ateliers, 12 tableaux, 83 raccords vers 34 dossiers et 90 contextes pour 63 notions.
+- IX : grande forme S-A-S′, englobant, synsigne, binôme, empreinte ; X : petite forme A-S-A′, indices de manque et d'équivoque, vecteur ; XI : figures et transformations, Herzog, Kurosawa et Mizoguchi ; XII : tiercéité, image-relation, marques/démarques et symboles, cinq caractères de la crise et seuil de L’Image-temps. Le passage au volume II n'est pas déduit de la seule crise sensori-motrice.
+- Navigation explicite de XII vers la carte du second volume. Contrôles de navigation, de notions nouvelles et de retours réciproques étendus ; cache renouvelé. Tests navigateur, fusion V10.298, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : Cinéma 2, I–III.
+
 ## V10.297 — Cinéma 1 : perception, affection et pulsion (24 décembre 2026)
 
 - V10.296 fusionnée, quatre contrôles GitHub réussis (PR #230, f176596e36e9900e2013abaf8773a2c20cf68baf).
@@ -24,14 +32,14 @@
 | 2. Cadre et plan, cadrage et découpage | Comment une image limitée dans l’espace devient-elle une coupe mobile de la durée ? | 26–51 | 23 | V10.296 fusionnée |
 | 3. Montage | Comment la composition des images-mouvement fait-elle apparaître un temps indirect ? | 52–93 | 46 | V10.296 fusionnée |
 | 4. L’image-mouvement et ses trois variétés | Comment perception, affection et action se différencient-elles sur un même plan d’images ? | 94–117 | 83 | V10.296 fusionnée |
-| 5. L’image-perception | Comment le cinéma fait-il varier le rapport de l’image à un centre perceptif ? | 118–140 | 104 | V10.297 candidate |
-| 6. L’image-affection : visage et gros plan | Comment une qualité ou une puissance s’exprime-t-elle dans un visage ou un gros plan ? | 141–162 | 125 | V10.297 candidate |
-| 7. L’image-affection : qualités, puissances, espaces quelconques | Comment un espace peut-il exprimer un affect indépendamment de coordonnées utilitaires ? | 163–193 | 145 | V10.297 candidate |
-| 8. De l’affect à l’action : l’image-pulsion | Comment un milieu dérivé révèle-t-il un monde originaire de pulsions ? | 194–220 | 173 | V10.297 candidate |
-| 9. L’image-action : la grande forme | Comment une situation appelle-t-elle une action qui la transforme ? | 221–247 | 196 | Prévu |
-| 10. L’image-action : la petite forme | Comment une action permet-elle de découvrir ou de reconstituer une situation ? | 248–273 | 220 | Prévu |
-| 11. Les figures ou la transformation des formes | Comment les deux formes d’action se transforment-elles et engendrent-elles des figures ? | 274–299 | 243 | Prévu |
-| 12. La crise de l’image-action | Comment l’image-relation porte-t-elle le schème sensori-moteur à sa limite ? | 300–327 | 266 | Prévu |
+| 5. L’image-perception | Comment le cinéma fait-il varier le rapport de l’image à un centre perceptif ? | 118–140 | 104 | V10.297 fusionnée |
+| 6. L’image-affection : visage et gros plan | Comment une qualité ou une puissance s’exprime-t-elle dans un visage ou un gros plan ? | 141–162 | 125 | V10.297 fusionnée |
+| 7. L’image-affection : qualités, puissances, espaces quelconques | Comment un espace peut-il exprimer un affect indépendamment de coordonnées utilitaires ? | 163–193 | 145 | V10.297 fusionnée |
+| 8. De l’affect à l’action : l’image-pulsion | Comment un milieu dérivé révèle-t-il un monde originaire de pulsions ? | 194–220 | 173 | V10.297 fusionnée |
+| 9. L’image-action : la grande forme | Comment une situation appelle-t-elle une action qui la transforme ? | 221–247 | 196 | V10.298 candidate |
+| 10. L’image-action : la petite forme | Comment une action permet-elle de découvrir ou de reconstituer une situation ? | 248–273 | 220 | V10.298 candidate |
+| 11. Les figures ou la transformation des formes | Comment les deux formes d’action se transforment-elles et engendrent-elles des figures ? | 274–299 | 243 | V10.298 candidate |
+| 12. La crise de l’image-action | Comment l’image-relation porte-t-elle le schème sensori-moteur à sa limite ? | 300–327 | 266 | V10.298 candidate |
 
 ## Cinéma 2
 
