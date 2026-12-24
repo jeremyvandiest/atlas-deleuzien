@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/2\/9.*80 repères.*23 ateliers.*9 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/3\/9.*125 repères.*35 ateliers.*14 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7560,6 +7560,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement plis dans l’âme '+width);
+  }
+
+  // V10.312 — Qu’est-ce qui est baroque ? Les six opérations.
+  await pliTwo311.locator('[data-a1-pli-focus="a1-pli-depth-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-3');
+  const pliThree312=page.locator('#a1-pli-depth-3');
+  assert.equal(await pliThree312.locator('[data-a1-pli-unit]').count(),45);
+  assert.equal(await pliThree312.locator('[data-a1-pli-lab]').count(),12);
+  assert.equal(await pliThree312.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await pliThree312.locator('[data-a1-pli-term]').count(),35);
+  const sixTraits312=pliThree312.locator('[data-a1-lds-depth-table]').first();
+  assert.equal(await sixTraits312.locator('tbody tr').count(),6);
+  assert.ok((await sixTraits312.textContent()).includes('Le paradigme'));
+  await pliThree312.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliThree312.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliThree312.locator('[data-a1-pli-dest="author-mallarme"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-3-author-mallarme');
+  await page.locator('#a1-pli-back-3-author-mallarme button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-3');
+  await pliThree312.locator('[data-a1-pli-term="Texture (Le Pli)"]').click();
+  const texture312=page.locator('.glossary-item[data-name="texture (le pli)"]');
+  await texture312.waitFor();
+  await texture312.locator('[data-a1-pli-gloss-context="3"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-3');
+  await pliThree312.locator('[data-a1-pli-term="Pli"]').click();
+  const pli312=page.locator('.glossary-item[data-name="pli"]');
+  await pli312.waitFor();
+  for(const id of ['1','2','3']) assert.equal(await pli312.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  for(const id of ['5','6']) assert.equal(await pli312.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await pli312.locator('[data-a1-pli-gloss-base]').isVisible());
+  await pli312.locator('[data-a1-pli-gloss-context="3"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-3');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baroque '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
