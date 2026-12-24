@@ -6908,15 +6908,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
 
 
-  // V10.293 : architecture et six chapitres de Logique de la sensation.
+  // V10.294 : architecture complète et navigation de Logique de la sensation.
   await page.evaluate(()=>go('work-bacon'));
   const baconAgenda293=page.locator('[data-a1-bacon-agenda]');
   await baconAgenda293.waitFor();
   assert.equal(await baconAgenda293.locator('tbody tr').count(),17);
-  assert.match(await baconAgenda293.locator('[data-a1-bacon-progress]').innerText(),/6\/17/);
-  assert.equal(await page.locator('[data-a1-bacon-depth]').count(),6);
-  assert.equal(await page.locator('[data-a1-bacon-unit]').count(),40);
-  assert.equal(await page.locator('[data-a1-bacon-lab]').count(),12);
+  assert.match(await baconAgenda293.locator('[data-a1-bacon-progress]').innerText(),/17\/17/);
+  assert.equal(await page.locator('[data-a1-bacon-depth]').count(),17);
+  assert.equal(await page.locator('[data-a1-bacon-unit]').count(),139);
+  assert.equal(await page.locator('[data-a1-bacon-lab]').count(),44);
   await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-history');
   await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-depth-1"]').click();
@@ -6937,6 +6937,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await baconGloss293.locator('[data-a1-bacon-gloss-base]').count(),1);
   await baconGloss293.locator('[data-a1-bacon-gloss-context="6"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-6');
+  await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-12');
+  const baconTwelve294=page.locator('#a1-bacon-depth-12');
+  assert.equal(await baconTwelve294.locator('[data-a1-bacon-unit]').count(),9);
+  assert.equal(await baconTwelve294.locator('tbody tr').count(),3);
+  await baconTwelve294.locator('[data-a1-bacon-dest="author-pollock"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-back-12-author-pollock');
+  await page.locator('#a1-bacon-back-12-author-pollock button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-12');
+  await baconAgenda293.locator('[data-a1-bacon-focus="a1-bacon-depth-17"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-17');
+  const baconLast294=page.locator('#a1-bacon-depth-17');
+  assert.equal(await baconLast294.locator('[data-a1-bacon-unit]').count(),11);
+  assert.equal(await baconLast294.locator('tbody tr').count(),4);
+  assert.equal(await baconLast294.locator('[data-a1-bacon-art] a').getAttribute('href'),'https://www.moma.org/collection/works/79204');
+  await baconLast294.locator('[data-a1-bacon-lab] summary').last().click();
+  assert.ok(await baconLast294.locator('[data-a1-bacon-lab]').last().locator('p').last().isVisible());
+  await baconLast294.locator('[data-a1-bacon-term="Haptique"]').click();
+  const baconHaptique294=page.locator('.glossary-item[data-name="haptique"]');
+  await baconHaptique294.waitFor();
+  // Haptique possède une définition générale, pas de régime Bacon historique antérieur à V10.293.
+  assert.match(await baconHaptique294.locator('.glossary-body > .gloss-definition').first().innerText(),/fonction|proximité|haptique/i);
+  assert.equal(await baconHaptique294.locator('[data-a1-bacon-gloss-context]').count(),5);
+  assert.equal(await baconHaptique294.locator('[data-a1-bacon-gloss-base]').count(),0);
+  await baconHaptique294.locator('[data-a1-bacon-gloss-context="17"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-17');
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Bacon '+width);
