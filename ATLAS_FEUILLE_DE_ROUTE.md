@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.311 — Le Pli : inflexion, objectile, point de vue et monade (24 décembre 2026)
+
+- V10.310 validée 4/4 et fusionnée (PR #244, 617630ffc4029f840f17bf2853727964529b3196).
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « Les plis dans l’âme », p. 20–37 (indices PDF 9–17, premier feuillet = 0), relu visuellement. Les figures de Klee, Cache et les dessins géométriques ne sont pas reproduits.
+- Chapitre II : 45 repères, 13 ateliers corrigés, 5 tableaux de chapitre, 27 raccords réciproques, 40 contextes et 8 nouvelles notices. Inflexion et singularités ; transformations et variation infinie ; calcul différentiel et famille de courbes ; objectile et modulation avec Simondon ; point de vue et superjet avec Whitehead ; perspectivisme distinct du relativisme ; trois sortes de points, inclusion et clôture ; complication, séries, département, monde choisi et priorité logique ; torsion du monde et de la monade ; distinction entre actualisation dans l’âme et réalisation matérielle. Les exemples, rapprochements pédagogiques et tableaux sont des constructions originales de l’Atlas. Modèles mathématiques contextualisés, sans prétention à reproduire une preuve mathématique du texte.
+- Cumul : 2/9 chapitres approfondis, 80 repères, 23 ateliers, 9 tableaux de chapitre (+ carte-mère), 45 raccords vers 32 dossiers distincts, 68 contextes pour 59 notions, 18 nouvelles notices. Les 160 routes ont été simulées sans régression non prévue ; guide historique, définitions existantes et contextes du chapitre I préservés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : chapitre III « Qu’est-ce qui est baroque ? », p. 38–54.
+
 ## V10.310 — Le Pli : architecture originale et replis de la matière (24 décembre 2026)
 
 - V10.309 validée 4/4 et fusionnée (PR #243, 67c3af0bf46d38bb7326123aafd871842909e6e9). Foucault : cinq chapitres et annexe (6/6), 229 repères, 63 ateliers, 26 tableaux de chapitre + 2 de synthèse ; guide historique préservé.
