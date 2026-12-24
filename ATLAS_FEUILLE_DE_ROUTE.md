@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.297 — Cinéma 1 : perception, affection et pulsion (24 décembre 2026)
+
+- V10.296 fusionnée, quatre contrôles GitHub réussis (PR #230, f176596e36e9900e2013abaf8773a2c20cf68baf).
+- Lecture suivie directe de L’Image-mouvement, édition électronique Minuit 2013 de la bibliothèque Atlas : chapitres V–VIII, PDF 118–220, et contrôle du glossaire de l’auteur, PDF 328–330. Références de section et de pages dans les repères ; paraphrases et situations pédagogiques originales.
+- Nouveaux approfondissements : 59 repères, 16 ateliers corrigés, 4 tableaux, 30 raccords réciproques, 31 contextes notionnels, 16 nouvelles entrées du glossaire. Total Cinéma : 109 repères, 31 ateliers, 8 tableaux, 53 raccords, 56 contextes, 8/12 chapitres du volume I (8/22 pour le diptyque).
+- V : perception solide, liquide, gazeuse et indirecte libre ; VI : les deux pôles de l'affect, le dividuel et l'icône ; VII : qualités-puissances et espaces quelconques ; VIII : monde originaire, milieu dérivé, symptômes et fétiches. Les usages deleuziens des signes de Peirce sont distingués des catégories d'origine ; les concepts filmiques ne sont pas assimilés à des diagnostics.
+- Extension des contrôles de navigation, de glossaire et de raccords ; mise à jour du cache. Tests navigateur, fusion V10.297 et collation visuelle du PDF et des films restent à confirmer. Prochaine étape : IX–XII du volume I.
+
 ## V10.296 — Cinéma : architecture des deux volumes et premiers chapitres (24 décembre 2026)
 
 - Bacon : V10.294 corrigée et fusionnée 4/4 (PR #228, 5f2d51e0be79f1f209906d2f2263801376c41ddb) ; V10.295 fusionnée 4/4 (PR #229, 3e315d089fcd02c00ac4e135824989f9bff35b5b). Première passe des 17 chapitres et harmonisation locale achevées ; collation paginée et visuelle exhaustive non achevée.

@@ -1,5 +1,13 @@
 # Atlas 1 — Cinéma 1 et Cinéma 2 : registre de reprise
 
+## V10.297 — Cinéma 1 : perception, affection et pulsion (24 décembre 2026)
+
+- V10.296 fusionnée, quatre contrôles GitHub réussis (PR #230, f176596e36e9900e2013abaf8773a2c20cf68baf).
+- Lecture suivie directe de L’Image-mouvement, édition électronique Minuit 2013 de la bibliothèque Atlas : chapitres V–VIII, PDF 118–220, et contrôle du glossaire de l’auteur, PDF 328–330. Références de section et de pages dans les repères ; paraphrases et situations pédagogiques originales.
+- Nouveaux approfondissements : 59 repères, 16 ateliers corrigés, 4 tableaux, 30 raccords réciproques, 31 contextes notionnels, 16 nouvelles entrées du glossaire. Total Cinéma : 109 repères, 31 ateliers, 8 tableaux, 53 raccords, 56 contextes, 8/12 chapitres du volume I (8/22 pour le diptyque).
+- V : perception solide, liquide, gazeuse et indirecte libre ; VI : les deux pôles de l'affect, le dividuel et l'icône ; VII : qualités-puissances et espaces quelconques ; VIII : monde originaire, milieu dérivé, symptômes et fétiches. Les usages deleuziens des signes de Peirce sont distingués des catégories d'origine ; les concepts filmiques ne sont pas assimilés à des diagnostics.
+- Extension des contrôles de navigation, de glossaire et de raccords ; mise à jour du cache. Tests navigateur, fusion V10.297 et collation visuelle du PDF et des films restent à confirmer. Prochaine étape : IX–XII du volume I.
+
 ## V10.296 — Cinéma : architecture des deux volumes et premiers chapitres (24 décembre 2026)
 
 - Bacon : V10.294 corrigée et fusionnée 4/4 (PR #228, 5f2d51e0be79f1f209906d2f2263801376c41ddb) ; V10.295 fusionnée 4/4 (PR #229, 3e315d089fcd02c00ac4e135824989f9bff35b5b). Première passe des 17 chapitres et harmonisation locale achevées ; collation paginée et visuelle exhaustive non achevée.
@@ -12,14 +20,14 @@
 
 | Chapitre | Problème | Pages PDF (édition électronique) | Ouverture de chapitre papier | État |
 |---|---|---|---|---|
-| 1. Thèses sur le mouvement | Pourquoi le mouvement réel ne se reconstruit-il pas avec une somme d’immobilités ? | 9–25 | 9 | Commenté V10.296, validation attendue |
-| 2. Cadre et plan, cadrage et découpage | Comment une image limitée dans l’espace devient-elle une coupe mobile de la durée ? | 26–51 | 23 | Commenté V10.296, validation attendue |
-| 3. Montage | Comment la composition des images-mouvement fait-elle apparaître un temps indirect ? | 52–93 | 46 | Commenté V10.296, validation attendue |
-| 4. L’image-mouvement et ses trois variétés | Comment perception, affection et action se différencient-elles sur un même plan d’images ? | 94–117 | 83 | Commenté V10.296, validation attendue |
-| 5. L’image-perception | Comment le cinéma fait-il varier le rapport de l’image à un centre perceptif ? | 118–140 | 104 | Prévu |
-| 6. L’image-affection : visage et gros plan | Comment une qualité ou une puissance s’exprime-t-elle dans un visage ou un gros plan ? | 141–162 | 125 | Prévu |
-| 7. L’image-affection : qualités, puissances, espaces quelconques | Comment un espace peut-il exprimer un affect indépendamment de coordonnées utilitaires ? | 163–193 | 145 | Prévu |
-| 8. De l’affect à l’action : l’image-pulsion | Comment un milieu dérivé révèle-t-il un monde originaire de pulsions ? | 194–220 | 173 | Prévu |
+| 1. Thèses sur le mouvement | Pourquoi le mouvement réel ne se reconstruit-il pas avec une somme d’immobilités ? | 9–25 | 9 | V10.296 fusionnée |
+| 2. Cadre et plan, cadrage et découpage | Comment une image limitée dans l’espace devient-elle une coupe mobile de la durée ? | 26–51 | 23 | V10.296 fusionnée |
+| 3. Montage | Comment la composition des images-mouvement fait-elle apparaître un temps indirect ? | 52–93 | 46 | V10.296 fusionnée |
+| 4. L’image-mouvement et ses trois variétés | Comment perception, affection et action se différencient-elles sur un même plan d’images ? | 94–117 | 83 | V10.296 fusionnée |
+| 5. L’image-perception | Comment le cinéma fait-il varier le rapport de l’image à un centre perceptif ? | 118–140 | 104 | V10.297 candidate |
+| 6. L’image-affection : visage et gros plan | Comment une qualité ou une puissance s’exprime-t-elle dans un visage ou un gros plan ? | 141–162 | 125 | V10.297 candidate |
+| 7. L’image-affection : qualités, puissances, espaces quelconques | Comment un espace peut-il exprimer un affect indépendamment de coordonnées utilitaires ? | 163–193 | 145 | V10.297 candidate |
+| 8. De l’affect à l’action : l’image-pulsion | Comment un milieu dérivé révèle-t-il un monde originaire de pulsions ? | 194–220 | 173 | V10.297 candidate |
 | 9. L’image-action : la grande forme | Comment une situation appelle-t-elle une action qui la transforme ? | 221–247 | 196 | Prévu |
 | 10. L’image-action : la petite forme | Comment une action permet-elle de découvrir ou de reconstituer une situation ? | 248–273 | 220 | Prévu |
 | 11. Les figures ou la transformation des formes | Comment les deux formes d’action se transforment-elles et engendrent-elles des figures ? | 274–299 | 243 | Prévu |
