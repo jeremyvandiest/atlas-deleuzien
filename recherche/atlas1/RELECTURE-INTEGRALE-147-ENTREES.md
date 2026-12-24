@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.314 — Le Pli : incompossibilité, individualité, liberté (24 décembre 2026)
+
+- V10.313 validée 4/4 et fusionnée (PR #247, bc79ce35c66b3d9c9d0cd036d9106e5153d4fe95).
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « Incompossibilité, individualité, liberté », p. 79–102 (indices PDF 38–50, premier feuillet = 0), relu visuellement ; début du chapitre VI vérifié p. 103.
+- Chapitre V : 62 repères, 16 ateliers corrigés, 6 tableaux de chapitre, 26 raccords réciproques, 40 contextes de glossaire et 12 nouvelles notices. Convergence et divergence des séries, Adam et le palais de Pallas, Borges et Leblanc, singularités et individuation, spécification et indiscernables, les trois moments du jeu, actualisation et réalisation, le meilleur monde et les jeux de Nietzsche et Mallarmé ; contingence, critique des motifs, amplitude du présent, automate spirituel, Bergson et prescience divine ; morale du progrès et limites de la théodicée. Les modèles théologiques restent contextualisés ; les schémas, ateliers et confrontations sont des reconstructions pédagogiques.
+- Cumul : 5/9 chapitres approfondis, 247 repères, 68 ateliers, 26 tableaux de chapitre (+ carte-mère), 124 raccords vers 47 dossiers distincts, 190 contextes pour 128 notions, 62 nouvelles notices. 160 routes simulées sans régression non prévue ; guide LOCK historique et contextes précédents conservés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : chapitre VI « Qu’est-ce qu’un événement ? », à partir de la p. 103.
+
 ## V10.313 — Le Pli : raison suffisante et les quatre modes d’inclusion (24 décembre 2026)
 
 - V10.312 validée 4/4 et fusionnée (PR #246, 7f81d395f133f9bea899763b4f7f485087908c66). Première partie approfondie.
@@ -868,7 +876,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
-| Le Pli. Leibniz et le Baroque | `work-pli` | V10.313 candidate : 4/9 chapitres approfondis, 185 repères, 52 ateliers, 20 tableaux ; V10.312 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.314 candidate : 5/9 chapitres approfondis, 247 repères, 68 ateliers, 26 tableaux ; V10.313 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
