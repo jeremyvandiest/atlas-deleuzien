@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.319 — Le Pli : harmonisation transversale finale (24 décembre 2026)
+
+- V10.318 validée 4/4 et fusionnée (PR #252, 6f729ca76a4152cd37cdfb7b44fed65367a04328). Lecture des 9 chapitres p. 5–189 dans le PDF du projet, achevée ; source et statut des exemples conservés. Le guide LOCK historique et les 538 repères, 143 ateliers, 55 tableaux de chapitre, 240 raccords réciproques de chapitre (68 destinations), 386 contextes (239 notions) et 152 nouvelles notices restent intacts.
+- Auteur : entrée de synthèse immédiatement sous la présentation de Leibniz ; distinction entre doctrine leibnizienne et transformations deleuziennes. Cinq raccords d’auteur de synthèse ; neuf raccords d’œuvre.
+- Œuvre : six fils de lecture (26 étapes, réunissant les neuf chapitres), deux tableaux de synthèse distincts des 55 tableaux de chapitre ; douze distinctions comparatives, clarification des deux sélections et de la transformation néo-baroque. Aucun chapitre réécrit.
+- Routes et interludes : dix routes et sept interludes munis chacun d’un raccord de synthèse réciproque et qualifié ; distinguer notamment raison suffisante, modèles logiques, subjectivation et inconscient, préhension et pragmatisme. Les rapprochements éloignés (loi / contrôle) explicites comme bornes de distinction, non généalogies.
+- Glossaire : 31 notices reliées aux douze distinctions ; les 1 192 définitions globales et leurs rendus précédents conservés en simulation après retrait des ajouts ; 386 contextes antérieurs vérifiés. Rhizome local : 31 raccords de synthèse en quatre familles (5 auteurs, 9 œuvres, 10 routes, 7 interludes), navigation aller/retour et accès aux chapitres. Ils s’ajoutent aux 240 raccords de chapitre sans les remplacer ; ils ne constituent pas une réorganisation globale du graphe Atlas.
+- Audit : 160 routes simulées, 32 rendus différents (l’œuvre et 31 destinations), aucune régression non prévue ; 538 ancres de pages présentes dans leurs plages, dont une transition explicite p. 54–55 ; toutes les cibles de chapitre et de glossaire résolues. Les simulations DOM minimal ne testent pas les auto-liens textuels ni l’affichage réel. Tests navigateur étendus aux nouveaux parcours, aux retours de glossaire et aux raccords dans plusieurs familles ; validation navigateur et fusion à confirmer.
+- Le Pli : clôture éditoriale candidate, sous réserve de validation des tests. Prochaine œuvre dans le tableau de relecture : Qu’est-ce que la philosophie ? (carte-mère existante, texte à confronter).
+
 ## V10.318 — Le Pli : la nouvelle harmonie (24 décembre 2026)
 
 - V10.317 validée 4/4 et fusionnée (PR #251, 49a7545c97cb8b144299d99c1c6bb44e6a62ceb1).
@@ -908,7 +918,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
-| Le Pli. Leibniz et le Baroque | `work-pli` | V10.318 candidate : 9/9 chapitres approfondis, 538 repères, 143 ateliers, 55 tableaux ; V10.317 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 candidate : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; V10.318 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |

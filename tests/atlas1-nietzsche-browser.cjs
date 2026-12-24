@@ -7812,6 +7812,54 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement La nouvelle harmonie '+width);
   }
 
+  // V10.319 — synthèse transversale : les 9 chapitres, 6 parcours, 12 distinctions, 31 raccords.
+  await pliNine318.locator('[data-a1-pli-focus="a1-pli-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-synthesis');
+  const synthesis319=page.locator('#a1-pli-synthesis');
+  assert.equal(await synthesis319.locator('[data-a1-lds-depth-table] tbody tr').count(),3);
+  assert.equal(await page.locator('[data-a1-pli-path]').count(),6);
+  assert.equal(await page.locator('[data-a1-pli-dist]').count(),12);
+  assert.equal(await page.locator('[data-a1-pli-edge]').count(),31);
+  assert.equal(await page.locator('[data-a1-pli-rhizome-group="interlude"] [data-a1-pli-edge]').count(),7);
+  assert.equal(await page.locator('[data-a1-pli-rhizome-group="route"] [data-a1-pli-edge]').count(),10);
+  const local319=page.locator('#a1-pli-path-corps');
+  await local319.locator('[data-a1-pli-focus="a1-pli-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-8');
+  await pliEight317.locator('[data-a1-pli-term="Monade"]').click();
+  await monade317.waitFor();
+  assert.equal(await monade317.locator('[data-a1-pli-cross-gloss]').count(),1);
+  assert.equal(await monade317.locator('[data-a1-pli-gloss-context]').count(),9);
+  await monade317.locator('[data-a1-pli-cross-gloss] [data-a1-pli-focus="a1-pli-dist-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-dist-8');
+  assert.ok(await page.locator('#a1-pli-dist-8 details').evaluate(el=>el.open));
+  await page.locator('#a1-pli-dist-8 [data-a1-pli-dest="author-whitehead"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-cross-back-author-whitehead');
+  await page.locator('#a1-pli-cross-back-author-whitehead [data-a1-pli-focus="a1-pli-edge-author-whitehead"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-edge-author-whitehead');
+  assert.ok(await page.locator('[data-a1-pli-rhizome-group="auteur"]').evaluate(el=>el.open));
+  const inter319=page.locator('[data-a1-pli-rhizome-group="interlude"]');
+  await inter319.locator('summary').click();
+  await page.locator('#a1-pli-edge-interlude-analytic [data-a1-pli-dest="interlude-analytic"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-cross-back-interlude-analytic');
+  await page.locator('#a1-pli-cross-back-interlude-analytic [data-a1-pli-focus="a1-pli-edge-interlude-analytic"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-edge-interlude-analytic');
+  const route319=page.locator('[data-a1-pli-rhizome-group="route"]');
+  await route319.locator('summary').click();
+  await page.locator('#a1-pli-edge-route-sense-event [data-a1-pli-dest="route-sense-event"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-cross-back-route-sense-event');
+  await page.locator('#a1-pli-cross-back-route-sense-event [data-a1-pli-focus="a1-pli-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-synthesis');
+  const author319=page.locator('[data-a1-pli-rhizome-group="auteur"]');
+  await author319.locator('summary').click();
+  await page.locator('#a1-pli-edge-author-leibniz [data-a1-pli-dest="author-leibniz"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-cross-back-author-leibniz');
+  await page.locator('#a1-pli-cross-back-author-leibniz [data-a1-pli-focus="a1-pli-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-synthesis');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement synthèse Le Pli '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
