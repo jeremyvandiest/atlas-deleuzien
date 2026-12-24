@@ -1,5 +1,15 @@
 # Atlas 1 — Cinéma 1 et Cinéma 2 : registre de reprise
 
+## V10.302 — Cinéma 2 : composantes de l’image, conclusions et synthèse (24 décembre 2026)
+
+- V10.301 fusionnée, quatre contrôles navigateur réussis (PR #235, 9cd7ce1995e2f719adae9298db99b48bf1457b9b).
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas : IX–X, PDF 334–419 (chapitres et notes). Repères référencés par section et pages PDF ; exemples et ateliers originaux. 60 repères, 12 ateliers corrigés, 2 tableaux de chapitre, 29 raccords réciproques vers 24 dossiers, 33 contextes pour 28 notions dont 11 nouvelles entrées.
+- IX : muet et intertitre, premier parlant et interactions, continuum sonore, deux hors-champs et non-redondance ; musique et tout indirect/direct (Eisenstein, Nietzsche, Jansen, Eisler) ; second parlant, parole autonome, lisibilité stratigraphique, cadrage sonore, coupure irrationnelle et images héautonomes (Rossellini, Straub-Huillet, Duras). L'héautonomie n'est pas l'absence de relation et le contraste musical n'est pas encore l'image-temps audiovisuelle.
+- X : matière prélinguistique, sémiotique, automate spirituel/psychologique, information et création ; temps indirect/direct, opsignes/sonsignes, hyalosignes, chronosignes (ordre et série, génésignes), noosignes et lectosignes ; la théorie comme pratique des concepts. Ne pas traiter la classification comme un classement exclusif des films ni confondre création et falsification.
+- Couverture éditoriale : 22/22 chapitres (12/12 + 10/10), 404 repères, 101 ateliers, 22 tableaux de chapitre, 193 raccords vers 60 dossiers, 223 contextes pour 150 notions. Nouvelle synthèse transversale en huit axes et seize liens directs entre chapitres des deux volumes ; retour de la conclusion à la synthèse, sans invitation erronée à un chapitre futur.
+- Audit structurel : 160 routes simulées sans régression historique ; 22 chapitres, 193 raccords et 223 contextes vérifiés dans les deux sens ; références PDF des 404 repères cohérentes avec les plages des chapitres (avant-propos du premier volume distingué), aucun doublon de dossier ou de notion dans un chapitre ; anciennes définitions et anciens contextes préservés. Un tableau transversal supplémentaire, distinct des 22 tableaux de chapitre.
+- Tests navigateur V10.302, fusion, collation visuelle exhaustive des deux PDF et visionnage des films restent à confirmer. Prochaine étape : validation technique puis audit éditorial transversal qualitatif final (fluidité, notions en contexte, affichage, raccords auteurs/œuvres/routes/interludes/rhizome).
+
 ## V10.301 — Cinéma 2 : pensée, corps, cerveau et politique (24 décembre 2026)
 
 - V10.300 fusionnée, quatre contrôles navigateur réussis (PR #234, e70b0e308019b8fce7314c415b8f896eb3aaaf3c).
@@ -73,7 +83,7 @@
 | 4. Les cristaux de temps | Comment l’actuel et son virtuel contemporain deviennent-ils indiscernables sans se confondre ? | 104–146 | 92 | V10.300 fusionnée |
 | 5. Pointes de présent et nappes de passé | Comment l’image présente-t-elle la coexistence et les bifurcations temporelles ? | 147–188 | 129 | V10.300 fusionnée |
 | 6. Les puissances du faux | Comment un récit peut-il produire du devenir sans se régler sur un modèle de vérité unique ? | 189–232 | 165 | V10.300 fusionnée |
-| 7. La pensée et le cinéma | Comment l’image confronte-t-elle la pensée à son impuissance, à ses problèmes et à son dehors ? | 233–281 | 203 | V10.301 candidate |
-| 8. Cinéma, corps et cerveau, pensée | Comment les attitudes corporelles, les connexions cérébrales et la fabulation composent-elles une pensée ? | 282–333 | 246 | V10.301 candidate |
-| 9. Les composantes de l’image | Comment le sonore et le visuel acquièrent-ils des rapports autonomes et une nouvelle lisibilité ? | 334–390 | 292 | Prévu |
-| 10. Conclusions | Quels signes permettent de récapituler le système et quelle est la fonction de la théorie ? | 391–419 | 342 | Prévu |
+| 7. La pensée et le cinéma | Comment l’image confronte-t-elle la pensée à son impuissance, à ses problèmes et à son dehors ? | 233–281 | 203 | V10.301 fusionnée |
+| 8. Cinéma, corps et cerveau, pensée | Comment les attitudes corporelles, les connexions cérébrales et la fabulation composent-elles une pensée ? | 282–333 | 246 | V10.301 fusionnée |
+| 9. Les composantes de l’image | Comment le sonore et le visuel acquièrent-ils des rapports autonomes et une nouvelle lisibilité ? | 334–390 | 292 | V10.302 candidate |
+| 10. Conclusions | Quels signes permettent de récapituler le système et quelle est la fonction de la théorie ? | 391–419 | 342 | V10.302 candidate |
