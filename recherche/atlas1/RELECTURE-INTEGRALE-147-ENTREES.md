@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.298 — Cinéma 1 : action, figures et crise (24 décembre 2026)
+
+- V10.297 fusionnée, quatre contrôles navigateur réussis (PR #231, 9639374433276f238cdcfd5e348080e01a7fa9f9).
+- Lecture suivie directe de L’Image-mouvement, édition électronique Minuit 2013 de la bibliothèque Atlas : IX–XII, PDF 221–327, et glossaire PDF 328–330. Les repères donnent les références par section et pages ; ateliers originaux.
+- 62 repères, 16 ateliers corrigés, 4 tableaux, 30 raccords réciproques vers 18 dossiers, 34 contextes pour 25 notions, dont 15 nouvelles entrées. Première passe du premier volume achevée : 12/12 chapitres (12/22 du diptyque), 171 repères, 47 ateliers, 12 tableaux, 83 raccords vers 34 dossiers et 90 contextes pour 63 notions.
+- IX : grande forme S-A-S′, englobant, synsigne, binôme, empreinte ; X : petite forme A-S-A′, indices de manque et d'équivoque, vecteur ; XI : figures et transformations, Herzog, Kurosawa et Mizoguchi ; XII : tiercéité, image-relation, marques/démarques et symboles, cinq caractères de la crise et seuil de L’Image-temps. Le passage au volume II n'est pas déduit de la seule crise sensori-motrice.
+- Navigation explicite de XII vers la carte du second volume. Contrôles de navigation, de notions nouvelles et de retours réciproques étendus ; cache renouvelé. Tests navigateur, fusion V10.298, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : Cinéma 2, I–III.
+
 ## V10.297 — Cinéma 1 : perception, affection et pulsion (24 décembre 2026)
 
 - V10.296 fusionnée, quatre contrôles GitHub réussis (PR #230, f176596e36e9900e2013abaf8773a2c20cf68baf).
@@ -742,7 +750,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | V10.297 candidate : I–VIII du volume I approfondis sur PDF source, 8/22 chapitres, 109 repères ; tests et fusion à confirmer |
+| Cinéma | `work-cinema` | V10.298 candidate : premier volume intégralement approfondi sur PDF source, 12/22 chapitres, 171 repères ; tests et fusion à confirmer |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
