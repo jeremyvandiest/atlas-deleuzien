@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.312 — Le Pli : qu’est-ce qui est baroque ? (24 décembre 2026)
+
+- V10.311 validée 4/4 et fusionnée (PR #245, 85299c57d3638fb42ba426ec96368e7d623667be).
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « Qu’est-ce qui est baroque ? », p. 38–54 (indices PDF 18–26, premier feuillet = 0), relu visuellement ; début du chapitre IV vérifié p. 55. Figures et œuvres évoquées non reproduites.
+- Chapitre III : 45 repères, 12 ateliers corrigés, 5 tableaux de chapitre, 25 raccords réciproques, 35 contextes de glossaire et 11 nouvelles notices. Surface d’inscription, façade/chambre, deux étages, Heidegger, Mallarmé, visible/lisible, fond sombre et clair-obscur, critère opératoire du Baroque, rôle du contraste d’Uccello. Tableau des six caractères : pli à l’infini, intérieur/extérieur, haut/bas, dépli, textures, paradigme. Confrontations à Hantaï, Pollock, Boulez, Goethe, Dubuffet, Jeanclos et autres exemples du texte. Distinction entre période historique, opération et extensions conceptuelles ; les exemples artistiques et pratiques n’impliquent aucune nouvelle attribution ni reproduction. Confrontations transversales distinguées de la lecture primaire.
+- Cumul : 3/9 chapitres approfondis (première partie complète), 125 repères, 35 ateliers, 14 tableaux de chapitre (+ carte-mère), 70 raccords vers 40 dossiers distincts, 103 contextes pour 74 notions, 29 nouvelles notices. Les 160 routes ont été simulées sans régression non prévue ; guide LOCK historique et contextes précédents conservés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : II. Les inclusions, chapitre IV « Raison suffisante », p. 55–78.
+
 ## V10.311 — Le Pli : inflexion, objectile, point de vue et monade (24 décembre 2026)
 
 - V10.310 validée 4/4 et fusionnée (PR #244, 617630ffc4029f840f17bf2853727964529b3196).
@@ -852,7 +860,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
-| Le Pli. Leibniz et le Baroque | `work-pli` | V10.311 candidate : 2/9 chapitres approfondis, 80 repères, 23 ateliers, 9 tableaux ; V10.310 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.312 candidate : 3/9 chapitres approfondis, 125 repères, 35 ateliers, 14 tableaux ; V10.311 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
