@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/3\/9.*125 repères.*35 ateliers.*14 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/4\/9.*185 repères.*52 ateliers.*20 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7595,6 +7595,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baroque '+width);
+  }
+
+  // V10.313 — Raison suffisante : quatre classes et quatre inclusions.
+  await pliThree312.locator('[data-a1-pli-focus="a1-pli-depth-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-4');
+  const pliFour313=page.locator('#a1-pli-depth-4');
+  assert.equal(await pliFour313.locator('[data-a1-pli-unit]').count(),60);
+  assert.equal(await pliFour313.locator('[data-a1-pli-lab]').count(),17);
+  assert.equal(await pliFour313.locator('[data-a1-lds-depth-table]').count(),6);
+  assert.equal(await pliFour313.locator('[data-a1-pli-term]').count(),47);
+  const classes313=pliFour313.locator('[data-a1-lds-depth-table]').first();
+  assert.equal(await classes313.locator('tbody tr').count(),4);
+  assert.ok((await classes313.textContent()).includes('Conditionnables'));
+  assert.ok((await classes313.textContent()).includes('limite externe'));
+  await pliFour313.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliFour313.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliFour313.locator('[data-a1-pli-dest="author-russell"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-4-author-russell');
+  await page.locator('#a1-pli-back-4-author-russell button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-4');
+  await pliFour313.locator('[data-a1-pli-term="Réquisit"]').click();
+  const requisit313=page.locator('.glossary-item[data-name="requisit"]');
+  await requisit313.waitFor();
+  await requisit313.locator('[data-a1-pli-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-4');
+  await pliFour313.locator('[data-a1-pli-term="Monade"]').click();
+  const monade313=page.locator('.glossary-item[data-name="monade"]');
+  await monade313.waitFor();
+  for(const id of ['1','2','3','4']) assert.equal(await monade313.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await monade313.locator('[data-a1-pli-gloss-base]').isVisible());
+  await monade313.locator('[data-a1-pli-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-4');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Raison suffisante '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
