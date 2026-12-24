@@ -1,5 +1,12 @@
 # Atlas 1 — Cinéma 1 et Cinéma 2 : registre de reprise
 
+## V10.299 — Cinéma 2 : au-delà du mouvement, signes et circuits (24 décembre 2026)
+
+- V10.298 fusionnée, quatre contrôles navigateur réussis (PR #232, 3cb149a8bdc667c6c0adf439649b718785be5024). Premier volume intégralement commenté : 12/12 chapitres.
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas (434 pages, ISBN 9782707330307) : chapitres I–III, PDF 6–103, avec distinction des pages papier et PDF. 55 repères, 15 ateliers originaux corrigés, 3 tableaux, 25 raccords réciproques vers 16 dossiers, 36 contextes pour 35 notions, 15 nouvelles entrées. Total : 15/22 chapitres (12/12 + 3/10), 226 repères, 62 ateliers, 15 tableaux, 108 raccords vers 38 dossiers, 126 contextes pour 86 notions.
+- I : opsigne, sonsigne, tactisigne, voyance, Ozu, nature morte, cliché et triple renversement du temps, de la lecture et de la pensée. II : critique de la priorité linguistique, matière signalétique, reprise de Peirce, six variétés de l'image-mouvement et reformulation de la taxinomie (synsigne/indice et empreinte), temps direct, mouvement aberrant et nouvelle fonction du montage. III : reconnaissance habituelle/attentive, souvenir pur et image-souvenir, bifurcation, image-rêve, rêve impliqué et mouvement de monde ; distinction des grands circuits et du cristal à venir.
+- Introduction des références propres aux définitions de Cinéma 2 ; les définitions historiques et les contextes de Cinéma 1 restent conservés. Extension des tests de navigation entre volumes, des contextes par volume, des raccords réciproques et du cache. Tests navigateur, fusion V10.299, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : IV–VI (cristaux, nappes de passé et pointes de présent, puissances du faux).
+
 ## V10.298 — Cinéma 1 : action, figures et crise (24 décembre 2026)
 
 - V10.297 fusionnée, quatre contrôles navigateur réussis (PR #231, 9639374433276f238cdcfd5e348080e01a7fa9f9).
@@ -36,18 +43,18 @@
 | 6. L’image-affection : visage et gros plan | Comment une qualité ou une puissance s’exprime-t-elle dans un visage ou un gros plan ? | 141–162 | 125 | V10.297 fusionnée |
 | 7. L’image-affection : qualités, puissances, espaces quelconques | Comment un espace peut-il exprimer un affect indépendamment de coordonnées utilitaires ? | 163–193 | 145 | V10.297 fusionnée |
 | 8. De l’affect à l’action : l’image-pulsion | Comment un milieu dérivé révèle-t-il un monde originaire de pulsions ? | 194–220 | 173 | V10.297 fusionnée |
-| 9. L’image-action : la grande forme | Comment une situation appelle-t-elle une action qui la transforme ? | 221–247 | 196 | V10.298 candidate |
-| 10. L’image-action : la petite forme | Comment une action permet-elle de découvrir ou de reconstituer une situation ? | 248–273 | 220 | V10.298 candidate |
-| 11. Les figures ou la transformation des formes | Comment les deux formes d’action se transforment-elles et engendrent-elles des figures ? | 274–299 | 243 | V10.298 candidate |
-| 12. La crise de l’image-action | Comment l’image-relation porte-t-elle le schème sensori-moteur à sa limite ? | 300–327 | 266 | V10.298 candidate |
+| 9. L’image-action : la grande forme | Comment une situation appelle-t-elle une action qui la transforme ? | 221–247 | 196 | V10.298 fusionnée |
+| 10. L’image-action : la petite forme | Comment une action permet-elle de découvrir ou de reconstituer une situation ? | 248–273 | 220 | V10.298 fusionnée |
+| 11. Les figures ou la transformation des formes | Comment les deux formes d’action se transforment-elles et engendrent-elles des figures ? | 274–299 | 243 | V10.298 fusionnée |
+| 12. La crise de l’image-action | Comment l’image-relation porte-t-elle le schème sensori-moteur à sa limite ? | 300–327 | 266 | V10.298 fusionnée |
 
 ## Cinéma 2
 
 | Chapitre | Problème | Pages PDF (édition électronique) | Ouverture de chapitre papier | État |
 |---|---|---|---|---|
-| 1. Au-delà de l’image-mouvement | Que voit et entend un personnage qui ne peut plus prolonger la situation dans une action adéquate ? | 6–40 | 7 | Prévu |
-| 2. Récapitulation des images et des signes | Comment repenser une sémiotique cinématographique et l’autonomie du temps ? | 41–68 | 38 | Prévu |
-| 3. Du souvenir aux rêves | Pourquoi les circuits du souvenir et du rêve ne suffisent-ils pas encore à présenter le temps direct ? | 69–103 | 62 | Prévu |
+| 1. Au-delà de l’image-mouvement | Que voit et entend un personnage qui ne peut plus prolonger la situation dans une action adéquate ? | 6–40 | 7 | V10.299 candidate |
+| 2. Récapitulation des images et des signes | Comment repenser une sémiotique cinématographique et l’autonomie du temps ? | 41–68 | 38 | V10.299 candidate |
+| 3. Du souvenir aux rêves | Pourquoi les circuits du souvenir et du rêve ne suffisent-ils pas encore à présenter le temps direct ? | 69–103 | 62 | V10.299 candidate |
 | 4. Les cristaux de temps | Comment l’actuel et son virtuel contemporain deviennent-ils indiscernables sans se confondre ? | 104–146 | 92 | Prévu |
 | 5. Pointes de présent et nappes de passé | Comment l’image présente-t-elle la coexistence et les bifurcations temporelles ? | 147–188 | 129 | Prévu |
 | 6. Les puissances du faux | Comment un récit peut-il produire du devenir sans se régler sur un modèle de vérité unique ? | 189–232 | 165 | Prévu |
