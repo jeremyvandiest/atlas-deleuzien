@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.304 — Foucault : l’archiviste et l’archive (24 décembre 2026)
+
+- V10.303 fusionnée (PR #237, aa28ebadea20bf486fb4b76e3a5b7a0b59414e19), quatre contrôles réussis ; la rénovation de Cinéma est clôturée.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet (scan deux pages par feuillet, 71 feuillets). Sommaire vérifié visuellement au feuillet 71 ; le chapitre « Un nouvel archiviste » a été relu sur les pages imprimées 11–30 (feuillets PDF 5–15). Le guide LOCK historique et son ordre thématique sont préservés.
+- Nouvelle carte-mère : deux parties, cinq chapitres et une annexe, dans l’ordre exact du livre. Entrée novice puis lecture dirigée : 30 repères argumentatifs avec pages imprimées, 8 ateliers corrigés, 3 tableaux de chapitre, 15 raccords réciproques, 20 contextes de glossaire et 8 nouvelles notices. Distinction énoncé/phrase/proposition, rareté et régularité, trois espaces, corpus, multiplicités, savoir/seuils et mutation. Les exercices sont des constructions pédagogiques Atlas.
+- 1/6 ensembles approfondis, hors avant-propos. Simulations locales : 160 routes sans erreur (audit DOM exclu de la simulation), guide historique inchangé hors ancrage, seuls les 15 dossiers raccordés changent par ajout réciproque, 20 contextes de glossaire présents. Tests navigateur et fusion à confirmer. Prochaine lecture : « Un nouveau cartographe », p. 31–51.
+
 ## V10.303 — Cinéma : harmonisation de la lecture intégrale (24 décembre 2026)
 
 - V10.302 fusionnée, quatre contrôles navigateur réussis (PR #236, 6013701c4f50db645baef1c2e1843a6663b27760). La lecture couvre les deux volumes, 22/22 chapitres.
@@ -791,8 +798,8 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | V10.303 candidate : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; tests et fusion à confirmer |
-| Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
+| Foucault | `work-foucault` | V10.304 candidate : carte-mère originale, 1/6 ensembles approfondis, 30 repères, 8 ateliers, 3 tableaux, guide historique préservé ; tests et fusion à confirmer |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
