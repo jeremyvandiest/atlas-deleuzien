@@ -7484,6 +7484,46 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-synthesis"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-synthesis');
 
+  // V10.310 — Le Pli : architecture originale et replis de la matière.
+  await page.evaluate(()=>go('work-pli'));
+  const pliAgenda310=page.locator('[data-a1-pli-agenda]');
+  await pliAgenda310.waitFor();
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/1\/9.*35 repères.*10 ateliers.*4 tableaux/);
+  assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
+  await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
+  await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-1');
+  const pliOne310=page.locator('#a1-pli-depth-1');
+  assert.equal(await pliOne310.locator('[data-a1-pli-unit]').count(),35);
+  assert.equal(await pliOne310.locator('[data-a1-pli-lab]').count(),10);
+  assert.equal(await pliOne310.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.equal(await pliOne310.locator('[data-a1-pli-term]').count(),28);
+  await pliOne310.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliOne310.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliOne310.locator('[data-a1-pli-dest="author-leibniz"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-1-author-leibniz');
+  await page.locator('#a1-pli-back-1-author-leibniz button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-1');
+  await pliOne310.locator('[data-a1-pli-term="Forces plastiques"]').click();
+  const plastiques310=page.locator('.glossary-item[data-name="forces plastiques"]');
+  await plastiques310.waitFor();
+  await plastiques310.locator('[data-a1-pli-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-1');
+  await pliOne310.locator('[data-a1-pli-term="Pli"]').click();
+  const pliTerm310=page.locator('.glossary-item[data-name="pli"]');
+  await pliTerm310.waitFor();
+  assert.ok(await pliTerm310.locator('[data-a1-pli-gloss-base]').isVisible());
+  assert.equal(await pliTerm310.locator('[data-a1-pli-gloss-context="1"]').count(),1);
+  assert.equal(await pliTerm310.locator('[data-a1-foucault-gloss-context="5"]').count(),1);
+  assert.equal(await pliTerm310.locator('[data-a1-foucault-gloss-context="6"]').count(),1);
+  await pliTerm310.locator('[data-a1-pli-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Le Pli '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();

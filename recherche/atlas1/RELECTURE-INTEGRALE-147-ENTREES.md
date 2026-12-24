@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.310 — Le Pli : architecture originale et replis de la matière (24 décembre 2026)
+
+- V10.309 validée 4/4 et fusionnée (PR #243, 67c3af0bf46d38bb7326123aafd871842909e6e9). Foucault : cinq chapitres et annexe (6/6), 229 repères, 63 ateliers, 26 tableaux de chapitre + 2 de synthèse ; guide historique préservé.
+- Source primaire retrouvée dans la bibliothèque du projet : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF « Deleuze - Leibniz(1).pdf ». Sommaire p. 191–192 (indices PDF 94–95, premier feuillet = 0). Le premier chapitre s'ouvre p. 5 dans le corps du livre, malgré le repère p. 9 du sommaire. Chapitre II p. 20. Lecture visuelle du premier chapitre p. 5–19 (indices PDF 1–8).
+- Carte-mère : trois parties, neuf chapitres, distinction entre plan annoncé d'après le sommaire et chapitres effectivement approfondis. Guide LOCK historique intégralement préservé ; le dessin original de la maison baroque n’est pas reproduit.
+- Chapitre I « Les replis de la matière » : 35 repères, 10 ateliers corrigés, 4 tableaux de chapitre (plus carte-mère), 18 raccords réciproques, 28 contextes et 10 nouvelles notices. Le pli à l’infini et les deux labyrinthes ; maison baroque ; continuité, inséparabilité, ressort ; forces plastiques, préformation et épigenèse ; forces primitives et dérivatives, unité du mouvement et nécessité de l’autre étage. Les exemples scientifiques historiques sont contextualisés ; le rapprochement avec Foucault distingue les régimes du pli. Les 160 routes ont été simulées sans régression non prévue ; contextes contrôlés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : chapitre II « Les plis dans l’âme », p. 20–37 ; inflexion, objet variable, point de vue, inclusion, monade.
+
 ## V10.309 — Foucault : mort de l’homme, surhomme et synthèse transversale (24 décembre 2026)
 
 - V10.308 validée 4/4 et fusionnée (PR #242, 6209a7130bb0b976189da34e194c0e9eea104a3d).
@@ -835,8 +843,8 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
-| Foucault | `work-foucault` | V10.309 candidate : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; V10.308 fusionnée 4/4, guide historique préservé ; validation V10.309 à confirmer |
-| Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.310 candidate : carte-mère originale, 1/9 chapitre approfondi, 35 repères, 10 ateliers, 4 tableaux ; guide LOCK V10.86 préservé ; validation à confirmer |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
