@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.303 — Cinéma : harmonisation de la lecture intégrale (24 décembre 2026)
+
+- V10.302 fusionnée, quatre contrôles navigateur réussis (PR #236, 6013701c4f50db645baef1c2e1843a6663b27760). La lecture couvre les deux volumes, 22/22 chapitres.
+- Passe qualitative : chacune des 22 lectures de chapitre possède désormais une entrée concrète et un fil conducteur, accessibles avant le développement. Un parcours en six étapes pour commencer sans prérequis complète la lecture suivie et la synthèse en huit axes, sans remplacer ni raccourcir les 404 repères et 101 ateliers.
+- Relecture ciblée de la récapitulation de L’Image-temps (Minuit, éd. électronique 2013, PDF 49–53 et 405–415). Cinq nouvelles notices : mnémosigne, onirosigne, zéroïté, engramme (alias du gramme) et signe discursif. Quatre définitions générales harmonisées : chronosigne (ordre et série), noosigne (classique et moderne), lectosigne (les trois états du visible/lisible), gestus (origine brechtienne et extension deleuzienne). Un repère de la conclusion précise le rapport de l'image actuelle à son propre virtuel ; deux cellules de tableaux rectifiées. Les usages des autres œuvres, en particulier de l'héautonomie chez Kant et de la Figure chez Bacon, sont conservés.
+- 28 nouveaux contextes notionnels, notamment signes de composition et de genèse dans II.2, souvenir/rêve et cristal, ordre et série du temps. 11 nouveaux raccords réciproques : quatre interludes (empirisme/rationalisme, pragmatisme, philosophie analytique, French Theory), route loi/institution/dispositif et six nœuds transversaux (langue, peuple, anti-jugement, monde, contrôle, critique/clinique). Les rapprochements ne supposent ni identité de doctrines ni influence directe.
+- Bilan : 22 chapitres, 404 repères, 101 ateliers, 22 tableaux de chapitre + 1 synthèse, 204 raccords vers 71 dossiers, 251 contextes pour 155 notions, 22 entrées pédagogiques supplémentaires. Les 160 routes ont été simulées ; le guide historique est conservé. Dans l'index des concepts, seules les quatre cartes des définitions explicitement harmonisées ont changé. Tous les anciens raccords et contextes par chapitre sont conservés ; l'ordonnancement chronologique des contextes intègre les nouvelles entrées.
+- Tests navigateur V10.303 et fusion à confirmer. Cette passe est une harmonisation éditoriale ciblée et un audit structurel, non une nouvelle collation visuelle exhaustive des deux PDF ni un visionnage exhaustif des films. La validation technique permettra de clôturer la rénovation éditoriale du diptyque ; la confrontation directe aux films reste un chantier documentaire distinct.
+
 ## V10.302 — Cinéma 2 : composantes de l’image, conclusions et synthèse (24 décembre 2026)
 
 - V10.301 fusionnée, quatre contrôles navigateur réussis (PR #235, 9cd7ce1995e2f719adae9298db99b48bf1457b9b).
@@ -782,7 +791,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | V10.302 candidate : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse transversale et audit structurel réalisés ; tests et fusion à confirmer |
+| Cinéma | `work-cinema` | V10.303 candidate : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; tests et fusion à confirmer |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
