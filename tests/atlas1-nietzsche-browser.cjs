@@ -7270,7 +7270,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const foucaultAgenda304=page.locator('[data-a1-foucault-agenda]');
   await foucaultAgenda304.waitFor();
   assert.equal(await foucaultAgenda304.locator('tbody tr').count(),6);
-  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/1\/6.*30 repères.*8 ateliers.*3 tableaux/);
+  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/2\/6.*68 repères.*18 ateliers.*7 tableaux/);
   assert.equal(await page.locator('#a1-foucault-history').count(),1);
   await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
@@ -7299,6 +7299,39 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Foucault '+width);
+  }
+
+  // V10.305 — cartographe : six postulats, formes et diagramme, topologie.
+  await foucaultOne304.locator('[data-a1-foucault-focus="a1-foucault-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-2');
+  const foucaultTwo305=page.locator('#a1-foucault-depth-2');
+  assert.equal(await foucaultTwo305.locator('[data-a1-foucault-unit]').count(),38);
+  assert.equal(await foucaultTwo305.locator('[data-a1-foucault-lab]').count(),10);
+  assert.equal(await foucaultTwo305.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.equal(await foucaultTwo305.locator('[data-a1-foucault-term]').count(),30);
+  assert.equal(await foucaultTwo305.locator('[data-a1-foucault-entry]').count(),1);
+  await foucaultTwo305.locator('[data-a1-foucault-lab] summary').last().click();
+  assert.ok(await foucaultTwo305.locator('[data-a1-foucault-lab]').last().locator('p').last().isVisible());
+  await foucaultTwo305.locator('[data-a1-foucault-dest="author-tarde"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-back-2-author-tarde');
+  await page.locator('#a1-foucault-back-2-author-tarde button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-2');
+  await foucaultTwo305.locator('[data-a1-foucault-term="Diagramme"]').click();
+  const diagramme305=page.locator('.glossary-item[data-name="diagramme"]');
+  await diagramme305.waitFor();
+  assert.ok(await diagramme305.locator('[data-a1-foucault-gloss-base]').isVisible());
+  await diagramme305.locator('[data-a1-foucault-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-2');
+  await foucaultTwo305.locator('[data-a1-foucault-term="Savoir (Foucault)"]').click();
+  const savoir305=page.locator('.glossary-item[data-name="savoir (foucault)"]');
+  await savoir305.waitFor();
+  assert.equal(await savoir305.locator('[data-a1-foucault-gloss-context="1"]').count(),1);
+  assert.equal(await savoir305.locator('[data-a1-foucault-gloss-context="2"]').count(),1);
+  await savoir305.locator('[data-a1-foucault-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Cartographe '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
