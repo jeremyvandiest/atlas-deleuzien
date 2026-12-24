@@ -6993,6 +6993,58 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Bacon '+width);
   }
 
+  // V10.296 : diptyque Cinéma, 22 chapitres repérés, quatre premiers chapitres commentés.
+  await page.evaluate(()=>go('work-cinema'));
+  const cinemaAgenda296=page.locator('[data-a1-cinema-agenda]');
+  await cinemaAgenda296.waitFor();
+  assert.match(await cinemaAgenda296.locator('[data-a1-cinema-progress]').innerText(),/4\/22/);
+  const c1v296=page.locator('[data-a1-cinema-volume="1"]');
+  const c2v296=page.locator('[data-a1-cinema-volume="2"]');
+  assert.equal(await c1v296.locator('tbody tr').count(),12);
+  assert.equal(await c2v296.locator('tbody tr').count(),10);
+  assert.equal(await page.locator('[data-a1-cinema-depth]').count(),4);
+  assert.equal(await page.locator('[data-a1-cinema-unit]').count(),50);
+  assert.equal(await page.locator('[data-a1-cinema-lab]').count(),15);
+  await cinemaAgenda296.locator('[data-a1-cinema-focus="a1-cinema-history"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-history');
+  await cinemaAgenda296.locator('[data-a1-cinema-focus="a1-cinema-volume-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-volume-2');
+  await cinemaAgenda296.locator('[data-a1-cinema-focus="a1-cinema-volume-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-volume-1');
+  await c1v296.locator('[data-a1-cinema-focus="a1-cinema-depth-1-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-1-2');
+  const cinemaTwo296=page.locator('#a1-cinema-depth-1-2');
+  assert.equal(await cinemaTwo296.locator('[data-a1-cinema-unit]').count(),12);
+  assert.equal(await cinemaTwo296.locator('tbody tr').count(),5);
+  await cinemaTwo296.locator('[data-a1-cinema-lab] summary').first().click();
+  assert.ok(await cinemaTwo296.locator('[data-a1-cinema-lab]').first().locator('p').last().isVisible());
+  await cinemaTwo296.locator('[data-a1-cinema-term="Hors-champ"]').click();
+  const cinemaHors296=page.locator('.glossary-item[data-name="hors-champ"]');
+  await cinemaHors296.waitFor();
+  assert.match(await cinemaHors296.locator('.glossary-body > .gloss-definition').first().innerText(),/relatif/);
+  assert.equal(await cinemaHors296.locator('[data-a1-cinema-gloss-context="1-2"]').count(),1);
+  await cinemaHors296.locator('[data-a1-cinema-gloss-context="1-2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-1-2');
+  await cinemaTwo296.locator('[data-a1-cinema-focus="a1-cinema-depth-1-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-1-3');
+  await page.locator('#a1-cinema-depth-1-3 [data-a1-cinema-dest="author-vertov"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-back-1-3-author-vertov');
+  await page.locator('#a1-cinema-back-1-3-author-vertov button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-1-3');
+  await page.locator('#a1-cinema-depth-1-3 [data-a1-cinema-focus="a1-cinema-depth-1-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-1-4');
+  await page.locator('#a1-cinema-depth-1-4 [data-a1-cinema-term="Image-mouvement"]').click();
+  const cinemaImage296=page.locator('.glossary-item[data-name="image-mouvement"]');
+  await cinemaImage296.waitFor();
+  assert.equal(await cinemaImage296.locator('[data-a1-cinema-gloss-context]').count(),3);
+  assert.ok(await cinemaImage296.locator('.regime-heading h4').filter({hasText:/^Cinéma$/}).count());
+  await cinemaImage296.locator('[data-a1-cinema-gloss-context="1-4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-1-4');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Cinéma '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();

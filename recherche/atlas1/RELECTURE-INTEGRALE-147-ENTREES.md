@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.296 — Cinéma : architecture des deux volumes et premiers chapitres (24 décembre 2026)
+
+- Bacon : V10.294 corrigée et fusionnée 4/4 (PR #228, 5f2d51e0be79f1f209906d2f2263801376c41ddb) ; V10.295 fusionnée 4/4 (PR #229, 3e315d089fcd02c00ac4e135824989f9bff35b5b). Première passe des 17 chapitres et harmonisation locale achevées ; collation paginée et visuelle exhaustive non achevée.
+- Cinéma : maintien du dossier unique historique et ajout de deux cartes directrices séparées. Table des matières contrôlée chez Minuit : 12 chapitres pour L’Image-mouvement (1983), 10 pour L’Image-temps (1985). Localisation précise des 22 chapitres dans les fichiers PDF de la bibliothèque Atlas : Deleuze - Cinéma 1 - L'image-mouvement.pdf (345 pages, ISBN électronique 9782707330284) et Deleuze - Cinéma 2 - L'image-temps.pdf (434 pages, ISBN électronique 9782707330307), éditions électroniques Minuit 2013. Les références PDF sont distinguées du début de pagination papier fourni par le sommaire de chaque fichier. Notice et sommaire : https://leseditionsdeminuit.fr/imprimer_livre-2017.html ; https://leseditionsdeminuit.fr/livre-L%E2%80%99Image_temps-2018-1-1-0-1.html.
+- Lecture suivie directe du premier volume, avant-propos et I–IV, PDF 7–117 (avec notes) : 50 repères argumentatifs avec références de section/pages ; 15 ateliers corrigés (situations audiovisuelles originales), 4 tableaux de chapitre, 23 raccords réciproques vers 16 dossiers, 25 contextes pour 20 notions (10 nouvelles entrées). Distinction de l'espace parcouru, du mouvement et du Tout ; cadre, plan et montage ; quatre pôles de composition ; genèse de la perception, de l'action et de l'affection à partir du champ bergsonien et du centre d'indétermination.
+- Simulation des 160 routes hors audit DOM : 17 sorties modifiées, toutes conservées après retrait des ajouts ; liens et contextes réciproques contrôlés, définitions historiques inchangées. Nouveau régime de glossaire séparé par volume, sans écraser le régime transversal Cinéma. Tests navigateur pour la carte à 22 chapitres, la navigation et la nouvelle notion Hors-champ ; fusion et rendu à confirmer.
+- Le texte original est directement disponible et les pages sont repérées ; les analyses d'œuvres sont des commentaires du texte, pas des visionnages autonomes. Vérifier les films et les références aux écrits des cinéastes au fil des chapitres. Prochaine étape : Cinéma 1, V–VIII (perception, affection, espace quelconque, pulsion).
+
 ## V10.295 — Logique de la sensation : harmonisation transversale (24 décembre 2026)
 
 - À partir de V10.294 et de son correctif de test Haptique (PR #228, commit 3c1e39f2ba7f6912a6d73e647103b2e0724b0e16). Trois premiers contrôles réussis ; le contrôle Atlas 1 avait échoué sur une assertion de présence d'une notice historique locale inexistante pour Haptique. Le test vérifie désormais la définition générale, les cinq contextes et l'absence de notice locale antérieure. Relance en cours au moment de la préparation de V10.295 ; aucune fusion présumée.
@@ -724,9 +732,9 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | L’Anti-Œdipe | `work-ao` | V10.263 validée 30/32 ; V10.264a 31/32 en validation ; V10.265 candidate 32/32, 1 104 repères cumulés et guide historique préservé ; navigateur, fusion et harmonisation finale à confirmer |
 | Kafka. Pour une littérature mineure | `work-kafka` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
-| Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 : 17/17 chapitres approfondis, 139 repères, 44 ateliers, 17 tableaux ; V10.295 : six parcours, harmonisation locale, dix distinctions transversales ; tests/fusion et collation intégrale à confirmer |
+| Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Cinéma | `work-cinema` | V10.296 candidate : architecture originale 12+10 chapitres, I–IV du premier volume approfondis sur PDF source, 50 repères ; tests et fusion à confirmer |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
