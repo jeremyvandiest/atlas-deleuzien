@@ -7270,7 +7270,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const foucaultAgenda304=page.locator('[data-a1-foucault-agenda]');
   await foucaultAgenda304.waitFor();
   assert.equal(await foucaultAgenda304.locator('tbody tr').count(),6);
-  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/2\/6.*68 repères.*18 ateliers.*7 tableaux/);
+  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/3\/6.*104 repères.*28 ateliers.*11 tableaux/);
   assert.equal(await page.locator('#a1-foucault-history').count(),1);
   await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
@@ -7332,6 +7332,38 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Cartographe '+width);
+  }
+
+  // V10.306 — Les strates : conditions historiques, Kant, visible / énonçable.
+  await foucaultTwo305.locator('[data-a1-foucault-focus="a1-foucault-depth-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-3');
+  const foucaultThree306=page.locator('#a1-foucault-depth-3');
+  assert.equal(await foucaultThree306.locator('[data-a1-foucault-unit]').count(),36);
+  assert.equal(await foucaultThree306.locator('[data-a1-foucault-lab]').count(),10);
+  assert.equal(await foucaultThree306.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.equal(await foucaultThree306.locator('[data-a1-foucault-term]').count(),30);
+  assert.equal(await foucaultThree306.locator('[data-a1-foucault-entry]').count(),1);
+  await foucaultThree306.locator('[data-a1-foucault-lab] summary').last().click();
+  assert.ok(await foucaultThree306.locator('[data-a1-foucault-lab]').last().locator('p').last().isVisible());
+  await foucaultThree306.locator('[data-a1-foucault-dest="work-kant"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-back-3-work-kant');
+  await page.locator('#a1-foucault-back-3-work-kant button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-3');
+  await foucaultThree306.locator('[data-a1-foucault-term="Être-lumière"]').click();
+  const lumiere306=page.locator('.glossary-item[data-name="etre-lumiere"]');
+  await lumiere306.waitFor();
+  await lumiere306.locator('[data-a1-foucault-gloss-context="3"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-3');
+  await foucaultThree306.locator('[data-a1-foucault-term="Savoir (Foucault)"]').click();
+  const savoir306=page.locator('.glossary-item[data-name="savoir (foucault)"]');
+  await savoir306.waitFor();
+  assert.equal(await savoir306.locator('[data-a1-foucault-gloss-context]').count(),3);
+  assert.match(await savoir306.textContent(),/combinaison historique de visibilités et d’énoncés/i);
+  await savoir306.locator('[data-a1-foucault-gloss-context="3"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-3');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Strates '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
