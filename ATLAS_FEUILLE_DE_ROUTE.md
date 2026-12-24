@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.316 — Le Pli : la perception dans les plis (24 décembre 2026)
+
+- V10.315 validée 4/4 et fusionnée (PR #249, a15b44267262fbf4ece400bfa8f3c8c247ff2f3a).
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « La perception dans les plis », p. 113–132 (indices PDF 55–65, premier feuillet = 0), lecture du scan et vérification visuelle ; début du chapitre VIII vérifié p. 133.
+- Chapitre VII : 68 repères, 18 ateliers corrigés, 7 tableaux de chapitre, 27 raccords réciproques, 47 contextes et 22 nouvelles notices. Double exigence du corps (obscur et clair), matière première, événements singuliers et département, petits aiguillons et inquiétude, rapport différentiel et seuil, Maïmon et Kant, clair-distingué et distinct, quatre sens de la singularité, classification des monades, Fechner et Uexküll, microplis et dépli, sens théorique d’hallucinatoire, suspens berkeleyen, ressemblance projective, signe naturel, deux causalités et deux calculs, matière seconde et quatre plis de la perception. Restitution originale des arguments, exemples et confrontations ; modèles métaphysiques, historiques et littéraires distincts des résultats contemporains et de toute interprétation clinique.
+- Cumul : 7/9 chapitres approfondis, 367 repères, 100 ateliers, 38 tableaux de chapitre (+ carte-mère), 174 raccords vers 54 dossiers distincts, 274 contextes pour 176 notions, 98 nouvelles notices. 160 routes simulées sans régression non prévue (DOM minimal, auto-liens textuels non exercés) ; guide LOCK historique et contextes précédents conservés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : chapitre VIII « Les deux étages », p. 133–163.
+
 ## V10.315 — Le Pli : qu’est-ce qu’un événement ? (24 décembre 2026)
 
 - V10.314 validée 4/4 et fusionnée (PR #248, beacd3207d77dcf252c0e95748534ae007a645f7).
