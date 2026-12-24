@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/5\/9.*247 repères.*68 ateliers.*26 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/6\/9.*299 repères.*82 ateliers.*31 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7664,6 +7664,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Incompossibilité et liberté '+width);
+  }
+
+  // V10.315 — Qu'est-ce qu'un événement ? Whitehead et Leibniz.
+  await pliFive314.locator('[data-a1-pli-focus="a1-pli-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-6');
+  const pliSix315=page.locator('#a1-pli-depth-6');
+  assert.equal(await pliSix315.locator('[data-a1-pli-unit]').count(),52);
+  assert.equal(await pliSix315.locator('[data-a1-pli-lab]').count(),14);
+  assert.equal(await pliSix315.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await pliSix315.locator('[data-a1-pli-term]').count(),37);
+  const event315=pliSix315.locator('[data-a1-lds-depth-table]').first();
+  assert.equal(await event315.locator('tbody tr').count(),4);
+  assert.ok((await event315.textContent()).includes('Préhension'));
+  assert.ok((await event315.textContent()).includes('Objet éternel'));
+  await pliSix315.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliSix315.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliSix315.locator('[data-a1-pli-dest="author-whitehead"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-6-author-whitehead');
+  await page.locator('#a1-pli-back-6-author-whitehead button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-6');
+  await pliSix315.locator('[data-a1-pli-term="Concrescence"]').click();
+  const concrescence315=page.locator('.glossary-item[data-name="concrescence"]');
+  await concrescence315.waitFor();
+  await concrescence315.locator('[data-a1-pli-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-6');
+  await pliSix315.locator('[data-a1-pli-term="Monade"]').click();
+  const monade315=page.locator('.glossary-item[data-name="monade"]');
+  await monade315.waitFor();
+  for(const id of ['1','2','3','4','5','6']) assert.equal(await monade315.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await monade315.locator('[data-a1-pli-gloss-base]').isVisible());
+  await monade315.locator('[data-a1-pli-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-6');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Événement '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
