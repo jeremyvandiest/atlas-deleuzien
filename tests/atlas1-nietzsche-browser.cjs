@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/8\/9.*457 repères.*122 ateliers.*47 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/9\/9.*538 repères.*143 ateliers.*55 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7772,6 +7772,44 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Les deux étages '+width);
+  }
+
+  // V10.318 — La nouvelle harmonie et synthèse des neuf chapitres.
+  await pliEight317.locator('[data-a1-pli-focus="a1-pli-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-9');
+  const pliNine318=page.locator('#a1-pli-depth-9');
+  assert.equal(await pliNine318.locator('[data-a1-pli-unit]').count(),81);
+  assert.equal(await pliNine318.locator('[data-a1-pli-lab]').count(),21);
+  assert.equal(await pliNine318.locator('[data-a1-lds-depth-table]').count(),8);
+  assert.equal(await pliNine318.locator('[data-a1-pli-term]').count(),51);
+  const selection318=pliNine318.locator('[data-a1-lds-depth-table]').nth(5);
+  assert.equal(await selection318.locator('tbody tr').count(),5);
+  assert.ok((await selection318.textContent()).includes('Convergence'));
+  assert.ok((await selection318.textContent()).includes('Consonance'));
+  const synthese318=pliNine318.locator('[data-a1-lds-depth-table]').nth(6);
+  assert.equal(await synthese318.locator('tbody tr').count(),9);
+  assert.ok((await pliNine318.textContent()).includes('Lecture suivie des neuf chapitres complète'));
+  await pliNine318.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliNine318.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliNine318.locator('[data-a1-pli-dest="author-boulez"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-9-author-boulez');
+  await page.locator('#a1-pli-back-9-author-boulez button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-9');
+  await pliNine318.locator('[data-a1-pli-term="Diagonale (Le Pli)"]').click();
+  const diagonale318=page.locator('.glossary-item[data-name="diagonale (le pli)"]');
+  await diagonale318.waitFor();
+  await diagonale318.locator('[data-a1-pli-gloss-context="9"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-9');
+  await pliNine318.locator('[data-a1-pli-term="Monade"]').click();
+  const monade318=page.locator('.glossary-item[data-name="monade"]');
+  await monade318.waitFor();
+  for(const id of ['1','2','3','4','5','6','7','8','9']) assert.equal(await monade318.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await monade318.locator('[data-a1-pli-gloss-base]').isVisible());
+  await monade318.locator('[data-a1-pli-gloss-context="9"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-9');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement La nouvelle harmonie '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});

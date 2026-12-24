@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.318 — Le Pli : la nouvelle harmonie (24 décembre 2026)
+
+- V10.317 validée 4/4 et fusionnée (PR #251, 49a7545c97cb8b144299d99c1c6bb44e6a62ceb1).
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « La nouvelle harmonie », p. 164–189 (indices PDF 81–93, premier feuillet = 0), lecture de l'OCR et consultation visuelle des 13 doubles pages, notamment planche p. 167, carré p. 173 et notations p. 176–178. Les formulations, exemples d'apprentissage et tableaux sont des reconstructions pédagogiques, non des reproductions. Références musicales analysées uniquement en texte.
+- Chapitre IX : 81 repères, 21 ateliers corrigés, 8 tableaux (dont synthèse des neuf chapitres et garde-fous), 31 raccords réciproques, 51 contextes et 23 nouvelles notices. Autonomie du drapé, forces et texture, cadre débordé, continuité des arts, coupole et perspective, Benjamin et l’allégorie, figure-inscription-nom, unité harmonique et rapports inverses, distinction entre accord intérieur et concertation, causalité idéale, réalisation sensible et vinculum, analogies historiques musicales, pli du texte, double sélection (convergence/consonance), transformation néo-baroque de la clôture, chaosmos, diagonale et nomadologie. Expliciter les analogies mathématiques, musicales et affectives sans littéralisation.
+- Cumul : 9/9 chapitres approfondis, 538 repères, 143 ateliers, 55 tableaux (+ carte-mère), 240 raccords vers 68 dossiers distincts, 386 contextes pour 239 notions, 152 nouvelles notices. 160 routes simulées sans régression non prévue (DOM minimal, auto-liens textuels non exercés) ; guide LOCK historique et contextes précédents conservés. Tests navigateur et fusion à confirmer.
+- Prochaine étape : audit transversal final du Pli (auteur, œuvre, routes, interludes, glossaire, rhizome), sans réécriture redondante des neuf chapitres.
+
 ## V10.317 — Le Pli : les deux étages (24 décembre 2026)
 
 - V10.316 validée 4/4 et fusionnée (PR #250, e399ff1d8953d83c2d4d0ada68929c823e3352de).
@@ -900,7 +908,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
-| Le Pli. Leibniz et le Baroque | `work-pli` | V10.317 candidate : 8/9 chapitres approfondis, 457 repères, 122 ateliers, 47 tableaux ; V10.316 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.318 candidate : 9/9 chapitres approfondis, 538 repères, 143 ateliers, 55 tableaux ; V10.317 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
