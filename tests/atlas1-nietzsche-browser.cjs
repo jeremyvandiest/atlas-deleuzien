@@ -6957,7 +6957,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await baconLast294.locator('[data-a1-bacon-term="Haptique"]').click();
   const baconHaptique294=page.locator('.glossary-item[data-name="haptique"]');
   await baconHaptique294.waitFor();
-  assert.equal(await baconHaptique294.locator('[data-a1-bacon-gloss-base]').count(),1);
+  // Haptique possède une définition générale, pas de régime Bacon historique antérieur à V10.293.
+  assert.match(await baconHaptique294.locator('.glossary-body > .gloss-definition').first().innerText(),/fonction|proximité|haptique/i);
+  assert.equal(await baconHaptique294.locator('[data-a1-bacon-gloss-context]').count(),5);
+  assert.equal(await baconHaptique294.locator('[data-a1-bacon-gloss-base]').count(),0);
   await baconHaptique294.locator('[data-a1-bacon-gloss-context="17"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-bacon-depth-17');
   for(const width of [320,390,844,1280]){
