@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/7\/9.*367 repères.*100 ateliers.*38 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/8\/9.*457 repères.*122 ateliers.*47 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7734,6 +7734,44 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Perception dans les plis '+width);
+  }
+
+  // V10.317 — Les deux étages : union, vinculum et statuts.
+  await pliSeven316.locator('[data-a1-pli-focus="a1-pli-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-8');
+  const pliEight317=page.locator('#a1-pli-depth-8');
+  assert.equal(await pliEight317.locator('[data-a1-pli-unit]').count(),90);
+  assert.equal(await pliEight317.locator('[data-a1-pli-lab]').count(),22);
+  assert.equal(await pliEight317.locator('[data-a1-lds-depth-table]').count(),9);
+  assert.equal(await pliEight317.locator('[data-a1-pli-term]').count(),61);
+  const cycle317=pliEight317.locator('[data-a1-lds-depth-table]').nth(5);
+  assert.equal(await cycle317.locator('tbody tr').count(),6);
+  assert.ok((await cycle317.textContent()).includes('Constante'));
+  assert.ok((await cycle317.textContent()).includes('Variables'));
+  const statuts317=pliEight317.locator('[data-a1-lds-depth-table]').nth(6);
+  assert.equal(await statuts317.locator('tbody tr').count(),3);
+  assert.ok((await statuts317.textContent()).includes('Dégénérée'));
+  await pliEight317.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliEight317.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliEight317.locator('[data-a1-pli-dest="author-tarde"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-8-author-tarde');
+  await page.locator('#a1-pli-back-8-author-tarde button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-8');
+  await pliEight317.locator('[data-a1-pli-term="Entre-pli (Le Pli)"]').click();
+  const entre317=page.locator('.glossary-item[data-name="entre-pli (le pli)"]');
+  await entre317.waitFor();
+  await entre317.locator('[data-a1-pli-gloss-context="8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-8');
+  await pliEight317.locator('[data-a1-pli-term="Monade"]').click();
+  const monade317=page.locator('.glossary-item[data-name="monade"]');
+  await monade317.waitFor();
+  for(const id of ['1','2','3','4','5','6','7','8']) assert.equal(await monade317.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await monade317.locator('[data-a1-pli-gloss-base]').isVisible());
+  await monade317.locator('[data-a1-pli-gloss-context="8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-8');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Les deux étages '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
