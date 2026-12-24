@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.305 — Foucault : le cartographe, pouvoir et diagramme (24 décembre 2026)
+
+- La V10.305 prolonge exactement la tête de la V10.304 (PR #238, 94c36f509f87c27728ad9aca02a22ff546b61be6). Au moment de préparer cette branche, trois contrôles navigateur de V10.304 sont réussis et le contrôle Atlas 1 reste en cours.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet, « Un nouveau cartographe (Surveiller et punir) » p. 31–51, feuillets PDF 15–25, relus visuellement. Rectification du dernier feuillet de ce chapitre (25 et non 26 ; 26 est la séparation de la deuxième partie). Le guide LOCK historique et son ordre propre sont conservés.
+- 38 nouveaux repères argumentatifs avec pages imprimées, 10 ateliers corrigés, 4 tableaux de chapitre, 22 raccords réciproques, 30 contextes de glossaire et 12 nouvelles notices. Six postulats contestés (propriété, localisation, subordination, essence/attribut, modalité, légalité), formes de contenu/expression, diagramme, intégration et différenciation, technologie sociale et coefficients d’effectuation, distinction dehors/extérieur/formes d’extériorité. Les exercices sont des constructions pédagogiques Atlas.
+- Cumul : 2/6 ensembles approfondis, 68 repères, 18 ateliers, 7 tableaux de chapitre, 37 raccords vers 30 dossiers distincts, 50 contextes pour 47 notions, 20 nouvelles notices cumulées. Les 160 routes ont été simulées, sans changement non prévu ; le guide historique et les contextes du premier chapitre sont préservés. Tests navigateur et fusion V10.305 à confirmer. Prochaine lecture : « Les strates ou formations historiques : le visible et l’énonçable », p. 55–75.
+
 ## V10.304 — Foucault : l’archiviste et l’archive (24 décembre 2026)
 
 - V10.303 fusionnée (PR #237, aa28ebadea20bf486fb4b76e3a5b7a0b59414e19), quatre contrôles réussis ; la rénovation de Cinéma est clôturée.
@@ -799,7 +806,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
-| Foucault | `work-foucault` | V10.304 candidate : carte-mère originale, 1/6 ensembles approfondis, 30 repères, 8 ateliers, 3 tableaux, guide historique préservé ; tests et fusion à confirmer |
+| Foucault | `work-foucault` | V10.305 candidate : première partie achevée, carte-mère originale, 2/6 ensembles approfondis, 68 repères, 18 ateliers, 7 tableaux ; guide historique préservé ; tests et fusion à confirmer |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |

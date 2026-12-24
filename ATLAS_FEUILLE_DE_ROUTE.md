@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.305 — Foucault : le cartographe, pouvoir et diagramme (24 décembre 2026)
+
+- La V10.305 prolonge exactement la tête de la V10.304 (PR #238, 94c36f509f87c27728ad9aca02a22ff546b61be6). Au moment de préparer cette branche, trois contrôles navigateur de V10.304 sont réussis et le contrôle Atlas 1 reste en cours.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet, « Un nouveau cartographe (Surveiller et punir) » p. 31–51, feuillets PDF 15–25, relus visuellement. Rectification du dernier feuillet de ce chapitre (25 et non 26 ; 26 est la séparation de la deuxième partie). Le guide LOCK historique et son ordre propre sont conservés.
+- 38 nouveaux repères argumentatifs avec pages imprimées, 10 ateliers corrigés, 4 tableaux de chapitre, 22 raccords réciproques, 30 contextes de glossaire et 12 nouvelles notices. Six postulats contestés (propriété, localisation, subordination, essence/attribut, modalité, légalité), formes de contenu/expression, diagramme, intégration et différenciation, technologie sociale et coefficients d’effectuation, distinction dehors/extérieur/formes d’extériorité. Les exercices sont des constructions pédagogiques Atlas.
+- Cumul : 2/6 ensembles approfondis, 68 repères, 18 ateliers, 7 tableaux de chapitre, 37 raccords vers 30 dossiers distincts, 50 contextes pour 47 notions, 20 nouvelles notices cumulées. Les 160 routes ont été simulées, sans changement non prévu ; le guide historique et les contextes du premier chapitre sont préservés. Tests navigateur et fusion V10.305 à confirmer. Prochaine lecture : « Les strates ou formations historiques : le visible et l’énonçable », p. 55–75.
+
 ## V10.304 — Foucault : l’archiviste et l’archive (24 décembre 2026)
 
 - V10.303 fusionnée (PR #237, aa28ebadea20bf486fb4b76e3a5b7a0b59414e19), quatre contrôles réussis ; la rénovation de Cinéma est clôturée.
