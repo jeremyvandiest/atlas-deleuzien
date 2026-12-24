@@ -7488,7 +7488,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-pli'));
   const pliAgenda310=page.locator('[data-a1-pli-agenda]');
   await pliAgenda310.waitFor();
-  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/1\/9.*35 repères.*10 ateliers.*4 tableaux/);
+  assert.match(await pliAgenda310.locator('[data-a1-pli-progress]').textContent(),/2\/9.*80 repères.*23 ateliers.*9 tableaux/);
   assert.equal(await pliAgenda310.locator('tbody tr').count(),9);
   await pliAgenda310.locator('[data-a1-pli-focus="a1-pli-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-history');
@@ -7522,6 +7522,44 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Le Pli '+width);
+  }
+
+  // V10.311 — Les plis dans l’âme : inflexion, variation, inclusion.
+  await pliOne310.locator('[data-a1-pli-focus="a1-pli-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-2');
+  const pliTwo311=page.locator('#a1-pli-depth-2');
+  assert.equal(await pliTwo311.locator('[data-a1-pli-unit]').count(),45);
+  assert.equal(await pliTwo311.locator('[data-a1-pli-lab]').count(),13);
+  assert.equal(await pliTwo311.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await pliTwo311.locator('[data-a1-pli-term]').count(),40);
+  await pliTwo311.locator('[data-a1-pli-lab] summary').last().click();
+  assert.ok(await pliTwo311.locator('[data-a1-pli-lab]').last().locator('p').last().isVisible());
+  await pliTwo311.locator('[data-a1-pli-dest="author-whitehead"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-back-2-author-whitehead');
+  await page.locator('#a1-pli-back-2-author-whitehead button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-2');
+  await pliTwo311.locator('[data-a1-pli-term="Point-pli"]').click();
+  const pointPli311=page.locator('.glossary-item[data-name="point-pli"]');
+  await pointPli311.waitFor();
+  await pointPli311.locator('[data-a1-pli-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-2');
+  await pliTwo311.locator('[data-a1-pli-term="Point de vue"]').click();
+  const perspective311=page.locator('.glossary-item[data-name="point de vue"]');
+  await perspective311.waitFor();
+  for(const id of ['1','2']) assert.equal(await perspective311.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await perspective311.locator('[data-a1-pli-gloss-base]').isVisible());
+  await perspective311.locator('[data-a1-pli-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-2');
+  await pliTwo311.locator('[data-a1-pli-term="Pli"]').click();
+  const pli311=page.locator('.glossary-item[data-name="pli"]');
+  await pli311.waitFor();
+  for(const id of ['1','2']) assert.equal(await pli311.locator('[data-a1-pli-gloss-context="'+id+'"]').count(),1);
+  for(const id of ['5','6']) assert.equal(await pli311.locator('[data-a1-foucault-gloss-context="'+id+'"]').count(),1);
+  await pli311.locator('[data-a1-pli-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-pli-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement plis dans l’âme '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
