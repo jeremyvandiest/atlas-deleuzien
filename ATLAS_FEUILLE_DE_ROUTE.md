@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.304 — Foucault : l’archiviste et l’archive (24 décembre 2026)
+
+- V10.303 fusionnée (PR #237, aa28ebadea20bf486fb4b76e3a5b7a0b59414e19), quatre contrôles réussis ; la rénovation de Cinéma est clôturée.
+- Source primaire : Gilles Deleuze, Foucault, Minuit, 1986, PDF du projet (scan deux pages par feuillet, 71 feuillets). Sommaire vérifié visuellement au feuillet 71 ; le chapitre « Un nouvel archiviste » a été relu sur les pages imprimées 11–30 (feuillets PDF 5–15). Le guide LOCK historique et son ordre thématique sont préservés.
+- Nouvelle carte-mère : deux parties, cinq chapitres et une annexe, dans l’ordre exact du livre. Entrée novice puis lecture dirigée : 30 repères argumentatifs avec pages imprimées, 8 ateliers corrigés, 3 tableaux de chapitre, 15 raccords réciproques, 20 contextes de glossaire et 8 nouvelles notices. Distinction énoncé/phrase/proposition, rareté et régularité, trois espaces, corpus, multiplicités, savoir/seuils et mutation. Les exercices sont des constructions pédagogiques Atlas.
+- 1/6 ensembles approfondis, hors avant-propos. Simulations locales : 160 routes sans erreur (audit DOM exclu de la simulation), guide historique inchangé hors ancrage, seuls les 15 dossiers raccordés changent par ajout réciproque, 20 contextes de glossaire présents. Tests navigateur et fusion à confirmer. Prochaine lecture : « Un nouveau cartographe », p. 31–51.
+
 ## V10.303 — Cinéma : harmonisation de la lecture intégrale (24 décembre 2026)
 
 - V10.302 fusionnée, quatre contrôles navigateur réussis (PR #236, 6013701c4f50db645baef1c2e1843a6663b27760). La lecture couvre les deux volumes, 22/22 chapitres.
