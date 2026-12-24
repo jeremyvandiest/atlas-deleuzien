@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.313 — Le Pli : raison suffisante et les quatre modes d’inclusion (24 décembre 2026)
+
+- V10.312 validée 4/4 et fusionnée (PR #246, 7f81d395f133f9bea899763b4f7f485087908c66). Première partie approfondie.
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « Raison suffisante », p. 55–78 (indices PDF 26–38, premier feuillet = 0), relu visuellement ; début du chapitre V vérifié p. 79. Tableau de la p. 77 reconstruit en formulation pédagogique originale, sans reproduire littéralement le tableau du livre.
+- Chapitre IV : 60 repères, 17 ateliers corrigés, 6 tableaux de chapitre, 28 raccords réciproques, 47 contextes de glossaire et 21 nouvelles notices. Raison et cause ; prédicat-événement ; définitions réelles et antécédence ; Identiques, Définissables, Conditionnables et Individus ; quatre inclusions, quatre ordres d’infini et principes ; combinatoire et caractéristique ; requisits, problèmes et rapports différentiels ; indiscernables et continuation des séries ; double antécédence du monde et de la monade ; logique des manières et cinq critères de la substance ; petites perceptions et le jeu des principes. L’analyse des prédicats et des infinis est explicitement distinguée d’une preuve mathématique moderne ou d’une validation de la preuve ontologique. Les exercices et confrontations sont des reconstructions pédagogiques.
+- Cumul : 4/9 chapitres approfondis, 185 repères, 52 ateliers, 20 tableaux de chapitre (+ carte-mère), 98 raccords vers 45 dossiers distincts, 150 contextes pour 106 notions, 50 nouvelles notices. 160 routes simulées sans régression non prévue ; guide LOCK historique et contextes précédents conservés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : chapitre V « Incompossibilité, individualité, liberté », p. 79–102.
+
 ## V10.312 — Le Pli : qu’est-ce qui est baroque ? (24 décembre 2026)
 
 - V10.311 validée 4/4 et fusionnée (PR #245, 85299c57d3638fb42ba426ec96368e7d623667be).
