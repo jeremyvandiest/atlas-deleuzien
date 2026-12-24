@@ -724,7 +724,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | L’Anti-Œdipe | `work-ao` | V10.263 validée 30/32 ; V10.264a 31/32 en validation ; V10.265 candidate 32/32, 1 104 repères cumulés et guide historique préservé ; navigateur, fusion et harmonisation finale à confirmer |
 | Kafka. Pour une littérature mineure | `work-kafka` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
-| Francis Bacon. Logique de la sensation | `work-bacon` | V10.293 candidate : carte des 17 chapitres, 6/17 approfondis, 40 repères ; tests et fusion à confirmer |
+| Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 : 17/17 chapitres approfondis, 139 repères, 44 ateliers, 17 tableaux ; V10.295 : six parcours, harmonisation locale, dix distinctions transversales ; tests/fusion et collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
@@ -743,7 +743,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Henri Bergson | `author-bergson` | À relire ; acquis historiques conservés |
 | Marcel Proust | `author-proust` | V10.245 candidate : accès thématique, précision du commentaire deleuzien et raccords réciproques ; tests à confirmer |
 | Franz Kafka | `author-kafka` | À relire ; acquis historiques conservés |
-| Francis Bacon | `author-bacon` | À relire ; acquis historiques conservés |
+| Francis Bacon | `author-bacon` | Raccords de chapitre V10.293–294 et confrontation ciblée V10.295 ; acquis historiques conservés, contrôle exhaustif documentaire ouvert |
 | Alfred Hitchcock | `author-hitchcock` | À relire ; acquis historiques conservés |
 | Sergueï Eisenstein | `author-eisenstein` | À relire ; acquis historiques conservés |
 | Orson Welles | `author-welles` | À relire ; acquis historiques conservés |
