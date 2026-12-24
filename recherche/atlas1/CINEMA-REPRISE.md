@@ -1,5 +1,13 @@
 # Atlas 1 — Cinéma 1 et Cinéma 2 : registre de reprise
 
+## V10.301 — Cinéma 2 : pensée, corps, cerveau et politique (24 décembre 2026)
+
+- V10.300 fusionnée, quatre contrôles navigateur réussis (PR #234, e70b0e308019b8fce7314c415b8f896eb3aaaf3c).
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas : VII–VIII, PDF 233–333 (chapitres et notes). Repères référencés par section et pages PDF, exemples et ateliers originaux. 54 repères, 12 ateliers corrigés, 2 tableaux, 26 raccords réciproques vers 22 dossiers, 28 contextes pour 27 notions dont 14 nouvelles entrées. Total : 20/22 chapitres (12/12 + 8/10), 344 repères, 89 ateliers, 20 tableaux, 164 raccords vers 51 dossiers, 190 contextes pour 137 notions.
+- VII : automate spirituel, choc et montage-pensée, Eisenstein et la crise de l'image classique, impouvoir avec Artaud, croyance au monde, choix, théorèmes et problèmes, interstice, séries et disjonctions chez Godard. Distinguer le choc de l'effectivité de penser et le travail théâtral d'Artaud de la reconstruction cinématographique deleuzienne.
+- VIII : corps quotidien et cérémoniel, gestus, Cassavetes, Akerman, Garrel et Doillon ; temps incorporé, cerveau-monde et affects (Antonioni, Kubrick, Resnais), coupure irrationnelle et réenchaînement ; cinéma politique, peuple qui manque, fabulation, intercesseurs. Distinguer gestus social brechtien et extension cinématographique, modèle esthétique du cerveau et neurosciences, création collective et falsification des faits. Les raccords Artaud dans Atlas 1 éclairent Atlas 3 sans modifier ses dossiers.
+- Simulation des 160 routes sans différence du contenu historique ; anciens repères, définitions générales et contextes par volume conservés ; nouveaux raccords et contextes réciproques contrôlés. Tests de navigateur étendus, cache renouvelé. Tests navigateur, fusion V10.301, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : IX–X, puis audit transversal des deux volumes.
+
 ## V10.300 — Cinéma 2 : cristaux, ordres du temps et puissances du faux (24 décembre 2026)
 
 - V10.299 fusionnée, quatre contrôles navigateur réussis (PR #233, f14e2d4028c5b5732a0bd09882dd069de7c0b2b8).
@@ -62,10 +70,10 @@
 | 1. Au-delà de l’image-mouvement | Que voit et entend un personnage qui ne peut plus prolonger la situation dans une action adéquate ? | 6–40 | 7 | V10.299 fusionnée |
 | 2. Récapitulation des images et des signes | Comment repenser une sémiotique cinématographique et l’autonomie du temps ? | 41–68 | 38 | V10.299 fusionnée |
 | 3. Du souvenir aux rêves | Pourquoi les circuits du souvenir et du rêve ne suffisent-ils pas encore à présenter le temps direct ? | 69–103 | 62 | V10.299 fusionnée |
-| 4. Les cristaux de temps | Comment l’actuel et son virtuel contemporain deviennent-ils indiscernables sans se confondre ? | 104–146 | 92 | V10.300 candidate |
-| 5. Pointes de présent et nappes de passé | Comment l’image présente-t-elle la coexistence et les bifurcations temporelles ? | 147–188 | 129 | V10.300 candidate |
-| 6. Les puissances du faux | Comment un récit peut-il produire du devenir sans se régler sur un modèle de vérité unique ? | 189–232 | 165 | V10.300 candidate |
-| 7. La pensée et le cinéma | Comment l’image confronte-t-elle la pensée à son impuissance, à ses problèmes et à son dehors ? | 233–281 | 203 | Prévu |
-| 8. Cinéma, corps et cerveau, pensée | Comment les attitudes corporelles, les connexions cérébrales et la fabulation composent-elles une pensée ? | 282–333 | 246 | Prévu |
+| 4. Les cristaux de temps | Comment l’actuel et son virtuel contemporain deviennent-ils indiscernables sans se confondre ? | 104–146 | 92 | V10.300 fusionnée |
+| 5. Pointes de présent et nappes de passé | Comment l’image présente-t-elle la coexistence et les bifurcations temporelles ? | 147–188 | 129 | V10.300 fusionnée |
+| 6. Les puissances du faux | Comment un récit peut-il produire du devenir sans se régler sur un modèle de vérité unique ? | 189–232 | 165 | V10.300 fusionnée |
+| 7. La pensée et le cinéma | Comment l’image confronte-t-elle la pensée à son impuissance, à ses problèmes et à son dehors ? | 233–281 | 203 | V10.301 candidate |
+| 8. Cinéma, corps et cerveau, pensée | Comment les attitudes corporelles, les connexions cérébrales et la fabulation composent-elles une pensée ? | 282–333 | 246 | V10.301 candidate |
 | 9. Les composantes de l’image | Comment le sonore et le visuel acquièrent-ils des rapports autonomes et une nouvelle lisibilité ? | 334–390 | 292 | Prévu |
 | 10. Conclusions | Quels signes permettent de récapituler le système et quelle est la fonction de la théorie ? | 391–419 | 342 | Prévu |
