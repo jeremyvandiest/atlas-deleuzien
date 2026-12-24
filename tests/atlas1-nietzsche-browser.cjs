@@ -7264,6 +7264,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Cinéma '+width);
   }
 
+  // V10.304 — Foucault : ordre du livre, archive, trois espaces, raccords et glossaire.
+  await page.setViewportSize({width:1280,height:900});
+  await page.evaluate(()=>go('work-foucault'));
+  const foucaultAgenda304=page.locator('[data-a1-foucault-agenda]');
+  await foucaultAgenda304.waitFor();
+  assert.equal(await foucaultAgenda304.locator('tbody tr').count(),6);
+  assert.match(await foucaultAgenda304.locator('[data-a1-foucault-progress]').textContent(),/1\/6.*30 repères.*8 ateliers.*3 tableaux/);
+  assert.equal(await page.locator('#a1-foucault-history').count(),1);
+  await foucaultAgenda304.locator('[data-a1-foucault-focus="a1-foucault-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
+  const foucaultOne304=page.locator('#a1-foucault-depth-1');
+  assert.equal(await foucaultOne304.locator('[data-a1-foucault-unit]').count(),30);
+  assert.equal(await foucaultOne304.locator('[data-a1-foucault-lab]').count(),8);
+  assert.equal(await foucaultOne304.locator('[data-a1-lds-depth-table]').count(),3);
+  assert.equal(await foucaultOne304.locator('[data-a1-foucault-term]').count(),20);
+  assert.equal(await foucaultOne304.locator('[data-a1-foucault-entry]').count(),1);
+  await foucaultOne304.locator('[data-a1-foucault-lab] summary').last().click();
+  assert.ok(await foucaultOne304.locator('[data-a1-foucault-lab]').last().locator('p').last().isVisible());
+  await foucaultOne304.locator('[data-a1-foucault-dest="work-foucault-archeologie"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-back-1-work-foucault-archeologie');
+  await page.locator('#a1-foucault-back-1-work-foucault-archeologie button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
+  await foucaultOne304.locator('[data-a1-foucault-term="Énoncé"]').click();
+  const enonce304=page.locator('.glossary-item[data-name="enonce"]');
+  await enonce304.waitFor();
+  await enonce304.locator('[data-a1-foucault-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
+  await foucaultOne304.locator('[data-a1-foucault-term="Espace corrélatif"]').click();
+  const correlatif304=page.locator('.glossary-item[data-name="espace correlatif"]');
+  await correlatif304.waitFor();
+  await correlatif304.locator('[data-a1-foucault-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Foucault '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
