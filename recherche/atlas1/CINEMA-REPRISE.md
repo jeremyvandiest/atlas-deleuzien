@@ -1,5 +1,12 @@
 # Atlas 1 — Cinéma 1 et Cinéma 2 : registre de reprise
 
+## V10.300 — Cinéma 2 : cristaux, ordres du temps et puissances du faux (24 décembre 2026)
+
+- V10.299 fusionnée, quatre contrôles navigateur réussis (PR #233, f14e2d4028c5b5732a0bd09882dd069de7c0b2b8).
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas : IV–VI, PDF 104–232. Références de section et de pages dans les repères, exemples pédagogiques originaux. 64 repères, 15 ateliers, 3 tableaux, 30 raccords réciproques vers 20 dossiers, 36 contextes pour 35 notions dont 14 nouvelles entrées. Total : 18/22 chapitres (12/12 + 6/10), 290 repères, 77 ateliers, 18 tableaux, 138 raccords vers 45 dossiers, 162 contextes pour 115 notions.
+- IV : petit circuit actuel/virtuel, trois figures structurales et quatre états du cristal, scission du temps, face économique et son, contemporanéité du passé. V : nappes/aspects et pointes/accents, Welles et Resnais, mémoire-monde et transversales ; distinguer les nappes de la succession chronologique et des images-souvenirs. VI : description, narration et récit, incompossibilité, Nietzsche et Welles, évaluation immanente, fabulation, série du devenir. Le faux créateur est distinct du relativisme factuel, et la critique du jugement ne dispense pas de l'évaluation.
+- Simulations sur 160 routes, conservation des repères historiques et définitions générales, conservation des contextes par volume, navigation et tests de glossaire étendus, cache renouvelé. Tests navigateur, fusion V10.300, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : VII–VIII (pensée, corps, cerveau, pensée).
+
 ## V10.299 — Cinéma 2 : au-delà du mouvement, signes et circuits (24 décembre 2026)
 
 - V10.298 fusionnée, quatre contrôles navigateur réussis (PR #232, 3cb149a8bdc667c6c0adf439649b718785be5024). Premier volume intégralement commenté : 12/12 chapitres.
@@ -52,12 +59,12 @@
 
 | Chapitre | Problème | Pages PDF (édition électronique) | Ouverture de chapitre papier | État |
 |---|---|---|---|---|
-| 1. Au-delà de l’image-mouvement | Que voit et entend un personnage qui ne peut plus prolonger la situation dans une action adéquate ? | 6–40 | 7 | V10.299 candidate |
-| 2. Récapitulation des images et des signes | Comment repenser une sémiotique cinématographique et l’autonomie du temps ? | 41–68 | 38 | V10.299 candidate |
-| 3. Du souvenir aux rêves | Pourquoi les circuits du souvenir et du rêve ne suffisent-ils pas encore à présenter le temps direct ? | 69–103 | 62 | V10.299 candidate |
-| 4. Les cristaux de temps | Comment l’actuel et son virtuel contemporain deviennent-ils indiscernables sans se confondre ? | 104–146 | 92 | Prévu |
-| 5. Pointes de présent et nappes de passé | Comment l’image présente-t-elle la coexistence et les bifurcations temporelles ? | 147–188 | 129 | Prévu |
-| 6. Les puissances du faux | Comment un récit peut-il produire du devenir sans se régler sur un modèle de vérité unique ? | 189–232 | 165 | Prévu |
+| 1. Au-delà de l’image-mouvement | Que voit et entend un personnage qui ne peut plus prolonger la situation dans une action adéquate ? | 6–40 | 7 | V10.299 fusionnée |
+| 2. Récapitulation des images et des signes | Comment repenser une sémiotique cinématographique et l’autonomie du temps ? | 41–68 | 38 | V10.299 fusionnée |
+| 3. Du souvenir aux rêves | Pourquoi les circuits du souvenir et du rêve ne suffisent-ils pas encore à présenter le temps direct ? | 69–103 | 62 | V10.299 fusionnée |
+| 4. Les cristaux de temps | Comment l’actuel et son virtuel contemporain deviennent-ils indiscernables sans se confondre ? | 104–146 | 92 | V10.300 candidate |
+| 5. Pointes de présent et nappes de passé | Comment l’image présente-t-elle la coexistence et les bifurcations temporelles ? | 147–188 | 129 | V10.300 candidate |
+| 6. Les puissances du faux | Comment un récit peut-il produire du devenir sans se régler sur un modèle de vérité unique ? | 189–232 | 165 | V10.300 candidate |
 | 7. La pensée et le cinéma | Comment l’image confronte-t-elle la pensée à son impuissance, à ses problèmes et à son dehors ? | 233–281 | 203 | Prévu |
 | 8. Cinéma, corps et cerveau, pensée | Comment les attitudes corporelles, les connexions cérébrales et la fabulation composent-elles une pensée ? | 282–333 | 246 | Prévu |
 | 9. Les composantes de l’image | Comment le sonore et le visuel acquièrent-ils des rapports autonomes et une nouvelle lisibilité ? | 334–390 | 292 | Prévu |
