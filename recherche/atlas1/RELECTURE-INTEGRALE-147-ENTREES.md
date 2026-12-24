@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.299 — Cinéma 2 : au-delà du mouvement, signes et circuits (24 décembre 2026)
+
+- V10.298 fusionnée, quatre contrôles navigateur réussis (PR #232, 3cb149a8bdc667c6c0adf439649b718785be5024). Premier volume intégralement commenté : 12/12 chapitres.
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas (434 pages, ISBN 9782707330307) : chapitres I–III, PDF 6–103, avec distinction des pages papier et PDF. 55 repères, 15 ateliers originaux corrigés, 3 tableaux, 25 raccords réciproques vers 16 dossiers, 36 contextes pour 35 notions, 15 nouvelles entrées. Total : 15/22 chapitres (12/12 + 3/10), 226 repères, 62 ateliers, 15 tableaux, 108 raccords vers 38 dossiers, 126 contextes pour 86 notions.
+- I : opsigne, sonsigne, tactisigne, voyance, Ozu, nature morte, cliché et triple renversement du temps, de la lecture et de la pensée. II : critique de la priorité linguistique, matière signalétique, reprise de Peirce, six variétés de l'image-mouvement et reformulation de la taxinomie (synsigne/indice et empreinte), temps direct, mouvement aberrant et nouvelle fonction du montage. III : reconnaissance habituelle/attentive, souvenir pur et image-souvenir, bifurcation, image-rêve, rêve impliqué et mouvement de monde ; distinction des grands circuits et du cristal à venir.
+- Introduction des références propres aux définitions de Cinéma 2 ; les définitions historiques et les contextes de Cinéma 1 restent conservés. Extension des tests de navigation entre volumes, des contextes par volume, des raccords réciproques et du cache. Tests navigateur, fusion V10.299, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : IV–VI (cristaux, nappes de passé et pointes de présent, puissances du faux).
+
 ## V10.298 — Cinéma 1 : action, figures et crise (24 décembre 2026)
 
 - V10.297 fusionnée, quatre contrôles navigateur réussis (PR #231, 9639374433276f238cdcfd5e348080e01a7fa9f9).
@@ -750,7 +757,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | V10.298 candidate : premier volume intégralement approfondi sur PDF source, 12/22 chapitres, 171 repères ; tests et fusion à confirmer |
+| Cinéma | `work-cinema` | V10.299 candidate : I–XII du premier volume et I–III du second, 15/22 chapitres, 226 repères ; tests et fusion à confirmer |
 | Foucault | `work-foucault` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Le Pli. Leibniz et le Baroque | `work-pli` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
