@@ -1,5 +1,12 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.300 — Cinéma 2 : cristaux, ordres du temps et puissances du faux (24 décembre 2026)
+
+- V10.299 fusionnée, quatre contrôles navigateur réussis (PR #233, f14e2d4028c5b5732a0bd09882dd069de7c0b2b8).
+- Lecture suivie directe de L’Image-temps, édition électronique Minuit 2013 de la bibliothèque Atlas : IV–VI, PDF 104–232. Références de section et de pages dans les repères, exemples pédagogiques originaux. 64 repères, 15 ateliers, 3 tableaux, 30 raccords réciproques vers 20 dossiers, 36 contextes pour 35 notions dont 14 nouvelles entrées. Total : 18/22 chapitres (12/12 + 6/10), 290 repères, 77 ateliers, 18 tableaux, 138 raccords vers 45 dossiers, 162 contextes pour 115 notions.
+- IV : petit circuit actuel/virtuel, trois figures structurales et quatre états du cristal, scission du temps, face économique et son, contemporanéité du passé. V : nappes/aspects et pointes/accents, Welles et Resnais, mémoire-monde et transversales ; distinguer les nappes de la succession chronologique et des images-souvenirs. VI : description, narration et récit, incompossibilité, Nietzsche et Welles, évaluation immanente, fabulation, série du devenir. Le faux créateur est distinct du relativisme factuel, et la critique du jugement ne dispense pas de l'évaluation.
+- Simulations sur 160 routes, conservation des repères historiques et définitions générales, conservation des contextes par volume, navigation et tests de glossaire étendus, cache renouvelé. Tests navigateur, fusion V10.300, collation visuelle exhaustive du PDF et visionnage des films restent à confirmer. Prochaine étape : VII–VIII (pensée, corps, cerveau, pensée).
+
 ## V10.299 — Cinéma 2 : au-delà du mouvement, signes et circuits (24 décembre 2026)
 
 - V10.298 fusionnée, quatre contrôles navigateur réussis (PR #232, 3cb149a8bdc667c6c0adf439649b718785be5024). Premier volume intégralement commenté : 12/12 chapitres.
