@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.317 — Le Pli : les deux étages (24 décembre 2026)
+
+- V10.316 validée 4/4 et fusionnée (PR #250, e399ff1d8953d83c2d4d0ada68929c823e3352de).
+- Source : Gilles Deleuze, Le Pli. Leibniz et le Baroque, Minuit, 1988, PDF du projet, « Les deux étages », p. 133–163 (indices PDF 65–80, premier feuillet = 0), lecture du scan et consultation visuelle des feuillets ; début du chapitre IX vérifié p. 164. Figures p. 140 et 150, cycle p. 152 : reconstructions pédagogiques textuelles distinctes des originaux.
+- Chapitre VIII : 90 repères, 22 ateliers corrigés, 9 tableaux de chapitre, 35 raccords réciproques, 61 contextes et 31 nouvelles notices. Distributif et collectif, deux causalités et deux calculs, Ruyer et Lautman, figures et formes vraies, actualisation distributive et réalisation par ressemblance, Eventum tantum, harmonie et union, Husserl, Tarde et les appartenances inverses, vinculum, sujet d’adhésion, écho et cycle, foules et agrégats, trois statuts des monades et deux classifications distinctes, forces primitives et dérivatives, projection et réquisition, action idéale et entre-pli. Distinctions internes à la reconstruction de Deleuze ; références mathématiques, biologiques, littéraires et politiques contextualisées, sans assimilation à des résultats contemporains ou recommandations de domination.
+- Cumul : 8/9 chapitres approfondis, 457 repères, 122 ateliers, 47 tableaux de chapitre (+ carte-mère), 209 raccords vers 60 dossiers distincts, 335 contextes pour 213 notions, 129 nouvelles notices. 160 routes simulées sans régression non prévue (DOM minimal, auto-liens textuels non exercés) ; guide LOCK historique et contextes précédents conservés. Tests navigateur et fusion à confirmer.
+- Prochaine lecture : chapitre IX « La nouvelle harmonie », p. 164 et suivantes, puis harmonisation transversale finale.
+
 ## V10.316 — Le Pli : la perception dans les plis (24 décembre 2026)
 
 - V10.315 validée 4/4 et fusionnée (PR #249, a15b44267262fbf4ece400bfa8f3c8c247ff2f3a).
