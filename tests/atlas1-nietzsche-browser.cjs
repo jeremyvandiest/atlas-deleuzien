@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/2\/18 ensembles.*1\/17 chapitres.*48 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/3\/18 ensembles.*2\/17 chapitres.*121 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8272,13 +8272,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await ccOne330.locator('[data-a1-cc-term="Petite santé (CC)"]').click();
   const ccHealth330=page.locator('.glossary-item[data-name="petite sante (cc)"]');
   await ccHealth330.waitFor();
-  assert.equal(await ccHealth330.locator('[data-a1-cc-gloss-context]').count(),2);
+  assert.equal(await ccHealth330.locator('[data-a1-cc-gloss-context]').count(),3);
   assert.ok(await ccHealth330.locator('[data-a1-cc-gloss-context="1"]').isVisible());
   await ccHealth330.locator('[data-a1-cc-gloss-context="1"] button').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-1');
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Critique et clinique '+width);
+  }
+
+
+  // V10.331 — Wolfson : procédés, écarts, quatre équations, vie/savoir.
+  await ccOne330.locator('[data-a1-cc-focus="a1-cc-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-2');
+  const ccTwo331=page.locator('#a1-cc-depth-2');
+  assert.equal(await ccTwo331.locator('[data-a1-cc-unit]').count(),73);
+  assert.equal(await ccTwo331.locator('[data-a1-cc-lab]').count(),20);
+  assert.equal(await ccTwo331.locator('[data-a1-lds-depth-table]').count(),11);
+  assert.equal(await ccTwo331.locator('[data-a1-cc-term]').count(),40);
+  assert.equal(await ccTwo331.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),36);
+  const equations331=ccTwo331.locator('[data-a1-lds-depth-table]').filter({has:page.getByRole('heading',{name:'Les quatre équations : reconstruction de leur fonction',exact:true})});
+  assert.equal(await equations331.locator('tbody tr').count(),4);
+  assert.deepEqual(await equations331.locator('tbody th').allTextContents(),['26','28','29','31']);
+  await ccTwo331.locator('[data-a1-cc-lab] summary').nth(17).click();
+  assert.ok(await ccTwo331.locator('[data-a1-cc-lab]').nth(17).locator('p').last().isVisible());
+  for(const slug of ['author-wolfson','author-artaud','work-ao']){
+    await ccTwo331.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-2-'+s,slug);
+    await page.locator('#a1-cc-back-2-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-2');
+  }
+  await ccTwo331.locator('[data-a1-cc-term="Procédé linguistique (CC)"]').click();
+  const ccProcedure331=page.locator('.glossary-item[data-name="procede linguistique (cc)"]');
+  await ccProcedure331.waitFor();
+  assert.ok(await ccProcedure331.locator('[data-a1-cc-gloss-context="2"]').isVisible());
+  await ccProcedure331.locator('[data-a1-cc-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Wolfson '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
