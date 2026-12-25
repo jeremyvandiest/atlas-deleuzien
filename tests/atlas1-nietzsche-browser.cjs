@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/1\/9 ensembles approfondis · 0\/7 chapitres · 45 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/2\/9 ensembles approfondis · 1\/7 chapitres · 111 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -7898,6 +7898,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement introduction QLP '+width);
+  }
+
+
+  // V10.321 — chapitre I : Autrui, cogito, Platon et Kant, 66 repères.
+  await intro320.locator('[data-a1-qlp-focus="a1-qlp-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-1');
+  const qlpOne321=page.locator('#a1-qlp-depth-1');
+  assert.equal(await qlpOne321.locator('[data-a1-qlp-unit]').count(),66);
+  assert.equal(await qlpOne321.locator('[data-a1-qlp-lab]').count(),13);
+  assert.equal(await qlpOne321.locator('[data-a1-lds-depth-table]').count(),9);
+  assert.equal(await qlpOne321.locator('[data-a1-qlp-term]').count(),47);
+  assert.equal(await qlpOne321.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),28);
+  assert.match(await qlpOne321.locator('[data-a1-lds-depth-table]').nth(6).innerText(),/Déterminabilité de l’existence/);
+  await qlpOne321.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpOne321.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  await qlpOne321.locator('[data-a1-qlp-dest="author-descartes"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-back-1-author-descartes');
+  await page.locator('#a1-qlp-back-1-author-descartes button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-1');
+  await qlpOne321.locator('[data-a1-qlp-term="Endo-consistance (QLP)"]').click();
+  const endo321=page.locator('.glossary-item[data-name="endo-consistance (qlp)"]');
+  await endo321.waitFor();
+  assert.ok(await endo321.locator('[data-a1-qlp-gloss-context="1"]').isVisible());
+  await endo321.locator('[data-a1-qlp-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-1');
+  await qlpOne321.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="0"]').count(),1);
+  assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="1"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre I QLP '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
