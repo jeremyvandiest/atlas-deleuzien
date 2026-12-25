@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.323 — Qu’est-ce que la philosophie ? : chapitre III, Les personnages conceptuels (25 décembre 2026)
+
+- V10.321 validée 4/4 et fusionnée (PR #255, fe68126ee35209125eaf6361604c39d60ca6ea18). V10.322 (PR #256, 57d2d8ac009ca5f411ff47b02a6bf5f037992825) : 3/4 workflows réussis au dernier contrôle ; dernier test Atlas 1 en cours. V10.323 construite sur cette dernière version ; fusion dans l’ordre des validations.
+- Source : Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit 1991, exemplaire du projet. Chapitre III, p. 60–81 (indices PDF 29–39, premier feuillet = 0), lecture du scan et OCR de travail (p. 65–81) ; contrôle visuel intégral de ces dernières pages encore à compléter.
+- 86 repères argumentatifs avec références de pages, 16 ateliers corrigés, 9 tableaux, 41 raccords réciproques, 59 contextes et 16 nouvelles notices. Idiot, intercesseurs, figures artistiques et types psychosociaux, mouvements territoriaux, cinq familles de traits, critères immanents, conversion empiriste, double intervention du personnage, coadaptation et goût, problème philosophique et réactivation.
+- Total : 4/9 ensembles, 3/7 chapitres, 287 repères, 56 ateliers, 34 tableaux, 135 raccords de lecture, 200 contextes (occurrences par ensemble), 61 nouvelles notices. 160 routes simulées sans régression de contenu et contextes historiques préservés (hors liaison automatique DOM).
+- Tests navigateur des raccords réciproques, du glossaire à quatre contextes, des tableaux et des quatre largeurs ajoutés. V10.323 candidate, tests et fusion à confirmer. Prochaine étape : chapitre IV, Géophilosophie.
+
 ## V10.322 — Qu’est-ce que la philosophie ? : chapitre II, Le plan d’immanence (25 décembre 2026)
 
 - Reprise sur le commit V10.321 de la PR #255 (b5c8c5eaa73d26f8455047acaafb9006b990d9c2) ; 3/4 workflows réussis au moment du contrôle, dernier test Atlas 1 en cours. Ne pas fusionner V10.322 avant la validation de la précédente.
