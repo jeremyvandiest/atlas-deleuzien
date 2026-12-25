@@ -1,5 +1,24 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.339 — Critique et clinique : chapitre XII, Mystère d'Ariane selon Nietzsche (25 décembre 2026)
+
+- V10.337 : PR #271 validée 4/4 et fusionnée sur main (f3cc40bf6eb763671ff2c490a7689b3e64a2e907). V10.338 PR #272 réorientée vers main, commit de relance 53a7fe209bfe19569fb1f926cef96f7f09139948 ; trois workflows Atlas 3 réussis, Atlas 1 en cours lors de la rédaction. Validation finale et fusion de V10.338 à confirmer.
+- Source primaire : Gilles Deleuze, Critique et clinique, Minuit 1993, édition électronique 2013 (ISBN 9782707330383), PDF de 217 pages du projet. Chapitre XII p. PDF 141–151, texte jusqu'au début de p. 150 puis 17 notes. Lecture intégrale du texte et des notes extraits ; collation visuelle ligne par ligne et lecture intégrale indépendante de toutes les œuvres citées non certifiées.
+- Chapitre XII : 48 repères, 19 ateliers, 9 tableaux, 50 raccords réciproques, 40 contextes, 11 notices nouvelles. Carte-mère : méthode généalogique et question qui ?, figures de Thésée et de l'homme supérieur, critique de l'affirmation-fardeau, distinction qualité de la force / qualité du vouloir de puissance ; alliance réactive et transmutation d'Ariane ; Dionysos, devenir-actif et double affirmation ; déplacement du labyrinthe moral vers le labyrinthe sonore, écoute, petites et grande ritournelles ; faussaire, modèle, métamorphose artistique ; retour sélectif et surhomme dans la lecture de Deleuze. Confrontation au texte de Nietzsche et à d'autres lectures du retour ; distinctions entre le texte, l'interprétation deleuzienne et la reconstruction Atlas. Ni modèle conjugal ni psychologie ni hiérarchie des personnes ; critique des stéréotypes historiques de genre et de nationalité. Le passage tragique du mythe n'est pas une procédure de transformation personnelle. Théorie musicale sans reproduction musicale.
+- Neuf vérifications complémentaires :
+  - Wikisource · Nietzsche, Ainsi parlait Zarathoustra, Des sublimes, p.167 : https://fr.wikisource.org/wiki/Page%3ANietzsche_-_Ainsi_parlait_Zarathoustra_%28trad._Albert%2C_1903%29.djvu/167 — Trad. Henri Albert, 1903 : le sublime, la légèreté et le dépassement du héros.
+  - Wikisource · Des sublimes, p.168 : https://fr.wikisource.org/wiki/Page%3ANietzsche_-_Ainsi_parlait_Zarathoustra_%28trad._Albert%2C_1903%29.djvu/168 — Suite : articulation de la vertu, de la puissance et de la beauté.
+  - Wikisource · Le convalescent : https://fr.wikisource.org/wiki/Ainsi_parlait_Zarathoustra/Troisi%C3%A8me_partie/Le_convalescent — Contrôle du retour des petites choses, du dégoût, du chant des animaux et de la difficulté interprétative.
+  - Wikisource · Les sept sceaux : https://fr.wikisource.org/wiki/Ainsi_parlait_Zarathoustra/Troisi%C3%A8me_partie/Les_sept_sceaux — Contrôle du motif de l'anneau et de l'affirmation.
+  - Wikisource · Le chant de la nuit : https://fr.wikisource.org/wiki/Ainsi_parlait_Zarathoustra/Deuxi%C3%A8me_partie/Le_chant_de_la_nuit — Contexte de la lumière, du don et de la plainte ; aucun emprunt musical.
+  - Wikisource · La salutation : https://fr.wikisource.org/wiki/Ainsi_parlait_Zarathoustra/Quatri%C3%A8me_partie/La_salutation — Contexte des hommes supérieurs et de leur accueil par Zarathoustra.
+  - Wikisource · Klage der Ariadne (édition allemande, 1906) : https://de.wikisource.org/wiki/Klage_der_Ariadne — Contrôle de la figure littéraire et du labyrinthe ; ne pas transformer la plainte en consigne pratique.
+  - Stanford Encyclopedia of Philosophy · Nietzsche's Life and Works : https://plato.stanford.edu/entries/nietzsche-life-works/ — §6 : statut des fragments et de la compilation posthume intitulée La Volonté de puissance.
+  - Cambridge Elements · Nietzsche on the Eternal Recurrence : https://www.cambridge.org/core/elements/abs/nietzsche-on-the-eternal-recurrence/E4C94EE80AF02A4364B1B3C0D6AC3BFD — Confrontation à une autre manière de comprendre le retour des mêmes événements ; ne pas imposer la sélection deleuzienne comme consensus.
+- Cumul : 13/18 ensembles (avant-propos et 12/17 chapitres), 649 repères, 208 ateliers, 101 tableaux, 444 contextes (337 termes distincts), 154 notices nouvelles, 505 raccords (109 dossiers distincts).
+- Simulation : 160 routes sans erreur ; 50 nouveaux retours ; 1049 destinations de navigation contrôlées ; 444 contextes retrouvés. Données précédentes de Critique et clinique et autres régimes notionnels préservés ; aucune divergence après retrait des ajouts attendus. Test navigateur étendu à 4 largeurs, tableaux, correction d'atelier, retours contextuels et glossaire ; syntaxe contrôlée et valeurs attendues de lignes générées à partir des données. CI et fusion V10.339 à confirmer.
+- Suite : chapitre XIII — Bégaya-t-il… (p. PDF 152 et suivantes).
+
 ## V10.338 — Critique et clinique : chapitre XI, Un précurseur méconnu de Heidegger, Alfred Jarry (25 décembre 2026)
 
 - V10.337 PR #271 : sur 279b82d67aa3f463c1e3d979ef97558ae14d1db3, trois workflows réussis ; assertion du tableau de l'archipel échouée sur une différence d'apostrophe droite/typographique (run 51822432078). Correction de l'assertion, sans modification du contenu, sur 14121627229fec45ecb38b7191007b8cb82e5cf6 ; trois tests Atlas 3 réussis, Atlas 1 en cours au moment de ce relevé. V10.338 repose sur cette branche corrigée ; aucune fusion V10.337 ou V10.338 n'est certifiée à ce stade.
@@ -1116,7 +1135,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
 | L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
-| Critique et clinique | `work-cc` | V10.336 fusionnée (PR #270, 4/4) ; V10.337 corrigée (PR #271, nouvelle CI en cours) ; V10.338 candidate dépendante : 12/18 ensembles, 601 repères, 189 ateliers, 92 tableaux, 455 raccords et 404 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
+| Critique et clinique | `work-cc` | V10.337 fusionnée (PR #271, 4/4) ; V10.338 PR #272 en validation sur main ; V10.339 candidate : 13/18 ensembles, 649 repères, 208 ateliers, 101 tableaux, 505 raccords et 444 contextes ; guide historique préservé ; 160 routes simulées ; CI et collation visuelle à confirmer. |
 
 ## Auteurs (107)
 
