@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/5\/18 ensembles.*4\/17 chapitres.*175 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/6\/18 ensembles.*5\/17 chapitres.*231 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8352,6 +8352,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre '+id+' / '+width);
     }
+  }
+
+
+  // V10.333 — les quatre formules kantiennes, distinction des régimes.
+  await page.locator('#a1-cc-depth-4 [data-a1-cc-focus="a1-cc-depth-5"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-5');
+  const ccFive333=page.locator('#a1-cc-depth-5');
+  assert.equal(await ccFive333.locator('[data-a1-cc-unit]').count(),56);
+  assert.equal(await ccFive333.locator('[data-a1-cc-lab]').count(),16);
+  assert.equal(await ccFive333.locator('[data-a1-lds-depth-table]').count(),8);
+  assert.equal(await ccFive333.locator('[data-a1-cc-term]').count(),39);
+  assert.equal(await ccFive333.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),40);
+  assert.equal(await ccFive333.locator('[data-a1-cc-source-check] a').count(),3);
+  assert.deepEqual(await ccFive333.locator('[data-a1-lds-depth-table]').first().locator('tbody th').allTextContents(),['Hamlet · Shakespeare','Rimbaud · Je et Moi','Kafka · La loi','Rimbaud · Les facultés']);
+  assert.equal(await ccFive333.locator('[data-a1-lds-depth-table]').nth(5).locator('tbody tr').count(),3);
+  assert.equal(await ccFive333.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody tr').count(),4);
+  await ccFive333.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccFive333.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-kant','work-kant','route-law','work-dr']){
+    await ccFive333.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-5-'+s,slug);
+    await page.locator('#a1-cc-back-5-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-5');
+  }
+  for(const name of ['Déterminabilité temporelle (CC)','Accord discordant']){
+    await ccFive333.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="5"]').isVisible());
+    await item.locator('[data-a1-cc-gloss-context="5"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-5');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre V / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
