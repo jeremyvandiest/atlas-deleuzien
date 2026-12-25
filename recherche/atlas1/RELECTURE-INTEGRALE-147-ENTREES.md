@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.327 — Qu’est-ce que la philosophie ? : chapitre VII, Percept, affect et concept (25 décembre 2026)
+
+- V10.325 validée 4/4 et fusionnée (PR #259, 600aa669991a1250d0e6fc62e40938189fdce6ba). V10.326 validée 4/4 et fusionnée (PR #260, 5ccbf5faae2402f70888a31f2b1a650b07c4428e). V10.327 construite sur cette dernière version.
+- Source : Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit 1991, exemplaire du projet. Lecture suivie p. 154–188 (indices PDF 76–93, premier feuillet = 0), OCR de travail intégral sur la plage ; contrôle visuel p. 168–169, 174–175, 186–189 ; contrôle visuel exhaustif restant à compléter. Conclusion p. 189.
+- 111 repères argumentatifs avec références de pages, 24 ateliers corrigés, 14 tableaux, 51 raccords réciproques, 84 contextes et 28 nouvelles notices. Conservation de droit et durée de fait ; bloc de sensations ; matériau et style ; vibration, étreinte, distension ; fabulation, devenir non humain et zone de voisinage ; figure et personnage conceptuel ; possible esthétique, chair, maison et cosmos ; territorialisation, contrepoint, ritournelle et décadrage ; composition technique et esthétique ; plan et composé ; indépendance et correspondances des trois pensées.
+- Vérification critique : l'analyse de Merleau-Ponty doit préserver la chair comme élément commun et réversibilité, non comme simple projection subjective (Stanford Encyclopedia of Philosophy : https://plato.stanford.edu/entries/merleau-ponty/). Pour la parade du jardinier dentirostre, la taxonomie moderne Scenopoeetes dentirostris et le comportement de parade sont documentés par BirdLife : https://datazone.birdlife.org/species/factsheet/tooth-billed-bowerbird-scenopoeetes-dentirostris et https://birdlifetownsville.org.au/wp-content/uploads/2019/05/12-08-09-Rainforest-Birds-Lres.pdf#page=26. L'analogie artistique de p. 174 n'établit pas par elle-même une intention esthétique humaine chez l'animal. Le statut autonome des trois modes de pensée est également contextualisé par https://plato.stanford.edu/archives/fall2022/entries/deleuze/.
+- Raccord Atlas 3 : tableau spécifique distinguant entraînement corporel, vécu clinique, démarche d'Artaud (athlétisme affectif, p. 163), composition esthétique et construction conceptuelle. Il s’agit d'une reconstruction pédagogique dans Atlas 1, non d'une révision des dossiers Atlas 3. La maladie, l'épuisement ou la détresse ne constituent pas une condition nécessaire de la création. L'affect esthétique de QLP est distingué de l'affect spinoziste et des affections vécues.
+- Total : 8/9 ensembles, 7/7 chapitres, 713 repères, 138 ateliers, 83 tableaux, 332 raccords de lecture, 494 contextes (occurrences par ensemble), 153 nouvelles notices. 160 routes simulées sans régression de contenu et contextes historiques préservés (hors liaison automatique DOM).
+- Tests navigateur des raccords réciproques, du glossaire à huit contextes, des tableaux des trois pensées et Atlas 3 et des quatre largeurs ajoutés. V10.327 candidate, résultats navigateur et fusion à confirmer. Prochaine étape : conclusion, Du chaos au cerveau, puis harmonisation transversale.
+
 ## V10.326 — Qu’est-ce que la philosophie ? : chapitre VI, Prospects et concepts (25 décembre 2026)
 
 - V10.324 validée 4/4 et fusionnée (PR #258, 1c16a89090bfaffe51cdfa443a420db9767b875a). V10.325 validée 4/4 et fusionnée (PR #259, 600aa669991a1250d0e6fc62e40938189fdce6ba). V10.326 construite sur cette dernière version.
@@ -978,7 +988,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée 4/4 : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; guide LOCK V10.86 préservé |
-| Qu’est-ce que la philosophie ? | `work-qlp` | V10.326 candidate : 7/9 ensembles, 6/7 chapitres ; introduction et I–VI traités p. 7–17, 21–108, 111–153 ; 602 repères, 114 ateliers, 69 tableaux ; V10.325 fusionnée ; guide LOCK V10.86 préservé ; chapitre VII et validation à venir |
+| Qu’est-ce que la philosophie ? | `work-qlp` | V10.327 candidate : 8/9 ensembles, 7/7 chapitres ; introduction et I–VII traités p. 7–17, 21–108, 111–188 ; 713 repères, 138 ateliers, 83 tableaux ; V10.326 fusionnée ; guide LOCK V10.86 préservé ; conclusion et validation à venir |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 

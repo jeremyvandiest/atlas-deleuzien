@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/7\/9 ensembles approfondis · 6\/7 chapitres · 602 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/8\/9 ensembles approfondis · 7\/7 chapitres · 713 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -8121,6 +8121,46 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre VI QLP '+width);
+  }
+
+  // V10.327 — Percept, affect et concept.
+  await qlpSix326.locator('[data-a1-qlp-focus="a1-qlp-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-7');
+  const qlpSeven327=page.locator('#a1-qlp-depth-7');
+  assert.equal(await qlpSeven327.locator('[data-a1-qlp-unit]').count(),111);
+  assert.equal(await qlpSeven327.locator('[data-a1-qlp-lab]').count(),24);
+  assert.equal(await qlpSeven327.locator('[data-a1-lds-depth-table]').count(),14);
+  assert.equal(await qlpSeven327.locator('[data-a1-qlp-term]').count(),84);
+  assert.equal(await qlpSeven327.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),51);
+  const threePens327=qlpSeven327.locator('[data-a1-lds-depth-table]').nth(11);
+  assert.equal(await threePens327.locator('tbody tr').count(),3);
+  assert.match(await threePens327.innerText(),/Créer du fini ouvrant à l’infini/);
+  const atlas3Raccord327=qlpSeven327.locator('[data-a1-lds-depth-table]').nth(13);
+  assert.equal(await atlas3Raccord327.locator('tbody tr').count(),5);
+  assert.match(await atlas3Raccord327.innerText(),/Clinique \/ psychologie/);
+  await qlpSeven327.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpSeven327.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-artaud','author-uexkull','work-bacon','work-mp']){
+    await qlpSeven327.locator('[data-a1-qlp-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-qlp-back-7-'+s,slug);
+    await page.locator('#a1-qlp-back-7-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-7');
+  }
+  await qlpSeven327.locator('[data-a1-qlp-term="Bloc de sensations (QLP)"]').click();
+  const bloc327=page.locator('.glossary-item[data-name="bloc de sensations (qlp)"]');
+  await bloc327.waitFor();
+  assert.ok(await bloc327.locator('[data-a1-qlp-gloss-context="7"]').isVisible());
+  await bloc327.locator('[data-a1-qlp-gloss-context="7"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-7');
+  await qlpSeven327.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  for(const id of ['0','1','2','3','4','5','6','7']) assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="7"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-7');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre VII QLP '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
