@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/10\/18 ensembles.*9\/17 chapitres.*459 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/11\/18 ensembles.*10\/17 chapitres.*551 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8502,6 +8502,42 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre IX / '+width);
+  }
+
+
+  // V10.337 — Bartleby : formule, originaux, archipel et confiance.
+  await page.locator('#a1-cc-depth-9 [data-a1-cc-focus="a1-cc-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-10');
+  const ccTen337=page.locator('#a1-cc-depth-10');
+  assert.equal(await ccTen337.locator('[data-a1-cc-unit]').count(),92);
+  assert.equal(await ccTen337.locator('[data-a1-cc-lab]').count(),28);
+  assert.equal(await ccTen337.locator('[data-a1-lds-depth-table]').count(),12);
+  assert.equal(await ccTen337.locator('[data-a1-cc-term]').count(),55);
+  assert.equal(await ccTen337.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),63);
+  assert.equal(await ccTen337.locator('[data-a1-cc-source-check] a').count(),6);
+  assert.equal(await ccTen337.locator('[data-a1-lds-depth-table]').nth(1).locator('tbody tr').count(),10);
+  assert.deepEqual(await ccTen337.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),['Démon / monomaniaque (typologie littéraire)','Ange / innocent','Témoin / prophète','Cas limite']);
+  assert.deepEqual(await ccTen337.locator('[data-a1-lds-depth-table]').nth(10).locator('tbody th').allTextContents(),['Puzzle','Mur non cimenté','Archipel',"Communauté d'explorateurs",'Limite']);
+  await ccTen337.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccTen337.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-melville','author-hume','work-kafka','work-bacon','transversal-world','interlude-prag']){
+    await ccTen337.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-10-'+s,slug);
+    await page.locator('#a1-cc-back-10-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-10');
+  }
+  for(const name of ['Préférence négative (CC)','Bartleby / formule','Monde en archipel (CC)','Relations extérieures']){
+    await ccTen337.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="10"]').isVisible());
+    if(name==='Relations extérieures')assert.equal(await item.locator('[data-a1-cc-gloss-context="8"]').count(),1);
+    await item.locator('[data-a1-cc-gloss-context="10"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-10');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre X / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
