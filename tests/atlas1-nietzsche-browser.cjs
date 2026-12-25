@@ -8517,7 +8517,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await ccTen337.locator('[data-a1-cc-source-check] a').count(),6);
   assert.equal(await ccTen337.locator('[data-a1-lds-depth-table]').nth(1).locator('tbody tr').count(),10);
   assert.deepEqual(await ccTen337.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),['Démon / monomaniaque (typologie littéraire)','Ange / innocent','Témoin / prophète','Cas limite']);
-  assert.deepEqual(await ccTen337.locator('[data-a1-lds-depth-table]').nth(10).locator('tbody th').allTextContents(),['Puzzle','Mur non cimenté','Archipel','Communauté d’explorateurs','Limite']);
+  assert.deepEqual(await ccTen337.locator('[data-a1-lds-depth-table]').nth(10).locator('tbody th').allTextContents(),['Puzzle','Mur non cimenté','Archipel',"Communauté d'explorateurs",'Limite']);
   await ccTen337.locator('[data-a1-cc-lab] summary').last().click();
   assert.ok(await ccTen337.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
   for(const slug of ['author-melville','author-hume','work-kafka','work-bacon','transversal-world','interlude-prag']){
