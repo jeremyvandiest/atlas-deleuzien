@@ -8205,6 +8205,40 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   assert.match(await qlpEight328.innerText(),/Lecture suivie des neuf ensembles complète/);
 
+
+  // V10.329 — accès transversal, réciprocité et distinctions de régime.
+  await page.evaluate(()=>ldsDepthFocus('work-qlp','a1-qlp-harmony'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-harmony');
+  const harmony329=page.locator('#a1-qlp-harmony');
+  assert.equal(await harmony329.locator('[data-a1-qlp-harm-category]').count(),5);
+  assert.equal(await harmony329.locator('[data-a1-qlp-harm-node]').count(),105);
+  for(const [category,slug] of [['author-','author-worringer'],['work-','work-kafka'],['route-','route-image-thought'],['interlude-','interlude-psy']]){
+    const group=harmony329.locator('[data-a1-qlp-harm-category="'+category+'"]');
+    if(!await group.evaluate(el=>el.open))await group.locator('summary').click();
+    await group.locator('[data-a1-qlp-harm-node="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-qlp-harm-back-'+s,slug);
+    const back=page.locator('#a1-qlp-harm-back-'+slug);
+    assert.ok(await back.isVisible());
+    await back.locator('[data-a1-qlp-harm-focus="a1-qlp-harmony"]').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-harmony');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement harmonisation QLP '+width);
+  }
+  for(const name of ['Affect','Non-philosophie','Chaïde']){
+    await page.evaluate(n=>go('glossary/'+encodeURIComponent(n)),name);
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-qlp-harm-gloss]').isVisible());
+    if(name==='Chaïde'){
+      await item.locator('[data-a1-qlp-harm-gloss] [data-a1-qlp-term="Chaoïde (QLP)"]').click();
+      const canonical=page.locator('.glossary-item[data-name="chaoide (qlp)"]');
+      await canonical.waitFor();
+      assert.ok(await canonical.locator('[data-a1-qlp-harm-gloss]').isVisible());
+    }
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
