@@ -1,5 +1,21 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.337 — Critique et clinique : chapitre X, Bartleby, ou la formule (25 décembre 2026)
+
+- V10.336 validée 4/4 sur 95110f4e58568930e5df9e3845df5922641080eb, PR #270 fusionnée sur main (6a6283ae4f5256186bb7e62b3bd4e5ba5a43c032).
+- Source primaire : Gilles Deleuze, Critique et clinique, Minuit 1993, édition électronique 2013 (ISBN 9782707330383), exemplaire PDF du projet, 217 pages. Chapitre X p. PDF 99–128 (28 pages de texte et 20 notes débutant p. 126). Lecture intégrale du texte et des notes extraits ; pas d'images incorporées sur ces pages. Collation visuelle ligne par ligne et lecture intégrale indépendante de toutes les œuvres citées non certifiées.
+- Chapitre X : 92 repères, 28 ateliers corrigés, 12 tableaux, 63 raccords réciproques, 55 contextes notionnels, 22 notices nouvelles. Parcours : littéralité, construction-limite et segmentation en dix occurrences principales, double effet de la préférence négative, présupposés et actes de parole, langue étrangère intérieure et silence, agencement de l'étude et hypothèse du pacte, trait/zone/fonction, trois types melvilliens, deux natures, deux pôles de la volonté, originaux et composition, critique du paternalisme, alliance, pragmatisme comme archipel et truth/trust, deux horizons révolutionnaires et leurs limites, ambiguïté du Grand Cosmopolite, énonciation collective. Les difficultés tragiques de Bartleby et les catégories psychiatriques historiques ne constituent ni un diagnostic contemporain ni une recommandation de retrait, privation ou mise en danger. Les références aux violences et aux situations sexuelles de fiction ne sont pas des prescriptions. L'universalisme de l'extrait de Redburn est mis en tension avec ses stéréotypes antisémites ; les deux révolutions sont rapprochées par Deleuze, non confondues historiquement. Distinction de la lecture philosophique et des textes de Melville ; raccords transversaux vers Hume, Kafka, Mille Plateaux, Nietzsche, Schopenhauer, Bacon, Cinéma, QLP et Atlas 3.
+- Six vérifications documentaires partielles :
+  - Project Gutenberg · Bartleby, the Scrivener (1853) : https://www.gutenberg.org/files/11231/11231-h/11231-h.htm — Contrôle de plusieurs passages : première réponse, relecture, questions, emplois proposés. Les dix séquences relèvent du découpage de Deleuze.
+  - Project Gutenberg · The Confidence-Man: His Masquerade (1857) : https://www.gutenberg.org/files/21816/21816-h/21816-h.htm — Chapitres XIV (cohérence du personnage et complexité de la vie) et XLIV (original fort, effet sur l'entourage et problème de coexistence) vérifiés sur le texte.
+  - Melville Electronic Library · Moby-Dick, chapitre 26, Knights and Squires : https://melville.electroniclibrary.org/editions/versions-of-moby-dick/26-knights-and-squires — Passage sur la dignité démocratique ; l'édition critique montre des différences entre versions américaine et britannique, notamment les formulations religieuses et politiques.
+  - Project Gutenberg · Thoreau, On the Duty of Civil Disobedience : https://www.gutenberg.org/files/71/old/civil11h.htm — Passage sur l'emprisonnement injuste dans le contexte de la lutte contre l'esclavage ; l'analogie avec Bartleby appartient à Deleuze.
+  - Stanford Encyclopedia of Philosophy · Pragmatism : https://plato.stanford.edu/archives/win2025/entries/pragmatism/ — Contexte de Peirce, James, Royce et Dewey ; le mouvement constitué vers 1870 n'est pas réductible à la proposition littéraire de Melville.
+  - Stanford Encyclopedia of Philosophy · Josiah Royce : https://plato.stanford.edu/entries/royce/ — Contexte du lien entre vérité, communication et communauté ; la comparaison de la note 17 ne fait pas de Royce un simple disciple de Melville.
+- Cumul : 11/18 ensembles (avant-propos et 10/17 chapitres), 551 repères, 169 ateliers, 83 tableaux, 365 contextes (279 termes distincts), 125 notices nouvelles et 404 raccords (98 dossiers distincts).
+- Simulation : 160 routes sans erreur ; 63 nouveaux retours ; 841 destinations de navigation contrôlées ; 365 contextes du glossaire retrouvés ; données précédentes de Critique et clinique et Qu'est-ce que la philosophie ? identiques, aucun changement des autres régimes notionnels. Comparaison des routes après retrait des ajouts attendus : aucune divergence. Test navigateur étendu (4 largeurs, retours contextuels, tableaux, correction d'atelier), syntaxe contrôlée ; exécution CI et fusion V10.337 à confirmer.
+- Suite : chapitre XI — Un précurseur méconnu de Heidegger, Alfred Jarry (p. PDF 129 et suivantes).
+
 ## V10.336 — Critique et clinique : chapitre IX, Ce que les enfants disent (25 décembre 2026)
 
 - V10.335 validée 4/4 sur b595de12d45e96668134b8a0dd489d779d466915, PR #269 fusionnée sur main (8822e2e0d59501029af98afa845835adf38b08fd).
@@ -1085,7 +1101,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
 | L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
-| Critique et clinique | `work-cc` | V10.335 fusionnée (PR #269, 4/4) ; V10.336 candidate : 10/18 ensembles, 459 repères, 141 ateliers, 71 tableaux, 341 raccords et 310 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
+| Critique et clinique | `work-cc` | V10.336 fusionnée (PR #270, 4/4) ; V10.337 candidate : 11/18 ensembles, 551 repères, 169 ateliers, 83 tableaux, 404 raccords et 365 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
 
 ## Auteurs (107)
 
