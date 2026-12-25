@@ -7860,6 +7860,46 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement synthèse Le Pli '+width);
   }
 
+
+  // V10.320 — ouverture QLP : carte-mère, source et introduction.
+  await page.evaluate(()=>go('work-qlp'));
+  const agenda320=page.locator('[data-a1-qlp-agenda]');
+  await agenda320.waitFor();
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/1\/9 ensembles approfondis · 0\/7 chapitres · 45 repères/);
+  assert.equal(await agenda320.locator('tbody tr').count(),9);
+  await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
+  await agenda320.locator('[data-a1-qlp-focus="a1-qlp-depth-0"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-0');
+  const intro320=page.locator('#a1-qlp-depth-0');
+  assert.equal(await intro320.locator('[data-a1-qlp-unit]').count(),45);
+  assert.equal(await intro320.locator('[data-a1-qlp-lab]').count(),10);
+  assert.equal(await intro320.locator('[data-a1-lds-depth-table]').count(),6);
+  assert.equal(await intro320.locator('[data-a1-qlp-term]').count(),26);
+  assert.equal(await intro320.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),24);
+  await intro320.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await intro320.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  await intro320.locator('[data-a1-qlp-dest="author-blanchot"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-back-0-author-blanchot');
+  await page.locator('#a1-qlp-back-0-author-blanchot button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-0');
+  await intro320.locator('[data-a1-qlp-term="Pédagogie du concept (QLP)"]').click();
+  const pedag320=page.locator('.glossary-item[data-name="pedagogie du concept (qlp)"]');
+  await pedag320.waitFor();
+  assert.equal(await pedag320.locator('[data-a1-qlp-gloss-context="0"]').count(),1);
+  await pedag320.locator('[data-a1-qlp-gloss-context="0"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-0');
+  await intro320.locator('[data-a1-qlp-term="Concept"]').click();
+  const concept320=page.locator('.glossary-item[data-name="concept"]');
+  await concept320.waitFor();
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="0"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-0');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement introduction QLP '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();

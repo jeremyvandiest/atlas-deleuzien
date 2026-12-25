@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.320 — Qu’est-ce que la philosophie ? : carte-mère et introduction (25 décembre 2026)
+
+- V10.319 validée 4/4 et fusionnée (302ccdec04986b3272ec4ee9955af8f7a0b00838). Le Pli est clôturé éditorialement ; ses contenus et sa synthèse sont conservés.
+- Source : exemplaire du projet « Deleuze - Qu'est-Ce Que La Philosophie(1).pdf », Gilles Deleuze et Félix Guattari, Minuit, 1991. Sommaire p. 207 (indice PDF 102), introduction effectivement lue p. 7–17 (indices 2–7, premier feuillet = 0). Les plages des sections futures sont indicatives jusqu’à confrontation. Neuf ensembles, dont sept chapitres ; l’introduction n’est pas comptée comme chapitre.
+- 45 repères argumentatifs avec pages, 10 ateliers corrigés, 6 tableaux pédagogiques, 24 dossiers avec raccord réciproque, 26 contextes notionnels dont 11 nouvelles notices. Distinctions : création et réflexion ; fonction et privilège ; ami et personnage ; singularité et universaux ; création et autoposition ; encyclopédie, pédagogie et promotion commerciale.
+- Ajout distinct du guide historique LOCK ; vérification simulée des 160 routes, aucune différence non prévue. Enrichissement des régimes existants du glossaire, sans remplacement.
+- Tests navigateur de progression, liens aller-retour, anciennes définitions et quatre largeurs ajoutés. Validation GitHub en attente. Prochaine étape : chapitre I, Qu’est-ce qu’un concept ?
+
 ## V10.319 — Le Pli : harmonisation transversale finale (24 décembre 2026)
 
 - V10.318 validée 4/4 et fusionnée (PR #252, 6f729ca76a4152cd37cdfb7b44fed65367a04328). Lecture des 9 chapitres p. 5–189 dans le PDF du projet, achevée ; source et statut des exemples conservés. Le guide LOCK historique et les 538 repères, 143 ateliers, 55 tableaux de chapitre, 240 raccords réciproques de chapitre (68 destinations), 386 contextes (239 notions) et 152 nouvelles notices restent intacts.
@@ -918,8 +926,8 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
-| Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 candidate : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; V10.318 fusionnée 4/4 ; guide LOCK V10.86 préservé ; validation à confirmer |
-| Qu’est-ce que la philosophie ? | `work-qlp` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée 4/4 : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; guide LOCK V10.86 préservé |
+| Qu’est-ce que la philosophie ? | `work-qlp` | V10.320 candidate : carte-mère 9 ensembles, introduction vérifiée p. 7–17, 45 repères, 10 ateliers, 6 tableaux ; guide LOCK V10.86 préservé ; chapitre I et validation à venir |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 
