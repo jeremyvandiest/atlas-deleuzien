@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/8\/9 ensembles approfondis · 7\/7 chapitres · 713 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/9\/9 ensembles approfondis · 7\/7 chapitres · 794 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -8162,6 +8162,48 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre VII QLP '+width);
   }
+
+  // V10.328 — Conclusion : Du chaos au cerveau.
+  await qlpSeven327.locator('[data-a1-qlp-focus="a1-qlp-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-8');
+  const qlpEight328=page.locator('#a1-qlp-depth-8');
+  assert.equal(await qlpEight328.locator('[data-a1-qlp-unit]').count(),81);
+  assert.equal(await qlpEight328.locator('[data-a1-qlp-lab]').count(),24);
+  assert.equal(await qlpEight328.locator('[data-a1-lds-depth-table]').count(),12);
+  assert.equal(await qlpEight328.locator('[data-a1-qlp-term]').count(),86);
+  assert.equal(await qlpEight328.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),53);
+  const scientific328=qlpEight328.locator('[data-a1-lds-depth-table]').nth(3);
+  assert.equal(await scientific328.locator('tbody tr').count(),6);
+  assert.match(await scientific328.innerText(),/progéniteurs neuronaux proliférants/);
+  const interference328=qlpEight328.locator('[data-a1-lds-depth-table]').nth(8);
+  assert.equal(await interference328.locator('tbody tr').count(),3);
+  assert.match(await interference328.innerText(),/Illocalisable/);
+  assert.equal(await qlpEight328.locator('[data-a1-lds-depth-table]').nth(9).locator('tbody tr').count(),9);
+  await qlpEight328.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpEight328.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-whitehead','work-es','work-mp']){
+    await qlpEight328.locator('[data-a1-qlp-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-qlp-back-8-'+s,slug);
+    await page.locator('#a1-qlp-back-8-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-8');
+  }
+  await qlpEight328.locator('[data-a1-qlp-term="Chaoïde (QLP)"]').click();
+  const chaoide328=page.locator('.glossary-item[data-name="chaoide (qlp)"]');
+  await chaoide328.waitFor();
+  assert.ok(await chaoide328.locator('[data-a1-qlp-gloss-context="8"]').isVisible());
+  await chaoide328.locator('[data-a1-qlp-gloss-context="8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-8');
+  await qlpEight328.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  for(const id of ['0','1','2','3','4','5','6','7','8']) assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="8"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-8');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement conclusion QLP '+width);
+  }
+  assert.match(await qlpEight328.innerText(),/Lecture suivie des neuf ensembles complète/);
 
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
