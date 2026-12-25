@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.331 — Critique et clinique : chapitre II, Louis Wolfson, ou le procédé (25 décembre 2026)
+
+- V10.330 validée 4/4 sur 381e526639eeb90b31b364d66d355df1033d9a3b, PR #264 fusionnée sur main (6499b868a0fe3da02eacd42e7197d7a14aa410be). Carte-mère, guide historique, avant-propos et chapitre I préservés.
+- Source primaire : Gilles Deleuze, Critique et clinique, Minuit 1993, édition électronique 2013 (ISBN 9782707330383), exemplaire PDF du projet, 217 pages. Chapitre II lu intégralement sur les pages PDF 17–34, notes comprises. Les quatre images d’équations, absentes de l’extraction textuelle, ont été contrôlées directement sur le PDF local (p. PDF 26, 28, 29, 31) ; tableau pédagogique de leurs fonctions et références. Ces équations qualitatives ne sont ni des formules mathématiques, ni des propositions scientifiques, ni des conseils cliniques. La collation visuelle de chaque ligne et la relecture indépendante de toutes les œuvres citées restent à faire.
+- 73 repères argumentatifs avec pages, 20 ateliers corrigés, 11 tableaux, 36 raccords réciproques, 40 contextes notionnels et 15 nouvelles notices. Procédé général, amplifié et évolué ; deux circuits de vitesse et amplitude ; comparaison Roussel, Brisset, Wolfson ; statut du protocole, événement et effectuation, écarts persistants et totalité de référence, impersonnel/conditionnel/disjonctions ; rapport de l'objet partiel au contenant et au fragment, quatre schémas vie/savoir ; Artaud et syntaxe poétique, critique de la réduction parentale, possibilité de dépasser la justification extérieure de la vie, différence entre atteindre et franchir une limite. L’hypothèse conditionnelle de l’antériorité du dispositif sonore portatif de Wolfson (p. 24) n’est pas transformée en fait d’histoire technique. Aucune instruction de reproduction de conduites dangereuses, de restriction alimentaire ou d'exposition à la souffrance ; distinction littérature, philosophie et pratique clinique maintenue. Les catégories psychiatriques historiques ne constituent pas des outils diagnostiques.
+- Cumul : 3/18 ensembles, 2/17 chapitres, 121 repères, 36 ateliers, 18 tableaux (hors carte-mère), 72 occurrences de raccords sur 49 dossiers distincts, 76 contextes sur 57 notions, 23 nouvelles notices au total. Comparaison auteur/œuvres (Wolfson, Roussel, Brisset, Foucault, Beckett, Artaud, Lucrèce), routes, interludes et transversaux ; rapprochements Atlas distingués des citations.
+- Simulation des 160 routes hors audit navigateur : 159 autres routes identiques après retrait des ajouts de retour ; guide historique et données des deux premiers ensembles inchangés (hors progrès et navigation suivante), données QLP conservées, anciens régimes du glossaire inchangés hors extension du régime Critique et clinique. 229 destinations de navigation de la lecture CC validées, dont 115 supplémentaires. Tests navigateur étendus aux quatre équations, réciprocité et glossaire, quatre largeurs ; syntaxe vérifiée. V10.331 candidate, tests réels et fusion à confirmer.
+- Prochaine étape : chapitre III, Lewis Carroll, p. PDF 35–37 ; puis chapitre IV, Le plus grand film irlandais (« Film » de Beckett), p. PDF 38–41.
+
 ## V10.330 — Critique et clinique : architecture, avant-propos et La littérature et la vie (25 décembre 2026)
 
 - V10.329 validée 4/4 sur fe17ec087865f4717cf9968c511347b80f3f1cd6, PR #263 fusionnée sur main (b920c0a0089100a6ab817df2f8ddb99e89f1e025). Les 9 ensembles de Qu'est-ce que la philosophie ? restent intacts.
@@ -1018,7 +1027,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
 | L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
-| Critique et clinique | `work-cc` | V10.330 candidate : carte-mère avant-propos et 17 chapitres ; 2/18 ensembles, 48 repères, 16 ateliers, 7 tableaux, 36 raccords et 36 contextes ; guide historique préservé ; validation navigateur à confirmer. |
+| Critique et clinique | `work-cc` | V10.330 fusionnée (PR #264, 4/4) ; V10.331 candidate : 3/18 ensembles, 121 repères, 36 ateliers, 18 tableaux, 72 raccords et 76 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
 
 ## Auteurs (107)
 
