@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/11\/18 ensembles.*10\/17 chapitres.*551 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/12\/18 ensembles.*11\/17 chapitres.*601 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8538,6 +8538,42 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre X / '+width);
+  }
+
+
+  // V10.338 — Jarry et Heidegger : phénomène, technique, temps et création de signes.
+  await page.locator('#a1-cc-depth-10 [data-a1-cc-focus="a1-cc-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-11');
+  const ccEleven338=page.locator('#a1-cc-depth-11');
+  assert.equal(await ccEleven338.locator('[data-a1-cc-unit]').count(),50);
+  assert.equal(await ccEleven338.locator('[data-a1-cc-lab]').count(),20);
+  assert.equal(await ccEleven338.locator('[data-a1-lds-depth-table]').count(),9);
+  assert.equal(await ccEleven338.locator('[data-a1-cc-term]').count(),39);
+  assert.equal(await ccEleven338.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),51);
+  assert.equal(await ccEleven338.locator('[data-a1-cc-source-check] a').count(),5);
+  assert.deepEqual(await ccEleven338.locator('[data-a1-lds-depth-table]').nth(2).locator('tbody th').allTextContents(),["Étant","Être","Retrait","Oubli de l'oubli"]);
+  assert.deepEqual(await ccEleven338.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),["A · langue ancienne / étrangère","B · langue courante","C · langue à venir","Écarts"]);
+  assert.deepEqual(await ccEleven338.locator('[data-a1-lds-depth-table]').nth(7).locator('tbody th').allTextContents(),["Roussel","Brisset","Wolfson","Jarry et Heidegger (comparaison)"]);
+  await ccEleven338.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccEleven338.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-heidegger','author-bergson','author-roussel','work-mp','work-qlp','interlude-phenom']){
+    await ccEleven338.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-11-'+s,slug);
+    await page.locator('#a1-cc-back-11-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-11');
+  }
+  for(const name of ['Pataphysique (CC)','Différence ontologique (CC)','Langue étrangère dans la langue','Durée']){
+    await ccEleven338.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="11"]').isVisible());
+    if(name==='Langue étrangère dans la langue')assert.equal(await item.locator('[data-a1-cc-gloss-context="10"]').count(),1);
+    await item.locator('[data-a1-cc-gloss-context="11"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-11');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XI / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
