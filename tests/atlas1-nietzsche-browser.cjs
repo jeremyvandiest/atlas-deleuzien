@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/14\/18 ensembles.*13\/17 chapitres.*711 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/15\/18 ensembles.*14\/17 chapitres.*789 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8649,6 +8649,48 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XIII / '+width);
+  }
+
+
+  // V10.341 — La honte et la gloire : Lawrence, vision, fabulation, character et affects.
+  await page.locator('#a1-cc-depth-13 [data-a1-cc-focus="a1-cc-depth-14"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-14');
+  const ccFourteen341=page.locator('#a1-cc-depth-14');
+  assert.equal(await ccFourteen341.locator('[data-a1-cc-unit]').count(),78);
+  assert.equal(await ccFourteen341.locator('[data-a1-cc-lab]').count(),32);
+  assert.equal(await ccFourteen341.locator('[data-a1-lds-depth-table]').count(),12);
+  assert.equal(await ccFourteen341.locator('[data-a1-cc-term]').count(),64);
+  assert.equal(await ccFourteen341.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),73);
+  assert.equal(await ccFourteen341.locator('[data-a1-cc-source-check] a').count(),8);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(1).locator('tbody th').allTextContents(),["Transparent","Brume / gris","Noir / blanc","Jaune / bleu","Pourpre / limite"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(2).locator('tbody th').allTextContents(),["Milieu objectif","Disposition subjective","Composition esthétique","Percept"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(4).locator('tbody th').allTextContents(),["Image reproduite","Image intensive","Projection collective","Affirmation historique"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(5).locator('tbody th').allTextContents(),["Images","Entités","Style","Character"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),["Politique","Commandement / dépendance","Corps","Composition"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(7).locator('tbody th').allTextContents(),["Les Sept piliers de la sagesse","La Matrice (The Mint)","Servitude volontaire","Limite"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(8).locator('tbody th').allTextContents(),["Perception","Modification corporelle","Émotion","Divergence"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(9).locator('tbody th').allTextContents(),["Corps","Esprit-témoin","Entités affectives","Gloire"]);
+  assert.deepEqual(await ccFourteen341.locator('[data-a1-lds-depth-table]').nth(10).locator('tbody th').allTextContents(),["Cause collective","Honte","Image","Histoire"]);
+  await ccFourteen341.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccFourteen341.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-telawrence','author-goethe','author-fanon','author-spinoza','work-bergson','work-qlp','transversal-people']){
+    await ccFourteen341.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-14-'+s,slug);
+    await page.locator('#a1-cc-back-14-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-14');
+  }
+  for(const name of ['Character (CC)','Honte / gloire (CC)','Fabulation','Entités critiques affectives (CC)','Langue étrangère dans la langue']){
+    await ccFourteen341.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="14"]').isVisible());
+    if(name==='Langue étrangère dans la langue')assert.equal(await item.locator('[data-a1-cc-gloss-context="13"]').count(),1);
+    await item.locator('[data-a1-cc-gloss-context="14"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-14');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XIV / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
