@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.330 — Critique et clinique : architecture, avant-propos et La littérature et la vie (25 décembre 2026)
+
+- V10.329 validée 4/4 sur fe17ec087865f4717cf9968c511347b80f3f1cd6, PR #263 fusionnée sur main (b920c0a0089100a6ab817df2f8ddb99e89f1e025). Les 9 ensembles de Qu'est-ce que la philosophie ? restent intacts.
+- Bilan du registre (23 œuvres) : 16 ont une passe éditoriale/transversale rénovée attestée par des PR fusionnées : Hume (#31), Nietzsche (#29), Kant (#32), Proust (#181), Le Bergsonisme (#145), Spinoza (#92), Différence et répétition (#154), Logique du sens (#176), Anti-Œdipe (#201), Kafka (#211), Mille Plateaux (#226), Bacon (#229), Cinéma (#237), Foucault (#243), Le Pli (#253) et Qu'est-ce que la philosophie ? (#263). Ces passes ont des périmètres et profondeurs différents ; il ne s'agit pas de 16 collations intégrales certifiées. Toutes les 23 œuvres possèdent déjà des guides et cartes historiques. Critique et clinique devient le 17e chantier de rénovation ; six dossiers restent à vérifier/approfondir individuellement selon les lacunes : Théâtre et son Double (travaux Atlas 3 distincts), Présentation de Sacher-Masoch, Royaumont, Archéologie du savoir, Simulacres et simulation, L’Épuisé. Le compteur 147 concerne les entrées structurelles, pas 147 rénovations éditoriales homogènes.
+- Source primaire retrouvée dans la bibliothèque du projet : Gilles Deleuze, Critique et clinique, Minuit 1993, édition électronique 2013 (ISBN 9782707330383), PDF 217 pages. Sommaire p. PDF 4–5 ; débuts de chacun des 17 chapitres repérés par leurs en-têtes (9, 17, 35, 38, 42, 54, 78, 82, 89, 99, 129, 141, 152, 162, 178, 192, 195) ; références éditoriales p. 214. Lecture du texte extrait p. PDF 7–16, avant-propos et chapitre I avec notes ; ces numéros ne sont pas ceux de l'édition papier. Les œuvres citées et les images de l'édition ne sont pas collationnées indépendamment.
+- 2/18 ensembles (avant-propos et 1/17 chapitres), 48 repères (10 + 38), 16 ateliers corrigés (4 + 12), 7 tableaux (2 + 5), plus carte-mère de 18 lignes, 36 raccords vers 31 dossiers, 36 contextes sur 28 notions et 8 nouvelles notices. Devenir, zone de voisinage, syntaxe, impersonnel singulier, indéfini, petite santé, fabulation, peuple manquant, deux pôles du délire, visions et auditions : distinctions explicites, notamment création ≠ souffrance psychique ; aucun conseil clinique. Raccords vers Artaud/Atlas 3 et QLP sans confusion des démarches.
+- Simulation des 160 routes hors audit navigateur : conservation du rendu des 159 autres routes après retrait des cartes nouvelles, guide historique de Critique et clinique identique après retrait des ajouts et de l'ancrage, 114 nouvelles destinations valides, anciens régimes du glossaire inchangés hors extension locale de Critique et clinique. V10.330 candidate ; contrôles navigateur, fusion et lecture humaine restent à confirmer.
+- Prochaine étape : chapitre II, Louis Wolfson, ou le procédé (p. PDF 17–34), en distinguant rigoureusement le procédé formel, le processus créateur et la clinique.
+
 ## V10.329 — Qu’est-ce que la philosophie ? : harmonisation transversale (25 décembre 2026)
 
 - V10.328 validée 4/4 sur le commit ae960c28e6c103a8d25237b264dc623f9737b2e0 (sélecteur de test corrigé : la recherche normalise les accents) ; fusion confirmée PR #262, 22490791f2ed140e63bbd2e5b85677f4924caab7.
@@ -987,39 +996,39 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 
 | Entrée | Route | État de la nouvelle relecture |
 |---|---|---|
-| Le Théâtre et son Double | `work-artaud-theatre` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Empirisme et subjectivité | `work-es` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Nietzsche et la philosophie | `work-nietzsche` | Passe éditoriale transversale close V10.92 ; 28 cellules LOCK et CI validées ; réserves documentaires/lecture novice conservées |
-| La philosophie critique de Kant | `work-kant` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Proust et les signes | `work-proust` | V10.244 validée : 15/15 unités, 287 repères ; V10.245 harmonisation candidate et correctif d’alias V10.246 ; guide historique intact |
-| Le Bergsonisme | `work-bergson` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Présentation de Sacher-Masoch | `work-masoch` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Spinoza selon Deleuze | `work-spinoza` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Différence et répétition | `work-dr` | V10.213 validée : 276 repères, 73 ateliers, 165 raccords ; réserves documentaires/lecture novice conservées |
-| Logique du sens | `work-lds` | V10.237 validée : 34 séries + 5 appendices approfondis, harmonisation éditoriale ; réserves documentaires/lecture novice conservées |
-| L’Archéologie du savoir | `work-foucault-archeologie` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| L’Anti-Œdipe | `work-ao` | V10.263 validée 30/32 ; V10.264a 31/32 en validation ; V10.265 candidate 32/32, 1 104 repères cumulés et guide historique préservé ; navigateur, fusion et harmonisation finale à confirmer |
-| Kafka. Pour une littérature mineure | `work-kafka` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Mille Plateaux | `work-mp` | V10.292 fusionnée, 4/4 tests : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées |
-| Francis Bacon. Logique de la sensation | `work-bacon` | V10.294 et V10.295 fusionnées 4/4 : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer |
-| Simulacres et simulation | `work-baudrillard` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
-| Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
-| Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée 4/4 : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; guide LOCK V10.86 préservé |
-| Qu’est-ce que la philosophie ? | `work-qlp` | V10.328 candidate : 9/9 ensembles, 7/7 chapitres ; introduction, I–VII et conclusion traités p. 7–17, 21–108, 111–206 ; 794 repères, 162 ateliers, 95 tableaux ; V10.327 fusionnée ; guide LOCK V10.86 préservé ; harmonisation et validation à venir |
-| L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
-| Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
+| Le Théâtre et son Double | `work-artaud-theatre` | Guide historique substantiel conservé (travaux Atlas 3 distincts) ; nouvelle lecture systématique Atlas 1 à vérifier/planifier. |
+| Empirisme et subjectivité | `work-es` | V10.94 fusionnée (PR #31) : carte-mère des 14 moments et révision éditoriale transversale ; contrôle documentaire et compréhension réelle à distinguer. |
+| Nietzsche et la philosophie | `work-nietzsche` | V10.92 fusionnée (PR #29) : passe éditoriale transversale et collation du LOCK ; réserves documentaires/lecture novice conservées. |
+| La philosophie critique de Kant | `work-kant` | V10.95 fusionnée (PR #32) : carte-mère complète et première passe transversale ; collation intégrale à distinguer. |
+| Proust et les signes | `work-proust` | V10.245 intégrée avec correctif V10.246 (PR #181 fusionnée, 4/4) : 15/15 unités, 287 repères et harmonisation ; guide historique intact. |
+| Le Bergsonisme | `work-bergson` | V10.205 fusionnée (PR #145) : audit transversal, accès au corpus original et confrontations des cinq chapitres du Bergsonisme (V10.197–200 et contrepoint V10.196) ; distinguer corpus de Bergson et commentaire de Deleuze. |
+| Présentation de Sacher-Masoch | `work-masoch` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique de la monographie à ouvrir, distincte du chapitre VII de Critique et clinique. |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique du volume collectif à ouvrir, sans réécrire Nietzsche et la philosophie. |
+| Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
+| Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
+| Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
+| L’Archéologie du savoir | `work-foucault-archeologie` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique du texte de Foucault distincte du livre de Deleuze validé V10.309. |
+| L’Anti-Œdipe | `work-ao` | V10.266 fusionnée (PR #201, 4/4) : 32/32 ensembles, 1 104 repères et harmonisation ; réserve de collation française des derniers passages/appendice maintenue. |
+| Kafka. Pour une littérature mineure | `work-kafka` | V10.276 fusionnée (PR #211, 4/4) : les neuf chapitres approfondis, harmonisation transversale et carte LOCK préservée. |
+| Mille Plateaux | `work-mp` | V10.292 fusionnée (PR #226, 4/4) : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées. |
+| Francis Bacon. Logique de la sensation | `work-bacon` | V10.295 fusionnée (PR #229, 4/4) : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer. |
+| Simulacres et simulation | `work-baudrillard` | Guide historique substantiel des 18 chapitres et carte-mère V10.86 ; nouvelle lecture systématique de la source à ouvrir. |
+| Cinéma | `work-cinema` | V10.303 fusionnée (PR #237, 4/4) : 22/22 chapitres, 404 repères ; synthèse et harmonisation ciblée. |
+| Foucault | `work-foucault` | V10.309 fusionnée (PR #243, 4/4) : 6/6 ensembles approfondis, 229 repères et synthèse des axes ; guide historique préservé. |
+| Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
+| Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
+| L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
+| Critique et clinique | `work-cc` | V10.330 candidate : carte-mère avant-propos et 17 chapitres ; 2/18 ensembles, 48 repères, 16 ateliers, 7 tableaux, 36 raccords et 36 contextes ; guide historique préservé ; validation navigateur à confirmer. |
 
 ## Auteurs (107)
 
 | Entrée | Route | État de la nouvelle relecture |
 |---|---|---|
-| David Hume | `author-hume` | À relire ; acquis historiques conservés |
-| Immanuel Kant | `author-kant` | À relire ; acquis historiques conservés |
+| David Hume | `author-hume` | V10.94 fusionnée (PR #31) : révision éditoriale transversale et carte-mère. |
+| Immanuel Kant | `author-kant` | V10.95 fusionnée (PR #32) : première passe transversale, carte-mère complète. |
 | Friedrich Nietzsche | `author-nietzsche` | Passe éditoriale transversale close V10.92 ; réserves documentaires/lecture novice conservées |
-| Henri Bergson | `author-bergson` | À relire ; acquis historiques conservés |
-| Marcel Proust | `author-proust` | V10.245 candidate : accès thématique, précision du commentaire deleuzien et raccords réciproques ; tests à confirmer |
+| Henri Bergson | `author-bergson` | V10.205 fusionnée (PR #145) : corpus original, confrontations et audit transversal. |
+| Marcel Proust | `author-proust` | V10.245 intégrée avec le correctif V10.246 (PR #181 fusionnée, 4/4). |
 | Franz Kafka | `author-kafka` | À relire ; acquis historiques conservés |
 | Francis Bacon | `author-bacon` | Raccords de chapitre V10.293–294 et confrontation ciblée V10.295 ; acquis historiques conservés, contrôle exhaustif documentaire ouvert |
 | Alfred Hitchcock | `author-hitchcock` | À relire ; acquis historiques conservés |
@@ -1053,7 +1062,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Salomon Maïmon | `author-maimon` | À relire ; acquis historiques conservés |
 | Albert Lautman | `author-lautman` | À relire ; acquis historiques conservés |
 | Karl Marx | `author-marx` | À relire ; acquis historiques conservés |
-| Baruch Spinoza | `author-spinoza` | À relire ; acquis historiques conservés |
+| Baruch Spinoza | `author-spinoza` | V10.152 fusionnée (PR #92) : corpus original et harmonisation transversale. |
 | Pierre Clastres | `author-clastres` | À relire ; acquis historiques conservés |
 | Louis Hjelmslev | `author-hjelmslev` | À relire ; acquis historiques conservés |
 | Félix Guattari | `author-guattari` | À relire ; acquis historiques conservés |
