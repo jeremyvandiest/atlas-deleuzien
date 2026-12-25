@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/13\/18 ensembles.*12\/17 chapitres.*649 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/14\/18 ensembles.*13\/17 chapitres.*711 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8610,6 +8610,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XII / '+width);
+  }
+
+
+  // V10.340 — Bégaya-t-il… : affect de langue, usage mineur, syntaxe et limite.
+  await page.locator('#a1-cc-depth-12 [data-a1-cc-focus="a1-cc-depth-13"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-13');
+  const ccThirteen340=page.locator('#a1-cc-depth-13');
+  assert.equal(await ccThirteen340.locator('[data-a1-cc-unit]').count(),62);
+  assert.equal(await ccThirteen340.locator('[data-a1-cc-lab]').count(),26);
+  assert.equal(await ccThirteen340.locator('[data-a1-lds-depth-table]').count(),11);
+  assert.equal(await ccThirteen340.locator('[data-a1-cc-term]').count(),58);
+  assert.equal(await ccThirteen340.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),64);
+  assert.equal(await ccThirteen340.locator('[data-a1-cc-source-check] a').count(),5);
+  assert.deepEqual(await ccThirteen340.locator('[data-a1-lds-depth-table]').nth(1).locator('tbody th').allTextContents(),["Représenter","Indiquer","Produire"]);
+  assert.deepEqual(await ccThirteen340.locator('[data-a1-lds-depth-table]').nth(3).locator('tbody th').allTextContents(),["Unité","Relation","Parole","Parole poétique"]);
+  assert.deepEqual(await ccThirteen340.locator('[data-a1-lds-depth-table]').nth(5).locator('tbody th').allTextContents(),["Disjonction","Connexion","Composition","Double bégaiement"]);
+  assert.deepEqual(await ccThirteen340.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),["Luca","Beckett","Péguy","Roussel"]);
+  assert.deepEqual(await ccThirteen340.locator('[data-a1-lds-depth-table]').nth(7).locator('tbody th').allTextContents(),["Tenseur","Limite","Corrélation","Style / non-style"]);
+  assert.deepEqual(await ccThirteen340.locator('[data-a1-lds-depth-table]').nth(9).locator('tbody th').allTextContents(),["Souvenir autobiographique","Biely","Lyotard","Atlas 3"]);
+  await ccThirteen340.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccThirteen340.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-beckett','author-roussel','author-peguy','author-artaud','work-kafka','work-mp','transversal-language']){
+    await ccThirteen340.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-13-'+s,slug);
+    await page.locator('#a1-cc-back-13-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-13');
+  }
+  for(const name of ['Tenseur / limite (CC)','Bégaiement créateur','Langue étrangère dans la langue','Disjonction inclusive','Rhizome']){
+    await ccThirteen340.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="13"]').isVisible());
+    if(name==='Langue étrangère dans la langue')assert.equal(await item.locator('[data-a1-cc-gloss-context="11"]').count(),1);
+    await item.locator('[data-a1-cc-gloss-context="13"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-13');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XIII / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
