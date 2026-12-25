@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/2\/9 ensembles approfondis · 1\/7 chapitres · 111 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/3\/9 ensembles approfondis · 2\/7 chapitres · 201 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -7933,6 +7933,48 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre I QLP '+width);
+  }
+
+
+  // V10.322 — chapitre II : plan, immanence, illusions, 90 repères.
+  await qlpOne321.locator('[data-a1-qlp-focus="a1-qlp-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-2');
+  const qlpTwo322=page.locator('#a1-qlp-depth-2');
+  assert.equal(await qlpTwo322.locator('[data-a1-qlp-unit]').count(),90);
+  assert.equal(await qlpTwo322.locator('[data-a1-qlp-lab]').count(),17);
+  assert.equal(await qlpTwo322.locator('[data-a1-lds-depth-table]').count(),10);
+  assert.equal(await qlpTwo322.locator('[data-a1-qlp-term]').count(),68);
+  assert.equal(await qlpTwo322.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),42);
+  const portrait322=qlpTwo322.locator('[data-a1-lds-depth-table]').nth(7);
+  assert.equal(await portrait322.locator('tbody tr').count(),9);
+  assert.match(await portrait322.innerText(),/Champ transcendantal/);
+  const illusions322=qlpTwo322.locator('[data-a1-lds-depth-table]').nth(5);
+  assert.equal(await illusions322.locator('tbody tr').count(),4);
+  await qlpTwo322.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpTwo322.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  await qlpTwo322.locator('[data-a1-qlp-dest="author-spinoza"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-back-2-author-spinoza');
+  await page.locator('#a1-qlp-back-2-author-spinoza button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-2');
+  await qlpTwo322.locator('[data-a1-qlp-dest="author-artaud"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-back-2-author-artaud');
+  await page.locator('#a1-qlp-back-2-author-artaud button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-2');
+  await qlpTwo322.locator('[data-a1-qlp-term="Trait diagrammatique (QLP)"]').click();
+  const trait322=page.locator('.glossary-item[data-name="trait diagrammatique (qlp)"]');
+  await trait322.waitFor();
+  assert.ok(await trait322.locator('[data-a1-qlp-gloss-context="2"]').isVisible());
+  await trait322.locator('[data-a1-qlp-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-2');
+  await qlpTwo322.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  for(const id of ['0','1','2']) assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="2"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre II QLP '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
