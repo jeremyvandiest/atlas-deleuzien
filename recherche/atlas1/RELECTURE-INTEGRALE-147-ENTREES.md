@@ -1,5 +1,16 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.332 — Critique et clinique : chapitres III et IV, Lewis Carroll et Film de Beckett (25 décembre 2026)
+
+- V10.331 validée 4/4 sur b40b0d5ebb1864f1c391b791591621f789e813cb, PR #265 fusionnée sur main (c42b46ce5a1b4c3fc7754f62ce66b5b62556618d).
+- Source primaire : Gilles Deleuze, Critique et clinique, Minuit 1993, édition électronique 2013 (ISBN 9782707330383), exemplaire PDF du projet, 217 pages. Lecture intégrale du texte extrait p. PDF 35–37 (chapitre III) et 38–41 (chapitre IV). Les sept pages sont textuelles, sans figures incorporées ; collation visuelle complète non certifiée. Film et les œuvres de Carroll citées n'ont pas fait l'objet d'une consultation indépendante intégrale dans cette passe.
+- Chapitre III : 22 repères argumentatifs avec pages, 8 ateliers corrigés, 5 tableaux, 18 raccords réciproques, 16 contextes notionnels. Profondeur, surface, surface enroulée ; mutation du non-sens, événement distinct des corps sans dualisme, ruban de Möbius, contiguïté des récits, montage et livre-rouleau. Distinctions avec Logique du sens, Artaud et les Stoïciens.
+- Chapitre IV : 32 repères, 12 ateliers, 6 tableaux, 26 raccords réciproques, 27 contextes. Perception d'action, double perception, perception de soi par soi ; trois cas du dispositif, différenciation action/perception/affection, soustraction, gros plan, berceuse, impersonnel singulier, devenir-imperceptible. Découpage philosophique de Deleuze, non scénario attribué à Beckett ; devenir-imperceptible ne signifie ni disparition réelle ni mort. Raccords vers Cinéma, Bergson, Mille Plateaux, L'Épuisé et Atlas 3.
+- Vérifications complémentaires liées dans les panneaux : propriété topologique du ruban de Möbius (https://encyclopediaofmath.org/wiki/M%C3%B6bius_strip), distinction chez Berkeley entre idées perçues et esprit actif (https://plato.stanford.edu/entries/berkeley/), crédits du film d'Alan Schneider écrit par Samuel Beckett avec Buster Keaton (BFI https://www.bfi.org.uk/film/0cea6983-58db-5a05-8780-2227f3ff5683/film et MACBA https://www.macba.cat/en/obra/r2215-film/). Les rapprochements Atlas ne sont pas présentés comme des citations.
+- Cumul : 5/18 ensembles, 4/17 chapitres, 175 repères, 56 ateliers, 29 tableaux (hors carte-mère), 116 occurrences de raccords sur 58 dossiers distincts, 119 contextes sur 91 notions, 34 nouvelles notices au total (11 dans cette version).
+- Simulation des 160 routes hors audit navigateur : 159 autres routes identiques après retrait des ajouts de retour ; guide historique, données des trois premiers ensembles et données QLP conservés ; 44 nouveaux retours, 247 destinations CC contrôlées et 119 contextes retrouvés dans le glossaire. Tests navigateur étendus aux nouveaux tableaux, sources, réciprocité et glossaire, quatre largeurs ; syntaxe vérifiée. V10.332 candidate ; tests réels et fusion à confirmer.
+- Prochaine étape : chapitre V, Sur quatre formules poétiques qui pourraient résumer la philosophie kantienne (p. PDF 42–53).
+
 ## V10.331 — Critique et clinique : chapitre II, Louis Wolfson, ou le procédé (25 décembre 2026)
 
 - V10.330 validée 4/4 sur 381e526639eeb90b31b364d66d355df1033d9a3b, PR #264 fusionnée sur main (6499b868a0fe3da02eacd42e7197d7a14aa410be). Carte-mère, guide historique, avant-propos et chapitre I préservés.
@@ -1027,7 +1038,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
 | L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
-| Critique et clinique | `work-cc` | V10.330 fusionnée (PR #264, 4/4) ; V10.331 candidate : 3/18 ensembles, 121 repères, 36 ateliers, 18 tableaux, 72 raccords et 76 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
+| Critique et clinique | `work-cc` | V10.331 fusionnée (PR #265, 4/4) ; V10.332 candidate : 5/18 ensembles, 175 repères, 56 ateliers, 29 tableaux, 116 raccords et 119 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
 
 ## Auteurs (107)
 
