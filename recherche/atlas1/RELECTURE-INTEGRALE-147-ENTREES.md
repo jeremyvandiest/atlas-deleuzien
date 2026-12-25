@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.322 — Qu’est-ce que la philosophie ? : chapitre II, Le plan d’immanence (25 décembre 2026)
+
+- Reprise sur le commit V10.321 de la PR #255 (b5c8c5eaa73d26f8455047acaafb9006b990d9c2) ; 3/4 workflows réussis au moment du contrôle, dernier test Atlas 1 en cours. Ne pas fusionner V10.322 avant la validation de la précédente.
+- Source : Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit 1991, exemplaire du projet. Chapitre II confronté aux p. 38–59 (indices PDF 18–28, premier feuillet = 0), ouverture du chapitre III p. 60 vérifiée. Le portrait machinique de Kant p. 56–57 est reformulé sous forme d’un tableau des neuf éléments, sans reproduire le dessin.
+- 90 repères avec pages, 17 ateliers corrigés, 10 tableaux, 42 raccords réciproques, 68 contextes dont 20 nouvelles notices. Plan et concept, mouvements et traits diagrammatiques, coupe du chaos, préphilosophique, datif de l’immanence, Sartre, Spinoza, Bergson, quatre illusions, mutations de l’image de pensée, temps stratigraphique, non-pensé. Les références à Artaud/expérimentations sont des confrontations critiques et non des prescriptions.
+- Total : 3/9 ensembles, 2/7 chapitres, 201 repères, 40 ateliers, 25 tableaux, 94 raccords de lecture, 141 contextes (occurrences par ensemble), 45 nouvelles notices. Les contextes précédents et autres régimes restent intacts ; 160 routes simulées sans différence imprévue (hors mécanisme DOM de liaison automatique).
+- Tests navigateur des deux raccords (Spinoza, Artaud), du glossaire à trois contextes, des tableaux et des quatre largeurs ajoutés. V10.322 candidate ; validation et fusion à confirmer. Prochaine étape : chapitre III, Les personnages conceptuels.
+
 ## V10.321 — Qu’est-ce que la philosophie ? : chapitre I, Qu’est-ce qu’un concept ? (25 décembre 2026)
 
 - V10.320 validée 4/4 et fusionnée (PR #254, 20d5d8a1a73c357095d8e185975dab6b86dfeb2f). La carte-mère et l’introduction sont conservées.
@@ -935,7 +943,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée 4/4 : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; guide LOCK V10.86 préservé |
-| Qu’est-ce que la philosophie ? | `work-qlp` | V10.321 candidate : 2/9 ensembles, 1/7 chapitres ; introduction et chapitre I vérifiés p. 7–17 et 21–37, 111 repères, 23 ateliers, 15 tableaux ; V10.320 fusionnée 4/4 ; guide LOCK V10.86 préservé ; chapitre II et validation à venir |
+| Qu’est-ce que la philosophie ? | `work-qlp` | V10.322 candidate : 3/9 ensembles, 2/7 chapitres ; introduction, I et II vérifiés p. 7–17 et 21–59, 201 repères, 40 ateliers, 25 tableaux ; V10.321 en attente de validation finale ; guide LOCK V10.86 préservé ; chapitre III et validation à venir |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 
