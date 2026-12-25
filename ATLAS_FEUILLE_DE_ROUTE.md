@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.321 — Qu’est-ce que la philosophie ? : chapitre I, Qu’est-ce qu’un concept ? (25 décembre 2026)
+
+- V10.320 validée 4/4 et fusionnée (PR #254, 20d5d8a1a73c357095d8e185975dab6b86dfeb2f). La carte-mère et l’introduction sont conservées.
+- Source : Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit 1991, exemplaire du projet. Chapitre I confronté aux pages imprimées 21–37 (indices PDF 9–17, premier feuillet = 0), ouverture du chapitre II vérifiée p. 38. Le schéma imprimé p. 30 n’est pas reproduit : tableaux pédagogiques et reformulations distinctes.
+- 66 repères argumentatifs avec pages, 13 ateliers corrigés, 9 tableaux, 28 raccords réciproques, 47 contextes notionnels dont 14 nouvelles notices. Autrui et monde exprimé, histoire et devenir, endo/exo-consistance, survol, événement et référence, cogito cartésien, Idée platonicienne, cogito kantien et mutations du temps.
+- Total : 2/9 ensembles, 1/7 chapitres, 111 repères, 23 ateliers, 15 tableaux, 52 raccords de lecture, 73 contextes (occurrences par ensemble), 25 nouvelles notices. Les contextes précédents et les autres régimes sont préservés.
+- Simulation des 160 routes sans différence imprévue (hors mécanisme DOM de liaison automatique, qui relève des tests navigateur). Test de navigation chapitre, retour d’auteur, glossaire à deux contextes et quatre largeurs ajouté ; validation et fusion à confirmer. Prochaine étape : chapitre II, Le plan d’immanence.
+
 ## V10.320 — Qu’est-ce que la philosophie ? : carte-mère et introduction (25 décembre 2026)
 
 - V10.319 validée 4/4 et fusionnée (302ccdec04986b3272ec4ee9955af8f7a0b00838). Le Pli est clôturé éditorialement ; ses contenus et sa synthèse sont conservés.
