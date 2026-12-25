@@ -1,5 +1,13 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.324 — Qu’est-ce que la philosophie ? : chapitre IV, Géophilosophie (25 décembre 2026)
+
+- V10.322 validée 4/4 et fusionnée (PR #256, f9e575f1c739db86c7a6bc5316561b5dc51f7abf). V10.323 (PR #257, c19bd98b43fa06c7b1b7048f23aa54de1d0cf7c5) : 3/4 workflows réussis au dernier contrôle ; dernier test Atlas 1 en cours. V10.324 construite sur cette dernière version ; fusion dans l’ordre des validations.
+- Source : Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit 1991, exemplaire du projet. Lecture suivie p. 82–108 (indices PDF 40–53, premier feuillet = 0), OCR de travail ; p. 109–110 = séparation des deux parties, chapitre V p. 111. Bornes du chapitre IV rectifiées. Contrôle visuel intégral à compléter (III et IV).
+- 112 repères argumentatifs avec références de pages, 21 ateliers corrigés, 12 tableaux, 51 raccords réciproques, 72 contextes et 24 nouvelles notices. Terre et territoire ; déterritorialisations relative/absolue ; milieu grec et contingence ; figures et concepts ; critique de Hegel et de Heidegger ; géohistoire ; capital et reterritorialisations ; utopie et devenir ; histoire, événement, Internel, Intempestif, Actuel. Les portraits nationaux et les comparaisons des cultures sont explicitement présentés comme des hypothèses des auteurs, et non des essences ou des hiérarchies.
+- Total : 5/9 ensembles, 4/7 chapitres, 399 repères, 77 ateliers, 46 tableaux, 186 raccords de lecture, 272 contextes (occurrences par ensemble), 85 nouvelles notices. 160 routes simulées sans régression de contenu et contextes historiques préservés (hors liaison automatique DOM).
+- Tests navigateur des raccords réciproques, du glossaire à cinq contextes, des tableaux et des quatre largeurs ajoutés. V10.324 candidate, tests et fusion à confirmer. Partie I traitée ; prochaine étape : partie II, chapitre V, Fonctifs et concepts.
+
 ## V10.323 — Qu’est-ce que la philosophie ? : chapitre III, Les personnages conceptuels (25 décembre 2026)
 
 - V10.321 validée 4/4 et fusionnée (PR #255, fe68126ee35209125eaf6361604c39d60ca6ea18). V10.322 (PR #256, 57d2d8ac009ca5f411ff47b02a6bf5f037992825) : 3/4 workflows réussis au dernier contrôle ; dernier test Atlas 1 en cours. V10.323 construite sur cette dernière version ; fusion dans l’ordre des validations.
