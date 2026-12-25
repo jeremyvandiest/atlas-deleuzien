@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/9\/18 ensembles.*8\/17 chapitres.*401 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/10\/18 ensembles.*9\/17 chapitres.*459 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8468,6 +8468,40 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre '+id+' / '+width);
     }
+  }
+
+
+  // V10.336 — Ce que les enfants disent : cartes extensives, affects et devenirs.
+  await page.locator('#a1-cc-depth-8 [data-a1-cc-focus="a1-cc-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-9');
+  const ccNine336=page.locator('#a1-cc-depth-9');
+  assert.equal(await ccNine336.locator('[data-a1-cc-unit]').count(),58);
+  assert.equal(await ccNine336.locator('[data-a1-cc-lab]').count(),20);
+  assert.equal(await ccNine336.locator('[data-a1-lds-depth-table]').count(),9);
+  assert.equal(await ccNine336.locator('[data-a1-cc-term]').count(),44);
+  assert.equal(await ccNine336.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),52);
+  assert.equal(await ccNine336.locator('[data-a1-cc-source-check] a').count(),6);
+  assert.deepEqual(await ccNine336.locator('[data-a1-lds-depth-table]').nth(4).locator('tbody th').allTextContents(),['Carte extensive','Carte intensive','Rapport mutuel','Limite']);
+  assert.equal(await ccNine336.locator('[data-a1-lds-depth-table]').nth(7).locator('tbody tr').count(),5);
+  await ccNine336.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccNine336.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-klein','author-guattari','author-boulez','work-mp','work-cinema']){
+    await ccNine336.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-9-'+s,slug);
+    await page.locator('#a1-cc-back-9-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-9');
+  }
+  for(const name of ['Cartographie extensive (CC)','Constellation affective (CC)','Cartographie intensive']){
+    await ccNine336.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="9"]').isVisible());
+    await item.locator('[data-a1-cc-gloss-context="9"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-9');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre IX / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
