@@ -8188,7 +8188,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-8');
   }
   await qlpEight328.locator('[data-a1-qlp-term="Chaoïde (QLP)"]').click();
-  const chaoide328=page.locator('.glossary-item[data-name="chaoïde (qlp)"]');
+  const chaoide328=page.locator('.glossary-item[data-name="chaoide (qlp)"]');
   await chaoide328.waitFor();
   assert.ok(await chaoide328.locator('[data-a1-qlp-gloss-context="8"]').isVisible());
   await chaoide328.locator('[data-a1-qlp-gloss-context="8"] button').click();
