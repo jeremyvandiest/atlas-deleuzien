@@ -1,5 +1,21 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.336 — Critique et clinique : chapitre IX, Ce que les enfants disent (25 décembre 2026)
+
+- V10.335 validée 4/4 sur b595de12d45e96668134b8a0dd489d779d466915, PR #269 fusionnée sur main (8822e2e0d59501029af98afa845835adf38b08fd).
+- Source primaire : Gilles Deleuze, Critique et clinique, Minuit 1993, édition électronique 2013 (ISBN 9782707330383), exemplaire PDF du projet, 217 pages. Chapitre IX p. PDF 89–98, dont huit pages de texte et deux de notes (14 notes). Lecture intégrale du texte extrait, sans images incorporées sur ces pages ; collation visuelle ligne par ligne et lecture intégrale indépendante de toutes les œuvres citées non certifiées.
+- Chapitre IX : 58 repères, 20 ateliers corrigés, 9 tableaux, 52 raccords réciproques, 44 contextes notionnels, 16 notices nouvelles. Parcours : Hans, Richard, Guattari, Deligny (tracés par les adultes accompagnants), milieu et qualité, espace hodologique, cartographie et modèle archéologique, virtuel et actuel, cristal d'inconscient, cartes extensive et intensive, devenir et affect, singularité impersonnelle et indéfini, art comme cartographie (Stevenson, Vermeer, cairn, Carmen Perrin, Boulez). Différencier la polémique historique de Deleuze de l'évaluation clinique actuelle ; ces cartes ne sont ni des outils diagnostiques ni des prescriptions de soin. L'archéologie critiquée par Deleuze n'est pas assimilée à celle de Foucault. Raccords vers Mille Plateaux, L'Anti-Œdipe, Cinéma, Spinoza, Bergson et Atlas 3 (confrontation, non fusion des démarches).
+- Six vérifications documentaires partielles :
+  - Freud Museum London · Psychoanalysis with children: a brief journey : https://www.freud.org.uk/2024/07/09/psychoanalysis-with-children-a-brief-journey/ — Contexte de la publication du cas de Hans (1909) et de la psychanalyse des enfants.
+  - Melanie Klein Trust · Narrative of a Child Analysis : https://melanie-klein-trust.org.uk/resources/narrative-of-a-child-analysis/ — Présentation de l’étude de Richard, des séances et des dessins ; ne valide pas en bloc la critique deleuzienne.
+  - CRAC Occitanie · Fernand Deligny, légendes du radeau : https://crac.laregion.fr/Fernand-Deligny-legendes-du-radeau?lang=fr — Les cartes de trajets sont tracées par les adultes accompagnants, les présences proches.
+  - University of Chicago · Stevenson, My First Book: Treasure Island : https://www.lib.uchicago.edu/efts/ARTFL/mark/talks/COCH2002/mapping/stephenson.html — Témoignage de 1893 sur la carte qui a précédé la rédaction du récit.
+  - Rijksmuseum · Woman Reading a Letter : https://www.rijksmuseum.nl/en/collection/object/Woman-Reading-a-Letter--8e9e02c8045362ffb2171b2fb52953ba?tab=data — Notice de l’œuvre de Vermeer, avec carte murale.
+  - The Frick Collection · Officer and Laughing Girl : https://artsandculture.google.com/story/officer-and-laughing-girl/PQWBhNYrkhvqJg?hl=en — Présentation de la peinture et de sa carte par le musée.
+- Cumul : 10/18 ensembles (avant-propos et 9/17 chapitres), 459 repères, 141 ateliers, 71 tableaux, 310 contextes (240 termes distincts), 103 notices nouvelles et 341 raccords (91 dossiers distincts).
+- Simulation : 160 routes sans erreur ; 52 nouveaux retours ; 712 destinations de navigation contrôlées ; 310 contextes du glossaire retrouvés ; données précédentes de Critique et clinique et Qu'est-ce que la philosophie ? identiques, aucun changement des autres régimes notionnels. Comparaison des routes après retrait des ajouts attendus : aucune divergence. Test navigateur étendu (4 largeurs, retours contextuels, tableaux, correction d'atelier), syntaxe contrôlée ; exécution CI et fusion V10.336 à confirmer.
+- Suite : chapitre X — Bartleby, ou la formule (p. PDF 99–128).
+
 ## V10.335 — Critique et clinique : chapitres VII et VIII, Masoch et Whitman (25 décembre 2026)
 
 - V10.334 validée 4/4 sur c0e669924aad943ab51c86d1251cbf26453060da, PR #268 fusionnée sur main (391e19067d1b396e80ab2c14aae0ef7f15802ee0).
@@ -1069,7 +1085,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
 | L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
-| Critique et clinique | `work-cc` | V10.334 fusionnée (PR #268, 4/4) ; V10.335 candidate : 9/18 ensembles, 401 repères, 121 ateliers, 62 tableaux, 289 raccords et 266 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
+| Critique et clinique | `work-cc` | V10.335 fusionnée (PR #269, 4/4) ; V10.336 candidate : 10/18 ensembles, 459 repères, 141 ateliers, 71 tableaux, 341 raccords et 310 contextes ; guide historique et premiers ensembles préservés ; tests à confirmer. |
 
 ## Auteurs (107)
 
