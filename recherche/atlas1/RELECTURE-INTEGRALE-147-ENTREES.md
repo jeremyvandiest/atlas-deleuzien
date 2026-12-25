@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.326 — Qu’est-ce que la philosophie ? : chapitre VI, Prospects et concepts (25 décembre 2026)
+
+- V10.324 validée 4/4 et fusionnée (PR #258, 1c16a89090bfaffe51cdfa443a420db9767b875a). V10.325 validée 4/4 et fusionnée (PR #259, 600aa669991a1250d0e6fc62e40938189fdce6ba). V10.326 construite sur cette dernière version.
+- Source : Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit 1991, exemplaire du projet. Lecture suivie p. 128–153 (indices PDF 63–75, premier feuillet = 0), OCR de travail ; vérification visuelle ciblée p. 130, 143–144 ; contrôle visuel intégral à compléter. Le chapitre VII commence p. 154.
+- 115 repères argumentatifs avec références de pages, 21 ateliers corrigés, 13 tableaux, 54 raccords réciproques, 77 contextes et 21 nouvelles notices. Fonction propositionnelle et référence ; Frege, Russell, sens et vérité ; récognition et phénoménologie ; opinion, doxa et orthopédie de la pensée ; Badiou et les procédures de vérité ; événement, entre-temps, virtuel et actualisation ; contre-effectuation et création.
+- Vérification critique : chez Frege, le concept comme fonction doit être distingué de son extension comme objet ; les différentes désignations de Vénus différencient sens et référence. Sources : https://plato.stanford.edu/entries/frege/ et https://plato.stanford.edu/entries/logic-intensional/. L’autoréférence n’est pas nécessairement paradoxale (https://plato.stanford.edu/entries/self-reference/) ; les limites de démontrabilité de la cohérence interne ont des hypothèses précises (https://plato.stanford.edu/entries/goedel-incompleteness/), et ne définissent pas la consistance du concept philosophique. Un degré d’appartenance floue n’est pas une probabilité (https://plato.stanford.edu/entries/logic-fuzzy/). La réserve explicite des auteurs p. 144 commande de distinguer leur polémique de la position de Badiou : quatre procédures de vérité, la philosophie ne constitue pas une cinquième procédure (https://academic.oup.com/reference/62382/reference-article-abstract/555030877 ; https://www.cambridge.org/core/books/abs/alain-badiou/philosophy-and-its-conditions/C04DF23CA464920F4CC97C7DE8CAFEE6).
+- Contre-effectuer un événement ne signifie ni nier les dommages effectifs ni approuver les souffrances ; la mise en rapport avec Joë Bousquet, Blanchot, Spinoza et Logique du sens préserve la singularité des démarches.
+- Total : 7/9 ensembles, 6/7 chapitres, 602 repères, 114 ateliers, 69 tableaux, 281 raccords de lecture, 410 contextes (occurrences par ensemble), 125 nouvelles notices. 160 routes simulées sans régression de contenu et contextes historiques préservés (hors liaison automatique DOM).
+- Tests navigateur des raccords réciproques, du glossaire à sept contextes, du tableau de vérifications et des quatre largeurs ajoutés. V10.326 candidate, résultats navigateur et fusion à confirmer. Prochaine étape : chapitre VII, Percept, affect et concept.
+
 ## V10.325 — Qu’est-ce que la philosophie ? : chapitre V, Fonctifs et concepts (25 décembre 2026)
 
 - V10.323 validée 4/4 et fusionnée (PR #257, 0f00e2bfebfe89ae1544ccd96441e7bd46003801). V10.324 (PR #258, 5b798926d3a0bf900428e300d3918bc9817e3dbd) : 3/4 workflows réussis au dernier contrôle ; dernier test Atlas 1 en cours. V10.325 construite sur cette dernière version ; fusion dans l’ordre des validations.
@@ -968,7 +978,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Cinéma | `work-cinema` | V10.303 fusionnée : 22/22 chapitres (I–XII et I–X), 404 repères ; synthèse, entrées novices et harmonisation ciblée des signes, interludes et nœuds transversaux ; 4/4 contrôles réussis |
 | Foucault | `work-foucault` | V10.309 fusionnée 4/4 : 6/6 ensembles approfondis, 229 repères, 63 ateliers, 26 tableaux + 2 de synthèse ; guide historique préservé |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée 4/4 : harmonisation des six dimensions, 9/9 chapitres, 538 repères, 143 ateliers, 55 + 2 tableaux de synthèse ; guide LOCK V10.86 préservé |
-| Qu’est-ce que la philosophie ? | `work-qlp` | V10.325 candidate : 6/9 ensembles, 5/7 chapitres ; introduction et I–V traités p. 7–17, 21–108, 111–127 ; 487 repères, 93 ateliers, 56 tableaux ; V10.323 fusionnée, V10.324 en attente de validation finale ; guide LOCK V10.86 préservé ; chapitre VI et validation à venir |
+| Qu’est-ce que la philosophie ? | `work-qlp` | V10.326 candidate : 7/9 ensembles, 6/7 chapitres ; introduction et I–VI traités p. 7–17, 21–108, 111–153 ; 602 repères, 114 ateliers, 69 tableaux ; V10.325 fusionnée ; guide LOCK V10.86 préservé ; chapitre VII et validation à venir |
 | L’Épuisé | `work-epuise` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 | Critique et clinique | `work-cc` | Carte-mère V10.86 intégrée ; relecture du fond et du texte à faire |
 

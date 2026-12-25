@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/6\/9 ensembles approfondis · 5\/7 chapitres · 487 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/7\/9 ensembles approfondis · 6\/7 chapitres · 602 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -8084,6 +8084,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre V QLP '+width);
+  }
+
+  // V10.326 — Prospects et concepts.
+  await qlpFive325.locator('[data-a1-qlp-focus="a1-qlp-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-6');
+  const qlpSix326=page.locator('#a1-qlp-depth-6');
+  assert.equal(await qlpSix326.locator('[data-a1-qlp-unit]').count(),115);
+  assert.equal(await qlpSix326.locator('[data-a1-qlp-lab]').count(),21);
+  assert.equal(await qlpSix326.locator('[data-a1-lds-depth-table]').count(),13);
+  assert.equal(await qlpSix326.locator('[data-a1-qlp-term]').count(),77);
+  assert.equal(await qlpSix326.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),54);
+  const logic326=qlpSix326.locator('[data-a1-lds-depth-table]').nth(2);
+  assert.equal(await logic326.locator('tbody tr').count(),6);
+  assert.match(await logic326.innerText(),/Non-démontrabilité interne/);
+  await qlpSix326.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpSix326.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-russell','author-bousquet','work-lds']){
+    await qlpSix326.locator('[data-a1-qlp-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-qlp-back-6-'+s,slug);
+    await page.locator('#a1-qlp-back-6-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-6');
+  }
+  await qlpSix326.locator('[data-a1-qlp-term="Entre-temps (QLP)"]').click();
+  const entre326=page.locator('.glossary-item[data-name="entre-temps (qlp)"]');
+  await entre326.waitFor();
+  assert.ok(await entre326.locator('[data-a1-qlp-gloss-context="6"]').isVisible());
+  await entre326.locator('[data-a1-qlp-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-6');
+  await qlpSix326.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  for(const id of ['0','1','2','3','4','5','6']) assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="6"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-6');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre VI QLP '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
