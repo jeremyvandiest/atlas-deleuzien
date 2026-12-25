@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/5\/9 ensembles approfondis · 4\/7 chapitres · 399 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/6\/9 ensembles approfondis · 5\/7 chapitres · 487 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -8046,6 +8046,44 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre IV QLP '+width);
+  }
+
+  // V10.325 — Fonctifs et concepts : deux coupes du chaos, vérifications scientifiques.
+  await qlpFour324.locator('[data-a1-qlp-focus="a1-qlp-depth-5"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-5');
+  const qlpFive325=page.locator('#a1-qlp-depth-5');
+  assert.equal(await qlpFive325.locator('[data-a1-qlp-unit]').count(),88);
+  assert.equal(await qlpFive325.locator('[data-a1-qlp-lab]').count(),16);
+  assert.equal(await qlpFive325.locator('[data-a1-lds-depth-table]').count(),10);
+  assert.equal(await qlpFive325.locator('[data-a1-qlp-term]').count(),61);
+  assert.equal(await qlpFive325.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),41);
+  const scientific325=qlpFive325.locator('[data-a1-lds-depth-table]').nth(3);
+  assert.equal(await scientific325.locator('tbody tr').count(),5);
+  assert.match(await scientific325.innerText(),/299 792 458/);
+  assert.match(await scientific325.innerText(),/indépendante de ZFC/);
+  await qlpFive325.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpFive325.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-bergson','author-russell','work-lds']){
+    await qlpFive325.locator('[data-a1-qlp-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-qlp-back-5-'+s,slug);
+    await page.locator('#a1-qlp-back-5-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-5');
+  }
+  await qlpFive325.locator('[data-a1-qlp-term="Sensibilia (QLP)"]').click();
+  const sensibilia325=page.locator('.glossary-item[data-name="sensibilia (qlp)"]');
+  await sensibilia325.waitFor();
+  assert.ok(await sensibilia325.locator('[data-a1-qlp-gloss-context="5"]').isVisible());
+  await sensibilia325.locator('[data-a1-qlp-gloss-context="5"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-5');
+  await qlpFive325.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  for(const id of ['0','1','2','3','4','5']) assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="5"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-5');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre V QLP '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
