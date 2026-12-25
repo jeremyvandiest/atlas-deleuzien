@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/7\/18 ensembles.*6\/17 chapitres.*329 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/9\/18 ensembles.*8\/17 chapitres.*401 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8423,6 +8423,51 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre VI / '+width);
+  }
+
+
+  // V10.335 — Masoch et Whitman : suspens, corps-langage, fragment et relations.
+  await ccSix334.locator('[data-a1-cc-focus="a1-cc-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-7');
+  const ccSeven335=page.locator('#a1-cc-depth-7');
+  await ccSeven335.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccSeven335.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const [id,panel,units,labs,tables,terms,links,sources,slugs,glossNames] of [
+    [7,ccSeven335,27,9,5,22,30,1,['author-masoch','work-masoch','work-kafka'],['Corps-langage (CC)','Suspens']],
+    [8,page.locator('#a1-cc-depth-8'),45,14,8,33,44,3,['author-whitman','author-dhlawrence','work-es','transversal-world'],['Tout après les fragments (CC)','Relations extérieures','Physique des relations (CC)']]
+  ]){
+    if(id===8){
+      await ccSeven335.locator('[data-a1-cc-focus="a1-cc-depth-8"]').click();
+      await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-8');
+    }
+    assert.equal(await panel.locator('[data-a1-cc-unit]').count(),units);
+    assert.equal(await panel.locator('[data-a1-cc-lab]').count(),labs);
+    assert.equal(await panel.locator('[data-a1-lds-depth-table]').count(),tables);
+    assert.equal(await panel.locator('[data-a1-cc-term]').count(),terms);
+    assert.equal(await panel.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),links);
+    assert.equal(await panel.locator('[data-a1-cc-source-check] a').count(),sources);
+    const table=panel.locator('[data-a1-lds-depth-table]').nth(id===7?2:1);
+    assert.deepEqual(await table.locator('tbody th').allTextContents(),id===7?['Opérateur littéraire','Temporalité','Question commune','Distinction']:['Puzzle','Mur cimenté','Patchwork / pierres sèches','Tout après les fragments']);
+    if(id===8)assert.equal(await panel.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody tr').count(),4);
+    for(const slug of slugs){
+      await panel.locator('[data-a1-cc-dest="'+slug+'"]').click();
+      await page.waitForFunction(s=>document.activeElement?.id===s,'a1-cc-back-'+id+'-'+slug);
+      await page.locator('#a1-cc-back-'+id+'-'+slug+' button').click();
+      await page.waitForFunction(n=>document.activeElement?.id==='a1-cc-depth-'+n,id);
+    }
+    for(const name of glossNames){
+      await panel.locator('[data-a1-cc-term="'+name+'"]').click();
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+      await item.waitFor();
+      assert.ok(await item.locator('[data-a1-cc-gloss-context="'+id+'"]').isVisible());
+      if(name==='Physique des relations (CC)')assert.equal(await item.locator('[data-a1-cc-gloss-context="6"]').count(),1);
+      await item.locator('[data-a1-cc-gloss-context="'+id+'"] button').click();
+      await page.waitForFunction(n=>document.activeElement?.id==='a1-cc-depth-'+n,id);
+    }
+    for(const width of [320,390,844,1280]){
+      await page.setViewportSize({width,height:900});
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre '+id+' / '+width);
+    }
   }
 
   await page.setViewportSize({width:1280,height:900});
