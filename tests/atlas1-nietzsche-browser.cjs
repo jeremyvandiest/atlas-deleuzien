@@ -7865,7 +7865,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-qlp'));
   const agenda320=page.locator('[data-a1-qlp-agenda]');
   await agenda320.waitFor();
-  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/4\/9 ensembles approfondis · 3\/7 chapitres · 287 repères/);
+  assert.match(await agenda320.locator('[data-a1-qlp-progress]').textContent(),/5\/9 ensembles approfondis · 4\/7 chapitres · 399 repères/);
   assert.equal(await agenda320.locator('tbody tr').count(),9);
   await agenda320.locator('[data-a1-qlp-focus="a1-qlp-history"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-history');
@@ -8010,6 +8010,42 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre III QLP '+width);
+  }
+
+  // V10.324 — Géophilosophie : conjonction contingente, trois reterritorialisations, événement.
+  await qlpThree323.locator('[data-a1-qlp-focus="a1-qlp-depth-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-4');
+  const qlpFour324=page.locator('#a1-qlp-depth-4');
+  assert.equal(await qlpFour324.locator('[data-a1-qlp-unit]').count(),112);
+  assert.equal(await qlpFour324.locator('[data-a1-qlp-lab]').count(),21);
+  assert.equal(await qlpFour324.locator('[data-a1-lds-depth-table]').count(),12);
+  assert.equal(await qlpFour324.locator('[data-a1-qlp-term]').count(),72);
+  assert.equal(await qlpFour324.locator('[data-a1-qlp-dest]:not([data-a1-qlp-dest="work-qlp"])').count(),51);
+  assert.equal(await qlpFour324.locator('[data-a1-lds-depth-table]').nth(7).locator('tbody tr').count(),3);
+  assert.match(await qlpFour324.locator('[data-a1-lds-depth-table]').last().innerText(),/Internel/);
+  await qlpFour324.locator('[data-a1-qlp-lab] summary').last().click();
+  assert.ok(await qlpFour324.locator('[data-a1-qlp-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-foucault','author-marx','route-history-becoming']){
+    await qlpFour324.locator('[data-a1-qlp-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-qlp-back-4-'+s,slug);
+    await page.locator('#a1-qlp-back-4-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-4');
+  }
+  await qlpFour324.locator('[data-a1-qlp-term="Internel (QLP)"]').click();
+  const internel324=page.locator('.glossary-item[data-name="internel (qlp)"]');
+  await internel324.waitFor();
+  assert.ok(await internel324.locator('[data-a1-qlp-gloss-context="4"]').isVisible());
+  await internel324.locator('[data-a1-qlp-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-4');
+  await qlpFour324.locator('[data-a1-qlp-term="Concept"]').click();
+  await concept320.waitFor();
+  for(const id of ['0','1','2','3','4']) assert.equal(await concept320.locator('[data-a1-qlp-gloss-context="'+id+'"]').count(),1);
+  assert.ok(await concept320.locator('[data-a1-qlp-gloss-base]').isVisible());
+  await concept320.locator('[data-a1-qlp-gloss-context="4"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-qlp-depth-4');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement chapitre IV QLP '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
