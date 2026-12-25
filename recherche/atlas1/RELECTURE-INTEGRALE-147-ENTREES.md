@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.329 — Qu’est-ce que la philosophie ? : harmonisation transversale (25 décembre 2026)
+
+- V10.328 validée 4/4 sur le commit ae960c28e6c103a8d25237b264dc623f9737b2e0 (sélecteur de test corrigé : la recherche normalise les accents) ; fusion confirmée PR #262, 22490791f2ed140e63bbd2e5b85677f4924caab7.
+- Conservation du guide thématique et des neuf ensembles de la lecture intégrale : 794 repères, 162 ateliers, 95 tableaux, 580 contextes notionnels, 385 raccords initiaux. Comparaison des données : identiques ; seule la graphie historique « Chaïde » est corrigée en « Chaoïde (QLP) » dans le guide et dans les renvois, l’ancienne notice restant accessible comme alias.
+- Vérification des références : les 195 pages de texte étudiées (p. 7–17, 21–108, 111–206) sont couvertes. Le repérage de la pagination a été contrôlé par OCR et sept positions ambiguës visuellement (p. 9, 15, 72, 75, 77, 131, 135) ; la confrontation visuelle ligne à ligne de l’intégralité du volume reste distincte et non achevée.
+- Trois parcours (première lecture, lecture intégrale, art et Théâtre du sentir) ; index par catégorie et premiers raccords intégrés près des introductions. 105 dossiers reliés : 60 auteurs, 22 œuvres, 10 routes, 7 interludes, 6 raccords transversaux. 46 synthèses argumentées, 12 nouveaux raccords en plus des 385 initiaux, 28 distinctions du glossaire. Les mentions textuelles (Schopenhauer, Lowry, Worringer, Pollock, Joyce) sont signalées ; les rapprochements Atlas ne sont pas présentés comme des citations ou des filiations. Aucun dossier fictif n’est créé.
+- Simulation des 160 routes hors audit navigateur : conservation du rendu des 159 autres routes après retrait des nouvelles cartes ; 693 destinations de navigation nouvelles valides et 105 cartes réciproques. Les 147 dossiers (107 auteurs, 23 œuvres, 10 routes, 7 interludes) sont structurellement contrôlés. Les tests navigateur sont à confirmer avant fusion V10.329.
+- Suite : après validation technique, état des lieux général de la rénovation Atlas 1 et vérification des éventuels travaux encore ouverts.
+
 ## V10.328 — Qu’est-ce que la philosophie ? : conclusion, Du chaos au cerveau (25 décembre 2026)
 
 - V10.326 validée 4/4 et fusionnée (PR #260, 5ccbf5faae2402f70888a31f2b1a650b07c4428e). V10.327 validée 4/4 et fusionnée (PR #261, 48e064581d9d65a5e4564f0ab87ab8ea6b4eb855). V10.328 construite sur cette dernière version.
