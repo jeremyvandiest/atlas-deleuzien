@@ -8239,6 +8239,48 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
   }
 
+
+  // V10.330 — Critique et clinique : architecture, avant-propos et chapitre I.
+  await page.evaluate(()=>ldsDepthFocus('work-cc','a1-cc-agenda'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
+  const cc330=page.locator('#a1-cc-agenda');
+  assert.equal(await cc330.locator('tbody tr').count(),18);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/2\/18 ensembles.*1\/17 chapitres.*48 repères/);
+  assert.ok(await page.locator('#a1-cc-history').isVisible());
+  await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
+  const ccZero330=page.locator('#a1-cc-depth-0');
+  assert.equal(await ccZero330.locator('[data-a1-cc-unit]').count(),10);
+  assert.equal(await ccZero330.locator('[data-a1-cc-lab]').count(),4);
+  assert.equal(await ccZero330.locator('[data-a1-lds-depth-table]').count(),2);
+  await ccZero330.locator('[data-a1-cc-focus="a1-cc-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-1');
+  const ccOne330=page.locator('#a1-cc-depth-1');
+  assert.equal(await ccOne330.locator('[data-a1-cc-unit]').count(),38);
+  assert.equal(await ccOne330.locator('[data-a1-cc-lab]').count(),12);
+  assert.equal(await ccOne330.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.equal(await ccOne330.locator('[data-a1-cc-term]').count(),28);
+  assert.equal(await ccOne330.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),26);
+  await ccOne330.locator('[data-a1-cc-lab] summary').nth(7).click();
+  assert.ok(await ccOne330.locator('[data-a1-cc-lab]').nth(7).locator('p').last().isVisible());
+  for(const slug of ['author-artaud','work-qlp','interlude-psy']){
+    await ccOne330.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-1-'+s,slug);
+    await page.locator('#a1-cc-back-1-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-1');
+  }
+  await ccOne330.locator('[data-a1-cc-term="Petite santé (CC)"]').click();
+  const ccHealth330=page.locator('.glossary-item[data-name="petite sante (cc)"]');
+  await ccHealth330.waitFor();
+  assert.equal(await ccHealth330.locator('[data-a1-cc-gloss-context]').count(),2);
+  assert.ok(await ccHealth330.locator('[data-a1-cc-gloss-context="1"]').isVisible());
+  await ccHealth330.locator('[data-a1-cc-gloss-context="1"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Critique et clinique '+width);
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
