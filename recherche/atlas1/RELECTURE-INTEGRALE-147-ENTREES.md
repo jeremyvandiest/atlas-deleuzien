@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.358 — Cahiers de Royaumont — Nietzsche : Jean Wahl, ordre et désordre (26 décembre 2026)
+
+- V10.356 (PR #290) : 4/4 workflows réussis au commit dfc079a4984953fa57021e383f7a45eb9df4967b (après relance Atlas 1), fusion confirmée bd403ab40aa6998a6383c1861d801cc29387eb15. PR #291 réorientée sur main, contrôles relancés au commit 4fa100a6a9ec647ad9ed45dc2bc7813a189189cc. V10.357 : 3/4 réussis, contrôle navigateur Atlas 1 en cours ; fusion non confirmée.
+- Lecture primaire du PDF Minuit 1967, réimpression 2000, p.41–46 (imprimé p.85–94) : Wahl, 31 repères, 12 ateliers, 6 tableaux, 20 contextes et 14 raccords. Ordres de commandement, du corpus et du monde ; retour comme épreuve ; instant et éclair ; donner une forme au chaos sans le supprimer ; unir sans concilier ; pluralité du oui et du non ; désaccords avec Birault, Schlechta et Heidegger ; carnets, projets et textes publiés ; nihilisme et généalogie ; faits, vérité et autoréférence ; réserves sur les modèles hiérarchiques ; deux éternités, surhomme et cycle ; genèse et valeur du résultat. Les conjectures biographiques ou psychiatriques du texte historique ne sont pas reprises comme explications cliniques.
+- PDF p.46–50 (imprimé p.95–102) : discussion, 22 repères, 10 ateliers, 5 tableaux, 19 contextes et 12 raccords. Demonbynes : perfectionnement et retour ; Wahl : critère et impensabilité ; Beaufret : contexte thermodynamique et deux hypothèses (recommencement / retour à égalité) ; intervenant X (anonyme, sans attribution conjecturale) : même ontologique / identité pragmatique et statut de l’apparence face à Hegel ; Taubes : nécessité de cohérence ; Wahl : Héraclite ; Gueroult : nouveauté en soi / dans le cycle ; Birault, Wahl, Heimsoeth et Taubes : commandement, Kant, vouloir, désir et formation de soi. Confrontation à Deleuze sans confondre les voix du colloque.
+- Cumul : 8/24 ensembles, 178 repères, 68 ateliers, 33 tableaux, 121 contextes, 79 raccords réciproques, 11 définitions nouvelles. PDF p.2–50 relues par extraction textuelle ; pages partagées aux transitions ; contrôle visuel du PDF et collation indépendante des fragments cités restent à effectuer.
+- Simulation des 160 routes hors audit : zéro erreur, contextes et destinations vérifiés, guides historiques identiques après retrait des ajouts hors glossaire. Tests navigateur étendus aux huit ensembles et aux quatre largeurs. CI V10.358 et fusion à confirmer. Prochaine tranche : Gabriel Marcel et sa discussion.
+
 ## V10.357 — Cahiers de Royaumont — Nietzsche : Löwith, récupération du monde et discussion (26 décembre 2026)
 
 - V10.356 (PR #290) : 3/4 workflows réussis ; le contrôle Atlas 1 Nietzsche browser a été annulé puis relancé, encore en cours au moment de ce registre. Fusion non confirmée.
@@ -1316,7 +1324,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Proust et les signes | `work-proust` | V10.245 intégrée avec correctif V10.246 (PR #181 fusionnée, 4/4) : 15/15 unités, 287 repères et harmonisation ; guide historique intact. |
 | Le Bergsonisme | `work-bergson` | V10.205 fusionnée (PR #145) : audit transversal, accès au corpus original et confrontations des cinq chapitres du Bergsonisme (V10.197–200 et contrepoint V10.196) ; distinguer corpus de Bergson et commentaire de Deleuze. |
 | Présentation de Sacher-Masoch | `work-masoch` | Guide LOCK préservé ; V10.355 fusionnée, 12/12 ensembles, 350 repères, 135 ateliers, 59 tableaux de chapitre, audit PDF 113/113 pages et 20 contrôles visuels ciblés. |
-| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.357 : 6/24 ensembles approfondis, 125 repères, 46 ateliers, 22 tableaux. CI et fusion à confirmer. |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.358 : 8/24 ensembles approfondis, 178 repères, 68 ateliers, 33 tableaux. CI et fusion à confirmer. |
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
