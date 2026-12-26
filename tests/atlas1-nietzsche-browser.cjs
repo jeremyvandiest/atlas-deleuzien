@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/17\/18 ensembles.*16\/17 chapitres.*899 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/18\/18 ensembles.*17\/17 chapitres.*987 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8770,6 +8770,50 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XVI / '+width);
+  }
+
+  // V10.344 — Spinoza et les trois Éthiques : signes, concepts, essences.
+  await page.locator('#a1-cc-depth-16 [data-a1-cc-focus="a1-cc-depth-17"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-17');
+  const ccSeventeen344=page.locator('#a1-cc-depth-17');
+  assert.equal(await ccSeventeen344.locator('[data-a1-cc-unit]').count(),88);
+  assert.equal(await ccSeventeen344.locator('[data-a1-cc-lab]').count(),34);
+  assert.equal(await ccSeventeen344.locator('[data-a1-lds-depth-table]').count(),13);
+  assert.equal(await ccSeventeen344.locator('[data-a1-cc-term]').count(),61);
+  assert.equal(await ccSeventeen344.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),51);
+  assert.equal(await ccSeventeen344.locator('[data-a1-cc-source-check] a').count(),8);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(1).locator('tbody th').allTextContents(),["Signes","Concepts","Essences","Coexistence"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(3).locator('tbody th').allTextContents(),["Indicatifs","Abstractifs","Impératifs","Interprétatifs","Augmentatifs","Diminutifs","Fluctuants"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(5).locator('tbody th').allTextContents(),["Rencontre favorable","Notion commune restreinte","Extension raisonnée","Affect actif"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),["Geste","Rythme","Nécessité","Lecture","Limite"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(8).locator('tbody th').allTextContents(),["Affections","Affects","Notions communes","Essences"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(9).locator('tbody th').allTextContents(),["Condition","Médiation 1","Médiation 2","Conséquence","Limite"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(10).locator('tbody th').allTextContents(),["V, 10","V, 14 et 22","V, 30"]);
+  assert.deepEqual(await ccSeventeen344.locator('[data-a1-lds-depth-table]').nth(11).locator('tbody th').allTextContents(),["1","2","3","4","5","6","7","8","9","10"]);
+  await ccSeventeen344.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccSeventeen344.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-spinoza','work-spinoza','author-leibniz','work-pli','work-qlp','work-lds','transversal-anti-judgment','route-being-immanence']){
+    await ccSeventeen344.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-17-'+s,slug);
+    await page.locator('#a1-cc-back-17-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-17');
+  }
+  for(const name of ['Trois Éthiques (CC)','Notion commune','Double intervalle de V, 10 (CC)','Sélection des puissances (CC)','Vitesse relative / absolue (CC)']){
+    await ccSeventeen344.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="17"]').isVisible());
+    if(name==='Sélection des puissances (CC)')assert.equal(await item.locator('[data-a1-cc-gloss-context="16"]').count(),1);
+    await item.locator('[data-a1-cc-gloss-context="17"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-17');
+  }
+  assert.equal(await page.locator('[data-a1-cc-depth]').count(),18);
+  assert.equal(await page.locator('#a1-cc-agenda tbody tr').count(),18);
+  assert.equal(await page.locator('#a1-cc-agenda tbody tr').filter({hasText:'Approfondi'}).count(),18);
+  assert.equal(await page.locator('#a1-cc-history').count(),1);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XVII / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
