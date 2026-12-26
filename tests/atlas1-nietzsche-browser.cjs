@@ -9010,6 +9010,60 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await masSynth355.locator('[data-a1-mas-focus="a1-mas-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
+
+  // V10.356 — Royaumont, ne pas confondre communication et discussion.
+  await page.evaluate(()=>go('work-royaumont'));
+  const royAgenda356=page.locator('#a1-roy-agenda');
+  await royAgenda356.waitFor();
+  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/4\/24 ensembles.*61 repères.*23 ateliers.*9 tableaux/);
+  assert.equal(await royAgenda356.locator('tbody tr').count(),24);
+  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,4);
+  assert.equal(await page.locator('#a1-roy-history').count(),1);
+  await royAgenda356.locator('[data-a1-roy-focus="a1-roy-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-depth-1');
+  for(const [id,reps,labs,tables,terms,links,slugs,names] of [
+    [1,6,3,1,3,3,['author-nietzsche'],['Généalogie']],
+    [2,8,4,2,5,4,['route-law'],['Affirmation / négation']],
+    [3,24,8,3,13,8,['author-spinoza','author-bergson'],['Béatitude','Amor fati (Royaumont)']],
+    [4,23,8,3,12,8,['author-hegel','interlude-psy'],['Affirmation / négation','Énantiodromie (Royaumont)']]
+  ]){
+    const panel=page.locator('#a1-roy-depth-'+id);
+    const body=panel.locator('[data-a1-lds-panel-body]');
+    if(!(await body.evaluate(el=>el.open))) await body.locator('summary').first().click();
+    assert.equal(await panel.locator('[data-a1-roy-unit]').count(),reps);
+    assert.equal(await panel.locator('[data-a1-roy-lab]').count(),labs);
+    assert.equal(await panel.locator('table').count(),tables);
+    assert.equal(await panel.locator('[data-a1-roy-term]').count(),terms);
+    assert.equal(await panel.locator('[data-a1-roy-dest]:not([data-a1-roy-dest="work-royaumont"])').count(),links);
+    await panel.locator('[data-a1-roy-lab] summary').last().click();
+    assert.ok(await panel.locator('[data-a1-roy-lab]').last().locator('p').last().isVisible());
+    for(const slug of slugs){
+      await panel.locator('[data-a1-roy-dest="'+slug+'"]').click();
+      await page.waitForFunction(([i,s])=>document.activeElement?.id==='a1-roy-back-'+i+'-'+s,[id,slug]);
+      await page.locator('#a1-roy-back-'+id+'-'+slug+' button').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id);
+    }
+    for(const name of names){
+      await panel.locator('[data-a1-roy-term="'+name+'"]').click();
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+      await item.waitFor();
+      assert.ok(await item.locator('[data-a1-roy-gloss-context="'+id+'"]').isVisible());
+      await item.locator('[data-a1-roy-gloss-context="'+id+'"] button').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id);
+    }
+    for(const width of [320,390,844,1280]){
+      await page.setViewportSize({width,height:900});
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Royaumont / '+id+' / '+width);
+    }
+    if(id<4){
+      await panel.locator('[data-a1-roy-focus="a1-roy-depth-'+(id+1)+'"]').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id+1);
+    }
+  }
+  assert.match(await page.locator('#a1-roy-depth-4').textContent(),/p\. 36/);
+  await page.locator('#a1-roy-depth-4 [data-a1-roy-focus="a1-roy-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
