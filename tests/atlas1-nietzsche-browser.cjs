@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/18\/18 ensembles.*17\/17 chapitres.*987 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/18\/18 ensembles.*17\/17 chapitres.*993 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8394,7 +8394,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await ccFive333.locator('[data-a1-cc-focus="a1-cc-depth-6"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-6');
   const ccSix334=page.locator('#a1-cc-depth-6');
-  assert.equal(await ccSix334.locator('[data-a1-cc-unit]').count(),98);
+  assert.equal(await ccSix334.locator('[data-a1-cc-unit]').count(),101);
   assert.equal(await ccSix334.locator('[data-a1-cc-lab]').count(),26);
   assert.equal(await ccSix334.locator('[data-a1-lds-depth-table]').count(),12);
   assert.equal(await ccSix334.locator('[data-a1-cc-term]').count(),53);
@@ -8475,7 +8475,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('#a1-cc-depth-8 [data-a1-cc-focus="a1-cc-depth-9"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-9');
   const ccNine336=page.locator('#a1-cc-depth-9');
-  assert.equal(await ccNine336.locator('[data-a1-cc-unit]').count(),58);
+  assert.equal(await ccNine336.locator('[data-a1-cc-unit]').count(),61);
   assert.equal(await ccNine336.locator('[data-a1-cc-lab]').count(),20);
   assert.equal(await ccNine336.locator('[data-a1-lds-depth-table]').count(),9);
   assert.equal(await ccNine336.locator('[data-a1-cc-term]').count(),44);
@@ -8815,6 +8815,34 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XVII / '+width);
   }
+
+  // V10.345 — Audit de clôture : couverture, parcours et retours transversaux.
+  assert.equal(await page.locator('#a1-cc-depth-6 .lds-depth-unit .source-note').filter({hasText:'Page PDF 76 ·'}).count(),3);
+  assert.equal(await page.locator('#a1-cc-depth-9 .lds-depth-unit .source-note').filter({hasText:'Page PDF 97 ·'}).count(),3);
+  assert.deepEqual(await page.evaluate(()=>{
+    const seen=new Set(Object.values(A1_CC_DEPTH).flatMap(d=>d.u.map(u=>u[3])));
+    return Array.from({length:207},(_,i)=>i+7).filter(i=>!seen.has(i));
+  }),[]);
+  await page.locator('#a1-cc-depth-17 [data-a1-cc-focus="a1-cc-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-synthesis');
+  const synthesis345=page.locator('#a1-cc-synthesis');
+  assert.equal(await synthesis345.locator('[data-a1-cc-cross-path]').count(),5);
+  for(const [order,chapter] of [[0,1],[1,13],[2,14],[3,17],[4,16]]){
+    const detail=synthesis345.locator('[data-a1-cc-cross-path="'+order+'"]');
+    if(!await detail.evaluate(x=>x.open))await detail.locator('summary').click();
+    await detail.locator('[data-a1-cc-focus="a1-cc-depth-'+chapter+'"]').click();
+    await page.waitForFunction(i=>document.activeElement?.id==='a1-cc-depth-'+i,chapter);
+    await page.locator('#a1-cc-depth-'+chapter+' [data-a1-cc-focus="a1-cc-synthesis"]').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-synthesis');
+  }
+  await synthesis345.locator('[data-a1-cc-cross-distinctions] summary').click();
+  assert.equal(await synthesis345.locator('[data-a1-cc-cross-distinctions] tbody tr').count(),7);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement synthèse CC / '+width);
+  }
+  await synthesis345.locator('[data-a1-cc-focus="a1-cc-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
 
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
