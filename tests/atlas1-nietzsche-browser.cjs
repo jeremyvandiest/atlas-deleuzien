@@ -8848,9 +8848,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-epuise'));
   const epuAgenda346=page.locator('#a1-epu-agenda');
   await epuAgenda346.waitFor();
-  assert.match(await epuAgenda346.locator('[data-a1-epu-progress]').textContent(),/4\/8 ensembles.*101 repères.*46 ateliers.*21 tableaux/);
+  assert.match(await epuAgenda346.locator('[data-a1-epu-progress]').textContent(),/6\/8 ensembles.*163 repères.*73 ateliers.*34 tableaux/);
   assert.equal(await epuAgenda346.locator('tbody tr').count(),8);
-  assert.equal((await epuAgenda346.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,4);
+  assert.equal((await epuAgenda346.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,6);
   assert.equal(await epuAgenda346.locator('[data-a1-epu-sources] a').count(),5);
   assert.equal(await page.locator('#a1-epu-history').count(),1);
   await epuAgenda346.locator('[data-a1-epu-focus="a1-epu-depth-1"]').click();
@@ -8859,7 +8859,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [1,25,12,5,17,21,['author-beckett','work-dr','work-cc'],['Fatigue / épuisement (Épuisé)','Épuisement','Possible']],
     [2,19,9,4,18,23,['author-beckett','work-cc','transversal-language'],['Langue II (Épuisé)','Silence','Autrui']],
     [3,31,13,6,26,26,['work-cinema','work-bacon','work-qlp','transversal-language'],['Image-processus (Épuisé)','Langue III','Espace quelconque','Possible']],
-    [4,26,12,6,24,25,['author-beckett','work-cinema','work-mp','route-sense-event'],['Dépotentialisation (Épuisé)','Potentialité spatiale (Épuisé)','Épuisement','Espace quelconque']]
+    [4,26,12,6,24,25,['author-beckett','work-cinema','work-mp','route-sense-event'],['Dépotentialisation (Épuisé)','Potentialité spatiale (Épuisé)','Épuisement','Espace quelconque']],
+    [5,33,14,7,35,29,['work-cinema','work-cc','author-carroll','work-lds'],['Composition locale (Épuisé)','Scission audiovisuelle (Épuisé)','Possible','Image-processus (Épuisé)']],
+    [6,29,13,6,32,29,['author-beckett','work-bacon','work-bergson','work-qlp'],['Chambre mentale (Épuisé)','Autodissipation (Épuisé)','Épuisement','Image-processus (Épuisé)']]
   ]){
     const panel=page.locator('#a1-epu-depth-'+id);
     assert.equal(await panel.locator('[data-a1-epu-unit]').count(),reps);
@@ -8882,7 +8884,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await item.locator('[data-a1-epu-gloss-context="'+id+'"]').isVisible());
       if(name==='Épuisement'||name==='Possible'){
         assert.equal(await item.locator('[data-a1-epu-gloss-base]').count(),1);
-        assert.equal(await item.locator('[data-a1-epu-gloss-context]').count(),name==='Possible'?4:3);
+        assert.equal(await item.locator('[data-a1-epu-gloss-context]').count(),name==='Possible'?6:5);
       }
       await item.locator('[data-a1-epu-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id);
@@ -8891,12 +8893,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Épuisé / '+id+' / '+width);
     }
-    if(id<4){
+    if(id<6){
       await panel.locator('[data-a1-epu-focus="a1-epu-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id+1);
     }
   }
-  await page.locator('#a1-epu-depth-4 [data-a1-epu-focus="a1-epu-agenda"]').click();
+  await page.locator('#a1-epu-depth-6 [data-a1-epu-focus="a1-epu-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
 
   await page.setViewportSize({width:1280,height:900});
