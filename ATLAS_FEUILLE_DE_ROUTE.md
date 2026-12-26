@@ -1,5 +1,14 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.347 — L’Épuisé : langue III, image, espace et Quad (26 décembre 2026)
+
+- V10.346, PR #280 au commit 2724230713a1ccfa74b77a136fbae002fba75632 : 4/4 workflows réussis, fusionnée sur main (700fe32c8e7e98d7cbf59af9d573b4cf72b8d871). PR #281 réorientée vers main ; cette mise à jour documentaire relance la CI V10.347.
+- Source : Deleuze, The Exhausted, traduction Anthony Uhlmann, SubStance 24(3), 1995, p.8–14 ; https://kdm.akbild.ac.at/wp-content/uploads/2024/04/Gilles-Deleuze-The-Exhausted-komprimiert.pdf. Lecture analytique du commentaire, non édition ou reproduction du texte de Beckett, de sa mise en scène, de chorégraphie ou de musique. Pagination de la revue, pas de l'édition française ; vérification visuelle et collation française non effectuées.
+- Ensemble 3 : 31 repères, 13 ateliers, 6 tableaux, 26 raccords, 26 contextes ; hiatus, singularité indéfinie mais déterminée, image-processus et dissipation, rapport aux mots et à la voix, espace quelconque précis et non assigné, ritournelle motrice, potentialité spatiale, quatre opérateurs d'épuisement et distinction de leurs objets. Confrontations à Cinéma, Bacon, Mille Plateaux, Critique et clinique, QLP, Bergson et Artaud. Exemples et ateliers indépendants, pas d'identification automatique entre les concepts des œuvres.
+- Ensemble 4 : 26 repères, 12 ateliers, 6 tableaux, 25 raccords, 24 contextes ; espace global, désindividualisation, relation entre lieu et effectuation, distinction répétition/exhaustivité, potentialité de rencontre, dépotentialisation par écart constitutif, gestus et dissonance. Ne pas reconstruire la partition chorégraphique de Quad ; exercices abstraits inventés. Comparaison introductive global/fragmentaire avant Trio du fantôme.
+- Bilan cumulatif : 4/8 ensembles, 101 repères, 46 ateliers, 21 tableaux, 95 raccords et 85 contextes, 23 nouvelles notices (+12). Simulation des 160 routes hors audit : aucune erreur ; après retrait des ajouts circonscrits, guide historique et routes antérieures identiques ; données des deux premiers ensembles intactes ; notices précédentes intactes, anciens contextes conservés, 95 retours réciproques et 85 contextes présents, aucun doublon intra-ensemble. Syntaxe JS réussie ; tests navigateur étendus aux quatre ensembles et quatre largeurs, CI et rendu visuel à confirmer.
+- Prochaine étude : Trio du fantôme (p.14–18), espace fragmenté, voix, image et analyse non reproductrice de la musique.
+
 ## V10.346 — L’Épuisé : fatigue, combinatoire, noms et voix (26 décembre 2026)
 
 - V10.345 : PR #279, 4/4 workflows réussis au commit 4bcdb9bd009f651e23b7e4d63c4e7448bf8aaea7, fusionnée sur main (a26482894b97b0b659535b4194f3a100f91e4ad5). Critique et clinique : 18/18 ensembles et 207/207 pages du corps de l'ouvrage couvertes par des repères ; clôture de la passe éditoriale, et non certification mot à mot de l'édition.

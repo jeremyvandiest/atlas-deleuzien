@@ -8848,16 +8848,18 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-epuise'));
   const epuAgenda346=page.locator('#a1-epu-agenda');
   await epuAgenda346.waitFor();
-  assert.match(await epuAgenda346.locator('[data-a1-epu-progress]').textContent(),/2\/8 ensembles.*44 repères.*21 ateliers.*9 tableaux/);
+  assert.match(await epuAgenda346.locator('[data-a1-epu-progress]').textContent(),/4\/8 ensembles.*101 repères.*46 ateliers.*21 tableaux/);
   assert.equal(await epuAgenda346.locator('tbody tr').count(),8);
-  assert.equal((await epuAgenda346.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,2);
+  assert.equal((await epuAgenda346.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,4);
   assert.equal(await epuAgenda346.locator('[data-a1-epu-sources] a').count(),5);
   assert.equal(await page.locator('#a1-epu-history').count(),1);
   await epuAgenda346.locator('[data-a1-epu-focus="a1-epu-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-depth-1');
   for(const [id,reps,labs,tables,terms,links,slugs,names] of [
     [1,25,12,5,17,21,['author-beckett','work-dr','work-cc'],['Fatigue / épuisement (Épuisé)','Épuisement','Possible']],
-    [2,19,9,4,18,23,['author-beckett','work-cc','transversal-language'],['Langue II (Épuisé)','Silence','Autrui']]
+    [2,19,9,4,18,23,['author-beckett','work-cc','transversal-language'],['Langue II (Épuisé)','Silence','Autrui']],
+    [3,31,13,6,26,26,['work-cinema','work-bacon','work-qlp','transversal-language'],['Image-processus (Épuisé)','Langue III','Espace quelconque','Possible']],
+    [4,26,12,6,24,25,['author-beckett','work-cinema','work-mp','route-sense-event'],['Dépotentialisation (Épuisé)','Potentialité spatiale (Épuisé)','Épuisement','Espace quelconque']]
   ]){
     const panel=page.locator('#a1-epu-depth-'+id);
     assert.equal(await panel.locator('[data-a1-epu-unit]').count(),reps);
@@ -8880,7 +8882,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await item.locator('[data-a1-epu-gloss-context="'+id+'"]').isVisible());
       if(name==='Épuisement'||name==='Possible'){
         assert.equal(await item.locator('[data-a1-epu-gloss-base]').count(),1);
-        assert.equal(await item.locator('[data-a1-epu-gloss-context]').count(),2);
+        assert.equal(await item.locator('[data-a1-epu-gloss-context]').count(),name==='Possible'?4:3);
       }
       await item.locator('[data-a1-epu-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id);
@@ -8889,12 +8891,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Épuisé / '+id+' / '+width);
     }
-    if(id===1){
-      await panel.locator('[data-a1-epu-focus="a1-epu-depth-2"]').click();
-      await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-depth-2');
+    if(id<4){
+      await panel.locator('[data-a1-epu-focus="a1-epu-depth-'+(id+1)+'"]').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id+1);
     }
   }
-  await page.locator('#a1-epu-depth-2 [data-a1-epu-focus="a1-epu-agenda"]').click();
+  await page.locator('#a1-epu-depth-4 [data-a1-epu-focus="a1-epu-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
 
   await page.setViewportSize({width:1280,height:900});
