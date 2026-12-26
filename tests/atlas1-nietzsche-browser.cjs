@@ -8932,20 +8932,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await synthesis349.locator('[data-a1-epu-focus="a1-epu-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
 
-  // V10.350 — Présentation de Sacher-Masoch, avant-propos et premier chapitre.
+  // V10.351 — Présentation de Sacher-Masoch, quatre premiers ensembles.
   await page.evaluate(()=>go('work-masoch'));
   const masAgenda350=page.locator('#a1-mas-agenda');
   await masAgenda350.waitFor();
-  assert.match(await masAgenda350.locator('[data-a1-mas-progress]').textContent(),/2\/12 ensembles.*53 repères.*25 ateliers.*10 tableaux/);
+  assert.match(await masAgenda350.locator('[data-a1-mas-progress]').textContent(),/4\/12 ensembles.*106 repères.*45 ateliers.*18 tableaux/);
   assert.equal(await masAgenda350.locator('tbody tr').count(),12);
-  assert.equal((await masAgenda350.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,2);
+  assert.equal((await masAgenda350.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,4);
   assert.equal(await masAgenda350.locator('[data-a1-mas-sources] a').count(),3);
   assert.equal(await page.locator('#a1-mas-history').count(),1);
   await masAgenda350.locator('[data-a1-mas-focus="a1-mas-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-depth-1');
   for(const [id,reps,labs,tables,terms,links,slugs,names] of [
     [1,20,10,4,18,21,['author-masoch','work-cc','author-sade'],['Pseudo-unité (Masoch)','Symptomatologie','Critique / clinique']],
-    [2,33,15,6,31,30,['author-sade','work-epuise','work-spinoza','transversal-language'],['Pornologie (Masoch)','Démonstration sadienne (Masoch)','Symptomatologie','Contrat masochiste']]
+    [2,33,15,6,31,30,['author-sade','work-epuise','work-spinoza','transversal-language'],['Pornologie (Masoch)','Démonstration sadienne (Masoch)','Symptomatologie','Contrat masochiste']],
+    [3,26,10,4,18,17,['author-klossowski','work-dr','route-image-thought','transversal-language'],['Négatif / négation pure (Masoch)','Dénégation (Masoch)','Répétition']],
+    [4,27,10,4,19,18,['author-hume','work-es','route-difference','route-law'],['Umwelt (Masoch)','Sujet / élément (Masoch)','Analogie / genèse (Masoch)','Symptomatologie','Contrat masochiste']]
   ]){
     const panel=page.locator('#a1-mas-depth-'+id);
     assert.equal(await panel.locator('[data-a1-mas-unit]').count(),reps);
@@ -8968,7 +8970,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await item.locator('[data-a1-mas-gloss-context="'+id+'"]').isVisible());
       if(name==='Symptomatologie'||name==='Contrat masochiste'){
         assert.equal(await item.locator('[data-a1-mas-gloss-base]').count(),1);
-        assert.equal(await item.locator('[data-a1-mas-gloss-context]').count(),2);
+        assert.equal(await item.locator('[data-a1-mas-gloss-context]').count(),3);
       }
       await item.locator('[data-a1-mas-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-mas-depth-'+i,id);
@@ -8977,12 +8979,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Masoch / '+id+' / '+width);
     }
-    if(id===1){
-      await panel.locator('[data-a1-mas-focus="a1-mas-depth-2"]').click();
-      await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-depth-2');
+    if(id<4){
+      await panel.locator('[data-a1-mas-focus="a1-mas-depth-'+(id+1)+'"]').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-mas-depth-'+i,id+1);
     }
   }
-  await page.locator('#a1-mas-depth-2 [data-a1-mas-focus="a1-mas-agenda"]').click();
+  await page.locator('#a1-mas-depth-4 [data-a1-mas-focus="a1-mas-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
   await page.setViewportSize({width:1280,height:900});
