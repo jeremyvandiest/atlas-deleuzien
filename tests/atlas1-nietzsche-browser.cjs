@@ -8932,13 +8932,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await synthesis349.locator('[data-a1-epu-focus="a1-epu-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
 
-  // V10.353 — Présentation de Sacher-Masoch, huit premiers ensembles.
+  // V10.354 — Présentation de Sacher-Masoch, dix premiers ensembles.
   await page.evaluate(()=>go('work-masoch'));
   const masAgenda350=page.locator('#a1-mas-agenda');
   await masAgenda350.waitFor();
-  assert.match(await masAgenda350.locator('[data-a1-mas-progress]').textContent(),/8\/12 ensembles.*218 repères.*87 ateliers.*37 tableaux/);
+  assert.match(await masAgenda350.locator('[data-a1-mas-progress]').textContent(),/10\/12 ensembles.*275 repères.*109 ateliers.*47 tableaux/);
   assert.equal(await masAgenda350.locator('tbody tr').count(),12);
-  assert.equal((await masAgenda350.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,8);
+  assert.equal((await masAgenda350.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,10);
   assert.equal(await masAgenda350.locator('[data-a1-mas-sources] a').count(),3);
   assert.equal(await page.locator('#a1-mas-history').count(),1);
   await masAgenda350.locator('[data-a1-mas-focus="a1-mas-depth-1"]').click();
@@ -8951,7 +8951,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [5,23,8,4,17,16,['author-masoch','work-mp','route-image-thought'],['Trois figures féminines (Masoch)','Mère orale (Masoch)','Froid masochiste','Symptomatologie']],
     [6,33,12,5,24,19,['author-freud','work-ao','work-lds','route-law'],['Ordre inter-maternel (Masoch)','Double dénégation (Masoch)','Tiers (Masoch)','Contrat masochiste']],
     [7,28,10,5,22,21,['author-hume','work-es','route-time','work-epuise'],['Attente pure (Masoch)','Formalisme (Masoch)','Institution / contrat (Masoch)','Contrat masochiste']],
-    [8,28,12,5,24,23,['author-platon','work-kant','work-kafka','transversal-anti-judgment'],['Image classique / moderne de la loi (Masoch)','Ironie / humour (Masoch)','Condition / cause (Masoch)','Symptomatologie']]
+    [8,28,12,5,24,23,['author-platon','work-kant','work-kafka','transversal-anti-judgment'],['Image classique / moderne de la loi (Masoch)','Ironie / humour (Masoch)','Condition / cause (Masoch)','Symptomatologie']],
+    [9,28,11,5,23,20,['author-masoch','author-hume','work-es','route-law'],['Contrat / loi / rite (Masoch)','Seconde naissance (Masoch)','Forme / drame (Masoch)','Contrat masochiste']],
+    [10,29,11,5,25,21,['author-freud','work-ao','work-dr','route-transc-genesis'],['Retournement / projection (Masoch)','Blanc structural (Masoch)','Condition structurale / événement vécu (Masoch)','Intrication / désintrication (Masoch)']]
   ]){
     const panel=page.locator('#a1-mas-depth-'+id);
     assert.equal(await panel.locator('[data-a1-mas-unit]').count(),reps);
@@ -8974,7 +8976,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await item.locator('[data-a1-mas-gloss-context="'+id+'"]').isVisible());
       if(name==='Symptomatologie'||name==='Contrat masochiste'){
         assert.equal(await item.locator('[data-a1-mas-gloss-base]').count(),1);
-        assert.equal(await item.locator('[data-a1-mas-gloss-context]').count(),name==='Symptomatologie'?6:6);
+        assert.equal(await item.locator('[data-a1-mas-gloss-context]').count(),name==='Symptomatologie'?6:7);
       }
       await item.locator('[data-a1-mas-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-mas-depth-'+i,id);
@@ -8983,12 +8985,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Masoch / '+id+' / '+width);
     }
-    if(id<8){
+    if(id<10){
       await panel.locator('[data-a1-mas-focus="a1-mas-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-mas-depth-'+i,id+1);
     }
   }
-  await page.locator('#a1-mas-depth-8 [data-a1-mas-focus="a1-mas-agenda"]').click();
+  await page.locator('#a1-mas-depth-10 [data-a1-mas-focus="a1-mas-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
   await page.setViewportSize({width:1280,height:900});
