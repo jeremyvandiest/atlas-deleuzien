@@ -1,5 +1,16 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.356 — Cahiers de Royaumont — Nietzsche : ouverture, Birault et discussion (26 décembre 2026)
+
+- V10.354 : 4/4 workflows réussis au commit f3b6d3347202d59a274f6ca8573800f2f8128f9e, fusion 907db8c8e8111aa5248f10a8c6471c1c11210f1a. V10.355 : 4/4 workflows réussis au commit dee97524a24260bf2bf4213759a4e9053f54f1c5, fusion dcbd22770bb60a787f9b47994c3ad0dfa9d53cbd. Présentation de Sacher-Masoch : clôture de la lecture suivie.
+- Cahiers de Royaumont : texte primaire français Minuit 1967, réimpression 2000, PDF 144 pages « Cahiers De Royaumont - Nietzsche(2).pdf ». Cartographie des 24 ensembles à partir du sommaire PDF p.143 (imprimé p.289). L'ancien guide historique et la carte-mère LOCK demeurent inchangés. Distinction systématique communication/discussion/source citée/interprétation Atlas. Lacunes de publication repérées, discussion Löwith reconstituée.
+- Avant-propos (PDF p.2) : 6 repères, 3 ateliers, 1 tableau. Historique, découpage, omissions, références, édition critique.
+- Introduction de Gueroult (PDF p.3–4) : 8 repères, 4 ateliers, 2 tableaux. Trois métamorphoses, niveaux de lecture, transmutation, critique et création.
+- Birault (PDF p.5–13) : 24 repères, 8 ateliers, 3 tableaux. Béatitude comme source et non salaire, fragment maître-disciple, évaluation et perspective, idéal ascétique, abondance et création, devenir et amor fati.
+- Discussion (PDF p.13–21) : 23 repères, 8 ateliers, 3 tableaux. Attribution des objections (Heimsoeth, Roos, de Gandillac, Gueroult, Granier, Deleuze, Kelkel, Baroni, Wahl, Demonbynes, Boehm, Beaufret, Goldmann). Intervention Deleuze, imprimé p.36 (PDF p.17) : négativité des types réactifs, ne pas la convertir en principe génétique des types supérieurs. Priorité génétique de l'affirmation, difficulté dialectique, traduction, vérité, statut philologique et analogie jungienne.
+- 4/24 ensembles : 61 repères, 23 ateliers, 9 tableaux, 33 contextes notionnels, 23 raccords réciproques, 2 nouvelles définitions. PDF p.2–21 relues par extraction textuelle et repérées ; contrôle visuel des pages et collation des auteurs cités non réalisés à ce stade. Les plages indiquent les passages à relire, sans prétendre à une transcription littérale. Les autres questions directrices de la carte-mère sont provisoires, à préciser lors de leur lecture.
+- Validation simulée : 160 routes rendues (hors audit), zéro erreur, contextes et destinations vérifiés, guides historiques identiques après retrait des ajouts hors glossaire. Tests navigateur ajoutés aux quatre largeurs et aux allers-retours ; CI V10.356 et fusion à confirmer. Prochaine tranche : Löwith et sa discussion.
+
 ## V10.355 — Présentation de Sacher-Masoch : l'instinct de mort, scission structurale et clôture éditoriale (26 décembre 2026)
 
 - V10.352 (PR #286) : 4/4 workflows réussis au commit 0a866e82b2e27305079c0b8143a34b46a0b7ba4f, fusion confirmée 902b656023361ec22549531a1e562e1d5a614627. PR #287 réorientée sur main, contrôles relancés au commit 0a8065b60c0577bdfe2c3297f15898d1da4d1794 ; PR #288 empilée sur V10.353, fusions non confirmées.
@@ -1296,8 +1307,8 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | La philosophie critique de Kant | `work-kant` | V10.95 fusionnée (PR #32) : carte-mère complète et première passe transversale ; collation intégrale à distinguer. |
 | Proust et les signes | `work-proust` | V10.245 intégrée avec correctif V10.246 (PR #181 fusionnée, 4/4) : 15/15 unités, 287 repères et harmonisation ; guide historique intact. |
 | Le Bergsonisme | `work-bergson` | V10.205 fusionnée (PR #145) : audit transversal, accès au corpus original et confrontations des cinq chapitres du Bergsonisme (V10.197–200 et contrepoint V10.196) ; distinguer corpus de Bergson et commentaire de Deleuze. |
-| Présentation de Sacher-Masoch | `work-masoch` | Guide thématique LOCK préservé ; V10.350 ouvre la lecture suivie : 2/12 ensembles, 53 repères, 14/14 pages de la plage p.4–17 du PDF français. Fusion et rendu visuel à confirmer. |
-| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique du volume collectif à ouvrir, sans réécrire Nietzsche et la philosophie. |
+| Présentation de Sacher-Masoch | `work-masoch` | Guide LOCK préservé ; V10.355 fusionnée, 12/12 ensembles, 350 repères, 135 ateliers, 59 tableaux de chapitre, audit PDF 113/113 pages et 20 contrôles visuels ciblés. |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.356 : nouvelle carte-mère 24 ensembles, 4/24 approfondis, 61 repères, 23 ateliers et 9 tableaux. CI et fusion à confirmer. |
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
