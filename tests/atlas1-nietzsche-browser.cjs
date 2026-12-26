@@ -9011,13 +9011,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
 
-  // V10.358 — Royaumont, ne pas confondre communication et discussion.
+  // V10.359 — Royaumont, ne pas confondre communication et discussion.
   await page.evaluate(()=>go('work-royaumont'));
   const royAgenda356=page.locator('#a1-roy-agenda');
   await royAgenda356.waitFor();
-  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/8\/24 ensembles.*178 repères.*68 ateliers.*33 tableaux/);
+  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/10\/24 ensembles.*236 repères.*91 ateliers.*45 tableaux/);
   assert.equal(await royAgenda356.locator('tbody tr').count(),24);
-  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,8);
+  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,10);
   assert.equal(await page.locator('#a1-roy-history').count(),1);
   await royAgenda356.locator('[data-a1-roy-focus="a1-roy-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-depth-1');
@@ -9029,7 +9029,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [5,41,14,8,29,18,['author-heraclite','author-leibniz','route-time'],['Récupération du monde','Fatum / histoire (Royaumont)','Aeternitas / sempiternitas (Royaumont)']],
     [6,23,9,5,20,12,['author-kant','route-history-becoming'],['Innocence du devenir (Royaumont)','Volonté de puissance']],
     [7,31,12,6,20,14,['author-kierkegaard','route-difference'],['Ordre / désordre (Royaumont)','Unir sans concilier (Royaumont)']],
-    [8,22,10,5,19,12,['work-kant','route-time'],['Même ontologique / identité pragmatique (Royaumont)','Nouveauté en soi / dans le cycle (Royaumont)','Retour à égalité (Royaumont)']]
+    [8,22,10,5,19,12,['work-kant','route-time'],['Même ontologique / identité pragmatique (Royaumont)','Nouveauté en soi / dans le cycle (Royaumont)','Retour à égalité (Royaumont)']],
+    [9,30,11,6,22,14,['author-spinoza','route-being-immanence'],['Probité du vécu (Royaumont)','Cohérence / viabilité / exemplarité (Royaumont)']],
+    [10,28,12,6,23,16,['author-descartes','route-transc-genesis'],['Schätzungen / Wertungen (Royaumont)','Appel / reprise (Royaumont)','Moi / homme / vie (Royaumont)']]
   ]){
     const panel=page.locator('#a1-roy-depth-'+id);
     const body=panel.locator('[data-a1-lds-panel-body]');
@@ -9059,7 +9061,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Royaumont / '+id+' / '+width);
     }
-    if(id<8){
+    if(id<10){
       await panel.locator('[data-a1-roy-focus="a1-roy-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id+1);
     }
@@ -9068,7 +9070,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('#a1-roy-depth-6').textContent(),/Boehm.*Taubes.*Heimsoeth/s);
   assert.match(await page.locator('#a1-roy-depth-8').textContent(),/Demonbynes.*Beaufret.*Gueroult/s);
   assert.match(await page.locator('#a1-roy-depth-8').textContent(),/intervenant X|intervenant anonyme/i);
-  await page.locator('#a1-roy-depth-8 [data-a1-roy-focus="a1-roy-agenda"]').click();
+  assert.match(await page.locator('#a1-roy-depth-10').textContent(),/Ross.*Löwith.*Birault.*Vattimo/s);
+  assert.match(await royAgenda356.textContent(),/114–123 \(sommaire : 113\)/);
+  assert.match(await royAgenda356.textContent(),/Contrôle visuel ciblé du PDF original/);
+  await page.locator('#a1-roy-depth-10 [data-a1-roy-focus="a1-roy-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
   await page.setViewportSize({width:1280,height:900});
