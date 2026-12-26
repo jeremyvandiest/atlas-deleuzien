@@ -8932,13 +8932,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await synthesis349.locator('[data-a1-epu-focus="a1-epu-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
 
-  // V10.354 — Présentation de Sacher-Masoch, dix premiers ensembles.
+  // V10.355 — Présentation de Sacher-Masoch, douze ensembles et synthèse.
   await page.evaluate(()=>go('work-masoch'));
   const masAgenda350=page.locator('#a1-mas-agenda');
   await masAgenda350.waitFor();
-  assert.match(await masAgenda350.locator('[data-a1-mas-progress]').textContent(),/10\/12 ensembles.*275 repères.*109 ateliers.*47 tableaux/);
+  assert.match(await masAgenda350.locator('[data-a1-mas-progress]').textContent(),/12\/12 ensembles.*350 repères.*135 ateliers.*59 tableaux/);
   assert.equal(await masAgenda350.locator('tbody tr').count(),12);
-  assert.equal((await masAgenda350.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,10);
+  assert.equal((await masAgenda350.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,12);
   assert.equal(await masAgenda350.locator('[data-a1-mas-sources] a').count(),3);
   assert.equal(await page.locator('#a1-mas-history').count(),1);
   await masAgenda350.locator('[data-a1-mas-focus="a1-mas-depth-1"]').click();
@@ -8953,12 +8953,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [7,28,10,5,22,21,['author-hume','work-es','route-time','work-epuise'],['Attente pure (Masoch)','Formalisme (Masoch)','Institution / contrat (Masoch)','Contrat masochiste']],
     [8,28,12,5,24,23,['author-platon','work-kant','work-kafka','transversal-anti-judgment'],['Image classique / moderne de la loi (Masoch)','Ironie / humour (Masoch)','Condition / cause (Masoch)','Symptomatologie']],
     [9,28,11,5,23,20,['author-masoch','author-hume','work-es','route-law'],['Contrat / loi / rite (Masoch)','Seconde naissance (Masoch)','Forme / drame (Masoch)','Contrat masochiste']],
-    [10,29,11,5,25,21,['author-freud','work-ao','work-dr','route-transc-genesis'],['Retournement / projection (Masoch)','Blanc structural (Masoch)','Condition structurale / événement vécu (Masoch)','Intrication / désintrication (Masoch)']]
+    [10,29,11,5,25,21,['author-freud','work-ao','work-dr','route-transc-genesis'],['Retournement / projection (Masoch)','Blanc structural (Masoch)','Condition structurale / événement vécu (Masoch)','Intrication / désintrication (Masoch)']],
+    [11,34,12,6,28,24,['author-freud','author-hume','work-dr','route-time'],['Principe empirique / transcendantal (Masoch)','Répétition-lien / répétition-gomme (Masoch)','Répétition / plaisir (Masoch)','Éros / Thanatos (Masoch)']],
+    [12,41,14,6,33,26,['author-masoch','author-sade','work-cc','route-subject'],['Scission structurale (Masoch)','Moi idéal / idéal du moi (Masoch)','Pseudo-sadisme / pseudo-masochisme (Masoch)','Symptomatologie','Contrat masochiste']]
   ]){
     const panel=page.locator('#a1-mas-depth-'+id);
     assert.equal(await panel.locator('[data-a1-mas-unit]').count(),reps);
     assert.equal(await panel.locator('[data-a1-mas-lab]').count(),labs);
     assert.equal(await panel.locator('[data-a1-lds-depth-table]').count(),tables);
+    if(id===12) assert.equal(await panel.locator('[data-a1-lds-depth-table]').filter({hasText:'Les onze différences finales'}).locator('tbody tr').count(),11);
     assert.equal(await panel.locator('[data-a1-mas-term]').count(),terms);
     assert.equal(await panel.locator('[data-a1-mas-dest]:not([data-a1-mas-dest="work-masoch"])').count(),links);
     await panel.locator('[data-a1-mas-lab] summary').last().click();
@@ -8976,7 +8979,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await item.locator('[data-a1-mas-gloss-context="'+id+'"]').isVisible());
       if(name==='Symptomatologie'||name==='Contrat masochiste'){
         assert.equal(await item.locator('[data-a1-mas-gloss-base]').count(),1);
-        assert.equal(await item.locator('[data-a1-mas-gloss-context]').count(),name==='Symptomatologie'?6:7);
+        assert.equal(await item.locator('[data-a1-mas-gloss-context]').count(),name==='Symptomatologie'?7:8);
       }
       await item.locator('[data-a1-mas-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-mas-depth-'+i,id);
@@ -8985,12 +8988,26 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Masoch / '+id+' / '+width);
     }
-    if(id<10){
+    if(id<12){
       await panel.locator('[data-a1-mas-focus="a1-mas-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-mas-depth-'+i,id+1);
     }
   }
-  await page.locator('#a1-mas-depth-10 [data-a1-mas-focus="a1-mas-agenda"]').click();
+  await page.locator('#a1-mas-depth-12 [data-a1-mas-focus="a1-mas-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-synthesis');
+  const masSynth355=page.locator('#a1-mas-synthesis');
+  assert.equal(await masSynth355.locator('[data-a1-mas-cross-path]').count(),5);
+  await masSynth355.locator('[data-a1-mas-note-audit] summary').click();
+  assert.match(await masSynth355.locator('[data-a1-mas-page-audit]').textContent(),/113\/113 pages.*350 repères/);
+  await masSynth355.locator('[data-a1-mas-cross-distinctions] summary').click();
+  assert.equal(await masSynth355.locator('[data-a1-mas-cross-distinctions] tbody tr').count(),8);
+  await masSynth355.locator('[data-a1-mas-cross-distinctions] [data-a1-mas-focus="a1-mas-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-depth-12');
+  await page.locator('#a1-mas-depth-12 [data-a1-mas-focus="a1-mas-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
+  await masAgenda350.locator('[data-a1-mas-focus="a1-mas-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-synthesis');
+  await masSynth355.locator('[data-a1-mas-focus="a1-mas-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
   await page.setViewportSize({width:1280,height:900});
