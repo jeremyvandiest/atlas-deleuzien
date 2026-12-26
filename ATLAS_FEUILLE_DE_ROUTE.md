@@ -1,5 +1,14 @@
 # ATLAS — Feuille de route maîtresse : Théâtre du sentir
 
+## V10.348 — L’Épuisé : Trio du fantôme et … que nuages… (26 décembre 2026)
+
+- V10.347, PR #281 au commit 6edd02bf42f1b2d3506069de717823df1e404eaa : trois workflows Atlas 3 réussis, Atlas 1 en cours lors de la préparation de V10.348 ; fusion à confirmer.
+- Source : Deleuze, The Exhausted, traduction autorisée Anthony Uhlmann, SubStance 24(3), 1995, p.14–20 ; https://kdm.akbild.ac.at/wp-content/uploads/2024/04/Gilles-Deleuze-The-Exhausted-komprimiert.pdf. Lecture analytique du commentaire ; pagination de la revue. Collation française et contrôle visuel du PDF non effectués. Pas de reproduction du texte de Beckett, des mises en scène, du poème de Yeats ou des éléments musicaux ; Bresson, Snow, Beethoven, Carroll, Yeats et le Nô sont abordés comme références de Deleuze, sans vérification indépendante intégrale ni affirmation de filiation historique directe.
+- Ensemble 5 : 33 repères, 14 ateliers, 7 tableaux, 29 raccords, 35 contextes. Détermination locale, défonctionnalisation et nouvelle articulation des fragments, comparaison avec Quad, coupures et potentialités distribuées, connexion des vides, contraste Eh Joe / Trio, voix présentatrice et scission audiovisuelle, musique comme opération relationnelle (analyse sans restitution), terme et reconnaissance du terme, passage de l'espace à l'image détachée.
+- Ensemble 6 : 29 repères, 13 ateliers, 6 tableaux, 29 raccords, 32 contextes. Chambre mentale, inversion des mouvements du corps et de l'image, invocation et intensio, incertitude de la fabrication, apparition singulière et autodissipation, rapport entre précision de la composition et indéfini, rapprochements Yeats et Nô, poème visuel et spécificité du dispositif télévisuel. Pas de prescription de privation, fatigue, immobilité ou insomnie ; exemples indépendants inventés.
+- Bilan cumulatif : 6/8 ensembles, 163 repères, 73 ateliers, 34 tableaux, 153 raccords réciproques, 152 contextes, 36 nouvelles notices (+13). Simulation des 160 routes hors audit : aucune erreur ; retrait des ajouts circonscrits rendu identique au socle ; données des quatre premiers ensembles intactes ; anciens contextes et définitions préservés (sept notices Épuisé ont uniquement leur champ sources complété), tous les raccords et contextes contrôlés, aucun doublon intra-ensemble. Syntaxe JS réussie ; tests navigateur étendus aux six ensembles et quatre largeurs, CI et rendu visuel à confirmer.
+- Prochaine étude : Nacht und Träume (p.20–22), puis mots, limites et style (p.22–23), et audit final.
+
 ## V10.347 — L’Épuisé : langue III, image, espace et Quad (26 décembre 2026)
 
 - V10.346, PR #280 au commit 2724230713a1ccfa74b77a136fbae002fba75632 : 4/4 workflows réussis, fusionnée sur main (700fe32c8e7e98d7cbf59af9d573b4cf72b8d871). PR #281 réorientée vers main ; cette mise à jour documentaire relance la CI V10.347.
