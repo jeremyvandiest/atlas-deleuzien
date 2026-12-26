@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.357 — Cahiers de Royaumont — Nietzsche : Löwith, récupération du monde et discussion (26 décembre 2026)
+
+- V10.356 (PR #290) : 3/4 workflows réussis ; le contrôle Atlas 1 Nietzsche browser a été annulé puis relancé, encore en cours au moment de ce registre. Fusion non confirmée.
+- Lecture primaire : édition Minuit 1967, réimpression 2000, PDF 144 pages. Pages PDF 21–37 (imprimé p.45–76) : Löwith, 41 nouveaux repères, 14 ateliers, 8 tableaux, 29 contextes, 18 raccords. Expérimentation et nihilisme, écrits de jeunesse sur fatum et histoire, métamorphoses et enfant du monde, aeternitas/sempiternitas, Descartes et certitude, vérité au sens extra-moral, abolition du vrai/apparent, variantes du fragment cosmologique, vouloir téléologique et cercle, théologie de la volonté, absence de valeur totale, innocence du devenir, athéisme et volonté de vérité, homo natura, Moi/Soi corporel, petites perceptions. Les deux variantes ne sont pas un livre publié par Nietzsche. Les thèses historico-critiques de Löwith demeurent distinctes des analyses de Deleuze.
+- PDF p.37–41 (imprimé p.77–84) : discussion, 23 repères, 9 ateliers, 5 tableaux, 20 contextes, 12 raccords. Birault : durée vs retour et création ; Boehm : définition anthropomorphique de la volonté et recours à Leibniz ; Taubes : flèche/roue, résultat et historicité du retour à la Grèce ; Heimsoeth : éternité vécue ; Löwith : tâche pertinente malgré l'échec, critique immanente, physis et création, différence homme-monde, ni retour archaïsant ni utopie ni historicisme exclusif. Attribution maintenue et désaccords non neutralisés.
+- Cumul : 6/24 ensembles, 125 repères, 46 ateliers, 22 tableaux, 82 contextes, 53 raccords réciproques, 5 nouvelles définitions. PDF p.2–41 relues par extraction textuelle (plages partagées aux transitions) ; les indices PDF priment sur les erreurs OCR de foliotage. Les demandes d'images de pages n'ont pas fourni de pixels exploitables ; le contrôle visuel reste à réaliser. Les fragments cités n'ont pas été collationnés indépendamment dans l'édition critique.
+- Simulation des 160 routes hors audit : zéro erreur, contextes et destinations vérifiés, guides historiques identiques après retrait des ajouts hors glossaire. Tests navigateur étendus aux six ensembles et aux quatre largeurs. CI V10.357 et fusion à confirmer. Prochaine tranche : Jean Wahl et discussion.
+
 ## V10.356 — Cahiers de Royaumont — Nietzsche : ouverture, Birault et discussion (26 décembre 2026)
 
 - V10.354 : 4/4 workflows réussis au commit f3b6d3347202d59a274f6ca8573800f2f8128f9e, fusion 907db8c8e8111aa5248f10a8c6471c1c11210f1a. V10.355 : 4/4 workflows réussis au commit dee97524a24260bf2bf4213759a4e9053f54f1c5, fusion dcbd22770bb60a787f9b47994c3ad0dfa9d53cbd. Présentation de Sacher-Masoch : clôture de la lecture suivie.
@@ -1308,7 +1316,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Proust et les signes | `work-proust` | V10.245 intégrée avec correctif V10.246 (PR #181 fusionnée, 4/4) : 15/15 unités, 287 repères et harmonisation ; guide historique intact. |
 | Le Bergsonisme | `work-bergson` | V10.205 fusionnée (PR #145) : audit transversal, accès au corpus original et confrontations des cinq chapitres du Bergsonisme (V10.197–200 et contrepoint V10.196) ; distinguer corpus de Bergson et commentaire de Deleuze. |
 | Présentation de Sacher-Masoch | `work-masoch` | Guide LOCK préservé ; V10.355 fusionnée, 12/12 ensembles, 350 repères, 135 ateliers, 59 tableaux de chapitre, audit PDF 113/113 pages et 20 contrôles visuels ciblés. |
-| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.356 : nouvelle carte-mère 24 ensembles, 4/24 approfondis, 61 repères, 23 ateliers et 9 tableaux. CI et fusion à confirmer. |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.357 : 6/24 ensembles approfondis, 125 repères, 46 ateliers, 22 tableaux. CI et fusion à confirmer. |
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
