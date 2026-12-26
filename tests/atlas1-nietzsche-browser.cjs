@@ -8848,9 +8848,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.evaluate(()=>go('work-epuise'));
   const epuAgenda346=page.locator('#a1-epu-agenda');
   await epuAgenda346.waitFor();
-  assert.match(await epuAgenda346.locator('[data-a1-epu-progress]').textContent(),/6\/8 ensembles.*163 repères.*73 ateliers.*34 tableaux/);
+  assert.match(await epuAgenda346.locator('[data-a1-epu-progress]').textContent(),/8\/8 ensembles.*211 repères.*97 ateliers.*44 tableaux/);
   assert.equal(await epuAgenda346.locator('tbody tr').count(),8);
-  assert.equal((await epuAgenda346.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,6);
+  assert.equal((await epuAgenda346.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,8);
   assert.equal(await epuAgenda346.locator('[data-a1-epu-sources] a').count(),5);
   assert.equal(await page.locator('#a1-epu-history').count(),1);
   await epuAgenda346.locator('[data-a1-epu-focus="a1-epu-depth-1"]').click();
@@ -8861,7 +8861,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [3,31,13,6,26,26,['work-cinema','work-bacon','work-qlp','transversal-language'],['Image-processus (Épuisé)','Langue III','Espace quelconque','Possible']],
     [4,26,12,6,24,25,['author-beckett','work-cinema','work-mp','route-sense-event'],['Dépotentialisation (Épuisé)','Potentialité spatiale (Épuisé)','Épuisement','Espace quelconque']],
     [5,33,14,7,35,29,['work-cinema','work-cc','author-carroll','work-lds'],['Composition locale (Épuisé)','Scission audiovisuelle (Épuisé)','Possible','Image-processus (Épuisé)']],
-    [6,29,13,6,32,29,['author-beckett','work-bacon','work-bergson','work-qlp'],['Chambre mentale (Épuisé)','Autodissipation (Épuisé)','Épuisement','Image-processus (Épuisé)']]
+    [6,29,13,6,32,29,['author-beckett','work-bacon','work-bergson','work-qlp'],['Chambre mentale (Épuisé)','Autodissipation (Épuisé)','Épuisement','Image-processus (Épuisé)']],
+    [7,24,12,5,34,27,['work-kafka','work-cinema','author-blanchot','work-cc'],['Rêve fabriqué (Épuisé)','Relais audiovisuel (Épuisé)','Épuisement','Possible']],
+    [8,24,12,5,37,29,['work-cc','work-mp','author-beckett','transversal-language'],['Perforation stylistique (Épuisé)','Prolifération interne (Épuisé)','Style','Possible']]
   ]){
     const panel=page.locator('#a1-epu-depth-'+id);
     assert.equal(await panel.locator('[data-a1-epu-unit]').count(),reps);
@@ -8884,7 +8886,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       assert.ok(await item.locator('[data-a1-epu-gloss-context="'+id+'"]').isVisible());
       if(name==='Épuisement'||name==='Possible'){
         assert.equal(await item.locator('[data-a1-epu-gloss-base]').count(),1);
-        assert.equal(await item.locator('[data-a1-epu-gloss-context]').count(),name==='Possible'?6:5);
+        assert.equal(await item.locator('[data-a1-epu-gloss-context]').count(),name==='Possible'?8:7);
       }
       await item.locator('[data-a1-epu-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id);
@@ -8893,12 +8895,41 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Épuisé / '+id+' / '+width);
     }
-    if(id<6){
+    if(id<8){
       await panel.locator('[data-a1-epu-focus="a1-epu-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id+1);
     }
   }
-  await page.locator('#a1-epu-depth-6 [data-a1-epu-focus="a1-epu-agenda"]').click();
+  await page.locator('#a1-epu-depth-8 [data-a1-epu-focus="a1-epu-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
+
+  // V10.349 : couverture et navigation de synthèse.
+  assert.deepEqual(await page.evaluate(()=>{
+    const seen=new Set(Object.values(A1_EPU_DEPTH).flatMap(d=>d.u.map(u=>u[3])));
+    return Array.from({length:21},(_,i)=>i+3).filter(i=>!seen.has(i));
+  }),[]);
+  await epuAgenda346.locator('[data-a1-epu-focus="a1-epu-synthesis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-synthesis');
+  const synthesis349=page.locator('#a1-epu-synthesis');
+  assert.equal(await synthesis349.locator('[data-a1-epu-cross-path]').count(),4);
+  for(const [order,id] of [[0,1],[1,2],[2,4],[3,7]]){
+    const detail=synthesis349.locator('[data-a1-epu-cross-path="'+order+'"]');
+    if(!await detail.evaluate(x=>x.open))await detail.locator('summary').click();
+    await detail.locator('[data-a1-epu-focus="a1-epu-depth-'+id+'"]').click();
+    await page.waitForFunction(i=>document.activeElement?.id==='a1-epu-depth-'+i,id);
+    await page.locator('#a1-epu-depth-'+id+' [data-a1-epu-focus="a1-epu-synthesis"]').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-synthesis');
+  }
+  await synthesis349.locator('[data-a1-epu-cross-distinctions] summary').click();
+  assert.equal(await synthesis349.locator('[data-a1-epu-cross-distinctions] tbody tr').count(),9);
+  await synthesis349.locator('[data-a1-epu-note-audit] summary').click();
+  assert.equal(await synthesis349.locator('[data-a1-epu-note-audit] tbody tr').count(),5);
+  assert.match(await synthesis349.locator('[data-a1-epu-page-audit]').textContent(),/21 pages.*211 repères/);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement synthèse L’Épuisé / '+width);
+  }
+  await synthesis349.locator('[data-a1-epu-focus="a1-epu-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-epu-agenda');
 
   await page.setViewportSize({width:1280,height:900});
