@@ -8245,7 +8245,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-agenda');
   const cc330=page.locator('#a1-cc-agenda');
   assert.equal(await cc330.locator('tbody tr').count(),18);
-  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/16\/18 ensembles.*15\/17 chapitres.*867 repères/);
+  assert.match(await cc330.locator('[data-a1-cc-progress]').innerText(),/17\/18 ensembles.*16\/17 chapitres.*899 repères/);
   assert.ok(await page.locator('#a1-cc-history').isVisible());
   await cc330.locator('[data-a1-cc-focus="a1-cc-depth-0"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-0');
@@ -8733,6 +8733,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XV / '+width);
+  }
+
+  // V10.343 — Platon, les Grecs : de la sélection des prétendants à celle des puissances.
+  await page.locator('#a1-cc-depth-15 [data-a1-cc-focus="a1-cc-depth-16"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-16');
+  const ccSixteen343=page.locator('#a1-cc-depth-16');
+  assert.equal(await ccSixteen343.locator('[data-a1-cc-unit]').count(),32);
+  assert.equal(await ccSixteen343.locator('[data-a1-cc-lab]').count(),15);
+  assert.equal(await ccSixteen343.locator('[data-a1-lds-depth-table]').count(),7);
+  assert.equal(await ccSixteen343.locator('[data-a1-cc-term]').count(),41);
+  assert.equal(await ccSixteen343.locator('[data-a1-cc-dest]:not([data-a1-cc-dest="work-cc"])').count(),46);
+  assert.equal(await ccSixteen343.locator('[data-a1-cc-source-check] a').count(),8);
+  assert.deepEqual(await ccSixteen343.locator('[data-a1-lds-depth-table]').nth(1).locator('tbody th').allTextContents(),["Idée","Prétendant","Participant","Sophiste"]);
+  assert.deepEqual(await ccSixteen343.locator('[data-a1-lds-depth-table]').nth(2).locator('tbody th').allTextContents(),["Autochtonie","Philia","Doxa","Agôn"]);
+  assert.deepEqual(await ccSixteen343.locator('[data-a1-lds-depth-table]').nth(4).locator('tbody th').allTextContents(),["Théétète","Banquet","Timée","Limite"]);
+  assert.deepEqual(await ccSixteen343.locator('[data-a1-lds-depth-table]').nth(5).locator('tbody th').allTextContents(),["Critère","Ce qui est éprouvé","Différence","Limite"]);
+  assert.deepEqual(await ccSixteen343.locator('[data-a1-lds-depth-table]').nth(6).locator('tbody th').allTextContents(),["Stoïciens","Spinoza","Nietzsche (lecture de Deleuze)","Deleuze"]);
+  await ccSixteen343.locator('[data-a1-cc-lab] summary').last().click();
+  assert.ok(await ccSixteen343.locator('[data-a1-cc-lab]').last().locator('p').last().isVisible());
+  for(const slug of ['author-platon','author-spinoza','author-nietzsche','work-qlp','work-lds','transversal-anti-judgment']){
+    await ccSixteen343.locator('[data-a1-cc-dest="'+slug+'"]').click();
+    await page.waitForFunction(s=>document.activeElement?.id==='a1-cc-back-16-'+s,slug);
+    await page.locator('#a1-cc-back-16-'+slug+' button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-16');
+  }
+  for(const name of ['Sélection des puissances (CC)','Prétendant (QLP)','Éternel retour','Doctrine du jugement (CC)']){
+    await ccSixteen343.locator('[data-a1-cc-term="'+name+'"]').click();
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    await item.waitFor();
+    assert.ok(await item.locator('[data-a1-cc-gloss-context="16"]').isVisible());
+    if(name==='Doctrine du jugement (CC)')assert.equal(await item.locator('[data-a1-cc-gloss-context="15"]').count(),1);
+    await item.locator('[data-a1-cc-gloss-context="16"] button').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-cc-depth-16');
+  }
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement CC chapitre XVI / '+width);
   }
 
   await page.setViewportSize({width:1280,height:900});
