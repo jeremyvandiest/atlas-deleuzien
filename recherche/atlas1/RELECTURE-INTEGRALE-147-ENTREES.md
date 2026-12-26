@@ -1,5 +1,14 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.347 — L’Épuisé : langue III, image, espace et Quad (26 décembre 2026)
+
+- V10.346, PR #280 au commit 2724230713a1ccfa74b77a136fbae002fba75632 : contrôle simulé réussi, trois workflows Atlas 3 réussis, Atlas 1 encore en cours lors de la préparation de V10.347. La fusion du socle reste à confirmer.
+- Source : Deleuze, The Exhausted, traduction Anthony Uhlmann, SubStance 24(3), 1995, p.8–14 ; https://kdm.akbild.ac.at/wp-content/uploads/2024/04/Gilles-Deleuze-The-Exhausted-komprimiert.pdf. Lecture analytique du commentaire, non édition ou reproduction du texte de Beckett, de sa mise en scène, de chorégraphie ou de musique. Pagination de la revue, pas de l'édition française ; vérification visuelle et collation française non effectuées.
+- Ensemble 3 : 31 repères, 13 ateliers, 6 tableaux, 26 raccords, 26 contextes ; hiatus, singularité indéfinie mais déterminée, image-processus et dissipation, rapport aux mots et à la voix, espace quelconque précis et non assigné, ritournelle motrice, potentialité spatiale, quatre opérateurs d'épuisement et distinction de leurs objets. Confrontations à Cinéma, Bacon, Mille Plateaux, Critique et clinique, QLP, Bergson et Artaud. Exemples et ateliers indépendants, pas d'identification automatique entre les concepts des œuvres.
+- Ensemble 4 : 26 repères, 12 ateliers, 6 tableaux, 25 raccords, 24 contextes ; espace global, désindividualisation, relation entre lieu et effectuation, distinction répétition/exhaustivité, potentialité de rencontre, dépotentialisation par écart constitutif, gestus et dissonance. Ne pas reconstruire la partition chorégraphique de Quad ; exercices abstraits inventés. Comparaison introductive global/fragmentaire avant Trio du fantôme.
+- Bilan cumulatif : 4/8 ensembles, 101 repères, 46 ateliers, 21 tableaux, 95 raccords et 85 contextes, 23 nouvelles notices (+12). Simulation des 160 routes hors audit : aucune erreur ; après retrait des ajouts circonscrits, guide historique et routes antérieures identiques ; données des deux premiers ensembles intactes ; notices précédentes intactes, anciens contextes conservés, 95 retours réciproques et 85 contextes présents, aucun doublon intra-ensemble. Syntaxe JS réussie ; tests navigateur étendus aux quatre ensembles et quatre largeurs, CI et rendu visuel à confirmer.
+- Prochaine étude : Trio du fantôme (p.14–18), espace fragmenté, voix, image et analyse non reproductrice de la musique.
+
 ## V10.346 — L’Épuisé : fatigue, combinatoire, noms et voix (26 décembre 2026)
 
 - V10.345 : PR #279, 4/4 workflows réussis au commit 4bcdb9bd009f651e23b7e4d63c4e7448bf8aaea7, fusionnée sur main (a26482894b97b0b659535b4194f3a100f91e4ad5). Critique et clinique : 18/18 ensembles et 207/207 pages du corps de l'ouvrage couvertes par des repères ; clôture de la passe éditoriale, et non certification mot à mot de l'édition.
@@ -1234,7 +1243,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Foucault | `work-foucault` | V10.309 fusionnée (PR #243, 4/4) : 6/6 ensembles approfondis, 229 repères et synthèse des axes ; guide historique préservé. |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
-| L’Épuisé | `work-epuise` | Guide historique préservé ; V10.346, carte-mère de huit ensembles, 2/8 approfondis (44 repères). Collation française et CI à confirmer. |
+| L’Épuisé | `work-epuise` | Guide historique préservé ; V10.347, carte-mère de huit ensembles, 4/8 approfondis (101 repères). Collation française et CI à confirmer. |
 | Critique et clinique | `work-cc` | V10.343 fusionnée (PR #277, 4/4) ; V10.344 PR #278 en validation ; V10.345 candidate d’audit : 18/18 ensembles, 207/207 pages, 993 repères, 348 ateliers, 156 tableaux, 819 raccords, 742 contextes, 5 parcours transversaux et 7 distinctions ; 160 routes simulées ; CI et collation mot à mot à confirmer. |
 
 ## Auteurs (107)
