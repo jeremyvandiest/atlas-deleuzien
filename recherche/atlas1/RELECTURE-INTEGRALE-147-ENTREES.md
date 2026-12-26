@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.346 — L’Épuisé : fatigue, combinatoire, noms et voix (26 décembre 2026)
+
+- V10.345 : PR #279, 4/4 workflows réussis au commit 4bcdb9bd009f651e23b7e4d63c4e7448bf8aaea7, fusionnée sur main (a26482894b97b0b659535b4194f3a100f91e4ad5). Critique et clinique : 18/18 ensembles et 207/207 pages du corps de l'ouvrage couvertes par des repères ; clôture de la passe éditoriale, et non certification mot à mot de l'édition.
+- L’Épuisé : ouverture de la lecture suivie, distincte du dossier Film et du guide historique V10.86, conservés. Source de travail : Gilles Deleuze, « The Exhausted », traduction d'Anthony Uhlmann, SubStance, vol. 24, n°3, 1995, p.3–28 (https://kdm.akbild.ac.at/wp-content/uploads/2024/04/Gilles-Deleuze-The-Exhausted-komprimiert.pdf). Traduction éditorialement autorisée selon sa note 1 ; pagination de la revue, pas de l'édition Minuit de 1992. Collation française et contrôle visuel du texte source non confirmés. Carte-mère reconstruite en huit ensembles (pas des chapitres formels) : fatigue et combinatoire p.3–6, noms et voix p.6–8, langue III p.8–12, Quad p.12–14, Trio du fantôme p.14–18, … que nuages … p.18–20, Nacht und Träume p.20–22, style p.22–23 ; plages partagées aux transitions. Notes et références p.24–28.
+- Deux ensembles approfondis : fatigue vs épuisement, accomplissement vs réalisation, combinatoire sans préférence, disjonctions, posture du témoin ; langue I des noms et langue II des voix, atomes et flux, mondes possibles, aporie et tarissement des voix, annonce de la langue III. Ne pas réduire l'épuisement logique et esthétique à un état physiologique ni le transformer en pratique de privation ; distinguer la reconstruction philosophique deleuzienne, Beckett et nos exemples inventés. 44 repères, 21 ateliers corrigés, 9 tableaux, 44 raccords réciproques, 35 contextes, 11 définitions nouvelles et 5 liens de source.
+- Simulation des 160 routes hors audit : aucune erreur ; retrait des ajouts circonscrits rendu identique au socle V10.345 ; tous les raccords et contextes vérifiés, anciennes notices intactes, anciens contextes conservés. Tests syntaxiques réussis ; tests navigateur ajoutés (carte-mère, 2 ensembles, retours des dossiers et du glossaire, 4 largeurs), CI et rendu visuel à confirmer. Prochaine étape : langue III, production et dissipation de l'image, espace.
+
 ## V10.345 — Critique et clinique : audit transversal de clôture (26 décembre 2026)
 
 - V10.343 : PR #277, 4/4 workflows réussis au commit 671aefb77d1ada28d907efb72c8fa50223c5a2ba, fusionnée sur main (0d24e4905d1215657e52f182c76a4cb1fb61802c). V10.344 : PR #278 réorientée vers main, commit de relance ff7122be6704b5feb17f19cffa6948c65ae7726a, trois workflows Atlas 3 réussis, Atlas 1 en cours lors du contrôle.
@@ -1227,7 +1234,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Foucault | `work-foucault` | V10.309 fusionnée (PR #243, 4/4) : 6/6 ensembles approfondis, 229 repères et synthèse des axes ; guide historique préservé. |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
-| L’Épuisé | `work-epuise` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique distincte de Film de Beckett à ouvrir. |
+| L’Épuisé | `work-epuise` | Guide historique préservé ; V10.346, carte-mère de huit ensembles, 2/8 approfondis (44 repères). Collation française et CI à confirmer. |
 | Critique et clinique | `work-cc` | V10.343 fusionnée (PR #277, 4/4) ; V10.344 PR #278 en validation ; V10.345 candidate d’audit : 18/18 ensembles, 207/207 pages, 993 repères, 348 ateliers, 156 tableaux, 819 raccords, 742 contextes, 5 parcours transversaux et 7 distinctions ; 160 routes simulées ; CI et collation mot à mot à confirmer. |
 
 ## Auteurs (107)
