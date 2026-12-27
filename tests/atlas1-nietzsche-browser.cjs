@@ -9126,16 +9126,17 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
 
-  // V10.368 — Introduction et intégralité des régularités discursives (1969).
+  // V10.369 — Introduction, régularités discursives, énoncé et archive (1969).
   await page.evaluate(()=>go('work-foucault-archeologie'));
   const archAgenda367=page.locator('#a1-arch-agenda');
   await archAgenda367.waitFor();
   assert.equal(await archAgenda367.locator('tbody tr').count(),20);
-  assert.match(await archAgenda367.locator('[data-a1-arch-progress]').textContent(),/8\/20 ensembles approfondis · 126 repères argumentatifs · 49 ateliers corrigés · 25 tableaux pédagogiques/);
+  assert.match(await archAgenda367.locator('[data-a1-arch-progress]').textContent(),/13\/20 ensembles approfondis · 221 repères argumentatifs · 82 ateliers corrigés · 43 tableaux pédagogiques/);
   assert.match(await archAgenda367.textContent(),/p\. 4–5 PDF.*p\. 10–11 imprimées/);
   assert.equal(await page.locator('#a1-arch-history').count(),1);
-  assert.equal(await page.locator('[data-a1-arch-depth]').count(),8);
-  for(const [id,reps,labs,tables,terms,links,slugs,names] of [["1",19,6,3,6,7,["author-foucault","work-foucault"],["Discontinuité (Archéologie)","Document / monument (Archéologie)"]],["2",15,6,3,7,7,["author-foucault","work-foucault"],["Unité discursive (Archéologie)","Événement discursif (Archéologie)"]],["3",15,6,3,8,6,["author-foucault","work-foucault"],["Formation discursive","Règles de formation (Archéologie)"]],["4",16,6,3,7,6,["author-foucault","work-foucault"],["Surface d’émergence (Archéologie)","Instance de délimitation (Archéologie)"]],["5",14,6,3,6,6,["author-foucault","work-foucault"],["Site institutionnel (Archéologie)","Position de sujet (Archéologie)"]],["6",18,7,4,8,6,["author-foucault","work-foucault"],["Champ de concomitance (Archéologie)","Domaine de mémoire (Archéologie)"]],["7",16,6,3,6,6,["author-foucault","work-foucault"],["Point de diffraction (Archéologie)","Constellation discursive (Archéologie)"]],["8",13,6,3,6,6,["author-foucault","work-foucault"],["Structure et devenir (Archéologie)","Prédiscursif (Archéologie)"]]]){
+  assert.equal(await page.locator('#a1-lock-work-foucault-archeologie').count(),1,'Le LOCK historique demeure accessible après l’autolien des titres');
+  assert.equal(await page.locator('[data-a1-arch-depth]').count(),13);
+  for(const [id,reps,labs,tables,terms,links,slugs,names] of [["1",19,6,3,6,7,["author-foucault","work-foucault"],["Discontinuité (Archéologie)","Document / monument (Archéologie)"]],["2",15,6,3,7,7,["author-foucault","work-foucault"],["Unité discursive (Archéologie)","Événement discursif (Archéologie)"]],["3",15,6,3,8,6,["author-foucault","work-foucault"],["Formation discursive","Règles de formation (Archéologie)"]],["4",16,6,3,7,6,["author-foucault","work-foucault"],["Surface d’émergence (Archéologie)","Instance de délimitation (Archéologie)"]],["5",14,6,3,6,6,["author-foucault","work-foucault"],["Site institutionnel (Archéologie)","Position de sujet (Archéologie)"]],["6",18,7,4,8,6,["author-foucault","work-foucault"],["Champ de concomitance (Archéologie)","Domaine de mémoire (Archéologie)"]],["7",16,6,3,6,6,["author-foucault","work-foucault"],["Point de diffraction (Archéologie)","Constellation discursive (Archéologie)"]],["8",13,6,3,6,6,["author-foucault","work-foucault"],["Structure et devenir (Archéologie)","Prédiscursif (Archéologie)"]],["9",16,6,3,6,6,["author-foucault","work-foucault"],["Fonction énonciative (Archéologie)","Proposition / phrase / énoncé (Archéologie)"]],["10",28,8,5,10,8,["author-foucault","work-foucault"],["Fonction énonciative (Archéologie)","Référentiel (Archéologie)"]],["11",18,6,3,7,6,["author-foucault","work-foucault"],["Performance / formulation (Archéologie)","Pratique discursive (Archéologie)"]],["12",16,6,3,8,6,["author-foucault","work-foucault"],["Rareté énonciative (Archéologie)","Extériorité énonciative (Archéologie)"]],["13",17,7,4,8,7,["author-foucault","work-foucault"],["Positivité (Archéologie)","A priori historique (Archéologie)"]]]){
     await archAgenda367.locator('[data-a1-arch-focus="a1-arch-depth-'+id+'"]').click();
     await page.waitForFunction(i=>document.activeElement?.id==='a1-arch-depth-'+i,id);
     const panel=page.locator('#a1-arch-depth-'+id);
@@ -9180,6 +9181,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('#a1-arch-depth-7').textContent(),/Points d’incompatibilité.*Points d’équivalence.*Points d’accrochage.*constellation discursive.*Appropriation/s);
   assert.match(await page.locator('#a1-arch-depth-8').textContent(),/Les quatre systèmes sont liés.*sens inverse des dépendances.*Régularité temporelle.*Prédiscursif/s);
   assert.match(await archAgenda367.textContent(),/P\. 102 imprimée blanche/);
+  assert.match(await page.locator('#a1-arch-depth-9').textContent(),/Première épreuve : la proposition.*Deuxième épreuve : la phrase.*Troisième épreuve : l’acte illocutoire.*La fonction d’existence/s);
+  assert.match(await page.locator('#a1-arch-depth-10').textContent(),/Le référentiel comme domaine de possibilité.*Une place déterminée et disponible.*Le domaine associé n’est pas le contexte ordinaire.*La répétabilité de l’énoncé/s);
+  assert.match(await page.locator('#a1-arch-depth-11').textContent(),/Performance et formulation.*Ni caché ni immédiatement visible.*Correspondance avec les quatre systèmes.*Pratique discursive/s);
+  assert.match(await page.locator('#a1-arch-depth-12').textContent(),/Premier trait : rareté.*Deuxième trait : extériorité.*Troisième trait : cumul.*Rémanence.*Additivité.*Récurrence/s);
+  assert.match(await page.locator('#a1-arch-depth-13').textContent(),/La positivité comme a priori historique.*Historicité des règles elles-mêmes.*Archive : ni dépôt ni institution de conservation.*La bordure du présent/s);
+  assert.match(await archAgenda367.textContent(),/p\. 174 imprimée blanche/);
+
 
   for(const width of [390,1280]){
     await page.setViewportSize({width,height:900});
