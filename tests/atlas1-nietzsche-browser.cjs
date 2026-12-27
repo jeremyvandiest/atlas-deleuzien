@@ -9576,6 +9576,64 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   assert.match(await page.locator('[data-a1-baud-progress]').textContent(),/26\/26 ensembles approfondis/);
 
+  // V10.381 : synthèse transversale et rhizome navigable.
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-pathways"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-pathways');
+  const bPaths=page.locator('#a1-baud-pathways');
+  assert.equal(await bPaths.locator('[data-a1-baud-path]').count(),6);
+  await bPaths.locator('[data-a1-baud-path]').first().locator('summary').click();
+  assert.ok(await bPaths.locator('[data-a1-baud-path]').first().evaluate(x=>x.open));
+  await bPaths.locator('[data-a1-baud-focus="a1-baud-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-network');
+  const bNetwork=page.locator('#a1-baud-network');
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-dossier]').count(),49);
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-group="author-"] [data-a1-baud-network-dossier]').count(),19);
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-group="work-"] [data-a1-baud-network-dossier]').count(),15);
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-group="route-"] [data-a1-baud-network-dossier]').count(),10);
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-group="interlude-"] [data-a1-baud-network-dossier]').count(),5);
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-reserve]').count(),2);
+  assert.equal(await bNetwork.locator('[data-a1-baud-network-notions] [data-a1-baud-term]').count(),133);
+  await bNetwork.locator('[data-a1-baud-network-group="work-"]').evaluate(el=>el.open=true);
+  await bNetwork.locator('[data-a1-baud-network-dossier="work-nietzsche"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-locals-work-nietzsche');
+  const bLocal=page.locator('#a1-baud-locals-work-nietzsche');
+  assert.equal(await bLocal.locator('details button').count(),2);
+  await bLocal.locator('details').evaluate(el=>el.open=true);
+  await bLocal.locator('[data-a1-baud-focus="a1-baud-back-18-work-nietzsche"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-18-work-nietzsche');
+  await page.locator('#a1-baud-back-18-work-nietzsche button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-18');
+  await bNihil.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-network');
+  await bNetwork.locator('[data-a1-baud-network-group="route-"]').evaluate(el=>el.open=true);
+  await bNetwork.locator('[data-a1-baud-network-dossier="route-transc-genesis"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-1-0-route-transc-genesis');
+  await page.locator('#a1-baud-back-1-0-route-transc-genesis button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-0');
+  await page.locator('#a1-baud-depth-1-0 [data-a1-baud-focus="a1-baud-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-network');
+  await bNetwork.locator('[data-a1-baud-network-group="interlude-"]').evaluate(el=>el.open=true);
+  await bNetwork.locator('[data-a1-baud-network-dossier="interlude-analytic"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-1-a-interlude-analytic');
+  await page.locator('#a1-baud-back-1-a-interlude-analytic button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-a');
+  await page.locator('#a1-baud-depth-1-a [data-a1-baud-focus="a1-baud-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await bPaths.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    await bNetwork.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement rhizome Baudrillard / '+width);
+    if([390,1280].includes(width)){
+      await bPaths.scrollIntoViewIfNeeded(); await page.screenshot({path:'nietzsche-baudrillard-parcours-'+width+'.png'});
+      await bNetwork.scrollIntoViewIfNeeded(); await page.screenshot({path:'nietzsche-baudrillard-rhizome-'+width+'.png'});
+    }
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
