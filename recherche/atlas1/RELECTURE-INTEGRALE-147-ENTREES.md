@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.384 — Artaud : chefs-d'œuvre, cruauté et Premier Manifeste (28 décembre 2026)
+
+- Lecture suivie de l'exemplaire utilisateur, trad. Mary Caroline Richards, Grove Press © 1958, imprimé p. 74–100, PDF p. 78–104. P. 14 imprimée sans texte extrait. Toutes les nouvelles pages sont couvertes, reconstructions françaises non citations.
+- VI, En finir avec les chefs-d'œuvre (74–83) : 28 repères, 10 ateliers, 4 tableaux. Épuisement des formes, accessibilité et problème tragique, répétition singulière, miroir psychologique, critique de l'idolâtrie et de l'art séparé, cruauté comme rigueur, gestes, lumière et son, différence entre conflit virtuel et passage à l'acte. Préserver les œuvres et leur histoire plutôt que reprendre littéralement les formules de rupture ; les analogies médicales ne valident pas des traitements.
+- VII, Le Théâtre et la Cruauté (84–88) : 17 repères, 7 ateliers, 3 tableaux. Texte daté de mai 1933 ; action et nécessité, puissance de l'image, rêve, espace enveloppant, dimension collective, spectacle total, silence, moyens de production. Ni violence effective ni contrainte sensorielle comme condition de l'art. Le diagnostic polémique sur le cinéma est confronté à Deleuze.
+- VIII, Premier Manifeste (89–100) : 42 repères, 14 ateliers, 7 tableaux. Langage dynamique, alphabet scénique, composition transversale, humour, attention, imagination, mise en scène comme point de départ, partition, masque, gestes inaboutis, qualités sonores et lumineuses, espace distribué, accessoires, acteur et initiative, cinéma, programme d'œuvres. Distinction systématique entre propositions historiques et réalisations ; conditions modernes d'autonomie, de sécurité et d'accessibilité, sans prescrire les dispositifs dommageables. Le rapprochement avec le virtuel, le diagramme, l'agencement et l'humour deleuziens reste comparatif.
+- Cumul : 9/14 ensembles, 251 repères, 95 ateliers, 46 tableaux, 130 contextes sur 56 notions, 22 définitions nouvelles, 115 raccords réciproques vers 26 dossiers, 266 ancres. Six définitions ajoutées dans cette passe.
+- Contrôle simulé : 160 routes sans erreur ; 21 routes enrichies, contenu historique identique une fois les ajouts isolés ; aucun doublon ni cible manquante ; contextes et plages sources vérifiés. Simulation sans parcours DOM réel : tests navigateur (nouveaux parcours VI–VIII, allers-retours glossaire et dossier, captures 390/1280) et contrôle visuel des captures/PDF restent distincts et à confirmer. Atlas 3 préservé.
+- Suite : lettres sur la cruauté, lettres sur le langage, Second Manifeste, athlétisme affectif et Deux Notes ; supplément La Conquête du Mexique à traiter séparément.
+
 - V10.382 PR #316 : 4/4 workflows réussis au commit 6d3060efe621c5577bca228b4089099cf33f0a51 ; fusion 41b8f7fb1cc855a3979bf7f78e2cc506060a931d confirmée, PR #317 reciblée sur main (28 décembre 2026).
 
 ## V10.383 — Artaud : théâtre alchimique, théâtre balinais et autonomie du langage scénique (27 décembre 2026)
