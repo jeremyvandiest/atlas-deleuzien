@@ -9641,14 +9641,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await arAuthor.locator('[data-a1-art-focus="a1-art-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-agenda');
   const arAgenda=page.locator('#a1-art-agenda');
-  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/12\/14 ensembles approfondis · 335 repères argumentatifs · 126 ateliers corrigés · 61 tableaux pédagogiques/);
-  assert.equal(await arAgenda.locator('tbody tr').count(),14);
+  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/14\/14 ensembles approfondis · 385 repères argumentatifs · 147 ateliers corrigés · 71 tableaux pédagogiques/);
+  assert.equal(await arAgenda.locator('details tbody tr').count(),14);
   assert.match(await arAgenda.textContent(),/publié en 1950/);
-  assert.equal(await page.locator('[data-a1-art-depth]').count(),12);
-  assert.equal(await page.locator('[data-a1-art-unit]').count(),335);
-  assert.equal(await page.locator('[data-a1-art-lab]').count(),126);
-  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),61);
-  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2','3','4','5','6','7','8','9','10','11']);
+  assert.equal(await page.locator('[data-a1-art-depth]').count(),14);
+  assert.equal(await page.locator('[data-a1-art-unit]').count(),385);
+  assert.equal(await page.locator('[data-a1-art-lab]').count(),147);
+  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),71);
+  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2','3','4','5','6','7','8','9','10','11','12','13']);
   assert.ok(await page.locator('h3').filter({hasText:'Machine générale — de la culture séparée à l’action scénique'}).count());
   await arAgenda.locator('[data-a1-art-focus="a1-art-depth-P"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-P');
@@ -9800,6 +9800,48 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.locator('[data-a1-art-depth] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud IX–XI / '+width);
     for(const [name,loc] of [['lettres-cruaute',arLcru],['lettres-langage',arLang],['second-manifeste',arSecond]]){
+      await loc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-'+name+'-'+width+'.png'});
+    }
+  }
+
+  await page.setViewportSize({width:1280,height:900});
+  await arSecond.locator('[data-a1-art-focus="a1-art-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-12');
+  const arAth=page.locator('#a1-art-depth-12');
+  assert.equal(await arAth.locator('[data-a1-art-unit]').count(),30);
+  assert.match(await arAth.textContent(),/Le tempo passionnel/);
+  await arAth.locator('[data-a1-art-term="Tempo passionnel (Artaud)"]').click();
+  const arAthGloss=page.locator('.glossary-item.open [data-a1-art-gloss-context="12"]');
+  await arAthGloss.waitFor();
+  await arAthGloss.locator('[data-a1-art-focus="a1-art-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-12');
+  await arAth.locator('[data-a1-art-focus="a1-art-depth-13"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-13');
+  const arNotes=page.locator('#a1-art-depth-13');
+  assert.equal(await arNotes.locator('[data-a1-art-unit]').count(),20);
+  assert.match(await arNotes.textContent(),/Le théâtre reconnu, le drame ultime en suspens/);
+  await arNotes.locator('[data-a1-art-focus="a1-art-back-13-work-cinema"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-back-13-work-cinema');
+  await page.locator('#a1-art-back-13-work-cinema button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-13');
+  await arNotes.locator('[data-a1-art-focus="a1-art-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-agenda');
+  await arAgenda.locator('[data-a1-art-focus="a1-art-depth-S"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-S');
+  const arSup=page.locator('[data-a1-art-supplement="S"]');
+  assert.equal(await arSup.locator('[data-a1-art-supplement-unit]').count(),16);
+  assert.equal(await arSup.locator('[data-a1-art-supplement-lab]').count(),7);
+  assert.equal(await arSup.locator('[data-a1-lds-depth-table]').count(),3);
+  assert.match(await arSup.textContent(),/La Conquête du Mexique · développement publié en 1950/);
+  await arSup.locator('[data-a1-art-focus="a1-art-back-S-route-history-becoming"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-back-S-route-history-becoming');
+  await page.locator('#a1-art-back-S-route-history-becoming button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-S');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-art-depth] > details,[data-a1-art-supplement] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud XII–XIII et supplément / '+width);
+    for(const [name,loc] of [['athletisme',arAth],['deux-notes',arNotes],['supplement-mexique',arSup]]){
       await loc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-'+name+'-'+width+'.png'});
     }
   }
