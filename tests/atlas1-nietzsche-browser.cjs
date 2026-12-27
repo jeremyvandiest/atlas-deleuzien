@@ -9011,13 +9011,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
 
-  // V10.365 — Royaumont, débat Klossowski et Beaufret.
+  // V10.366 — Royaumont, débat Beaufret et conclusions Deleuze.
   await page.evaluate(()=>go('work-royaumont'));
   const royAgenda356=page.locator('#a1-roy-agenda');
   await royAgenda356.waitFor();
-  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/22\/24 ensembles.*641 repères.*249 ateliers.*119 tableaux/);
+  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/24\/24 ensembles.*742 repères.*285 ateliers.*137 tableaux/);
   assert.equal(await royAgenda356.locator('tbody tr').count(),24);
-  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,22);
+  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,24);
   assert.equal(await page.locator('#a1-roy-history').count(),1);
   await royAgenda356.locator('[data-a1-roy-focus="a1-roy-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-depth-1');
@@ -9043,7 +9043,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [19,26,11,5,20,17,['author-heidegger','author-marx','route-time'],['Vérité-constance / vérité-fluidité (Royaumont)','Mythopoïèse / troisième étage (Royaumont)','Nature / être (Royaumont)']],
     [20,38,15,7,23,21,['author-klossowski','work-dr','route-subject'],['Oubli / anamnèse (Royaumont)','Stimmung / tonalité (Royaumont)','Code des signes quotidiens (Royaumont)','Circulus vitiosus deus (Royaumont)']],
     [21,32,14,6,23,19,['author-klossowski','work-nietzsche','route-time'],['Éternelle nouveauté (Royaumont)','Puissance / sentiment intensif (Royaumont)','Grande année / retour analogue (Royaumont)']],
-    [22,55,17,8,31,27,['author-heidegger','author-descartes','work-kant','work-dr'],['Bien / valeur (Royaumont)','Jugement perceptif / électif (Royaumont)','Wertschätzung / appréciation (Royaumont)','Retournement / invariant (Royaumont)']]
+    [22,55,17,8,31,27,['author-heidegger','author-descartes','work-kant','work-dr'],['Bien / valeur (Royaumont)','Jugement perceptif / électif (Royaumont)','Wertschätzung / appréciation (Royaumont)','Retournement / invariant (Royaumont)']],
+    [23,33,13,6,24,22,['author-kant','author-heidegger','route-transc-genesis'],['Urteil / Urteilskraft (Royaumont)','Essentiel / ultime (Royaumont)','Fin / accomplissement (Royaumont)']],
+    [24,68,23,12,49,33,['work-nietzsche','work-dr','route-difference','work-artaud-theatre'],['Retour qualitatif / extensif / intensif (Royaumont)','Double sélection (Royaumont)','Authentifier / identifier (Royaumont)','Création / recognition (Royaumont)']]
   ]){
     const panel=page.locator('#a1-roy-depth-'+id);
     const body=panel.locator('[data-a1-lds-panel-body]');
@@ -9073,7 +9075,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Royaumont / '+id+' / '+width);
     }
-    if(id<22){
+    if(id<24){
       await panel.locator('[data-a1-roy-focus="a1-roy-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id+1);
     }
@@ -9098,8 +9100,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('#a1-roy-depth-20').textContent(),/Oubli et révélation.*Répétition et signe.*Le code quotidien.*Circulus vitiosus deus/s);
   assert.match(await page.locator('#a1-roy-depth-21').textContent(),/Gueroult.*Ramnoux.*Deleuze.*Wahl.*Gandillac.*Taubes.*Vattimo/s);
   assert.match(await page.locator('#a1-roy-depth-22').textContent(),/Descartes.*Spinoza.*Leibniz.*Kant.*Lotze.*Schopenhauer.*Agathon.*Deux proximités/s);
-  assert.match(await royAgenda356.textContent(),/87 pages/);
-  await page.locator('#a1-roy-depth-22 [data-a1-roy-focus="a1-roy-agenda"]').click();
+  assert.match(await page.locator('#a1-roy-depth-23').textContent(),/Urteil.*Gandillac.*Birault.*Löwith.*Essentiel et ultime.*Fin : Vollendung/s);
+  assert.match(await page.locator('#a1-roy-depth-24').textContent(),/Colli et Montinari.*Topologie et typologie.*Retour intensif.*Premier niveau de sélection.*Second niveau de sélection.*Théâtre dans la philosophie/s);
+  assert.match(await royAgenda356.textContent(),/98 pages/);
+  await page.locator('#a1-roy-depth-24 [data-a1-roy-focus="a1-roy-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
   await page.setViewportSize({width:1280,height:900});
