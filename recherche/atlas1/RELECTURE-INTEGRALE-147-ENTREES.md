@@ -1,5 +1,16 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.374 — Simulacres et simulation : stratégie du réel, panoptique et dissuasion (27 décembre 2026)
+
+- V10.373 PR #307 : 4/4 workflows réussis au commit 181bcee7d4c7519c738b7e3846b5b69fa0db8607, navigateur 52089939245, fusion 03165b3553b7b18e6d7b16d888b491bde57aacf0.
+- Source utilisateur : Galilée, 1981 ; OCR p. 31–63 PDF (imprimé p. 36–68), vérifications visuelles ciblées p. 31, 41, 43, 51, 55, 57, 63 PDF, notamment pages dont l'OCR est partiel. Les transitions 1e/1f, 1f/1g et 1g/1h partagent respectivement les p. 36, 48, 56 imprimées. Les six sections déjà développées sont préservées ; bornes de la carte-mère ajustées.
+- 1f : La stratégie du réel, p. 36–48, 23 repères, 9 ateliers, 4 tableaux. Parodie et distinction juridique, effets matériels des signes, réinjection du référentiel, équivalences du capital, demande des signes du pouvoir, scénario de travail, distinction idéologie/simulation. Les exemples sensibles et polémiques sont analysés sans reproduire leurs modalités, et les inférences de l'auteur ne valent pas preuves factuelles.
+- 1g : La fin du panoptique, p. 48–56, 20 repères, 8 ateliers, 4 tableaux. TV-vérité, sélection du modèle, miroir/test, référence explicite à Surveiller et punir, persuasion/dissuasion, différence entre la discipline de Foucault et le pouvoir de simulation, médium/message, circularité, implosion, analogie du code génétique.
+- 1h : L'orbital et le nucléaire, p. 56–68, 24 repères, 10 ateliers, 5 tableaux. Dissuasion généralisée, sécurité et norme, modèle orbital, programmation, analogie moléculaire, événementialité, lecture controversée des guerres, réalité maintenue des souffrances, confrontation explicite avec Artaud p. 66, auto-dissuasion et implosion. Les thèses sur le risque ou la neutralisation des antagonismes ne valent ni expertise de sécurité ni preuve historique.
+- Premier chapitre intégralement approfondi : 9/26 ensembles de lecture, 151 repères, 66 ateliers, 28 tableaux, 62 contextes sur 30 notions (21 nouvelles entrées au total), 70 raccords vers 25 dossiers. 160 routes hors audit testées en simulation ; 18 modifiées par cette version ; aucun écart historique résiduel après isolation des ajouts ; 177 liens route/ancre résolus, 62 contextes vérifiés, aucun doublon de nouvel identifiant ni erreur de rendu. Test Chromium étendu aux trois ensembles, au lien réciproque Foucault, au nouveau contexte du glossaire et aux deux largeurs du panneau panoptique. Validation CI et inspection visuelle des captures à confirmer.
+- Suite : chapitres 2 à 18, en commençant par L'histoire : un scénario rétro, Holocauste, China Syndrom (orthographe de la table imprimée) et Apocalypse Now. Puis audit transversal et Artaud.
+
+
 ## V10.373 — Simulacres et simulation : précession et réversion (27 décembre 2026)
 
 - Foucault : V10.371 PR #305, 4/4 réussites sur 8437b76a8cbadf3728d3776e04adb3a3cb4d14ff, navigateur 52079052488, fusion 7680c5b221aa1c36b59d5c3e68d0aaab2d3f0651. V10.372 PR #306, 4/4 réussites sur 30503818c5bfbe776a8653395c4cbeadba1fd3f4, navigateur 52079647325, fusion 353413f15eaad036d64b4dd5faf69c946b1cd918. Périmètre : lecture des deux ouvrages 1969/1986, non de l'intégralité du corpus Foucault. Inspection visuelle exhaustive non certifiée.
