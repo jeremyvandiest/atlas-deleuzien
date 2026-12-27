@@ -9277,13 +9277,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await bAuthor.locator('[data-a1-baud-focus="a1-baud-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   const bAgenda=page.locator('#a1-baud-agenda');
-  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/13\/26 ensembles approfondis · 203 repères argumentatifs · 90 ateliers corrigés · 39 tableaux pédagogiques/);
+  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/16\/26 ensembles approfondis · 293 repères argumentatifs · 124 ateliers corrigés · 56 tableaux pédagogiques/);
   assert.equal(await bAgenda.locator('tbody tr').count(),26);
   assert.equal(await page.locator('.baud-chapter-map .baud-chapter-jump').count(),18);
-  assert.equal(await page.locator('[data-a1-baud-depth]').count(),13);
-  assert.equal(await page.locator('[data-a1-baud-unit]').count(),203);
-  assert.equal(await page.locator('[data-a1-baud-lab]').count(),90);
-  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),39);
+  assert.equal(await page.locator('[data-a1-baud-depth]').count(),16);
+  assert.equal(await page.locator('[data-a1-baud-unit]').count(),293);
+  assert.equal(await page.locator('[data-a1-baud-lab]').count(),124);
+  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),56);
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baudrillard / '+width);
@@ -9366,6 +9366,44 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement histoire rétro / '+width);
     await bHistory.scrollIntoViewIfNeeded();
     await page.screenshot({path:'nietzsche-baudrillard-histoire-'+width+'.png'});
+  }
+
+  // V10.376 : ordre physique des panneaux et trois essais sur les circuits.
+  assert.deepEqual(await page.locator('[data-a1-baud-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1BaudDepth)),['1-0','1-a','1-b','1-c','1-d','1-e','1-f','1-g','1-h','2','3','4','5','6','7','8']);
+  await bHistory.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  for(const [id,count,pattern] of [['6',43,/Bataille et la dernière mythologie du rayonnement/],['7',17,/Déterritorialisation des fonctions/],['8',30,/Troisième hypothèse : neutralisation/]]){
+    await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-'+id+'"]').click();
+    await page.waitForFunction(id=>document.activeElement?.id==='a1-baud-depth-'+id,id);
+    const panel=page.locator('#a1-baud-depth-'+id);
+    assert.ok(await panel.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+    assert.equal(await panel.locator('[data-a1-baud-unit]').count(),count);
+    assert.match(await panel.textContent(),pattern);
+    await panel.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  }
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-6');
+  const bBeaubourg=page.locator('#a1-baud-depth-6');
+  await bBeaubourg.locator('[data-a1-baud-focus="a1-baud-back-6-work-mp"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-6-work-mp');
+  await page.locator('#a1-baud-back-6-work-mp button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-6');
+  await bBeaubourg.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-8');
+  const bMedia=page.locator('#a1-baud-depth-8');
+  await bMedia.locator('[data-a1-baud-term="Information et sens (Baudrillard)"]').click();
+  const bMediaGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="8"]');
+  await bMediaGloss.waitFor();
+  await bMediaGloss.locator('[data-a1-baud-focus="a1-baud-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-8');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement implosion du sens / '+width);
+    await bMedia.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-baudrillard-medias-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});
