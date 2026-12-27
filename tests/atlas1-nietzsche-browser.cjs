@@ -9277,13 +9277,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await bAuthor.locator('[data-a1-baud-focus="a1-baud-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   const bAgenda=page.locator('#a1-baud-agenda');
-  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/6\/26 ensembles approfondis · 84 repères argumentatifs · 39 ateliers corrigés · 15 tableaux pédagogiques/);
+  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/9\/26 ensembles approfondis · 151 repères argumentatifs · 66 ateliers corrigés · 28 tableaux pédagogiques/);
   assert.equal(await bAgenda.locator('tbody tr').count(),26);
   assert.equal(await page.locator('.baud-chapter-map .baud-chapter-jump').count(),18);
-  assert.equal(await page.locator('[data-a1-baud-depth]').count(),6);
-  assert.equal(await page.locator('[data-a1-baud-unit]').count(),84);
-  assert.equal(await page.locator('[data-a1-baud-lab]').count(),39);
-  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),15);
+  assert.equal(await page.locator('[data-a1-baud-depth]').count(),9);
+  assert.equal(await page.locator('[data-a1-baud-unit]').count(),151);
+  assert.equal(await page.locator('[data-a1-baud-lab]').count(),66);
+  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),28);
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baudrillard / '+width);
@@ -9305,6 +9305,36 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-a');
   await page.locator('#a1-baud-depth-1-a [data-a1-baud-focus="a1-baud-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+
+  // V10.374 : les trois dernières sections du premier chapitre.
+  for(const [id,count,pattern] of [['1-f',23,/Idéologie et simulation/],['1-g',20,/L’indistinction n’est pas la passivité/],['1-h',24,/Le paradoxe de la puissance et du contrôle/]]){
+    await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-'+id+'"]').click();
+    await page.waitForFunction(id=>document.activeElement?.id==='a1-baud-depth-'+id,id);
+    const panel=page.locator('#a1-baud-depth-'+id);
+    assert.ok(await panel.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+    assert.equal(await panel.locator('[data-a1-baud-unit]').count(),count);
+    assert.match(await panel.textContent(),pattern);
+    await panel.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  }
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-1-g"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-g');
+  const bPan=page.locator('#a1-baud-depth-1-g');
+  await bPan.locator('[data-a1-baud-focus="a1-baud-back-1-g-work-foucault"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-1-g-work-foucault');
+  await page.locator('#a1-baud-back-1-g-work-foucault button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-g');
+  await bPan.locator('[data-a1-baud-term="Fin du panoptique (Baudrillard)"]').click();
+  const bPanGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="1-g"]');
+  await bPanGloss.waitFor();
+  await bPanGloss.locator('[data-a1-baud-focus="a1-baud-depth-1-g"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-g');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement panoptique / '+width);
+    await bPan.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-baudrillard-panoptique-'+width+'.png'});
+  }
 
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
