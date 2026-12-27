@@ -1,5 +1,17 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.373 — Simulacres et simulation : précession et réversion (27 décembre 2026)
+
+- Foucault : V10.371 PR #305, 4/4 réussites sur 8437b76a8cbadf3728d3776e04adb3a3cb4d14ff, navigateur 52079052488, fusion 7680c5b221aa1c36b59d5c3e68d0aaab2d3f0651. V10.372 PR #306, 4/4 réussites sur 30503818c5bfbe776a8653395c4cbeadba1fd3f4, navigateur 52079647325, fusion 353413f15eaad036d64b4dd5faf69c946b1cd918. Périmètre : lecture des deux ouvrages 1969/1986, non de l'intégralité du corpus Foucault. Inspection visuelle exhaustive non certifiée.
+- Restent deux œuvres à reprendre systématiquement parmi les 23 : Simulacres et simulation (Jean Baudrillard, 1981) et Le Théâtre et son Double (Antonin Artaud, 1938). Le travail historique Atlas 3 sur Artaud et le guide V3 LOCK sont à réutiliser ; ne pas annoncer un nouveau travail achevé avant audit Atlas 1. Les autres œuvres conservent leurs réserves documentaires, éditoriales et validations propres.
+- Source primaire Baudrillard : PDF utilisateur complet de 230 pages (aperçu limité à 150), Galilée, 1981. Table PDF 230 visualisée et confrontée au guide V4 historique : 18 chapitres, dont le premier comporte une ouverture et huit sous-sections. Soit 26 ensembles pour la lecture suivie. Orthographe de la table : China Syndrom ; affichage historique China Syndrome maintenu. Source OCR p. 4–30 PDF (imprimé p. 9–35), contrôles visuels p. 4, 7, 12, 13, 19, 23, 25, 30, 230. Les passages 1b/1c, 1c/1d et 1d/1e partagent respectivement les p. 24, 28, 30 imprimées. Les exemples controversés sont restitués comme arguments de Baudrillard, sans valider historiquement toutes ses affirmations.
+- 1.0, p. 9–12 : fable de Borges, renversement puis abandon de la cartographie, précession opératoire, matrices, hyperréel, dissuasion initiale (11 repères, 5 ateliers, 2 tableaux). 1a, p. 12–17 : simulation/dissimulation, exemple du symptôme sans inférence médicale, iconoclasme, équivalence et quatre phases de l’image, distinction des trois ordres de simulacres (18, 7, 3).
+- 1b, p. 18–24 : Tasaday (récit attribué à l'auteur), renversement des relations d’observation, musée, Lascaux, Ramsès, changement de régime, restitution (17, 8, 3). 1c, p. 24–28 : Disneyland, miniaturisation, lecture idéologique et fonction du contrechamp, recyclage, pénurie-signe (12, 6, 2).
+- 1d, p. 28–30 : dénonciation, relégitimation, Bourdieu et critique de l'idéologie, équivalence et défi symbolique (8, 5, 2). 1e, p. 30–35 : causalité flottante, précession des cadres interprétatifs, réversion et Möbius, note sur le sens, confrontation explicite Deleuze, Guattari, Lyotard, négativité opérationnelle (18, 8, 3). Distinguer vérification factuelle, responsabilités, efficacité des signes et fonctionnement systémique.
+- Nouveau dispositif : carte-mère des 26 unités avec statut, accès à la lecture approfondie et guide historique conservé, dossiers auteur/œuvres/routes/interludes liés réciproquement, régime Baudrillard séparé dans le glossaire. Total : 6/26 ensembles, 84 repères, 39 ateliers, 15 tableaux, 39 contextes sur 22 notions dont 13 nouvelles entrées, 44 raccords vers 23 dossiers. Simulation des 160 routes hors audit : 24 enrichies, aucun écart résiduel après isolation des ajouts, 113 boutons route/ancre résolus, 39 contextes vérifiés, aucune erreur de rendu ni doublon des nouveaux identifiants. Test Chromium étendu (y compris les 18 chapitres, le format mobile, les retours, les glossaires), validation CI et captures à confirmer.
+- Suite : 1f La stratégie du réel ; 1g La fin du panoptique ; 1h L’orbital et le nucléaire, puis les dix-sept essais suivants ; achever l'audit transversal et poursuivre Artaud à partir du guide LOCK et des acquis Atlas 3.
+
+
 ## V10.372 — Foucault : harmonisation transversale des deux lectures (27 décembre 2026)
 
 - V10.370 PR #304 : 4/4 workflows réussis, fusion confirmée 1d6c69519ae973e017b68709995a8a0247d794bc. V10.371 PR #305 : premier passage 3/4 ; le test navigateur visait deux boutons de retour intentionnels du dernier chapitre. Sélecteur corrigé au commit 8437b76a8cbadf3728d3776e04adb3a3cb4d14ff ; nouvelle validation en cours lors de la préparation de V10.372.
@@ -1460,12 +1472,12 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
-| L’Archéologie du savoir | `work-foucault-archeologie` | V10.369 : 13/20 ensembles ; intégralité de II et III, 221 repères, 82 ateliers, 43 tableaux, 93 contextes, 83 raccords ; guide historique préservé. Validation GitHub en cours ; distinct du Deleuze V10.309. |
+| L’Archéologie du savoir | `work-foucault-archeologie` | V10.371 fusionnée, 20/20 ensembles, 368 repères, 136 ateliers, 74 tableaux ; V10.372 fusionnée (4/4), harmonisation des deux lectures Foucault. |
 | L’Anti-Œdipe | `work-ao` | V10.266 fusionnée (PR #201, 4/4) : 32/32 ensembles, 1 104 repères et harmonisation ; réserve de collation française des derniers passages/appendice maintenue. |
 | Kafka. Pour une littérature mineure | `work-kafka` | V10.276 fusionnée (PR #211, 4/4) : les neuf chapitres approfondis, harmonisation transversale et carte LOCK préservée. |
 | Mille Plateaux | `work-mp` | V10.292 fusionnée (PR #226, 4/4) : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées. |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.295 fusionnée (PR #229, 4/4) : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer. |
-| Simulacres et simulation | `work-baudrillard` | Guide historique substantiel des 18 chapitres et carte-mère V10.86 ; nouvelle lecture systématique de la source à ouvrir. |
+| Simulacres et simulation | `work-baudrillard` | V10.373 candidate : 6/26 ensembles de lecture suivie ; 84 repères, 39 ateliers, 15 tableaux ; guide historique des 18 chapitres conservé. |
 | Cinéma | `work-cinema` | V10.303 fusionnée (PR #237, 4/4) : 22/22 chapitres, 404 repères ; synthèse et harmonisation ciblée. |
 | Foucault | `work-foucault` | V10.309 fusionnée (PR #243, 4/4) : 6/6 ensembles approfondis, 229 repères et synthèse des axes ; guide historique préservé. |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
@@ -1490,7 +1502,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Alain Resnais | `author-resnais` | À relire ; acquis historiques conservés |
 | Jean-Luc Godard | `author-godard` | À relire ; acquis historiques conservés |
 | Dziga Vertov | `author-vertov` | À relire ; acquis historiques conservés |
-| Michel Foucault | `author-foucault` | À relire ; acquis historiques conservés |
+| Michel Foucault | `author-foucault` | V10.372 fusionnée (4/4) : harmonisation transversale des lectures de 1969 et 1986 ; périmètre distinct du corpus intégral. |
 | Jean Baudrillard | `author-baudrillard` | À relire ; acquis historiques conservés |
 | G. W. Leibniz | `author-leibniz` | À relire ; acquis historiques conservés |
 | G. W. F. Hegel | `author-hegel` | À relire ; acquis historiques conservés |

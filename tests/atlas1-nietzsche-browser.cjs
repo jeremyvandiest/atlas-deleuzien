@@ -9269,6 +9269,43 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await fhGF.locator('[data-a1-fh-term="Savoir (Archéologie)"]').click();
   await fhGA.waitFor();
 
+
+  // V10.373 — Simulacres et simulation : 18 chapitres, 26 ensembles, 6 lectures suivies.
+  await page.evaluate(()=>go('author-baudrillard'));
+  const bAuthor=page.locator('#a1-baud-author');
+  await bAuthor.waitFor();
+  await bAuthor.locator('[data-a1-baud-focus="a1-baud-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  const bAgenda=page.locator('#a1-baud-agenda');
+  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/6\/26 ensembles approfondis · 84 repères argumentatifs · 39 ateliers corrigés · 15 tableaux pédagogiques/);
+  assert.equal(await bAgenda.locator('tbody tr').count(),26);
+  assert.equal(await page.locator('.baud-chapter-map .baud-chapter-jump').count(),18);
+  assert.equal(await page.locator('[data-a1-baud-depth]').count(),6);
+  assert.equal(await page.locator('[data-a1-baud-unit]').count(),84);
+  assert.equal(await page.locator('[data-a1-baud-lab]').count(),39);
+  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),15);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baudrillard / '+width);
+    if([390,1280].includes(width)){await bAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-baudrillard-agenda-'+width+'.png'});}
+  }
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-1-a"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-a');
+  const bPanel=page.locator('#a1-baud-depth-1-a');
+  assert.ok(await bPanel.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+  assert.match(await bPanel.locator('[data-a1-lds-depth-table]').nth(1).textContent(),/Représentation déformante/);
+  await bPanel.locator('[data-a1-baud-focus="a1-baud-back-1-a-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-1-a-work-lds');
+  await page.locator('#a1-baud-back-1-a-work-lds button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-a');
+  await bPanel.locator('[data-a1-baud-term="Quatre phases de l’image (Baudrillard)"]').click();
+  const bGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="1-a"]');
+  await bGloss.waitFor();
+  await bGloss.locator('[data-a1-baud-focus="a1-baud-depth-1-a"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-1-a');
+  await page.locator('#a1-baud-depth-1-a [data-a1-baud-focus="a1-baud-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
