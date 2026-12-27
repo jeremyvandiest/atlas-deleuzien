@@ -9120,7 +9120,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('#a1-roy-depth-23').textContent(),/Urteil.*Gandillac.*Birault.*Löwith.*Essentiel et ultime.*Fin : Vollendung/s);
   assert.match(await page.locator('#a1-roy-depth-24').textContent(),/Colli et Montinari.*Topologie et typologie.*Retour intensif.*Premier niveau de sélection.*Second niveau de sélection.*Théâtre dans la philosophie/s);
   assert.match(await royAgenda356.textContent(),/98 pages/);
-  await page.locator('#a1-roy-depth-24 [data-a1-roy-focus="a1-roy-agenda"]').click();
+  const royFinalReturns=page.locator('#a1-roy-depth-24 [data-a1-roy-focus="a1-roy-agenda"]');
+  assert.equal(await royFinalReturns.count(),2,'Deux retours à la carte-mère, en tête et en fin de lecture');
+  await royFinalReturns.first().click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
   await page.setViewportSize({width:1280,height:900});
