@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.366 — Consolidation et audit final de Royaumont (27 décembre 2026)
+
+- V10.362 PR #296 : 3/4 workflows réussis au commit 6b09ec81305303fda7a2170f0bb38d005d9d86fd. Échec Atlas 1 Nietzsche browser, run 52040999764/job 160909446535 : à l'ensemble 15, le test cherchait `data-name="ontologie de l’art (royaumont)"` avec une apostrophe typographique tandis que `normalizeAtlasSearch` produit une apostrophe droite. Le contenu et son contexte existent. Correction des 16 sélecteurs de tests concernés en alignant leur normalisation sur l'application (accents, apostrophes, minuscules, espaces), sans assertion supprimée.
+- PR #300 réorientée directement sur main (V10.361 fusionnée) : consolidation des 20 commits éditoriaux V10.362–366 déjà présents, sans écrasement des parents ni duplication des contenus. Les PR #296–299 restent ouvertes jusqu'à confirmation de la fusion de la version complète ; leur validation séquentielle n'est plus nécessaire. La limite du navigateur reste 35 minutes.
+- Audit statique indépendant de la version complète : les 160 routes hors audit se génèrent sans erreur ; 24 panneaux présents, 742 repères et plages PDF valides dans leurs ensembles, 285 ateliers, 137 tableaux, 396 ancres de retour présentes dans leurs routes, 510 contextes effectivement rendus à l'intérieur des entrées du glossaire (181 termes distincts, 96 définitions ajoutées). Le sélecteur d'Ontologie de l’art est vérifié contre l'attribut généré. Zéro anomalie sur ces contrôles.
+- Tests navigateur : toutes les assertions de la V10.366 conservées ; captures supplémentaires ciblées sur la carte-mère, les ensembles 15/23/24, le contexte d'Ontologie de l’art et la dernière table des conclusions, à 390 et 1280 px pour les panneaux. Le navigateur local disponible dans le terminal n'a pas le binaire Chromium ; le contrôle visuel de l'application dépend donc de ces captures CI. Rédaction complète, fusion et inspection des captures à confirmer.
+
 ## V10.366 — Cahiers de Royaumont — Nietzsche : discussion Beaufret et conclusions Deleuze (27 décembre 2026)
 
 - V10.361 PR #295 : 4/4 workflows réussis au commit f1323f890fea7eaa0298ebcfd3b7867dd8dcfa41 ; fusion confirmée 0e3214de54c1a73d69a1866e820fa92f8950a688. PR #296 V10.362 réorientée vers main et validation relancée. V10.363–366 empilées en attente des validations et fusions.
