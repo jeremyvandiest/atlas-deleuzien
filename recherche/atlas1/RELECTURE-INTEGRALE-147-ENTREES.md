@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.364 — Cahiers de Royaumont — Nietzsche : discussion Vattimo et Klossowski (27 décembre 2026)
+
+- V10.360 (PR #294) : après deux annulations dues à la limite du navigateur, timeout du workflow Atlas 1 porté de 12 à 35 minutes, assertions intactes. CI 4/4 réussie au commit ee0f9ae1ac7dde479ad0e6746c2d791b9f6d76cb ; fusion confirmée 1e5eeeb0e8da8e9ecce52d32a0e22bccbdf74922. PR #295 réorientée sur main. V10.362–364 demeurent empilées.
+- PDF p.108–112 (imprimé p.219–226) : discussion Vattimo, 26 repères, 11 ateliers, 5 tableaux, 20 contextes, 17 raccords. Baroni et les profondeurs, Kelkel et les rapports matériels, trois étages de la mythopoïèse, Wahl et la vérité du flux, fiction/préjugé, enracinement comme interprétation, aveu du cadre heideggérien, Gueroult et l'objection du critère de l'inspiration, Birault et la distinction nature/être. Conserver les objections sans transformer la généalogie de l'évidence en refus des preuves.
+- PDF p.112–116 (imprimé p.227–235) : Pierre Klossowski, 38 repères, 15 ateliers, 7 tableaux, 23 contextes, 21 raccords. Oubli et anamnèse, antinomie de la nécessité et du vouloir, moi actuel et série, tonalité (Stimmung), fluctuation d'intensité, trace, signe, code quotidien, suppôt, cohérence du cercle et du code, aphorisme, Circulus vitiosus deus. Lecture spéculative (ni diagnostic, ni preuve cosmologique, ni prescription d'états altérés) ; comparer sans identifier la lecture différentielle et sélective de Deleuze.
+- Cumul : 20/24 ensembles, 554 repères, 218 ateliers, 105 tableaux, 383 contextes, 295 raccords réciproques, 72 définitions. Lecture du PDF p.2–60 et 62–116, contrôle visuel ciblé 73 pages (p.109–117 nouvellement examinées). Limite communication Klossowski p.235 confirmée, discussion p.236/PDF p.117. Collation critique des renvois historiques non exhaustive.
+- Simulation des 160 routes hors audit : zéro erreur, destinations et contextes nouveaux résolus, contenu historique rendu inchangé après retrait des ajouts hors glossaire. Tests navigateur étendus aux vingt ensembles, quatre largeurs et raccords réciproques ; nouveaux contrôles et fusion en attente. Prochaine tranche : discussion Klossowski et Beaufret.
+
 ## V10.363 — Cahiers de Royaumont — Nietzsche : discussion Foucault et Vattimo (27 décembre 2026)
 
 - V10.360 (PR #294, commit 512da0a5380182ae61be7cdb3ba06120dc8012a7) : trois workflows réussis, contrôle Atlas 1 Nietzsche browser annulé puis relancé (run 52027823415), actuellement en cours ; fusion non confirmée. V10.361 et V10.362 restent empilées.
@@ -1363,7 +1371,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Proust et les signes | `work-proust` | V10.245 intégrée avec correctif V10.246 (PR #181 fusionnée, 4/4) : 15/15 unités, 287 repères et harmonisation ; guide historique intact. |
 | Le Bergsonisme | `work-bergson` | V10.205 fusionnée (PR #145) : audit transversal, accès au corpus original et confrontations des cinq chapitres du Bergsonisme (V10.197–200 et contrepoint V10.196) ; distinguer corpus de Bergson et commentaire de Deleuze. |
 | Présentation de Sacher-Masoch | `work-masoch` | Guide LOCK préservé ; V10.355 fusionnée, 12/12 ensembles, 350 repères, 135 ateliers, 59 tableaux de chapitre, audit PDF 113/113 pages et 20 contrôles visuels ciblés. |
-| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.363 : 18/24 ensembles approfondis, 490 repères, 192 ateliers, 93 tableaux ; contrôle visuel ciblé 64 pages ; correction de la plage de discussion Foucault, exercice ontologique. CI et fusion à confirmer. |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.364 : 20/24 ensembles approfondis, 554 repères, 218 ateliers, 105 tableaux ; contrôle visuel ciblé 73 pages ; débat Vattimo, oubli et anamnèse selon Klossowski. CI et fusion à confirmer. |
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
