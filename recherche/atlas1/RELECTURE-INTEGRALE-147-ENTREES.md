@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.383 — Artaud : théâtre alchimique, théâtre balinais et autonomie du langage scénique (27 décembre 2026)
+
+- Corpus : même édition utilisateur Richards, p. 48–73 imprimées (PDF p. 52–77), lecture textuelle suivie. Plages de pagination conservées ; p. 14 imprimée sans texte extrait. Guide V3 LOCK et Atlas 3 préservés.
+- III — Le Théâtre alchimique, p. 48–52 : 18 repères, 8 ateliers, 4 tableaux ; analogie opératoire, double contre copie, états symboliques, drame essentiel, tension un/multiple, anarchie organisée, rigueur alchimique, projection de conflits. Statut poétique des analogies et conjectures, sans validation scientifique ni identification au virtuel deleuzien.
+- IV — Sur le théâtre balinais, p. 53–67 : 38 repères, 13 ateliers, 7 tableaux ; combinaison des arts, geste-diagramme, mathématique scénique, masque et double-costume, voix et rythme, intervalle, langage physique, composition des sens, alchimie mentale. Regard européen situé : ne pas généraliser à la totalité des pratiques balinaises ni confondre reconnaissance perceptive avec connaissance ethnographique.
+- V — Théâtre oriental et théâtre occidental, p. 68–73 : 21 repères, 9 ateliers, 4 tableaux ; primauté textuelle et autonomie scénique, pensée par les matériaux, critique de l'anecdote, précision plastique, expression indirecte, parole comme objet, création formelle et épreuve de la présence. La redistribution de la parole n'est pas sa suppression ; catégories d'Orient et d'Occident lues comme opposition polémique.
+- Cumul : 6/14 ensembles, 164 repères, 64 ateliers, 32 tableaux, 84 contextes sur 50 notions, 16 nouvelles définitions contextualisées, 79 raccords réciproques vers 26 dossiers (182 ancres de navigation contrôlées).
+- Contrôle simulé : 160 routes rendues sans erreur, 21 routes modifiées par les seuls enrichissements Artaud ; après retrait des ajouts, rendu historique identique ; aucun doublon d'identifiant ni lien actif sans cible, contextes et pagination vérifiés. Les vérifications navigateur et l'inspection visuelle des captures/PDF restent distinctes et non acquises à l'enregistrement. Tests étendus aux nouveaux chapitres, aux allers-retours, au glossaire et aux largeurs mobiles/bureau. V10.382 PR #316 en validation au moment de la préparation.
+- Suite : VI En finir avec les chefs-d'œuvre, VII Le Théâtre et la Cruauté, puis les manifestes, sans confondre cruauté artistique et violence effective.
+
 ## V10.382 — Artaud, Le Théâtre et son Double : préface, peste, mise en scène (27 décembre 2026)
 
 - V10.380 PR #314 validée 4/4 au commit 65332cc77b0ab257813adc4306082e3b32667ca4 (navigateur 52123993811), fusion confirmée 1d46e6bd1203a3e1cfa6135cfc037c90f7376a4f. V10.381 PR #315 : 4/4 workflows réussis au commit 2dd277af1f1790ad40ab704e9a008b457b3c0f88 (navigateur 52126271448), fusion confirmée 8905bf720fd715f7bf8bdf8ebede146c1eb9dce9 ; PR #316 ciblée sur main pour déclencher sa CI.
