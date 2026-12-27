@@ -9169,7 +9169,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
         await page.screenshot({path:'nietzsche-archeologie-ensemble-'+id+'-'+width+'.png'});
       }
     }
-    await panel.locator('[data-a1-arch-focus="a1-arch-agenda"]').click();
+    const archReturn=panel.locator('[data-a1-arch-focus="a1-arch-agenda"]');
+    assert.equal(await archReturn.count(),id==='20'?2:1,'Deux retours utiles dans la conclusion, un dans les autres ensembles');
+    await archReturn.last().click();
     await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-agenda');
   }
   assert.match(await page.locator('#a1-arch-depth-1').textContent(),/Premier rôle du discontinu.*Deuxième rôle.*Troisième rôle.*Histoire globale.*Histoire générale/s);
