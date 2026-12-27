@@ -9277,13 +9277,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await bAuthor.locator('[data-a1-baud-focus="a1-baud-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   const bAgenda=page.locator('#a1-baud-agenda');
-  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/21\/26 ensembles approfondis · 421 repères argumentatifs · 175 ateliers corrigés · 85 tableaux pédagogiques/);
+  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/23\/26 ensembles approfondis · 490 repères argumentatifs · 199 ateliers corrigés · 99 tableaux pédagogiques/);
   assert.equal(await bAgenda.locator('tbody tr').count(),26);
   assert.equal(await page.locator('.baud-chapter-map .baud-chapter-jump').count(),18);
-  assert.equal(await page.locator('[data-a1-baud-depth]').count(),21);
-  assert.equal(await page.locator('[data-a1-baud-unit]').count(),421);
-  assert.equal(await page.locator('[data-a1-baud-lab]').count(),175);
-  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),85);
+  assert.equal(await page.locator('[data-a1-baud-depth]').count(),23);
+  assert.equal(await page.locator('[data-a1-baud-unit]').count(),490);
+  assert.equal(await page.locator('[data-a1-baud-lab]').count(),199);
+  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),99);
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baudrillard / '+width);
@@ -9369,7 +9369,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
 
   // V10.376 : ordre physique des panneaux et trois essais sur les circuits.
-  assert.deepEqual(await page.locator('[data-a1-baud-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1BaudDepth)),['1-0','1-a','1-b','1-c','1-d','1-e','1-f','1-g','1-h','2','3','4','5','6','7','8','9','10','11','12','13']);
+  assert.deepEqual(await page.locator('[data-a1-baud-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1BaudDepth)),['1-0','1-a','1-b','1-c','1-d','1-e','1-f','1-g','1-h','2','3','4','5','6','7','8','9','10','11','12','13','14','15']);
   await bHistory.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   for(const [id,count,pattern] of [['6',43,/Bataille et la dernière mythologie du rayonnement/],['7',17,/Déterritorialisation des fonctions/],['8',30,/Troisième hypothèse : neutralisation/]]){
@@ -9487,6 +9487,49 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Science-fiction / '+width);
     await bSF.scrollIntoViewIfNeeded();
     await page.screenshot({path:'nietzsche-baudrillard-science-fiction-'+width+'.png'});
+  }
+
+
+  // V10.379 : territoire, devenir-animal, réversion du reste.
+  await bSF.locator('[data-a1-baud-focus="a1-baud-depth-14"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-14');
+  const bBetes=page.locator('#a1-baud-depth-14');
+  assert.ok(await bBetes.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+  assert.equal(await bBetes.locator('[data-a1-baud-unit]').count(),42);
+  assert.equal(await bBetes.locator('[data-a1-lds-depth-table]').count(),8);
+  assert.match(await bBetes.textContent(),/Premier appel à Deleuze/);
+  assert.match(await bBetes.textContent(),/Deuxième moment : l.objection à Deleuze/);
+  await bBetes.locator('[data-a1-baud-focus="a1-baud-back-14-work-mp"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-14-work-mp');
+  await page.locator('#a1-baud-back-14-work-mp button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-14');
+  await bBetes.locator('[data-a1-baud-term="Devenir-animal"]').click();
+  const bBetesGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="14"]');
+  await bBetesGloss.waitFor();
+  assert.match(await bBetesGloss.textContent(),/p\. 194 est interrogative/);
+  await bBetesGloss.locator('[data-a1-baud-focus="a1-baud-depth-14"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-14');
+  await bBetes.locator('[data-a1-baud-focus="a1-baud-depth-15"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-15');
+  const bReste=page.locator('#a1-baud-depth-15');
+  assert.ok(await bReste.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+  assert.equal(await bReste.locator('[data-a1-baud-unit]').count(),27);
+  assert.equal(await bReste.locator('[data-a1-lds-depth-table]').count(),6);
+  assert.match(await bReste.textContent(),/Tout est reste \/ plus de reste/);
+  await bReste.locator('[data-a1-baud-focus="a1-baud-back-15-work-ao"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-15-work-ao');
+  await page.locator('#a1-baud-back-15-work-ao button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-15');
+  await bReste.locator('[data-a1-baud-term="Réversion du reste (Baudrillard)"]').click();
+  const bResteGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="15"]');
+  await bResteGloss.waitFor();
+  await bResteGloss.locator('[data-a1-baud-focus="a1-baud-depth-15"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-15');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Le reste / '+width);
+    await bReste.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-baudrillard-reste-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});
