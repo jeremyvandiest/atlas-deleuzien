@@ -9011,13 +9011,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
 
-  // V10.362 — Royaumont, anti-esthéticisme et techniques d'interprétation.
+  // V10.363 — Royaumont, débat Foucault et exercice ontologique.
   await page.evaluate(()=>go('work-royaumont'));
   const royAgenda356=page.locator('#a1-roy-agenda');
   await royAgenda356.waitFor();
-  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/16\/24 ensembles.*421 repères.*164 ateliers.*80 tableaux/);
+  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/18\/24 ensembles.*490 repères.*192 ateliers.*93 tableaux/);
   assert.equal(await royAgenda356.locator('tbody tr').count(),24);
-  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,16);
+  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,18);
   assert.equal(await page.locator('#a1-roy-history').count(),1);
   await royAgenda356.locator('[data-a1-roy-focus="a1-roy-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-depth-1');
@@ -9037,7 +9037,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [13,31,12,6,21,15,['work-masoch','route-being-immanence'],['Voix intérieure / vocation (Royaumont)','Amor fati / unio mystica (Royaumont)','Dédoublement romanesque (Royaumont)']],
     [14,28,12,6,21,18,['work-kafka','route-time'],['Convergence / filiation (Royaumont)','Personnage / auteur (Royaumont)','Culte commun / vérité (Royaumont)']],
     [15,24,10,5,17,14,['work-nietzsche','route-time'],['Art / esthéticisme (Royaumont)','Ontologie de l’art (Royaumont)','Système de l’irrationnel (Royaumont)']],
-    [16,42,16,7,29,26,['author-marx','author-freud','author-foucault','interlude-struct'],['Double soupçon (Royaumont)','Profondeur / extériorité (Royaumont)','Interpretandum / interpretans (Royaumont)','Herméneutique / sémiologie (Royaumont)']]
+    [16,42,16,7,29,26,['author-marx','author-freud','author-foucault','interlude-struct'],['Double soupçon (Royaumont)','Profondeur / extériorité (Royaumont)','Interpretandum / interpretans (Royaumont)','Herméneutique / sémiologie (Royaumont)']],
+    [17,26,12,5,19,20,['author-marx','work-foucault-archeologie'],['Archéologie / histoire philosophique (Royaumont)','Infrastructure / interprétation (Royaumont)','Signe / symbole (Royaumont)']],
+    [18,43,16,8,30,26,['author-heidegger','route-being-immanence','work-nietzsche'],['Démythisation / création (Royaumont)','Exercice ontologique (Royaumont)','Fatum / création (Royaumont)']]
   ]){
     const panel=page.locator('#a1-roy-depth-'+id);
     const body=panel.locator('[data-a1-lds-panel-body]');
@@ -9067,7 +9069,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Royaumont / '+id+' / '+width);
     }
-    if(id<16){
+    if(id<18){
       await panel.locator('[data-a1-roy-focus="a1-roy-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id+1);
     }
@@ -9085,7 +9087,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('#a1-roy-depth-14').textContent(),/Karamazov.*Convergences sans priorité/s);
   assert.match(await page.locator('#a1-roy-depth-15').textContent(),/Le paradoxe ontologique.*L’éternel retour|Le paradoxe ontologique.*L'éternel retour/s);
   assert.match(await page.locator('#a1-roy-depth-16').textContent(),/Premier principe.*Deuxième principe.*Troisième principe.*Quatrième principe/s);
-  await page.locator('#a1-roy-depth-16 [data-a1-roy-focus="a1-roy-agenda"]').click();
+  assert.match(await page.locator('#a1-roy-depth-17').textContent(),/Boehm.*Taubes.*Vattimo.*Wahl.*Baroni.*Ramnoux.*Kelkel/s);
+  assert.match(await royAgenda356.textContent(),/193–200 \(fin avant le séparateur\)/);
+  assert.match(await page.locator('#a1-roy-depth-18').textContent(),/Le paradoxe de la critique radicale.*Deuxième conception.*Troisième conception/s);
+  await page.locator('#a1-roy-depth-18 [data-a1-roy-focus="a1-roy-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
   await page.setViewportSize({width:1280,height:900});
