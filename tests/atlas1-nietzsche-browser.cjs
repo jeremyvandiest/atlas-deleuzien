@@ -9634,6 +9634,64 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
   }
 
+  // V10.382 — Théâtre et son Double : carte-mère et trois premières lectures.
+  await page.evaluate(()=>go('author-artaud'));
+  const arAuthor=page.locator('#a1-art-author');
+  await arAuthor.waitFor();
+  await arAuthor.locator('[data-a1-art-focus="a1-art-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-agenda');
+  const arAgenda=page.locator('#a1-art-agenda');
+  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/3\/14 ensembles approfondis · 87 repères argumentatifs · 34 ateliers corrigés · 17 tableaux pédagogiques/);
+  assert.equal(await arAgenda.locator('tbody tr').count(),14);
+  assert.match(await arAgenda.textContent(),/publié en 1950/);
+  assert.equal(await page.locator('[data-a1-art-depth]').count(),3);
+  assert.equal(await page.locator('[data-a1-art-unit]').count(),87);
+  assert.equal(await page.locator('[data-a1-art-lab]').count(),34);
+  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),17);
+  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2']);
+  assert.ok(await page.locator('h3').filter({hasText:'Machine générale — de la culture séparée à l’action scénique'}).count());
+  await arAgenda.locator('[data-a1-art-focus="a1-art-depth-P"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-P');
+  const arPref=page.locator('#a1-art-depth-P');
+  assert.equal(await arPref.locator('[data-a1-art-unit]').count(),21);
+  assert.match(await arPref.textContent(),/Culture en action/);
+  assert.ok(await arPref.locator('[data-a1-lds-panel-body]').evaluate(el=>el.open));
+  await arPref.locator('[data-a1-art-focus="a1-art-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-1');
+  const arPeste=page.locator('#a1-art-depth-1');
+  assert.equal(await arPeste.locator('[data-a1-art-unit]').count(),32);
+  assert.match(await arPeste.textContent(),/La possibilité d’une révolte virtuelle/);
+  await arPeste.locator('[data-a1-art-focus="a1-art-back-1-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-back-1-work-lds');
+  await page.locator('#a1-art-back-1-work-lds button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-1');
+  await arPeste.locator('[data-a1-art-term="Révolte virtuelle (Artaud)"]').click();
+  const arGloss=page.locator('.glossary-item.open [data-a1-art-gloss-context="1"]');
+  await arGloss.waitFor();
+  await arGloss.locator('[data-a1-art-focus="a1-art-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-1');
+  await arPeste.locator('[data-a1-art-focus="a1-art-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-2');
+  const arMeta=page.locator('#a1-art-depth-2');
+  assert.equal(await arMeta.locator('[data-a1-art-unit]').count(),34);
+  assert.match(await arMeta.textContent(),/Métaphysique en action/);
+  await arMeta.locator('[data-a1-art-term="Mise en scène"]').click();
+  const arSceneGloss=page.locator('.glossary-item.open');
+  await arSceneGloss.locator('[data-a1-art-gloss-context="2"]').waitFor();
+  assert.ok(await arSceneGloss.locator('[data-a1-art-gloss-base]').count(),'Contexte historique Artaud conservé');
+  await arSceneGloss.locator('[data-a1-art-gloss-context="2"] [data-a1-art-focus="a1-art-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-2');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-art-depth] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud / '+width);
+    if([390,1280].includes(width)){
+      await arAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-agenda-'+width+'.png'});
+      await arPeste.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-peste-'+width+'.png'});
+      await arMeta.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-mise-en-scene-'+width+'.png'});
+    }
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
