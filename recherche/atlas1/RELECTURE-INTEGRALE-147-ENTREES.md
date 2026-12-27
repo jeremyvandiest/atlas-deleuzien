@@ -1,5 +1,13 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.372 — Foucault : harmonisation transversale des deux lectures (27 décembre 2026)
+
+- V10.370 PR #304 : 4/4 workflows réussis, fusion confirmée 1d6c69519ae973e017b68709995a8a0247d794bc. V10.371 PR #305 : premier passage 3/4 ; le test navigateur visait deux boutons de retour intentionnels du dernier chapitre. Sélecteur corrigé au commit 8437b76a8cbadf3728d3776e04adb3a3cb4d14ff ; nouvelle validation en cours lors de la préparation de V10.372.
+- Périmètre précis : Foucault de Gilles Deleuze (1986) et L’Archéologie du savoir de Michel Foucault (1969), sans prétendre couvrir toute l'œuvre de Foucault. 26 ensembles, 597 repères argumentatifs, 199 ateliers corrigés, 100 tableaux pédagogiques et 287 raccords existants vers 68 dossiers.
+- Six dimensions harmonisées : dossier auteur avec orientation progressive et comparaison ; deux œuvres avec identification explicite de l’auteur réel et sept ponts thématiques dans les 26 ensembles ; 17 routes/interludes avec index local (dont deux contextualisations seulement) ; index de 30 entrées notionnelles (10 couples distingués, 10 autres notions) ; réseau de 68 dossiers, 287 raccords et accès réciproques. On distingue notamment sujet d’énoncé et subjectivation, formation discursive et diagramme.
+- Contrôle simulé : 160 routes, 70 enrichies (68 dossiers raccordés + 2 contextualisations), aucun changement historique résiduel après isolation des ajouts, 838 liens de route/ancre vérifiés, 30 entrées notionnelles vérifiées, aucun doublon d’identifiant ajouté ni exception de rendu. Test Chromium étendu aux grilles, largeurs, ponts inter-ouvrages, retours et glossaire. Validation CI et inspection visuelle des captures encore à confirmer.
+
+
 ## V10.371 — L’Archéologie du savoir : lecture suivie achevée (27 décembre 2026)
 
 - V10.369 PR #303 : quatre workflows réussis au commit 5ab1f36112d5e014b0a18866500681090285662e, y compris Atlas 1 navigateur (52049641426), fusion confirmée 5e4b585d211db6b4b5dd4d88723f4dee330fa346. V10.370 PR #304 : trois réussites au commit 20556cad80b477d7a4379f71f953ae6d47150d4c, Chromium Atlas 1 encore en cours (52050697135). V10.371 poursuit exactement ce dernier commit.
