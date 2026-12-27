@@ -9011,13 +9011,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-mas-agenda');
 
 
-  // V10.360 — Royaumont, établir les textes et confronter les réceptions.
+  // V10.361 — Royaumont, influence et convergence, personnages et auteurs.
   await page.evaluate(()=>go('work-royaumont'));
   const royAgenda356=page.locator('#a1-roy-agenda');
   await royAgenda356.waitFor();
-  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/12\/24 ensembles.*296 repères.*114 ateliers.*56 tableaux/);
+  assert.match(await royAgenda356.locator('[data-a1-roy-progress]').textContent(),/14\/24 ensembles.*355 repères.*138 ateliers.*68 tableaux/);
   assert.equal(await royAgenda356.locator('tbody tr').count(),24);
-  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,12);
+  assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,14);
   assert.equal(await page.locator('#a1-roy-history').count(),1);
   await royAgenda356.locator('[data-a1-roy-focus="a1-roy-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-depth-1');
@@ -9033,7 +9033,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     [9,30,11,6,22,14,['author-spinoza','route-being-immanence'],['Probité du vécu (Royaumont)','Cohérence / viabilité / exemplarité (Royaumont)']],
     [10,28,12,6,23,16,['author-descartes','route-transc-genesis'],['Schätzungen / Wertungen (Royaumont)','Appel / reprise (Royaumont)','Moi / homme / vie (Royaumont)']],
     [11,28,11,5,17,13,['author-nietzsche','work-nietzsche','route-time'],['Édition critique (Royaumont)','La Volonté de puissance (recueil posthume)','Fragment / projet / œuvre (Royaumont)']],
-    [12,32,12,6,20,16,['author-artaud','route-history-becoming'],['Densité / intensité (Royaumont)','Influence réciproque (Royaumont)','Autorisation (Royaumont)']]
+    [12,32,12,6,20,16,['author-artaud','route-history-becoming'],['Densité / intensité (Royaumont)','Influence réciproque (Royaumont)','Autorisation (Royaumont)']],
+    [13,31,12,6,21,15,['work-masoch','route-being-immanence'],['Voix intérieure / vocation (Royaumont)','Amor fati / unio mystica (Royaumont)','Dédoublement romanesque (Royaumont)']],
+    [14,28,12,6,21,18,['work-kafka','route-time'],['Convergence / filiation (Royaumont)','Personnage / auteur (Royaumont)','Culte commun / vérité (Royaumont)']]
   ]){
     const panel=page.locator('#a1-roy-depth-'+id);
     const body=panel.locator('[data-a1-lds-panel-body]');
@@ -9063,7 +9065,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Royaumont / '+id+' / '+width);
     }
-    if(id<12){
+    if(id<14){
       await panel.locator('[data-a1-roy-focus="a1-roy-depth-'+(id+1)+'"]').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id+1);
     }
@@ -9077,7 +9079,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await royAgenda356.textContent(),/Contrôle visuel ciblé du PDF original/);
   assert.match(await page.locator('#a1-roy-depth-11').textContent(),/M III 1.*W II 1–4/s);
   assert.match(await page.locator('#a1-roy-depth-12').textContent(),/Valéry.*Gide.*Malraux.*Camus/s);
-  await page.locator('#a1-roy-depth-12 [data-a1-roy-focus="a1-roy-agenda"]').click();
+  assert.match(await page.locator('#a1-roy-depth-13').textContent(),/Camenzind.*Demian.*Haller.*Tegularius/s);
+  assert.match(await page.locator('#a1-roy-depth-14').textContent(),/Karamazov.*Convergences sans priorité/s);
+  await page.locator('#a1-roy-depth-14 [data-a1-roy-focus="a1-roy-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
   await page.setViewportSize({width:1280,height:900});
