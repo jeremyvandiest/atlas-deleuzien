@@ -1,5 +1,7 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+- V10.383 PR #317 : 4/4 workflows réussis au commit 90c19a26c0e7e01ed2d755d4d1c75feb7b8ec212 (navigateur 52186101041), fusion 99930246955f7acaff4be93892a5e7e15489ec7b confirmée ; PR #318 reciblée sur main (28 décembre 2026).
+
 ## V10.384 — Artaud : chefs-d'œuvre, cruauté et Premier Manifeste (28 décembre 2026)
 
 - Lecture suivie de l'exemplaire utilisateur, trad. Mary Caroline Richards, Grove Press © 1958, imprimé p. 74–100, PDF p. 78–104. P. 14 imprimée sans texte extrait. Toutes les nouvelles pages sont couvertes, reconstructions françaises non citations.
