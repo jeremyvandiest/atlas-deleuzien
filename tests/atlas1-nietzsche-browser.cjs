@@ -9125,6 +9125,61 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await royFinalReturns.first().click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-agenda');
 
+
+  // V10.367 — Le texte de Foucault (1969), distinct de la lecture deleuzienne (1986).
+  await page.evaluate(()=>go('work-foucault-archeologie'));
+  const archAgenda367=page.locator('#a1-arch-agenda');
+  await archAgenda367.waitFor();
+  assert.equal(await archAgenda367.locator('tbody tr').count(),20);
+  assert.match(await archAgenda367.locator('[data-a1-arch-progress]').textContent(),/3\/20 ensembles approfondis · 49 repères argumentatifs · 18 ateliers corrigés · 9 tableaux pédagogiques/);
+  assert.match(await archAgenda367.textContent(),/p\. 4–5 PDF.*p\. 10–11 imprimées/);
+  assert.equal(await page.locator('#a1-arch-history').count(),1);
+  assert.equal(await page.locator('[data-a1-arch-depth]').count(),3);
+  for(const [id,reps,labs,tables,terms,links,slugs,names] of [["1",19,6,3,6,7,["author-foucault","work-foucault"],["Discontinuité (Archéologie)","Document / monument (Archéologie)"]],["2",15,6,3,7,7,["author-foucault","work-foucault"],["Unité discursive (Archéologie)","Événement discursif (Archéologie)"]],["3",15,6,3,8,6,["author-foucault","work-foucault"],["Formation discursive","Règles de formation (Archéologie)"]]]){
+    await archAgenda367.locator('[data-a1-arch-focus="a1-arch-depth-'+id+'"]').click();
+    await page.waitForFunction(i=>document.activeElement?.id==='a1-arch-depth-'+i,id);
+    const panel=page.locator('#a1-arch-depth-'+id);
+    assert.equal(await panel.locator('[data-a1-arch-unit]').count(),reps);
+    assert.equal(await panel.locator('[data-a1-arch-lab]').count(),labs);
+    assert.equal(await panel.locator('table').count(),tables);
+    assert.equal(await panel.locator('[data-a1-arch-term]').count(),terms);
+    assert.equal(await panel.locator('[data-a1-arch-dest]:not([data-a1-arch-dest="work-foucault-archeologie"])').count(),links);
+    await panel.locator('[data-a1-arch-lab] summary').last().click();
+    assert.ok(await panel.locator('[data-a1-arch-lab]').last().locator('p').last().isVisible());
+    for(const slug of slugs){
+      await panel.locator('[data-a1-arch-dest="'+slug+'"]').click();
+      await page.waitForFunction(([i,s])=>document.activeElement?.id==='a1-arch-back-'+i+'-'+s,[id,slug]);
+      await page.locator('#a1-arch-back-'+id+'-'+slug+' button').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-arch-depth-'+i,id);
+    }
+    for(const name of names){
+      await panel.locator('[data-a1-arch-term="'+name+'"]').click();
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
+      await item.waitFor();
+      assert.ok(await item.locator('[data-a1-arch-gloss-context="'+id+'"]').isVisible());
+      await item.locator('[data-a1-arch-gloss-context="'+id+'"] button').click();
+      await page.waitForFunction(i=>document.activeElement?.id==='a1-arch-depth-'+i,id);
+    }
+    for(const width of [320,390,844,1280]){
+      await page.setViewportSize({width,height:900});
+      assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Archéologie / '+id+' / '+width);
+      if([390,1280].includes(width)){
+        await panel.locator('[data-a1-arch-unit]').first().scrollIntoViewIfNeeded();
+        await page.screenshot({path:'nietzsche-archeologie-ensemble-'+id+'-'+width+'.png'});
+      }
+    }
+    await panel.locator('[data-a1-arch-focus="a1-arch-agenda"]').click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-agenda');
+  }
+  assert.match(await page.locator('#a1-arch-depth-1').textContent(),/Premier rôle du discontinu.*Deuxième rôle.*Troisième rôle.*Histoire globale.*Histoire générale/s);
+  assert.match(await page.locator('#a1-arch-depth-2').textContent(),/Tradition, influence.*Le livre et ses marges.*L’œuvre et le nom propre.*Événements discursifs|Tradition, influence.*Le livre et ses marges.*L’œuvre et le nom propre.*Les événements discursifs/s);
+  assert.match(await page.locator('#a1-arch-depth-3').textContent(),/Première hypothèse.*Deuxième hypothèse.*Troisième hypothèse.*Quatrième hypothèse.*Règles de formation/s);
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await archAgenda367.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-archeologie-carte-'+width+'.png'});
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
