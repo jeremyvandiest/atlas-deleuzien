@@ -9277,13 +9277,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await bAuthor.locator('[data-a1-baud-focus="a1-baud-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   const bAgenda=page.locator('#a1-baud-agenda');
-  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/19\/26 ensembles approfondis · 359 repères argumentatifs · 151 ateliers corrigés · 71 tableaux pédagogiques/);
+  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/21\/26 ensembles approfondis · 421 repères argumentatifs · 175 ateliers corrigés · 85 tableaux pédagogiques/);
   assert.equal(await bAgenda.locator('tbody tr').count(),26);
   assert.equal(await page.locator('.baud-chapter-map .baud-chapter-jump').count(),18);
-  assert.equal(await page.locator('[data-a1-baud-depth]').count(),19);
-  assert.equal(await page.locator('[data-a1-baud-unit]').count(),359);
-  assert.equal(await page.locator('[data-a1-baud-lab]').count(),151);
-  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),71);
+  assert.equal(await page.locator('[data-a1-baud-depth]').count(),21);
+  assert.equal(await page.locator('[data-a1-baud-unit]').count(),421);
+  assert.equal(await page.locator('[data-a1-baud-lab]').count(),175);
+  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),85);
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baudrillard / '+width);
@@ -9369,7 +9369,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
 
   // V10.376 : ordre physique des panneaux et trois essais sur les circuits.
-  assert.deepEqual(await page.locator('[data-a1-baud-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1BaudDepth)),['1-0','1-a','1-b','1-c','1-d','1-e','1-f','1-g','1-h','2','3','4','5','6','7','8','9','10','11']);
+  assert.deepEqual(await page.locator('[data-a1-baud-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1BaudDepth)),['1-0','1-a','1-b','1-c','1-d','1-e','1-f','1-g','1-h','2','3','4','5','6','7','8','9','10','11','12','13']);
   await bHistory.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   for(const [id,count,pattern] of [['6',43,/Bataille et la dernière mythologie du rayonnement/],['7',17,/Déterritorialisation des fonctions/],['8',30,/Troisième hypothèse : neutralisation/]]){
@@ -9445,6 +9445,48 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Hologrammes / '+width);
     await bHolo.scrollIntoViewIfNeeded();
     await page.screenshot({path:'nietzsche-baudrillard-hologrammes-'+width+'.png'});
+  }
+
+
+  // V10.378 : Crash, désaccord sur le désir et trois ordres de simulacres.
+  await bHolo.locator('[data-a1-baud-focus="a1-baud-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-12');
+  const bCrash=page.locator('#a1-baud-depth-12');
+  assert.ok(await bCrash.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+  assert.equal(await bCrash.locator('[data-a1-baud-unit]').count(),31);
+  assert.equal(await bCrash.locator('[data-a1-lds-depth-table]').count(),7);
+  assert.match(await bCrash.textContent(),/Pas de principe latent/);
+  await bCrash.locator('[data-a1-baud-focus="a1-baud-back-12-work-ao"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-12-work-ao');
+  await page.locator('#a1-baud-back-12-work-ao button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-12');
+  await bCrash.locator('[data-a1-baud-term="Corps sans organes"]').click();
+  const bCrashGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="12"]');
+  await bCrashGloss.waitFor();
+  assert.match(await bCrashGloss.textContent(),/refus de libido, flux et désir/i);
+  await bCrashGloss.locator('[data-a1-baud-focus="a1-baud-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-12');
+  await bCrash.locator('[data-a1-baud-focus="a1-baud-depth-13"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-13');
+  const bSF=page.locator('#a1-baud-depth-13');
+  assert.ok(await bSF.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+  assert.equal(await bSF.locator('[data-a1-baud-unit]').count(),31);
+  assert.equal(await bSF.locator('[data-a1-lds-depth-table]').count(),7);
+  assert.match(await bSF.textContent(),/Le réel comme utopie perdue/);
+  await bSF.locator('[data-a1-baud-focus="a1-baud-back-13-work-qlp"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-13-work-qlp');
+  await page.locator('#a1-baud-back-13-work-qlp button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-13');
+  await bSF.locator('[data-a1-baud-term="Trois ordres de simulacres"]').click();
+  const bSFGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="13"]');
+  await bSFGloss.waitFor();
+  await bSFGloss.locator('[data-a1-baud-focus="a1-baud-depth-13"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-13');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Science-fiction / '+width);
+    await bSF.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-baudrillard-science-fiction-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});
