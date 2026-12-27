@@ -8228,7 +8228,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Affect','Non-philosophie','Chaïde']){
     await page.evaluate(n=>go('glossary/'+encodeURIComponent(n)),name);
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-qlp-harm-gloss]').isVisible());
     if(name==='Chaïde'){
@@ -8378,7 +8378,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Déterminabilité temporelle (CC)','Accord discordant']){
     await ccFive333.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="5"]').isVisible());
     await item.locator('[data-a1-cc-gloss-context="5"] button').click();
@@ -8413,7 +8413,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Symbole rotatif (CC)','Ressentiment','Accord discordant']){
     await ccSix334.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="6"]').isVisible());
     if(name==='Accord discordant')assert.equal(await item.locator('[data-a1-cc-gloss-context="5"]').count(),1);
@@ -8457,7 +8457,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     for(const name of glossNames){
       await panel.locator('[data-a1-cc-term="'+name+'"]').click();
-      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
       await item.waitFor();
       assert.ok(await item.locator('[data-a1-cc-gloss-context="'+id+'"]').isVisible());
       if(name==='Physique des relations (CC)')assert.equal(await item.locator('[data-a1-cc-gloss-context="6"]').count(),1);
@@ -8493,7 +8493,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Cartographie extensive (CC)','Constellation affective (CC)','Cartographie intensive']){
     await ccNine336.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="9"]').isVisible());
     await item.locator('[data-a1-cc-gloss-context="9"] button').click();
@@ -8528,7 +8528,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Préférence négative (CC)','Bartleby / formule','Monde en archipel (CC)','Relations extérieures']){
     await ccTen337.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="10"]').isVisible());
     if(name==='Relations extérieures')assert.equal(await item.locator('[data-a1-cc-gloss-context="8"]').count(),1);
@@ -8564,7 +8564,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Pataphysique (CC)','Différence ontologique (CC)','Langue étrangère dans la langue','Durée']){
     await ccEleven338.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="11"]').isVisible());
     if(name==='Langue étrangère dans la langue')assert.equal(await item.locator('[data-a1-cc-gloss-context="10"]').count(),1);
@@ -8601,7 +8601,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Double affirmation (CC)','Éternel retour','Puissance du faux','Ritournelle']){
     await ccTwelve339.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="12"]').isVisible());
     await item.locator('[data-a1-cc-gloss-context="12"] button').click();
@@ -8639,7 +8639,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Tenseur / limite (CC)','Bégaiement créateur','Langue étrangère dans la langue','Disjonction inclusive','Rhizome']){
     await ccThirteen340.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="13"]').isVisible());
     if(name==='Langue étrangère dans la langue')assert.equal(await item.locator('[data-a1-cc-gloss-context="11"]').count(),1);
@@ -8681,7 +8681,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Character (CC)','Honte / gloire (CC)','Fabulation','Entités critiques affectives (CC)','Langue étrangère dans la langue']){
     await ccFourteen341.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="14"]').isVisible());
     if(name==='Langue étrangère dans la langue')assert.equal(await item.locator('[data-a1-cc-gloss-context="13"]').count(),1);
@@ -8723,7 +8723,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Doctrine du jugement (CC)','Faire exister (CC)','Corps sans organes','Combat / guerre (CC)','Volonté de puissance']){
     await ccFifteen342.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="15"]').isVisible());
     if(name==='Corps sans organes')assert.equal(await item.locator('[data-a1-cc-gloss-context="14"]').count(),1);
@@ -8760,7 +8760,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Sélection des puissances (CC)','Prétendant (QLP)','Éternel retour','Doctrine du jugement (CC)']){
     await ccSixteen343.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="16"]').isVisible());
     if(name==='Doctrine du jugement (CC)')assert.equal(await item.locator('[data-a1-cc-gloss-context="15"]').count(),1);
@@ -8800,7 +8800,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   for(const name of ['Trois Éthiques (CC)','Notion commune','Double intervalle de V, 10 (CC)','Sélection des puissances (CC)','Vitesse relative / absolue (CC)']){
     await ccSeventeen344.locator('[data-a1-cc-term="'+name+'"]').click();
-    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+    const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
     await item.waitFor();
     assert.ok(await item.locator('[data-a1-cc-gloss-context="17"]').isVisible());
     if(name==='Sélection des puissances (CC)')assert.equal(await item.locator('[data-a1-cc-gloss-context="16"]').count(),1);
@@ -8881,7 +8881,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     for(const name of names){
       await panel.locator('[data-a1-epu-term="'+name+'"]').click();
-      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
       await item.waitFor();
       assert.ok(await item.locator('[data-a1-epu-gloss-context="'+id+'"]').isVisible());
       if(name==='Épuisement'||name==='Possible'){
@@ -8974,7 +8974,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     for(const name of names){
       await panel.locator('[data-a1-mas-term="'+name+'"]').click();
-      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
       await item.waitFor();
       assert.ok(await item.locator('[data-a1-mas-gloss-context="'+id+'"]').isVisible());
       if(name==='Symptomatologie'||name==='Contrat masochiste'){
@@ -9019,6 +9019,11 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await royAgenda356.locator('tbody tr').count(),24);
   assert.equal((await royAgenda356.locator('tbody tr td:last-child').allTextContents()).filter(x=>x==='Approfondi').length,24);
   assert.equal(await page.locator('#a1-roy-history').count(),1);
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await royAgenda356.locator('h3').scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-royaumont-agenda-'+width+'.png'});
+  }
   await royAgenda356.locator('[data-a1-roy-focus="a1-roy-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-roy-depth-1');
   for(const [id,reps,labs,tables,terms,links,slugs,names] of [
@@ -9065,15 +9070,27 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     for(const name of names){
       await panel.locator('[data-a1-roy-term="'+name+'"]').click();
-      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()+'"]');
+      const item=page.locator('.glossary-item[data-name="'+name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’‘`´]/g,"'").toLowerCase().trim()+'"]');
       await item.waitFor();
       assert.ok(await item.locator('[data-a1-roy-gloss-context="'+id+'"]').isVisible());
+      if(id===15 && name==='Ontologie de l’art (Royaumont)'){
+        await item.locator('[data-a1-roy-gloss-context="'+id+'"]').scrollIntoViewIfNeeded();
+        await page.screenshot({path:'nietzsche-royaumont-glossaire-apostrophe.png'});
+      }
       await item.locator('[data-a1-roy-gloss-context="'+id+'"] button').click();
       await page.waitForFunction(i=>document.activeElement?.id==='a1-roy-depth-'+i,id);
     }
     for(const width of [320,390,844,1280]){
       await page.setViewportSize({width,height:900});
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Royaumont / '+id+' / '+width);
+      if([15,23,24].includes(id) && [390,1280].includes(width)){
+        await panel.locator('[data-a1-roy-unit]').first().scrollIntoViewIfNeeded();
+        await page.screenshot({path:'nietzsche-royaumont-ensemble-'+id+'-'+width+'.png'});
+        if(id===24){
+          await panel.locator('table').last().scrollIntoViewIfNeeded();
+          await page.screenshot({path:'nietzsche-royaumont-conclusions-tableau-'+width+'.png'});
+        }
+      }
     }
     if(id<24){
       await panel.locator('[data-a1-roy-focus="a1-roy-depth-'+(id+1)+'"]').click();
