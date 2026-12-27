@@ -9277,13 +9277,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await bAuthor.locator('[data-a1-baud-focus="a1-baud-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
   const bAgenda=page.locator('#a1-baud-agenda');
-  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/9\/26 ensembles approfondis · 151 repères argumentatifs · 66 ateliers corrigés · 28 tableaux pédagogiques/);
+  assert.match(await bAgenda.locator('[data-a1-baud-progress]').textContent(),/13\/26 ensembles approfondis · 203 repères argumentatifs · 90 ateliers corrigés · 39 tableaux pédagogiques/);
   assert.equal(await bAgenda.locator('tbody tr').count(),26);
   assert.equal(await page.locator('.baud-chapter-map .baud-chapter-jump').count(),18);
-  assert.equal(await page.locator('[data-a1-baud-depth]').count(),9);
-  assert.equal(await page.locator('[data-a1-baud-unit]').count(),151);
-  assert.equal(await page.locator('[data-a1-baud-lab]').count(),66);
-  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),28);
+  assert.equal(await page.locator('[data-a1-baud-depth]').count(),13);
+  assert.equal(await page.locator('[data-a1-baud-unit]').count(),203);
+  assert.equal(await page.locator('[data-a1-baud-lab]').count(),90);
+  assert.equal(await page.locator('[data-a1-baud-depth] [data-a1-lds-depth-table]').count(),39);
   for(const width of [320,390,844,1280]){
     await page.setViewportSize({width,height:900});
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Baudrillard / '+width);
@@ -9334,6 +9334,38 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement panoptique / '+width);
     await bPan.scrollIntoViewIfNeeded();
     await page.screenshot({path:'nietzsche-baudrillard-panoptique-'+width+'.png'});
+  }
+
+  // V10.375 : histoire, mémoire et cinéma, textes 2 à 5.
+  await bPan.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  for(const [id,count,pattern] of [['2',17,/La technique comme effet d’art ou de modèle/],['3',10,/La limite éthique de l’analogie/],['4',15,/Contagion et causalité/],['5',10,/L’écart critique contesté/]]){
+    await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-'+id+'"]').click();
+    await page.waitForFunction(id=>document.activeElement?.id==='a1-baud-depth-'+id,id);
+    const panel=page.locator('#a1-baud-depth-'+id);
+    assert.ok(await panel.locator('details[data-a1-lds-panel-body]').evaluate(x=>x.open));
+    assert.equal(await panel.locator('[data-a1-baud-unit]').count(),count);
+    assert.match(await panel.textContent(),pattern);
+    await panel.locator('[data-a1-baud-focus="a1-baud-agenda"]').first().click();
+    await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-agenda');
+  }
+  await bAgenda.locator('[data-a1-baud-focus="a1-baud-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-2');
+  const bHistory=page.locator('#a1-baud-depth-2');
+  await bHistory.locator('[data-a1-baud-focus="a1-baud-back-2-work-cinema"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-back-2-work-cinema');
+  await page.locator('#a1-baud-back-2-work-cinema button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-2');
+  await bHistory.locator('[data-a1-baud-term="Rétro (Baudrillard)"]').click();
+  const bHistoryGloss=page.locator('.glossary-item.open [data-a1-baud-gloss-context="2"]');
+  await bHistoryGloss.waitFor();
+  await bHistoryGloss.locator('[data-a1-baud-focus="a1-baud-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-baud-depth-2');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement histoire rétro / '+width);
+    await bHistory.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-baudrillard-histoire-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});

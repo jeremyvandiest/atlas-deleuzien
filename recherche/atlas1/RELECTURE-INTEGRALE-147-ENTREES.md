@@ -1,5 +1,17 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.375 — Simulacres et simulation : histoire, mémoire et cinéma (27 décembre 2026)
+
+- V10.374 PR #308 : 4/4 workflows réussis au commit 7bdc41fbf6473c7dc72201747f48a7586da49ab8, navigateur 52094089694, fusion confirmée 77c12337ea388543ca9f72a2cc77df401b410e0e.
+- Source utilisateur : Galilée, 1981 ; OCR p. 64–87 PDF (imprimé p. 69–92), contrôles visuels p. 64, 72, 76, 83, 84, 87. Titres confirmés ; pp. 88 et 92 imprimées blanches, les textes 4 et 5 se terminent p. 87 et 91. Carte-mère corrigée en conséquence. La p. 93 ouvre Beaubourg, simplement repéré.
+- Chapitre 2, p. 69–76 : L'histoire : un scénario rétro, 17 repères, 7 ateliers, 3 tableaux. Mythe et histoire, fétichisation (Freud), néofiguration, hyperressemblance, différenciation entre effet d'art et de modèle (Visconti/Kubrick), coïncidence du cinéma et du réel, récit et archive.
+- Chapitre 3, p. 77–80 : Holocauste, 10 repères, 5 ateliers, 3 tableaux. Objet télévisé distinct de l'événement historique, mémoire artificielle, réception, catharsis, pédagogie, sondage, médium et écran. Le génocide historiquement établi, les souffrances, les responsabilités et le travail de mémoire ne sont pas assimilables à leur médiatisation ; la comparaison extrême de Baudrillard est explicitement distinguée, et ses formulations sur les victimes ne sont pas reprises comme des faits ou des jugements recevables.
+- Chapitre 4, p. 81–87 : China Syndrom, 15 repères, 7 ateliers, 3 tableaux. René Thom, systèmes froids, syndrome, triple référence Harrisburg/Watergate/Network, précession, contagion analogique non causale, suspense et catastrophe froide. Les risques matériels et la prévention demeurent, les passages dangereux ne sont pas reproduits comme suggestions d'action.
+- Chapitre 5, p. 89–91 : Apocalypse Now, 10 repères, 5 ateliers, 2 tableaux. Démesure de la production, témoignage paradoxal, effet de puissance, critique de l'absence de distance, réversibilité destruction/production. L'analogie du film et du conflit ne vaut ni équivalence matérielle ni remise en cause des faits ou des victimes.
+- 13/26 ensembles : 203 repères, 90 ateliers, 39 tableaux, 86 contextes sur 38 notions (29 nouvelles entrées au total), 92 raccords vers 28 dossiers. Simulations sur 160 routes hors audit, 11 enrichies par cette version ; aucun écart historique résiduel, 237 liens route/ancre résolus, 86 contextes de glossaire vérifiés, aucun doublon de nouvel identifiant ni erreur de rendu. Extension du test Chromium aux quatre chapitres, au retour depuis Cinéma et au concept Rétro, plus deux captures du panneau 2. Validation CI et inspection visuelle des captures à confirmer.
+- Suite : L'effet Beaubourg (6), Les hypermarchés et l'hypermarchandise (7), L'implosion du sens dans les médias (8), puis les chapitres suivants. Poursuivre selon la table imprimée jusqu'à la clôture du dossier Baudrillard puis préparer l'audit Artaud sur Atlas 1.
+
+
 ## V10.374 — Simulacres et simulation : stratégie du réel, panoptique et dissuasion (27 décembre 2026)
 
 - V10.373 PR #307 : 4/4 workflows réussis au commit 181bcee7d4c7519c738b7e3846b5b69fa0db8607, navigateur 52089939245, fusion 03165b3553b7b18e6d7b16d888b491bde57aacf0.
