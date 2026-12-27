@@ -1,5 +1,16 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.377 — Simulacres et simulation : publicité, double et image hyperressemblante (27 décembre 2026)
+
+- V10.375 PR #309 : 4/4 réussis, fusion confirmée 1dd215c06f0631e0c330743ec2b1ff5f8242eefc. V10.376 PR #310 : 4/4 réussis au commit 776d545a01b90b645178df6715c99d132bc27665, navigateur 52097182138, fusion confirmée 40d6b25db888498657cbcb558fcc6bebd53c38df. V10.377 repose sur cette dernière fusion.
+- Source utilisateur : Galilée, 1981 ; OCR p. 126–157 PDF (imprimé p. 131–162) ; contrôles visuels ciblés PDF 126, 137, 138, 149, 150, 157 ; p. 142 et 162 imprimées blanches, fins des chapitres 9 et 11 corrigées p. 141 et 161. Guide historique inchangé ; relecture OCR et contrôles ciblés, pas de contrôle visuel exhaustif du PDF.
+- 9, p. 131–141, Publicité absolue, publicité zéro : 22 repères, 9 ateliers, 5 tableaux. Équivalence des formats, propagande et réclame, autopromotion du social, saturation et inertie, Virilio, Las Vegas, fonctions du langage (Bouttes), perte de la scène, Forum des Halles et publicitude, ironie de Lascaux. Distinguer récupération de la critique et négation des discriminations ; distinguer rhizome descriptif et multiplicité deleuzo-guattarienne.
+- 10, p. 143–154, Clone story : 23 repères, 9 ateliers, 5 tableaux. Double et inquiétante étrangeté, miroir, filiation, série, prothèse interne, Benjamin et aura, modèle et reproductibilité, technique externe/interne, redondance du même et note finale sur l'écart temporel. Rorvik est un récit non vérifié, non un fait établi ; les analogies ne sont pas des explications scientifiques ou procédures, et le rapprochement avec la maladie n'est pas biomédical. Distinguer proximité génétique et singularité individuelle.
+- 11, p. 155–161, Hologrammes : 21 repères, 9 ateliers, 5 tableaux. Narcisse, perspective/trompe-l'œil, art propre au médium, aura, séduction/transparence, Mach, analogies techniques et sociales, ellipse, hyperressemblance/hypersimilitude (une entrée contextualisée plutôt que deux doublons), vérité contrôlable et effet de modèle, pataphysique et ombre. Ne pas confondre précision scientifique, présence technique et prétention à l'exhaustivité ; distinction esthétique et politique de la transparence.
+- 19/26 ensembles : 359 repères, 151 ateliers, 71 tableaux, 152 contextes sur 70 notions (53 nouvelles entrées au total), 148 raccords vers 36 dossiers. 160 routes hors audit testées en simulation ; 24 modifiées ; aucun résidu historique après isolation des ajouts ; 373 liens route/ancre résolus, 152 contextes vérifiés, ordre des 19 panneaux conforme, aucun doublon de nouvel identifiant ni erreur de rendu. Test Chromium étendu aux trois essais, aux retours depuis Lacan et Cinéma, à la notion du double, à la navigation séquentielle et aux largeurs 390/1280 ; validation CI et inspection visuelle des captures à confirmer.
+- Suite : Crash (12), Simulacres et science-fiction (13), puis les cinq derniers essais ; audit transversal Baudrillard avant Artaud.
+
+
 ## V10.376 — Simulacres et simulation : circuits culturels, marchands et médiatiques (27 décembre 2026)
 
 - V10.375 PR #309 : commit d3a711edf51d03eeacf8eb5bbdfe1ac919a04674 ; 3 workflows réussis au moment du contrôle, navigateur Atlas 1 (52095855497) encore en cours. V10.376 part de ce commit ; ne pas annoncer une fusion non confirmée.
