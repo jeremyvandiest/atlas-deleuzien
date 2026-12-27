@@ -1,5 +1,26 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.368 — L’Archéologie du savoir : les régularités discursives achevées (27 décembre 2026)
+
+- V10.366 PR #300 : quatre workflows réussis au commit e713f2092b4666d50e0926cd881ecf40218ef290 ; fusion confirmée 7b54945c02d7473e62b2020c8fdcdb11adef050a. Les PR #296–299 sont fermées, leurs contenus consolidés dans #300. V10.367 PR #301 réorientée vers main ; pas de workflows trouvés à la vérification initiale du commit fddc2e69702c89480ae99f1342745252248146b0. La V10.368 reprend intégralement ce commit et cible directement main pour déclencher la CI.
+- Source primaire : exemplaire Gallimard 1969 numérisé fourni (144 pages PDF). Lecture suivie après reconnaissance optique de II.3–7, imprimé p. 55–101 (PDF p. 27–50) ; contrôles visuels ciblés des limites des chapitres. PDF p. 51 : p. 102 imprimée blanche, titre de la partie III en regard. Les parties III–V restent à collationner.
+- II.3 : surfaces d’émergence, instances de délimitation, grilles de spécification, rapports médico-judiciaires, trois niveaux de relations, positivité des conditions et formation de l’objet distincte de l’histoire des choses ou des mots. 16 repères, 6 ateliers, 3 tableaux, 7 contextes, 6 raccords.
+- II.4 : statuts, lieux, positions, hôpital/cabinet/laboratoire/documentation, réseaux et instruments, dispersion des positions et autocritique du regard médical. 14 repères, 6 ateliers, 3 tableaux, 6 contextes, 6 raccords.
+- II.5 : succession, coexistence (présence/concomitance/mémoire), interventions (réécriture, transcription, précision, transfert et recomposition), niveau préconceptuel et quatre schèmes de la grammaire générale. 18 repères, 7 ateliers, 4 tableaux, 8 contextes, 6 raccords.
+- II.6 : diffraction (incompatibilité, équivalence, accrochage), constellation, lacunes, fonctions pratiques, appropriation, désir, choix stratégiques sans cause unique. 16 repères, 6 ateliers, 3 tableaux, 6 contextes, 6 raccords.
+- II.7 : interdépendance et sélectivité des quatre systèmes, régularité temporelle, transformation des éléments et des règles, distinction des formes terminales et du prédiscursif. 13 repères, 6 ateliers, 3 tableaux, 6 contextes, 6 raccords.
+- Cumul : 8/20 ensembles, 126 repères, 49 ateliers, 25 tableaux, 54 contextes, 50 raccords, 27 définitions ajoutées. Contrôle simulé : 160 routes générées sans exception, guide historique de l’Archéologie inchangé une fois les ajouts isolés, aucun changement non expliqué sur les autres routes (hors glossaire enrichi) ; 54 contextes et 50 retours présents dans les entrées rendues. Les guides historiques et la carte-mère LOCK V10.86 restent préservés.
+- CI navigateur étendue aux huit panneaux, liens, notions, quatre largeurs et captures 390/1280 px ; exécution et examen visuel des captures à confirmer. Prochain chantier : III.1–5, L’énoncé et l’archive, puis IV–V.
+
+## V10.367 — L’Archéologie du savoir : carte-mère et premières régularités (27 décembre 2026)
+
+- Source primaire fournie : Michel Foucault - 1969 - L'archéologie du savoir.pdf (Gallimard, 1969 ; 144 pages numérisées). Sommaire p. 140 PDF vérifié visuellement : cinq parties, 20 ensembles de lecture (I, II.1–7, III.1–5, IV.1–6, V). Les pages imprimées et PDF sont distinctes : doublon p. 10–11 imprimées sur p. 4–5 PDF. Lecture/inspection visuelle p. 2–27 et 140, 27 vues, jusqu'à II.2. La fin de l'ouvrage n'a pas encore été collationnée.
+- 3/20 ensembles approfondis : introduction (19 repères, 6 ateliers, 3 tableaux, 6 contextes, 7 confrontations), II.1 (15/6/3/7/7), II.2 (15/6/3/8/6). Total : 49 repères argumentatifs avec doubles références de pagination, 18 ateliers corrigés, 9 tableaux, 21 contextes notionnels, 20 raccords réciproques, 13 nouvelles définitions. Distinction constante entre Foucault 1969 et la reconstruction deleuzienne de 1986 ; aucune citation fabriquée.
+- Contrôle simulé : 160 routes rendues sans exception ; guide historique de l'Archéologie conservé à l'identique (en retirant les ajouts et l'identifiant d'ancre) ; 20 raccords réciproques et 21 contextes effectivement présents dans les entrées de glossaire. Assertions navigateur sur la carte-mère, les panneaux, les retours, les contextes et 4 largeurs ; lancement CI à confirmer.
+- V10.366 PR #300 : contrôle navigateur arrivé jusqu'au dernier retour Royaumont, puis échec de sélecteur strict car deux boutons de retour sont volontairement présents. Correction : assertion explicite du nombre (2) et clic du premier. Commit e713f2092b4666d50e0926cd881ecf40218ef290 ; nouvelle validation en cours, fusion non confirmée.
+- Suite : II.3–7 (objets, modalités énonciatives, concepts, stratégies, conséquences), puis III–V. Conserver intégralement le guide historique, la carte-mère LOCK V10.86 et le dossier Foucault de Deleuze V10.309.
+
+
 ## V10.366 — Consolidation et audit final de Royaumont (27 décembre 2026)
 
 - V10.362 PR #296 : 3/4 workflows réussis au commit 6b09ec81305303fda7a2170f0bb38d005d9d86fd. Échec Atlas 1 Nietzsche browser, run 52040999764/job 160909446535 : à l'ensemble 15, le test cherchait `data-name="ontologie de l’art (royaumont)"` avec une apostrophe typographique tandis que `normalizeAtlasSearch` produit une apostrophe droite. Le contenu et son contexte existent. Correction des 16 sélecteurs de tests concernés en alignant leur normalisation sur l'application (accents, apostrophes, minuscules, espaces), sans assertion supprimée.
@@ -1398,7 +1419,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
-| L’Archéologie du savoir | `work-foucault-archeologie` | Guide historique substantiel et carte-mère V10.86 ; nouvelle lecture systématique du texte de Foucault distincte du livre de Deleuze validé V10.309. |
+| L’Archéologie du savoir | `work-foucault-archeologie` | V10.368 : 8/20 ensembles ; intégralité de II, 126 repères, 49 ateliers, 25 tableaux, 54 contextes, 50 raccords ; guide historique et LOCK préservés. Validation GitHub en cours ; distinct du Deleuze V10.309. |
 | L’Anti-Œdipe | `work-ao` | V10.266 fusionnée (PR #201, 4/4) : 32/32 ensembles, 1 104 repères et harmonisation ; réserve de collation française des derniers passages/appendice maintenue. |
 | Kafka. Pour une littérature mineure | `work-kafka` | V10.276 fusionnée (PR #211, 4/4) : les neuf chapitres approfondis, harmonisation transversale et carte LOCK préservée. |
 | Mille Plateaux | `work-mp` | V10.292 fusionnée (PR #226, 4/4) : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées. |
