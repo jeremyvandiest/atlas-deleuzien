@@ -1,5 +1,7 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+- V10.382 PR #316 : 4/4 workflows réussis au commit 6d3060efe621c5577bca228b4089099cf33f0a51 ; fusion 41b8f7fb1cc855a3979bf7f78e2cc506060a931d confirmée, PR #317 reciblée sur main (28 décembre 2026).
+
 ## V10.383 — Artaud : théâtre alchimique, théâtre balinais et autonomie du langage scénique (27 décembre 2026)
 
 - Corpus : même édition utilisateur Richards, p. 48–73 imprimées (PDF p. 52–77), lecture textuelle suivie. Plages de pagination conservées ; p. 14 imprimée sans texte extrait. Guide V3 LOCK et Atlas 3 préservés.
