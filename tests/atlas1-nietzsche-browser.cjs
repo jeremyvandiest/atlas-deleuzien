@@ -9213,6 +9213,62 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.screenshot({path:'nietzsche-archeologie-carte-'+width+'.png'});
   }
 
+
+  // V10.372 — harmonisation transversale Foucault : accès, réciprocité et provenance.
+  await page.evaluate(()=>go('author-foucault'));
+  const fhAuthor=page.locator('#a1-fh-orientation');
+  await fhAuthor.waitFor();
+  assert.equal(await page.locator('[data-a1-fh-bridge]').count(),7);
+  assert.equal(await page.locator('[data-a1-fh-territory]').count(),17);
+  assert.equal(await page.locator('[data-a1-fh-network-dossier]').count(),68);
+  assert.match(await page.locator('[data-a1-fh-network-count]').textContent(),/68 dossiers · 287 raccords/);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement dossier Foucault / '+width);
+    if([390,1280].includes(width)){await fhAuthor.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-foucault-harm-auteur-'+width+'.png'});}
+  }
+  await fhAuthor.locator('[data-a1-fh-focus="a1-arch-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-agenda');
+  assert.equal(await page.locator('[data-a1-fh-work="A"]').count(),1);
+  assert.equal(await page.locator('[data-a1-fh-chapter-bridge]').count(),20);
+  await page.locator('#a1-arch-agenda [data-a1-arch-focus="a1-arch-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-depth-10');
+  const fhA10=page.locator('[data-a1-fh-chapter-bridge="A10"]');
+  await fhA10.locator(':scope > summary').click();
+  await fhA10.locator('[data-a1-fh-focus="a1-foucault-depth-1"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-foucault-depth-1');
+  assert.equal(await page.locator('[data-a1-fh-chapter-bridge]').count(),6);
+  const fhF1=page.locator('[data-a1-fh-chapter-bridge="F1"]');
+  await fhF1.locator(':scope > summary').click();
+  await fhF1.locator('[data-a1-fh-focus="a1-arch-depth-10"]').first().click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-depth-10');
+  for(const route of ["route-transc-genesis","route-subject","route-difference","route-being-immanence","route-sense-event","route-image-thought","route-time","route-history-becoming","route-law","route-capital-control","interlude-emp-rat","interlude-phenom","interlude-struct","interlude-psy","interlude-prag","interlude-french-theory","interlude-analytic"]){
+    await page.evaluate(r=>go(r),route);
+    const local=page.locator('[data-a1-fh-local="'+route+'"]');
+    await local.waitFor();
+    assert.ok(await local.locator('[data-a1-fh-profile]').isVisible());
+    assert.equal(await local.locator('[data-a1-fh-local-group]').count()===0,["interlude-emp-rat","interlude-french-theory"].includes(route));
+  }
+  await page.evaluate(()=>go('route-subject'));
+  const fhRoute=page.locator('[data-a1-fh-local="route-subject"]');
+  await fhRoute.waitFor();
+  await fhRoute.locator('[data-a1-fh-local-group="A"] > summary').click();
+  await fhRoute.locator('[data-a1-fh-focus="a1-arch-back-5-route-subject"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-back-5-route-subject');
+  await page.locator('#a1-arch-back-5-route-subject button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-arch-depth-5');
+  await page.evaluate(()=>go('glossary/'+encodeURIComponent('Savoir (Archéologie)')));
+  const fhGA=page.locator('[data-a1-fh-gloss="Savoir (Archéologie)"]');
+  await fhGA.waitFor();
+  await fhGA.locator('[data-a1-fh-term="Savoir (Foucault)"]').click();
+  const fhGF=page.locator('[data-a1-fh-gloss="Savoir (Foucault)"]');
+  await fhGF.waitFor();
+  const fhItem=page.locator('.glossary-item[data-name="savoir (foucault)"]');
+  assert.match(await fhItem.locator('.regime-heading').filter({hasText:'Foucault (1986)'}).textContent(),/Gilles Deleuze/);
+  assert.match(await fhItem.locator('.regime-heading').filter({hasText:'L’Archéologie du savoir (1969)'}).textContent(),/Michel Foucault/);
+  await fhGF.locator('[data-a1-fh-term="Savoir (Archéologie)"]').click();
+  await fhGA.waitFor();
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
