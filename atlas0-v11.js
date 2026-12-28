@@ -84,7 +84,7 @@ function app(){
  else if(isList)body=listMarkup(p);
  else if(adapted(r))body=original(r);
  else body='<h2>Dossier non disponible dans le laboratoire</h2>'+link('work-bergson','Revenir au Bergsonisme');
- return '<div class="app a0-app" data-a0-route="'+e(r)+'" data-table-view="auto"><header class="a0-top"><div class="a0-top-inner"><button type="button" class="a0-menu" data-a0-menu aria-label="Menu Atlas">☰</button><div class="a0-brand-context"><button type="button" class="a0-brand" data-a0-nav="lab">Atlas 0</button><span class="a0-active-title" aria-live="polite">'+e(r==='lab'?'Laboratoire V11':viewTitle(r))+'</span></div>'+button('Sommaire','data-a0-dialog="toc"','a0-top-button a0-toc-toggle')+'</div><div class="a0-returnbar" hidden><button type="button" data-a0-return>← Revenir au passage</button></div></header><div class="a0-layout"><aside class="a0-sidebar" hidden><div class="a0-side-toc"><p class="a0-side-title">Sommaire</p><nav id="a0-toc" aria-label="Sommaire du dossier"></nav></div></aside><main class="main a0-main">'+breadcrumb(r)+'<div id="a0-content">'+body+'</div></main></div><dialog class="a0-dialog" id="a0-dialog" aria-labelledby="a0-dialog-title"><div class="a0-dialog-header"><h2 id="a0-dialog-title"></h2><button type="button" aria-label="Fermer le panneau" data-a0-close-dialog>×</button></div><div id="a0-dialog-body"></div></dialog><div class="a0-bottom-tools" hidden><button type="button" data-a0-close-current>Fermer le volet</button></div></div>';
+ return '<div class="app a0-app" data-a0-route="'+e(r)+'" data-table-view="auto"><header class="a0-top"><div class="a0-top-inner"><button type="button" class="a0-menu" data-a0-menu aria-label="Menu Atlas">☰</button><div class="a0-brand-context"><button type="button" class="a0-brand" data-a0-nav="lab"><img src="./atlas-bull.svg" alt="" width="28" height="28"><span>Atlas 0</span></button><span class="a0-active-title" aria-live="polite">'+e(r==='lab'?'Laboratoire V11':viewTitle(r))+'</span></div>'+button('Sommaire','data-a0-dialog="toc"','a0-top-button a0-toc-toggle')+'</div><div class="a0-returnbar" hidden><button type="button" data-a0-return>← Revenir au passage</button></div><div class="a0-progress" hidden role="progressbar" aria-label="Position dans le dossier" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div></header><div class="a0-layout"><aside class="a0-sidebar" hidden><div class="a0-side-toc"><p class="a0-side-title">Sommaire</p><nav id="a0-toc" aria-label="Sommaire du dossier"></nav></div></aside><main class="main a0-main">'+breadcrumb(r)+'<div id="a0-content">'+body+'</div></main></div><dialog class="a0-dialog" id="a0-dialog" aria-labelledby="a0-dialog-title"><div class="a0-dialog-header"><h2 id="a0-dialog-title"></h2><button type="button" aria-label="Fermer le panneau" data-a0-close-dialog>×</button></div><div id="a0-dialog-body"></div></dialog><div class="a0-bottom-tools" hidden><button type="button" data-a0-close-current>Fermer le volet</button></div></div>';
 
 }
 function main(){return document.querySelector('#a0-content')}
@@ -185,6 +185,7 @@ function prepareBergsonPanel(c,r,map){
  const trans=panel.querySelector('[data-a1-bergson-reader-transformations]');if(trans){trans.classList.add('a0-path-grid');trans.querySelectorAll('button').forEach(b=>{b.dataset.a0ReaderPreview='section';b.classList.add('a0-path-title')})}
  for(const b of panel.querySelectorAll(':scope > .a1matrix-links > button')){b.classList.add('a0-path-title');if(b.dataset.a1BergsonTarget)b.dataset.a0ReaderPreview='section';else if(/author-bergson/.test(b.getAttribute('onclick')||'')){b.dataset.a0Preview='author';b.textContent='Henri Bergson · huit œuvres originales'}}
  panel.querySelectorAll('[data-a1-bergson-gloss-index]').forEach(d=>d.classList.add('a0-path-gloss'));
+ if(r==='work-bergson'){const works=panel.querySelector('[data-a0-preview="author"]'),gloss=panel.querySelector('[data-a1-bergson-gloss-index]');if(works&&gloss)gloss.after(works.parentElement)}
  return true;
 }
 function targetBySelector(selector){try{return main()?.querySelector(selector)||null}catch{return null}}
@@ -315,6 +316,7 @@ function onClick(ev){
 function closeReadingDetail(d){d.open=false;const focus=d.matches('[data-a0-map-in-panel]')?document.querySelector('[data-a0-preview="map"]'):d.querySelector('summary');if(focus){focus.scrollIntoView({block:'start'});focus.focus({preventScroll:true})}}
 function updateProgress(){
  const app=document.querySelector('.a0-app');if(!app)return;
+ const progress=app.querySelector('.a0-progress');if(progress&&!progress.hidden){const max=Math.max(1,document.documentElement.scrollHeight-innerHeight);const percent=Math.round(Math.max(0,Math.min(1,scrollY/max))*1000)/10;progress.setAttribute('aria-valuenow',String(percent));progress.firstElementChild.style.width=percent+'%'}
  const sections=[...app.querySelectorAll('[data-a0-section]')],highlight=sections.filter(s=>s.getBoundingClientRect().top<=150).at(-1)||sections[0];
  app.querySelectorAll('#a0-toc [data-a0-jump]').forEach(b=>{if(b.dataset.a0Jump===highlight?.id)b.setAttribute('aria-current','location');else b.removeAttribute('aria-current')});
  const top=app.querySelector('.a0-top').getBoundingClientRect().bottom;const open=[...app.querySelectorAll('#a0-content details[open][data-a0-detail]')].filter(d=>{const rect=d.getBoundingClientRect();return rect.top<top+25&&rect.bottom>top+100});
@@ -339,7 +341,7 @@ function mounted(){
  const content=main();
  if(content){const event=()=>{glossPage=0;p==='glossary'?filterGloss():filterList()};document.getElementById('a0-search')?.addEventListener('input',event);document.getElementById('a0-filter')?.addEventListener('change',event)}
  if(Array.isArray(state.open)){const opens=new Set(state.open);document.querySelectorAll('.a0-app details[data-a0-detail]').forEach(d=>d.open=opens.has(d.dataset.a0Detail))}
- document.querySelector('.a0-app').dataset.tableView='auto';if(p==='glossary'||types.some(t=>t[0]===p)||activeRoute==='lab')document.querySelector('.a0-toc-toggle').hidden=true;updateReturn();
+ document.querySelector('.a0-app').dataset.tableView='auto';const index=p==='glossary'||types.some(t=>t[0]===p)||activeRoute==='lab';document.querySelector('.a0-progress').hidden=index;if(index)document.querySelector('.a0-toc-toggle').hidden=true;updateReturn();
  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else window.scrollTo(0,Number(state.y)||0);updateProgress()}));
 }
 PAGE_HANDLERS.atlas0=app;
@@ -347,7 +349,8 @@ afterRender=function(p,arg){baseAfter(p,arg);if(p==='atlas0')mounted();else{acti
 document.addEventListener('click',onClick,true);
 document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('details[data-a0-detail]')){updateProgress();savePosition()}},true);
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
+window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS0_V11=Object.freeze({version:'0.2',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS0_V11=Object.freeze({version:'0.3',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
 if(active())render();
 })();
