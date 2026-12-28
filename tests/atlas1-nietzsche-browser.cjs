@@ -10021,15 +10021,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
 
   // V10.391 — Stoïciens : lecture historique, logique et exprimables
-  await page.waitForFunction(()=>window.ATLAS1_STOA_STATUS?.stages===6);
+  await page.waitForFunction(()=>window.ATLAS1_STOA_STATUS?.stages===8);
   await page.evaluate(()=>go('author-stoiciens'));
   const stAgenda=page.locator('#a1-stoa-agenda');
   await stAgenda.waitFor();
-  assert.match(await stAgenda.locator('[data-a1-stoa-progress]').textContent(),/6\/9 étapes approfondies/);
-  assert.equal(await page.locator('[data-a1-stoa-depth]').count(),6);
-  assert.equal(await page.locator('[data-a1-stoa-unit]').count(),103);
-  assert.equal(await page.locator('[data-a1-stoa-lab]').count(),46);
-  assert.equal(await page.locator('[data-a1-stoa-depth] [data-a1-lds-depth-table]').count(),17);
+  assert.match(await stAgenda.locator('[data-a1-stoa-progress]').textContent(),/8\/9 étapes approfondies/);
+  assert.equal(await page.locator('[data-a1-stoa-depth]').count(),8);
+  assert.equal(await page.locator('[data-a1-stoa-unit]').count(),156);
+  assert.equal(await page.locator('[data-a1-stoa-lab]').count(),68);
+  assert.equal(await page.locator('[data-a1-stoa-depth] [data-a1-lds-depth-table]').count(),26);
   assert.match(await page.locator('main').textContent(),/Corps \/ incorporels/);
   await stAgenda.locator('[data-a1-stoa-focus="a1-stoa-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-1');
@@ -10107,7 +10107,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await stTime.locator('[data-a1-stoa-focus="a1-stoa-back-6-work-lds"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-6-work-lds');
   const stLdsNext=page.locator('#a1-stoa-locals-work-lds');
-  assert.equal(await stLdsNext.locator('[data-a1-stoa-focus^="a1-stoa-back-"]').count(),5);
+  assert.equal(await stLdsNext.locator('[data-a1-stoa-focus^="a1-stoa-back-"]').count(),7);
   await stLdsNext.locator('details').evaluate(el=>el.open=true);
   await stLdsNext.locator('[data-a1-stoa-focus="a1-stoa-back-4-work-lds"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-4-work-lds');
@@ -10120,6 +10120,46 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await stPhys.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-physique-'+width+'.png'});
     await stFate.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-destin-'+width+'.png'});
     await stTime.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-temps-'+width+'.png'});
+  }
+
+
+  // V10.393 — Éthique et lectures romaines : distinction des régimes.
+  await page.evaluate(()=>ldsDepthFocus('author-stoiciens','a1-stoa-depth-6'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-6');
+  await stTime.locator('[data-a1-stoa-focus="a1-stoa-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-7');
+  const stEth=page.locator('#a1-stoa-depth-7');
+  assert.equal(await stEth.locator('[data-a1-stoa-unit]').count(),25);
+  assert.equal(await stEth.locator('[data-a1-stoa-lab]').count(),11);
+  assert.equal(await stEth.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.match(await stEth.textContent(),/Les bons affects/);
+  await stEth.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stEth.locator('[data-a1-stoa-term="Apatheia"]').click();
+  const stApa=page.locator('.glossary-item.open [data-a1-stoa-gloss-context="7"]');
+  await stApa.waitFor();
+  await stApa.locator('[data-a1-stoa-focus="a1-stoa-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-7');
+  await stEth.locator('[data-a1-stoa-focus="a1-stoa-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-8');
+  const stRoman=page.locator('#a1-stoa-depth-8');
+  assert.equal(await stRoman.locator('[data-a1-stoa-unit]').count(),28);
+  assert.equal(await stRoman.locator('[data-a1-stoa-lab]').count(),11);
+  assert.equal(await stRoman.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.match(await stRoman.textContent(),/Trois modes d’appropriation/);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Apatheia']['Stoïciens · éthique et communauté']&&GLOSS_CONTEXTS['Apatheia']['Stoïciens · lectures romaines']&&GLOSS_CONTEXTS['Assentiment (Stoïciens)']['Stoïciens · lecture historique']));
+  await stRoman.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stRoman.locator('[data-a1-stoa-focus="a1-stoa-back-8-author-foucault"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-8-author-foucault');
+  await page.locator('#a1-stoa-back-8-author-foucault button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-8');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-stoa-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stoïciens / éthique-romains / '+width);
+    if([390,1280].includes(width)){
+      await stEth.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-ethique-'+width+'.png'});
+      await stRoman.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-romains-'+width+'.png'});
+    }
   }
 
   await page.setViewportSize({width:1280,height:900});
