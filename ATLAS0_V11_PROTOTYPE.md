@@ -1,6 +1,6 @@
-# Atlas 0 — laboratoire V11, prototype 0.1
+# Atlas 0 — laboratoire V11, prototype 0.2
 
-Le démonstrateur s'ouvre depuis la quatrième porte de l'accueil et le menu, ou par `#/atlas0/work-bergson`. Le parcours par défaut est Le Bergsonisme. Les six catégories servent à essayer la grammaire commune avec les vrais catalogues d'Atlas 1. Les autres dossiers sont des rendus expérimentaux génériques, non des rénovations V11 individuellement validées.
+Le démonstrateur s'ouvre depuis la quatrième porte de l'accueil et le menu, ou par `#/atlas0/work-bergson`. La porte d’accueil ouvre le laboratoire ; le lien direct ouvre Le Bergsonisme. Les six catégories servent à essayer la grammaire commune avec les vrais catalogues d'Atlas 1. Les autres dossiers sont des rendus expérimentaux génériques, non des rénovations V11 individuellement validées.
 
 ## Contrat de non-régression
 
@@ -12,8 +12,17 @@ Le démonstrateur s'ouvre depuis la quatrième porte de l'accueil et le menu, ou
 
 ## Prototype fonctionnel
 
-Fil d'Ariane, retour au passage pour sauts internes et navigation de dossier en dossier, mémoire locale de lecture et des volets, sommaire desktop/mobile, mode calme, carte-mère, menu des volets, fermeture locale et fermeture persistante pendant un volet long, affichage comparatif/fiches, glossaire contextualisé, index alphabétique, recherche et filtres, catalogues distincts, sources conservées, accès au dossier d'origine via la sortie du laboratoire puis Atlas 1.
+Fil d'Ariane, retour au passage pour sauts internes et navigation de dossier en dossier, mémoire locale de lecture et des volets, sommaire desktop/mobile, carte-mère, menu des volets, fermeture locale et fermeture persistante pendant un volet long, affichage comparatif/fiches automatique par orientation, glossaire contextualisé, index alphabétique, recherche et filtres, catalogues distincts, sources conservées, accès au dossier d'origine via la sortie du laboratoire puis Atlas 1.
 
 ## Contrôle
 
-Le test navigateur dédié vérifie les passages et cellules conservés, les interactions principales, l'absence de débordement à quatre largeurs, l'accès aux six catégories, le retour au corpus historique et le lien direct. Il produit des captures 1280 et 390 px. Le prototype exige encore une appréciation humaine de la DA et de la lisibilité et des tests réels Safari/iOS, en plus de Chromium. Ce n'est pas la V11 intégrale ni une validation des 147 dossiers.
+Le test navigateur dédié vérifie les passages et cellules conservés, les interactions principales, l'absence de débordement à cinq tailles/orientations, l'accès aux six catégories, le retour au corpus historique et le lien direct. Il produit des captures desktop, portrait, paysage et du catalogue des huit œuvres. Le prototype exige encore une appréciation humaine de la DA et de la lisibilité et des tests réels Safari/iOS, en plus de Chromium. Ce n'est pas la V11 intégrale ni une validation des 147 dossiers.
+
+## Révision 0.2 — règles de navigation et de présentation demandées par Jérémy
+
+- Un titre cliquable est une porte suffisante. À l’accueil, dans Atlas 0 et dans les catalogues, aucun bouton décoratif « Explorer » ou « Ouvrir le prototype » ne doit doubler une entrée. Les verbes d’action sont réservés aux actions nécessaires, notamment à la confirmation d’un aperçu.
+- Un seul menu global (les trois barres). Le sommaire sert strictement à la lecture du dossier en cours. Aucun mode « calme », compteur de progression ou sélecteur redondant de tableaux. Sur téléphone, portrait = fiches verticales ; paysage = tableau horizontal, sans colonne latérale.
+- Le titre du dossier actuel reste visible. Une action dans le parcours ouvre d’abord un aperçu qui indique explicitement s’il s’agit du même dossier ou d’un autre (auteur, œuvre, etc.), puis propose l’accès. Le retour conserve le passage d’origine.
+- Le Parcours de lecture du Bergsonisme rassemble la carte-mère, les textes de Henri Bergson, les cinq chapitres, les transformations, le glossaire et les raccords. Les titres des lignes de la carte-mère portent les renvois ; le titre des sections porte le contrôle des volets. Les huit œuvres de Bergson sont présentées comme des entrées bibliographiques distinctes.
+- Les confrontations, lectures croisées, raccords et transformations d’autres œuvres restent en annexes refermables, hors du sommaire. Les textes sources, tous les tableaux et les destinations des renvois sont conservés. Les œuvres originales et les cinq chapitres restent au centre.
+- Préférer une direction artistique typographique, neutre et lisible (papier clair, encre sombre, gris chauds) à l’association bleu/or pour le laboratoire. Cette palette est une proposition à confirmer avec Jérémy, non une nouvelle charte irrévocable pour Atlas 1.
