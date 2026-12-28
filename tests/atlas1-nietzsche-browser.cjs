@@ -9886,15 +9886,19 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-12');
 
   // V10.388 — socle marxien distinct de la lecture deleuzo-guattarienne
-  await page.waitForFunction(()=>window.ATLAS1_MARX_STATUS?.stages===6);
+  await page.waitForFunction(()=>window.ATLAS1_MARX_STATUS?.stages===10);
   await page.evaluate(()=>go('author-marx'));
   const mxAgenda=page.locator('#a1-marx-agenda');
   await mxAgenda.waitFor();
-  assert.match(await mxAgenda.locator('[data-a1-marx-progress]').textContent(),/6\/12 étapes approfondies/);
-  assert.equal(await page.locator('[data-a1-marx-depth]').count(),6);
-  assert.equal(await page.locator('[data-a1-marx-unit]').count(),48);
-  assert.equal(await page.locator('[data-a1-marx-lab]').count(),18);
-  assert.equal(await page.locator('[data-a1-marx-depth] [data-a1-lds-depth-table]').count(),6);
+  assert.match(await mxAgenda.locator('[data-a1-marx-progress]').textContent(),/10\/12 étapes approfondies/);
+  assert.equal(await page.locator('[data-a1-marx-depth]').count(),10);
+  assert.equal(await page.locator('[data-a1-marx-unit]').count(),132);
+  assert.equal(await page.locator('[data-a1-marx-lab]').count(),44);
+  assert.equal(await page.locator('[data-a1-marx-depth] [data-a1-lds-depth-table]').count(),16);
+  const mxFirst=page.locator([1,2,3,4,5,6].map(i=>'#a1-marx-depth-'+i).join(','));
+  assert.equal(await mxFirst.locator('[data-a1-marx-unit]').count(),48);
+  assert.equal(await mxFirst.locator('[data-a1-marx-lab]').count(),18);
+  assert.equal(await mxFirst.locator('[data-a1-lds-depth-table]').count(),6);
   assert.ok(await page.getByRole('heading',{name:'Capital = corps plein et quasi-cause',exact:true}).isVisible());
   await mxAgenda.locator('[data-a1-marx-focus="a1-marx-depth-6"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-6');
@@ -9919,6 +9923,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await mxAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-agenda-'+width+'.png'});
       await mxRate.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-taux-'+width+'.png'});
     }
+  }
+
+  // V10.389 — suite du Livre I : chapitres X à XXXIII
+  await page.evaluate(()=>ldsDepthFocus('author-marx','a1-marx-depth-7'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-7');
+  const mxDay=page.locator('#a1-marx-depth-7');
+  assert.equal(await mxDay.locator('[data-a1-marx-unit]').count(),28);
+  assert.match(await mxDay.textContent(),/Plus-value relative/);
+  await mxDay.locator('[data-a1-marx-focus="a1-marx-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-8');
+  const mxWage=page.locator('#a1-marx-depth-8');
+  assert.equal(await mxWage.locator('[data-a1-marx-unit]').count(),15);
+  await mxWage.locator('[data-a1-marx-focus="a1-marx-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-9');
+  const mxAcc=page.locator('#a1-marx-depth-9');
+  assert.equal(await mxAcc.locator('[data-a1-marx-unit]').count(),23);
+  assert.match(await mxAcc.textContent(),/Concentration et centralisation/);
+  await mxAcc.locator('[data-a1-marx-focus="a1-marx-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-10');
+  const mxOrigin=page.locator('#a1-marx-depth-10');
+  assert.equal(await mxOrigin.locator('[data-a1-marx-unit]').count(),18);
+  assert.match(await mxOrigin.textContent(),/Séparation historique/);
+  await mxOrigin.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await mxOrigin.locator('[data-a1-marx-focus="a1-marx-back-10-route-history-becoming"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-back-10-route-history-becoming');
+  await page.locator('#a1-marx-back-10-route-history-becoming button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-10');
+  await mxOrigin.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await mxOrigin.locator('[data-a1-marx-term="Accumulation primitive"]').click();
+  const mxPrimitive=page.locator('.glossary-item.open [data-a1-marx-gloss-context="10"]');
+  await mxPrimitive.waitFor();
+  await mxPrimitive.locator('[data-a1-marx-focus="a1-marx-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-10');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-marx-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Marx X–XXXIII / '+width);
+    await mxAcc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-accumulation-'+width+'.png'});
+    await mxOrigin.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-accumulation-primitive-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});
