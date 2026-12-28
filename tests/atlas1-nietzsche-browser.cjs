@@ -10019,6 +10019,192 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await mxNet.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-reseau-'+width+'.png'});
   }
 
+
+  // V10.391 — Stoïciens : lecture historique, logique et exprimables
+  await page.waitForFunction(()=>window.ATLAS1_STOA_STATUS?.stages===9);
+  await page.evaluate(()=>go('author-stoiciens'));
+  const stAgenda=page.locator('#a1-stoa-agenda');
+  await stAgenda.waitFor();
+  assert.match(await stAgenda.locator('[data-a1-stoa-progress]').textContent(),/9\/9 étapes approfondies/);
+  assert.equal(await page.locator('[data-a1-stoa-depth]').count(),9);
+  assert.equal(await page.locator('[data-a1-stoa-unit]').count(),186);
+  assert.equal(await page.locator('[data-a1-stoa-lab]').count(),80);
+  assert.equal(await page.locator('[data-a1-stoa-depth] [data-a1-lds-depth-table]').count(),31);
+  assert.match(await page.locator('main').textContent(),/Corps \/ incorporels/);
+  await stAgenda.locator('[data-a1-stoa-focus="a1-stoa-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-1');
+  const stFirst=page.locator('#a1-stoa-depth-1');
+  assert.equal(await stFirst.locator('[data-a1-stoa-unit]').count(),14);
+  await stFirst.locator('[data-a1-stoa-focus="a1-stoa-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-2');
+  const stAssent=page.locator('#a1-stoa-depth-2');
+  assert.equal(await stAssent.locator('[data-a1-stoa-unit]').count(),15);
+  await stAssent.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stAssent.locator('[data-a1-stoa-term="Assentiment (Stoïciens)"]').click();
+  const stGloss=page.locator('.glossary-item.open [data-a1-stoa-gloss-context="2"]');
+  await stGloss.waitFor();
+  await stGloss.locator('[data-a1-stoa-focus="a1-stoa-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-2');
+  await stAssent.locator('[data-a1-stoa-focus="a1-stoa-depth-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-3');
+  const stLogic=page.locator('#a1-stoa-depth-3');
+  assert.equal(await stLogic.locator('[data-a1-stoa-unit]').count(),20);
+  assert.equal(await stLogic.locator('[data-a1-stoa-lab]').count(),10);
+  assert.match(await stLogic.textContent(),/Cinq indémontrables/);
+  await stLogic.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stLogic.locator('[data-a1-stoa-focus="a1-stoa-back-3-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-3-work-lds');
+  const stLdsIndex=page.locator('#a1-stoa-locals-work-lds');
+  await stLdsIndex.locator('details').evaluate(el=>el.open=true);
+  await stLdsIndex.locator('[data-a1-stoa-focus="a1-stoa-back-1-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-1-work-lds');
+  await page.locator('#a1-stoa-back-1-work-lds button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-stoa-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stoïciens / '+width);
+    if([390,1280].includes(width)){
+      await stAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-agenda-'+width+'.png'});
+      await stLogic.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-logique-'+width+'.png'});
+    }
+  }
+
+
+  // V10.392 — corps/incorporels, causes, destin et temps.
+  const stEarly=page.locator('#a1-stoa-depth-1,#a1-stoa-depth-2,#a1-stoa-depth-3');
+  assert.equal(await stEarly.locator('[data-a1-stoa-unit]').count(),49);
+  assert.equal(await stEarly.locator('[data-a1-stoa-lab]').count(),22);
+  assert.equal(await stEarly.locator('[data-a1-lds-depth-table]').count(),8);
+  await stLogic.locator('[data-a1-stoa-focus="a1-stoa-depth-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-4');
+  const stPhys=page.locator('#a1-stoa-depth-4');
+  assert.equal(await stPhys.locator('[data-a1-stoa-unit]').count(),20);
+  assert.match(await stPhys.textContent(),/Les quatre incorporels/);
+  await stPhys.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stPhys.locator('[data-a1-stoa-term="Incorporel (Stoïciens)"]').click();
+  const stInc=page.locator('.glossary-item.open [data-a1-stoa-gloss-context="4"]');
+  await stInc.waitFor();
+  await stInc.locator('[data-a1-stoa-focus="a1-stoa-depth-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-4');
+  await stPhys.locator('[data-a1-stoa-focus="a1-stoa-depth-5"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-5');
+  const stFate=page.locator('#a1-stoa-depth-5');
+  assert.equal(await stFate.locator('[data-a1-stoa-unit]').count(),18);
+  assert.match(await stFate.textContent(),/raisonnement paresseux/);
+  await stFate.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stFate.locator('[data-a1-stoa-focus="a1-stoa-back-5-author-spinoza"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-5-author-spinoza');
+  await page.locator('#a1-stoa-back-5-author-spinoza button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-5');
+  await stFate.locator('[data-a1-stoa-focus="a1-stoa-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-6');
+  const stTime=page.locator('#a1-stoa-depth-6');
+  assert.equal(await stTime.locator('[data-a1-stoa-unit]').count(),16);
+  assert.match(await stTime.textContent(),/Chronos et Aiôn/);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Temps (Stoïciens)']['Stoïciens · physique, causalité et temps']&&GLOSS_CONTEXTS['Aiôn']['Stoïciens / Deleuze · confrontation Atlas']&&GLOSS_CONTEXTS['Lekton (exprimable)']['Stoïciens · lecture historique']));
+  await stTime.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stTime.locator('[data-a1-stoa-focus="a1-stoa-back-6-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-6-work-lds');
+  const stLdsNext=page.locator('#a1-stoa-locals-work-lds');
+  assert.equal(await stLdsNext.locator('[data-a1-stoa-focus^="a1-stoa-back-"]').count(),8);
+  await stLdsNext.locator('details').evaluate(el=>el.open=true);
+  await stLdsNext.locator('[data-a1-stoa-focus="a1-stoa-back-4-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-4-work-lds');
+  await page.locator('#a1-stoa-back-4-work-lds button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-4');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-stoa-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stoïciens / physique-temps / '+width);
+    await stPhys.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-physique-'+width+'.png'});
+    await stFate.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-destin-'+width+'.png'});
+    await stTime.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-temps-'+width+'.png'});
+  }
+
+
+  // V10.393 — Éthique et lectures romaines : distinction des régimes.
+  await page.evaluate(()=>ldsDepthFocus('author-stoiciens','a1-stoa-depth-6'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-6');
+  await stTime.locator('[data-a1-stoa-focus="a1-stoa-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-7');
+  const stEth=page.locator('#a1-stoa-depth-7');
+  assert.equal(await stEth.locator('[data-a1-stoa-unit]').count(),25);
+  assert.equal(await stEth.locator('[data-a1-stoa-lab]').count(),11);
+  assert.equal(await stEth.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.match(await stEth.textContent(),/Les bons affects/);
+  await stEth.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stEth.locator('[data-a1-stoa-term="Apatheia"]').click();
+  const stApa=page.locator('.glossary-item.open [data-a1-stoa-gloss-context="7"]');
+  await stApa.waitFor();
+  await stApa.locator('[data-a1-stoa-focus="a1-stoa-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-7');
+  await stEth.locator('[data-a1-stoa-focus="a1-stoa-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-8');
+  const stRoman=page.locator('#a1-stoa-depth-8');
+  assert.equal(await stRoman.locator('[data-a1-stoa-unit]').count(),28);
+  assert.equal(await stRoman.locator('[data-a1-stoa-lab]').count(),11);
+  assert.equal(await stRoman.locator('[data-a1-lds-depth-table]').count(),4);
+  assert.match(await stRoman.textContent(),/Trois modes d’appropriation/);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Apatheia']['Stoïciens · éthique et communauté']&&GLOSS_CONTEXTS['Apatheia']['Stoïciens · lectures romaines']&&GLOSS_CONTEXTS['Assentiment (Stoïciens)']['Stoïciens · lecture historique']));
+  await stRoman.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stRoman.locator('[data-a1-stoa-focus="a1-stoa-back-8-author-foucault"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-8-author-foucault');
+  await page.locator('#a1-stoa-back-8-author-foucault button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-8');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-stoa-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stoïciens / éthique-romains / '+width);
+    if([390,1280].includes(width)){
+      await stEth.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-ethique-'+width+'.png'});
+      await stRoman.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-romains-'+width+'.png'});
+    }
+  }
+
+
+  // V10.394 : transformation deleuzienne, six dimensions et réseau.
+  await page.evaluate(()=>ldsDepthFocus('author-stoiciens','a1-stoa-depth-8'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-8');
+  await stRoman.locator('[data-a1-stoa-focus="a1-stoa-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-9');
+  const stTransform=page.locator('#a1-stoa-depth-9');
+  assert.equal(await stTransform.locator('[data-a1-stoa-unit]').count(),30);
+  assert.equal(await stTransform.locator('[data-a1-stoa-lab]').count(),12);
+  assert.equal(await stTransform.locator('[data-a1-lds-depth-table]').count(),5);
+  assert.match(await stTransform.textContent(),/Conditions de l’événement/);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Quasi-cause']['Stoïciens / Deleuze · confrontation Atlas']&&GLOSS_CONTEXTS['Quasi-cause']['Deleuze · transformations du stoïcisme']&&GLOSS_CONTEXTS['Apatheia']['Stoïciens · lectures romaines']));
+  await stTransform.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stTransform.locator('[data-a1-stoa-term="Quasi-cause"]').click();
+  const stQuasi=page.locator('.glossary-item.open [data-a1-stoa-gloss-context="9"]');
+  await stQuasi.waitFor();
+  await stQuasi.locator('[data-a1-stoa-focus="a1-stoa-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-9');
+  await stTransform.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stTransform.locator('[data-a1-stoa-focus="a1-stoa-back-9-work-pli"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-9-work-pli');
+  await page.locator('#a1-stoa-back-9-work-pli button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-9');
+  await stTransform.locator('[data-a1-stoa-focus="a1-stoa-paths"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-paths');
+  const stPaths=page.locator('#a1-stoa-paths');
+  assert.equal(await stPaths.locator('[data-a1-stoa-path]').count(),6);
+  await stPaths.locator('[data-a1-stoa-focus="a1-stoa-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-network');
+  const stNetwork=page.locator('#a1-stoa-network');
+  assert.equal(await stNetwork.locator('[data-a1-stoa-network-target]').count(),38);
+  assert.equal(await stNetwork.locator('[data-a1-stoa-network-target^="route-"]').count(),10);
+  assert.equal(await stNetwork.locator('[data-a1-stoa-network-target^="interlude-"]').count(),7);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-stoa-depth] details,#a1-stoa-network details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stoïciens / synthèse / '+width);
+    if([390,1280].includes(width)){
+      await stTransform.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-deleuze-'+width+'.png'});
+      await stNetwork.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-reseau-'+width+'.png'});
+    }
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
