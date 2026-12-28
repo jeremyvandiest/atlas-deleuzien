@@ -10449,6 +10449,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-12');
   const simNetwork=page.locator('#a1-sim-network');
   assert.equal(await simNetwork.locator('.relation-card').count(),4);
+  await simDeleuze.locator('[data-a1-sim-focus="a1-sim-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-network');
+  await simNetwork.locator('[data-a1-sim-focus="a1-sim-agenda"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-agenda');
+  await simAgenda.locator('[data-a1-sim-focus="a1-sim-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-network');
   await simNetwork.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
   await simNetwork.locator('[data-a1-sim-focus="a1-sim-back-12-work-bacon"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-12-work-bacon');
@@ -10459,7 +10465,20 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.setViewportSize({width,height:900});
     await page.locator('#a1-sim-depth-11 details,#a1-sim-depth-12 details,#a1-sim-network details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / technique et synthèse / '+width);
+    const simTableAudit=await page.evaluate(()=>{
+      const tbl=document.querySelector('#a1-sim-agenda .a1sim-responsive');
+      const wrap=tbl.querySelector('.lds-depth-table-scroll');
+      const cell=tbl.querySelector('tbody tr td:last-child');
+      const label=cell.querySelector('.a1sim-cell-label');
+      const row=cell.closest('tr');
+      const bounds=cell.getBoundingClientRect(),rowBounds=row.getBoundingClientRect();
+      return {display:getComputedStyle(label).display,scroll:wrap.scrollWidth,client:wrap.clientWidth,within:bounds.left>=rowBounds.left-1&&bounds.right<=rowBounds.right+1,visible:label.textContent==='État'};
+    });
+    if(width<=640){assert.equal(simTableAudit.display,'block');assert.ok(simTableAudit.scroll<=simTableAudit.client+2&&simTableAudit.within&&simTableAudit.visible,JSON.stringify(simTableAudit));}
+    else assert.equal(simTableAudit.display,'none');
     if([390,1280].includes(width)){
+      await simAgenda.locator('.a1sim-responsive').scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-table-'+width+'.png'});
       await simTechnic.scrollIntoViewIfNeeded();
       await page.screenshot({path:'nietzsche-sim-technic-'+width+'.png'});
       await simDeleuze.scrollIntoViewIfNeeded();
