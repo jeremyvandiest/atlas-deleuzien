@@ -1773,3 +1773,9 @@ Archive indépendante : Deleuze - Nietzsche Guide.docx, 12 pages, LOCK FINAL, re
 - §§21–22 : 15+9 raccords rédigés en phrases, types de relation et liens historiques conservés. §23 : quatre distinctions supplémentaires du LOCK (nihilisme/pessimisme, perspectivisme/arbitraire, simulacre/copie, grande santé/normalité). §24 index de concepts conservé. §25 : repères Nietzsche et Klossowski explicités, statut des fragments posthumes.
 - Simulation sur la fonction historique : 17 blocs réécrits, toutes sources et transitions d’origine conservées, matrice et nombre de raccords maintenus. Les exemples nouveaux sont des reconstructions pédagogiques ; pas de diagnostic, de morale ou de thèse universelle attribués aux auteurs. La nouvelle version ne remplace pas le fichier historique.
 Statut : première passe éditoriale substantielle de Nietzsche, pas une validation finale. Restent à vérifier : transitions historiques en lecture continue, liens réciproques du registre, exactitude intégrale de la comparaison avec le tableau imprimé (photo partielle), sources primaires, définition de chaque entrée de glossaire et lecture par un novice réel. Nouveau CI navigateur non confirmé à la rédaction ; aucune mise en production Safari vérifiée. Après validation technique, poursuivre Empirisme et subjectivité en reprenant les quatorze moments et le guide originel, sans attendre la collation de toutes les sources indisponibles.
+
+
+### Validation technique — 28 décembre 2026
+
+- V10.384 PR #318 : 4/4 workflows réussis au commit c1c480d6dd0a82543bbbfd4bb798d087592381dc (navigateur 52187927203), fusion 200cfd5d5fadcd7c3f982ac9f8ccd43383632760 confirmée. PR #319 reciblée sur main.
+- V10.385 PR #319 : 4/4 workflows réussis au commit 4efd18f087b8e79b7c80ab8a5e8c43dc3330d4b6 (navigateur 52253549165), fusion 07503755c18d4598ec14bd28ee10dc5ad128ca83 confirmée. PR #320 reciblée sur main.
