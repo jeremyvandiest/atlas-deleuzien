@@ -498,3 +498,42 @@
 .a0-app #a0-content .a0-course-archive[tabindex="-1"]:focus{outline:none!important}
 .a0-app #a0-content .a0-course-archive>.section-card{margin-top:20px}
 @media (max-width:760px){.a0-app #a0-content .a0-course-body{font-size:16px;line-height:1.77}.a0-app #a0-content .a0-course-section{padding:22px 0 18px}.a0-app #a0-content .a0-course-section>h3{margin-bottom:16px}.a0-app #a0-content .a0-course-body h4{margin-top:23px}}
+
+/* V11.07 — progression et documentation séparées, une ouverture par action. */
+.a0-app[data-a0-route="work-bergson"] #a1-bergson-reader.a0-bergson-resources{margin:18px 0 30px;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+.a0-app #a1-bergson-reader.a0-bergson-resources>h3{font:500 22px/1.35 Georgia,serif!important;margin:0 0 7px!important;color:#302d29!important}
+.a0-app #a1-bergson-reader.a0-bergson-resources>:is(details,.a1matrix-links){margin:0!important;border:0!important;border-bottom:1px solid #e0d4bd!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;padding:0!important}
+.a0-app #a1-bergson-reader.a0-bergson-resources>details>summary{font:500 17px/1.45 Georgia,serif!important;padding:13px 0!important;background:transparent!important;border:0!important;cursor:pointer;color:#292621!important}
+.a0-app #a1-bergson-reader.a0-bergson-resources>.a1matrix-links>.a0-path-title{padding:13px 0!important;display:block;text-align:left;background:transparent!important;border:0!important;min-height:44px;width:100%;font:500 17px/1.45 Georgia,serif!important;color:#292621!important}
+.a0-app #a1-bergson-reader.a0-bergson-resources .a0-map-shell>.a1matrix-card{margin:0 0 9px!important}
+.a0-app .a0-depth-index-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;padding:12px 0}
+.a0-app .a0-depth-index-list h4{font:600 16px/1.4 Georgia,serif!important;margin:0 0 5px}
+.a0-app .a0-index-question{display:block;width:100%;font:14px/1.45 system-ui,sans-serif;min-height:42px;text-align:left;padding:9px 0;background:transparent;border:0;border-bottom:1px solid #e3d8c2;color:#39332b;cursor:pointer}
+.a0-app .a0-index-question:hover{text-decoration:underline;text-decoration-color:#c49b4d}
+.a0-app .a0-gloss-group{padding:12px 0 14px;border-bottom:1px solid #e4d8c3}
+.a0-app .a0-gloss-group h4{font:600 16px/1.4 Georgia,serif;margin:0 0 8px}
+.a0-app .a0-gloss-terms{display:flex;flex-wrap:wrap;gap:7px}
+.a0-app .a0-gloss-term{font:14px/1.4 system-ui,sans-serif;min-height:36px;border:1px solid #d5c7aa;padding:7px 10px;background:transparent;border-radius:3px;color:#36312b;cursor:pointer}
+.a0-app .a0-gloss-term:hover{border-color:#a78039;background:#faf5e8}
+.a0-app[data-a0-route="work-bergson"] #a0-content .a0-inline-chapter{border-top:1px solid #c9ab6e!important}
+.a0-app .a0-depth-intro,.a0-theme-lead{font:14px/1.65 system-ui,sans-serif;color:#5a5348}
+.a0-app .a0-depth-tools{display:flex;justify-content:flex-end;margin:6px 0 10px}
+.a0-app .a0-deep-all{font:600 13px/1.4 system-ui,sans-serif;min-height:40px;padding:7px 12px;border:1px solid #d5c19a;background:transparent;color:#504332;border-radius:3px;cursor:pointer}
+.a0-app #a0-content .a0-depth-theme{margin:0!important;padding:0!important;border:0!important;border-top:1px solid #dcd0b6!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.a0-app #a0-content .a0-depth-theme>summary{font:600 18px/1.4 Georgia,serif!important;padding:13px 0!important;background:transparent!important;border:0!important;color:#322b23!important;cursor:pointer}
+.a0-app .a0-depth-theme[open]>.a0-theme-lead{margin:8px 0 14px}
+.a0-app .a0-depth-theme .a0-reading-argument{padding:14px 0 13px}
+.a0-app #a0-content .a0-depth-theme .a0-reading-argument h5{font:600 17px/1.35 Georgia,serif!important;letter-spacing:0;margin-bottom:9px}
+.a0-app .a0-depth-comment{font-size:15px;line-height:1.75}
+.a0-app .a0-depth-theme .a0-unit-source{border:0;margin:6px 0 0!important;color:#756958!important}
+.a0-app #a0-content .a0-bilan{margin:20px 0 0;background:transparent!important;border:0!important;border-top:1px solid #c9ab6e!important;border-radius:0!important}
+.a0-app #a0-content .a0-bilan>summary{font:500 20px/1.4 Georgia,serif!important;color:#292621!important;padding:14px 0!important}
+.a0-app #a0-content .a0-bilan-question>summary{font:600 16px/1.45 Georgia,serif!important}
+.a0-app #a0-content .a0-source-index{border-top:1px solid #e4d9c4!important;padding:20px 0!important}
+.a0-app .a0-source-index>div{max-width:500px}
+.a0-app #a0-content .a0-annex-item{padding:0!important;margin:0!important;border:0!important;border-bottom:1px solid #e0d4bd!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+.a0-app #a0-content .a0-annex-item>summary{padding:12px 0!important;background:transparent!important;border:0!important;cursor:pointer}
+.a0-app #a0-content .a0-annex-item-title{display:inline!important;font:500 17px/1.35 Georgia,serif!important;color:#302d29!important;margin:0!important}
+.a0-app #a0-content .a0-annex-item .a0-annex-section{margin:4px 0 12px!important;padding:10px 0!important}
+.a0-app #a0-content :is(details,article,span)[id^="a0-"]:focus{outline:none!important;box-shadow:none!important}
+@media (max-width:760px){.a0-app #a1-bergson-reader.a0-bergson-resources{margin:10px 0 18px}.a0-app #a0-content .a0-depth-theme>summary{font-size:17px!important}.a0-app .a0-gloss-term{min-height:40px}}
