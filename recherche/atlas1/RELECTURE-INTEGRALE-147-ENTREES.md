@@ -1,5 +1,12 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.387 — Artaud : harmonisation transversale et rhizome (28 décembre 2026)
+
+- Lecture canonique achevée : préface et 13 chapitres, 385 repères, 147 ateliers, 71 tableaux, 221 contextes, 200 raccords. Le supplément distinct (La Conquête du Mexique) ajoute 16 repères, 7 ateliers, 3 tableaux, 10 contextes et 7 raccords. La page imprimée 14 (PDF p. 18) a été rendue localement et est blanche ; la réserve de lecture textuelle de V10.386 est levée. Ce contrôle visuel est ciblé, non une inspection intégrale de toutes les pages du PDF.
+- Six dimensions : auteur, œuvre, routes, interludes, glossaire, rhizome. Six fils de lecture problématisés sans remplacer la carte-mère historique ; index réciproque par dossier, 30 index locaux à plusieurs passages ; 38 dossiers reliés (10 auteurs, 13 œuvres, 10 routes, 5 interludes), 207 raccords au total, 80 notions distinctes dont 37 nouvelles définitions. Les dix routes et sept interludes sont examinés ; deux interludes restent en réserve motivée plutôt que d'imposer un rapprochement artificiel.
+- Ajouts : 18 raccords et 8 contextes depuis V10.386 ; comparaisons situées avec Bergson, Foucault, Baudrillard, Nietzsche et Deleuze. Conserver la distinction entre texte d'Artaud, confrontation et reprise deleuzienne, ainsi que l'autonomie du guide historique et d'Atlas 3.
+- Contrôle simulé sur 160 routes, 783 ancres/liens contrôlés, aucune erreur signalée ; 38 dossiers modifiés, aucun changement résiduel. Copie locale exacte vérifiée (FNV-1a 3e632e87). Tests navigateur enrichis pour les parcours, le rhizome, les retours, le glossaire et les quatre largeurs. Chromium local indisponible avant lancement : exécution CI et contrôle visuel de l'interface restent à confirmer. V10.384 fusionnée après 4/4 tests ; V10.385 et V10.386 restent des dépendances en cours de validation.
+
 ## V10.386 — Artaud : clôture de la lecture canonique et supplément mexicain (28 décembre 2026)
 
 - Corpus utilisateur : The Theater and Its Double, trad. Mary Caroline Richards, Grove Press © 1958. Lecture textuelle suivie du canon p. 7–146 imprimées, PDF p. 11–150, sauf p. 14 imprimée (PDF p. 18 : aucune extraction lisible, contrôle par demande d'image non concluant) et séparation du supplément p. 128–132. In Memoriam p. 147 et suivantes de Maurice Saillet hors corpus. Reconstructions pédagogiques françaises non citations de l'édition originale.
