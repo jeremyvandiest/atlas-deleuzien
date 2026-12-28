@@ -9886,15 +9886,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-12');
 
   // V10.388 — socle marxien distinct de la lecture deleuzo-guattarienne
-  await page.waitForFunction(()=>window.ATLAS1_MARX_STATUS?.stages===10);
+  await page.waitForFunction(()=>window.ATLAS1_MARX_STATUS?.stages===12);
   await page.evaluate(()=>go('author-marx'));
   const mxAgenda=page.locator('#a1-marx-agenda');
   await mxAgenda.waitFor();
-  assert.match(await mxAgenda.locator('[data-a1-marx-progress]').textContent(),/10\/12 étapes approfondies/);
-  assert.equal(await page.locator('[data-a1-marx-depth]').count(),10);
-  assert.equal(await page.locator('[data-a1-marx-unit]').count(),132);
-  assert.equal(await page.locator('[data-a1-marx-lab]').count(),44);
-  assert.equal(await page.locator('[data-a1-marx-depth] [data-a1-lds-depth-table]').count(),16);
+  assert.match(await mxAgenda.locator('[data-a1-marx-progress]').textContent(),/12\/12 étapes approfondies/);
+  assert.equal(await page.locator('[data-a1-marx-depth]').count(),12);
+  assert.equal(await page.locator('[data-a1-marx-unit]').count(),173);
+  assert.equal(await page.locator('[data-a1-marx-lab]').count(),63);
+  assert.equal(await page.locator('[data-a1-marx-depth] [data-a1-lds-depth-table]').count(),22);
   const mxFirst=page.locator([1,2,3,4,5,6].map(i=>'#a1-marx-depth-'+i).join(','));
   assert.equal(await mxFirst.locator('[data-a1-marx-unit]').count(),48);
   assert.equal(await mxFirst.locator('[data-a1-marx-lab]').count(),18);
@@ -9962,6 +9962,61 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Marx X–XXXIII / '+width);
     await mxAcc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-accumulation-'+width+'.png'});
     await mxOrigin.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-accumulation-primitive-'+width+'.png'});
+  }
+
+
+  // V10.390 — sélection Livres II–III, confrontation et harmonisation
+  const mxTen=page.locator(Array.from({length:10},(_,i)=>'#a1-marx-depth-'+(i+1)).join(','));
+  assert.equal(await mxTen.locator('[data-a1-marx-unit]').count(),132);
+  assert.equal(await mxTen.locator('[data-a1-marx-lab]').count(),44);
+  assert.equal(await mxTen.locator('[data-a1-lds-depth-table]').count(),16);
+  await mxOrigin.locator('[data-a1-marx-focus="a1-marx-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-11');
+  const mxCirculation=page.locator('#a1-marx-depth-11');
+  assert.equal(await mxCirculation.locator('[data-a1-marx-unit]').count(),21);
+  assert.equal(await mxCirculation.locator('[data-a1-marx-lab]').count(),9);
+  assert.equal(await mxCirculation.locator('[data-a1-lds-depth-table]').count(),3);
+  assert.match(await mxCirculation.textContent(),/I\(v\+p\)=IIc/);
+  await mxCirculation.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await mxCirculation.locator('[data-a1-marx-term="Prix de production"]').click();
+  const mxPrice=page.locator('.glossary-item.open [data-a1-marx-gloss-context="11"]');
+  await mxPrice.waitFor();
+  await mxPrice.locator('[data-a1-marx-focus="a1-marx-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-11');
+  await mxCirculation.locator('[data-a1-marx-focus="a1-marx-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-12');
+  const mxComparison=page.locator('#a1-marx-depth-12');
+  assert.equal(await mxComparison.locator('[data-a1-marx-unit]').count(),20);
+  assert.equal(await mxComparison.locator('[data-a1-marx-lab]').count(),10);
+  assert.equal(await mxComparison.locator('[data-a1-lds-depth-table]').count(),3);
+  assert.match(await mxComparison.textContent(),/Plus-value machinique/);
+  await mxComparison.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await mxComparison.locator('[data-a1-marx-focus="a1-marx-back-12-work-ao"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-back-12-work-ao');
+  const mxAoIndex=page.locator('#a1-marx-locals-work-ao');
+  assert.ok(await mxAoIndex.locator('[data-a1-marx-focus^="a1-marx-back-"]').count()>1);
+  await mxAoIndex.locator('details').evaluate(el=>el.open=true);
+  await mxAoIndex.locator('[data-a1-marx-focus="a1-marx-back-11-work-ao"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-back-11-work-ao');
+  await page.locator('#a1-marx-back-11-work-ao button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-depth-11');
+  await mxAgenda.locator('[data-a1-marx-focus="a1-marx-paths"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-paths');
+  assert.equal(await page.locator('[data-a1-marx-path]').count(),6);
+  await mxAgenda.locator('[data-a1-marx-focus="a1-marx-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-marx-network');
+  const mxNet=page.locator('#a1-marx-network');
+  assert.equal(await mxNet.locator('[data-a1-marx-network-group]').count(),4);
+  assert.equal(await mxNet.locator('[data-a1-marx-network-target]').count(),27);
+  assert.equal(await mxNet.locator('[data-a1-marx-network-target^="route-"]').count(),10);
+  assert.equal(await mxNet.locator('[data-a1-marx-reserve]').count(),4);
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-marx-depth] details, #a1-marx-network details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Marx / II–III et réseau / '+width);
+    await mxCirculation.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-circulation-'+width+'.png'});
+    await mxComparison.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-confrontation-'+width+'.png'});
+    await mxNet.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-reseau-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});
