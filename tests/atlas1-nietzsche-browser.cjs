@@ -10205,6 +10205,53 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
   }
 
+
+  // V10.395 — Simondon : ontogenèse, métastabilité, transduction et information.
+  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===2);
+  await page.evaluate(()=>go('author-simondon'));
+  const simAgenda=page.locator('#a1-sim-agenda');
+  await simAgenda.waitFor();
+  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/2\/12 étapes approfondies/);
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),2);
+  assert.equal(await page.locator('[data-a1-sim-unit]').count(),41);
+  assert.equal(await page.locator('[data-a1-sim-lab]').count(),18);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),7);
+  assert.match(await page.locator('main').textContent(),/1\. Champ préindividuel et métastable/);
+  await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
+  const simFirst=page.locator('#a1-sim-depth-1');
+  assert.equal(await simFirst.locator('[data-a1-sim-unit]').count(),17);
+  await simFirst.locator('[data-a1-sim-focus="a1-sim-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-2');
+  const simTrans=page.locator('#a1-sim-depth-2');
+  assert.equal(await simTrans.locator('[data-a1-sim-unit]').count(),24);
+  assert.match(await simTrans.textContent(),/Le déphasage/);
+  await simTrans.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simTrans.locator('[data-a1-sim-term="Information (Simondon)"]').click();
+  const simGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="2"]');
+  await simGloss.waitFor();
+  await simGloss.locator('[data-a1-sim-focus="a1-sim-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-2');
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Information (Simondon)']['Simondon · ontogenèse et individuation']&&GLOSS_CONTEXTS['Intensité']['Simondon / Deleuze · confrontation Atlas']));
+  await simTrans.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simTrans.locator('[data-a1-sim-focus="a1-sim-back-2-work-dr"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-2-work-dr');
+  const simIndex=page.locator('#a1-sim-locals-work-dr');
+  await simIndex.locator('details').evaluate(el=>el.open=true);
+  await simIndex.locator('[data-a1-sim-focus="a1-sim-back-1-work-dr"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-1-work-dr');
+  await page.locator('#a1-sim-back-1-work-dr button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-sim-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / '+width);
+    if([390,1280].includes(width)){
+      await simAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-sim-agenda-'+width+'.png'});
+      await simTrans.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-sim-transduction-'+width+'.png'});
+    }
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
