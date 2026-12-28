@@ -10019,6 +10019,57 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await mxNet.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-marx-reseau-'+width+'.png'});
   }
 
+
+  // V10.391 — Stoïciens : lecture historique, logique et exprimables
+  await page.waitForFunction(()=>window.ATLAS1_STOA_STATUS?.stages===3);
+  await page.evaluate(()=>go('author-stoiciens'));
+  const stAgenda=page.locator('#a1-stoa-agenda');
+  await stAgenda.waitFor();
+  assert.match(await stAgenda.locator('[data-a1-stoa-progress]').textContent(),/3\/9 étapes approfondies/);
+  assert.equal(await page.locator('[data-a1-stoa-depth]').count(),3);
+  assert.equal(await page.locator('[data-a1-stoa-unit]').count(),49);
+  assert.equal(await page.locator('[data-a1-stoa-lab]').count(),22);
+  assert.equal(await page.locator('[data-a1-stoa-depth] [data-a1-lds-depth-table]').count(),8);
+  assert.match(await page.locator('main').textContent(),/Corps \/ incorporels/);
+  await stAgenda.locator('[data-a1-stoa-focus="a1-stoa-depth-1"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-1');
+  const stFirst=page.locator('#a1-stoa-depth-1');
+  assert.equal(await stFirst.locator('[data-a1-stoa-unit]').count(),14);
+  await stFirst.locator('[data-a1-stoa-focus="a1-stoa-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-2');
+  const stAssent=page.locator('#a1-stoa-depth-2');
+  assert.equal(await stAssent.locator('[data-a1-stoa-unit]').count(),15);
+  await stAssent.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stAssent.locator('[data-a1-stoa-term="Assentiment (Stoïciens)"]').click();
+  const stGloss=page.locator('.glossary-item.open [data-a1-stoa-gloss-context="2"]');
+  await stGloss.waitFor();
+  await stGloss.locator('[data-a1-stoa-focus="a1-stoa-depth-2"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-2');
+  await stAssent.locator('[data-a1-stoa-focus="a1-stoa-depth-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-3');
+  const stLogic=page.locator('#a1-stoa-depth-3');
+  assert.equal(await stLogic.locator('[data-a1-stoa-unit]').count(),20);
+  assert.equal(await stLogic.locator('[data-a1-stoa-lab]').count(),10);
+  assert.match(await stLogic.textContent(),/Cinq indémontrables/);
+  await stLogic.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await stLogic.locator('[data-a1-stoa-focus="a1-stoa-back-3-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-3-work-lds');
+  const stLdsIndex=page.locator('#a1-stoa-locals-work-lds');
+  await stLdsIndex.locator('details').evaluate(el=>el.open=true);
+  await stLdsIndex.locator('[data-a1-stoa-focus="a1-stoa-back-1-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-back-1-work-lds');
+  await page.locator('#a1-stoa-back-1-work-lds button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-stoa-depth-1');
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-stoa-depth] details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Stoïciens / '+width);
+    if([390,1280].includes(width)){
+      await stAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-agenda-'+width+'.png'});
+      await stLogic.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-stoa-logique-'+width+'.png'});
+    }
+  }
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
