@@ -10207,15 +10207,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
 
   // V10.395 — Simondon : ontogenèse, métastabilité, transduction et information.
-  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===4);
+  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===6);
   await page.evaluate(()=>go('author-simondon'));
   const simAgenda=page.locator('#a1-sim-agenda');
   await simAgenda.waitFor();
-  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/4\/12 étapes travaillées/);
-  assert.equal(await page.locator('[data-a1-sim-depth]').count(),4);
-  assert.equal(await page.locator('[data-a1-sim-unit]').count(),86);
-  assert.equal(await page.locator('[data-a1-sim-lab]').count(),38);
-  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),16);
+  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/6\/12 étapes travaillées/);
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),6);
+  assert.equal(await page.locator('[data-a1-sim-unit]').count(),144);
+  assert.equal(await page.locator('[data-a1-sim-lab]').count(),62);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),27);
   assert.match(await page.locator('main').textContent(),/1\. Champ préindividuel et métastable/);
   await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
@@ -10281,6 +10281,47 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / énergie / '+width);
     await simEnergy.scrollIntoViewIfNeeded();
     await page.screenshot({path:'nietzsche-sim-energy-'+width+'.png'});
+  }
+
+  // V10.397 : forme et substance, préparation du chapitre vital.
+  await simEnergy.locator('[data-a1-sim-focus="a1-sim-depth-5"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-5');
+  const simSubstance=page.locator('#a1-sim-depth-5');
+  assert.equal(await simSubstance.locator('[data-a1-sim-unit]').count(),26);
+  assert.match(await simSubstance.locator('[data-a1-sim-coverage]').textContent(),/texte continu à collationner/);
+  await simSubstance.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simSubstance.locator('[data-a1-sim-term="Réalisme de la relation (Simondon)"]').click();
+  const relGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="5"]');
+  await relGloss.waitFor();
+  await relGloss.locator('[data-a1-sim-focus="a1-sim-depth-5"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-5');
+  await simSubstance.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simSubstance.locator('[data-a1-sim-focus="a1-sim-back-5-author-kant"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-5-author-kant');
+  await page.locator('#a1-sim-back-5-author-kant button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-5');
+  await simSubstance.locator('[data-a1-sim-focus="a1-sim-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-6');
+  const simVital=page.locator('#a1-sim-depth-6');
+  assert.equal(await simVital.locator('[data-a1-sim-unit]').count(),32);
+  assert.match(await simVital.locator('[data-a1-sim-coverage]').textContent(),/lecture préparatoire du chapitre vital/);
+  await simVital.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simVital.locator('[data-a1-sim-term="Membrane polarisée (Simondon)"]').click();
+  const vitalGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="6"]');
+  await vitalGloss.waitFor();
+  await vitalGloss.locator('[data-a1-sim-focus="a1-sim-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-6');
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Relation constituante (Simondon)']['Simondon · ontogenèse et individuation']&&GLOSS_CONTEXTS['Relation constituante (Simondon)']['Simondon · individuation physique']&&GLOSS_CONTEXTS['Relation constituante (Simondon)']['Simondon · forme et substance']&&GLOSS_CONTEXTS['Membrane polarisée (Simondon)']['Simondon · individuation vitale']));
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await simVital.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / vital / '+width);
+    if([390,1280].includes(width)){
+      await simSubstance.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-substance-'+width+'.png'});
+      await simVital.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-vital-'+width+'.png'});
+    }
   }
 
   await page.setViewportSize({width:1280,height:900});
