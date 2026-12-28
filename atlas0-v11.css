@@ -481,3 +481,20 @@
 .a0-app #a1-bergson-reader .a0-chapters-panel .a0-path-grid .a0-path-title:last-child{border-bottom:0!important}
 .a0-app #a1-bergson-reader .a0-chapters-panel .a0-path-grid .a0-path-title:hover{color:#8a6529!important}
 @media (max-width:760px){.a0-app #a0-content .a0-inline-chapter>summary{padding:14px 0!important}.a0-app .a0-reading-argument{padding:15px 0 10px}.a0-app .a0-chapter-reading{margin:20px 0 6px}}
+
+/* V11.06 · La lecture principale se lit comme un texte, pas comme un index documentaire. */
+.a0-app #a0-content .a0-course-section{padding:30px 0 25px;max-width:100%;border-top:1px solid #e4d9c4}
+.a0-app #a0-content .a0-course-section:first-of-type{border-top:0}
+.a0-app #a0-content .a0-course-section>h3{font-size:clamp(25px,3vw,34px);max-width:34ch;line-height:1.28;margin:0 0 20px}
+.a0-app #a0-content .a0-course-body{max-width:74ch;font-size:17px;line-height:1.82;white-space:normal;margin-bottom:27px}
+.a0-app #a0-content .a0-course-body p{margin:0 0 1.1em}
+.a0-app #a0-content .a0-course-body h4{font:600 clamp(20px,2.4vw,25px)/1.35 Georgia,serif;margin:27px 0 10px;letter-spacing:-.01em}
+.a0-app #a0-content .a0-course-body h4:first-child{margin-top:0}
+.a0-app #a0-content .a0-course-section [data-a0-inline-section]{margin:8px 0 0!important}
+.a0-app #a0-content .a0-course-section .a0-inline-chapter>summary h3{font-size:clamp(18px,2.2vw,24px);font-weight:500}
+.a0-app #a0-content .a0-course-archive{background:transparent!important;border:0!important;border-top:1px solid #d6bd82!important;border-radius:0!important;padding:0!important;margin:28px 0;box-shadow:none}
+.a0-app #a0-content .a0-course-archive>summary{padding:16px 0!important;background:transparent!important;border:0!important;cursor:pointer;scroll-margin-top:calc(var(--a0-top) + 12px)}
+.a0-app #a0-content .a0-course-archive>summary h3{display:inline;font:500 24px/1.35 Georgia,serif;margin:0!important}
+.a0-app #a0-content .a0-course-archive[tabindex="-1"]:focus{outline:none!important}
+.a0-app #a0-content .a0-course-archive>.section-card{margin-top:20px}
+@media (max-width:760px){.a0-app #a0-content .a0-course-body{font-size:16px;line-height:1.77}.a0-app #a0-content .a0-course-section{padding:22px 0 18px}.a0-app #a0-content .a0-course-section>h3{margin-bottom:16px}.a0-app #a0-content .a0-course-body h4{margin-top:23px}}

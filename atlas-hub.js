@@ -49,9 +49,9 @@ renderDrawer();render();
     renderer.src='./atlas1-pedagogie.js';
     renderer.onload=()=>{
       const style=document.createElement('link');
-      style.rel='stylesheet';style.href='./atlas0-v11.css?v=5';document.head.appendChild(style);
+      style.rel='stylesheet';style.href='./atlas0-v11.css?v=6';document.head.appendChild(style);
       const lab=document.createElement('script');
-      lab.src='./atlas0-v11.js?v=5';
+      lab.src='./atlas0-v11.js?v=6';
       lab.onerror=()=>{if(current().split('/')[0]==='atlas0')document.querySelector('.main p').textContent='Prototype indisponible. Réessaie après actualisation.';};
       document.head.appendChild(lab);
     };
