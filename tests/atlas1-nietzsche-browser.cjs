@@ -10207,15 +10207,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
 
   // V10.395 — Simondon : ontogenèse, métastabilité, transduction et information.
-  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===2);
+  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===4);
   await page.evaluate(()=>go('author-simondon'));
   const simAgenda=page.locator('#a1-sim-agenda');
   await simAgenda.waitFor();
-  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/2\/12 étapes approfondies/);
-  assert.equal(await page.locator('[data-a1-sim-depth]').count(),2);
-  assert.equal(await page.locator('[data-a1-sim-unit]').count(),41);
-  assert.equal(await page.locator('[data-a1-sim-lab]').count(),18);
-  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),7);
+  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/4\/12 étapes travaillées/);
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),4);
+  assert.equal(await page.locator('[data-a1-sim-unit]').count(),86);
+  assert.equal(await page.locator('[data-a1-sim-lab]').count(),38);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),16);
   assert.match(await page.locator('main').textContent(),/1\. Champ préindividuel et métastable/);
   await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
@@ -10250,6 +10250,37 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await simAgenda.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-sim-agenda-'+width+'.png'});
       await simTrans.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-sim-transduction-'+width+'.png'});
     }
+  }
+
+  // V10.396 : prise de forme et lecture préparatoire du chapitre II.
+  await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-3');
+  const simMold=page.locator('#a1-sim-depth-3');
+  assert.equal(await simMold.locator('[data-a1-sim-unit]').count(),26);
+  assert.match(await simMold.locator('[data-a1-sim-coverage]').textContent(),/Section I approfondie/);
+  await simMold.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simMold.locator('[data-a1-sim-term="Prise de forme (Simondon)"]').click();
+  const physicalGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="3"]');
+  await physicalGloss.waitFor();
+  await physicalGloss.locator('[data-a1-sim-focus="a1-sim-depth-3"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-3');
+  await simMold.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simMold.locator('[data-a1-sim-focus="a1-sim-back-3-work-cc"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-3-work-cc');
+  await page.locator('#a1-sim-back-3-work-cc button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-3');
+  await simMold.locator('[data-a1-sim-focus="a1-sim-depth-4"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-4');
+  const simEnergy=page.locator('#a1-sim-depth-4');
+  assert.equal(await simEnergy.locator('[data-a1-sim-unit]').count(),19);
+  assert.match(await simEnergy.locator('[data-a1-sim-coverage]').textContent(),/Lecture préparatoire documentée/);
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Intensité']['Simondon / Deleuze · confrontation Atlas']&&GLOSS_CONTEXTS['Intensité']['Simondon / Deleuze · technique et énergie']&&GLOSS_CONTEXTS['Prise de forme (Simondon)']['Simondon · individuation physique']));
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await simEnergy.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / énergie / '+width);
+    await simEnergy.scrollIntoViewIfNeeded();
+    await page.screenshot({path:'nietzsche-sim-energy-'+width+'.png'});
   }
 
   await page.setViewportSize({width:1280,height:900});
