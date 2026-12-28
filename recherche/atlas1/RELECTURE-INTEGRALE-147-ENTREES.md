@@ -7,6 +7,8 @@
 - Ajouts : 18 raccords et 8 contextes depuis V10.386 ; comparaisons situées avec Bergson, Foucault, Baudrillard, Nietzsche et Deleuze. Conserver la distinction entre texte d'Artaud, confrontation et reprise deleuzienne, ainsi que l'autonomie du guide historique et d'Atlas 3.
 - Contrôle simulé sur 160 routes, 783 ancres/liens contrôlés, aucune erreur signalée ; 38 dossiers modifiés, aucun changement résiduel. Copie locale exacte vérifiée (FNV-1a 3e632e87). Tests navigateur enrichis pour les parcours, le rhizome, les retours, le glossaire et les quatre largeurs. Chromium local indisponible avant lancement : exécution CI et contrôle visuel de l'interface restent à confirmer. V10.384 fusionnée après 4/4 tests ; V10.385 et V10.386 restent des dépendances en cours de validation.
 
+- V10.386 PR #320 : 4/4 workflows réussis au commit 07676eb866780d7ebc592d2f8376439c5f812bec (navigateur 52258199096), fusion bfe54e4a5357966f102c88c2ac9aa2130df7971e confirmée. PR #321 reciblée sur main.
+
 ## V10.386 — Artaud : clôture de la lecture canonique et supplément mexicain (28 décembre 2026)
 
 - Corpus utilisateur : The Theater and Its Double, trad. Mary Caroline Richards, Grove Press © 1958. Lecture textuelle suivie du canon p. 7–146 imprimées, PDF p. 11–150, sauf p. 14 imprimée (PDF p. 18 : aucune extraction lisible, contrôle par demande d'image non concluant) et séparation du supplément p. 128–132. In Memoriam p. 147 et suivantes de Maurice Saillet hors corpus. Reconstructions pédagogiques françaises non citations de l'édition originale.
@@ -16,6 +18,8 @@
 - Supplément distinct S : La Conquête du Mexique — développement publié en 1950 selon la note de la traductrice, imprimé p. 128–132 (PDF p. 132–136), après l'annonce originale. 4 actes, 16 repères, 7 ateliers, 3 tableaux, 10 contextes, 7 raccords ; ni texte canonique ni représentation historique attestée. Examiner la critique coloniale, les idéalisations, les rapports de forces, les changements d'échelle, les figures, les rythmes et la distinction entre projet dramatique et histoire documentée. Indicateurs et sélecteurs séparés ; lien autonome depuis la carte-mère, retour et raccords vérifiés.
 - Total canon + supplément : 401 repères, 154 ateliers, 74 tableaux, 223 contextes sur 74 notions, 37 nouvelles définitions, 189 raccords vers 27 dossiers, 439 ancres. Contrôle simulé : 160 routes sans erreur, 22 enrichies, aucune régression du rendu historique isolé, aucun doublon ni cible manquante, contextes et plages sources vérifiés (supplément sans lacune). Simulation sans parcours DOM réel ; tests navigateur étendus au canon complet, aux retours glossaire/dossiers et au supplément, captures à 390/1280. Inspection visuelle exhaustive des captures et du PDF non acquise.
 - Suite : validation GitHub, harmonisation transversale finale des dossiers Auteur / Œuvres / Routes / Interludes / Glossaire / Rhizome, avant clôture éditoriale ; ne pas assimiler cette clôture de lecture au contrôle visuel final.
+- V10.385 PR #319 : 4/4 workflows réussis au commit 4efd18f087b8e79b7c80ab8a5e8c43dc3330d4b6 (navigateur 52253549165), fusion 07503755c18d4598ec14bd28ee10dc5ad128ca83 confirmée. PR #320 reciblée sur main.
+
 
 ## V10.385 — Artaud : Lettres sur la cruauté, Lettres sur le langage, Second Manifeste (28 décembre 2026)
 
@@ -1780,3 +1784,8 @@ Archive indépendante : Deleuze - Nietzsche Guide.docx, 12 pages, LOCK FINAL, re
 - §§21–22 : 15+9 raccords rédigés en phrases, types de relation et liens historiques conservés. §23 : quatre distinctions supplémentaires du LOCK (nihilisme/pessimisme, perspectivisme/arbitraire, simulacre/copie, grande santé/normalité). §24 index de concepts conservé. §25 : repères Nietzsche et Klossowski explicités, statut des fragments posthumes.
 - Simulation sur la fonction historique : 17 blocs réécrits, toutes sources et transitions d’origine conservées, matrice et nombre de raccords maintenus. Les exemples nouveaux sont des reconstructions pédagogiques ; pas de diagnostic, de morale ou de thèse universelle attribués aux auteurs. La nouvelle version ne remplace pas le fichier historique.
 Statut : première passe éditoriale substantielle de Nietzsche, pas une validation finale. Restent à vérifier : transitions historiques en lecture continue, liens réciproques du registre, exactitude intégrale de la comparaison avec le tableau imprimé (photo partielle), sources primaires, définition de chaque entrée de glossaire et lecture par un novice réel. Nouveau CI navigateur non confirmé à la rédaction ; aucune mise en production Safari vérifiée. Après validation technique, poursuivre Empirisme et subjectivité en reprenant les quatorze moments et le guide originel, sans attendre la collation de toutes les sources indisponibles.
+
+
+### Validation technique — 28 décembre 2026
+
+- V10.384 PR #318 : 4/4 workflows réussis au commit c1c480d6dd0a82543bbbfd4bb798d087592381dc (navigateur 52187927203), fusion 200cfd5d5fadcd7c3f982ac9f8ccd43383632760 confirmée. PR #319 reciblée sur main.
