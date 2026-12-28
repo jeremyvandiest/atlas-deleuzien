@@ -91,3 +91,30 @@ Intégrer la relecture pédagogique au même chantier que la vérification philo
 Pour chaque entrée : vérification distincte (a) fidélité philosophique et documentaire, (b) intelligibilité du texte courant pour un novice, (c) fonctionnement de la carte et des liens et lisibilité mobile. Une simulation ou un score de lisibilité n'est pas un test de compréhension humaine. Faire une lecture à blanc sans glossaire : le lecteur doit pouvoir reformuler le problème, le mécanisme, le résultat et la nécessité de la transition. Noter les passages encore difficiles et préserver les acquis ; ne pas annoncer une validation effective par un lecteur humain sans retour réel.
 
 Exemple de passage à reprendre : Différence et répétition, §13–14, intensité/individuation. Introduire par une disparité concrète (eau plus chaude d'un côté, plus froide de l'autre ; la différence rend possible un transfert qui tend à réduire cette différence). Introduire ensuite l'intensité comme condition génétique chez Deleuze, distinguer la portée ontologique de l'exemple physique, puis expliquer le passage du champ de potentiels à l'individuation. Ne pas assimiler l'intensité à la simple quantité d'émotion ni toute individuation à un transfert de chaleur. Exemple éditorial proposé, pas une citation ni une réécriture déjà intégrée.
+
+## Étalon V11 — Le Bergsonisme, Atlas 0 V11.08 (29 décembre 2026)
+
+Jérémy a validé par sa lecture le prototype V11.08 du Bergsonisme comme étalon éditorial d'Atlas 1. Les observations ci-dessous précisent et, en cas de contradiction, priment sur les anciens canevas de cette charte. L'éventuelle transposition à Atlas 2 et 3 doit respecter leurs objets propres ; elle n'est pas une décision de rénovation intégrale immédiate.
+
+### Deux formes de travail complémentaires, une seule pensée
+
+La lecture suivie fait apparaître le mouvement de l'œuvre : naissance d'un problème, invention de concepts, nécessité de l'enchaînement, conséquences philosophiques. Les exemples filés font éprouver les distinctions sans tenir lieu de démonstration. Le commentaire approfondi prolonge réellement cette lecture, au lieu de recommencer l'introduction dans un lexique plus difficile.
+
+L'appareil synoptique et référentiel (carte-mère, matrices de travail, glossaire contextualisé, passages et références, exercices, concordances) rend explicites les opérations, les conditions, les étapes et les différences que la lecture suivie permet de comprendre. Les deux formes ne sont pas à fusionner ni à opposer comme deux versions concurrentes de l'œuvre. Un recouvrement pertinent est possible : une matrice peut formaliser un raisonnement expliqué en prose, mais elle ne doit pas être un résumé artificiel qui n'apporte aucun autre pouvoir de lecture. Les références sont attachées aux passages sans interrompre inutilement la continuité du commentaire.
+
+Comprendre, approfondir et mettre en relation sont trois exigences internes au processus de rédaction, et non trois rubriques obligatoires, formules à répéter ou phrases de liaison à ajouter mécaniquement. Un rapport à un autre auteur ou à une autre œuvre doit indiquer ce que le rapprochement fait comprendre, ce qui est repris, déplacé ou irréductible. Les confrontations longues restent en annexe, sauf si elles sont nécessaires à la compréhension du raisonnement au moment où il se déploie.
+
+### Ce que l'étalon impose, et ce qu'il n'impose pas
+
+- Une œuvre doit être intelligible dans son ensemble, mais aussi dans les mécanismes singuliers de chaque chapitre ; le lecteur novice n'a pas à sacrifier la précision pour accéder au texte.
+- La carte-mère et les matrices doivent donner une vue opératoire et synoptique du mouvement réel, plutôt qu'une succession de thèmes. Pour Le Bergsonisme : trois règles et deux compléments, dualisme méthodique, monisme, dualisme engendré ; parcours d'actualisation du souvenir ; bifurcations et distinction du possible et du virtuel.
+- L'exemple, la thèse philosophique, la relecture deleuzienne, le résultat scientifique, la reconstruction éditoriale et l'état de vérification des sources doivent rester distincts. Aucune analogie ne suffit à démontrer une thèse et aucun commentaire ne vaut collation intégrale des textes primaires.
+- Le glossaire doit être concordant avec la prose, les tableaux, les œuvres d'origine et les autres régimes du concept ; il ne substitue pas une définition globale à une difficulté philosophique située.
+- L'interface doit laisser lire, non multiplier les injonctions : titres porteurs des actions, volets de profondeur et annexes disponibles sans interruption du texte courant, orientation claire, lisibilité mobile et navigation de retour. Les structures sont adaptables aux œuvres, non un gabarit à copier systématiquement.
+
+### Deux points de concordance à traiter lors de la prochaine passe ciblée
+
+1. Dans Le Bergsonisme, la carte-mère intitule encore son tableau « Les cinq règles de l'intuition », et un tableau de chapitre parle de « Cinq règles ». Leurs lignes distinguent pourtant Règle 1, Complément 1, Règle 2, Complément 2, Règle 3, comme le commentaire. Harmoniser les titres en « L'intuition : trois règles et deux compléments », sans modifier les cinq lignes et leurs références.
+2. « Percept pur » et « perception pure » : le glossaire local les distingue déjà ; expliciter leur rapport sans les traiter comme des synonymes. La perception pure est la limite de droit de l'analyse de la perception dans Matière et mémoire I ; « percept pur » est actuellement employé dans le dossier comme terme méthodologique de dégagement d'une tendance au-delà du mixte. Vérifier la formulation et le statut textuel exact de ce dernier dans les passages de Deleuze avant d'en faire une équivalence, et distinguer l'usage esthétique du percept dans Qu'est-ce que la philosophie ?.
+
+Ces points sont des retouches de concordance, non un motif pour rouvrir l'architecture validée. La V11.08 demeure le dossier étalon ; les travaux sur les autres dossiers d'Atlas 1 devront être évalués par lecture, fidélité conceptuelle et concordance des supports, pas par simple conformité de mise en page.
