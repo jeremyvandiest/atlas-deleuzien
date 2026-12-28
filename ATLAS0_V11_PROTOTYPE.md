@@ -1,4 +1,4 @@
-# Atlas 0 — laboratoire V11, prototype 0.3
+# Atlas 0 — laboratoire V11, prototype 0.4
 
 Le démonstrateur s'ouvre depuis la quatrième porte de l'accueil et le menu, ou par `#/atlas0/work-bergson`. La porte d’accueil ouvre le laboratoire ; le lien direct ouvre Le Bergsonisme. Les six catégories servent à essayer la grammaire commune avec les vrais catalogues d'Atlas 1. Les autres dossiers sont des rendus expérimentaux génériques, non des rénovations V11 individuellement validées.
 
@@ -26,3 +26,8 @@ Le test navigateur dédié vérifie les passages et cellules conservés, les int
 - Le Parcours de lecture du Bergsonisme rassemble, dans cet ordre, la carte-mère, les cinq chapitres, les transformations, le glossaire, les huit œuvres originales de Henri Bergson et les raccords. Les titres des lignes de la carte-mère portent les renvois ; le titre des sections porte le contrôle des volets. Les huit œuvres de Bergson sont présentées comme des entrées bibliographiques distinctes.
 - Les confrontations, lectures croisées, raccords et transformations d’autres œuvres restent en annexes refermables, hors du sommaire. Les textes sources, tous les tableaux et les destinations des renvois sont conservés. Les œuvres originales et les cinq chapitres restent au centre.
 - Direction artistique précisée par Jérémy en 0.3 : conserver le bleu et l’or, avec papier ivoire, encre bleu nuit, filets d’or et surfaces claires. Éviter les grands aplats bleus, en particulier les anciens encadrés de lecture, sans supprimer les accents de couleur. Garder la barre dorée de progression. Cette déclinaison reste expérimentale dans Atlas 0, sans imposer de changement à Atlas 1.
+
+## Révision 0.4 — lecture et lisibilité
+
+- Encre proche du noir, titres et texte sans bleu ; bleu réservé aux commandes de navigation, or aux accents et à la barre de progression. Les titres des volets restent les commandes, sans cadre de focus sur les sections atteintes par un saut interne.
+- Le guide général (§4 à §7) synthétise les mécanismes ; les cinq chapitres distincts conservent leurs 78 repères critiques/argumentatifs et 30 ateliers (16/6, 14/6, 20/7, 12/5, 16/6). Le parcours indique cette distinction, chaque aperçu précise les repères et ateliers, et l’arrivée sur un chapitre ouvre le volet de lecture détaillée, sans ouvrir tous les sous-volets. Des renvois explicites relient les chapitres à la synthèse. Aucun contenu ni chapitre n’est supprimé.
