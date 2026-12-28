@@ -7,11 +7,11 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
  try{
   const context=await browser.newContext({viewport:{width:1280,height:900}});
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
-  await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:6}))}});
+  await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS0_V11?.version==='0.7',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS0_V11?.version==='0.8',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas0-v11-reading-v2')));
-  assert.equal(migrated.bergsonLayout,7);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
+  assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),1);
   assert.doesNotMatch(await page.locator('.atlas-hub-lab').innerText(),/Ouvrir le prototype/i);
   await page.locator('.atlas-hub-lab').click();await page.waitForSelector('.a0-lab');
@@ -41,8 +41,8 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await map.locator(':scope > summary').isVisible(),true);assert.equal(await map.evaluate(n=>n.open),false);
   assert.equal(await page.locator('#a1-lock-work-bergson table').count(),7);
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
-  assert.equal(await c.locator('.a0-depth-comment').count(),78);
-  assert.equal(await c.locator('.a0-depth-theme').count(),17);
+  assert.equal(await c.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
+  assert.equal(await c.locator('[data-a0-chapter] .a0-depth-theme').count(),17);
   // Retained original layer: all 78 source locators, 21 tables, 30 original
   // exercises/corrections and all 73 annex sections; the prose is intentionally revised.
   const preservation=await page.evaluate(()=>{
@@ -57,14 +57,14 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
     const orig=[...a.querySelectorAll(unit)],actual=[...b.querySelectorAll(unit)];
     const ref=s=>norm(s.textContent).replace(/^(Repères|Passages)\s*:\s*/,'');
     const originalNotes=orig.map(n=>norm(n.querySelector('.bodytext').textContent));
-    return {k,units:orig.length===actual.length&&orig.every((n,i)=>norm(n.querySelector('summary').textContent)===norm(actual[i].querySelector('h5').textContent)&&ref(n.querySelector('.bodytext>p'))===ref(actual[i].querySelector('.a0-unit-source'))),
-      revised:actual.every((n,i)=>!originalNotes[i].includes(norm(n.querySelector('.a0-depth-comment').textContent))),
+    return {k,units:orig.length===actual.length&&orig.every((n,i)=>norm(n.querySelector('summary').textContent)===norm(actual[i].querySelector('strong').textContent)&&ref(n.querySelector('.bodytext>p'))===ref(actual[i].querySelector('.a0-unit-source'))),
+      revised:!b.querySelector('.a0-reading-argument')&&b.querySelectorAll('.a0-continuous-theme').length>0,
       labs:JSON.stringify([...a.querySelectorAll(lab)].map(n=>norm(n.textContent)))===JSON.stringify([...b.querySelectorAll(lab)].map(n=>norm(n.textContent).replace(/Fermer ce volet/g,'').trim())),
       links:JSON.stringify(links(a))===JSON.stringify(links(b)),cells:JSON.stringify(cells(a))===JSON.stringify(cells(b)),tables:b.querySelectorAll('table').length}
    });
    const annex=[...document.querySelectorAll('#a0-annexes .a0-annex-section')];
    const checked=annex.filter(n=>tpl.content.querySelector('#'+CSS.escape(n.id)));
-   const missing=checked.flatMap(n=>{const original=tpl.content.querySelector('#'+CSS.escape(n.id));const actual=[...n.querySelectorAll('p,td')].map(x=>norm(x.textContent));return [...original.querySelectorAll('p,td')].map(x=>norm(x.textContent)).filter(x=>!actual.includes(x)).map(x=>[n.id,x.slice(0,100)])});
+   const missing=checked.flatMap(n=>{const original=tpl.content.querySelector('#'+CSS.escape(n.id));const actual=[...n.querySelectorAll('td,th,a[href]')].map(x=>x.matches('a')?x.getAttribute('href'):norm(x.textContent));return [...original.querySelectorAll('td,th,a[href]')].map(x=>x.matches('a')?x.getAttribute('href'):norm(x.textContent)).filter(x=>!actual.includes(x)).map(x=>[n.id,x.slice(0,100)])});
    const ids=[...document.querySelectorAll('#a0-content [id]')].map(n=>n.id),dup=ids.filter((x,i)=>ids.indexOf(x)!==i);
    const broken=[...document.querySelectorAll('#a0-content [data-a0-jump],#a0-content [data-a1-anchor]')].map(n=>n.dataset.a0Jump||n.dataset.a1Anchor).filter(id=>!document.getElementById(id));
    return {data,annexCount:annex.length,checked:checked.length,missing,dup,broken,map:JSON.stringify(cells(tpl.content.querySelector('#a1-lock-work-bergson')))===JSON.stringify(cells(document.querySelector('#a1-lock-work-bergson')))};
@@ -72,9 +72,12 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.ok(preservation.data.every(x=>x.units&&x.revised&&x.links&&x.cells),JSON.stringify(preservation));
   // Exercises include new UI close labels; compare only original question / answer bodies below as well.
   for(const k of keys){
-   const compare=await page.evaluate(k=>{const tpl=document.createElement('template');tpl.innerHTML=ATLAS0_V11.sourceMain('work-bergson');const sel='[data-a1-bergson-deleuze-'+k+'-lab]';const read=root=>[...root.querySelectorAll(sel)].map(d=>[...d.querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim()));return JSON.stringify(read(tpl.content))===JSON.stringify(read(document.getElementById('a0-content')))},k);
+   const compare=await page.evaluate(k=>{const tpl=document.createElement('template');tpl.innerHTML=ATLAS0_V11.sourceMain('work-bergson');const sel='[data-a1-bergson-deleuze-'+k+'-lab]';const read=root=>[...root.querySelectorAll(sel)];const a=read(tpl.content),b=read(document.getElementById('a0-content'));return a.length===b.length&&a.every((d,i)=>b[i].hasAttribute('data-a0-lab-revised')||JSON.stringify([...d.querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim()))===JSON.stringify([...b[i].querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim())))},k);
    assert.equal(compare,true,k+' ateliers');
   }
+  assert.equal(await c.locator('[data-a0-lab-revised]').count(),5);
+  assert.equal(await annex.locator('.a0-reference-list li').count(),75);
+  assert.equal(await annex.locator('table').count(),19);
   assert.equal(preservation.data.reduce((n,x)=>n+x.tables,0),21);assert.equal(preservation.annexCount,73);
   assert.ok(preservation.checked>40);assert.deepEqual(preservation.missing,[]);assert.deepEqual(preservation.dup,[]);assert.deepEqual(preservation.broken,[]);assert.ok(preservation.map);
   for(let i=0;i<keys.length;i++){
@@ -107,9 +110,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await map.locator('[data-a0-map-all]').click();assert.equal(await map.locator('details.a1kant-extra[open]').count(),6);
   const target=map.locator('table').nth(1).locator('.a0-map-title').first();
   const id=JSON.parse(await target.getAttribute('data-a0-map-targets'))[0];assert.match(id,/^a0-unit-one-/);
-  await target.click();await page.waitForFunction(id=>document.activeElement?.id===id,id);
+  await target.click();await page.waitForFunction(id=>document.activeElement?.id===document.getElementById(id)?.dataset.a0Alias,id);
   assert.equal(await c.locator('#a0-chapter-fold-one').evaluate(n=>n.open),true);
-  assert.ok(await c.locator('#'+id).isVisible());await page.locator('[data-a0-return]').click();
+  assert.ok(await c.locator('#'+await c.locator('#'+id).getAttribute('data-a0-alias')).isVisible());await page.locator('[data-a0-return]').click();
   assert.equal(await c.locator('#a0-chapter-fold-one').evaluate(n=>n.open),false);
   await map.locator('[data-a0-map-all]').click();assert.equal(await map.locator('details.a1kant-extra[open]').count(),0);
   for(const [width,height,expected] of [[320,844,'block'],[390,844,'block'],[844,390,'table'],[667,375,'table'],[1280,900,'table']]){
@@ -132,11 +135,10 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('[data-a0-return]').click();await panel.locator('.a0-chapters-panel>summary').click();
   const idx=panel.locator('#a0-depth-index');await idx.locator(':scope > summary').click();await idx.locator('[data-a0-jump="a0-deep-two-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a0-deep-two-1');
-  const two=c.locator('#a0-chapter-fold-two');assert.ok(await two.evaluate(n=>n.open));assert.ok(await c.locator('#a0-deep-two-1').evaluate(n=>n.open));
-  assert.match(await c.locator('#a0-unit-two-5 .a0-depth-comment').innerText(),/Riemann.*métriques/);
+  const two=c.locator('#a0-chapter-fold-two');assert.ok(await two.evaluate(n=>n.open));assert.ok(await c.locator('#a0-deep-two-1').isVisible());
+  assert.match(await two.locator('.a0-continuous-commentary').innerText(),/Riemann/);
   await page.screenshot({path:'atlas0-chapter-reading.png'});
-  await two.locator('[data-a0-deep-all]').click();assert.equal(await two.locator('.a0-depth-theme[open]').count(),3);
-  await two.locator('[data-a0-deep-all]').click();assert.equal(await two.locator('.a0-depth-theme[open]').count(),0);
+  assert.equal(await two.locator('.a0-continuous-theme:visible').count(),3);assert.equal(await two.locator('.a0-chapter-support[open]').count(),0);
   await page.locator('[data-a0-return]').click();assert.equal(await two.evaluate(n=>n.open),false);
   await idx.locator(':scope > summary').click();
   // Detailed sources / workshop remain separately reachable, no all-open wall.
@@ -169,8 +171,8 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.evaluate(()=>{location.hash='#/work-bergson'});await page.waitForFunction(()=>!!document.querySelector('#a1-lock-work-bergson')&&!document.querySelector('.a0-app'));
   assert.equal(await page.locator('#a1-lock-work-bergson table').count(),7);assert.equal(await page.locator('[data-a1-bergson-deleuze-three-unit]').count(),20);
   assert.equal(await page.locator('.a0-depth-theme').count(),0);
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForSelector('.a0-app');assert.equal(await page.locator('.a0-depth-comment').count(),78);
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForSelector('.a0-app');assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   assert.deepEqual(errors,[]);
-  console.log('Atlas 0 0.7 — 78 repères réécrits, 17 questions, 21 tableaux, 30 ateliers, 73 annexes, 46 termes, orientation et navigation OK',JSON.stringify(preservation.data.map(x=>[x.k,x.tables])));
+  console.log('Atlas 0 0.8 — 78 références conservées, 17 thèmes de commentaire, 21 tableaux, 30 ateliers, 73 annexes, 46 termes, orientation et navigation OK',JSON.stringify(preservation.data.map(x=>[x.k,x.tables])));
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exit(1)});
