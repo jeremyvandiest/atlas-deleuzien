@@ -9,6 +9,8 @@
 - Supplément distinct S : La Conquête du Mexique — développement publié en 1950 selon la note de la traductrice, imprimé p. 128–132 (PDF p. 132–136), après l'annonce originale. 4 actes, 16 repères, 7 ateliers, 3 tableaux, 10 contextes, 7 raccords ; ni texte canonique ni représentation historique attestée. Examiner la critique coloniale, les idéalisations, les rapports de forces, les changements d'échelle, les figures, les rythmes et la distinction entre projet dramatique et histoire documentée. Indicateurs et sélecteurs séparés ; lien autonome depuis la carte-mère, retour et raccords vérifiés.
 - Total canon + supplément : 401 repères, 154 ateliers, 74 tableaux, 223 contextes sur 74 notions, 37 nouvelles définitions, 189 raccords vers 27 dossiers, 439 ancres. Contrôle simulé : 160 routes sans erreur, 22 enrichies, aucune régression du rendu historique isolé, aucun doublon ni cible manquante, contextes et plages sources vérifiés (supplément sans lacune). Simulation sans parcours DOM réel ; tests navigateur étendus au canon complet, aux retours glossaire/dossiers et au supplément, captures à 390/1280. Inspection visuelle exhaustive des captures et du PDF non acquise.
 - Suite : validation GitHub, harmonisation transversale finale des dossiers Auteur / Œuvres / Routes / Interludes / Glossaire / Rhizome, avant clôture éditoriale ; ne pas assimiler cette clôture de lecture au contrôle visuel final.
+- V10.385 PR #319 : 4/4 workflows réussis au commit 4efd18f087b8e79b7c80ab8a5e8c43dc3330d4b6 (navigateur 52253549165), fusion 07503755c18d4598ec14bd28ee10dc5ad128ca83 confirmée. PR #320 reciblée sur main.
+
 
 ## V10.385 — Artaud : Lettres sur la cruauté, Lettres sur le langage, Second Manifeste (28 décembre 2026)
 
@@ -1778,4 +1780,3 @@ Statut : première passe éditoriale substantielle de Nietzsche, pas une validat
 ### Validation technique — 28 décembre 2026
 
 - V10.384 PR #318 : 4/4 workflows réussis au commit c1c480d6dd0a82543bbbfd4bb798d087592381dc (navigateur 52187927203), fusion 200cfd5d5fadcd7c3f982ac9f8ccd43383632760 confirmée. PR #319 reciblée sur main.
-- V10.385 PR #319 : 4/4 workflows réussis au commit 4efd18f087b8e79b7c80ab8a5e8c43dc3330d4b6 (navigateur 52253549165), fusion 07503755c18d4598ec14bd28ee10dc5ad128ca83 confirmée. PR #320 reciblée sur main.
