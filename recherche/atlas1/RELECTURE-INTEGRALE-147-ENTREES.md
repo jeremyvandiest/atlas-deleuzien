@@ -12,6 +12,8 @@
 
 - Consolidation de validation (28 décembre 2026) : les quatre registres candidats V10.391–394 ont reçu à l’identique les notes historiques présentes en V10.390. Les comparaisons GitHub confirment que main n’a changé que ce registre depuis l’ancêtre commun da729a4a56552fd09e5474538740c2129c3d62d8 ; la branche finale n’ajoute que les quatre fichiers attendus. PR #328 préparée pour validation cumulée sur main (V10.390–394), comme lors de Royaumont #300. Ne fermer les PR intermédiaires qu’après 4/4 et fusion du candidat complet ; aucune fusion anticipée.
 
+- V10.390 PR #324 : 4/4 workflows réussis au commit 99f8841a022b4e01c9cefd51e781d8a1181e5f32 (navigateur 52271163032), fusion confirmée 109868c4e230e8374282a9f0a7b106d17ec61082. Le dossier Marx est désormais intégré à main. PR #328 cible main et concentre la validation des quatre étapes candidates V10.391–394 (Stoïciens) ; les PR #325–327 sont conservées jusqu’à validation de #328. Cette mise à jour documentaire déclenche la nouvelle CI sur le candidat complet.
+
 ## V10.393 — Les Stoïciens : éthique, actions, passions et lectures romaines (28 décembre 2026)
 
 - V10.389 PR #323 : 4/4 workflows réussis au commit 75067a03e91631ce683162095887ab192703c3f7 (navigateur 52268341854), fusion 453855faa2f24decdf4c76f993ad855b39e159a8 confirmée. V10.393 part du commit candidat V10.392 180f9a5cf85c9ff02c65dc63226326abcad8e64b ; PR #324–326 restent des dépendances de publication.
@@ -1757,7 +1759,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Gabriel Tarde | `author-tarde` | À relire ; acquis historiques conservés |
 | Salomon Maïmon | `author-maimon` | À relire ; acquis historiques conservés |
 | Albert Lautman | `author-lautman` | À relire ; acquis historiques conservés |
-| Karl Marx | `author-marx` | V10.390 candidate : 12/12 étapes, 173 repères, 63 ateliers, 22 tableaux, 104 contextes ; lecture du Livre I et sélection II–III, synthèse Deleuze–Guattari. Validation/fusion encore à confirmer (PR #324 et #328). |
+| Karl Marx | `author-marx` | V10.390 fusionnée (PR #324, 4/4) : 12/12 étapes, 173 repères, 63 ateliers, 22 tableaux, 104 contextes ; lecture du Livre I et sélection II–III, synthèse Deleuze–Guattari et six dimensions. Non lecture exhaustive des trois livres. |
 | Baruch Spinoza | `author-spinoza` | V10.152 fusionnée (PR #92) : corpus original et harmonisation transversale. |
 | Pierre Clastres | `author-clastres` | À relire ; acquis historiques conservés |
 | Louis Hjelmslev | `author-hjelmslev` | À relire ; acquis historiques conservés |
