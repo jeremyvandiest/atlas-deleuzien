@@ -10,6 +10,8 @@
 - Contrôle simulé (sans DOM/auto-liage) : 160 routes, aucune erreur, 385 destinations vérifiées, 39 sorties attendues modifiées, 74 notions avec retours, rendu historique préservé après retrait des ajouts. Comparaison exacte V10.393 -> V10.394 : 2 122 définitions et 3 236 contextes préexistants inchangés. Syntaxe JS et test vérifiées ; contrôles navigateur CI et captures à confirmer. Tentative Chromium locale bloquée par l’absence du binaire réel /usr/lib/chromium/chromium ; pas de validation visuelle prétendue.
 - Clôture de la carte pédagogique des Stoïciens, non du corpus antique exhaustif. Prochain geste : confirmer la chaîne des fusions et vérifier la publication effective ainsi que le contrôle visuel avant de déclarer la clôture technique.
 
+- Consolidation de validation (28 décembre 2026) : les quatre registres candidats V10.391–394 ont reçu à l’identique les notes historiques présentes en V10.390. Les comparaisons GitHub confirment que main n’a changé que ce registre depuis l’ancêtre commun da729a4a56552fd09e5474538740c2129c3d62d8 ; la branche finale n’ajoute que les quatre fichiers attendus. PR #328 préparée pour validation cumulée sur main (V10.390–394), comme lors de Royaumont #300. Ne fermer les PR intermédiaires qu’après 4/4 et fusion du candidat complet ; aucune fusion anticipée.
+
 ## V10.393 — Les Stoïciens : éthique, actions, passions et lectures romaines (28 décembre 2026)
 
 - V10.389 PR #323 : 4/4 workflows réussis au commit 75067a03e91631ce683162095887ab192703c3f7 (navigateur 52268341854), fusion 453855faa2f24decdf4c76f993ad855b39e159a8 confirmée. V10.393 part du commit candidat V10.392 180f9a5cf85c9ff02c65dc63226326abcad8e64b ; PR #324–326 restent des dépendances de publication.
@@ -1690,14 +1692,14 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 
 | Entrée | Route | État de la nouvelle relecture |
 |---|---|---|
-| Le Théâtre et son Double | `work-artaud-theatre` | Guide historique substantiel conservé (travaux Atlas 3 distincts) ; nouvelle lecture systématique Atlas 1 à vérifier/planifier. |
+| Le Théâtre et son Double | `work-artaud-theatre` | V10.387 fusionnée (PR #321, 4/4) : préface et 13 chapitres, 385 repères, 147 ateliers, 71 tableaux ; supplément mexicain distinct, 16 repères ; harmonisation, guide historique et Atlas 3 préservés. |
 | Empirisme et subjectivité | `work-es` | V10.94 fusionnée (PR #31) : carte-mère des 14 moments et révision éditoriale transversale ; contrôle documentaire et compréhension réelle à distinguer. |
 | Nietzsche et la philosophie | `work-nietzsche` | V10.92 fusionnée (PR #29) : passe éditoriale transversale et collation du LOCK ; réserves documentaires/lecture novice conservées. |
 | La philosophie critique de Kant | `work-kant` | V10.95 fusionnée (PR #32) : carte-mère complète et première passe transversale ; collation intégrale à distinguer. |
 | Proust et les signes | `work-proust` | V10.245 intégrée avec correctif V10.246 (PR #181 fusionnée, 4/4) : 15/15 unités, 287 repères et harmonisation ; guide historique intact. |
 | Le Bergsonisme | `work-bergson` | V10.205 fusionnée (PR #145) : audit transversal, accès au corpus original et confrontations des cinq chapitres du Bergsonisme (V10.197–200 et contrepoint V10.196) ; distinguer corpus de Bergson et commentaire de Deleuze. |
 | Présentation de Sacher-Masoch | `work-masoch` | Guide LOCK préservé ; V10.355 fusionnée, 12/12 ensembles, 350 repères, 135 ateliers, 59 tableaux de chapitre, audit PDF 113/113 pages et 20 contrôles visuels ciblés. |
-| Cahiers de Royaumont — Nietzsche | `work-royaumont` | Guide historique/LOCK préservés ; V10.366 : 24/24 ensembles approfondis, 742 repères, 285 ateliers, 137 tableaux, 510 contextes ; contrôle visuel ciblé 98 pages ; discussion Beaufret et conclusions de Deleuze. Rédaction complète, CI et fusion à confirmer. |
+| Cahiers de Royaumont — Nietzsche | `work-royaumont` | V10.366 fusionnée (PR #300, 4/4) : 24/24 ensembles, 742 repères, 285 ateliers, 137 tableaux, 510 contextes ; contrôle visuel ciblé, guide historique/LOCK préservés ; collation intégrale non certifiée. |
 | Spinoza selon Deleuze | `work-spinoza` | V10.152 fusionnée (PR #92) : harmonisation transversale du corpus de Spinoza et confrontation à Deleuze (V10.151) ; distinguer les textes et commentaires. |
 | Différence et répétition | `work-dr` | V10.213 fusionnée (PR #154) : harmonisation des repères, ateliers et raccords ; réserves documentaires/lecture novice conservées. |
 | Logique du sens | `work-lds` | V10.237 fusionnée (PR #176) : 34 séries et 5 appendices approfondis, harmonisation éditoriale ; réserves conservées. |
@@ -1706,13 +1708,13 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Kafka. Pour une littérature mineure | `work-kafka` | V10.276 fusionnée (PR #211, 4/4) : les neuf chapitres approfondis, harmonisation transversale et carte LOCK préservée. |
 | Mille Plateaux | `work-mp` | V10.292 fusionnée (PR #226, 4/4) : 15/15, harmonisation, 806 repères ; réserves documentaires et lecture réelle conservées. |
 | Francis Bacon. Logique de la sensation | `work-bacon` | V10.295 fusionnée (PR #229, 4/4) : 17/17 chapitres, 139 repères, 44 ateliers, 17 tableaux ; six parcours et dix distinctions transversales ; collation intégrale à confirmer. |
-| Simulacres et simulation | `work-baudrillard` | V10.373 candidate : 6/26 ensembles de lecture suivie ; 84 repères, 39 ateliers, 15 tableaux ; guide historique des 18 chapitres conservé. |
+| Simulacres et simulation | `work-baudrillard` | V10.381 fusionnée (PR #315, 4/4) : 26/26 ensembles, 555 repères, 228 ateliers, 116 tableaux, 261 raccords, 133 notions ; guide historique des 18 chapitres conservé. |
 | Cinéma | `work-cinema` | V10.303 fusionnée (PR #237, 4/4) : 22/22 chapitres, 404 repères ; synthèse et harmonisation ciblée. |
 | Foucault | `work-foucault` | V10.309 fusionnée (PR #243, 4/4) : 6/6 ensembles approfondis, 229 repères et synthèse des axes ; guide historique préservé. |
 | Le Pli. Leibniz et le Baroque | `work-pli` | V10.319 fusionnée (PR #253, 4/4) : 9/9 chapitres, 538 repères et harmonisation des six dimensions ; guide LOCK préservé. |
 | Qu’est-ce que la philosophie ? | `work-qlp` | V10.329 fusionnée (PR #263, 4/4) : 9/9 ensembles, 794 repères, 162 ateliers, 95 tableaux ; harmonisation, 105 dossiers reliés ; collation visuelle exhaustive non achevée. |
-| L’Épuisé | `work-epuise` | V10.349 : 8/8 ensembles, 211 repères, 21/21 pages du corps de la traduction annotées, synthèse transversale et audit documentaire ; guide historique préservé. Fusion et collation française à confirmer. |
-| Critique et clinique | `work-cc` | V10.343 fusionnée (PR #277, 4/4) ; V10.344 PR #278 en validation ; V10.345 candidate d’audit : 18/18 ensembles, 207/207 pages, 993 repères, 348 ateliers, 156 tableaux, 819 raccords, 742 contextes, 5 parcours transversaux et 7 distinctions ; 160 routes simulées ; CI et collation mot à mot à confirmer. |
+| L’Épuisé | `work-epuise` | V10.349 fusionnée (PR #283, 4/4) : 8/8 ensembles, 211 repères, 21/21 pages du corps de la traduction annotées, synthèse transversale et audit documentaire ; collation française à confirmer. |
+| Critique et clinique | `work-cc` | V10.345 fusionnée (PR #279, 4/4) : 18/18 ensembles, 207/207 pages du corps de l’œuvre, 993 repères, 348 ateliers, 156 tableaux, 819 raccords, 742 contextes ; collation mot à mot à confirmer. |
 
 ## Auteurs (107)
 
@@ -1732,7 +1734,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Jean-Luc Godard | `author-godard` | À relire ; acquis historiques conservés |
 | Dziga Vertov | `author-vertov` | À relire ; acquis historiques conservés |
 | Michel Foucault | `author-foucault` | V10.372 fusionnée (4/4) : harmonisation transversale des lectures de 1969 et 1986 ; périmètre distinct du corpus intégral. |
-| Jean Baudrillard | `author-baudrillard` | À relire ; acquis historiques conservés |
+| Jean Baudrillard | `author-baudrillard` | V10.381 fusionnée (PR #315, 4/4) : confrontations et harmonisation liées à Simulacres et simulation ; non relecture intégrale du corpus auteur. |
 | G. W. Leibniz | `author-leibniz` | À relire ; acquis historiques conservés |
 | G. W. F. Hegel | `author-hegel` | À relire ; acquis historiques conservés |
 | Arthur Schopenhauer | `author-schopenhauer` | À relire ; acquis historiques conservés |
@@ -1741,7 +1743,7 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Leopold von Sacher-Masoch | `author-masoch` | À relire ; acquis historiques conservés |
 | Marquis de Sade | `author-sade` | À relire ; acquis historiques conservés |
 | Sigmund Freud | `author-freud` | À relire ; acquis historiques conservés |
-| Les Stoïciens | `author-stoiciens` | À relire ; acquis historiques conservés |
+| Les Stoïciens | `author-stoiciens` | V10.394 candidate : 9/9 étapes, 186 repères, 80 ateliers, 31 tableaux, 103 contextes, 80 raccords ; 10 routes/7 interludes, six dimensions. Validation/fusion encore à confirmer (PR #328). |
 | Lewis Carroll | `author-carroll` | À relire ; acquis historiques conservés |
 | Lucrèce | `author-lucrece` | À relire ; acquis historiques conservés |
 | Edmund Husserl | `author-husserl` | À relire ; acquis historiques conservés |
@@ -1755,12 +1757,12 @@ Branche atlas1-relecture-integrale-v10-87. Nietzsche : guide d'application §1�
 | Gabriel Tarde | `author-tarde` | À relire ; acquis historiques conservés |
 | Salomon Maïmon | `author-maimon` | À relire ; acquis historiques conservés |
 | Albert Lautman | `author-lautman` | À relire ; acquis historiques conservés |
-| Karl Marx | `author-marx` | À relire ; acquis historiques conservés |
+| Karl Marx | `author-marx` | V10.390 candidate : 12/12 étapes, 173 repères, 63 ateliers, 22 tableaux, 104 contextes ; lecture du Livre I et sélection II–III, synthèse Deleuze–Guattari. Validation/fusion encore à confirmer (PR #324 et #328). |
 | Baruch Spinoza | `author-spinoza` | V10.152 fusionnée (PR #92) : corpus original et harmonisation transversale. |
 | Pierre Clastres | `author-clastres` | À relire ; acquis historiques conservés |
 | Louis Hjelmslev | `author-hjelmslev` | À relire ; acquis historiques conservés |
 | Félix Guattari | `author-guattari` | À relire ; acquis historiques conservés |
-| Antonin Artaud | `author-artaud` | À relire ; acquis historiques conservés |
+| Antonin Artaud | `author-artaud` | V10.387 fusionnée (PR #321, 4/4) : harmonisation Atlas 1 autour du Théâtre et son Double ; supplément distinct et confrontations, non corpus intégral. |
 | Gilbert Simondon | `author-simondon` | À relire ; acquis historiques conservés |
 | Alfred North Whitehead | `author-whitehead` | À relire ; acquis historiques conservés |
 | Charles S. Peirce | `author-peirce` | À relire ; acquis historiques conservés |
