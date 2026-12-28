@@ -8,7 +8,7 @@ const readStore=()=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catc
 let store=readStore(),activeRoute='',jumpStack=[],lastDetails=null,scrollTimer=0,glossPage=0,pendingJump='';
 if(!Array.isArray(store.trail))store.trail=store.trail?[store.trail]:[];
 // Chapter order changes only in this experimental dossier; old positional bookmarks are incompatible.
-if(store.bergsonLayout!==5){delete store['work-bergson'];store.trail=store.trail.filter(t=>t.route!=='work-bergson');store.bergsonLayout=5;persist()}
+if(store.bergsonLayout!==6){delete store['work-bergson'];store.trail=store.trail.filter(t=>t.route!=='work-bergson');store.bergsonLayout=6;persist()}
 let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
@@ -145,7 +145,7 @@ function decorateDetails(c){
   const close=document.createElement('button');close.type='button';close.className='a0-local-close';close.dataset.a0Close=d.id;close.textContent=d.matches('.a0-inline-chapter')?'Fermer le chapitre':'Fermer ce volet';d.append(close);
  });
  [...c.querySelectorAll('[data-a0-section],.a0-map-shell,.a0-annexes .a0-annex-section')].forEach(section=>{
-  if(section.matches('[data-a0-inline-section],.a0-app[data-a0-route="work-bergson"] #a1-bergson-reader'))return;
+  if(section.matches('[data-a0-inline-section],[data-a0-course-section],.a0-course-archive,.a0-app[data-a0-route="work-bergson"] #a1-bergson-reader'))return;
   const ds=[...section.querySelectorAll('details')].filter(d=>!d.parentElement.closest('details')||d.parentElement.closest('details')===section);
   if(!ds.length)return;
   const h=section.querySelector('h3,h2');if(!h)return;if(!section.id)section.id='a0-section-detail-'+[...c.querySelectorAll('section')].indexOf(section);
@@ -213,6 +213,97 @@ function inlineBergsonChapter(target,guide,key,units,labs){
  const summary=document.createElement('summary');if(key==='four')heading.textContent='Le Bergsonisme IV · une ou plusieurs durées ?';summary.append(heading);const meta=document.createElement('span');meta.className='a0-chapter-meta';meta.textContent=units+' repères argumentatifs · '+labs+' ateliers';summary.append(meta);fold.append(summary);
  while(target.firstChild)fold.append(target.firstChild);target.append(fold);target.dataset.a0InlineSection='';target.id='a0-chapter-'+key;
 }
+/* Lecture principale : reconstruction pédagogique originale, à partir des cinq
+   chapitres et des repères déjà documentés dans Atlas. Les exemples sont les nôtres. */
+const bergsonCourse=[
+ {key:'intro',title:'Avant de commencer — pourquoi lire ce livre ?',html:`
+<p>Imagine que tu veuilles comprendre pourquoi une scène de film fonctionne. Tu peux compter sa durée, mesurer ses plans, relever ce qui s'y passe. Mais même avec toutes ces informations, il te reste une question : comment expliquer ce que cette scène est devenue au cours de sa projection ? Il ne suffit pas d'additionner ses images pour retrouver le mouvement de ton expérience.</p>
+<p>C'est un point d'entrée dans le problème de Bergson. Nos moyens habituels de penser sont extrêmement efficaces pour mesurer, prévoir et agir. Cependant, ils nous conduisent parfois à traiter ce qui change comme si tout était déjà découpé en choses stables. Comment retrouver le changement lui-même ? Et comment comprendre qu'il puisse produire quelque chose de réellement nouveau ?</p>
+<p>Henri Bergson développe ces questions dans plusieurs livres. Gilles Deleuze écrit <i>Le Bergsonisme</i> en 1966 pour reconstruire la logique qui relie ces livres. Il ne fait pas une simple biographie ou un résumé de leurs thèmes. Il essaie de montrer pourquoi une question en appelle une autre, jusqu'à une philosophie de la création.</p>
+<p>Nous allons suivre ce raisonnement dans l'ordre des cinq chapitres. Tu n'as pas besoin de connaître les huit ouvrages de Bergson pour commencer. Les expériences proposées ici sont des exemples pédagogiques ; elles servent à comprendre les problèmes, non à les démontrer toutes seules.</p>`},
+ {key:'one',title:'I. Apprendre à poser le bon problème — l’intuition',html:`
+<h4>Une question peut nous empêcher de comprendre</h4>
+<p>Tu regardes un premier montage. Quelqu'un te dit que la scène manque de tension et qu'il faut la raccourcir. Tu enlèves dix secondes. La scène est plus courte, mais elle n'est pas meilleure. Pourquoi ? Peut-être que sa difficulté ne tient pas à sa longueur. Le spectateur n'a pas compris ce que le personnage risque de perdre.</p>
+<p>Dans le premier cas, tu changes une quantité : plus ou moins de secondes. Dans le second, tu découvres un problème d'une autre nature : la relation entre le personnage et le spectateur. Une réponse précise à la première question ne peut pas résoudre la seconde.</p>
+<p>Deleuze commence à cet endroit. La philosophie n'a pas seulement pour tâche de répondre à des questions toutes faites. Elle doit d'abord examiner la manière dont ces questions ont été construites. Un problème peut être faux, non parce qu'on ignore encore sa réponse, mais parce qu'il nous fait partir d'une mauvaise distinction.</p>
+<h4>Deux façons de construire un faux problème</h4>
+<p>La première consiste à prendre une absence pour une chose. Tu entres dans une salle où tu t'attendais à retrouver quelqu'un. Tu dis qu'il n'y a « rien ». Pourtant, il y a une salle, des objets, des sensations. Ce que tu appelles rien exprime le décalage entre ton attente et ce que tu trouves. Bergson demande si, lorsqu'on pense le néant ou le désordre comme des réalités antérieures au monde, on ne projette pas cette même opération de l'esprit sur la réalité entière.</p>
+<p>La seconde consiste à confondre deux choses qui ne fonctionnent pas de la même façon. Nous l'avons vu avec la durée mesurée d'une scène et sa tension dramatique. Une différence de <b>degré</b> est un changement de quantité dans un même registre. Une différence de <b>nature</b> est une différence dans la manière dont quelque chose existe ou fonctionne. Deux problèmes de nature différente ne se résolvent pas nécessairement avec le même instrument.</p>
+<h4>Comment retrouver ces différences ?</h4>
+<p>Prends la situation très ordinaire où tu reconnais une personne. La lumière arrive à tes yeux, tu perçois un visage, une émotion apparaît, un souvenir se réveille, tu agis. Tout arrive ensemble. Si tu appelles le tout « perception », tu risques de ne plus distinguer ce que fait chacune de ces opérations.</p>
+<p>Bergson propose de distinguer, au sein de cette expérience concrète, les différentes tendances qui la constituent. Il pousse chacune jusqu'à une limite : que serait une perception sans le souvenir qui vient s'y mêler ? Que serait un souvenir indépendamment de son utilisation présente ? Ces limites sont des instruments de pensée, pas deux objets isolés que l'on pourrait trouver tels quels dans une personne. Il faut ensuite comprendre comment les deux tendances se rejoignent dans l'expérience réelle.</p>
+<p>C'est ce travail que Deleuze appelle la méthode de l'<b>intuition</b>. Le mot ne désigne ici ni un pressentiment infaillible ni le rejet de la raison. Il désigne une manière exigeante de poser des problèmes, de séparer ce qui a été confondu et de confronter plusieurs lignes d'expérience pour reconstruire leur relation. L'intelligence et la science restent indispensables ; l'intuition s'interroge sur les limites des découpages qu'elles effectuent.</p>
+<p>Il reste une règle décisive. Pour comprendre un changement, il ne faut pas seulement comparer l'objet avant et après. Il faut le suivre pendant qu'il change. Bergson nous invite donc à formuler les problèmes dans le temps plutôt que de traiter le temps comme un simple cadre extérieur.</p>
+<p>Mais alors, <b>quel est ce temps dans lequel une chose se transforme ?</b> Est-ce uniquement le temps que nous mesurons avec l'horloge ? C'est la difficulté du deuxième chapitre.</p>`},
+ {key:'two',title:'II. Comprendre le changement de l’intérieur — la durée',html:`
+<h4>Le temps mesuré et le temps qui se déroule</h4>
+<p>Écoute mentalement une mélodie : trois ou quatre notes suffisent. Lorsque la dernière note arrive, elle n'est pas entendue comme un son complètement indépendant. Les notes précédentes ne résonnent plus physiquement de la même manière, mais elles donnent à celle-ci sa place dans l'ensemble. Si tu changes l'ordre ou si tu interromps la mélodie au milieu, tu changes ce que tu entends comme mélodie.</p>
+<p>Il serait pourtant parfaitement possible de mesurer ces notes, de les compter et de les inscrire sur une partition. La mesure n'est pas fausse. Mais la partition aligne des éléments que tu peux examiner séparément ; l'écoute les fait intervenir les uns dans les autres au fur et à mesure. Ces opérations n'ont pas la même fonction.</p>
+<p>Bergson appelle <b>durée</b> ce déroulement dans lequel les moments se prolongent les uns dans les autres, de sorte que l'arrivée d'un moment nouveau modifie la qualité de l'ensemble. Ce n'est pas simplement l'impression que le temps passe lentement ou rapidement. C'est le mode de succession même de l'expérience.</p>
+<h4>Pourquoi Deleuze parle-t-il de deux multiplicités ?</h4>
+<p>Il faut maintenant comprendre un mot qui paraît savant : une <b>multiplicité</b> est une manière pour plusieurs éléments de former un ensemble. Pense à cinq mètres de pellicule. Tu peux les diviser en cinq morceaux d'un mètre. Les morceaux peuvent être comptés séparément ; leur métrage total reste le même. C'est une multiplicité numérique.</p>
+<p>À présent, décompose un sentiment complexe, par exemple la joie de rentrer chez toi mêlée à une inquiétude que tu ne savais pas encore formuler. En distinguant l'inquiétude, tu modifies la manière dont tu éprouves la joie. Tu ne fais pas simplement apparaître deux objets qui attendaient déjà, séparés, à l'intérieur du sentiment. La division elle-même change la qualité du sentiment. C'est une multiplicité qualitative.</p>
+<p>La durée appartient à ce second régime. Elle peut être divisée et analysée, mais pas sans changement de nature. Il serait donc inexact de dire qu'elle est absolument indivisible. Ce qui intéresse Deleuze, c'est que la différence n'a pas nécessairement besoin d'opposer deux choses déjà constituées. Une expérience peut devenir autre en se différenciant elle-même.</p>
+<p>Il introduit alors une idée nouvelle : certaines distinctions du sentiment sont réelles avant que tu les aies dégagées sous une forme séparée. Elles ne sont pas encore des parties actuelles, toutes faites. Il emploie le terme <b>virtuel</b> pour penser cette réalité qui n'est pas encore présente sous une forme distincte. Virtuel ne veut donc pas dire imaginaire ou irréel.</p>
+<h4>Est-ce seulement une affaire de conscience ?</h4>
+<p>Regarde le mouvement d'une main. Tu peux représenter sa trajectoire par une série de positions, et les calculer avec une grande précision. Pourtant, saisir une position et saisir le mouvement d'une position vers l'autre sont deux opérations différentes. Bergson ne remet pas en cause l'utilité de la représentation ; il refuse de réduire le mouvement réel à cette représentation.</p>
+<p>Deleuze en tire une question plus ambitieuse. Si le changement appartient aussi aux choses, et non seulement à l'impression qu'un être humain en a, pourquoi enfermer la durée dans notre conscience ? La philosophie de Bergson commence à devenir une question sur le mode d'existence du réel, ce que les philosophes appellent une question <b>ontologique</b>.</p>
+<p>Revenons à la mélodie. La première note n'est plus audible et pourtant la dernière note ne serait pas entendue de la même façon sans elle. Si chaque instant disparaissait absolument à mesure qu'il passait, comment une succession pourrait-elle former une expérience ? <b>Il faut comprendre comment le passé continue de compter dans le présent.</b> Nous arrivons ainsi au troisième chapitre.</p>`},
+ {key:'three',title:'III. Où est le passé quand il n’est plus présent ? — la mémoire',html:`
+<h4>Deux choses que nous appelons mémoire</h4>
+<p>Tu sais monter un film parce que tu as appris des gestes, des raccourcis, des façons de repérer une coupe. Tu n'as pas besoin de revoir mentalement toutes les fois où tu les as appris. Mais tu peux aussi te rappeler un tournage précis, une rencontre, un lieu. Cette fois, c'est un événement particulier de ton passé qui revient sous une forme actuelle.</p>
+<p>Le premier exemple est celui de la mémoire-habitude, inscrite dans nos capacités d'action. Le second permet d'aborder ce que Bergson appelle la mémoire-souvenir. Il existe aussi une fonction plus fondamentale de la mémoire : même lorsque nous ne nous rappelons rien volontairement, les moments précédents se contractent dans notre expérience actuelle. C'est ce qui permettait d'entendre la mélodie du chapitre II comme un ensemble.</p>
+<p>Bergson demande alors : faut-il identifier la mémoire tout entière à ce que notre corps ou notre cerveau est capable d'utiliser dans l'instant ? Pour lui, cela reviendrait encore à confondre deux questions : la conservation du passé et sa mobilisation dans le présent.</p>
+<h4>Le présent, le passé et le souvenir d'un événement</h4>
+<p>Revois mentalement un moment de ton dernier tournage. Ce qui se présente à toi maintenant est une image-souvenir, éventuellement imprécise. Cette image est actuelle : tu la produis en ce moment. Le tournage lui-même n'a pas recommencé. Il faut distinguer l'événement passé et la manière dont tu le fais revenir.</p>
+<p>Deleuze reconstruit ici quatre propositions difficiles de Bergson. Elles deviennent plus claires si nous les prenons une à une.</p>
+<p><b>Le passé n'est pas un présent moins intense.</b> Le présent est engagé dans la perception et l'action en cours. Un événement passé n'agit plus de la même manière. Pour Bergson, cela ne signifie pas qu'il ait cessé d'être. Son mode d'existence a changé. Deleuze parle de l'être du passé.</p>
+<p><b>Le passé ne peut pas attendre la disparition du présent pour se constituer.</b> Si c'était le cas, nous ne pourrions pas expliquer comment ce présent commence à passer. Du point de vue de Bergson, l'instant qui est en train d'arriver se constitue en même temps comme ce qui sera passé. Deleuze appelle cela la contemporanéité du passé et du présent : ce sont deux dimensions de l'événement, et non deux événements identiques qui auraient lieu côte à côte.</p>
+<p><b>Se souvenir signifie d'abord s'orienter vers le passé.</b> Quand tu cherches une scène de ton enfance, tu n'inventes pas progressivement son caractère passé à partir d'images présentes. Tu te places d'emblée dans ce que tu cherches comme passé, avant même que l'image précise revienne. C'est ce geste que Deleuze appelle le saut dans le passé. Il ne s'agit évidemment pas d'un voyage dans le temps.</p>
+<p><b>Le passé entier est impliqué dans chaque nouveau présent, à des niveaux différents.</b> En travaillant, une grande partie de ce que tu as vécu se trouve concentrée dans tes habitudes et tes décisions. Lorsque tu te remémores une époque, tu peux développer des détails qui étaient étrangers à ton activité immédiate. Bergson figure ces degrés de contraction et de détente par un cône. Ce cône n'est pas un espace de rangement où les souvenirs occuperaient des cases. Il représente des manières différentes pour le passé de coexister.</p>
+<h4>Comment un souvenir devient-il utilisable ?</h4>
+<p>Tu ne fais pas entrer ton passé entier dans chacune de tes décisions sous la forme de milliers d'images. Ton besoin présent oriente la recherche du souvenir ; ton attention et ton corps participent à sa mise en forme. Un souvenir qui se précise devient une image, puis peut guider ce que tu fais. Ce passage de la réalité virtuelle du passé à une forme actuelle est une <b>actualisation</b>.</p>
+<p>Nous touchons ici à une thèse métaphysique propre à Bergson, et non à un résultat établi par les neurosciences : le passé pur se conserverait en lui-même, tandis que le cerveau participerait à son utilisation et à son actualisation. La philosophie de la mémoire que Deleuze reconstruit ne permet pas de nier le rôle biologique du cerveau ni de diagnostiquer les troubles de mémoire.</p>
+<p>Nous avons commencé par distinguer le passé et le présent. Nous découvrons maintenant des degrés de contraction qui les mettent en relation. Si cette relation appartient au temps lui-même, et pas seulement à notre psychologie, <b>peut-on penser que les différents rythmes de la nature participent d'un même temps ?</b> C'est le problème du quatrième chapitre.</p>`},
+ {key:'four',title:'IV. Plusieurs rythmes peuvent-ils appartenir à un même temps ?',html:`
+<h4>La coexistence des durées</h4>
+<p>Assieds-toi près d'une fenêtre ouverte. Tu entends le vent, tu sens ta respiration, tu regardes quelqu'un marcher. Ces mouvements ont des rythmes et des qualités distincts. Pourtant tu ne dois pas vivre successivement trois univers isolés pour pouvoir les percevoir ensemble.</p>
+<p>Nous disons très facilement qu'il y a plusieurs temps : celui d'une plante, celui d'un animal, celui d'une journée humaine. Mais parlons-nous de plusieurs réalités temporelles absolument séparées ou de plusieurs façons pour le changement de se produire ? Reprenons ce que nous avons acquis. La durée n'est pas une collection d'instants identiques ; c'est une multiplicité qualitative. Pourquoi voudrait-on alors compter les durées exactement comme on compterait les objets sur une table ?</p>
+<p>Deleuze distingue trois hypothèses qu'il trouve dans les textes de Bergson. On pourrait supposer que les êtres possèdent chacun leur durée ; on pourrait limiter cette pluralité en faisant participer les êtres à la durée d'un tout ; on pourrait enfin penser l'unité d'un Temps. Il ne présente pas simplement ces trois hypothèses comme trois réponses contradictoires. Il cherche comment elles peuvent être réarticulées.</p>
+<p>La solution qu'il reconstruit associe une pluralité de rythmes réels et une unité <i>virtuelle</i> du Temps. Reprends la distinction de la mémoire : plusieurs degrés de contraction et de détente peuvent coexister sans être des pièces séparées. Il devient possible de penser les durées comme des degrés ou des tensions d'un même devenir, sans réduire la diversité des changements à une horloge universelle.</p>
+<h4>Pourquoi le débat avec Einstein intervient-il ?</h4>
+<p>La relativité oblige à distinguer la mesure du temps et les conditions physiques de la simultanéité. Deux observateurs peuvent décrire les événements à l'aide de coordonnées temporelles différentes. Les différences de temps propres mesurées entre des trajectoires distinctes sont des effets physiques, et ne disparaissent pas si l'on adopte une autre philosophie du temps.</p>
+<p>Le problème philosophique qui intéresse Bergson est autre : lorsque plusieurs flux sont pensés ensemble, cette coexistence est-elle réductible au procédé par lequel nous synchronisons des horloges ? Il distingue notamment la simultanéité d'événements établie par une mesure et la coexistence vécue de flux. Deleuze privilégie cette seconde dimension dans sa reconstruction du Temps unique.</p>
+<p>Attention à ne pas confondre ces plans. La thèse de l'unité virtuelle du Temps n'est ni une mesure en physique ni une preuve que les horloges devraient toujours indiquer les mêmes durées. Certaines conclusions de Bergson sur la relativité sont contestées. Nous étudions ici la fonction de ce débat dans l'argument philosophique, sans invalider la relativité.</p>
+<h4>Un seul temps ne veut pas dire que tout est identique</h4>
+<p>On appelle <b>monisme</b> une pensée qui rapporte une pluralité à une réalité fondamentale commune. Deleuze voit dans le bergsonisme un monisme du virtuel : différentes tensions, de la matière jusqu'aux formes de mémoire, peuvent être pensées au sein d'une Nature commune. Cela ne veut pas dire que le monde soit homogène ou que tout obéisse au même rythme.</p>
+<p>Mais cette réponse semble menacer ce que nous avons appris au tout début. Le premier chapitre exigeait de ne pas confondre une différence de nature avec une simple différence de degré. Si la matière, la mémoire et la vie prennent place dans un même ensemble selon des degrés de contraction ou de détente, avons-nous perdu ces différences de nature ?</p>
+<p>Voilà pourquoi le dernier chapitre est nécessaire. Il ne suffit plus de retrouver les différences et de penser leur coexistence. <b>Il faut comprendre comment une réalité commune peut produire des formes qui diffèrent véritablement en nature.</b></p>`},
+ {key:'five',title:'V. Comment quelque chose de réellement nouveau apparaît-il ? — l’élan vital',html:`
+<h4>Une création n'est pas toujours l'exécution d'un plan</h4>
+<p>Suppose que tu cherches la forme d'un film. Tu peux partir d'un scénario déjà arrêté et réaliser les plans prévus. Mais tu peux également découvrir au tournage un geste, un lieu ou une relation inattendue, qui change le problème du film. Le projet qui existait avant cette découverte n'était pas la reproduction miniature du film qui en résultera.</p>
+<p>Les deux situations se distinguent. Dans la première, tu réalises un possible préalablement défini : le plan ressemble déjà à ce que tu comptes obtenir. Dans la seconde, les contraintes, les questions et les tendances du projet sont bien réelles, mais elles ne contiennent pas l'image toute faite du résultat. La solution prend forme en même temps que le problème se transforme.</p>
+<p>Deleuze se sert de cette distinction entre le <b>possible</b> et le <b>virtuel</b> pour comprendre Bergson. Actualiser le virtuel n'est pas donner une existence à une copie qui attendait d'être réalisée. C'est produire une forme déterminée à partir d'un ensemble de relations et de tendances qui ne se confondaient pas avec cette forme. La créativité n'est pas l'absence de toute contrainte ; elle est un mode de transformation de ce qui était déjà réel.</p>
+<h4>Comment le vivant produit-il de la différence ?</h4>
+<p>Le passage à la vie devient alors compréhensible. Des lignées de vivants issues d'une histoire commune ne prennent pas toutes la même direction. Des fonctions distinctes se développent, chacune dans des rapports singuliers à son milieu. Une plante et un animal ne sont pas simplement une quantité plus ou moins grande du même fonctionnement. Leurs manières de persister et d'agir diffèrent.</p>
+<p>Bergson appelle <b>élan vital</b> le mouvement de cette différenciation créatrice. Deleuze insiste sur ce geste : la vie ne se contente pas de répartir entre des espèces des propriétés qui existeraient déjà séparément. Elle se différencie en produisant des lignes divergentes. Les contraintes matérielles comptent, mais Bergson refuse de réduire la nouveauté à l'exécution d'un programme déjà entièrement donné.</p>
+<p>Cette notion appartient à une philosophie historique de l'évolution. Elle ne constitue pas un mécanisme biologique mesurable qui remplacerait les théories scientifiques contemporaines de l'évolution. L'enjeu qui nous occupe est de comprendre comment penser la genèse de différences nouvelles sans supposer qu'elles existent déjà sous leur forme finale.</p>
+<h4>Pourquoi le dernier chapitre résout-il le problème du premier ?</h4>
+<p>Au chapitre I, nous avons appris à séparer ce qui est mélangé : distinguer, par exemple, une perception et les souvenirs qui s'y mêlent. C'était un travail d'analyse. Nous partions d'une expérience déjà constituée.</p>
+<p>Au chapitre V, nous cherchons l'opération inverse. Comment des formes distinctes se constituent-elles ? Comment une multiplicité commune peut-elle produire une diversité irréductible ? Nous ne partons plus de deux éléments actuels pour les séparer. Nous partons d'une unité virtuelle qui se différencie en plusieurs formes actuelles.</p>
+<p>C'est le sens de la formule difficile « dualisme engendré ». Une différence entre deux formes n'est pas forcément le signe de deux principes éternellement séparés. Elle peut être le résultat de leur histoire commune. L'unité du virtuel n'abolit donc pas les différences de nature. Elle en explique philosophiquement la production.</p>
+<h4>Pourquoi Deleuze finit-il par parler de liberté, de morale et de création ?</h4>
+<p>Ce problème vaut aussi pour notre manière d'agir. Dans certaines situations, une excitation appelle une réaction presque automatique. Dans d'autres, tu disposes d'un intervalle pour chercher, hésiter, te rappeler ce que tu as vécu et inventer une réponse. Bergson voit dans l'ouverture de cet intervalle une condition de la liberté : une action peut exprimer une durée personnelle tout entière au lieu d'être la répétition mécanique d'une réaction.</p>
+<p>Les sociétés, elles aussi, ont des façons de se conserver : habitudes, obligations et croyances assurent leur cohésion. Bergson les distingue de l'ouverture morale qui peut déplacer les limites mêmes du groupe. Une émotion créatrice n'est pas simplement une émotion plus forte. Elle peut faire naître de nouvelles manières de voir et d'agir, plutôt que de nous pousser seulement à reproduire ce que nous connaissons.</p>
+<p>C'est dans ce contexte qu'apparaît la figure du mystique. Ce qui intéresse Bergson et Deleuze dans certaines expériences mystiques, c'est l'hypothèse d'une ouverture qui ne reste pas contemplation intérieure mais devient action et création. Ce passage appartient à la philosophie bergsonienne de la morale et de la religion ; le comprendre ne demande pas d'adopter une croyance religieuse.</p>
+<p>Le trajet du livre est accompli. Nous étions partis de la difficulté à poser correctement une question. Nous avons découvert une façon de penser le changement qui ne réduit pas le nouveau à quelque chose de déjà donné. Deleuze retrouve alors chez Bergson une pensée où la différence, le temps et la création sont inséparables.</p>`},
+ {key:'end',title:'Ce que Deleuze cherchait dans la pensée de Bergson',html:`
+<p>Reprenons une dernière fois le film que tu voulais comprendre. Tu observes d'abord que le problème de la scène n'est pas forcément celui que l'on t'a donné. Tu apprends ensuite à saisir son déroulement au lieu de ne considérer que la durée chiffrée des plans. Tu comprends que chaque moment retient ceux qui l'ont précédé. Tu découvres que plusieurs rythmes peuvent coexister sans être identiques. Enfin, tu comprends qu'une forme nouvelle peut apparaître en modifiant le problème lui-même, et pas seulement en exécutant un plan.</p>
+<p>Ces exemples ne démontrent pas toutes les thèses de Bergson. Ils permettent cependant de retrouver le fil philosophique que Deleuze construit : <b>l'intuition</b> distingue correctement les problèmes ; <b>la durée</b> donne un sens positif au changement ; <b>la mémoire</b> conduit à penser la conservation virtuelle du passé ; l'unité virtuelle du temps permet d'interroger la coexistence des durées ; <b>l'élan vital</b> pose le problème de la production de différences nouvelles.</p>
+<p>Il y a encore beaucoup à étudier dans les arguments textuels de Deleuze, notamment sa lecture de Riemann, sa confrontation avec Einstein et la fin consacrée aux Deux Sources de la morale et de la religion. Les approfondissements au terme de chaque chapitre et le guide analytique conservé plus bas permettent de reprendre ces difficultés, avec leurs références et leurs ateliers. Ils ne constituent pas une deuxième lecture préalable obligatoire.</p>
+<p>Si tu peux expliquer à quelqu'un pourquoi Deleuze passe de la méthode au temps, puis du temps au passé, et finalement à la création, tu as compris l'architecture fondamentale du livre. C'est sur cette compréhension que nous pourrons ensuite construire les subtilités.</p>`}
+];
+
 function prepareBergsonPanel(c,r,map){
  const panel=c.querySelector('#a1-bergson-reader');if(!panel)return false;
  const h=panel.querySelector(':scope > h4');if(h){const title=document.createElement('h3');title.textContent='Parcours de lecture';h.replaceWith(title)}
@@ -246,6 +337,38 @@ function prepareBergsonPanel(c,r,map){
  if(r==='work-bergson'){const works=panel.querySelector('[data-a0-preview="author"]'),gloss=panel.querySelector('[data-a1-bergson-gloss-index]');if(works&&gloss)gloss.after(works.parentElement)}
  return true;
 }
+/* One main reading path; scholarly material remains in place as optional study.
+   No original paragraph, table, anchor or link is copied/discarded. */
+function installBergsonCourse(c,hero){
+ const panel=c.querySelector('#a1-bergson-reader'),map=c.querySelector('#a0-map-shell'),annex=c.querySelector('#a0-annexes');if(!panel||!hero)return;
+ const original=[...c.children];const detailed=new Map(chapterKeys.map(k=>[k,c.querySelector('[data-a0-chapter="'+k+'"]')]));
+ if(detailed.size!==5||[...detailed.values()].some(n=>!n))return;
+ const archive=document.createElement('details');archive.className='section-card a0-course-archive';archive.id='a0-course-archive';archive.innerHTML='<summary><h3>Guide analytique et travaux complémentaires</h3></summary>';
+ const oldIntro=hero.querySelector(':scope > p');if(oldIntro){const p=document.createElement('p');p.textContent='Comment comprendre le changement, le passé et la création ?';oldIntro.before(p);archive.append(oldIntro)}
+ original.forEach((node,i)=>{if([hero,panel,map,annex,...detailed.values()].includes(node))return;if(!node.id)node.id='a0-course-original-'+i;archive.append(node)});
+ const frag=document.createDocumentFragment();
+ bergsonCourse.forEach(ch=>{
+  const section=document.createElement('section');section.className='section-card a0-course-section';section.id='a0-course-'+ch.key;section.dataset.a0CourseSection=ch.key;
+  section.innerHTML='<h3>'+e(ch.title)+'</h3><div class="bodytext a0-course-body">'+ch.html+'</div>';
+  const deep=detailed.get(ch.key);if(deep){
+   const index=chapterKeys.indexOf(ch.key),fold=deep.querySelector('.a0-inline-chapter');const heading=fold?.querySelector(':scope > summary h3');if(heading)heading.textContent='Approfondissement · '+chapterNames[index];
+   const note=deep.querySelector('.a0-chapter-context');if(note&&note.firstChild)note.firstChild.textContent='Guide analytique : ';
+   if(fold)fold.open=false;section.append(deep);
+  }
+  frag.append(section);
+ });
+ hero.after(frag);c.append(panel);if(map)c.append(map);c.append(archive);if(annex)c.append(annex);
+ const previewSummaries=[
+  'Pourquoi une bonne réponse peut-elle échouer si la question est mal posée ? Partir d’une situation concrète pour comprendre la méthode de Bergson.',
+  'Pourquoi entendre une mélodie n’est-il pas la même chose que compter ses notes ? Comprendre la durée et les deux manières de former un ensemble.',
+  'Comment un événement passé peut-il encore compter dans notre présent ? Distinguer souvenir, action présente et conservation du passé.',
+  'Comment des changements de rythmes différents peuvent-ils avoir lieu ensemble ? Distinguer la coexistence des durées et la mesure physique.',
+  'Comment une forme nouvelle se crée-t-elle plutôt que d’exécuter un plan ? Comprendre la différenciation, le virtuel et l’ouverture.'
+ ];
+ panel.querySelectorAll('[data-a0-reader-preview="chapter"]').forEach((b,i)=>{b.dataset.a0CourseTarget='a0-course-'+chapterKeys[i];b.dataset.a0PreviewSummary=previewSummaries[i]+' Lecture principale, suivie de son approfondissement facultatif.'});
+ const note=panel.querySelector('.a0-chapters-panel > .a0-chapter-context');if(note)note.textContent='Ces cinq entrées mènent à la lecture principale. Chaque chapitre contient son étude approfondie, ses tableaux, ses ateliers et ses sources si tu souhaites aller plus loin.';
+ const help=map?.querySelector('.a1matrix-help');if(help)help.textContent=help.textContent.replace('Les titres des lignes mènent aux sections du guide.','Les titres des lignes mènent aux sections du guide analytique conservé en fin de dossier.');
+}
 function targetBySelector(selector){try{return main()?.querySelector(selector)||null}catch{return null}}
 function destinationText(r,subject=''){return (r===activeRoute?'Dans ce dossier':'Vers un autre dossier')+' · '+titleFor(r)+(subject?' · '+subject:'')}
 function summaryOf(r){const [p]=split(r);return records.find(x=>x.page===p)?.desc||''}
@@ -255,9 +378,9 @@ function previewDestination({title,summary='',target='',route:dest=activeRoute,a
 }
 function previewForButton(b){
  const a=b.dataset;
- if(a.a0Preview==='map'){previewDestination({title:'Carte de l’œuvre',summary:'Une vue synoptique des cinq chapitres, de leurs problèmes et de la nécessité qui fait progresser l’argument. Six tableaux complémentaires permettent de préciser les distinctions.',target:'a0-map-shell',action:'Ouvrir la carte'});return}
+ if(a.a0Preview==='map'){previewDestination({title:'Carte de l’œuvre',summary:'Une vue d’ensemble des cinq chapitres et de leurs relations. Les titres des lignes mènent au guide analytique ; six tableaux complémentaires permettent de préciser les distinctions.',target:'a0-map-shell',action:'Ouvrir la carte'});return}
  if(a.a0Preview==='author'){previewDestination({title:'Henri Bergson · huit œuvres originales',summary:'Le dossier auteur rassemble huit œuvres de Bergson, de l’Essai sur les données immédiates de la conscience à La Pensée et le mouvant. Chaque ouvrage possède sa propre lecture et ses repères.',route:'author-bergson',target:'a1-bergson-reader',action:'Accéder au dossier Henri Bergson'});return}
- const target=targetBySelector(a.a1BergsonTarget);if(!target)return;
+ const target=a.a0CourseTarget?document.getElementById(a.a0CourseTarget):targetBySelector(a.a1BergsonTarget);if(!target)return;
  if(!target.id)target.id='a0-preview-'+Array.from(main().querySelectorAll('section,details,article,div')).indexOf(target);
  const t=a.a0PreviewTitle||text(target.querySelector('h3,h4,summary'))||text(b);
  let summary=a.a0PreviewSummary||text(target.querySelector('p,.bodytext'))||'Consulter les repères et les approfondissements de cette section.';if(a.a0ReaderPreview==='book'){const i=Number(target.dataset.a1BergsonOriginal),row=main()?.querySelectorAll('[data-a1-bergson-corpus-row]')[i];if(row?.cells?.length>=6)summary+=' Notions : '+text(row.cells[3])+'. État de lecture : '+text(row.cells[5])+'.'}
@@ -289,7 +412,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);categorize(c);setToc();decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);categorize(c);setToc();decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -409,6 +532,6 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS0_V11=Object.freeze({version:'0.5',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS0_V11=Object.freeze({version:'0.6',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
 if(active())render();
 })();

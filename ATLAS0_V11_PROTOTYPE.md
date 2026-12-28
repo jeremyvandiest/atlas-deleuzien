@@ -1,4 +1,4 @@
-# Atlas 0 — laboratoire V11, prototype 0.5
+# Atlas 0 — laboratoire V11, prototype 0.6
 
 Le démonstrateur s'ouvre depuis la quatrième porte de l'accueil et le menu, ou par `#/atlas0/work-bergson`. La porte d’accueil ouvre le laboratoire ; le lien direct ouvre Le Bergsonisme. Les six catégories servent à essayer la grammaire commune avec les vrais catalogues d'Atlas 1. Les autres dossiers sont des rendus expérimentaux génériques, non des rénovations V11 individuellement validées.
 
@@ -36,3 +36,9 @@ Le test navigateur dédié vérifie les passages et cellules conservés, les int
 
 - Dans Le Bergsonisme (Atlas 0 uniquement), les cinq chapitres détaillés se trouvent après leur synthèse (§4, §5, §6, §6, §7), tous refermés au départ. Leur titre ouvre le chapitre, le sommaire les rattache à la synthèse, et le parcours conserve l’aperçu préalable. Les 78 repères sont maintenant une lecture continue (un seul geste pour lire un chapitre), avec leurs références par repère. Les tableaux/complements, les ateliers avec réponses à déplier et les sources/état de lecture sont rassemblés en trois volets secondaires. La barre dorée et la fermeture du chapitre sont conservées.
 - Cette nouvelle topologie rend les anciennes coordonnées de défilement et l’ouverture des volets incompatibles : migration unique de la position de lecture du seul dossier Le Bergsonisme. Les autres préférences et dossiers restent inchangés. Le corpus, les 30 ateliers, les références et les tableaux sont intégralement préservés.
+
+## Révision 0.6 — retour lecteur : la compréhension avant l’architecture
+
+- Le lecteur a parcouru le dossier mais n’a pas compris le raisonnement. La réponse n’est plus une réorganisation graphique : une lecture principale entièrement rédigée, allant de l’orientation aux cinq chapitres puis à leur articulation, part de situations concrètes, formule les problèmes avant les concepts et fait apparaître la difficulté qui impose le passage au chapitre suivant. Les exemples sont des constructions pédagogiques Atlas, non des citations ni des preuves. Bergson et la reconstruction de Deleuze sont distingués ; les questions de relativité, neurosciences et évolution sont présentées comme des enjeux philosophiques, non des résultats scientifiques.
+- Les cinq approfondissements documentés (78 repères, 21 tableaux, 30 ateliers) restent disponibles au terme de chaque chapitre, refermés par défaut. L’ancien guide analytique et ses ateliers, la carte-mère, le parcours, le glossaire, les huit œuvres et toutes les annexes restent accessibles. Le parcours et la carte sont placés après la lecture principale ; les cinq entrées mènent désormais à cette lecture, et les ancres de la carte continuent de conduire au guide analytique. Le sommaire n’affiche plus les deux structures concurrentes.
+- Nouvelle migration, limitée à la position de lecture du seul dossier expérimental Le Bergsonisme. Aucune modification du corpus d’Atlas 1. Une validation par le lecteur est indispensable : les tests techniques ne démontrent pas la compréhension philosophique.
