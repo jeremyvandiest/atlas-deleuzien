@@ -10207,15 +10207,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
 
   // V10.395 — Simondon : ontogenèse, métastabilité, transduction et information.
-  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===6);
+  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===8);
   await page.evaluate(()=>go('author-simondon'));
   const simAgenda=page.locator('#a1-sim-agenda');
   await simAgenda.waitFor();
-  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/6\/12 étapes travaillées/);
-  assert.equal(await page.locator('[data-a1-sim-depth]').count(),6);
-  assert.equal(await page.locator('[data-a1-sim-unit]').count(),144);
-  assert.equal(await page.locator('[data-a1-sim-lab]').count(),62);
-  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),27);
+  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/8\/12 étapes travaillées/);
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),8);
+  assert.equal(await page.locator('[data-a1-sim-unit]').count(),208);
+  assert.equal(await page.locator('[data-a1-sim-lab]').count(),90);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),38);
   assert.match(await page.locator('main').textContent(),/1\. Champ préindividuel et métastable/);
   await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
@@ -10321,6 +10321,52 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.screenshot({path:'nietzsche-sim-substance-'+width+'.png'});
       await simVital.scrollIntoViewIfNeeded();
       await page.screenshot({path:'nietzsche-sim-vital-'+width+'.png'});
+    }
+  }
+
+  // V10.398 : perception, affectivité et émotion.
+  await simVital.locator('[data-a1-sim-focus="a1-sim-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-7');
+  const simPerception=page.locator('#a1-sim-depth-7');
+  assert.equal(await simPerception.locator('[data-a1-sim-unit]').count(),28);
+  assert.match(await simPerception.locator('[data-a1-sim-coverage]').textContent(),/Lecture préparatoire des cinq sous-sections/);
+  await simPerception.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simPerception.locator('[data-a1-sim-term="Information intensive (Simondon)"]').click();
+  const informationGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="7"]');
+  await informationGloss.waitFor();
+  await informationGloss.locator('[data-a1-sim-focus="a1-sim-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-7');
+  await simPerception.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simPerception.locator('[data-a1-sim-focus="a1-sim-back-7-work-cinema"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-7-work-cinema');
+  await page.locator('#a1-sim-back-7-work-cinema button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-7');
+  await simPerception.locator('[data-a1-sim-focus="a1-sim-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-8');
+  const simAffect=page.locator('#a1-sim-depth-8');
+  assert.equal(await simAffect.locator('[data-a1-sim-unit]').count(),36);
+  assert.match(await simAffect.locator('[data-a1-sim-coverage]').textContent(),/Extraits français des p\. 242 et 251 approfondis/);
+  await simAffect.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simAffect.locator('[data-a1-sim-term="Subconscience affective (Simondon)"]').click();
+  const subGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="8"]');
+  await subGloss.waitFor();
+  await subGloss.locator('[data-a1-sim-focus="a1-sim-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-8');
+  await simAffect.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simAffect.locator('[data-a1-sim-focus="a1-sim-back-8-author-freud"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-8-author-freud');
+  await page.locator('#a1-sim-back-8-author-freud button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-8');
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Information (Simondon)']['Simondon · ontogenèse et individuation']&&GLOSS_CONTEXTS['Information (Simondon)']['Simondon · individuation perceptive']&&GLOSS_CONTEXTS['Subconscience affective (Simondon)']['Simondon · affectivité et psychisme']&&GLOSS_CONTEXTS['Fluctuatio animi']['Simondon · confrontations perception et affectivité']));
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await simAffect.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / psychisme / '+width);
+    if([390,1280].includes(width)){
+      await simPerception.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-perception-'+width+'.png'});
+      await simAffect.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-affect-'+width+'.png'});
     }
   }
 
