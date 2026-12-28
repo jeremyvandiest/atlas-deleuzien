@@ -9641,14 +9641,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await arAuthor.locator('[data-a1-art-focus="a1-art-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-agenda');
   const arAgenda=page.locator('#a1-art-agenda');
-  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/9\/14 ensembles approfondis · 251 repères argumentatifs · 95 ateliers corrigés · 46 tableaux pédagogiques/);
+  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/12\/14 ensembles approfondis · 335 repères argumentatifs · 126 ateliers corrigés · 61 tableaux pédagogiques/);
   assert.equal(await arAgenda.locator('tbody tr').count(),14);
   assert.match(await arAgenda.textContent(),/publié en 1950/);
-  assert.equal(await page.locator('[data-a1-art-depth]').count(),9);
-  assert.equal(await page.locator('[data-a1-art-unit]').count(),251);
-  assert.equal(await page.locator('[data-a1-art-lab]').count(),95);
-  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),46);
-  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2','3','4','5','6','7','8']);
+  assert.equal(await page.locator('[data-a1-art-depth]').count(),12);
+  assert.equal(await page.locator('[data-a1-art-unit]').count(),335);
+  assert.equal(await page.locator('[data-a1-art-lab]').count(),126);
+  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),61);
+  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2','3','4','5','6','7','8','9','10','11']);
   assert.ok(await page.locator('h3').filter({hasText:'Machine générale — de la culture séparée à l’action scénique'}).count());
   await arAgenda.locator('[data-a1-art-focus="a1-art-depth-P"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-P');
@@ -9761,6 +9761,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.locator('[data-a1-art-depth] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud VI–VIII / '+width);
     for(const [name,loc] of [['chefs-oeuvre',arChef],['cruaute',arCru],['manifeste',arManifest]]){
+      await loc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-'+name+'-'+width+'.png'});
+    }
+  }
+
+  await page.setViewportSize({width:1280,height:900});
+  await arManifest.locator('[data-a1-art-focus="a1-art-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-9');
+  const arLcru=page.locator('#a1-art-depth-9');
+  assert.equal(await arLcru.locator('[data-a1-art-unit]').count(),13);
+  assert.match(await arLcru.textContent(),/Lucidité et contrôle/);
+  await arLcru.locator('[data-a1-art-focus="a1-art-back-9-author-spinoza"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-back-9-author-spinoza');
+  await page.locator('#a1-art-back-9-author-spinoza button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-9');
+  await arLcru.locator('[data-a1-art-focus="a1-art-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-10');
+  const arLang=page.locator('#a1-art-depth-10');
+  assert.equal(await arLang.locator('[data-a1-art-unit]').count(),45);
+  assert.match(await arLang.textContent(),/L'autocritique du manifeste/);
+  await arLang.locator('[data-a1-art-term="Action sans conséquence pratique (Artaud)"]').click();
+  const arLangGloss=page.locator('.glossary-item.open [data-a1-art-gloss-context="10"]');
+  await arLangGloss.waitFor();
+  await arLangGloss.locator('[data-a1-art-focus="a1-art-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-10');
+  await arLang.locator('[data-a1-art-focus="a1-art-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-11');
+  const arSecond=page.locator('#a1-art-depth-11');
+  assert.equal(await arSecond.locator('[data-a1-art-unit]').count(),26);
+  assert.match(await arSecond.textContent(),/La question coloniale/);
+  await arSecond.locator('[data-a1-art-term="Dissonance intersensorielle (Artaud)"]').click();
+  const arSecondGloss=page.locator('.glossary-item.open [data-a1-art-gloss-context="11"]');
+  await arSecondGloss.waitFor();
+  await arSecondGloss.locator('[data-a1-art-focus="a1-art-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-11');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-art-depth] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud IX–XI / '+width);
+    for(const [name,loc] of [['lettres-cruaute',arLcru],['lettres-langage',arLang],['second-manifeste',arSecond]]){
       await loc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-'+name+'-'+width+'.png'});
     }
   }

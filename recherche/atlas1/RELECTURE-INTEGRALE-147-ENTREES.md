@@ -1,5 +1,15 @@
 # Atlas 1 — Relecture intégrale des 147 entrées
 
+## V10.385 — Artaud : Lettres sur la cruauté, Lettres sur le langage, Second Manifeste (28 décembre 2026)
+
+- Lecture suivie de l'exemplaire utilisateur, trad. Mary Caroline Richards, Grove Press © 1958, imprimé p. 101–128 (PDF 105–132). À la p. 128, seuls les paragraphes antérieurs au développement supplémentaire signalé par la note de la traductrice sont intégrés au canon ; p. 14 imprimée sans texte extrait. Reconstructions françaises, non citations.
+- IX, Lettres sur la cruauté, p. 101–104 : 13 repères, 6 ateliers, 3 tableaux. Dates 13 septembre, 14 et 16 novembre 1932. Élargissement du sens de cruauté, rigueur lucide, nécessité, création continue, effort et spéculation cosmologique. Distinguer le déterminisme, la responsabilité morale, la métaphysique et la violence effective ; confrontations à Spinoza, Nietzsche, Masoch et Deleuze, sans équivalence.
+- X, Lettres sur le langage, p. 105–121 : 45 repères, 15 ateliers, 7 tableaux. Dates 15 septembre 1931, 28 septembre et 9 novembre 1932, 28 mai 1933. Autonomie de la scène, critique de l'accessoire, concentration et immobilité, grammaire à inventer, parole-relais, recherche puis notation, discontinuité expressive, autocritique de la dialectique faible du manifeste, action sans conséquence pratique et action culturelle indirecte, statut de l'auteur et comparaison picturale. Les spéculations respiratoires, linguistiques ou cabalistiques ne sont pas validées comme pratiques ou savoirs ; distinguer la portée artistique de l'efficacité clinique.
+- XI, Second Manifeste, p. 122–128 : 26 repères, 10 ateliers, 5 tableaux. Contenus, formes, condensation, dissonance intersensorielle, parole logique et matérielle, espace, production, annonce de La Conquête du Mexique : événement, lignes de force et critique de la colonisation, en distinguant les idéalisations, stéréotypes et jugements historiques d'Artaud des faits documentés. Le développement ajouté en 1950 reste hors du chapitre canonique ; inclusion seulement de l'annonce originale.
+- Cumul : 12/14 ensembles, 335 repères, 126 ateliers, 61 tableaux, 181 contextes sur 66 notions, 31 définitions nouvelles cumulées, 155 raccords réciproques vers 27 dossiers et 358 ancres contrôlées. Ajout : 84 repères, 31 ateliers, 15 tableaux, 51 contextes, 40 raccords et 9 définitions.
+- Contrôle simulé : 160 routes sans erreur, 23 enrichies ; rendu historique identique une fois les seuls ajouts Artaud isolés ; aucun doublon ni cible manquante, contextes et pagination vérifiés. Simulation sans parcours DOM réel ; tests navigateur étendus aux nouveaux ensembles, raccord Spinoza et glossaire, captures aux largeurs 390/1280. Tests et inspection visuelle des captures/PDF restent distincts et à confirmer. Guide historique et Atlas 3 préservés.
+- Suite : XII Un athlétisme affectif, XIII Deux Notes ; clôture canonique et examen séparé du supplément La Conquête du Mexique.
+
 - V10.383 PR #317 : 4/4 workflows réussis au commit 90c19a26c0e7e01ed2d755d4d1c75feb7b8ec212 (navigateur 52186101041), fusion 99930246955f7acaff4be93892a5e7e15489ec7b confirmée ; PR #318 reciblée sur main (28 décembre 2026).
 
 ## V10.384 — Artaud : chefs-d'œuvre, cruauté et Premier Manifeste (28 décembre 2026)
@@ -1753,3 +1763,8 @@ Archive indépendante : Deleuze - Nietzsche Guide.docx, 12 pages, LOCK FINAL, re
 - §§21–22 : 15+9 raccords rédigés en phrases, types de relation et liens historiques conservés. §23 : quatre distinctions supplémentaires du LOCK (nihilisme/pessimisme, perspectivisme/arbitraire, simulacre/copie, grande santé/normalité). §24 index de concepts conservé. §25 : repères Nietzsche et Klossowski explicités, statut des fragments posthumes.
 - Simulation sur la fonction historique : 17 blocs réécrits, toutes sources et transitions d’origine conservées, matrice et nombre de raccords maintenus. Les exemples nouveaux sont des reconstructions pédagogiques ; pas de diagnostic, de morale ou de thèse universelle attribués aux auteurs. La nouvelle version ne remplace pas le fichier historique.
 Statut : première passe éditoriale substantielle de Nietzsche, pas une validation finale. Restent à vérifier : transitions historiques en lecture continue, liens réciproques du registre, exactitude intégrale de la comparaison avec le tableau imprimé (photo partielle), sources primaires, définition de chaque entrée de glossaire et lecture par un novice réel. Nouveau CI navigateur non confirmé à la rédaction ; aucune mise en production Safari vérifiée. Après validation technique, poursuivre Empirisme et subjectivité en reprenant les quatorze moments et le guide originel, sans attendre la collation de toutes les sources indisponibles.
+
+
+### Validation technique — 28 décembre 2026
+
+- V10.384 PR #318 : 4/4 workflows réussis au commit c1c480d6dd0a82543bbbfd4bb798d087592381dc (navigateur 52187927203), fusion 200cfd5d5fadcd7c3f982ac9f8ccd43383632760 confirmée. PR #319 reciblée sur main.
