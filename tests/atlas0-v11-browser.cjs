@@ -8,7 +8,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const page=await context.newPage(),errors=[];
   page.on('pageerror',e=>errors.push(e.message));
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS0_V11?.version==='0.2',{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS0_V11?.version==='0.3',{timeout:30000});
   assert.equal(await page.locator('.atlas-hub-lab').count(),1);
   assert.doesNotMatch(await page.locator('.atlas-hub-lab').innerText(),/Ouvrir le prototype/i);
   await page.locator('.atlas-hub-lab').click();
@@ -20,9 +20,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('.a0-active-title').innerText(),/Le Bergsonisme/);
   assert.equal(await page.locator('#a1-lock-work-bergson table').count(),7);
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
-  assert.equal(await page.locator('.reading-memo').first().evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(244, 243, 239)');
-  assert.equal(await page.locator('.memo-grid span').first().evaluate(n=>getComputedStyle(n).color),'rgb(57, 54, 49)');
-  assert.equal(await page.locator('.a0-reader-tools,.a0-reading-legend,.a0-progress,[data-a0-focus],[data-a0-dialog="explore"]').count(),0);
+  assert.equal(await page.locator('.reading-memo').first().evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(250, 247, 237)');
+  assert.equal(await page.locator('.memo-grid span').first().evaluate(n=>getComputedStyle(n).color),'rgb(41, 67, 83)');
+  assert.equal(await page.locator('.a0-reader-tools,.a0-reading-legend,[data-a0-focus],[data-a0-dialog="explore"]').count(),0);
   // Every explanatory paragraph and data cell is preserved, including moved annexes.
   const preservation=await page.evaluate(()=>{
     const template=document.createElement('template');template.innerHTML=ATLAS0_V11.sourceMain('work-bergson');
@@ -43,6 +43,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('#a1-qlp-harm-back-work-bergson').evaluate(n=>!!n.closest('#a0-annexes')),true);
   const panel=page.locator('#a1-bergson-reader');
   assert.match(await panel.locator(':scope > h3').innerText(),/Parcours de lecture/);
+  assert.equal(await panel.evaluate(n=>!!(n.querySelector('[data-a1-bergson-gloss-index]').compareDocumentPosition(n.querySelector('[data-a0-preview="author"]'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
+  const progress=page.locator('.a0-progress');assert.equal(await progress.isVisible(),true);
+  assert.equal(await progress.locator('span').evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(199, 155, 66)');
+  await page.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await page.waitForFunction(()=>Number(document.querySelector('.a0-progress').getAttribute('aria-valuenow'))>95);
+  await page.evaluate(()=>scrollTo(0,0));await page.waitForFunction(()=>Number(document.querySelector('.a0-progress').getAttribute('aria-valuenow'))<1);
+  assert.equal(await page.locator('.terminal-block').first().evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(250, 247, 237)');
   await page.screenshot({path:'atlas0-desktop-entry.png'});
   // Global menu is the same existing drawer, not an Atlas 0 Explorer mode.
   await page.locator('[data-a0-menu]').click();assert.ok(await page.locator('#drawerWrap').evaluate(n=>n.classList.contains('open')));
@@ -122,6 +128,6 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForSelector('.a0-app');
   assert.equal(await page.locator('#a1-lock-work-bergson table').count(),7);
   assert.deepEqual(errors,[]);
-  console.log('Atlas 0 0.2: préservation, annexes, parcours avec aperçu, orientation, menu unique, index et retour OK',preservation.checked);
+  console.log('Atlas 0 0.3: préservation, annexes, parcours avec aperçu, orientation, menu unique, index et retour OK',preservation.checked);
  } finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exit(1)});
