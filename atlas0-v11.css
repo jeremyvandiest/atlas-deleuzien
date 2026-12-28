@@ -537,3 +537,14 @@
 .a0-app #a0-content .a0-annex-item .a0-annex-section{margin:4px 0 12px!important;padding:10px 0!important}
 .a0-app #a0-content :is(details,article,span)[id^="a0-"]:focus{outline:none!important;box-shadow:none!important}
 @media (max-width:760px){.a0-app #a1-bergson-reader.a0-bergson-resources{margin:10px 0 18px}.a0-app #a0-content .a0-depth-theme>summary{font-size:17px!important}.a0-app .a0-gloss-term{min-height:40px}}
+
+/* V11.08 — commentaire suivi : des paragraphes, pas des fiches dépliables. */
+.a0-app #a0-content .a0-continuous-commentary {max-width:74ch;margin:12px auto 22px}
+.a0-app #a0-content .a0-continuous-theme {border:0!important;margin:24px 0!important;padding:0!important}
+.a0-app #a0-content .a0-continuous-theme > h4 {font:600 19px/1.4 Georgia,serif!important;color:#302d29!important;margin:0 0 12px!important}
+.a0-app #a0-content .a0-continuous-theme > p {font-size:16px;line-height:1.75;color:#302d29;margin:0 0 16px}
+.a0-app #a0-content .a0-reference-list {padding-left:24px;margin:12px 0}
+.a0-app #a0-content .a0-reference-list li {margin:0 0 12px;padding:0 0 10px 4px;border-bottom:1px solid #e4d8c3}
+.a0-app #a0-content .a0-reference-list li strong {font:600 15px/1.45 Georgia,serif;color:#302d29}
+.a0-app #a0-content .a0-reference-list .a0-unit-source {font-size:13px;line-height:1.5;margin:5px 0 0!important;color:#61594c!important;background:transparent!important;border:0!important;padding:0!important}
+.a0-app #a0-content :is(section,p)[id^="a0-deep-"]:focus{outline:none!important;box-shadow:none!important}
