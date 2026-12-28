@@ -10207,15 +10207,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
 
   // V10.395 — Simondon : ontogenèse, métastabilité, transduction et information.
-  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===10);
+  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===12);
   await page.evaluate(()=>go('author-simondon'));
   const simAgenda=page.locator('#a1-sim-agenda');
   await simAgenda.waitFor();
-  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/10\/12 étapes travaillées/);
-  assert.equal(await page.locator('[data-a1-sim-depth]').count(),10);
-  assert.equal(await page.locator('[data-a1-sim-unit]').count(),267);
-  assert.equal(await page.locator('[data-a1-sim-lab]').count(),113);
-  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),48);
+  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/12\/12 étapes travaillées/);
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),12);
+  assert.equal(await page.locator('[data-a1-sim-unit]').count(),346);
+  assert.equal(await page.locator('[data-a1-sim-lab]').count(),144);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),60);
   assert.match(await page.locator('main').textContent(),/1\. Champ préindividuel et métastable/);
   await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
@@ -10412,6 +10412,60 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.screenshot({path:'nietzsche-sim-collective-'+width+'.png'});
       await simEthics.scrollIntoViewIfNeeded();
       await page.screenshot({path:'nietzsche-sim-ethics-'+width+'.png'});
+    }
+  }
+
+  await simEthics.locator('[data-a1-sim-focus="a1-sim-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-11');
+  const simTechnic=page.locator('#a1-sim-depth-11');
+  assert.equal(await simTechnic.locator('[data-a1-sim-unit]').count(),39);
+  assert.match(await simTechnic.locator('[data-a1-sim-coverage]').textContent(),/six passages français approfondis/);
+  await simTechnic.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simTechnic.locator('[data-a1-sim-term="Concrétisation (Simondon)"]').click();
+  const technicalGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="11"]');
+  await technicalGloss.waitFor();
+  await technicalGloss.locator('[data-a1-sim-focus="a1-sim-depth-11"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-11');
+  await simTechnic.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simTechnic.locator('[data-a1-sim-focus="a1-sim-back-11-author-marx"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-11-author-marx');
+  await page.locator('#a1-sim-back-11-author-marx button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-11');
+  await simTechnic.locator('[data-a1-sim-focus="a1-sim-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-12');
+  const simDeleuze=page.locator('#a1-sim-depth-12');
+  assert.equal(await simDeleuze.locator('[data-a1-sim-unit]').count(),40);
+  assert.match(await simDeleuze.locator('[data-a1-sim-coverage]').textContent(),/Compte rendu de 1966/);
+  await simDeleuze.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simDeleuze.locator('[data-a1-sim-term="Problématique objective (Simondon / Deleuze)"]').click();
+  const problemGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="12"]');
+  await problemGloss.waitFor();
+  await problemGloss.locator('[data-a1-sim-focus="a1-sim-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-12');
+  await simDeleuze.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simDeleuze.locator('[data-a1-sim-focus="a1-sim-back-12-work-lds"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-12-work-lds');
+  await page.locator('#a1-sim-back-12-work-lds button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-12');
+  const simNetwork=page.locator('#a1-sim-network');
+  assert.equal(await simNetwork.locator('.relation-card').count(),4);
+  await simNetwork.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simNetwork.locator('[data-a1-sim-focus="a1-sim-back-12-work-bacon"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-12-work-bacon');
+  await page.locator('#a1-sim-back-12-work-bacon button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-12');
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Milieu associé (Simondon)']['Simondon · objets et culture techniques']&&GLOSS_CONTEXTS['Problématique objective (Simondon / Deleuze)']['Simondon / Deleuze · transformations et écarts']));
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('#a1-sim-depth-11 details,#a1-sim-depth-12 details,#a1-sim-network details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / technique et synthèse / '+width);
+    if([390,1280].includes(width)){
+      await simTechnic.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-technic-'+width+'.png'});
+      await simDeleuze.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-deleuze-'+width+'.png'});
+      await simNetwork.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-network-'+width+'.png'});
     }
   }
 
