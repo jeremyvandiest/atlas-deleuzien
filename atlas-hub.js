@@ -11,7 +11,7 @@ const territories=[
 ];
 PAGE_HANDLERS.home=function(){
   const cards=territories.map(([num,title,desc,path])=>`<button type="button" class="atlas-hub-card" onclick="go('${path}')"><span class="atlas-hub-card-title"><span class="atlas-hub-num">${num}</span><span class="atlas-hub-name">${title}</span></span><span class="atlas-hub-description">${desc}</span></button>`).join('');
-  return shell(`<div class="atlas-hub"><div class="atlas-hub-head"><img class="atlas-hub-symbol" src="./atlas-bull.svg?v=10.44" width="76" height="76" alt="Emblème d’Atlas"><h2>ATLAS</h2><p>Philosophie, œuvres et expérience vécue : trois domaines, trois manières d’apprendre à voir.</p></div><div class="atlas-hub-grid">${cards}</div><button type="button" class="atlas-hub-card atlas-hub-lab" onclick="go('atlas0')" style="margin-top:14px;min-height:0;width:100%;padding:20px"><span class="atlas-hub-card-title"><span class="atlas-hub-num">00</span><span class="atlas-hub-name">Atlas 0 · Le laboratoire V11</span></span><span class="atlas-hub-description">Découvrir Le Bergsonisme dans une nouvelle architecture de lecture. Prototype indépendant, sans modifier Atlas 1.</span><span class="atlas-hub-visit" style="margin-top:12px">Ouvrir le prototype →</span></button></div>`,{home:true,dark:true,title:'Atlas',sub:'Philosophie · Œuvres · Sentir'});
+  return shell(`<div class="atlas-hub"><div class="atlas-hub-head"><img class="atlas-hub-symbol" src="./atlas-bull.svg?v=10.44" width="76" height="76" alt="Emblème d’Atlas"><h2>ATLAS</h2><p>Philosophie, œuvres et expérience vécue : trois domaines, trois manières d’apprendre à voir.</p></div><div class="atlas-hub-grid">${cards}</div><button type="button" class="atlas-hub-card atlas-hub-lab" onclick="go('atlas0/lab')" style="margin-top:14px;min-height:0;width:100%;padding:20px"><span class="atlas-hub-card-title"><span class="atlas-hub-num">00</span><span class="atlas-hub-name">Atlas 0 · Le laboratoire V11</span></span><span class="atlas-hub-description">Découvrir Le Bergsonisme dans une nouvelle architecture de lecture. Prototype indépendant, sans modifier Atlas 1.</span></button></div>`,{home:true,dark:true,title:'Atlas',sub:'Philosophie · Œuvres · Sentir'});
 };
 const territories3=[
  ['01','Vie sensible et corporelle','Attention aux sensations, présence physique, émotions, atmosphères et dimension éprouvée de l’existence.'],
@@ -26,7 +26,7 @@ PAGE_HANDLERS.atlas3=function(){
 };
 const groupedNav=[
  ['home','Accueil','Choisir un territoire.','⌂'],
- ['atlas0','Atlas 0 · Laboratoire V11','Le Bergsonisme dans la nouvelle architecture de lecture.','0'],
+ ['atlas0/lab','Atlas 0 · Laboratoire V11','Le Bergsonisme dans la nouvelle architecture de lecture.','0'],
  ['atlas1','Atlas 1 · Deleuze','Histoire de la philosophie vue par Deleuze.','Ⅰ'],
  ['atlas2','Atlas 2 · Les œuvres de l’intérieur','Lire, comprendre, comparer les constructions.','Ⅱ'],
  ['atlas3','Atlas 3 · Théâtre du sentir','Se connaître, s’exprimer et rencontrer.','Ⅲ']
@@ -34,7 +34,7 @@ const groupedNav=[
 NAV.splice(0,NAV.length,...groupedNav);
 // Single entry for Atelier: ŒUVRE is placed INSIDE it as a subordinate navigation link.
 const navButton=(path,title,desc,mark,cls='')=>`<button class="drawer-link ${cls}" onclick="closeDrawer();go('${path}')"><b>${mark}&nbsp; ${title}</b><span>${desc}</span></button>`;
-renderDrawer=function(){const drawer=document.getElementById('drawerNav');if(!drawer)return;drawer.innerHTML=`<div class="drawer-section-label">Explorer</div>${groupedNav.map(([path,title,desc,mark])=>navButton(path,title,desc,mark)).join('')}<div class="drawer-divider"></div><div class="drawer-section-label">Atelier de création</div>${navButton('atelier','Atelier','Projets, sessions, tests et décisions.','◆')}${navButton('oeuvre','ŒUVRE','Les décisions retenues et leurs conséquences.','✦','drawer-subitem')}`};
+renderDrawer=function(){const drawer=document.getElementById('drawerNav');if(!drawer)return;drawer.innerHTML=`<div class="drawer-section-label">Atlas</div>${groupedNav.map(([path,title,desc,mark])=>navButton(path,title,desc,mark)).join('')}<div class="drawer-divider"></div><div class="drawer-section-label">Atelier de création</div>${navButton('atelier','Atelier','Projets, sessions, tests et décisions.','◆')}${navButton('oeuvre','ŒUVRE','Les décisions retenues et leurs conséquences.','✦','drawer-subitem')}`};
 renderDrawer();render();
 // Pédagogie Atlas 1 : chargement progressif, sans modifier le corpus intégré à index.html.
 (function(){
@@ -49,9 +49,9 @@ renderDrawer();render();
     renderer.src='./atlas1-pedagogie.js';
     renderer.onload=()=>{
       const style=document.createElement('link');
-      style.rel='stylesheet';style.href='./atlas0-v11.css?v=1';document.head.appendChild(style);
+      style.rel='stylesheet';style.href='./atlas0-v11.css?v=2';document.head.appendChild(style);
       const lab=document.createElement('script');
-      lab.src='./atlas0-v11.js?v=1';
+      lab.src='./atlas0-v11.js?v=2';
       lab.onerror=()=>{if(current().split('/')[0]==='atlas0')document.querySelector('.main p').textContent='Prototype indisponible. Réessaie après actualisation.';};
       document.head.appendChild(lab);
     };
