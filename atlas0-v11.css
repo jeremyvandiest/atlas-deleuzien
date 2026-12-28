@@ -290,3 +290,13 @@
 .a0-app .a0-map-shell h3 .a0-detail-menu{display:inline-flex;flex-wrap:nowrap;align-items:baseline;gap:8px}
 .a0-app .a0-map-shell h3 .a0-detail-count{font-size:12px;white-space:nowrap}
 .a0-app .a0-map-shell .a1matrix-help{background:transparent!important;padding:0!important;margin:12px 0 16px!important}
+/* Explicitly retire the former blue/gold reading blocks, including text contrast. */
+.a0-app .reading-memo,.a0-app .terminal-block,.a0-app .inner-map,.a0-app .question-card,.a0-app .answer-block,.a0-app .system-card,.a0-app .convergence,.a0-app .critique-regime,.a0-app .regime-block,.a0-app .confusion,.a0-app .moment,.a0-app .chapter .transition{background:#f4f3ef!important;border-color:#d6d3cc!important;border-radius:4px!important;color:#33312d!important;box-shadow:none!important}
+.a0-app .reading-memo .memo-title,.a0-app .terminal-block .chapter-kicker,.a0-app .chapter-kicker,.a0-app .question-kind,.a0-app .system-kicker,.a0-app .critique-kicker,.a0-app .a1ped-kicker,.a0-app .a1ped-level-title,.a0-app .a1ped-depth>summary,.a0-app .inner-map-title{color:#5d5851!important}
+.a0-app .reading-memo .memo-grid>div,.a0-app .inner-map-grid>div{background:transparent!important;border-color:#b9b5ad!important}
+.a0-app .reading-memo .memo-grid span,.a0-app .reading-memo .memo-grid b,.a0-app .terminal-block .bodytext p,.a0-app .terminal-block h4,.a0-app .inner-map-grid b,.a0-app .inner-map-grid span,.a0-app .problem-step p,.a0-app .question-card h4,.a0-app .system-card h4,.a0-app .critique-regime h4,.a0-app .concept-group h4,.a0-app .a1ped-level p,.a0-app .a1ped-depth p{color:#393631!important}
+.a0-app .problem-num{background:#eeece7!important;color:#4b4741!important;border-color:#aaa69e!important}
+.a0-app .a1ped-link,.a0-app .a1matrix-table .term-link{background:#f7f6f3;color:#49453f!important;border-color:#d3d0c8!important}
+.a0-app .memo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.a0-app .memo-grid span{font-size:13px;line-height:1.55}
+@media (max-width:620px){.a0-app .memo-grid{grid-template-columns:1fr}}

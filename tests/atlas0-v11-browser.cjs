@@ -20,6 +20,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.match(await page.locator('.a0-active-title').innerText(),/Le Bergsonisme/);
   assert.equal(await page.locator('#a1-lock-work-bergson table').count(),7);
   assert.equal(await page.locator('#a1-lock-work-bergson tbody th,#a1-lock-work-bergson tbody td').count(),159);
+  assert.equal(await page.locator('.reading-memo').first().evaluate(n=>getComputedStyle(n).backgroundColor),'rgb(244, 243, 239)');
+  assert.equal(await page.locator('.memo-grid span').first().evaluate(n=>getComputedStyle(n).color),'rgb(57, 54, 49)');
   assert.equal(await page.locator('.a0-reader-tools,.a0-reading-legend,.a0-progress,[data-a0-focus],[data-a0-dialog="explore"]').count(),0);
   // Every explanatory paragraph and data cell is preserved, including moved annexes.
   const preservation=await page.evaluate(()=>{
