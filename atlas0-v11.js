@@ -5,7 +5,8 @@ if(window.ATLAS0_V11 || typeof PAGE_HANDLERS==='undefined')return;
 const baseGo=go,baseCurrent=current,baseAfter=afterRender,baseTerm=openTerm;
 const key='atlas0-v11-reading-v1';
 const readStore=()=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catch{return {}}};
-let store=readStore(),activeRoute='',jumpStack=[],lastDetails=null,scrollTimer=0,glossPage=0;
+let store=readStore(),activeRoute='',jumpStack=[],lastDetails=null,scrollTimer=0,glossPage=0,pendingJump='';
+if(!Array.isArray(store.trail))store.trail=store.trail?[store.trail]:[];
 let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
@@ -43,7 +44,7 @@ function savePosition(){
 function navigate(r,remember=true){
  if(!adapted(r)&&r!=='lab'){baseGo(r);return}
  closeDialog();
- if(active()&&remember){savePosition();const old=route();if(old!==r){store.trail={route:old,from:window.scrollY};persist()}}
+ if(active()&&remember){savePosition();const old=route();if(old!==r){store.trail.push({route:old,from:window.scrollY});if(store.trail.length>24)store.trail.shift();persist()}}
  baseGo('atlas0/'+r);
 }
 go=function(r){
@@ -83,7 +84,7 @@ function app(){
  else if(isList)body=listMarkup(p);
  else if(adapted(r))body=original(r);
  else body='<h2>Dossier non disponible dans le laboratoire</h2>'+link('work-bergson','Revenir au Bergsonisme');
- return '<div class="app a0-app" data-a0-route="'+e(r)+'" data-table-view="auto"><header class="a0-top"><div class="a0-top-inner"><button type="button" class="a0-brand" data-a0-nav="lab"><img src="./atlas-bull.svg" alt="" width="34" height="34"><span><strong>ATLAS 0</strong><small>Laboratoire V11</small></span></button><div class="a0-top-actions">'+button('Explorer','data-a0-dialog="explore"','a0-mobile-action')+button('Sommaire','data-a0-dialog="toc"','a0-mobile-action a0-toc-toggle')+button('Lecture calme','data-a0-focus aria-pressed="false"','a0-top-button')+button('Quitter','data-a0-exit','a0-top-button')+'</div></div><div class="a0-progress" role="progressbar" aria-label="Position dans le dossier" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span></span></div></header><div class="a0-layout"><aside class="a0-sidebar">'+navGroup(r)+'<div class="a0-side-toc"><p class="a0-side-title">Dans ce dossier</p><nav id="a0-toc" aria-label="Sommaire du dossier"></nav></div></aside><main class="main a0-main">'+breadcrumb(r)+'<div class="a0-returnbar" hidden><button type="button" data-a0-return>← Revenir au passage</button></div><div id="a0-content">'+body+'</div></main></div><dialog class="a0-dialog" id="a0-dialog"><div class="a0-dialog-header"><h2 id="a0-dialog-title"></h2><button type="button" aria-label="Fermer le panneau" data-a0-close-dialog>×</button></div><div id="a0-dialog-body"></div></dialog><div class="a0-bottom-tools" hidden><button type="button" data-a0-close-current>Fermer le volet</button></div></div>';
+ return '<div class="app a0-app" data-a0-route="'+e(r)+'" data-table-view="auto"><header class="a0-top"><div class="a0-top-inner"><button type="button" class="a0-brand" data-a0-nav="lab"><img src="./atlas-bull.svg" alt="" width="34" height="34"><span><strong>ATLAS 0</strong><small>Laboratoire V11</small></span></button><div class="a0-top-actions">'+button('Explorer','data-a0-dialog="explore"','a0-mobile-action')+button('Sommaire','data-a0-dialog="toc"','a0-mobile-action a0-toc-toggle')+button('Lecture calme','data-a0-focus aria-pressed="false"','a0-top-button')+button('Quitter','data-a0-exit','a0-top-button')+'</div></div><div class="a0-returnbar" hidden><button type="button" data-a0-return>← Revenir au passage</button></div><div class="a0-progress" role="progressbar" aria-label="Position dans le dossier" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"><span></span></div></header><div class="a0-layout"><aside class="a0-sidebar">'+navGroup(r)+'<div class="a0-side-toc"><p class="a0-side-title">Dans ce dossier</p><nav id="a0-toc" aria-label="Sommaire du dossier"></nav></div></aside><main class="main a0-main">'+breadcrumb(r)+'<div id="a0-content">'+body+'</div></main></div><dialog class="a0-dialog" id="a0-dialog"><div class="a0-dialog-header"><h2 id="a0-dialog-title"></h2><button type="button" aria-label="Fermer le panneau" data-a0-close-dialog>×</button></div><div id="a0-dialog-body"></div></dialog><div class="a0-bottom-tools" hidden><button type="button" data-a0-close-current>Fermer le volet</button></div></div>';
 }
 function main(){return document.querySelector('#a0-content')}
 function dialog(title,html){
@@ -112,11 +113,11 @@ function reveal(id,remember=true){
 }
 function updateReturn(){
  const el=document.querySelector('.a0-returnbar');if(!el)return;
- el.hidden=!jumpStack.length&&!(store.trail&&store.trail.route!==activeRoute);
+ el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);
 }
 function returnPassage(){
  if(jumpStack.length){const pos=jumpStack.pop();window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
- if(store.trail){const r=store.trail.route;delete store.trail;persist();navigate(r,false)}
+ if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
  c.querySelectorAll('table').forEach(t=>{
@@ -261,6 +262,8 @@ function onClick(ev){
  if('a0GlossOpen'in a){definition(a.a0GlossOpen);return}
  const jump=a.a0Jump||a.a1Anchor||a.a1ReadingTarget;
  if(jump&&document.getElementById(jump)){ev.preventDefault();ev.stopImmediatePropagation();if(b.matches('.a1matrix-back,.a1-reading-back')&&jumpStack.length)returnPassage();else reveal(jump);return}
+ const destKey=Object.keys(a).find(k=>/^a1.*Dest$/.test(k)&&a[k.slice(0,-4)+'Focus']);
+ if(destKey&&adapted(a[destKey])){const dest=a[destKey],id=a[destKey.slice(0,-4)+'Focus'];ev.preventDefault();ev.stopImmediatePropagation();if(dest===activeRoute)reveal(id);else{pendingJump=id;navigate(dest)}return}
  const inline=b.getAttribute('onclick')||'';
  const match=inline.match(/getElementById\(['"]([^'"]+)['"]\)\??\.scrollIntoView/);
  if(match&&document.getElementById(match[1])){ev.preventDefault();ev.stopImmediatePropagation();reveal(match[1]);return}
@@ -294,7 +297,7 @@ function mounted(){
  if(content){const event=()=>{glossPage=0;p==='glossary'?filterGloss():filterList()};document.getElementById('a0-search')?.addEventListener('input',event);document.getElementById('a0-filter')?.addEventListener('change',event)}
  if(Array.isArray(state.open)){const opens=new Set(state.open);document.querySelectorAll('.a0-app details[data-a0-detail]').forEach(d=>d.open=opens.has(d.dataset.a0Detail))}
  tableMode(state.table||'auto');focusMode(!!state.focus);updateReturn();
- requestAnimationFrame(()=>requestAnimationFrame(()=>{window.scrollTo(0,Number(state.y)||0);updateProgress()}));
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else window.scrollTo(0,Number(state.y)||0);updateProgress()}));
 }
 PAGE_HANDLERS.atlas0=app;
 afterRender=function(p,arg){baseAfter(p,arg);if(p==='atlas0')mounted();else{activeRoute='';jumpStack=[];lastDetails=null}};
