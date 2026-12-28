@@ -8,7 +8,7 @@ const readStore=()=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catc
 let store=readStore(),activeRoute='',jumpStack=[],lastDetails=null,scrollTimer=0,glossPage=0,pendingJump='';
 if(!Array.isArray(store.trail))store.trail=store.trail?[store.trail]:[];
 // Chapter order changes only in this experimental dossier; old positional bookmarks are incompatible.
-if(store.bergsonLayout!==6){delete store['work-bergson'];store.trail=store.trail.filter(t=>t.route!=='work-bergson');store.bergsonLayout=6;persist()}
+if(store.bergsonLayout!==7){const old=store['work-bergson'],valid=old?.anchor&&/^a0-course-(intro|one|two|three|four|five|end)$/.test(old.anchor);delete store['work-bergson'];if(valid)store['work-bergson']={anchor:old.anchor,y:0,open:[],resumeAnchor:true};store.trail=store.trail.filter(t=>t.route!=='work-bergson');store.bergsonLayout=7;persist()}
 let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
@@ -112,8 +112,8 @@ function setToc(){
  document.querySelector('.a0-toc-toggle')?.toggleAttribute('hidden',!sections.length);
 }
 function reveal(id,remember=true){
- const dest=document.getElementById(id);if(!dest)return false;
- if(remember){jumpStack.push({y:window.scrollY,focus:document.activeElement?.id||''});if(jumpStack.length>24)jumpStack.shift();updateReturn()}
+ let dest=document.getElementById(id);if(dest?.dataset.a0Alias)dest=document.getElementById(dest.dataset.a0Alias);if(!dest)return false;
+ if(remember){jumpStack.push({y:window.scrollY,focus:document.activeElement?.id||'',open:[...main().querySelectorAll('details[open]')].map(d=>d.id)});if(jumpStack.length>24)jumpStack.shift();updateReturn()}
  const chapterGuide=dest.matches('[data-a0-chapter]')?dest.querySelector('[data-a0-chapter-guide]'):null;if(chapterGuide?.tagName==='DETAILS')chapterGuide.open=true;
  const inlineChapter=dest.querySelector(':scope > .a0-inline-chapter');if(inlineChapter)inlineChapter.open=true;
  let parent=dest;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}
@@ -126,7 +126,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(activeRoute==='work-bergson'&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -145,7 +145,7 @@ function decorateDetails(c){
   const close=document.createElement('button');close.type='button';close.className='a0-local-close';close.dataset.a0Close=d.id;close.textContent=d.matches('.a0-inline-chapter')?'Fermer le chapitre':'Fermer ce volet';d.append(close);
  });
  [...c.querySelectorAll('[data-a0-section],.a0-map-shell,.a0-annexes .a0-annex-section')].forEach(section=>{
-  if(section.matches('[data-a0-inline-section],[data-a0-course-section],.a0-course-archive,.a0-app[data-a0-route="work-bergson"] #a1-bergson-reader'))return;
+  if(section.matches('[data-a0-inline-section],[data-a0-course-section],.a0-course-archive,.a0-source-index,.a0-app[data-a0-route="work-bergson"] #a1-bergson-reader,.a0-app[data-a0-route="work-bergson"] .a0-annex-section,.a0-app[data-a0-route="work-bergson"] .a0-map-shell'))return;
   const ds=[...section.querySelectorAll('details')].filter(d=>!d.parentElement.closest('details')||d.parentElement.closest('details')===section);
   if(!ds.length)return;
   const h=section.querySelector('h3,h2');if(!h)return;if(!section.id)section.id='a0-section-detail-'+[...c.querySelectorAll('section')].indexOf(section);
@@ -337,27 +337,230 @@ function prepareBergsonPanel(c,r,map){
  if(r==='work-bergson'){const works=panel.querySelector('[data-a0-preview="author"]'),gloss=panel.querySelector('[data-a1-bergson-gloss-index]');if(works&&gloss)gloss.after(works.parentElement)}
  return true;
 }
-/* One main reading path; scholarly material remains in place as optional study.
-   No original paragraph, table, anchor or link is copied/discarded. */
+/* V11.07 — second niveau : les repères conservent leur identification et leurs
+   références, mais leur commentaire est désormais construit pour un lecteur
+   qui a déjà lu la lecture principale. Contributions éditoriales Atlas. */
+const bergsonDeep={
+ one:[
+  {title:'Le statut singulier de la méthode',from:1,to:4,lead:'Il faut distinguer l’ordre dans lequel Bergson a découvert ses concepts de celui dans lequel Deleuze décide de les exposer.',notes:[
+   'L’intuition est historiquement seconde : l’expérience de la durée précède sa constitution comme méthode dans les textes de Bergson. Deleuze la met pourtant en tête du livre, parce que les autres découvertes demeureraient indéterminées sans les opérations qui permettent de les articuler.',
+   'La simplicité de l’acte intuitif ne signifie pas l’absence de médiations. Deleuze explicite trois règles principales et deux compléments : poser le problème, distinguer les tendances, puis penser en durée ; les compléments éprouvent les faux problèmes et recoupent les lignes. Le tableau des règles en donne l’ordre d’exposition, non une procédure mécanique.',
+   'Le vrai et le faux concernent également la constitution du problème. La liberté philosophique n’est donc pas seulement celle de choisir une solution : elle porte sur les termes mêmes de la recherche. Un problème bien construit n’est pas arbitraire, car ses conditions doivent être dégagées de ce qui arrive réellement.',
+   'Invention et découverte ont des fonctions différentes. La découverte concerne ce qui existait déjà sans être reconnu ; l’invention institue le problème tel que ses conditions singulières sont enfin saisissables. La solution n’est pas pour autant laissée à la fantaisie du chercheur.'
+  ]},
+  {title:'Pourquoi les faux problèmes sont-ils si persistants ?',from:5,to:9,lead:'Deux diagnostics distincts débouchent sur une même question : comment l’intelligence fabrique-t-elle des différences qui ne sont pas celles du réel ?',notes:[
+   'Le problème inexistant pose comme premier un terme qui résulte déjà d’une opération de pensée ; le problème mal posé divise mal un mixte réel. Leur racine commune est la confusion du plus et du moins avec des différences de nature. Il faut conserver cette différence entre les deux diagnostics.',
+   'Le non-être et le désordre ne constituent pas simplement un être ou un ordre diminués : leur représentation ajoute une négation ou l’attente d’un ordre différent. Demander comment l’être surgit du néant, ou l’ordre du désordre, transforme ce résultat d’une opération en origine fictive.',
+   'Le mouvement rétrograde du vrai explique une autre inversion : une fois le nouveau produit, la pensée en projette la possibilité dans le passé. Ce n’est pas la même chose que la prévision pratique d’un projet ; la critique vise la prétention à faire du possible abstrait la raison de l’existence réelle.',
+   'Les deux familles de faux problèmes reconduisent ce qu’elles distinguent à une mesure commune. La différence qualitative n’est alors plus pensée positivement : il ne reste que des degrés d’une identité supposée. Deleuze prépare par là sa critique du négatif au chapitre II.',
+   'Intelligence, instinct et intuition ne sont pas trois facultés concurrentes. L’intelligence constitue spontanément des problèmes et l’instinct trouve plutôt des solutions ajustées ; ni l’un ni l’autre ne garantissent la vérité du problème. L’intuition intervient dans l’intelligence elle-même, en exerçant sur ses découpages une fonction critique.'
+  ]},
+  {title:'Dépasser le tournant de l’expérience et recouper les lignes',from:10,to:14,lead:'La difficulté technique est de rejoindre les conditions de l’expérience sans transformer une distinction de méthode en séparation de deux mondes.',notes:[
+   'Les tendances pures ne sont pas des parties matérielles qu’on pourrait extraire du mixte. L’intuition prolonge chaque ligne au-delà de sa composition utilitaire pour découvrir les articulations qui rendent l’expérience possible. Les conditions recherchées doivent être singulières, non plus générales que l’expérience.',
+   'La perception pure de Matière et mémoire désigne une limite de droit : une perception soustraite à l’apport du souvenir et de l’affection, rapportée à la matière selon les actions possibles du corps. Ce n’est ni une perception totale ni un état ordinaire de conscience.',
+   'La perception concrète comporte au moins trois contributions : sélection des images en fonction de l’action, affection lorsque le corps subit une action sur lui-même, mémoire qui enrichit la perception présente. La division méthodique ne prétend pas qu’on puisse vivre empiriquement chacune de ces lignes à l’état pur.',
+   'Le tournant de l’expérience est le point où le réel devient expérience orientée par l’utilité. Remonter au-delà de ce tournant consiste à prolonger les lignes vers des limites concrètes, les percepts purs. Le rapprochement avec le calcul infinitésimal concerne cette exigence de précision qualitative ; il ne transforme pas la métaphysique en calcul mathématique.',
+   'Le retournement vient après la division : les lignes prolongées se recoupent en un point qui rend raison de leur composition, non dans le mixte indifférencié de départ. Le probabilisme qualitatif désigne la convergence de recherches distinctes. Les rapports du corps et de l’âme, puis le rapprochement de la mémoire et de l’expérience mystique, illustrent cette démarche sans en faire des démonstrations expérimentales.'
+  ]},
+  {title:'Le temps comme critère de précision',from:15,to:16,lead:'La dernière règle change le plan sur lequel le problème doit être formulé.',notes:[
+   'Temporaliser le problème, c’est rechercher comment ses termes se constituent dans leur changement, plutôt que d’opposer des abstractions simultanément données. Cette règle engage la métaphysique vers des rythmes et des durées qui ne se réduisent pas à notre expérience humaine.',
+   'L’intelligence orientée vers l’action tend à spatialiser, mais la matière présente elle-même un versant quantitatif. La science n’est donc pas illusoire : elle atteint un aspect réel. L’erreur commence lorsque son régime d’intelligibilité est étendu à toute différence, ce que les chapitres IV et V devront expliquer ontologiquement.'
+  ]}
+ ],
+ two:[
+  {title:'Construire le problème des deux multiplicités',from:1,to:5,lead:'Le rapprochement de Bergson et de Riemann est un moment de construction conceptuelle, non une simple analogie avec une mélodie.',notes:[
+   'La durée associe continuité et hétérogénéité : ses phases ne sont pas des états extérieurs les uns aux autres. Deleuze en fait une multiplicité dont les différences sont internes au changement et non des quantités ajoutées à un substrat identique.',
+   'Le temps homogène combine deux opérations : conserver une succession et la représenter par des positions simultanément disponibles dans un espace idéal. La mesure est légitime, mais elle résulte d’une spatialisation ; elle n’explique pas la succession qu’elle représente.',
+   'L’espace apparaît d’abord comme le côté impur du mixte. Cette opposition n’est que provisoire : dès que la durée reçoit une portée ontologique, il faut donner aussi à l’étendue et à la spatialisation un fondement dans les choses. Le chapitre IV apporte cette médiation.',
+   'Le critère décisif ne tient pas au nombre de parties, mais à leur régime de division. Dans une multiplicité numérique, des parties distinctes peuvent être posées avant l’opération ; dans une multiplicité qualitative, la division transforme le tout et actualise des différences qui n’étaient pas déjà séparées.',
+   'Riemann distingue des multiplicités discrètes, dont le principe de mesure réside dans le comptage des éléments, et continues, dont les rapports métriques requièrent une détermination supplémentaire. Deleuze rapproche cette distinction de la lecture bergsonienne, puis la déplace vers la division qualitative. Il ne faut donc identifier ni toute variété continue à la durée, ni une métrique mathématique à une expérience vécue.'
+  ]},
+  {title:'Objectivité, subjectivité et virtualité',from:6,to:10,lead:'Ces termes désignent ici des régimes de multiplicité, et non le partage ordinaire entre opinion subjective et connaissance objective.',notes:[
+   'Dans le régime objectif tel que Deleuze le caractérise, les parties sont actuelles ou distinctes en droit : leur division ne change pas la nature de la multiplicité. Il ne s’agit pas de nier toute interaction matérielle, mais de préciser le modèle de la divisibilité numérique.',
+   'Le nombre se constitue en traitant provisoirement chaque unité comme indivisible et en juxtaposant les unités. Une autre convention d’unité reste possible sans changer le régime du comptage : un métrage peut être exprimé en mètres ou en centimètres.',
+   'Le régime subjectif est au contraire celui d’une multiplicité dont les parties sont virtuelles. Isoler une composante d’un sentiment complexe ne fait pas simplement apparaître un élément déjà autonome : cette opération peut transformer le sentiment même. Cette définition technique prépare le déplacement hors de la psychologie.',
+   'La durée est simultanément continue, hétérogène et simple. Sa simplicité ne signifie pas qu’elle soit indivisible : elle se divise en changeant de nature. Il faut éviter de remplacer la pluralité numérique par l’image d’une unité compacte et sans articulation.',
+   'Le virtuel prend ici un premier sens positif : les différences appartiennent réellement au tout sans être données comme parties actuelles. Leur actualisation est une différenciation. Deleuze n’a pas encore établi l’être du passé pur ; c’est le travail du chapitre III.'
+  ]},
+  {title:'La différence positive et la portée ontologique du mouvement',from:11,to:14,lead:'La critique dialectique est une conséquence de la théorie des multiplicités, non un débat philosophique ajouté au chapitre.',notes:[
+   'L’Un et le Multiple sont des concepts trop larges tant qu’ils ne disent pas quel mode d’unité et de division est à l’œuvre. Une synthèse de ces abstractions ne restitue pas la nuance singulière d’une durée. Le concept de multiplicité substitue à leur opposition une typologie précise.',
+   'Deleuze refuse de faire de la négation, par limitation ou opposition, le principe de la différence. L’asymétrie du dualisme devient ici décisive : c’est la durée qui diffère qualitativement d’elle-même ; l’espace homogène ne fournit que des variations de degré. Cela ne revient pas à nier les oppositions réelles entre formes constituées.',
+   'La trajectoire peut être divisée en segments homogènes, mais un mouvement en train de s’accomplir n’est pas addition de positions immobiles. Les articulations de ce mouvement peuvent être qualitativement distinctes. Les propositions de Matière et mémoire IV éclairent ce passage.',
+   'Si le changement et les qualités appartiennent aux choses, la durée n’est plus seulement une donnée de l’introspection. La conscience humaine ouvre sur d’autres rythmes du réel ; elle ne leur fournit pas une mesure universelle. La mémoire et la contraction permettent de comprendre ce déplacement ontologique.'
+  ]}
+ ],
+ three:[
+  {title:'Les deux mémoires et les cinq sens de la subjectivité',from:1,to:4,lead:'Il faut distinguer la constitution du passé, son actualisation et les mécanismes de reconnaissance : trois problèmes que le mot mémoire risque de confondre.',notes:[
+   'Mémoire-souvenir et mémoire-contraction sont deux aspects de la durée : conservation du passé en soi, condensation de la succession dans une qualité ou un présent. Ils ne recouvrent pas la distinction de la mémoire motrice et de la mémoire représentative, qui concerne les formes de reconnaissance.',
+   'En droit, durée et mémoire sont solidaires : la succession comporte conservation. En fait, la disponibilité psychologique d’un souvenir dépend de conditions d’actualisation. L’identité de la durée et de la mémoire n’implique pas que chaque souvenir soit immédiatement accessible.',
+   'Deleuze distribue cinq fonctions : besoin et cerveau appartiennent encore à la ligne objective de la sélection et de l’action ; l’affection se situe au croisement ; souvenir et contraction constituent la ligne subjective pure. Cette typologie empêche de rabattre toutes les opérations sur un moi psychologique unique.',
+   'Le cerveau appartient, chez Bergson, au présent matériel et aux conditions sensorimotrices de l’action. La question ontologique de la conservation du passé pur n’est donc pas celle d’une localisation anatomique. Cette thèse philosophique ne réfute pas les recherches neuroscientifiques sur les traces, la consolidation et le rappel.'
+  ]},
+  {title:'Les paradoxes du passé pur et le sens',from:5,to:10,lead:'Les quatre paradoxes sont liés : saut, être, contemporanéité et coexistence à des degrés de contraction. Ils ne constituent pas quatre étapes temporelles du rappel.',notes:[
+   'Le paradoxe de l’être distingue existence et efficacité actuelle. Le fait qu’un passé ait cessé d’agir immédiatement ne permet pas de déduire qu’il a cessé d’être. Deleuze transforme ainsi une opposition psychologique en distinction ontologique de régimes.',
+   'Le paradoxe du saut exclut une reconstruction du passé à partir de présents successifs : il faut se placer d’emblée dans l’élément du passé, puis chercher un souvenir singulier. Il s’agit d’une condition philosophique de l’évocation, pas d’un mouvement dans le cerveau.',
+   'Le rapprochement avec le langage précise le saut : entendre le sens d’une phrase ne consiste pas à additionner des sons et des images déjà identifiés indépendamment. Deleuze suppose une installation dans un élément virtuel de sens, puis son actualisation. L’analogie ne constitue pas une théorie linguistique exhaustive.',
+   'Le paradoxe de la contemporanéité répond à la difficulté de la formation du passé : si le présent devait attendre de disparaître pour devenir passé, on ne pourrait expliquer son passage. Il se constitue comme présent actuel et passé virtuel selon des rapports différents ; cela ne signifie pas deux événements physiques simultanés.',
+   'Les sections du cône ne sont ni des tiroirs ni des périodes successives. Chacune figure la totalité virtuelle du passé à un degré différent de contraction ou détente. La pointe figure la situation présente et active ; le schéma est une construction philosophique, non une représentation cérébrale.',
+   'Le paradoxe de la répétition psychique ajoute que ces niveaux coexistent virtuellement avec chaque présent. Une actualisation se produit depuis un niveau propre ; elle ne fait pas glisser un souvenir à travers toutes les sections. Il faut distinguer la répétition virtuelle de la reproduction empirique du même événement.'
+  ]},
+  {title:'Les opérations de l’actualisation du souvenir',from:11,to:18,lead:'Le commentaire distingue plusieurs dimensions du rappel. Le tableau des cinq aspects et les repères qui suivent ne sont pas un protocole psychologique universel.',notes:[
+   'L’appel à un niveau du passé, l’évocation d’une image et son engagement dans l’action désignent des dimensions différentes. Il faut rendre raison du passage du souvenir pur virtuel à l’image-souvenir présente, puis à la reconnaissance pratiquement efficace.',
+   'La translation-contraction désigne le mouvement par lequel un souvenir se rapproche de la situation présente à partir de son niveau. Elle ne se confond pas avec la contraction ontologique des différents niveaux : déplacer spatialement un souvenir de coupe en coupe effacerait précisément son individualité.',
+   'La rotation oriente le souvenir vers la face pertinente pour le présent. Le schéma dynamique rend pensable son développement d’une représentation encore indivise vers des images déterminées. L’expansion psychologique relève d’une autre opération que la contraction ontologique.',
+   'Le rêve et l’automatisme sont des limites du rapport entre souvenir et action : la disponibilité de souvenirs détachés de l’action ne se confond pas avec la répétition d’un geste pratiquement efficace. Ces limites ne décrivent pas des régimes empiriques absolument purs.',
+   'La reconnaissance automatique se prolonge en mouvements appropriés ; la reconnaissance attentive revient vers l’objet et mobilise mémoire et perception en circuits. Cette distinction selon l’action n’est pas celle des deux aspects ontologiques de la mémoire (souvenir et contraction).',
+   'Bergson interprète des cas historiques d’aphasie et de troubles de reconnaissance comme des dissociations des conditions d’actualisation. Deleuze en tire une distinction philosophique entre passé pur et disponibilité psychologique. Les troubles et lésions cérébrales peuvent altérer réellement les souvenirs accessibles ; le passé pur n’est pas un diagnostic ni une preuve de conservation clinique.',
+   'L’attitude dynamique du corps soutient les opérations psychiques d’évocation et d’orientation ; le schème moteur est le prolongement sensori-moteur dans l’action utile. Ne pas confondre ce dernier avec le schéma dynamique, qui intervient dans le développement de la représentation.',
+   'Un cinquième aspect est nécessaire : l’image-souvenir doit s’incarner dans un présent nouveau, non dans celui avec lequel le souvenir pur était contemporain. Bergson lit la paramnésie, ou impression de déjà-vécu, comme un cas limite révélant cette condition. C’est une interprétation philosophique historique, pas une explication clinique générale.'
+  ]},
+  {title:'Deux inconscients et changement de problème',from:19,to:20,lead:'À la fin du chapitre, le problème n’est plus seulement le rapport du passé à un sujet.',notes:[
+   'L’inconscient ontologique désigne le passé pur, virtuel et inactif ; l’inconscient psychologique concerne le souvenir engagé dans une actualisation, mais non intégré à l’action présente. Ces sens n’équivalent pas à l’inconscient freudien ni à une localisation nerveuse.',
+   'Lorsque le présent concentre une multiplicité et que les niveaux du passé diffèrent par tension, la question s’élargit aux rapports entre rythmes et degrés au sein de la nature. Le chapitre IV examine cette coexistence sans réduire les deux lignes, perception et mémoire, à une distinction entre deux objets.'
+  ]}
+ ],
+ four:[
+  {title:'Du dualisme méthodique à l’hypothèse moniste',from:1,to:5,lead:'Le problème technique est de savoir comment l’unité ontologique des degrés de contraction peut rester compatible avec les différences qualitatives dégagées précédemment.',notes:[
+   'Le dualisme du début appartient à l’analyse d’un mixte actuel ; le monisme porte sur la coexistence virtuelle des degrés. Les deux affirmations ne se situent donc pas au même niveau. Le chapitre V doit encore expliquer la production de différences actuelles à partir de cette unité.',
+   'Le présent acquiert le statut de degré le plus contracté du passé, considéré sous le rapport de la mémoire-contraction. Il ne faut pas effacer pour autant la distinction de nature entre souvenir pur et perception actuelle qui organisait le chapitre III.',
+   'La contraction relie le rythme de vibrations matérielles et la qualité perçue sans réduire l’une à un simple nombre d’impressions. Bergson propose une genèse qualitative de la perception ; il ne fournit pas une loi physique ou neurophysiologique de conversion de la fréquence en qualité.',
+   'Deleuze distribue trois formulations à travers les textes : pluralisme généralisé des durées spécifiques, pluralisme restreint des êtres qui durent par participation au Tout, puis monisme d’un Temps unique. Ce ne sont pas trois théories physiques concurrentes ni nécessairement trois périodes strictement successives.',
+   'La question « un ou plusieurs ? » n’est résolue qu’en changeant de type de multiplicité : un temps virtuel n’est pas une unité numérique contenant des instants juxtaposés. Il faut comprendre le mode de coexistence des flux, et non les compter comme des objets.'
+  ]},
+  {title:'Simultanéité vécue, temps métriques et relativité',from:6,to:10,lead:'La triplicité des flux et le débat Einstein/Bergson doivent être étudiés en distinguant soigneusement les domaines de validité.',notes:[
+   'La simultanéité de deux flux vécus suppose une durée dans laquelle ils sont saisis ensemble. Ce troisième flux peut lui-même participer à ce qu’il englobe. Deleuze parle d’une structure fondamentale de coexistence, et non d’une horloge absolue extérieure à tous les événements.',
+   'Deleuze conserve ensemble le monisme virtuel, la pluralité actuelle des flux et les degrés coexistants de contraction. La pluralité des rythmes n’implique donc pas chez lui une pluralité numérique de touts temporels indépendants. Cette synthèse demeure une thèse de métaphysique.',
+   'Dans Durée et simultanéité, Bergson distingue temps vécu et temps mesuré dans le contexte de la relativité restreinte. Deleuze reprend une défense de sa démarche. Les écarts de temps propre selon les trajectoires sont cependant des phénomènes physiques vérifiables ; ils ne sont pas une illusion de calcul. Le monisme philosophique n’autorise pas à les nier.',
+   'Il faut séparer la synchronisation conventionnelle d’horloges éloignées, la coïncidence locale d’un événement et d’une horloge, le rapport de ce couple à notre durée vécue et la coexistence qualitative des flux. Ces rapports ne sont pas quatre versions interchangeables de la simultanéité physique.',
+   'L’espace-temps de Minkowski constitue une construction physique rigoureuse qui n’a pas pour finalité de restituer l’expérience vécue. La critique de Deleuze vise le passage non justifié de la représentation métrique à une ontologie du temps ; elle ne démontre ni l’insuffisance empirique de la relativité ni un présent simultané absolu.'
+  ]},
+  {title:'Pourquoi l’espace reçoit enfin un fondement réel',from:11,to:12,lead:'La spatialisation, d’abord dénoncée comme source de confusion, doit désormais être expliquée.',notes:[
+   'La matière concrète est déjà étendue et conserve un minimum de durée. L’espace homogène est le schème limite d’une détente telle que les moments deviendraient entièrement extérieurs les uns aux autres. Il est donc fondé dans une tendance réelle sans être identique à la matière concrète.',
+   'Matière et intelligence ont une genèse corrélative : l’intelligence se forme comme organe d’action sur la matière, tandis que cette matière offre le versant de spatialisation sur lequel elle s’exerce. Il ne s’agit pas de déduire une réalité d’un ordre préconstitué dans l’autre ; la différenciation de leurs lignes devient la question du chapitre V.'
+  ]}
+ ],
+ five:[
+  {title:'Du dualisme qui analyse au dualisme qui s’engendre',from:1,to:5,lead:'Le dernier chapitre reprend rétrospectivement la méthode du premier : distinguer des tendances dans un produit n’explique pas encore la production de ce produit.',notes:[
+   'L’analyse du mixte actuel distingue des tendances de nature différente. L’exposé du livre n’en fait pas deux substances éternellement séparées ; la question est désormais de reconstruire les conditions de leur genèse.',
+   'Le dualisme initial est asymétrique : la durée porte la différence de nature elle-même, tandis que l’espace homogène fournit des degrés. Cette asymétrie évite de donner aux deux tendances une essence positive indépendante équivalente.',
+   'Après le passage par le monisme, les degrés du virtuel coexistent dans une totalité qui n’est pas déjà actualisée. La distinction de nature ne se déduit donc pas de deux degrés mesurables : elle doit être produite par une différenciation.',
+   'Le dualisme engendré désigne précisément la divergence des lignes actuelles à partir de l’unité virtuelle. Matière/vie, plante/animal et instinct/intelligence sont des lignes qui se distinguent génétiquement, non les deux termes abstraits d’un partage antérieur.',
+   'Deux modes de division se répondent : l’intuition remonte du mixte actuel aux tendances pures ; l’actualisation descend pour ainsi dire du virtuel vers les produits différenciés. Le recoupement des lignes et leur divergence ne sont pas une même opération effectuée en sens inverse.'
+  ]},
+  {title:'Différencier positivement : nouveauté et vie',from:6,to:12,lead:'Il faut comprendre le statut des produits, des obstacles et du Tout ouvert sans transformer l’élan vital en une force scientifique.',notes:[
+   'Le possible critiqué par Bergson est l’image du réel constitué projetée en arrière. Le virtuel deleuzien possède au contraire une réalité propre sans la forme actuelle à venir. Un projet humain peut évidemment comporter des options prévues ; ce n’est pas la cible de la critique ontologique.',
+   'La réalisation suit le modèle de la ressemblance et de la limitation : certaines formes possibles deviennent réelles. L’actualisation produit des déterminations qui ne ressemblent pas à la virtualité dont elles procèdent. Création ne veut donc pas dire apparition sans conditions.',
+   'Les résistances de la matière interviennent dans les bifurcations ; elles ne sont pas, dans cette lecture, le principe positif de la différenciation. Les oppositions entre produits sont secondes par rapport à leur production. Deleuze ne prétend pas que les conflits et obstacles empiriques n’existent pas.',
+   'La critique bergsonienne du mécanisme, du finalisme et de certains modèles évolutionnistes appartient à son contexte historique. L’élan vital nomme un problème métaphysique de la nouveauté et non un processus biologique mesurable, une réfutation de la sélection naturelle ou une explication concurrente de l’évolution contemporaine.',
+   'Les degrés du cône fournissent à Deleuze un schème de coexistence virtuelle, tandis que les lignes de vie actualisent des différences qualitatives. Chaque ligne conserve virtuellement quelque chose de la totalité : une frange d’instinct dans l’intelligence, une frange d’intelligence dans l’instinct. La séparation actuelle n’est jamais une pureté absolue.',
+   'Le vivant est décrit comme poseur et résolveur de problèmes : par exemple, les formes de l’œil relativement à la lumière. Une solution peut être réussie dans son milieu tout en arrêtant relativement un mouvement de création. Cela ne constitue pas un jugement de valeur biologique sur les espèces.',
+   'Le Tout ouvert n’est pas la somme de toutes les formes produites. Il ne contient pas les résultats comme un plan : les directions et les moyens se constituent au cours du mouvement. La finalité ainsi déplacée désigne une orientation qui se crée, et non une providence prévoyant les résultats.'
+  ]},
+  {title:'De la liberté à l’émotion créatrice et à l’ouverture mystique',from:13,to:16,lead:'Le dernier déplacement vers Les Deux Sources de la morale et de la religion n’est pas une morale plaquée sur la biologie : il interroge la capacité d’une ligne actuelle à rouvrir le mouvement créateur.',notes:[
+   'Bergson fait du cerveau un centre d’indétermination : l’écart matériel entre excitation et réaction laisse place à plusieurs réponses et à l’actualisation de la mémoire. L’intérêt philosophique de l’intervalle est qu’une conduite peut exprimer la durée personnelle, sans invoquer un supplément de force spirituelle mesurable.',
+   'L’intelligence organise des moyens mais ne suffit pas à fonder la cohésion sociale. Obligation et fonction fabulatrice jouent le rôle d’un instinct virtuel de l’intelligence : stabiliser la société close. Le second écart entre intelligence individuelle et pression sociale prépare une ouverture différente de l’intervalle sensorimoteur.',
+   'L’émotion créatrice n’est pas un affect ordinaire simplement plus intense : au lieu de découler d’une représentation, elle engendre des représentations et des idées. Personnelle sans être individuelle, elle traverse les limites de la société close. Deleuze y lit une mémoire cosmique et une genèse de l’intuition ; la musique est un cas privilégié, sans exclure les arts de fabulation.',
+   'Le philosophe recoupe des lignes de faits et atteint une probabilité qualitative ; le mystique, chez Bergson, prolonge l’émotion créatrice dans l’action, notamment dans son interprétation de la mystique chrétienne. Deleuze en fait la limite active de la méthode, non un quatrième concept après durée, mémoire et élan vital. La certitude de cette expérience ne devient pas pour le philosophe une démonstration de Dieu ou de l’immortalité ; il la considère du dehors.'
+  ]}
+ ]
+};
+
+/* V11.07: one reading, one analytical level. The historic Atlas 1 renderer
+   remains the authority for the unedited source; the former general guide is
+   deliberately not reproduced in the experimental dossier. */
+const bergsonLocalGloss=new Map();
+const deepThemes={one:'Méthode',two:'Durée et multiplicité',three:'Mémoire et subjectivité',four:'Temps et Nature',five:'Vie et création'};
+function reviseBergsonDepth(target,k){
+ const fold=target.querySelector('.a0-inline-chapter'),body=fold?.querySelector(':scope > .bodytext'),flow=fold?.querySelector('.a0-argument-flow');if(!fold||!body||!flow)return;
+ const units=[...flow.querySelectorAll('.a0-reading-argument')],groups=bergsonDeep[k];if(!groups||groups.reduce((n,g)=>n+g.notes.length,0)!==units.length)throw Error('Repères non concordants : '+k);
+ fold.querySelector(':scope > summary h3').textContent='Approfondir le chapitre';
+ const count=fold.querySelector('.a0-chapter-meta');count.textContent=units.length+' repères · '+groups.length+' questions de fond';
+ // The introduction and the three generic summaries have already done their
+ // job in the main course. Replace them, not add another layer.
+ for(const node of [...body.children])if(node.matches('p'))node.remove();
+ fold.querySelector(':scope > .a0-chapter-context')?.remove();
+ const first=document.createElement('p');first.className='a0-depth-intro';first.textContent='Ces questions reprennent les passages du livre qui demandent un examen plus précis. Les références de lecture restent celles du chantier V10 ; le découpage et les reformulations sont les nôtres.';
+ const controls=document.createElement('div');controls.className='a0-depth-tools';controls.innerHTML=button('Tout lire','data-a0-deep-all="'+e(k)+'" aria-expanded="false"','a0-deep-all');
+ flow.replaceChildren(first,controls);
+ groups.forEach((g,i)=>{
+  const d=document.createElement('details');d.id='a0-deep-'+k+'-'+(i+1);d.className='a0-depth-theme';d.dataset.a0DepthTheme=k;
+  d.innerHTML='<summary><span>'+e(g.title)+'</span></summary><p class="a0-theme-lead">'+e(g.lead)+'</p>';
+  for(let n=g.from;n<=g.to;n++){
+   const article=units[n-1];article.id='a0-unit-'+k+'-'+n;const content=article.querySelector('.bodytext'),source=content.querySelector('.a0-unit-source');
+   const p=document.createElement('p');p.className='a0-depth-comment';p.textContent=g.notes[n-g.from];
+   content.replaceChildren(p,source);source.querySelector('b').textContent='Passages :';d.append(article);
+  }
+  flow.append(d);
+ });
+ const extras=fold.querySelector('.a0-chapter-support'),practice=fold.querySelector('.a0-chapter-practice'),refs=fold.querySelector('.a0-chapter-references');
+ extras.id='a0-tables-'+k;extras.querySelector(':scope > summary').textContent='Tableaux de travail ('+extras.querySelectorAll('table').length+')';
+ practice.id='a0-ateliers-'+k;practice.querySelector(':scope > summary').textContent='Ateliers corrigés ('+practice.querySelectorAll('[data-a1-bergson-deleuze-'+k+'-lab]').length+')';
+ refs.id='a0-sources-'+k;refs.querySelector(':scope > summary').textContent='Textes, références et état de lecture';
+}
+function alias(parent,id,target,work=''){
+ if(!id)return;const s=document.createElement('span');s.id=id;s.hidden=true;s.dataset.a0Alias=target;if(work)s.dataset.a1BergsonWork=work;parent.append(s);
+}
+function reviseBergsonGloss(panel,old,concepts){
+ const gloss=panel.querySelector('[data-a1-bergson-gloss-index]');if(!gloss||!old)return;
+ const existing=[...gloss.querySelectorAll('[data-a1-bergson-gloss-term] button')].map(text);
+ const groups=[...old.querySelectorAll('.concept-group')];const names=new Set();
+ const corrections={
+  'Liberté':'Chez Bergson, acte qui exprime la durée entière d’une personnalité, au lieu de choisir mécaniquement entre des options déjà données. Dans le chapitre V, l’intervalle entre excitation et action ouvre une possibilité d’invention.',
+  'Sujet':'Dans ce commentaire, les cinq aspects de la subjectivité distinguent besoin, cerveau, affection, souvenir et contraction : ils ne relèvent pas tous du même plan.',
+  'Finalité':'Orientation qui se constitue en se réalisant, sans programme préalable du Tout. Bergson critique le finalisme radical aussi bien que le mécanisme.',
+  'Perception pure':'Limite de droit de la perception soustraite aux apports de la mémoire et de l’affection, sélection des images selon l’action possible du corps ; non une perception totale ni un état vécu ordinaire.'
+ };
+ const mk=(name,definition='')=>{if(names.has(name))return '';names.add(name);if(definition)bergsonLocalGloss.set(name,corrections[name]||definition);return button(name,'data-a0-local-term="'+e(name)+'"','a0-gloss-term')};
+ const html=groups.map(g=>{const title=text(g.querySelector('h4'));return '<section class="a0-gloss-group"><h4>'+e(title)+'</h4><div class="a0-gloss-terms">'+[...g.querySelectorAll('.term-card')].map(b=>mk(text(b.querySelector('b')),text(b.querySelector('span > span')))).join('')+'</div></section>'}).join('');
+ const remaining=existing.filter(n=>!names.has(n));
+ const extra=remaining.length?'<section class="a0-gloss-group"><h4>Autres notions contextualisées</h4><div class="a0-gloss-terms">'+remaining.map(n=>mk(n)).join('')+'</div></section>':'';
+ gloss.id='a0-bergson-glossary';gloss.replaceChildren();gloss.innerHTML='<summary>Glossaire du Bergsonisme</summary>'+html+extra;
+ alias(gloss,'a1ped-work-bergson-10',gloss.id);alias(gloss,old.id,gloss.id);
+ // The original transversal index is a network, not the local glossary.
+ 
+}
+function retargetBergsonMap(map){
+ const tables=[...map.querySelectorAll('table')];
+ const course=k=>'a0-course-'+k,unit=(k,n)=>'a0-unit-'+k+'-'+n;
+ const destinations=[
+  chapterKeys.map(course),
+  [unit('one',3),unit('one',5),unit('one',10),unit('one',14),unit('one',15)],
+  [unit('two',1),unit('two',4),unit('two',8),unit('two',6),unit('two',10),unit('two',5),unit('two',11),unit('two',9)],
+  [unit('three',5),unit('three',5),unit('three',6),unit('three',9),unit('three',12),unit('three',13),unit('three',17),unit('three',17),unit('three',18)],
+  [unit('one',10),unit('one',13),unit('four',7),unit('five',4)],
+  [unit('five',6),unit('five',7),unit('five',7),unit('one',7),unit('five',8),unit('five',9),unit('five',7)],
+  [unit('five',4),unit('five',10),unit('five',10),unit('five',13),unit('five',14),unit('five',15),unit('five',16)]
+ ];
+ tables.forEach((t,i)=>[...t.querySelectorAll('tbody tr')].forEach((row,j)=>{const dest=destinations[i]?.[j];if(dest)row.querySelectorAll('.a1matrix-rowlinks [data-a1-anchor]').forEach(b=>b.dataset.a1Anchor=dest)}));
+ const head=map.querySelector('.a1matrix-card h3');if(head)head.textContent='Architecture des cinq chapitres';
+ const help=map.querySelector('.a1matrix-help');if(help)help.textContent='Les titres du premier tableau mènent à la lecture principale des cinq chapitres. Les six volets suivants renvoient à des repères approfondis précis. En portrait les lignes deviennent des fiches ; en paysage le tableau retrouve ses colonnes.';
+ const ds=[...map.querySelectorAll('details.a1kant-extra')];if(ds.length){const controls=document.createElement('div');controls.className='a0-depth-tools';controls.innerHTML=button('Ouvrir les six volets','data-a0-map-all aria-expanded="false"','a0-deep-all');ds[0].before(controls)}
+}
 function installBergsonCourse(c,hero){
- const panel=c.querySelector('#a1-bergson-reader'),map=c.querySelector('#a0-map-shell'),annex=c.querySelector('#a0-annexes');if(!panel||!hero)return;
- const original=[...c.children];const detailed=new Map(chapterKeys.map(k=>[k,c.querySelector('[data-a0-chapter="'+k+'"]')]));
- if(detailed.size!==5||[...detailed.values()].some(n=>!n))return;
- const archive=document.createElement('details');archive.className='section-card a0-course-archive';archive.id='a0-course-archive';archive.innerHTML='<summary><h3>Guide analytique et travaux complémentaires</h3></summary>';
- const oldIntro=hero.querySelector(':scope > p');if(oldIntro){const p=document.createElement('p');p.textContent='Comment comprendre le changement, le passé et la création ?';oldIntro.before(p);archive.append(oldIntro)}
- original.forEach((node,i)=>{if([hero,panel,map,annex,...detailed.values()].includes(node))return;if(!node.id)node.id='a0-course-original-'+i;archive.append(node)});
+ const panel=c.querySelector('#a1-bergson-reader'),map=c.querySelector('#a0-map-shell'),annex=c.querySelector('#a0-annexes');if(!panel||!hero||!map||!annex)return;
+ const original=[...c.children];const detailed=new Map(chapterKeys.map(k=>[k,c.querySelector('[data-a0-chapter="'+k+'"]')]));if([...detailed.values()].some(n=>!n))return;
+ const find=regex=>original.find(n=>regex.test(text(n.querySelector('h3'))));
+ const oldGloss=find(/^9\. Concepts/),oldConcepts=find(/^Concepts de cette œuvre/),oldSources=find(/^10\. Repères/),oldExercise=find(/^Comprendre sans réciter/),originalNav=original.find(n=>n.matches('nav'));
+ // Redirect the original anchors instead of leaving invisible obsolete summaries.
+ const legacyTargets=[
+  [/^1\. Orientation/,'a0-course-intro','1'],[/^2\. Le problème/,'a0-course-intro','2'],[/^3\. Architecture/,'a0-course-end','3'],
+  [/^4\. Méthode/,'a0-chapter-one','4'],[/^5\. Durée/,'a0-chapter-two','5'],[/^6\. Mémoire/,'a0-chapter-three','6'],[/^7\. Actualisation/,'a0-chapter-five','7'],[/^8\. Difficultés/,'a0-depth-index','8']
+ ];
+ const previous=hero.querySelector(':scope > p');if(previous)previous.textContent='Comment comprendre le changement, le passé et la création ?';
  const frag=document.createDocumentFragment();
  bergsonCourse.forEach(ch=>{
   const section=document.createElement('section');section.className='section-card a0-course-section';section.id='a0-course-'+ch.key;section.dataset.a0CourseSection=ch.key;
   section.innerHTML='<h3>'+e(ch.title)+'</h3><div class="bodytext a0-course-body">'+ch.html+'</div>';
-  const deep=detailed.get(ch.key);if(deep){
-   const index=chapterKeys.indexOf(ch.key),fold=deep.querySelector('.a0-inline-chapter');const heading=fold?.querySelector(':scope > summary h3');if(heading)heading.textContent='Approfondissement · '+chapterNames[index];
-   const note=deep.querySelector('.a0-chapter-context');if(note&&note.firstChild)note.firstChild.textContent='Guide analytique : ';
-   if(fold)fold.open=false;section.append(deep);
-  }
+  const deep=detailed.get(ch.key);if(deep){reviseBergsonDepth(deep,ch.key);deep.querySelector('.a0-inline-chapter').open=false;section.append(deep)}
   frag.append(section);
  });
- hero.after(frag);c.append(panel);if(map)c.append(map);c.append(archive);if(annex)c.append(annex);
+ // Keep the five chapter titles in the reader panel as previewed destinations;
+ // the actual glossary and map open where they are, without a scroll/jump.
+ c.replaceChildren(hero,panel,frag);
+ panel.classList.add('a0-bergson-resources');panel.querySelector(':scope > p')?.remove();
+ panel.querySelector('[data-a0-preview="map"]')?.parentElement.remove();panel.querySelector('h3').after(map);delete map.dataset.a0MapInPanel;map.open=false;retargetBergsonMap(map);
+ const chPanel=panel.querySelector('.a0-chapters-panel');chPanel.open=false;chPanel.querySelector(':scope > summary').textContent='Les cinq chapitres';
+ chPanel.querySelector('.a0-chapter-context').remove();
  const previewSummaries=[
   'Pourquoi une bonne réponse peut-elle échouer si la question est mal posée ? Partir d’une situation concrète pour comprendre la méthode de Bergson.',
   'Pourquoi entendre une mélodie n’est-il pas la même chose que compter ses notes ? Comprendre la durée et les deux manières de former un ensemble.',
@@ -365,10 +568,35 @@ function installBergsonCourse(c,hero){
   'Comment des changements de rythmes différents peuvent-ils avoir lieu ensemble ? Distinguer la coexistence des durées et la mesure physique.',
   'Comment une forme nouvelle se crée-t-elle plutôt que d’exécuter un plan ? Comprendre la différenciation, le virtuel et l’ouverture.'
  ];
- panel.querySelectorAll('[data-a0-reader-preview="chapter"]').forEach((b,i)=>{b.dataset.a0CourseTarget='a0-course-'+chapterKeys[i];b.dataset.a0PreviewSummary=previewSummaries[i]+' Lecture principale, suivie de son approfondissement facultatif.'});
- const note=panel.querySelector('.a0-chapters-panel > .a0-chapter-context');if(note)note.textContent='Ces cinq entrées mènent à la lecture principale. Chaque chapitre contient son étude approfondie, ses tableaux, ses ateliers et ses sources si tu souhaites aller plus loin.';
- const help=map?.querySelector('.a1matrix-help');if(help)help.textContent=help.textContent.replace('Les titres des lignes mènent aux sections du guide.','Les titres des lignes mènent aux sections du guide analytique conservé en fin de dossier.');
+ panel.querySelectorAll('[data-a0-reader-preview="chapter"]').forEach((b,i)=>{b.dataset.a0CourseTarget='a0-course-'+chapterKeys[i];b.dataset.a0PreviewSummary=previewSummaries[i];});
+ reviseBergsonGloss(panel,oldGloss,oldConcepts);
+ const transforms=panel.querySelector('[data-a1-bergson-reader-transformations]')?.closest('details'),raccord=panel.querySelector(':scope > .a1matrix-links > button[data-a1-bergson-target]')?.parentElement;
+ const links=document.createElement('details');links.className='a0-annex-group';links.id='a0-annex-links';links.innerHTML='<summary>Accès aux dossiers liés</summary>';if(transforms)links.append(transforms);if(raccord)links.append(raccord);if(oldConcepts){oldConcepts.querySelector('h3').textContent='Notions transversales';links.append(oldConcepts)}
+ annex.querySelector('summary').after(links);
+ // One concise index for the second level, accessible without searching passages.
+ const idx=document.createElement('details');idx.id='a0-depth-index';idx.className='a0-depth-index';idx.innerHTML='<summary>Approfondissements par question</summary><div class="a0-depth-index-list">'+chapterKeys.map((k,i)=>'<section><h4>'+e(chapterNames[i])+'</h4>'+bergsonDeep[k].map((g,j)=>button(g.title,'data-a0-jump="a0-deep-'+k+'-'+(j+1)+'"','a0-index-question')).join('')+'</section>').join('')+'</div>';
+ chPanel.after(idx);
+ // Retain the former overall exercise as the cross-chapter check, separate from
+ // chapter workshops. Its six questions are replaced by three integrative ones.
+ const end=c.querySelector('#a0-course-end');const assessment=document.createElement('details');assessment.id='a0-bergson-bilan';assessment.className='a0-bilan';
+ assessment.innerHTML='<summary>Mettre les cinq chapitres en relation</summary><p>Essaie de reconstruire l’enchaînement sans relire les définitions.</p>'+
+ [['Pourquoi la méthode du premier chapitre ne peut-elle pas suffire à expliquer la création ?','Elle distingue les tendances dans l’expérience mêlée ; le dernier chapitre doit expliquer la genèse de ces différences à partir du virtuel. La durée, la mémoire et le monisme constituent les médiations entre ces deux opérations.'],
+  ['Comment le chapitre III rend-il possible le problème du chapitre IV sans le résoudre ?','L’être du passé et la coexistence des niveaux montrent comment une multiplicité peut être virtuelle sans être une juxtaposition. Il faut encore comprendre si et comment les rythmes de la nature coexistent, puis distinguer ce problème de la mesure physique.'],
+  ['Pourquoi l’ouverture créatrice n’est-elle pas un simple retour à l’intuition initiale ?','L’intuition exerce d’abord une fonction de méthode. Après l’étude de la différenciation et de la fermeture des lignes vivantes, la création et l’émotion posent la question de sa genèse et de son prolongement actif.']].map(([q,a])=>'<details class="a0-bilan-question"><summary>'+e(q)+'</summary><p>'+e(a)+'</p></details>').join('');
+ end.append(assessment);
+ if(oldExercise){alias(assessment,oldExercise.id,assessment.id);alias(assessment,oldExercise.querySelector('h3')?.id,assessment.id)}
+ const sources=document.createElement('section');sources.id='a0-bergson-sources';sources.className='section-card a0-source-index';sources.innerHTML='<h3>Textes et état de lecture</h3><p class="bodytext">Les repères de l’étude approfondie renvoient aux passages de la traduction anglaise et aux textes de Bergson déjà identifiés dans Atlas. Les paginations dépendent de l’édition ; nous ne les assimilons pas à une pagination française vérifiée. Les tableaux et ateliers sont des reconstructions éditoriales, non des extraits de Deleuze.</p><div>'+chapterKeys.map((k,i)=>button(chapterNames[i],'data-a0-jump="a0-sources-'+k+'"','a0-index-question')).join('')+'</div>';
+ c.append(sources);if(oldSources){alias(sources,oldSources.id,sources.id);alias(sources,oldSources.querySelector('h3')?.id,sources.id)}
+ for(const [regex,dest,work] of legacyTargets){const old=find(regex);if(!old)continue;const parent=c.querySelector('#'+dest);if(!parent)continue;alias(parent,old.id,dest);alias(parent,old.querySelector('h3')?.id,dest,work)}
+ // Annex families stay independent; opening a family exposes titles, not an
+ // overwhelming scroll of confrontation paragraphs.
+ for(const sec of annex.querySelectorAll('.a0-annex-section')){
+  const h=sec.querySelector('h3,h2,h4');if(!h)continue;
+  const item=document.createElement('details');item.className='a0-annex-item';const s=document.createElement('summary');s.append(h);item.append(s);sec.before(item);item.append(sec);h.classList.add('a0-annex-item-title');
+ }
+ c.append(annex);if(originalNav)c.append(originalNav);
 }
+
 function targetBySelector(selector){try{return main()?.querySelector(selector)||null}catch{return null}}
 function destinationText(r,subject=''){return (r===activeRoute?'Dans ce dossier':'Vers un autre dossier')+' · '+titleFor(r)+(subject?' · '+subject:'')}
 function summaryOf(r){const [p]=split(r);return records.find(x=>x.page===p)?.desc||''}
@@ -444,13 +672,14 @@ function filterGloss(){
 }
 function definition(name,context=''){
  const r=getConceptRecord(name);
- if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length){navigate('concept/'+encodeURIComponent(name));return}
+ if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
  const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':''].filter(Boolean).find(k=>r.regimes[k]);
- const first=preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
+ const localDef=p==='work-bergson'&&(!preferred||['Liberté','Sujet','Finalité','Perception pure'].includes(name))?bergsonLocalGloss.get(name):'';
+ const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
  const para=x=>'<p>'+e(x||'')+'</p>';
- const local=preferred?'<p class="a0-context-label">Dans '+e(preferred)+'</p>':'<p class="a0-context-label">Définition générale</p>';
+ const local=(localDef||preferred)?'<p class="a0-context-label">Dans '+e(localDef?'Le Bergsonisme':preferred)+'</p>':'<p class="a0-context-label">Définition générale</p>';
  const others=ordered.length?'<details class="a0-definition-other"><summary>Comparer les autres régimes ('+ordered.length+')</summary>'+ordered.map(([k,d])=>'<section><h3>'+e(k)+'</h3>'+para(d.hook)+para(d.definition)+(d.sources?'<p class="source-note">'+e(d.sources)+'</p>':'')+'</section>').join('')+'</details>':'';
  const legacy='<details class="a0-definition-other"><summary>Notice complète et raccords</summary>'+glossFullItem(name,true)+'</details>';
  dialog(name,local+(context?'<p class="a0-origin">'+e(context)+'</p>':'')+'<div class="a0-definition">'+para(first.hook)+para(first.definition)+(first.sources?'<p class="source-note">'+e(first.sources)+'</p>':'')+'</div>'+others+legacy+'<div class="a0-definition-actions">'+(r.isConcept?link('concept/'+encodeURIComponent(name),'Étudier le concept','a0-primary'):'')+link('glossary/'+encodeURIComponent(name),'Ouvrir dans le Glossaire','a0-secondary')+'</div>');
@@ -467,6 +696,9 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if('a0LocalTerm'in a){definition(a.a0LocalTerm);return}
+ if('a0MapAll'in a){const ds=[...main().querySelectorAll('#a0-map-shell details.a1kant-extra')],open=ds.some(d=>!d.open);ds.forEach(d=>d.open=open);b.setAttribute('aria-expanded',String(open));b.textContent=open?'Replier les six volets':'Ouvrir les six volets';savePosition();return}
+ if('a0DeepAll'in a){const ds=[...main().querySelectorAll('[data-a0-depth-theme="'+a.a0DeepAll+'"]')],open=ds.some(d=>!d.open);ds.forEach(d=>d.open=open);b.setAttribute('aria-expanded',String(open));b.textContent=open?'Replier les questions':'Tout lire';savePosition();return}
  if('a0Nav'in a){closeDialog();navigate(a.a0Nav);return}
  if('a0Preview'in a||'a0ReaderPreview'in a){ev.preventDefault();ev.stopImmediatePropagation();previewForButton(b);return}
  if('a0ConfirmRoute'in a){const r=a.a0ConfirmRoute,id=a.a0ConfirmTarget;closeDialog();if(r===activeRoute){if(id)reveal(id)}else{pendingJump=id;navigate(r)}return}
@@ -494,7 +726,7 @@ function onClick(ev){
  const match=inline.match(/getElementById\(['"]([^'"]+)['"]\)\??\.scrollIntoView/);
  if(match&&document.getElementById(match[1])){ev.preventDefault();ev.stopImmediatePropagation();reveal(match[1]);return}
 }
-function closeReadingDetail(d){d.open=false;const focus=d.matches('[data-a0-map-in-panel]')?document.querySelector('[data-a0-preview="map"]'):d.querySelector('summary');if(focus){focus.scrollIntoView({block:'start'});focus.focus({preventScroll:true})}}
+function closeReadingDetail(d){d.open=false;const focus=d.matches('[data-a0-map-in-panel]')?(document.querySelector('[data-a0-preview="map"]')||d.querySelector('summary')):d.querySelector('summary');if(focus){focus.scrollIntoView({block:'start'});focus.focus({preventScroll:true})}}
 function updateProgress(){
  const app=document.querySelector('.a0-app');if(!app)return;
  const progress=app.querySelector('.a0-progress');if(progress&&!progress.hidden){const max=Math.max(1,document.documentElement.scrollHeight-innerHeight);const percent=Math.round(Math.max(0,Math.min(1,scrollY/max))*1000)/10;progress.setAttribute('aria-valuenow',String(percent));progress.firstElementChild.style.width=percent+'%'}
@@ -523,7 +755,7 @@ function mounted(){
  if(content){const event=()=>{glossPage=0;p==='glossary'?filterGloss():filterList()};document.getElementById('a0-search')?.addEventListener('input',event);document.getElementById('a0-filter')?.addEventListener('change',event)}
  if(Array.isArray(state.open)){const opens=new Set(state.open);document.querySelectorAll('.a0-app details[data-a0-detail]').forEach(d=>d.open=opens.has(d.dataset.a0Detail))}
  document.querySelector('.a0-app').dataset.tableView='auto';const index=p==='glossary'||types.some(t=>t[0]===p)||activeRoute==='lab';document.querySelector('.a0-progress').hidden=index;if(index)document.querySelector('.a0-toc-toggle').hidden=true;updateReturn();
- requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else window.scrollTo(0,Number(state.y)||0);updateProgress()}));
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else if(state.resumeAnchor&&state.anchor){const id=state.anchor;delete state.resumeAnchor;if(store[activeRoute])delete store[activeRoute].resumeAnchor;persist();reveal(id,false)}else window.scrollTo(0,Number(state.y)||0);updateProgress()}));
 }
 PAGE_HANDLERS.atlas0=app;
 afterRender=function(p,arg){baseAfter(p,arg);if(p==='atlas0')mounted();else{activeRoute='';jumpStack=[];lastDetails=null}};
@@ -532,6 +764,6 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS0_V11=Object.freeze({version:'0.6',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS0_V11=Object.freeze({version:'0.7',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
 if(active())render();
 })();
