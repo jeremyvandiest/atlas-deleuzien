@@ -449,3 +449,35 @@
 .a0-app .a0-chapters-panel>.a0-chapter-context{margin:12px 15px 3px}
 .a0-app button.a0-chapter-ref{font:inherit;font-weight:650;color:#3b3731;background:none;border:0;border-bottom:1px solid #b89a5f;padding:0;cursor:pointer;text-align:left}
 .a0-app [data-a0-chapter-guide]>summary{color:#302d29;font-weight:650}
+
+/* V11.05 · Une lecture continue par chapitre, intégrée au déroulé du guide. */
+.a0-app[data-a0-route="work-bergson"] .a0-toc-item.a0-toc-depth{margin-left:10px;width:calc(100% - 10px);padding:7px 10px 7px 13px;border-left:1px solid #d5bc87;font-size:12px;color:#625b50;min-height:34px}
+.a0-app[data-a0-route="work-bergson"] .a0-toc-item.a0-toc-depth[aria-current=location]{border-left:3px solid #b68b3d;color:#292621}
+.a0-app #a0-content [data-a0-inline-section].section-card{border:0!important;padding:0!important;margin:0 0 24px!important}
+.a0-app #a0-content .a0-inline-chapter{background:transparent!important;border:0!important;border-top:1px solid #c9ab6e!important;border-bottom:1px solid #e1d7c3!important;border-radius:0!important;margin:0;box-shadow:none}
+.a0-app #a0-content .a0-inline-chapter>summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 16px;list-style:none;padding:17px 0!important;cursor:pointer;background:transparent!important;border:0!important;scroll-margin-top:calc(var(--a0-top) + 12px)}
+.a0-app #a0-content .a0-inline-chapter>summary::-webkit-details-marker{display:none}
+.a0-app #a0-content .a0-inline-chapter>summary::after{content:'+';grid-column:2;grid-row:1/3;color:#8a6529;font:26px/1 Georgia,serif;padding:0 6px}
+.a0-app #a0-content .a0-inline-chapter[open]>summary::after{content:'−'}
+.a0-app #a0-content .a0-inline-chapter>summary h3{grid-column:1;grid-row:1;font:500 clamp(20px,2.7vw,27px)/1.3 Georgia,serif;margin:0!important;letter-spacing:-.012em}
+.a0-app .a0-chapter-meta{grid-column:1;grid-row:2;color:#786344;font:12px/1.5 system-ui,sans-serif}
+.a0-app #a0-content .a0-inline-chapter>.bodytext{padding:0 0 20px;max-width:100%;margin:0}
+.a0-app #a0-content .a0-inline-chapter .a0-chapter-context{margin:6px 0 16px}
+.a0-app .a0-chapter-reading{margin:26px 0 8px}
+.a0-app .a0-argument-flow{margin:0 0 22px;max-width:78ch}
+.a0-app .a0-argument-flow>h4{font-size:23px;margin:12px 0 15px;padding-bottom:8px;border-bottom:1px solid #d8c398}
+.a0-app .a0-reading-argument{border:0;border-bottom:1px solid #e6decc;margin:0;padding:19px 0 13px;background:transparent}
+.a0-app #a0-content .a0-reading-argument h5{font:600 19px/1.35 Georgia,serif;margin:0 0 9px}
+.a0-app .a0-reading-argument .bodytext{line-height:1.75;font-size:15px}
+.a0-app .a0-reading-argument .bodytext p{margin:0 0 11px}
+.a0-app #a0-content .a0-reading-argument .a0-unit-source,.a0-app #a0-content .a0-reading-argument .a0-unit-source b{font:12px/1.55 system-ui,sans-serif;color:#6b6253!important}
+.a0-app #a0-content .a0-chapter-support{background:transparent!important;border:0!important;border-top:1px solid #dcd0b6!important;border-radius:0!important;margin:0;box-shadow:none}
+.a0-app #a0-content .a0-chapter-support>summary{font:600 16px/1.5 Georgia,serif;padding:13px 0!important;background:transparent!important;cursor:pointer;border:0!important}
+.a0-app #a0-content .a0-chapter-support>summary h4{display:inline;font:inherit;margin:0!important}
+.a0-app #a0-content .a0-chapter-support[open]>summary{border-bottom:1px solid #e8dfcb!important;margin-bottom:12px}
+.a0-app #a0-content .a0-chapter-references p{font-size:13px;line-height:1.6}
+.a0-app #a1-bergson-reader .a0-chapters-panel[open]>.a0-path-grid{display:block;gap:0;margin:6px 15px 11px!important}
+.a0-app #a1-bergson-reader .a0-chapters-panel .a0-path-grid .a0-path-title{display:block;border:0!important;border-bottom:1px solid #e0d6c1!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;padding:10px 0!important;min-height:44px;font-size:17px!important}
+.a0-app #a1-bergson-reader .a0-chapters-panel .a0-path-grid .a0-path-title:last-child{border-bottom:0!important}
+.a0-app #a1-bergson-reader .a0-chapters-panel .a0-path-grid .a0-path-title:hover{color:#8a6529!important}
+@media (max-width:760px){.a0-app #a0-content .a0-inline-chapter>summary{padding:14px 0!important}.a0-app .a0-reading-argument{padding:15px 0 10px}.a0-app .a0-chapter-reading{margin:20px 0 6px}}

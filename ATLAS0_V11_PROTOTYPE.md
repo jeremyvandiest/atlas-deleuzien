@@ -1,4 +1,4 @@
-# Atlas 0 — laboratoire V11, prototype 0.4
+# Atlas 0 — laboratoire V11, prototype 0.5
 
 Le démonstrateur s'ouvre depuis la quatrième porte de l'accueil et le menu, ou par `#/atlas0/work-bergson`. La porte d’accueil ouvre le laboratoire ; le lien direct ouvre Le Bergsonisme. Les six catégories servent à essayer la grammaire commune avec les vrais catalogues d'Atlas 1. Les autres dossiers sont des rendus expérimentaux génériques, non des rénovations V11 individuellement validées.
 
@@ -31,3 +31,8 @@ Le test navigateur dédié vérifie les passages et cellules conservés, les int
 
 - Encre proche du noir, titres et texte sans bleu ; bleu réservé aux commandes de navigation, or aux accents et à la barre de progression. Les titres des volets restent les commandes, sans cadre de focus sur les sections atteintes par un saut interne.
 - Le guide général (§4 à §7) synthétise les mécanismes ; les cinq chapitres distincts conservent leurs 78 repères critiques/argumentatifs et 30 ateliers (16/6, 14/6, 20/7, 12/5, 16/6). Le parcours indique cette distinction, chaque aperçu précise les repères et ateliers, et l’arrivée sur un chapitre ouvre le volet de lecture détaillée, sans ouvrir tous les sous-volets. Des renvois explicites relient les chapitres à la synthèse. Aucun contenu ni chapitre n’est supprimé.
+
+## Révision 0.5 — du dossier documentaire à la lecture continue
+
+- Dans Le Bergsonisme (Atlas 0 uniquement), les cinq chapitres détaillés se trouvent après leur synthèse (§4, §5, §6, §6, §7), tous refermés au départ. Leur titre ouvre le chapitre, le sommaire les rattache à la synthèse, et le parcours conserve l’aperçu préalable. Les 78 repères sont maintenant une lecture continue (un seul geste pour lire un chapitre), avec leurs références par repère. Les tableaux/complements, les ateliers avec réponses à déplier et les sources/état de lecture sont rassemblés en trois volets secondaires. La barre dorée et la fermeture du chapitre sont conservées.
+- Cette nouvelle topologie rend les anciennes coordonnées de défilement et l’ouverture des volets incompatibles : migration unique de la position de lecture du seul dossier Le Bergsonisme. Les autres préférences et dossiers restent inchangés. Le corpus, les 30 ateliers, les références et les tableaux sont intégralement préservés.
