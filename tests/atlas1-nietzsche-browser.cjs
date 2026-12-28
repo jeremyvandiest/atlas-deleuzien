@@ -9641,14 +9641,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await arAuthor.locator('[data-a1-art-focus="a1-art-agenda"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-agenda');
   const arAgenda=page.locator('#a1-art-agenda');
-  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/6\/14 ensembles approfondis · 164 repères argumentatifs · 64 ateliers corrigés · 32 tableaux pédagogiques/);
+  assert.match(await arAgenda.locator('[data-a1-art-progress]').textContent(),/9\/14 ensembles approfondis · 251 repères argumentatifs · 95 ateliers corrigés · 46 tableaux pédagogiques/);
   assert.equal(await arAgenda.locator('tbody tr').count(),14);
   assert.match(await arAgenda.textContent(),/publié en 1950/);
-  assert.equal(await page.locator('[data-a1-art-depth]').count(),6);
-  assert.equal(await page.locator('[data-a1-art-unit]').count(),164);
-  assert.equal(await page.locator('[data-a1-art-lab]').count(),64);
-  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),32);
-  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2','3','4','5']);
+  assert.equal(await page.locator('[data-a1-art-depth]').count(),9);
+  assert.equal(await page.locator('[data-a1-art-unit]').count(),251);
+  assert.equal(await page.locator('[data-a1-art-lab]').count(),95);
+  assert.equal(await page.locator('[data-a1-art-depth] [data-a1-lds-depth-table]').count(),46);
+  assert.deepEqual(await page.locator('[data-a1-art-depth]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a1ArtDepth)),['P','1','2','3','4','5','6','7','8']);
   assert.ok(await page.locator('h3').filter({hasText:'Machine générale — de la culture séparée à l’action scénique'}).count());
   await arAgenda.locator('[data-a1-art-focus="a1-art-depth-P"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-P');
@@ -9722,6 +9722,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     await page.locator('[data-a1-art-depth] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud III–V / '+width);
     for(const [name,loc] of [['alchimie',arAlch],['balinais',arBali],['langage',arOrient]]){
+      await loc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-'+name+'-'+width+'.png'});
+    }
+  }
+
+  await page.setViewportSize({width:1280,height:900});
+  await arOrient.locator('[data-a1-art-focus="a1-art-depth-6"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-6');
+  const arChef=page.locator('#a1-art-depth-6');
+  assert.equal(await arChef.locator('[data-a1-art-unit]').count(),28);
+  assert.match(await arChef.textContent(),/Le chef-d’œuvre et l'élite/);
+  await arChef.locator('[data-a1-art-focus="a1-art-back-6-work-dr"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-back-6-work-dr');
+  await page.locator('#a1-art-back-6-work-dr button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-6');
+  await arChef.locator('[data-a1-art-focus="a1-art-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-7');
+  const arCru=page.locator('#a1-art-depth-7');
+  assert.equal(await arCru.locator('[data-a1-art-unit]').count(),17);
+  assert.match(await arCru.textContent(),/La cruauté de ce qui agit/);
+  await arCru.locator('[data-a1-art-term="Spectacle total (Artaud)"]').click();
+  const arCruGloss=page.locator('.glossary-item.open [data-a1-art-gloss-context="7"]');
+  await arCruGloss.waitFor();
+  await arCruGloss.locator('[data-a1-art-focus="a1-art-depth-7"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-7');
+  await arCru.locator('[data-a1-art-focus="a1-art-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-8');
+  const arManifest=page.locator('#a1-art-depth-8');
+  assert.equal(await arManifest.locator('[data-a1-art-unit]').count(),42);
+  assert.match(await arManifest.textContent(),/Le paradoxe de l'acteur/);
+  await arManifest.locator('[data-a1-art-term="Acteur / instrument (Artaud)"]').click();
+  const arActorGloss=page.locator('.glossary-item.open [data-a1-art-gloss-context="8"]');
+  await arActorGloss.waitFor();
+  await arActorGloss.locator('[data-a1-art-focus="a1-art-depth-8"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-8');
+  for(const width of [390,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('[data-a1-art-depth] > details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Artaud VI–VIII / '+width);
+    for(const [name,loc] of [['chefs-oeuvre',arChef],['cruaute',arCru],['manifeste',arManifest]]){
       await loc.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-'+name+'-'+width+'.png'});
     }
   }
