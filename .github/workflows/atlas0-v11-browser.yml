@@ -1,0 +1,35 @@
+name: Atlas 0 V11 prototype browser
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'atlas0-v11.*'
+      - 'atlas-hub.js'
+      - 'tests/atlas0-v11-browser.cjs'
+      - '.github/workflows/atlas0-v11-browser.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  chromium:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.58.2
+      - run: npx playwright install --with-deps chromium
+      - name: Serve candidate and test prototype
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 > /tmp/atlas0-http.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node tests/atlas0-v11-browser.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: atlas0-v11-screenshots
+          path: atlas0-*.png
+          if-no-files-found: ignore
