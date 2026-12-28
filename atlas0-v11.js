@@ -112,6 +112,7 @@ function setToc(){
 function reveal(id,remember=true){
  const dest=document.getElementById(id);if(!dest)return false;
  if(remember){jumpStack.push({y:window.scrollY,focus:document.activeElement?.id||''});if(jumpStack.length>24)jumpStack.shift();updateReturn()}
+ const chapterGuide=dest.matches('[data-a0-chapter]')?dest.querySelector('[data-a0-chapter-guide]'):null;if(chapterGuide)chapterGuide.open=true;
  let parent=dest;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}
  closeDialog();
  requestAnimationFrame(()=>{dest.scrollIntoView({block:'start',behavior:'auto'});if(!dest.hasAttribute('tabindex'))dest.tabIndex=-1;dest.focus({preventScroll:true});});
@@ -174,6 +175,8 @@ function arrangeAnnexes(c,r){
  for(const name of ['Transformations chez Deleuze','Raccords avec les autres dossiers','Confrontations et lectures comparées']){const secs=groups.get(name);if(!secs?.length)continue;const group=document.createElement('details');group.className='a0-annex-group';group.innerHTML='<summary>'+e(name)+' <span class="a0-count-inline">'+secs.length+'</span></summary>';a.append(group);if(name==='Confrontations et lectures comparées'){const families=new Map();for(const sec of secs){const family=annexFamily(sec);if(!families.has(family))families.set(family,[]);families.get(family).push(sec)}for(const [family,items] of families){const folder=document.createElement('details');folder.className='a0-annex-family';folder.innerHTML='<summary>'+e(family)+' <span class="a0-count-inline">'+items.length+'</span></summary>';group.append(folder);items.forEach(sec=>folder.append(sec))}}else secs.forEach(sec=>group.append(sec))}
 }
 const chapterNames=['I · Intuition','II · Durée','III · Mémoire','IV · Simultanéité','V · Élan vital'];
+const chapterKeys=['one','two','three','four','five'];
+const chapterSynthesis=[[4,'Méthode'],[5,'Durée'],[6,'Mémoire et Temps'],[6,'Mémoire et Temps'],[7,'Actualisation et vie']];
 const chapterSummary=['La méthode de l’intuition : créer les problèmes, distinguer les tendances et dépasser les faux problèmes.','La durée et les multiplicités : comprendre la différence entre le temps vécu et une quantité mesurable.','La mémoire : parcourir les paradoxes du passé pur et les opérations d’actualisation.','Une ou plusieurs durées ? Examiner la coexistence des flux, le Temps unique et le débat avec la relativité.','De la différenciation à la création : comprendre l’actualisation, la divergence du vivant et l’ouverture morale.'];
 function prepareBergsonPanel(c,r,map){
  const panel=c.querySelector('#a1-bergson-reader');if(!panel)return false;
@@ -181,7 +184,25 @@ function prepareBergsonPanel(c,r,map){
  const old=panel.querySelector(':scope > p');if(old)old.hidden=true;
  if(map){const row=document.createElement('div');row.className='a0-path-row';row.innerHTML=button('Carte de l’œuvre','data-a0-preview="map"','a0-path-title')+'<span>Vue d’ensemble des cinq chapitres et de leurs articulations.</span>';panel.querySelector('h3').after(row);map.closest('.a0-map-shell').dataset.a0MapInPanel='';panel.after(map.closest('.a0-map-shell'))}
  const sources=panel.querySelector('[data-a1-bergson-reader-books]');if(sources){sources.classList.add('a0-book-list');for(const b of sources.querySelectorAll('button')){const target=c.querySelector(b.dataset.a1BergsonTarget);const prompt=text(target?.querySelector('p'));const label=text(b);b.classList.add('a0-path-title');b.dataset.a0ReaderPreview='book';b.innerHTML='<span class="a0-book-name">'+e(label.replace(/^\d{4} · /,''))+'</span><span class="a0-book-year">'+e(label.match(/^\d{4}/)?.[0]||'')+'</span>'+(prompt?'<span class="a0-book-question">'+e(prompt)+'</span>':'');}}
- const chapters=panel.querySelector('[data-a1-bergson-reader-comparison]');if(chapters){chapters.classList.add('a0-path-grid');[...chapters.querySelectorAll('button')].forEach((b,i)=>{b.dataset.a0ReaderPreview='chapter';b.dataset.a0PreviewTitle=chapterNames[i]||text(b);b.dataset.a0PreviewSummary=chapterSummary[i]||'';b.classList.add('a0-path-title')});const d=chapters.closest('details');d.open=true;d.classList.add('a0-chapters-panel')}
+ const chapters=panel.querySelector('[data-a1-bergson-reader-comparison]');if(chapters){
+  chapters.classList.add('a0-path-grid');
+  [...chapters.querySelectorAll('button')].forEach((b,i)=>{
+   b.dataset.a0ReaderPreview='chapter';b.dataset.a0PreviewTitle=chapterNames[i]||text(b);b.dataset.a0PreviewSummary=chapterSummary[i]||'';b.classList.add('a0-path-title');
+   const key=chapterKeys[i],target=c.querySelector(b.dataset.a1BergsonTarget);if(!key||!target)return;
+   const guide=target.querySelector('[data-a1-bergson-deleuze-'+key+'-guide]');if(!guide)return;
+   const units=target.querySelectorAll('[data-a1-bergson-deleuze-'+key+'-unit]').length,labs=target.querySelectorAll('[data-a1-bergson-deleuze-'+key+'-lab]').length;
+   target.dataset.a0Chapter=key;guide.dataset.a0ChapterGuide='';guide.querySelector(':scope > summary').textContent='Lecture détaillée · '+units+' repères argumentatifs et '+labs+' ateliers';
+   const [number,label]=chapterSynthesis[i];b.dataset.a0PreviewSummary+=' Lecture détaillée : '+units+' repères argumentatifs et '+labs+' ateliers.';
+   if(r==='work-bergson'){
+    const synth=[...c.children].find(s=>text(s.querySelector('h3')).startsWith(number+'. '));
+    if(synth){if(!synth.id)synth.id='a0-bergson-synthesis-'+number;b.dataset.a0PreviewSummary+=' Synthèse générale : §'+number+' — '+label+'.';
+     const note=document.createElement('p');note.className='a0-chapter-context';note.innerHTML='Synthèse dans le guide général : '+button('§'+number+' — '+label,'data-a0-jump="'+e(synth.id)+'"','a0-chapter-ref')+'. La lecture ci-dessous reprend les arguments du chapitre avec leurs références aux textes et des ateliers corrigés.';target.querySelector('h3').after(note);
+    }
+   }
+  });
+  const d=chapters.closest('details');d.open=true;d.classList.add('a0-chapters-panel');
+  const intro=document.createElement('p');intro.className='a0-chapter-context';intro.textContent=r==='work-bergson'?'Le guide général (§4 à §7) explique les mécanismes. Ces cinq entrées approfondissent les chapitres de Deleuze, argument par argument, avec repères dans le texte et ateliers.':'Les cinq chapitres du commentaire de Deleuze : arguments, références aux textes de Bergson et ateliers.';chapters.before(intro);
+ }
  const trans=panel.querySelector('[data-a1-bergson-reader-transformations]');if(trans){trans.classList.add('a0-path-grid');trans.querySelectorAll('button').forEach(b=>{b.dataset.a0ReaderPreview='section';b.classList.add('a0-path-title')})}
  for(const b of panel.querySelectorAll(':scope > .a1matrix-links > button')){b.classList.add('a0-path-title');if(b.dataset.a1BergsonTarget)b.dataset.a0ReaderPreview='section';else if(/author-bergson/.test(b.getAttribute('onclick')||'')){b.dataset.a0Preview='author';b.textContent='Henri Bergson · huit œuvres originales'}}
  panel.querySelectorAll('[data-a1-bergson-gloss-index]').forEach(d=>d.classList.add('a0-path-gloss'));
@@ -351,6 +372,6 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS0_V11=Object.freeze({version:'0.3',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS0_V11=Object.freeze({version:'0.4',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
 if(active())render();
 })();
