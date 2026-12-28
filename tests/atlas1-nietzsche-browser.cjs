@@ -10207,15 +10207,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
 
   // V10.395 — Simondon : ontogenèse, métastabilité, transduction et information.
-  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===8);
+  await page.waitForFunction(()=>window.ATLAS1_SIM_STATUS?.stages===10);
   await page.evaluate(()=>go('author-simondon'));
   const simAgenda=page.locator('#a1-sim-agenda');
   await simAgenda.waitFor();
-  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/8\/12 étapes travaillées/);
-  assert.equal(await page.locator('[data-a1-sim-depth]').count(),8);
-  assert.equal(await page.locator('[data-a1-sim-unit]').count(),208);
-  assert.equal(await page.locator('[data-a1-sim-lab]').count(),90);
-  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),38);
+  assert.match(await simAgenda.locator('[data-a1-sim-progress]').textContent(),/10\/12 étapes travaillées/);
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),10);
+  assert.equal(await page.locator('[data-a1-sim-unit]').count(),267);
+  assert.equal(await page.locator('[data-a1-sim-lab]').count(),113);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),48);
   assert.match(await page.locator('main').textContent(),/1\. Champ préindividuel et métastable/);
   await simAgenda.locator('[data-a1-sim-focus="a1-sim-depth-1"]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-1');
@@ -10367,6 +10367,51 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       await page.screenshot({path:'nietzsche-sim-perception-'+width+'.png'});
       await simAffect.scrollIntoViewIfNeeded();
       await page.screenshot({path:'nietzsche-sim-affect-'+width+'.png'});
+    }
+  }
+
+  await simAffect.locator('[data-a1-sim-focus="a1-sim-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-9');
+  const simCollective=page.locator('#a1-sim-depth-9');
+  assert.equal(await simCollective.locator('[data-a1-sim-unit]').count(),32);
+  assert.match(await simCollective.locator('[data-a1-sim-coverage]').textContent(),/Section I : passages sélectionnés/);
+  await simCollective.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simCollective.locator('[data-a1-sim-term="Individuation collective (Simondon)"]').click();
+  const collectiveGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="9"]');
+  await collectiveGloss.waitFor();
+  await collectiveGloss.locator('[data-a1-sim-focus="a1-sim-depth-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-9');
+  await simCollective.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simCollective.locator('[data-a1-sim-focus="a1-sim-back-9-author-marx"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-9-author-marx');
+  await page.locator('#a1-sim-back-9-author-marx button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-9');
+  await simCollective.locator('[data-a1-sim-focus="a1-sim-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-10');
+  const simEthics=page.locator('#a1-sim-depth-10');
+  assert.equal(await simEthics.locator('[data-a1-sim-unit]').count(),27);
+  assert.match(await simEthics.locator('[data-a1-sim-coverage]').textContent(),/lecture ciblée de la conclusion/);
+  await simEthics.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simEthics.locator('[data-a1-sim-term="Allagmatique (Simondon)"]').click();
+  const methodGloss=page.locator('.glossary-item.open [data-a1-sim-gloss-context="10"]');
+  await methodGloss.waitFor();
+  await methodGloss.locator('[data-a1-sim-focus="a1-sim-depth-10"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-10');
+  await simEthics.locator('details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+  await simEthics.locator('[data-a1-sim-focus="a1-sim-back-10-author-kant"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-back-10-author-kant');
+  await page.locator('#a1-sim-back-10-author-kant button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-sim-depth-10');
+  assert.ok(await page.evaluate(()=>GLOSS_CONTEXTS['Individuation collective (Simondon)']['Simondon · individuation collective']&&GLOSS_CONTEXTS['Norme (Simondon)']['Simondon · méthode et éthique']));
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('#a1-sim-depth-9 details,#a1-sim-depth-10 details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement Simondon / collectif et éthique / '+width);
+    if([390,1280].includes(width)){
+      await simCollective.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-collective-'+width+'.png'});
+      await simEthics.scrollIntoViewIfNeeded();
+      await page.screenshot({path:'nietzsche-sim-ethics-'+width+'.png'});
     }
   }
 
