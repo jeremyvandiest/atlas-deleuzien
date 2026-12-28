@@ -9846,6 +9846,45 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
   }
 
+  // V10.387 — navigation transversale Artaud
+  await page.evaluate(()=>ldsDepthFocus('work-artaud-theatre','a1-art-agenda'));
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-agenda');
+  await arAgenda.locator('[data-a1-art-focus="a1-art-pathways"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-pathways');
+  const arPaths=page.locator('#a1-art-pathways');
+  assert.equal(await arPaths.locator('[data-a1-art-path]').count(),6);
+  await arPaths.locator('[data-a1-art-focus="a1-art-network"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-network');
+  const arNet=page.locator('#a1-art-network');
+  assert.equal(await arNet.locator('[data-a1-art-network-dossier]').count(),38);
+  assert.equal(await arNet.locator('[data-a1-art-network-group="route-"] [data-a1-art-network-dossier]').count(),10);
+  assert.equal(await arNet.locator('[data-a1-art-network-group="interlude-"] [data-a1-art-network-dossier]').count(),5);
+  assert.equal(await arNet.locator('[data-a1-art-network-reserve]').count(),2);
+  assert.equal(await arNet.locator('[data-a1-art-network-notions] button').count(),80);
+  for(const width of [320,390,844,1280]){
+    await page.setViewportSize({width,height:900});
+    await page.locator('#a1-art-pathways details,#a1-art-network details').evaluateAll(nodes=>nodes.forEach(el=>el.open=true));
+    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Débordement rhizome Artaud / '+width);
+    if([390,1280].includes(width)){
+      await arPaths.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-parcours-'+width+'.png'});
+      await arNet.scrollIntoViewIfNeeded();await page.screenshot({path:'nietzsche-artaud-rhizome-'+width+'.png'});
+    }
+  }
+  await arNet.locator('[data-a1-art-network-dossier="route-time"] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-locals-route-time');
+  const arTime=page.locator('#a1-art-locals-route-time');
+  assert.equal(await arTime.locator('[data-a1-art-focus^="a1-art-back-"]').count(),3);
+  await arTime.locator('details').evaluate(el=>el.open=true);
+  await arTime.locator('[data-a1-art-focus="a1-art-back-12-route-time"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-back-12-route-time');
+  await page.locator('#a1-art-back-12-route-time button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-12');
+  await arAth.locator('[data-a1-art-term="Durée"]').click();
+  const arDuration=page.locator('.glossary-item.open [data-a1-art-gloss-context="12"]');
+  await arDuration.waitFor();
+  await arDuration.locator('[data-a1-art-focus="a1-art-depth-12"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a1-art-depth-12');
+
   await page.setViewportSize({width:1280,height:900});
   await page.evaluate(()=>go('atlas3'));
   await page.locator('.a3r-wrap h1').first().waitFor();
