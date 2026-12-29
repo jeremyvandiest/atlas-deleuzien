@@ -131,7 +131,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -2514,6 +2514,273 @@ function installLautmanNetwork(c,r){
 
 }
 
+const maimonContext='Maïmon · genèse transcendantale';
+const maimonRefs={
+ essay:'<a href="https://www.academia.edu/186519/Salomon_Maimons_Essay_on_Transcendental_Philosophy_2010_" target="_blank" rel="noopener">Essai sur la philosophie transcendantale (1790), traduction anglaise universitaire de 2010</a>',
+ edition:'<a href="https://books.google.co.in/books?id=52hjAAAAcAAJ" target="_blank" rel="noopener">Édition allemande de 1790, table et pagination</a>',
+ voss:'<a href="https://www.uni-hildesheim.de/media/fb2/philosophie/Mitarbeiter_innen/Voss/Update_2024/chapter_Reading_Maimon.pdf" target="_blank" rel="noopener">Daniela Voss, Reading Maimon (2023), p. 37–54</a>',
+ sep:'<a href="https://plato.stanford.edu/entries/maimon/" target="_blank" rel="noopener">Stanford Encyclopedia of Philosophy, Salomon Maimon</a>',
+ duffy:'<a href="https://philpapers.org/archive/DUFMTO.pdf" target="_blank" rel="noopener">Simon Duffy, Maimon’s Theory of Differentials As The Elements of Intuitions (2014)</a>',
+ dr1:'Deleuze, Différence et répétition, I, p. 66–67 (PDF p. 70–71)',
+ dr4:'Deleuze, Différence et répétition, IV, p. 221–226 (PDF p. 225–230)',
+ dr5:'Deleuze, Différence et répétition, IV, p. 249–250 (PDF p. 253–254)'
+};
+const maimonCourse=[
+ {k:'question',title:'Introduction — Pourquoi le réel obéit-il à nos concepts ?',ref:'Introduction, p. 1–11 ; chap. II ; aperçu, p. 203',problem:'Kant établit les conditions de l’expérience. Reste à comprendre leur rapport au donné.',result:'Distinguer le droit de connaître, le fait de connaître et la genèse de ce qui est connu.',paragraphs:[
+ 'Imagine deux plans d’un film : une main lâche un verre, puis le verre se brise. Tu peux mesurer l’intervalle entre les plans et reconnaître une succession. Mais ni la succession ni le montage ne suffisent à établir que la chute a causé la brisure. Par quel droit passes-tu de ce qui t’est donné à la connaissance de ce qui le détermine ?',
+ 'Kant répond que certains concepts, comme celui de causalité, sont des conditions de possibilité de l’expérience objective. Maïmon accepte l’importance de cette question mais demande davantage. Si notre sensibilité reçoit des intuitions et notre entendement produit des concepts, comment comprendre leur adéquation ? Et pourquoi sommes-nous certains de posséder effectivement l’expérience nécessaire qui justifierait leur emploi ? L’<em>Essai</em> de 1790 ne traite pas ces difficultés comme deux détails techniques : il va chercher dans la production du donné une voie pour penser leur articulation.',
+ 'C’est cette exigence génétique qui intéressera Deleuze. Il faut cependant lire Maïmon d’abord pour lui-même : le désir d’une connaissance déterminante ne signifie pas chez lui que nous l’ayons déjà obtenue. Son rationalisme et son scepticisme restent en tension.'
+ ],detail:'Les deux questions que l’argument kantien laisse ouvertes',depth:[
+ 'Le droit (quid juris) concerne la légitimité de l’application d’un concept pur à l’intuition sensible. Le fait (quid facti) demande si l’expérience objective et nécessaire dont Kant expose les conditions est effectivement établie, plutôt que présupposée. Ces questions se recoupent sans être identiques. Une loi générale de l’entendement n’identifie pas encore telle relation causale particulière.',
+ 'Maïmon cherche à rendre intelligible une origine commune aux formes intellectuelles et au contenu sensible. Le problème de cette origine conduit à l’étude des rapports différentiels. Il ne faut pas transformer cette exigence en résultat acquis : chez le sujet fini, une partie de la genèse reste inconnue.'
+ ],rows:[['Droit','Comment les concepts peuvent-ils déterminer une intuition ?'],['Fait','Possédons-nous réellement cette connaissance nécessaire ?'],['Genèse','Par quels rapports le donné pourrait-il devenir intelligible ?']],q:'Deux plans ont toujours été montés dans le même ordre. Cela répond-il à la question du fait ou à celle du droit ?',a:'La répétition fournit une régularité observée ; elle ne suffit ni à établir la nécessité de la relation ni à justifier l’application déterminée de la catégorie.'},
+ {k:'space',title:'I — La matière et les formes de la connaissance',ref:'Chapitre I, p. 12–26',problem:'Comment distinguer et relier les éléments d’une intuition ?',result:'L’espace et le temps sont des modes de relation, non des récipients indépendants.',paragraphs:[
+ 'Devant deux objets semblables placés sur une table, percevoir leur différence implique de pouvoir aussi les rapporter l’un à l’autre. Sans quelque identité, aucune comparaison ; sans quelque différence, rien ne se distingue. Maïmon part de cette articulation au lieu de prendre les objets isolés pour des réalités déjà constituées.',
+ 'Il reprend la question kantienne des formes sensibles : l’espace et le temps ne viennent pas d’une abstraction opérée sur des objets déjà donnés dans un monde indépendant de la représentation. Mais il insiste sur la fonction de relation qui rend pensables leur coexistence et leur succession. Nous rencontrons une forme intuitive déterminée, sans encore connaître la règle intellectuelle qui la produit.',
+ 'Si le contenu paraît ainsi donné, ce n’est pas nécessairement qu’il soit absolument étranger à la pensée. Cela ouvre la question suivante : peut-on remonter des formes perçues aux relations qui rendent leur contenu intelligible ?'
+ ],detail:'Identité, différence et formes intuitives',depth:[
+ 'Maïmon distingue matière et forme de la faculté finie. La différence et l’identité expriment les relations sans lesquelles la conscience ne pourrait distinguer une diversité. Espace et temps en fournissent des déterminations sensibles, de séparation ou de succession. Ce n’est ni une théorie de la relativité physique ni une réduction de la diversité empirique à la logique.',
+ 'La relation peut être considérée dans le concept et dans la représentation intuitive des termes déterminés. Le passage entre ces deux régimes est précisément ce qui doit être expliqué, non une identité préalable que l’on pourrait simplement invoquer.'
+ ],rows:[['Diversité sensible','Deux objets donnés à distinguer.'],['Relation','Coexistence, succession, identité et différence.'],['Forme intuitive','La diversité ainsi ordonnée pour nous.']],q:'Deux images parfaitement indiscernables peuvent-elles être distinguées seulement en vertu de leur contenu ?',a:'Non. Il faut un rapport différent, par exemple une position ou un moment distinct ; la différence s’éprouve dans une relation.'},
+ {k:'differential',title:'II — Les différentielles : remonter à la formation de l’intuition',ref:'Chapitre II, p. 27–74, en particulier p. 28–36 et 44–74',problem:'La règle peut-elle engendrer l’objet au lieu de seulement lui être appliquée ?',result:'Un modèle de détermination par rapports, avec une limite sceptique pour l’expérience.',paragraphs:[
+ 'Un tracé animé permet de faire apparaître une courbe. Il ne suffit pas de regarder la courbe achevée pour savoir par quelle règle elle a été produite. Une même propriété visible peut résulter de procédés différents. Maïmon s’intéresse à l’opération déterminante, par contraste avec l’objet déjà offert à la perception.',
+ 'Dans le calcul différentiel de son époque, il trouve un modèle pour penser ce passage. Les éléments différentiels d’une intuition ne sont pas eux-mêmes de petites intuitions complètes. Considérés isolément, ils ne donnent pas une quantité perceptible ; ce sont leurs rapports qui possèdent une détermination intelligible. L’imagination présente des objets finis, tandis que l’entendement tend à connaître ce qui détermine leur formation.',
+ 'La force du modèle tient à la possibilité d’exposer une règle de production dans la connaissance mathématique. Mais la difficulté empirique demeure : connaître une courbe à partir de sa formule n’est pas connaître la composition intellectuelle effective d’une qualité sensible. Maïmon ne prétend pas disposer d’une formule qui construirait toutes nos perceptions. Le chapitre débouche donc sur le problème des idées d’entendement.'
+ ],detail:'De la différence finie au rapport différentiel',depth:[
+ 'Contre une lecture atomiste, les différentielles de Maïmon ne sont ni des pixels ni des corps très petits. Leur nullité est relative à la grandeur qui peut être donnée dans l’intuition ; les rapports restent pensables. Le texte de 1790, p. 33, transpose cette démarche à des qualités comme le rouge et le vert. Le statut de cette transposition relève de la philosophie de Maïmon, non d’un acquis de la colorimétrie.',
+ 'Un calcul moderne permet de rendre l’opération mathématique accessible : pour f(x) = x² au point x = 2, le rapport de variation pour h non nul est ((2+h)²−4)/h = 4+h. Sa limite lorsque h tend vers zéro vaut 4. On n’a pas divisé zéro par zéro : on a déterminé la limite d’un rapport. Cette illustration moderne ne doit pas être identifiée à l’ensemble de la théorie historique des infinitésimaux de Maïmon.',
+ 'Une autre distinction apparaît dans le chapitre : la définition réelle d’un cercle peut exposer le procédé par lequel un rayon tourne autour d’un centre, au lieu de seulement énumérer des propriétés. La règle de construction intelligible est alors connue. Pour les objets empiriques, Maïmon ne dispose pas généralement d’une telle construction ; le passage de la catégorie à la détermination particulière demeure problématique.'
+ ],rows:[['h = 1','Rapport = 5'],['h = 0,1','Rapport = 4,1'],['h = −0,1','Rapport = 3,9'],['h tend vers 0','Limite = 4 ; aucun quotient 0/0 effectué.']],q:'Pourquoi le rapport déterminé n’implique-t-il pas que les deux différentielles soient deux minuscules objets déjà donnés ?',a:'La connaissance porte ici sur la relation déterminante. Des grandeurs isolées accessibles à l’intuition ne sont pas requises pour que le rapport soit intelligible.'},
+ {k:'ideas',title:'III — Les idées de l’entendement',ref:'Chapitre III, p. 75–83',problem:'Que cherche exactement la connaissance lorsque la perception est déjà constituée ?',result:'Deux directions d’idéalisation : élément différentiel et complétude du contenu.',paragraphs:[
+ 'Un cercle dessiné semble complet : le trait revient à son point de départ. Pourtant connaître son apparence n’est pas connaître exhaustivement ce qui constitue le contenu de l’intuition. Maïmon fait de cette différence le problème d’une connaissance qui ne s’arrêterait pas à ce qui se présente à nous.',
+ 'Il distingue deux directions de l’intelligibilité : vers les éléments différentiels, qui ne sont pas eux-mêmes objets de l’intuition finie, et vers la complétude de la constitution de cette intuition. La première remonte vers les déterminations élémentaires ; la seconde vise leur totalité dans l’objet. Le donné ne devient pas transparent parce que l’on a simplement nommé ces deux exigences.',
+ 'Pour comprendre ce qu’une règle peut réellement déterminer, il faut désormais distinguer les types de liaisons conceptuelles. Sans ce critère, la genèse ne serait qu’une métaphore.'
+ ],detail:'Complétude formelle et complétude matérielle',depth:[
+ 'Une intuition géométrique peut être formellement complète pour notre représentation, tandis que sa détermination matérielle intégrale relève d’un idéal de connaissance. Maïmon mobilise notamment le cercle et la progression des polygones. La différence est épistémique : nous pouvons construire et représenter certaines relations sans posséder toute la détermination de ce qui est donné.',
+ 'L’idéal d’un entendement infini, dont la connaissance ne rencontrerait pas cette extériorité du donné, est une hypothèse rationaliste décisive. Il ne faut ni le rabattre sur la seule idée de raison kantienne ni lui conférer immédiatement le statut du virtuel deleuzien.'
+ ],rows:[['Intuition finie','Forme présentée au sujet.'],['Différentielle','Élément idéal de détermination.'],['Complétude matérielle','Idéal de connaissance intégrale des déterminations.']],q:'Connaître l’apparence entière d’un contour suffit-il à connaître sa genèse ?',a:'Non : clôture de la représentation et complétude de l’intelligibilité ne sont pas équivalentes.'},
+ {k:'determination',title:'IV — Le déterminable et la détermination',ref:'Chapitre IV, p. 84–97',problem:'Pourquoi certaines compositions forment-elles un objet de pensée unifié ?',result:'Un critère d’asymétrie dans la dépendance conceptuelle.',paragraphs:[
+ 'On peut penser une ligne sans décider qu’elle est droite. Mais la rectitude d’une ligne n’est pas pensable comme détermination géométrique sans ce dont elle est la rectitude. Ce rapport diffère de la rencontre contingente de deux objets ou de deux qualités dans l’expérience.',
+ 'Maïmon appelle déterminable ce qui peut être pensé indépendamment de telle détermination, et détermination ce qui dépend du premier dans le rapport considéré. Il cherche ainsi un critère positif pour reconnaître une synthèse réelle, au-delà de la simple absence de contradiction.',
+ 'Ce critère ne démontre pas à lui seul quelles qualités coexistent dans la nature. Il fournit une exigence de pensée, non une procédure empirique omnisciente. Il faut donc étudier le statut du possible.'
+ ],detail:'Le principe de déterminabilité',depth:[
+ 'Le principe concerne l’unité d’une synthèse : les termes doivent posséder un rapport de dépendance approprié, et non seulement être associés dans une phrase. Le sujet peut être pensé sans le prédicat considéré ; la détermination considérée comme telle dépend du sujet. Ce rapport est distinct de la dépendance réciproque de concepts relatifs comme cause et effet.',
+ 'La notion d’une ligne droite fournit une illustration plus rigoureuse qu’une liste d’attributs empiriques. Dire « cette tasse est verte » peut être une observation vraie, mais ni la notion de tasse ni celle de vert considérée séparément n’expliquent par elles-mêmes la nécessité de cette couleur particulière. Le principe ne permet donc pas de déduire tous les faits du monde.'
+ ],rows:[['Ligne','Déterminable.'],['Droite (de la ligne)','Détermination au sein du rapport géométrique.'],['Cause / effet','Concepts réciproquement relatifs, cas distinct.'],['Tasse verte','Prédication empirique ; nécessité non déduite.']],q:'Pourquoi associer un sujet et un prédicat grammaticalement ne constitue-t-il pas forcément une synthèse réelle ?',a:'La syntaxe ne suffit pas : il faut une relation intelligible qui permette de comprendre la dépendance des déterminations.'},
+ {k:'possible',title:'V — Le possible n’est pas le simplement non contradictoire',ref:'Chapitre V, p. 98–109',problem:'Qu’est-ce qui autorise la pensée d’une composition réelle ?',result:'Distinguer la cohérence logique d’une détermination positive.',paragraphs:[
+ 'Un scénario peut juxtaposer deux propriétés sans se contredire explicitement. Cela ne garantit pas qu’un objet puisse être produit avec elles, ni qu’elles appartiennent nécessairement l’une à l’autre. Le chapitre V pousse la distinction précédente jusqu’au statut de la possibilité.',
+ 'Le principe de contradiction exclut certaines compositions ; il ne rend pas à lui seul raison de la liaison de tous les éléments d’un objet. Le principe de déterminabilité cherche une condition positive de la pensée réelle : il faut pouvoir saisir comment une détermination appartient à un déterminable.',
+ 'La question n’est donc plus seulement de trier entre énoncés cohérents et incohérents. Il faut comprendre le mode de liaison qui rend une pensée déterminée possible. Cela prépare l’examen des opérations d’identité, de différence et d’opposition.'
+ ],detail:'Compatibilité, dépendance et raison',depth:[
+ 'Le principe de contradiction joue un rôle négatif indispensable. Pour une synthèse, la question est supplémentaire : qu’est-ce qui donne raison de la composition ? La relation de fondement et conséquence ne se réduit pas à une succession de propositions ni à l’usage de deux mots non contradictoires.',
+ 'Cette exigence ne constitue pas encore le concept deleuzien de virtuel. Maïmon examine l’intelligibilité de la composition et ses limites ; Deleuze développera un autre statut de la multiplicité réelle non actuelle.'
+ ],rows:[['Non-contradiction','Exclure les incompatibilités logiques.'],['Déterminabilité','Examiner le rapport productif des déterminations.'],['Existence effective','Question que la simple cohérence ne résout pas.']],q:'Une description sans contradiction explicite prouve-t-elle l’existence de son objet ?',a:'Non ; possibilité logique, détermination réelle et existence sont à distinguer.'},
+ {k:'difference',title:'VI — Différence, identité et opposition',ref:'Chapitre VI, p. 110–119',problem:'Comment penser la différence sans réduire toute distinction à une négation ?',result:'Comprendre la fonction relationnelle de la comparaison.',paragraphs:[
+ 'Dire qu’un son est plus aigu qu’un autre présuppose une dimension selon laquelle les comparer. Leur différence n’est pas une simple absence : elle s’exprime dans un rapport. En revanche, opposer deux déterminations incompatibles par rapport à un même sujet constitue une autre opération.',
+ 'Maïmon étudie les concepts de réflexion qui permettent de faire varier le point de comparaison. La différence et l’identité se conditionnent dans cette manière de déterminer les représentations. Il ne fait pas encore de la différence en elle-même le principe ontologique radical que Deleuze élaborera par la suite.',
+ 'La distinction entre une relation de différence et une opposition préparera le problème de la grandeur : comment la diversité et l’unité se donnent-elles ensemble ?'
+ ],detail:'Différence et négation ne remplissent pas la même fonction',depth:[
+ 'Comparer exige un respect déterminé. La différence ne signifie pas simplement qu’un objet manque de toute propriété d’un autre ; elle dépend du rapport selon lequel les termes sont pensés. L’opposition est un cas où une détermination s’exclut au regard d’un sujet ou d’une propriété.',
+ 'Maïmon conserve le rôle corrélatif de l’identité dans ce travail de réflexion. Lire ce chapitre à partir de Deleuze demande de conserver cette distance, sous peine de faire dire à Maïmon ce que Deleuze lui-même cherche à dégager autrement.'
+ ],rows:[['Identité','Ce qui rend possible la comparaison selon un rapport.'],['Différence','Distinction déterminée par ce rapport.'],['Opposition','Incompatibilité sous un même respect.']],q:'Deux degrés de rouge sont-ils nécessairement des qualités opposées ?',a:'Non. Une différence de degré peut être déterminée dans une comparaison sans être une opposition logique.'},
+ {k:'magnitude',title:'VII — Grandeurs extensives et intensives',ref:'Chapitre VII, p. 120–123',problem:'Une grandeur suppose-t-elle toujours l’addition de parties ?',result:'Distinguer deux rapports inverses entre unité et multiplicité.',paragraphs:[
+ 'Deux gouttes réunies sont une pluralité dont on constitue une unité. Un degré de chaleur est d’abord présenté comme une unité ; il devient comparable à un autre degré. Dans le premier cas on compte ou compose une diversité, dans le second on compare une détermination donnée comme une.',
+ 'Cette distinction entre grandeurs extensives et intensives permet à Maïmon de montrer qu’une multiplicité n’est pas toujours sous la forme d’un ensemble de parties préalables. L’indication du thermomètre traduit extensivement une différence intensive, sans que la graduation soit la chaleur elle-même.',
+ 'Le chapitre suivant demande comment penser la variation de telles déterminations. Une suite de degrés donnés ne suffit pas encore à expliquer ce qui passe de l’un à l’autre.'
+ ],detail:'Les deux directions de la grandeur',depth:[
+ 'Pour l’extensif, la pluralité d’éléments homogènes distingués en intuition est donnée et l’unité résulte d’une opération de pensée. Pour l’intensif, l’unité de l’intuition est donnée et une pluralité est pensée en comparant plusieurs intuitions homogènes. Le rapport est inversé.',
+ 'Le rapprochement de l’intensif et de la différentielle, de l’extensif et de l’intégrale appartient au cadre conceptuel de Maïmon. Il ne faut pas convertir ces analogies en une loi physique universelle. Chez Deleuze, la différence d’intensité aura un statut génétique propre, distinct des relations différentielles virtuelles.'
+ ],rows:[['Deux gouttes','Pluralité spatiale réunie sous une unité.'],['Deux degrés de chaleur','Unités comparées : différence intensive.'],['Thermomètre','Représentation extensive d’une variation intensive.']],q:'Le doublement d’une longueur se pense-t-il de la même façon que le changement d’un degré de chaleur ?',a:'Non ; la composition de parties extensives diffère de la comparaison intensive. Les échelles de mesure ajoutent une représentation quantitative qui ne supprime pas cette distinction.'},
+ {k:'change',title:'VIII — Altération et changement',ref:'Chapitre VIII, p. 124–144',problem:'Qu’est-ce qui fait qu’une suite de descriptions exprime une transformation ?',result:'Passer de la succession constatée à la recherche de relations déterminantes.',paragraphs:[
+ 'En montant une scène, on peut passer directement d’une pièce éclairée à la même pièce sombre. À l’écran, la coupe est nette ; le changement qu’elle représente peut toutefois être une variation continue de luminosité. Voir deux états n’est pas encore connaître le passage qui les relie.',
+ 'Maïmon interroge la liaison synthétique dans le changement. Les relations de persistance et d’altération n’ont de sens que l’une par rapport à l’autre. Il examine une exigence de continuité et la recherche d’un rapport déterminant entre états plutôt que la simple constatation de deux états successifs.',
+ 'Dans l’expérience ordinaire, nous ne connaissons pas exhaustivement tous les intermédiaires ni leur raison. L’exigence rationnelle d’une relation n’efface donc pas le scepticisme relatif à nos jugements effectifs. Il faut alors préciser ce qu’on appelle vrai dans le discours et dans la pensée.'
+ ],detail:'La continuité comme exigence de liaison',depth:[
+ 'La continuité du changement et la recherche de la différence minimale entre états s’inscrivent dans le rationalisme de Maïmon. Elles orientent la détermination intellectuelle d’une transformation plutôt que l’énumération de phénomènes isolés. La permanence n’est pas un support absolu simplement constaté au-delà du changement.',
+ 'Il serait anachronique de présenter cette exigence comme une réfutation des modèles physiques discontinus. Elle répond à un problème de connaissance et de synthèse en 1790, et non à une expérience contemporaine de laboratoire.'
+ ],rows:[['Deux états constatés','Succession empirique.'],['Intermédiaires','Recherche d’une continuité déterminée.'],['Relation de changement','Ce qui permet de penser une transformation plutôt qu’une juxtaposition.']],q:'Un fondu entre deux images prouve-t-il que les phénomènes filmés ont varié continûment ?',a:'Non ; le fondu construit une continuité de représentation. Il faut distinguer cette opération de la continuité effective du phénomène.'},
+ {k:'truth',title:'IX — Vérité, fausseté et pensée',ref:'Chapitre IX, p. 145–154',problem:'Qu’est-ce qu’un discours vrai exprime réellement ?',result:'Disjoindre expression, validité logique et vérité métaphysique.',paragraphs:[
+ 'Un raisonnement peut être cohérent à partir d’une hypothèse fausse. À l’inverse, une phrase peut reproduire des mots philosophiques sans qu’une pensée déterminée leur corresponde. Maïmon refuse de confondre ces difficultés.',
+ 'Il examine la vérité dans le rapport de l’expression à la pensée, puis le déroulement réglé des opérations de l’entendement. La validité conditionnelle d’une inférence ne garantit pas la vérité métaphysique de ses prémisses. Cette distinction permet de comprendre pourquoi sa quête d’une connaissance rationnelle ne s’achève pas en dogmatisme.',
+ 'Si toute pensée doit être déterminée, le sujet qui pense doit-il lui-même être connu comme un objet déterminé ? Cette dernière question conduit au chapitre X.'
+ ],detail:'Ce qu’une inférence correcte ne prouve pas',depth:[
+ 'Pour Maïmon, une expression prétendant correspondre à une pensée peut manquer de cette détermination ; il distingue aussi le déroulement logique réglé du statut des principes dont il part. Un raisonnement sous hypothèse peut conserver sa validité interne même lorsque l’hypothèse n’est pas affirmée comme vraie.',
+ 'Le chapitre ne réduit pas toute vérité à la cohérence. C’est précisément parce que les niveaux ne se confondent pas que la connaissance effective réclame davantage qu’une opération formelle.'
+ ],rows:[['Expression','Une pensée déterminée lui correspond-elle ?'],['Déduction','La conséquence suit-elle des prémisses ?'],['Prémisses','Quel est leur statut de connaissance ?']],q:'Une déduction irréprochable à partir d’une hypothèse fictive établit-elle cette hypothèse ?',a:'Non ; validité conditionnelle et vérité des prémisses sont des questions distinctes.'},
+ {k:'subject',title:'X — Le moi et les limites de la connaissance de soi',ref:'Chapitre X, p. 155–166',problem:'L’unité de nos représentations permet-elle de connaître une substance indépendante ?',result:'Distinguer la fonction du moi et la prétention à connaître son substrat.',paragraphs:[
+ 'Une personne dans une cabine peut rester immobile par rapport aux meubles tout en se déplaçant par rapport à la rive. Maïmon utilise un exemple de ce genre pour faire comprendre la relativité des rapports de permanence et de changement. Il applique cette précaution au moi lui-même.',
+ 'Le moi doit pouvoir être rapporté à une unité pour que ses représentations soient les siennes. Mais cette permanence relative n’établit pas à elle seule une substance immuable connue indépendamment de toute relation. Une psychologie empirique et une connaissance métaphysique du substrat du moi ne sont pas du même ordre.',
+ 'Les débats entre idéalisme, matérialisme et dualisme réclament alors une clarification de ce qu’on prétend connaître au-delà des représentations. L’ouvrage retrouve son point de départ : la pensée demande la détermination du donné, y compris du sujet, sans pouvoir postuler cette détermination comme déjà accomplie.'
+ ],detail:'Le sujet d’attribution et l’objet métaphysique',depth:[
+ 'L’argument de l’identité relative du moi porte sur la relation de ses représentations à une même conscience, non sur la connaissance démontrée d’une chose immortelle ou immuable. Maïmon distingue explicitement le domaine de la psychologie empirique d’une psychologie rationnelle qui prétendrait connaître son objet transcendantal.',
+ 'Dans les prises de position sur idéalisme, dualisme et matérialisme, il interroge le substrat inconnu des perceptions internes et externes. La différence entre ces perceptions ne suffit pas à démontrer combien de substances indépendantes leur correspondent.'
+ ],rows:[['Moi pour soi','Unité d’attribution des représentations.'],['Moi pour autrui','Peut être représenté comme changeant.'],['Substrat','Objet dont la détermination métaphysique ne découle pas de cette unité.']],q:'L’identité vécue de la conscience constitue-t-elle une preuve de permanence absolue ?',a:'Non ; la première établit un rapport à des représentations données, non la connaissance objective de ce que serait le moi en soi.'},
+ {k:'overview',title:'Aperçu de l’ensemble — Le donné et l’entendement infini',ref:'Bref aperçu de l’ensemble, p. 167–238 ; notamment p. 203',problem:'Le donné possède-t-il une genèse intelligible même lorsqu’elle nous échappe ?',result:'Retenir ensemble idéal rationnel et limite de la connaissance finie.',paragraphs:[
+ 'L’aperçu revient sur les éléments de l’essai et rend explicite un point décisif : ce que nous appelons donné est ce dont le mode de formation nous reste inconnu. Cette formulation fait de la limitation de la connaissance un problème de genèse, plutôt qu’une simple opposition entre deux domaines sans rapport.',
+ 'L’entendement infini est l’idéal sous lequel les déterminations de ce contenu seraient entièrement intelligibles. L’entendement humain n’y accède pas intégralement. Maïmon demeure sceptique quant à la réalisation effective de l’idéal de connaissance, même lorsqu’il en réclame la nécessité rationnelle.'
+ ],detail:'Une origine commune ne garantit pas une connaissance achevée',depth:[
+ 'Le recours à l’entendement infini doit être compris dans le dialogue de Maïmon avec Leibniz et Wolff. Son statut exact a fait l’objet de lectures divergentes ; il serait excessif de présenter cet idéal comme la connaissance d’une personne divine ou comme un fait établi.',
+ 'La réponse génétique à Kant et l’objection sceptique sont ainsi indissociables : il ne suffit pas de savoir ce qui devrait rendre l’expérience intelligible pour posséder effectivement ses lois déterminantes.'
+ ],rows:[['Donné','Genèse inconnue pour la connaissance finie.'],['Entendement infini','Idéal de détermination intégrale.'],['Finitude','Distance entre l’exigence et notre connaissance effective.']],q:'Si une intuition était entièrement constructible en droit, saurions-nous nécessairement la construire ?',a:'Non. La conception d’une genèse intelligible ne supprime pas la limite effective du sujet fini.'},
+ {k:'ontology',title:'Mon ontologie — Les catégories et ce dont elles sont les conditions',ref:'Mon ontologie, p. 239–262',problem:'De quelles relations peut-on dire qu’elles constituent l’objet pensable ?',result:'Distinguer conditions générales et déterminations empiriques.',paragraphs:[
+ 'La section d’ontologie reprend la question des formes de pensée à partir des catégories et des relations de représentations. Ce déplacement importe : il ne s’agit pas de revenir à une liste d’étants indépendants de toute connaissance, mais de comprendre sous quels rapports un objet peut être pensé.',
+ 'L’exigence de détermination demeure : les principes généraux permettent d’examiner les relations, mais ne fournissent pas automatiquement toutes les déterminations concrètes. Il faut donc résister à une lecture qui transformerait la critique du donné en savoir absolu.'
+ ],detail:'Le champ de validité des catégories',depth:[
+ 'L’étude est ici ciblée sur la reformulation ontologique du problème catégorial. Maïmon distingue les formes de liaison et leur emploi effectif ; cette distinction prolonge son différend avec Kant, notamment la question de l’expérience comme fait établi.',
+ 'Les catégories n’expliquent pas une expérience particulière seulement parce qu’elles interviennent dans notre description. Déterminer le rapport effectif reste le travail de connaissance.'
+ ],rows:[['Catégorie','Forme de détermination.'],['Relation pensable','Application déterminée dont la légitimité doit être établie.'],['Expérience particulière','Ne se déduit pas de la catégorie seule.']],q:'Le concept général de cause permet-il à lui seul de prédire une panne de caméra ?',a:'Non ; il faut déterminer les relations et conditions particulières.'},
+ {k:'symbols',title:'La connaissance symbolique — Penser à travers les signes',ref:'Sur la connaissance symbolique, p. 263–332 ; passages ciblés p. 265–268',problem:'Comment penser efficacement sans présenter intuitivement tous les éléments ?',result:'Distinguer puissance opératoire du signe et intelligibilité de ce qu’il exprime.',paragraphs:[
+ 'Un calculateur peut employer une lettre à la place d’une grandeur inconnue et travailler avec elle avant même d’en connaître la valeur. Le signe condense une opération et permet de poursuivre le raisonnement. La connaissance symbolique donne ainsi à la pensée une puissance qui dépasse la présentation intuitive immédiate.',
+ 'Cette puissance exige cependant une discipline : des opérations valides sur les signes doivent être reliées aux déterminations qu’ils expriment. Une formule manipulée correctement ne garantit pas que son objet soit donné ni que les mots employés correspondent à une pensée réelle.',
+ 'Le problème rejoint la construction du chapitre II et la vérité du chapitre IX. C’est à la fois un instrument pour une connaissance finie et un lieu où elle doit éprouver ses limites.'
+ ],detail:'Économie symbolique et fondement de la signification',depth:[
+ 'La connaissance par signes dispense de dérouler à chaque opération tout le contenu intuitif. Son efficacité est conditionnée par la relation des signes aux opérations et aux significations qu’ils permettent de conserver. Cela n’autorise pas à identifier la manipulation de symboles à une connaissance sans reste de son objet.',
+ 'Il s’agit ici d’une lecture ciblée de cet important complément ; les notes développées et l’ensemble des opérations symboliques demandent encore une étude suivie.'
+ ],rows:[['Signe','Abrège et conserve une détermination.'],['Opération','Transforme les relations selon une règle.'],['Justification','Relie le résultat au contenu et aux conditions de validité.']],q:'Résoudre correctement une équation suffit-il à prouver que le modèle correspond à un phénomène observé ?',a:'Non ; le calcul peut être valide indépendamment de l’adéquation empirique du modèle.'}
+];
+const maimonGloss=[
+ ['Le problème transcendantal',[
+ ['Quid juris','Question de la légitimité de l’application des catégories aux intuitions.','Introduction, II'],
+ ['Quid facti','Question de savoir si l’expérience objective et nécessaire dont on recherche les conditions est effectivement établie.','II ; aperçu'],
+ ['Donné','Contenu dont le mode de formation échappe à la connaissance finie.','Aperçu, p. 203'],
+ ['Genèse transcendantale','Exigence d’intelligibilité de la production du donné, plutôt que seule reconnaissance de ses conditions générales.','II, III ; formulation éditoriale'],
+ ['Entendement fini','Entendement dont les représentations contiennent une détermination qui n’est pas intégralement connue.','II, III, aperçu'],
+ ['Entendement infini','Idéal rationaliste d’une connaissance intégrale des relations qui déterminent les intuitions ; son statut n’est pas celui d’une faculté humaine.','II, III, aperçu'],
+ ['Scepticisme rationnel','Exigence de connaissance nécessaire accompagnée du doute sur sa réalisation dans l’expérience humaine.','II ; aperçu']]],
+ ['Les mécanismes de détermination',[
+ ['Différentielle','Élément idéal d’une intuition, non donné comme grandeur finie ; sa détermination se pense dans ses rapports.','II, p. 28–36'],
+ ['Rapport différentiel','Relation intelligible entre éléments différentiels qui ne sont pas eux-mêmes des termes intuitifs finis.','II'],
+ ['Définition réelle','Définition qui rend intelligible le mode de production de l’objet, par exemple la construction géométrique du cercle.','II'],
+ ['Différence finie','Écart entre deux grandeurs déterminées ; à distinguer du rapport différentiel.','II, clarification mathématique moderne'],
+ ['Idée de l’entendement','Exigence qui oriente la connaissance au-delà de l’intuition immédiatement donnée, vers éléments différentiels et complétude.','III'],
+ ['Complétude formelle','Achèvement de la forme d’un objet dans une représentation finie.','III'],
+ ['Complétude matérielle','Idéal de détermination intégrale de la constitution de cette intuition.','III'],
+ ['Déterminable','Terme qui, dans une synthèse, peut être pensé indépendamment de la détermination considérée.','IV'],
+ ['Détermination','Dans ce rapport, prédicat dont la pensée dépend du déterminable.','IV'],
+ ['Principe de déterminabilité','Critère de synthèse réelle fondé sur la dépendance asymétrique entre le déterminable et sa détermination.','IV–V'],
+ ['Détermination réciproque','Relation de termes qui se déterminent mutuellement ; à distinguer de l’asymétrie du déterminable et de sa détermination.','II, IV ; DR I et IV']]],
+ ['Les formes de liaison',[
+ ['Différence','Relation de distinction entre des représentations selon un rapport déterminé.','I, VI'],
+ ['Identité','Relation sous un respect commun qui rend possible la comparaison.','I, VI'],
+ ['Opposition','Exclusion de déterminations incompatibles sous un même respect.','VI'],
+ ['Grandeur extensive','Pluralité distincte pensée comme unité.','VII, p. 120–123'],
+ ['Grandeur intensive','Unité donnée, pensée comme multiplicité dans une comparaison homogène.','VII, p. 120–123'],
+ ['Continuité du changement','Exigence de liaison intelligible des états d’une transformation.','VIII'],
+ ['Vérité logique','Validité du déroulement des opérations intellectuelles selon leurs règles, distincte du statut de vérité des prémisses.','IX'],
+ ['Moi','Unité relative à laquelle les représentations d’une conscience sont rapportées ; ne démontre pas à elle seule une substance immuable.','X'],
+ ['Connaissance symbolique','Connaissance opérant au moyen de signes qui condensent des déterminations, dont la signification doit rester justifiée.','Sur la connaissance symbolique']]]
+];
+GLOSS_CONTEXT_AUTHORS[maimonContext]='Maïmon';
+for(const [,terms] of maimonGloss)for(const [term,definition,sources] of terms){
+ if(!GLOSS[term])GLOSS[term]={hook:definition,definition,steps:[],connections:[],guardrail:'Distinguer problème de connaissance, modèle mathématique et transformation deleuzienne.',sources};
+ addGlossContext(term,maimonContext,{hook:'',definition,sources:'Maïmon, '+sources});
+}
+const maimonTargets={
+ q:['author-maimon','a0-maimon-question','Maïmon · la double question','Droit, fait et genèse de l’expérience.'],
+ d:['author-maimon','a0-maimon-differential','Maïmon · les différentielles','Le rapport déterminant, la construction et le donné.'],
+ det:['author-maimon','a0-maimon-determination','Maïmon · le déterminable','Distinguer asymétrie et détermination réciproque.'],
+ inf:['author-maimon','a0-maimon-overview','Maïmon · l’entendement infini','Comprendre l’idéal rationnel et la persistance du scepticisme.'],
+ cK:['author-maimon','a0-maimon-compare-kant','Kant et Maïmon','Pourquoi les conditions de l’expérience ne suffisent pas à rendre raison de sa genèse.'],
+ cH:['author-maimon','a0-maimon-compare-hume','Hume et Maïmon','Distinguer le fait de la succession et la nécessité de la relation.'],
+ cD1:['author-maimon','a0-maimon-compare-dr1','Maïmon et DR I','La relation réciproque ne suffit pas à la détermination complète.'],
+ cD4:['author-maimon','a0-maimon-compare-dr4','Maïmon et DR IV','La structure différentielle et la triple genèse.'],
+ cF:['author-maimon','a0-maimon-compare-faculties','Maïmon et les facultés chez Deleuze','Pourquoi Deleuze refuse le modèle de l’entendement infini.'],
+ cL:['author-maimon','a0-maimon-compare-lautman','Maïmon et Lautman','Deux fonctions de la genèse et des relations mathématiques.'],
+ kant:['author-kant','a0-maimon-x-kant','Kant · le défi de Maïmon','Le double problème du droit et du fait.'],
+ hume:['author-hume','a0-maimon-x-hume','Hume · nécessité et expérience','Une comparaison entre deux critiques de la nécessité empirique.'],
+ dr1:['work-dr','a0-maimon-x-dr1','Différence et répétition I · détermination réciproque','Note explicite sur Maïmon et Leibniz, p. 66–67.'],
+ dr4:['work-dr','a0-maimon-x-dr4','Différence et répétition IV · triple genèse','Les pages 221–226 et les différentielles.'],
+ faculties:['work-dr','a0-maimon-x-faculties','Différence et répétition IV · les facultés','La critique explicite de Maïmon, p. 249–250.'],
+ lautman:['author-lautman','a0-maimon-x-lautman','Lautman · structure et genèse','Comparaison éditoriale, sans supposer une filiation directe.']
+};
+function maimonLinks(keys){return '<div class="a0-wh-links">'+keys.map(k=>{const [r,id,t,desc]=maimonTargets[k];return button(t,'data-a0-maimon-dest="'+e(r)+'" data-a0-maimon-focus="'+e(id)+'" data-a0-maimon-summary="'+e(desc)+'"','a0-index-question')}).join('')+'</div>'}
+function maimonNote(parent,id,title,paragraphs,refs,links){
+ if(!parent)return null;
+ const d=document.createElement('details');d.id=id;d.dataset.maimonComparison='';d.className='a0-wh-comparison';
+ d.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext a0-course-body">'+paragraphs.map(p=>'<p>'+p+'</p>').join('')+'<p class="source-note">'+refs.map(k=>maimonRefs[k]).join(' · ')+'</p>'+maimonLinks(links)+'</div>';parent.append(d);return d;
+}
+function installMaimonCourse(c,hero){
+ if(!hero)return;
+ const originals=[...c.children],nav=originals.find(n=>n.matches('nav'));
+ // Preserve the formerly generated section identifiers as well as native source anchors.
+ [...originals].filter(x=>x.matches('section,article,.section-card,.a0-map-shell')&&x.querySelector('h2,h3')&&!x.matches('.a0-reader-hero,.a0-annexes,[data-a0-map-in-panel]')).forEach((n,i)=>{if(!n.id)n.id='a0-section-'+i});
+ hero.querySelector(':scope > p').textContent='Comment la pensée peut-elle rendre raison de ce qui lui est donné ? Lire l’Essai sur la philosophie transcendantale (1790), de la critique de Kant aux différentielles, puis comprendre ce que Deleuze transforme.';
+ hero.querySelector('.tagline').textContent='Conditionnement · détermination · genèse · scepticisme (1790)';
+ const panel=document.createElement('section');panel.id='a0-maimon-parcours';panel.className='section-card a0-course-section';
+ const preview=ch=>button(ch.title,'data-a0-reader-preview="maimon" data-a0-course-target="a0-maimon-'+ch.k+'" data-a0-preview-summary="'+e(ch.problem+' '+ch.result)+'"','a0-index-question');
+ panel.innerHTML='<h3>Parcours de lecture</h3><details id="a0-maimon-map" class="a0-map-shell"><summary>Carte de l’œuvre</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],maimonCourse.map(ch=>[button(ch.title,'data-a0-reader-preview="maimon" data-a0-course-target="a0-maimon-'+ch.k+'" data-a0-preview-summary="'+e(ch.problem+' '+ch.result)+'"','a0-map-title'),ch.problem,ch.result]))+'</div></details><details id="a0-maimon-chapters"><summary>L’introduction et les dix chapitres</summary><div class="a0-depth-index-list">'+maimonCourse.slice(0,11).map(preview).join('')+'</div></details><details id="a0-maimon-complements"><summary>Les trois compléments de l’Essai</summary><div class="a0-depth-index-list">'+maimonCourse.slice(11).map(preview).join('')+'</div></details><details id="a0-maimon-commentaries"><summary>Approfondissements</summary><div class="a0-depth-index-list">'+maimonCourse.map(ch=>button(ch.detail,'data-a0-reader-preview="maimon" data-a0-course-target="a0-maimon-deep-'+ch.k+'" data-a0-preview-summary="'+e(ch.problem+' '+ch.result)+'"','a0-index-question')).join('')+'</div></details><details id="a0-maimon-glossary"><summary>Glossaire de Maïmon</summary>'+maimonGloss.map(([group,terms])=>'<section class="a0-gloss-group"><h4>'+e(group)+'</h4><div class="a0-gloss-terms">'+terms.map(([n])=>button(n,'data-a0-local-term="'+e(n)+'"','a0-gloss-term')).join('')+'</div></section>').join('')+'</details>';
+ const frag=document.createDocumentFragment();
+ for(const ch of maimonCourse){
+  const sec=document.createElement('section');sec.id='a0-maimon-'+ch.k;sec.className='section-card a0-course-section';sec.dataset.a0CourseSection=ch.k;
+  sec.innerHTML='<h3>'+e(ch.title)+'</h3><div class="bodytext a0-course-body">'+ch.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</div><details class="a0-inline-chapter" id="a0-maimon-deep-'+ch.k+'"><summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body a0-chapter-reading">'+ch.depth.map(p=>'<p>'+p+'</p>').join('')+whTable(ch.k==='differential'?['Variation de x','Rapport de variation de f']:['Distinction','Portée'],ch.rows.map(row=>[e(row[0]),...row.slice(1)]))+'<p class="source-note">'+maimonRefs.essay+' · '+e(ch.ref)+'</p><details id="a0-maimon-exercise-'+ch.k+'"><summary>Question de travail</summary><div class="bodytext"><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></div></details></div></details>';
+  frag.append(sec);
+ }
+ const sources=document.createElement('section');sources.id='a0-maimon-sources';sources.className='section-card a0-source-index';
+ sources.innerHTML='<h3>Textes et état de lecture</h3><div class="bodytext"><h4>Textes travaillés</h4><p>'+maimonRefs.essay+' (trad. Nick Midgley, Henry Somers-Hall, Alistair Welchman et Merten Reglitz, Continuum, 2010) : lecture structurante de passages dans les dix chapitres et l’introduction, avec étude ciblée de l’aperçu, de l’ontologie et de la connaissance symbolique. Les références françaises indiquent la pagination de 1790, conservée entre crochets dans la transcription anglaise ; voir '+maimonRefs.edition+'.</p><p>'+maimonRefs.dr1+' ; '+maimonRefs.dr4+' ; '+maimonRefs.dr5+' : renvois explicites vérifiés dans le PDF français de travail. Les approfondissements sont des reconstructions pédagogiques, non des citations ni la traduction française de Maïmon.</p><h4>Études complémentaires</h4><p>'+maimonRefs.voss+' ; '+maimonRefs.duffy+' ; '+maimonRefs.sep+'.</p><h4>Lectures à poursuivre</h4><p>Collation suivie de l’original allemand et de la traduction française de Jean-Baptiste Scherrer (Vrin, 1989), lecture exhaustive des compléments et des notes, comparaison avec les écrits ultérieurs de Maïmon. L’évolution de son principe de déterminabilité après 1790 n’est pas présentée comme déjà établie. Les anciens raccords avec Leibniz, Kant, Le Pli et Qu’est-ce que la philosophie ? restent consultables en annexe ; ils n’ont pas tous été collationnés à nouveau.</p></div>';
+ const annex=document.createElement('details');annex.id='a0-maimon-annexes';annex.className='a0-annexes';annex.innerHTML='<summary>Annexes</summary>';
+ const cmp=document.createElement('details');cmp.className='a0-annex-family';cmp.innerHTML='<summary>Confrontations et transformations</summary>';annex.append(cmp);
+ maimonNote(cmp,'a0-maimon-compare-kant','Kant et Maïmon : du conditionnement à la genèse',[
+ 'Le schématisme kantien expose les médiations temporelles entre catégories et intuitions ; la seconde analogie interroge la succession objective. Maïmon demande à quelles conditions le rapport entre le contenu sensible et la règle intellectuelle peut être génétiquement compris. Il questionne aussi la réalité effective de la connaissance nécessaire que les catégories doivent fonder.',
+ 'Deleuze reprendra cette exigence de genèse dans sa critique du simple conditionnement du réel par le possible. Ce déplacement n’est pas l’affirmation que Kant ignore toute synthèse ni que Maïmon résout définitivement le problème de l’expérience.'
+ ],['essay','voss','dr4'],['q','kant','d']);
+ maimonNote(cmp,'a0-maimon-compare-hume','Hume : du fait de la succession à la nécessité',[
+ 'Hume distingue l’expérience de la conjonction et le pouvoir de déterminer une connexion nécessaire. Maïmon, lecteur de Kant et du problème sceptique, demande si le fait même de l’expérience nécessaire que Kant prend pour point de départ est assuré. Il maintient cependant une exigence rationaliste de détermination dont la forme mathématique est propre à son projet.',
+ 'Cette comparaison ne transforme pas Hume en partisan d’un entendement infini. Elle situe le point de résistance commun : constater des suites de phénomènes ne suffit pas à en établir la relation déterminante.'
+ ],['essay','sep'],['q','hume','inf']);
+ maimonNote(cmp,'a0-maimon-compare-dr1','DR I : détermination réciproque et complète',[
+ 'Dans une note p. 66–67 de <em>Différence et répétition</em>, Deleuze renvoie à Guéroult à propos de Maïmon et Leibniz. Il distingue la détermination réciproque des rapports et la détermination complète de l’objet par la distribution des singularités. Celle-ci ne se ramène pas à une réciprocité et ne signifie pas que l’existence actuelle soit déjà donnée.',
+ 'Le principe de déterminabilité de Maïmon avait dégagé une dépendance asymétrique ; l’étude des rapports différentiels mettait en jeu la réciprocité. Deleuze réarticule ces problèmes dans sa propre théorie de l’Idée.'
+ ],['essay','dr1'],['det','dr1','dr4']);
+ maimonNote(cmp,'a0-maimon-compare-dr4','DR IV : les différentielles et la triple genèse',[
+ 'Deleuze, p. 221–226, reprend l’argument maïmonien du rapport différentiel et cite l’exemple des qualités rouge et verte (Maïmon, p. 33). La genèse recherchée concerne la diversité des qualités, celle des déterminations spatio-temporelles et la spécification des concepts. Le rapport déterminant ne reproduit pas en miniature les termes actuels.',
+ 'Deleuze distingue les éléments non déterminés isolément, les rapports déterminés réciproquement et la détermination complète par les singularités. Il déplace le modèle vers les Idées virtuelles, dont les rapports s’actualisent en qualités et extensités. Dans sa construction, la différence d’intensité ne se confond pas avec le rapport différentiel. Ce n’est ni une théorie physiologique de la perception ni une application universelle du calcul.'
+ ],['essay','dr4','voss','duffy'],['d','det','dr4','faculties']);
+ maimonNote(cmp,'a0-maimon-compare-faculties','DR IV : sortir de l’opposition entendement fini / infini',[
+ 'Les p. 249–250 de <em>Différence et répétition</em> marquent une réserve essentielle : Deleuze reproche à Maïmon de maintenir l’opposition de l’entendement fini et de l’entendement infini, qui risque de conférer au rapport différentiel le statut d’une fiction pour le sujet fini. Deleuze refuse de définir la genèse par ce que connaîtrait idéalement un entendement infini.',
+ 'Son Idée traverse les facultés dans un exercice discordant, non sous la législation d’un sens commun. L’inconscient de la pensée finie est alors décisif. Il y a donc une reprise de l’exigence génétique et une rupture quant à son fondement.'
+ ],['essay','dr5','voss'],['inf','faculties','dr4']);
+ maimonNote(cmp,'a0-maimon-compare-lautman','Lautman : deux usages distincts de la genèse mathématique',[
+ 'Maïmon part d’une difficulté de la connaissance transcendantale : rendre intelligible le donné, par les relations qui en déterminent la formation. Lautman examine comment les problèmes dialectiques trouvent leur réalisation dans les théories mathématiques et comment des structures peuvent engendrer d’autres objets.',
+ 'Deleuze mobilise ces deux ensembles dans le chapitre IV, mais leurs projets ne sont pas identiques. La comparaison éditoriale aide à distinguer détermination de l’intuition, genèse de structures mathématiques et actualisation de l’Idée virtuelle. Elle ne postule pas une filiation historique directe entre les deux auteurs.'
+ ],['essay','dr4'],['d','lautman','dr4']);
+ const past=document.createElement('details');past.className='a0-annex-family';past.innerHTML='<summary>Raccords et dossier antérieur (V10)</summary>';annex.append(past);
+ for(const n of originals){
+  if(n===hero||n===nav)continue;
+  const title=text(n.querySelector('h2,h3,h4,summary'));
+  const d=document.createElement('details');d.className='a0-annex-item';d.innerHTML='<summary><span class="a0-annex-item-title">'+e(title||'Raccord conservé')+'</span></summary>';
+  n.classList.add('a0-annex-section');d.append(n);past.append(d);
+ }
+ c.replaceChildren(hero,panel,frag,sources,annex);if(nav)c.append(nav);
+}
+function installMaimonNetwork(c,r){
+ if(r==='author-kant'){
+  const parent=[...c.children].find(n=>/Maïmon.*conditionnement/i.test(text(n.querySelector('h3'))))||c.querySelector('#a0-section-9');
+  maimonNote(parent,'a0-maimon-x-kant','Maïmon : vérifier la genèse et le fait de l’expérience',[
+   'Maïmon ne nie pas que les catégories aient une fonction déterminante chez Kant. Il interroge leur rapport aux intuitions et, séparément, la réalité effective d’une expérience possédant la nécessité présupposée. Son modèle différentiel recherche une origine intelligible du donné ; la finitude de l’entendement maintient une limite à son accomplissement.'
+  ],['essay','voss'],['q','cK']);
+ }
+ if(r==='author-hume'){
+  const parent=[...c.children].find(n=>/Kant/i.test(text(n.querySelector('h3'))))||[...c.children].find(n=>n.matches('.section-card')&&!n.matches('.a0-reader-hero'));
+  maimonNote(parent,'a0-maimon-x-hume','Maïmon et la question du fait',[
+   'La répétition d’une succession ne prouve pas sa nécessité. Maïmon transforme cette difficulté, dans sa critique de Kant, en interrogation sur la réalité effective de l’expérience nécessaire ; il conserve une exigence rationaliste de détermination. Cette confrontation ne suppose pas que Hume adopte sa théorie des différentielles.'
+  ],['essay','sep'],['q','cH']);
+ }
+ if(r==='work-dr'){
+  maimonNote(c.querySelector('#a1-dr-one'),'a0-maimon-x-dr1','Maïmon et Leibniz : réciprocité et complétude',[
+   'La note p. 66–67 distingue chez Deleuze le rapport réciproquement déterminé de la détermination complète par les singularités. Maïmon et Leibniz sont mobilisés comme antécédents, non comme auteurs de cette distinction complète. Le déterminable asymétrique est un autre rapport, à ne pas confondre avec la réciprocité.'
+  ],['essay','dr1'],['det','cD1']);
+  maimonNote(c.querySelector('#a1-dr-four'),'a0-maimon-x-dr4','La triple genèse et les différentielles de Maïmon',[
+   'Le texte p. 221–226 cite Maïmon à propos des qualités sensibles et de la nécessité d’une genèse des déterminations. Deleuze réélabore le modèle en distinguant éléments différentiels, rapports réciproques et singularités. Les rapports virtuels et l’intensité ont chez lui deux fonctions irréductibles.'
+  ],['essay','dr4','voss'],['d','cD4','faculties']);
+  maimonNote(c.querySelector('#a1-dr-four'),'a0-maimon-x-faculties','La rupture avec l’entendement infini',[
+   'P. 249–250 : Deleuze critique explicitement l’alternative maintenue entre entendement fini et infini. L’Idée doit donner lieu à un exercice discordant des facultés, et non à la fiction d’un entendement qui posséderait déjà tous les rapports. La genèse devient problème interne à la pensée finie.'
+  ],['dr5','voss'],['inf','cF']);
+ }
+ if(r==='author-lautman')maimonNote(c.querySelector('#a0-lautman-annexes .a0-annex-family:first-of-type'),'a0-maimon-x-lautman','Maïmon et Lautman : deux problèmes génétiques',[
+  'Maïmon demande comment la connaissance finie peut rendre raison de la formation du donné ; Lautman examine la réalisation des problèmes dialectiques dans les mathématiques et la production d’entités par les structures. Le rapprochement dans DR IV n’autorise pas à identifier une genèse transcendantale des intuitions à une genèse intramathématique ou à l’actualisation deleuzienne.'
+ ],['essay','dr4'],['d','cL']);
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -2524,7 +2791,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -2558,7 +2825,7 @@ function definition(name,context=''){
  const r=getConceptRecord(name);
  if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
- const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-riemann'?riemannContext:'',p==='author-lautman'?lautmanContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
+ const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-riemann'?riemannContext:'',p==='author-lautman'?lautmanContext:'',p==='author-maimon'?maimonContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
  const localDef=p==='work-bergson'?bergsonLocalGloss.get(name):'';
  const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
@@ -2580,6 +2847,7 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0MaimonDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0MaimonSummary,route:a.a0MaimonDest,target:a.a0MaimonFocus});return}
  if(a.a0LautmanDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0LautmanSummary,route:a.a0LautmanDest,target:a.a0LautmanFocus});return}
  if(a.a0RiemannDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0RiemannSummary,route:a.a0RiemannDest,target:a.a0RiemannFocus});return}
  if(a.a0PeirceDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0PeirceSummary,route:a.a0PeirceDest,target:a.a0PeirceFocus});return}
@@ -2664,7 +2932,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.10',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.11',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();

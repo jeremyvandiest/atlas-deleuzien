@@ -4,12 +4,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.10');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.11');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
   const paths=[...new Set([...index,...records.map(r=>r.page),...Object.keys(PAGE_HANDLERS).filter(k=>k.startsWith('transversal-')),...['Durée','Différence','Individuation'].map(s=>'concept/'+encodeURIComponent(s))])];
-  const failures=[],whLinks=[],whDestinations={},whNotes=[],peirceLinks=[],peirceNotes=[],riemannLinks=[],riemannNotes=[],lautmanLinks=[],lautmanNotes=[];
+  const failures=[],whLinks=[],whDestinations={},whNotes=[],peirceLinks=[],peirceNotes=[],riemannLinks=[],riemannNotes=[],lautmanLinks=[],lautmanNotes=[],maimonLinks=[],maimonNotes=[];
   for(const route of paths){try{
    history.replaceState(null,'','#/'+route);render();
    const root=document.querySelector('.a0-app'),s=document.querySelector('#a0-content'),issues=[];
@@ -19,7 +19,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(broken.length)issues.push('anchors '+broken.join(','));
    // The validated Bergsonisme and Whitehead have been rewritten; compare table counts
    // of the other actual reader DOMs to their independent source renderer.
-   if(!index.includes(route)&&!['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman'].includes(route)){
+   if(!index.includes(route)&&!['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon'].includes(route)){
     const original=document.createElement('template');original.innerHTML=ATLAS1_V11.sourceMain(route);
     const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
     if(expected!==actual)issues.push('tables '+expected+'/'+actual);
@@ -28,6 +28,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(route==='author-peirce'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Peirce source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==13+src.content.querySelectorAll('table').length)issues.push('Peirce table count');const rows=[...s.querySelectorAll('#a0-peirce-deep-classes tbody th')].map(n=>n.textContent.trim());const expected=[];for(let a=1;a<=3;a++)for(let b=1;b<=a;b++)for(let c=1;c<=b;c++)expected.push(''+a+b+c);if(rows.join(',')!==expected.join(','))issues.push('Peirce class constraints '+rows.join(','));const lateRows=[...(s.querySelectorAll('#a0-peirce-deep-late-classes table')[1]?.querySelectorAll('tbody th')||[])].map(n=>n.textContent.trim());const expectedLate=[];const count=(prefix,last)=>{if(prefix.length===6){expectedLate.push(prefix);return}for(let i=1;i<=last;i++)count(prefix+i,i)};count('',3);if(lateRows.join(',')!==expectedLate.join(',')||lateRows.length!==28)issues.push('Peirce late class constraints '+lateRows.join(','));if(s.querySelectorAll('#a0-peirce-chapters [data-a0-course-target]').length!==11)issues.push('Peirce course count');}
    if(route==='author-riemann'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Riemann source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==9+src.content.querySelectorAll('table').length)issues.push('Riemann table count');if(s.querySelectorAll('#a0-riemann-chapters [data-a0-course-target]').length!==7)issues.push('Riemann course count');}
    if(route==='author-lautman'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Lautman source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==22+src.content.querySelectorAll('table').length)issues.push('Lautman table count');if(s.querySelectorAll('#a0-lautman-chapters [data-a0-course-target]').length!==9)issues.push('Lautman course count');if(s.querySelectorAll('[data-a0-time-section]').length!==8)issues.push('Lautman time count');if(s.querySelectorAll('#a0-lautman-phase-portraits canvas').length!==4)issues.push('Lautman phase portrait count');}
+   if(route==='author-maimon'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Maimon source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==15+src.content.querySelectorAll('table').length)issues.push('Maimon table count');if(s.querySelectorAll('[data-a0-course-section]').length!==14)issues.push('Maimon course count');if(s.querySelectorAll('#a0-maimon-map tbody tr').length!==14)issues.push('Maimon map count');}
+   for(const b of s.querySelectorAll('[data-a0-maimon-dest]'))maimonLinks.push([route,b.dataset.a0MaimonDest,b.dataset.a0MaimonFocus]);
+   for(const d of s.querySelectorAll('[data-maimon-comparison]'))maimonNotes.push([route,d.id]);
    for(const b of s.querySelectorAll('[data-a0-lautman-dest]'))lautmanLinks.push([route,b.dataset.a0LautmanDest,b.dataset.a0LautmanFocus]);
    for(const d of s.querySelectorAll('[data-lautman-comparison]'))lautmanNotes.push([route,d.id]);
    for(const b of s.querySelectorAll('[data-a0-riemann-dest]'))riemannLinks.push([route,b.dataset.a0RiemannDest,b.dataset.a0RiemannFocus]);
@@ -44,9 +47,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const [from,to,id] of peirceLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing Peirce target '+to+' #'+id]});
   for(const [from,to,id] of riemannLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing Riemann target '+to+' #'+id]});
   for(const [from,to,id] of lautmanLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing Lautman target '+to+' #'+id]});
-  return {paths:paths.length,failures,whLinks:whLinks.length,whNotes,peirceLinks:peirceLinks.length,peirceNotes,riemannLinks:riemannLinks.length,riemannNotes,lautmanLinks:lautmanLinks.length,lautmanNotes};
+  for(const [from,to,id] of maimonLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing Maimon target '+to+' #'+id]});
+  return {paths:paths.length,failures,whLinks:whLinks.length,whNotes,peirceLinks:peirceLinks.length,peirceNotes,riemannLinks:riemannLinks.length,riemannNotes,lautmanLinks:lautmanLinks.length,lautmanNotes,maimonLinks:maimonLinks.length,maimonNotes};
  });
  await page.waitForTimeout(300);
- assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.equal(report.whNotes.length,13);assert.equal(report.whLinks,64);assert.equal(report.peirceNotes.length,12);assert.equal(report.peirceLinks,43);assert.equal(report.riemannNotes.length,6);assert.equal(report.riemannLinks,14);assert.equal(report.lautmanNotes.length,18);assert.equal(report.lautmanLinks,43);assert.deepEqual(errors,[]);
- console.log('Atlas 1 V11 integrated DOM route matrix:',report.paths,'routes, table counts, anchors and mobile width OK; reciprocal links',report.whLinks,'notes',report.whNotes.length,'Peirce links',report.peirceLinks,'Peirce notes',report.peirceNotes.length,'Riemann links',report.riemannLinks,'Riemann notes',report.riemannNotes.length,'Lautman links',report.lautmanLinks,'Lautman notes',report.lautmanNotes.length);
+ assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.equal(report.whNotes.length,13);assert.equal(report.whLinks,64);assert.equal(report.peirceNotes.length,12);assert.equal(report.peirceLinks,43);assert.equal(report.riemannNotes.length,6);assert.equal(report.riemannLinks,14);assert.equal(report.lautmanNotes.length,18);assert.equal(report.lautmanLinks,43);assert.equal(report.maimonNotes.length,12);assert.equal(report.maimonLinks,32);assert.deepEqual(errors,[]);
+ console.log('Atlas 1 V11 integrated DOM route matrix:',report.paths,'routes, table counts, anchors and mobile width OK; reciprocal links',report.whLinks,'notes',report.whNotes.length,'Peirce links',report.peirceLinks,'Peirce notes',report.peirceNotes.length,'Riemann links',report.riemannLinks,'Riemann notes',report.riemannNotes.length,'Lautman links',report.lautmanLinks,'Lautman notes',report.lautmanNotes.length,'Maïmon links',report.maimonLinks,'Maïmon notes',report.maimonNotes.length);
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
