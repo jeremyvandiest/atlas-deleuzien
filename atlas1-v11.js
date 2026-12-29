@@ -992,7 +992,7 @@ const whiteheadCourse=[
  detail:'Deux architectures de l’événement et leurs limites',
  depth:[
  'Le cours du 28 avril 1987 distingue des coordonnées de travail : les rapports de concrescence entre séries, leur inscription en nexus, l’ingression de déterminations. Cette organisation du cours n’est pas identique à la présentation catégoriale de <em>Procès et réalité</em>, et ne se superpose pas mécaniquement aux quatre dimensions de l’événement dans le chapitre VI du <em>Pli</em>. Lire ces repères ensemble permet de suivre le travail de Deleuze, au lieu de transformer la liste en une définition définitive de Whitehead.',
- 'Les raccords déjà documentés dans <em>Qu’est-ce que la philosophie ?</em> interrogent le concept, l’événement et les formes de production de la pensée. Leur examen exige de distinguer le problème du concept philosophique de celui de l’occasion actuelle. Les anciens rapprochements sont conservés en annexe comme repères du chantier V10 ; cette passe ne prétend pas avoir recollationné intégralement ces ouvrages. Le point acquis est la différence entre les catégories de Whitehead et leur emploi dans une reconstruction deleuzienne.'
+ 'Dans <em>Qu’est-ce que la philosophie ?</em>, la conclusion (pp. 198–201) reprend la subjectivité et la sensation en dialogue avec Whitehead. La contraction d’une multiplicité n’exige pas un moi qui la précède ; la contemplation désigne ici une création passive. Ce déplacement ne remplace pas l’analyse de la concrescence. L’annexe en suit le raisonnement, du problème de la subjectivité à la différence entre sentir et créer des concepts. Les anciens rapprochements sont conservés en annexe comme repères du chantier V10 ; cette passe ne prétend pas avoir recollationné intégralement ces ouvrages. Le point acquis est la différence entre les catégories de Whitehead et leur emploi dans une reconstruction deleuzienne.'
  ],
  locate:'Deleuze, cours Leibniz, 10 mars 1987, transcription anglaise pp. 6–10 ; Le Pli, chapitre VI',url:whLecture,
  q:'Pourquoi ne suffit-il pas de remplacer « monade » par « préhension » pour passer de Leibniz à Whitehead puis à Deleuze ?',
@@ -1046,7 +1046,7 @@ function installWhiteheadCourse(c,hero){
  }
  installWhiteheadTextStudy(panel,frag);
  const sources=document.createElement('section');sources.id='a0-whitehead-sources';sources.className='section-card a0-source-index';
- sources.innerHTML='<h3>Textes et état de lecture</h3><div class="bodytext"><h4>Passages travaillés</h4><ul><li>'+whSource('Whitehead, Process and Reality (1929), édition corrigée Griffin et Sherburne, 1978',whPR)+' : Passages ciblés dans chacun des vingt-trois chapitres des parties I à IV (voir les index par partie) ; lecture continue de la partie V entière, pp. 337–351. Ni collation intégrale du livre ni comparaison des traductions. Les traductions des termes sont celles du guide.</li><li>'+whSource('Deleuze, cours sur Leibniz du 10 mars 1987, Purdue University',whLecture)+' : transcription anglaise, pp. 6–10. La discussion avec Isabelle Stengers présente des lacunes de transcription.</li><li>'+whSource('Deleuze, cours du 28 avril 1987, Webdeleuze','https://www.webdeleuze.com/textes/292')+' : coordonnées de l’événement (lecture ciblée).</li><li>'+whSource('Stanford Encyclopedia of Philosophy — Alfred North Whitehead',whSEP)+' : repère secondaire pour la métaphysique de Dieu.</li></ul><h4>Lectures à poursuivre</h4><p>La lecture continue des passages non encore travaillés des parties I à IV de <em>Procès et réalité</em>, la vérification des démonstrations de la partie IV, la confrontation avec l’édition française, les œuvres antérieures et ultérieures de Whitehead ; collation complète du chapitre VI du <em>Pli</em> et des passages de <em>Qu’est-ce que la philosophie ?</em>. Le dossier est une reconstruction philosophique originale : les exemples filmiques et les rapprochements comparatifs ne sont pas des exemples attribués à Whitehead.</p></div>';
+ sources.innerHTML='<h3>Textes et état de lecture</h3><div class="bodytext"><h4>Passages travaillés</h4><ul><li>'+whSource('Whitehead, Process and Reality (1929), édition corrigée Griffin et Sherburne, 1978',whPR)+' : Passages ciblés dans chacun des vingt-trois chapitres des parties I à IV (voir les index par partie) ; lecture continue de la partie V entière, pp. 337–351. Ni collation intégrale du livre ni comparaison des traductions. Les traductions des termes sont celles du guide.</li><li>'+whSource('Deleuze, cours sur Leibniz du 10 mars 1987, Purdue University',whLecture)+' : transcription anglaise, pp. 6–10. La discussion avec Isabelle Stengers présente des lacunes de transcription.</li><li>'+whSource('Deleuze, cours du 28 avril 1987, Webdeleuze','https://www.webdeleuze.com/textes/292')+' : coordonnées de l’événement (lecture ciblée).</li><li>Whitehead, <em>Procès et réalité</em>, II, VI, p. 145 et IV, I, p. 289 : expérience, auto-jouissance et passage du public au privé.</li><li>Deleuze et Guattari, <em>Qu’est-ce que la philosophie ?</em>, Minuit, 1991, p. 12 et pp. 198–201 : lecture des pages imprimées dans l’édition de travail. Comparaison en annexe.</li><li>'+whSource('Stanford Encyclopedia of Philosophy — Alfred North Whitehead',whSEP)+' : repère secondaire pour la métaphysique de Dieu.</li></ul><h4>Lectures à poursuivre</h4><p>La lecture continue des passages non encore travaillés des parties I à IV de <em>Procès et réalité</em>, la vérification des démonstrations de la partie IV, la confrontation avec l’édition française, les œuvres antérieures et ultérieures de Whitehead ; collation complète du chapitre VI du <em>Pli</em> (les cours en documentent le problème, pas chaque formulation du livre) ; autres passages de <em>Qu’est-ce que la philosophie ?</em> au-delà de l’introduction, p. 12, et de la conclusion, pp. 198–201. Le dossier est une reconstruction philosophique originale : les exemples filmiques et les rapprochements comparatifs ne sont pas des exemples attribués à Whitehead.</p></div>';
  const annex=document.createElement('details');annex.id='a0-whitehead-annexes';annex.className='a0-annexes';annex.innerHTML='<summary>Annexes</summary>';
  const families=new Map();
  function keep(node,family){
@@ -1291,6 +1291,7 @@ whiteheadVocabulary.push(
  ['Ordre personnel','Forme sérielle particulière d’ordre social, caractérisant les objets durables au sens technique.','I, III, pp. 34–35'],
  ['Continuum extensif','Complexe relationnel de possibilités extensives réelles, déterminées concrètement à travers les occasions.','II, II, pp. 65–66'],
  ['Principe subjectiviste réformé','Les entités sont analysées dans leur pertinence pour des expériences en constitution ; non enfermement dans la conscience individuelle.','II, VII, pp. 166–167'],
+ ['Auto-jouissance','Caractère subjectif du devenir d’une occasion : l’unité éprouve sa propre constitution à partir d’une multiplicité, sans impliquer une conscience réflexive ni un plaisir psychologique.','II, VI, p. 145 ; IV, I, p. 289'],
  ['Transition','Passage d’actualités achevées au statut de conditions pour de nouvelles concrescences, distinct de la constitution interne d’une occasion.','II, X, pp. 211–215']]],
  ['Proposition, jugement et géométrie',[
  ['Proposition','Possibilité de détermination rapportée à des actualités indiquées comme sujets logiques ; donnée possible de sentiment avant tout jugement.','II, IX, pp. 184–188 ; III, IV, pp. 256–258'],
@@ -1343,7 +1344,7 @@ const whCourse10='https://www.webdeleuze.com/textes/147';
 const whCourse28='https://www.webdeleuze.com/textes/292';
 const pliContext='Le Pli. Leibniz et le Baroque',leibContext='Leibniz · Monadologie';
 const whSourcePR='Procès et réalité, I, II, catégories d’explication (éd. corrigée, p. 22–24) ; III, I.';
-const pliSource='Le Pli, chapitre VI, p. 103–112 (repères du chantier V10) ; cours du 10 mars et du 28 avril 1987 (passages contrôlés).';
+const pliSource='Le Pli, chapitre VI, p. 103–112 (repères du chantier V10, collation directe à poursuivre) ; cours du 10 mars et du 28 avril 1987 (passages contrôlés).';
 const whGeneralPrehension='Chez Whitehead, la préhension est un facteur concret de constitution d’une occasion : elle articule sujet en devenir, donné et forme subjective. Ce n’est pas le facteur isolé qui se transmet à la suite du monde : l’actualité achevée peut être objectivée pour d’autres occasions. Deleuze transforme ce modèle dans sa lecture de Leibniz.';
 const whPliPrehension='Deleuze oppose à la clôture expressive de la monade un mode de constitution dans lequel la relation aux données est interne au devenir. Le passage est une transformation philosophique, non une identité monade = préhension. Chez Whitehead, l’occasion se forme par concrescence de préhensions ; son achèvement permet l’objectivation pour d’autres. distinguer l’individu en devenir, son facteur relationnel et le résultat.';
 function whReviseContext(term,regime,fields,src){
@@ -1384,6 +1385,18 @@ function whCrossGloss(){
  }
 }
 whCrossGloss();
+const whQlpContext='Qu’est-ce que la philosophie ?';
+const whQlpSource='Deleuze et Guattari, Qu’est-ce que la philosophie ?, Minuit, 1991, p. 12 et pp. 198–201 (pages imprimées contrôlées).';
+for(const [term,hook,definition] of [
+ ['Auto-jouissance','La sensation se constitue en contractant des éléments.','Dans la conclusion, Deleuze et Guattari reprennent le terme whiteheadien pour qualifier la sensation dans sa constitution propre. Elle ne présuppose pas de moi spectateur ; elle conserve ce dont elle est faite. Ce geste ne reconduit pas la théorie complète des occasions actuelles.'],
+ ['Contemplation','Une création passive, pas la définition de la philosophie.','À la p. 12, la philosophie ne se définit pas par la contemplation d’un universel. Aux pp. 199–201, la contemplation est la contraction par laquelle une sensation se constitue et se conserve. Le même mot change de fonction : créer un concept et éprouver une multiplicité ne sont pas des opérations identiques.'],
+ ['Sensation','Conserver et former un composé sensible.','Dans la conclusion (pp. 199–201), la sensation n’est pas identifiée à l’excitation ou à sa transmission : elle contracte les vibrations dont elle procède et se conserve. Deleuze et Guattari mobilisent ici Whitehead et Hume. Il s’agit d’une construction philosophique, non d’une explication physiologique concurrente.'],
+ ['Cerveau-sujet','La pensée ne part pas d’un sujet humain déjà souverain.','Aux pp. 198–201, le cerveau est considéré selon ses puissances de conception, de sensation et de connexion, non comme une instance centrale observant des représentations. Le superjet whiteheadien intervient dans cette reconstruction ; ce n’est ni le cerveau anatomique seul ni une identité avec l’occasion actuelle de Whitehead.']
+]){
+ if(!GLOSS[term])GLOSS[term]={hook,definition,steps:[],connections:[],guardrail:'Distinguer ce sens local des acceptions ordinaires.',sources:whQlpSource};
+ const before=GLOSS_CONTEXTS[term]?.[whQlpContext]||{};
+ whReviseContext(term,whQlpContext,{hook:before.hook||hook,definition:[before.definition,definition].filter(Boolean).join(' ')},whQlpSource);
+}
 const whTargets={
  event:['route-sense-event','a0-whx-route-event','Sens / proposition → événement','Distinguer l’incorporel exprimé, le prédicat leibnizien et l’occasion actuelle.'],
  subject:['route-subject','a0-whx-route-subject','Sujet → impersonnel / préindividuel','Comparer le sujet résultant de la concrescence et la genèse simondonienne.'],
@@ -1405,7 +1418,11 @@ const whTargets={
  whTextCat:['author-whitehead','a0-wh-pr-category-system','Procès et réalité · catégories','Principes de relativité, procès et raison ; obligations constitutives.'],
  whTextKant:['author-whitehead','a0-wh-pr-kant-subject','Procès et réalité · le renversement de Kant','L’émergence du sujet et le principe subjectiviste réformé.'],
  whTextExt:['author-whitehead','a0-wh-pr-continuum','Procès et réalité · le continuum extensif','Possibilité de division et unité génétique, à distinguer de la durée bergsonienne.'],
- whTextOrder:['author-whitehead','a0-wh-pr-order','Procès et réalité · ordre et nouveauté','Les conditions du devenir et la variation pertinente.']
+ whTextOrder:['author-whitehead','a0-wh-pr-order','Procès et réalité · ordre et nouveauté','Les conditions du devenir et la variation pertinente.'],
+ whEnjoy:['author-whitehead','a0-whx-autojouissance','Whitehead · l’auto-jouissance','L’expérience comme formation d’une unité ; le sujet et le superjet, p. 145 et 289.'],
+ whContemplation:['author-whitehead','a0-whx-contemplation','Whitehead et Deleuze · contemplation','Pourquoi la sensation n’exige pas un sujet spectateur ; deux acceptions de la contemplation.'],
+ whContraction:['author-whitehead','a0-whx-contraction','Whitehead, Hume, Deleuze · contraction','La contraction et la formation d’un présent sensible : distinguer les trois problèmes.'],
+ qlp:['work-qlp','a0-whx-qlp','Qu’est-ce que la philosophie ? · du chaos au cerveau','La conclusion, pp. 198–201 : le cerveau-sujet, la sensation et la reprise de Whitehead.']
 };
 function whLink(k){const [dest,id,title,summary]=whTargets[k];return button(title,'data-a0-wh-dest="'+e(dest)+'" data-a0-wh-focus="'+e(id)+'" data-a0-wh-summary="'+e(summary)+'"','a0-index-question')}
 function whLinks(keys){return '<div class="a0-wh-links">'+keys.map(whLink).join('')+'</div>'}
@@ -1423,7 +1440,9 @@ const whRefs={
  sim:whSource('Simondon, introduction, Parrhesia 7, p. 4–13 (trad. anglaise)',whSim),
  leib:whSource('Leibniz, Monadologie, §§7, 14–15, 53–60, 78–81',whMonad),
  course:whSource('Deleuze, cours du 10 mars 1987',whCourse10),
- course28:whSource('Deleuze, cours du 28 avril 1987',whCourse28)
+ course28:whSource('Deleuze, cours du 28 avril 1987',whCourse28),
+ prEnjoy:whSource('Whitehead, Procès et réalité, II, VI, p. 145 ; IV, I, p. 289 (éd. 1978)',whPR),
+ qlp:e(whQlpSource)
 };
 function patchWhRouteStage(c,title,paragraphs,transition){
  const stage=whStage(c,title);if(!stage)return;
@@ -1458,7 +1477,7 @@ function installWhiteheadNetwork(c,r){
  if(r==='route-subject')whNote(whStage(c,'Simondon'),'a0-whx-route-subject','Deux genèses de l’unité',[
   'Si l’on part d’un individu déjà constitué, on ne peut plus expliquer sa formation sans présupposer ce que l’on cherche. Simondon examine les potentiels d’un système et l’apparition corrélative de l’individu et du milieu ; Whitehead examine les relations constitutives à partir desquelles une occasion se forme. C’est leur question commune.',
   'La différence se fait sentir dès que l’on demande ce qu’il advient du devenir. Un vivant simondonien continue à s’individuer et garde une charge préindividuelle ; une occasion actuelle whiteheadienne atteint une satisfaction, puis devient disponible pour d’autres occasions. Le sujet-superjet n’est donc ni l’individu vivant de Simondon ni le sujet larvaire de Deleuze.'
- ],[refs.sim,refs.pr],['sim','whSub','whTextLife']);
+ ],[refs.sim,refs.pr],['sim','whSub','whTextLife','whEnjoy']);
  if(r==='route-transc-genesis')whNote(whStage(c,'Différence et répétition'),'a0-whx-route-genesis','Condition génétique et condition de concrescence',[
   'En expliquant une forme par la seule ressemblance avec un modèle, on laisse sa singularité inexpliquée. Bergson et Deleuze refusent cette réduction par la différenciation du virtuel ; Simondon construit le problème de l’individuation depuis des tensions réelles. Whitehead examine plutôt comment les déterminations héritées du monde concourent à une nouvelle actualité.',
   'Les conditions de la concrescence ne doivent pas être transportées telles quelles dans l’empirisme transcendantal. Les objets éternels ne sont pas les Idées différentielles de <em>Différence et répétition</em>, et le donné actuel n’est pas un champ préindividuel. La comparaison fait apparaître ce que chaque modèle doit expliquer : l’émergence d’une détermination qui n’est pas déjà un résultat constitué.'
@@ -1506,13 +1525,42 @@ function installWhiteheadNetwork(c,r){
    'Reprenons le cas de la pyramide des cours de 1987. Ses rapports de parties et de durées éclairent l’extension ; ses qualités et variations d’intensité, la seconde dimension. Les devenirs singuliers ne sont cependant pas de simples intersections de séries : le problème de l’unification introduit la préhension. Le fait que la pyramide demeure reconnaissable conduit enfin à demander comment une détermination entre dans plusieurs événements.',
    'Le cours décrit aussi des objets qui se retrouvent d’une occurrence à l’autre, notamment un motif artistique. Chez Whitehead, une possibilité pure de détermination n’est pas créée au moment où apparaît une œuvre actuelle. Les exemples deleuziens éclairent sa propre reconstruction : ils ne permettent pas de ranger les quatre dimensions dans la succession donnée → préhension → satisfaction → objectivation. Les deux architectures répondent à des questions distinctes.',
    'Le chapitre II et le chapitre VI ne doivent pas non plus être lus comme deux définitions interchangeables du sujet. Le point de vue de la variation du chapitre II reçoit le nom de superjet dans la lecture de Deleuze ; l’analyse whiteheadienne distingue le procès de constitution et l’actualité achevée. Ce détour permet de comprendre la transformation du vocabulaire et pas seulement de l’apprendre.'
-  ],[refs.course,refs.course28,refs.pr,refs.leib],['whSub','whPot','leib','event','whTextExt']);
+  ],[refs.course,refs.course28,refs.pr,refs.leib],['whSub','whPot','leib','event','whTextExt','qlp','whEnjoy']);
+ }
+ if(r==='work-qlp'){
+  const loc=whHeading(c,/^14\. Le cerveau/);
+  whNote(loc||c,'a0-whx-qlp','Whitehead dans la conclusion : du sujet à la sensation',[
+   'Au début du livre, la philosophie est caractérisée par la création de concepts, et non par la contemplation, la réflexion ou la communication (p. 12). Or, dans la conclusion, les auteurs réintroduisent la contemplation à propos de la sensation. Il ne s’agit pas d’un retour à la définition rejetée : la contemplation ne vise plus une vérité abstraite que l’on découvrirait, mais désigne une opération qui constitue du sensible.',
+   'Les pp. 198–199 distinguent notamment les connexions cérébrales et la puissance de concevoir, que les auteurs rapprochent du superjet. Puis le problème se déplace vers la sensation : des vibrations de lumière ou de son ne suffisent pas à rendre compte de la qualité sensible qui se forme. Il faut penser une contraction qui conserve et compose ces éléments. Elle est passive en ce qu’elle n’est pas commandée par un moi ; elle est créatrice en ce qu’un composé acquiert une consistance.',
+   'La référence explicite à Whitehead, p. 200, concerne l’auto-jouissance de cette sensation. Les plantes et les compositions de matière illustrent l’extension spéculative du problème au-delà de la conscience humaine. Mais une occasion actuelle whiteheadienne et un bloc de sensations artistiques ne sont pas synonymes : ce dernier appartient à la construction du plan de composition chez Deleuze et Guattari. Le texte ne fournit pas une démonstration expérimentale d’une conscience végétale ou minérale.',
+   'La p. 201 fait également intervenir Hume : l’habitude humaine contracte des cas et peut produire une conduite sans connaissance préalable d’une règle. Cette possibilité de constitution sans sujet directeur éclaire le rapprochement. Elle ne fonde aucune réduction de la théorie de l’apprentissage à la métaphysique de Whitehead. La philosophie, la science et l’art conservent leurs manières propres d’affronter le chaos.'
+  ],[refs.qlp,refs.prEnjoy],['whEnjoy','whContemplation','whContraction','whDeleuze']);
  }
  if(r==='author-whitehead'){
   for(const [k,dests] of [['event',['event']],['prehension',['leib','event']],['subject',['sim','subject']],['potential',['genesis','difference','immanence']],['world',['sim','time']],['deleuze',['pli','leib']]]){
    const d=c.querySelector('#a0-wh-deep-'+k);if(d){const wrap=document.createElement('div');wrap.className='bodytext';wrap.innerHTML=whLinks(dests);d.append(wrap)}
   }
-  // Existing documentary titles and 20 reciprocal anchors remain exactly where they were.
+  const annex=c.querySelector('#a0-whitehead-annexes');
+  if(annex){
+   const f=document.createElement('details');f.className='a0-annex-family';f.id='a0-whx-conclusion';f.innerHTML='<summary>Whitehead dans les dernières œuvres de Deleuze</summary>';annex.append(f);
+   whNote(f,'a0-whx-autojouissance','Une unité qui s’éprouve en se constituant',[
+    'Reprenons la question qui sépare Whitehead de Descartes. Si la réalité première est une substance déjà donnée qui reçoit des qualités, l’expérience du monde devient une difficulté supplémentaire : comment ce qui est extérieur affecte-t-il ce sujet préexistant ? À la p. 145 de <em>Procès et réalité</em>, Whitehead renverse la situation : l’expérience est le devenir d’une unité à partir de données multiples, et non la possession d’idées par un sujet déjà complet. Le monde participe à la constitution même de celui qui éprouve.',
+    'À la p. 289, la distinction entre sujet et superjet précise ce renversement. Le sujet est l’aspect privé du devenir : une actualité se forme de manière singulière et s’éprouve dans cette formation. En tant que superjet, elle participe au passage de faits publics déjà constitués vers un nouveau fait public. Privé et public ne sont pas deux substances ni deux étapes indépendantes ; ce sont deux aspects de la même actualité. L’auto-jouissance désigne le premier aspect : non pas un plaisir ressenti après coup, mais la dimension subjective de cette genèse.',
+    'Dans <em>Le Pli</em>, la préhension contribue à déplacer la clôture expressive de la monade ; dans <em>Qu’est-ce que la philosophie ?</em>, le superjet et l’auto-jouissance sont remis au travail à propos de la conception et de la sensation. Le lien tient à la production d’une subjectivité, non à la reprise de toutes les catégories de Whitehead.'
+   ],[refs.prEnjoy,refs.qlp],['whSub','whTextKant','pli','qlp']);
+   whNote(f,'a0-whx-contemplation','Pourquoi la contemplation peut être créatrice',[
+    'Imagine une projection : le faisceau et les changements lumineux sont des conditions physiques de l’expérience. Ils ne constituent pas à eux seuls une explication de la qualité vécue de l’image, par exemple la continuité d’une lueur qui se transforme. L’exemple sert à faire sentir le problème, non à poser une théorie du cinéma ou du cerveau. Deleuze et Guattari s’intéressent à la manière dont une qualité conserve une multiplicité de vibrations dans une unité sensible.',
+    'La contemplation des pp. 199–201 n’est donc pas l’acte d’un observateur qui se représente un objet. C’est une contraction, une manière de former et de conserver ce dont la sensation procède. Elle est création sans initiative d’un sujet préalable. À la p. 200, les auteurs rapprochent ce mécanisme de l’auto-jouissance whiteheadienne ; avec la plante, ils étendent leur interrogation au-delà d’un cerveau organisé.',
+    'Le paradoxe apparent du livre se dissipe : lorsqu’à la p. 12 ils refusent de définir la philosophie par la contemplation, ils refusent une définition de son activité par des universaux à contempler. Lorsqu’à la p. 200 ils parlent de contemplation, ils interrogent la formation de la sensation. L’acte philosophique de créer un concept et l’acte passif de contracter ne sont pas interchangeables. La référence à Whitehead ne change pas la définition du concept.'
+   ],[refs.qlp,refs.prEnjoy],['whEnjoy','qlp','whContraction']);
+   whNote(f,'a0-whx-contraction','L’habitude, le sentiment et la sensation',[
+    'À la p. 201, Deleuze et Guattari reviennent à Hume : l’expérience de plusieurs cas peut produire une attente sans que la règle qui l’expliquerait soit connue d’avance. Une régularité ne doit pas être d’abord représentée pour devenir une disposition effective. C’est la fonction du rapprochement avec la contraction de la sensation ; dans les deux cas, un composé se forme sans exiger une conscience qui en aurait prévu la forme.',
+    'Chez Whitehead, la préhension est plus technique : elle contribue à la constitution d’une occasion, avec un donné et une forme subjective. Le sentiment est une préhension positive. L’auto-jouissance nomme un aspect de l’actualité ainsi en formation. Une disposition acquise par habitude ne constitue donc pas, par elle-même, une concrescence unique.',
+    'Dans la conclusion de <em>Qu’est-ce que la philosophie ?</em>, la question devient celle de la consistance du sensible et des manières de penser sans sujet préalable. Ce rapprochement éclaire la continuité du problème depuis Hume et les synthèses passives, mais ne prouve pas une dérivation historique unique. Il faut conserver séparément l’acquisition d’une habitude, la constitution d’une occasion et la conservation d’une sensation.'
+   ],[refs.qlp,refs.prEnjoy,refs.pr],['whEnjoy','whPre','qlp']);
+  }
+  const last=c.querySelector('#a0-wh-deep-deleuze');if(last)last.insertAdjacentHTML('beforeend',whLinks(['whContemplation','qlp']));
+  // Prior documentary titles and anchors remain exactly where they were.
  }
 }
 
@@ -1663,7 +1711,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.4',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.5',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();

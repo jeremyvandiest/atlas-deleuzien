@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.4');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.5');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -35,6 +35,6 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   return {paths:paths.length,failures,whLinks:whLinks.length,whNotes};
  });
  await page.waitForTimeout(300);
- assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.equal(report.whNotes.length,9);assert.equal(report.whLinks,45);assert.deepEqual(errors,[]);
+ assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.equal(report.whNotes.length,13);assert.equal(report.whLinks,64);assert.deepEqual(errors,[]);
  console.log('Atlas 1 V11 integrated DOM route matrix:',report.paths,'routes, table counts, anchors and mobile width OK; reciprocal links',report.whLinks,'notes',report.whNotes.length);
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
