@@ -120,7 +120,7 @@ function reveal(id,remember=true){
  let dest=document.getElementById(id);if(dest?.dataset.a0Alias)dest=document.getElementById(dest.dataset.a0Alias);if(!dest)return false;
  if(remember){jumpStack.push({y:window.scrollY,focus:document.activeElement?.id||'',open:[...main().querySelectorAll('details[open]')].map(d=>d.id)});if(jumpStack.length>24)jumpStack.shift();updateReturn()}
  const chapterGuide=dest.matches('[data-a0-chapter]')?dest.querySelector('[data-a0-chapter-guide]'):null;if(chapterGuide?.tagName==='DETAILS')chapterGuide.open=true;
- const inlineChapter=dest.querySelector(':scope > .a0-inline-chapter');if(inlineChapter)inlineChapter.open=true;
+ const inlineChapter=dest.querySelector(':scope > .a0-inline-chapter');if(inlineChapter&&!dest.hasAttribute('data-a0-course-section'))inlineChapter.open=true;
  let parent=dest;while(parent){if(parent.tagName==='DETAILS')parent.open=true;parent=parent.parentElement}
  closeDialog();
  requestAnimationFrame(()=>{dest.scrollIntoView({block:'start',behavior:'auto'});if(!dest.hasAttribute('tabindex'))dest.tabIndex=-1;dest.focus({preventScroll:true});});
@@ -131,7 +131,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(activeRoute==='work-bergson'&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -868,6 +868,209 @@ function categorize(c){
  else if(t.includes('raccord')||t.includes('prolonger')||t.includes('confront'))s.dataset.a0Kind='network';
  else if(s.matches('section'))s.dataset.a0Kind='reading';});
 }
+/* V11.1 — Whitehead. Editorial reconstruction, distinct from the original text
+   and from the Deleuze concordances that are kept at their historical anchors. */
+const whiteheadContext='Whitehead · Procès et réalité';
+const whPR='https://www.palmyreoomen.nl/uploads/pdf%27s/A.N.Whitehead_Process-and-Reality.pdf';
+const whLecture='https://deleuze.cla.purdue.edu/wp-content/uploads/2019/12/12a-GD-Leibniz10March1987-English-Revision-2024-1.pdf';
+const whSEP='https://plato.stanford.edu/entries/whitehead/';
+const whSource=(title,url)=>'<a href="'+e(url)+'" target="_blank" rel="noopener noreferrer">'+e(title)+'</a>';
+const whiteheadCourse=[
+{
+ k:'event',title:'1. L’événement avant la chose',problem:'Comment ce qui dure peut-il être fait de devenirs ?',result:'L’unité réelle se constitue ; elle n’est pas donnée avant son processus.',
+ preview:'Une chose qui persiste n’implique pas nécessairement une substance immobile. Whitehead distingue les occasions dont le monde se compose et les ensembles auxquels elles appartiennent.',
+ paragraphs:[
+ 'Sur un plateau de cinéma, un plan paraît être une chose : il a un début, une fin et une identité dans le film. Pourtant, il se constitue par une multitude de rapports : un mouvement, une lumière changeante, le geste d’un acteur, les réactions de ceux qui l’entourent. Si l’on pose d’abord le plan comme une réalité achevée, on ne voit plus comment cette unité s’est constituée. Il faut prendre son devenir au sérieux.',
+ 'Whitehead généralise cette inversion à la métaphysique. Au lieu de prendre des substances permanentes comme réalités premières, puis d’expliquer leurs changements, il part d’unités concrètes de devenir. Il appelle les réalités ultimes des <strong>entités actuelles</strong> ; les entités temporelles sont des occasions actuelles. Une occasion n’est pas d’abord une chose qui subit un processus : elle existe en devenant une unité déterminée. Le résultat manifeste ce qu’a été ce devenir.',
+ 'Cela ne veut pas dire que les objets quotidiens sont des illusions. Leur permanence est à expliquer. Une table, un organisme ou un corps continuent d’exister à travers des relations ordonnées entre plusieurs occasions. Une occasion élémentaire ne doit donc pas être confondue avec un événement macroscopique, et le plan de cinéma n’est qu’une analogie de composition. Whitehead propose une ontologie, pas une identification expérimentale de ses occasions avec les particules de la physique.',
+ 'Mais si une unité n’est pas donnée avant sa formation, avec quoi se forme-t-elle ? Il faut expliquer comment un nouveau devenir peut être lié au monde qui lui préexiste sans n’être qu’une copie de ce monde. C’est le problème de la préhension.'
+ ],
+ detail:'Une ontologie de la constitution',
+ depth:[
+ 'Dans <em>Procès et réalité</em>, I, II, Whitehead ne remplace pas simplement le mot « substance » par le mot « événement ». Il distingue plusieurs catégories d’existence : les entités actuelles, leurs préhensions, les nexus, les objets éternels, entre autres. Une entité actuelle est une unité finale d’expérience au sens métaphysique de Whitehead, alors qu’une préhension est un élément analysable de sa constitution. Un nexus est une réalité collective de relations entre des entités. Ces trois catégories ne se situent donc pas au même niveau.',
+ 'Son principe ontologique impose de chercher le fondement d’une détermination dans le monde actuel dont procède cette occasion ou dans l’occasion en voie de constitution. Une abstraction isolée ne suffit pas à expliquer pourquoi quelque chose arrive effectivement. La question n’est pas seulement de décrire un événement accompli, mais de rendre raison de sa détermination concrète sans introduire derrière lui un autre sujet déjà achevé.'
+ ],
+ locate:'Procès et réalité, I, II, catégories et principe ontologique',url:whPR+'#page=48',
+ q:'Un corps conserve sa forme pendant plusieurs secondes. Cela prouve-t-il, dans cette ontologie, qu’une même occasion actuelle persiste pendant tout ce temps ?',
+ a:'Non. La continuité observable peut être celle d’une série ordonnée d’occasions, et non celle d’une occasion individuelle prolongée. Il faut distinguer la constitution d’une unité actuelle et la permanence d’une organisation.'
+},
+{
+ k:'prehension',title:'2. Préhender : recevoir sans simplement reproduire',problem:'Comment le passé intervient-il dans un devenir nouveau ?',result:'Le donné est intégré selon une manière singulière de le sentir.',
+ preview:'Préhender ne signifie pas nécessairement percevoir consciemment. Whitehead cherche à expliquer la relation interne à travers laquelle un devenir reçoit et transforme son donné.',
+ paragraphs:[
+ 'Reprenons le tournage. Une même lumière ne joue pas le même rôle selon la position du corps, la sensibilité de la caméra ou le mouvement de l’acteur. Elle ne s’ajoute pas simplement à des objets déjà constitués : elle intervient différemment dans les relations qui font advenir le plan. L’exemple aide à séparer ce qui est reçu de la manière dont cela entre dans une nouvelle composition.',
+ 'Whitehead nomme <strong>préhension</strong> cette relation concrète dans la constitution de l’occasion. Il distingue le sujet en devenir, le donné de la préhension et sa forme subjective, c’est-à-dire la manière dont le donné est éprouvé. Le mot « sentir » ne présuppose ici ni une conscience réflexive ni un organisme humain. Il caractérise la dimension expérientielle que Whitehead attribue à la réalité actuelle.',
+ 'Une préhension positive incorpore un donné dans la constitution de l’occasion. Une préhension négative l’écarte d’une contribution positive : elle n’est pas pour autant une absence absolue de relation. Le nouveau n’absorbe donc pas son monde de manière indifférenciée. Il hérite d’un champ de déterminations, dont certaines deviennent efficaces suivant des modes particuliers et d’autres sont exclues de ce qui sera intégré.',
+ 'Il ne faudrait pourtant pas imaginer une personne déjà formée qui inspecte les données puis choisit celles qui lui conviennent. La préhension appartient précisément au processus qui forme le sujet. Si le sujet n’existe pas comme arbitre extérieur avant ces relations, reste à comprendre comment elles peuvent converger en une unité et non en une simple dispersion.'
+ ],
+ detail:'Du donné initial à la forme subjective',
+ depth:[
+ 'Dans la troisième partie, Whitehead analyse les sentiments positifs en distinguant plusieurs facteurs. Il sépare notamment les données initiales du donné objectif effectivement senti, qui résulte de leur détermination au cours du processus ; les exclusions négatives jouent ici un rôle. La forme subjective qualifie la manière dont cette donnée importe à cette occasion. On ne doit pas confondre le fait d’hériter du passé et la forme nouvelle de cet héritage.',
+ 'Les sentiments physiques rendent intelligible une causalité dans laquelle des actualités accomplies deviennent efficaces pour de nouvelles occasions. Le terme « physique » est ici technique : ce n’est pas un synonyme de sensation consciente, ni une réduction de la préhension à un signal mesurable. La distinction entre donné, forme subjective et sujet permet de saisir pourquoi la transmission de déterminations passées ne contraint pas Whitehead à une reproduction à l’identique.'
+ ],
+ locate:'Procès et réalité, I, II ; III, I–II, analyse des sentiments',url:whPR+'#page=49',
+ q:'Deux devenirs héritent d’un donné commun. Pourquoi peut-on refuser de les identifier ?',
+ a:'Le donné ne fixe pas à lui seul l’intégralité de la préhension. La forme subjective, les autres données intégrées et les exclusions participent à des constitutions différentes. Le contexte de chaque occasion ne se réduit pas à ce seul donné.'
+},
+{
+ k:'subject',title:'3. La genèse du sujet',problem:'Comment une multiplicité de relations devient-elle une unité ?',result:'La concrescence s’achève en satisfaction ; l’occasion devient disponible pour d’autres.',
+ preview:'Le sujet est à la fois en train de se former et, à l’achèvement, un fait nouveau pour le monde. Il faut distinguer le devenir interne d’une occasion et sa transmission.',
+ paragraphs:[
+ 'Imaginons maintenant plusieurs prises d’un même geste. Chacune dépend d’un ensemble de conditions, mais aucune n’est la simple juxtaposition du décor, de la technique et du jeu. Lorsque la prise est accomplie, une unité singulière a été produite. On peut en faire quelque chose dans la suite du tournage. L’analogie représente deux mouvements différents : se constituer et être à nouveau repris.',
+ 'Whitehead appelle <strong>concrescence</strong> le devenir par lequel les multiples données forment une nouvelle occasion actuelle. Son unité n’est pas le résultat d’un assemblage mécanique, puisque chaque élément reçoit une fonction dans un processus orienté vers une détermination d’ensemble. Cette orientation, dite visée subjective, ne désigne pas nécessairement un projet conscient. Elle exprime la direction interne d’un devenir qui tend vers son accomplissement.',
+ 'La <strong>satisfaction</strong> est l’achèvement de cette constitution, lorsque l’occasion possède sa détermination concrète. Ce terme ne veut pas dire plaisir ou réussite morale. Il désigne la limite d’un devenir individuel. Whitehead parle du sujet-superjet pour réunir deux aspects d’une même actualité : son être en voie de constitution et ce qu’elle est comme résultat accompli, susceptible d’être repris par le monde ultérieur.',
+ 'Il faut corriger ici un raccourci de l’ancien dossier : ce n’est pas une préhension isolée qui, devenue une nouvelle occasion, passe mécaniquement au rang de donné. C’est l’entité actuelle achevée qui peut être objectivée pour d’autres occasions. Elle perd son devenir subjectif propre, mais demeure efficace objectivement pour la suite du monde. L’immortalité objective est cette disponibilité, non la survie personnelle d’une conscience.',
+ 'Le monde n’est donc ni une somme de sujets permanents ni un flux dépourvu de déterminations. De multiples réalités accomplies concourent à une unité nouvelle, laquelle enrichit le monde auquel d’autres devenirs devront répondre. Il reste à expliquer selon quelles possibilités cette nouvelle unité peut prendre forme.'
+ ],
+ detail:'Concrescence et transition : deux mouvements à ne pas confondre',
+ depth:[
+ 'Whitehead distingue le procès interne, par lequel une occasion se constitue, de la transition entre actualités. Les phases que l’analyse distingue au sein de la concrescence sont des dépendances génétiques, non une succession d’événements indépendants qui occuperaient chacun un morceau d’horloge. Imaginer des mini-sujets successifs à l’intérieur de l’occasion déplacerait le problème de l’unité au lieu de le résoudre.',
+ 'La notion d’objectivation empêche aussi de réduire le monde objectif à une somme de contenus représentés par un esprit. L’occasion achevée intervient dans d’autres devenirs selon des modes déterminés, sans que toute sa subjectivité vécue soit transportée à l’identique. C’est parce que « devenir soi » et « être pour d’autres » sont distincts que Whitehead peut articuler production d’une nouveauté et causalité.'
+ ],
+ locate:'Procès et réalité, I, II–III ; III, I, phases de constitution',url:whPR+'#page=51',
+ table:{
+ title:'Deux mouvements du procès',
+ heads:['Moment','Ce qui se produit','Erreur à éviter'],
+ rows:[['Données héritées','Le passé accompli est disponible selon des rapports déterminés.','Un réservoir indifférencié de souvenirs.'],['Préhensions','Les données interviennent selon des inclusions, exclusions et formes subjectives.','Un sujet conscient choisissant après coup.'],['Concrescence','Les relations se déterminent dans une unité en formation.','Une addition de mini-occasions.'],['Satisfaction','L’occasion atteint sa détermination concrète.','Une récompense psychologique.'],['Transition et objectivation','L’actualité accomplie peut être donnée à d’autres.','La continuation de son devenir subjectif propre.']]
+ },
+ q:'Pourquoi la satisfaction ne signifie-t-elle pas que le sujet continue à se développer indéfiniment ?',
+ a:'Elle marque au contraire l’achèvement de sa concrescence. Ce qui se poursuit est le monde : l’actualité accomplie devient disponible pour la constitution de nouvelles actualités.'
+},
+{
+ k:'potential',title:'4. Comment du nouveau devient-il déterminé ?',problem:'Comment la nouveauté est-elle possible sans surgir de rien ?',result:'Possibilités de détermination, ingression et créativité ne sont pas interchangeables.',
+ preview:'La créativité n’est pas un stock de formes nouvelles. Whitehead sépare les possibilités abstraites de leur pertinence concrète et de leur réalisation singulière.',
+ paragraphs:[
+ 'Une forme géométrique peut intervenir dans un décor, un reflet ou une composition de l’image, sans être l’un de ces objets particuliers. La même qualité sonore peut être incarnée dans des situations différentes. Dans une lecture intuitive, on pourrait dire que ces déterminations sont disponibles pour des événements multiples sans se confondre avec aucun d’eux. Le problème whiteheadien est de penser ce rapport de la déterminabilité à l’existence concrète.',
+ 'Les <strong>objets éternels</strong> désignent des potentialités pures de détermination. Ils ne sont ni des choses mystérieusement suspendues ailleurs, ni des événements accomplis. Une occasion reçoit une détermination par l’ingression d’un objet éternel : la potentialité a une fonction dans son devenir concret. L’objet éternel ne devient pas pour autant une nouvelle occasion dont il serait le modèle matériel.',
+ 'Il faut encore distinguer la possibilité abstraite de la <strong>potentialité réelle</strong>. Tout ne peut pas se constituer indifféremment à partir de n’importe quel monde déjà donné. La situation concrète rend certaines déterminations pertinentes ou accessibles d’une certaine manière. La nouveauté se joue dans la constitution singulière à partir de ce monde, non dans l’exécution d’un catalogue qui prescrirait intégralement le résultat.',
+ 'Whitehead appelle créativité le principe ultime selon lequel le multiple devient une unité nouvelle. Elle n’est pas un agent séparé qui fabrique les choses ; elle ne se réalise qu’à travers les actualités. On peut alors comprendre pourquoi la permanence de possibilités abstraites n’exclut pas la création d’événements inédits : l’originalité ne suppose pas nécessairement qu’une nouvelle potentialité pure soit créée à chaque fois.',
+ 'Cette explication laisse néanmoins une difficulté : comment le monde multiple peut-il avoir une pertinence ordonnée pour chaque devenir ? La métaphysique de Whitehead répond notamment en faisant intervenir Dieu. Cette dimension ne doit ni être effacée pour rendre Whitehead plus deleuzien, ni être transformée en exigence religieuse pour le lecteur.'
+ ],
+ detail:'Créativité, objet éternel et Dieu',
+ depth:[
+ 'Dans les catégories de <em>Procès et réalité</em>, I, II, un objet éternel ne constitue pas un nouvel événement. Ce qui est engendré dans le procès est une actualité singulière avec ses relations concrètes. Whitehead réserve ainsi à la pure potentialité un statut distinct de la nouveauté actuelle. Cette différence est décisive pour comparer sa pensée avec celle de Bergson et avec les formulations de Deleuze dans ses cours sur Leibniz.',
+ 'La nature primordiale de Dieu chez Whitehead concerne l’évaluation des objets éternels et leur pertinence pour le devenir ; sa nature conséquente concerne son rapport au monde actuel qu’il reçoit. Ce n’est ni le Dieu créateur extérieur qui donnerait une fois pour toutes un monde achevé, ni un simple autre nom de la créativité. La présente lecture n’épuise pas ses rapports à la visée subjective et à la théologie du procès : ce chantier demande la collation de la partie V. Il ne faut donc pas transposer ce rôle divin dans le plan d’immanence de Deleuze.'
+ ],
+ locate:'Procès et réalité, I, II ; partie V à approfondir. Stanford Encyclopedia of Philosophy, notice Whitehead (synthèse du rôle de Dieu)',url:whSEP,
+ q:'Un événement inédit exige-t-il nécessairement que Whitehead postule un objet éternel nouvellement créé ?',
+ a:'Non. Une composition actuelle peut être nouvelle sans que sa possibilité pure de détermination commence à exister à ce moment. Conserver cette distinction permet de ne pas confondre créativité, nouveauté effective et objet éternel.'
+},
+{
+ k:'world',title:'5. La durée d’un monde sans substances fixes',problem:'Comment un monde d’occasions peut-il présenter continuité et ordre ?',result:'Le nexus et la société rendent pensable la permanence relationnelle.',
+ preview:'Le monde n’est pas une poussière d’unités isolées. Les relations héritées peuvent constituer des ensembles durables sans supposer un support permanent identique.',
+ paragraphs:[
+ 'Une séquence de cinéma peut conserver un mouvement, une direction de regard ou une ambiance à travers des prises différentes. Cette continuité n’exige pas que les mêmes images occupent chaque instant. Elle dépend d’un ordre qui se transmet à travers la différence. Il faut évidemment distinguer une organisation filmique, produite par une activité humaine, de la structure métaphysique que l’exemple sert à éclairer.',
+ 'Un <strong>nexus</strong> est chez Whitehead un ensemble d’entités actuelles liées concrètement. On parle de société lorsqu’un certain ordre commun est transmis dans un nexus par les relations qui unissent ses membres. Une société n’est donc pas nécessairement une communauté humaine : la notion concerne aussi des organisations physiques. Elle explique une permanence relative par la reproduction de rapports caractéristiques, non par l’identité absolue d’un support.',
+ 'Le problème de la continuité est plus difficile qu’il ne paraît. Whitehead distingue la continuité extensive, qui rend possibles des divisions et des rapports spatiaux et temporels, de l’actualité achevée d’une occasion. L’occasion présente un caractère atomique : son devenir constitue une unité. La divisibilité du champ extensif ne signifie pas que cette unité soit déjà une infinité d’actualités en train de se succéder.',
+ 'On mesure ici la distance avec Bergson. Lui aussi refuse de définir le changement à partir d’états immobiles. Mais sa durée met l’accent sur une multiplicité qualitative continue, tandis que Whitehead construit une théorie de devenirs actuels individuels et de leurs relations. La critique commune des substances immobiles et du temps spatialisé n’autorise pas à faire de la durée bergsonienne et de la concrescence une seule notion.',
+ 'Simondon ouvre un autre problème. Il pense l’individuation depuis un système métastable, porteur de potentiels préindividuels qui ne sont pas intégralement épuisés par l’individu constitué. La transduction rend intelligible la propagation structurante à l’intérieur de ce champ. Chez Whitehead, l’occasion atteint une détermination finale et devient donnée pour d’autres. Ce sont deux modèles de genèse qui se rendent mutuellement interrogables, non deux vocabulaires pour une théorie identique.'
+ ],
+ detail:'Ordre social, contemporanéité et individuation',
+ depth:[
+ 'Les rapports entre occasions ne sont pas réductibles à une causalité réciproque instantanée entre membres contemporains. Dans la construction de Whitehead, les occasions contemporaines ne se déterminent pas causalement l’une l’autre de la même façon que des occasions accomplies déterminent un avenir. L’ordre spatial et temporel doit donc être pensé avec les conditions de l’héritage effectif, et non comme un échange universel et simultané de données. Le nexus n’est pas simplement un réseau au sens informatique.',
+ 'De même, distinguer formation de l’occasion et propagation d’un ordre commun empêche d’identifier la concrescence à la transduction simondonienne. Chez Simondon, on suit une résolution structurante de tensions dont la progression constitue simultanément l’individu et son milieu associé ; chez Whitehead, la genèse et la transition répondent à une architecture catégoriale distincte. La comparaison porte sur la priorité de la genèse, mais la définition de l’unité, la temporalité et le statut des potentialités changent.'
+ ],
+ locate:'Procès et réalité, II, II–III, ordre de la nature et continu extensif ; Simondon et Bergson : dossiers Atlas, comparaison éditoriale',url:whPR,
+ table:{
+ title:'Trois constructions de la genèse',
+ heads:['Pensée','Ce qui précède l’unité','Ce qui se constitue','Distinction décisive'],
+ rows:[['Bergson','Durée qualitative et tendances virtuelles.','Différenciation et formes nouvelles.','Continuité et différence de nature.'],['Whitehead','Actualités héritées et potentialités pertinentes.','Occasion déterminée par concrescence.','Genèse interne et transition objective.'],['Simondon','Système préindividuel métastable.','Individu et milieu par individuation.','Potentiels non épuisés et transduction.']]
+ },
+ q:'Pourquoi une société physique et une occasion actuelle ne sont-elles pas deux mots pour le même objet ?',
+ a:'L’occasion est une unité individuelle de devenir. Une société est un nexus dont l’ordre commun est transmis entre plusieurs actualités. Confondre les deux attribuerait à une organisation durable l’unité génétique d’une seule occasion.'
+},
+{
+ k:'deleuze',title:'6. De Leibniz à Deleuze : ce que devient l’événement',problem:'Comment penser l’événement au-delà du modèle de la substance et de l’harmonie ?',result:'Deleuze reprend des opérations whiteheadiennes tout en déplaçant leur statut.',
+ preview:'Le Pli réorganise l’extension, l’intensité, la préhension et les objets éternels. Les rapprochements avec Leibniz et le néo-baroque n’effacent pas les divergences doctrinales.',
+ paragraphs:[
+ 'Dans <em>Le Pli</em>, le problème de l’événement prolonge le travail de Deleuze sur Leibniz : faire apparaître des événements et des variations là où une pensée de la substance ne verrait que des propriétés fixes. Leibniz pense le monde exprimé depuis les points de vue singuliers des monades ; il ne fait cependant pas de ces monades des parties physiquement ouvertes qui échangeraient leurs contenus. La construction de Whitehead donne à Deleuze d’autres ressources pour reformuler la relation au monde.',
+ 'Le chapitre VI du <em>Pli</em> reprend l’événement par plusieurs dimensions. L’extension concerne les rapports de séries et de parties ; l’intensité, les qualités ou degrés de détermination ; la préhension, la manière dont une multiplicité est saisie dans une unité actuelle ; les objets éternels, la possibilité de reconnaître des déterminations qui ne se réduisent pas à un seul événement. Ces dimensions ne sont pas les quatre étapes chronologiques d’un processus. Elles permettent de distinguer des problèmes de composition.',
+ 'Le cours du 10 mars 1987 rend cette reprise particulièrement sensible à travers le concert. Au lieu d’isoler une musique comme objet tout fait d’un côté et des auditeurs déjà définis de l’autre, Deleuze s’intéresse aux séries sonores, à leurs rapports, aux manières de les intégrer et à ce qui se retrouve chaque fois différemment. Le concert n’est pas une occasion physique simple ; il rend perceptible la question de la prise d’une multiplicité dans une réalité singulière.',
+ 'Mais Deleuze ne se contente pas d’exposer Whitehead. Il utilise notamment l’idée d’objet éternel à propos d’une phrase musicale attribuée à un créateur : l’objet peut être repris dans des occurrences diverses. Or Whitehead distingue la création d’actualités de l’existence des pures possibilités de détermination. La phrase composée comme œuvre déterminée et sa possibilité qualitative ne sont donc pas sans précaution la même chose. Cette friction est une invitation à lire l’usage deleuzien pour lui-même plutôt qu’à faire disparaître la différence des deux textes.',
+ 'Le déplacement vers le néo-baroque porte enfin sur la possibilité de faire entrer les divergences dans la composition d’un monde sans revenir automatiquement à une harmonie leibnizienne préétablie. Cette reprise n’implique pas que toute divergence soit heureuse ou que les deux métaphysiques possèdent une même théologie. Il s’agit pour Deleuze de tirer des ressources conceptuelles d’un problème et de les modifier dans un autre. Whitehead devient ainsi un véritable intercesseur : précieux justement parce qu’il résiste à une traduction terme à terme.'
+ ],
+ detail:'Deux architectures de l’événement et leurs limites',
+ depth:[
+ 'Le cours du 28 avril 1987 distingue des coordonnées de travail : les rapports de concrescence entre séries, leur inscription en nexus, l’ingression de déterminations. Cette organisation du cours n’est pas identique à la présentation catégoriale de <em>Procès et réalité</em>, et ne se superpose pas mécaniquement aux quatre dimensions de l’événement dans le chapitre VI du <em>Pli</em>. Lire ces repères ensemble permet de suivre le travail de Deleuze, au lieu de transformer la liste en une définition définitive de Whitehead.',
+ 'Les raccords déjà documentés dans <em>Qu’est-ce que la philosophie ?</em> interrogent le concept, l’événement et les formes de production de la pensée. Leur examen exige de distinguer le problème du concept philosophique de celui de l’occasion actuelle. Les anciens rapprochements sont conservés en annexe comme repères du chantier V10 ; cette passe ne prétend pas avoir recollationné intégralement ces ouvrages. Le point acquis est la différence entre les catégories de Whitehead et leur emploi dans une reconstruction deleuzienne.'
+ ],
+ locate:'Deleuze, cours Leibniz, 10 mars 1987, transcription anglaise pp. 6–10 ; Le Pli, chapitre VI',url:whLecture,
+ q:'Pourquoi ne suffit-il pas de remplacer « monade » par « préhension » pour passer de Leibniz à Whitehead puis à Deleuze ?',
+ a:'Une monade leibnizienne n’est pas une relation constitutive du devenir d’une occasion. Une préhension whiteheadienne est précisément un facteur de cette constitution. Deleuze fait travailler le déplacement de modèle, et transforme ensuite certaines notions dans sa propre pensée de l’événement.'
+}
+];
+const whiteheadVocabulary=[
+ ['Les unités du réel',[
+ ['Entité actuelle','Une réalité ultime dans la métaphysique de Whitehead, définie par sa constitution concrète. Dieu a un statut exceptionnel ; les entités temporelles sont des occasions actuelles.','I, II'],
+ ['Occasion actuelle','Une unité temporelle individuelle de devenir, distincte d’un événement macroscopique composé et d’une organisation durable.','I, II'],
+ ['Événement','Notion à contextualiser : une occasion actuelle ou un ensemble d’occasions relève du procès, mais l’événement deleuzien n’est pas automatiquement identique à une occasion.','I, II ; Le Pli, VI'],
+ ['Nexus','Ensemble d’entités actuelles liées concrètement par leurs rapports de préhension et d’objectivation ; non une actualité individuelle.','I, II'],
+ ['Société','Nexus présentant un ordre commun hérité et transmis parmi ses membres ; pas nécessairement une société humaine.','II, III']]],
+ ['La constitution d’une occasion',[
+ ['Préhension','Facteur concret de constitution comprenant sujet en devenir, donné et forme subjective. Ne suppose pas une perception consciente.','I, II ; III, I'],
+ ['Forme subjective','La manière singulière dont un donné participe au sentiment de l’occasion ; distincte du donné lui-même.','I, II ; III, I'],
+ ['Préhension négative','Mode d’exclusion d’un donné de la contribution positive à la concrescence ; une relation négative, non un néant absolu.','III, I'],
+ ['Concrescence','Procès interne par lequel une multiplicité de données se détermine en une occasion nouvelle.','I, II ; III, I'],
+ ['Visée subjective','Orientation interne vers une détermination d’ensemble, non projet conscient nécessairement préétabli.','I, II ; III, I'],
+ ['Satisfaction','Achèvement concret de la concrescence, sans connotation nécessaire de plaisir.','I, II ; III, I'],
+ ['Superjet','L’occasion envisagée comme résultat accompli, en continuité conceptuelle avec le sujet en constitution.','I, II–III'],
+ ['Objectivation','Mode selon lequel une actualité accomplie intervient comme donnée dans la constitution d’une autre.','I, II ; III, II'],
+ ['Immortalité objective','Disponibilité objective d’une actualité achevée pour le monde ultérieur, distincte de la persistance de sa subjectivité.','I, II–III']]],
+ ['Détermination et nouveauté',[
+ ['Objet éternel','Potentialité pure de détermination, qui n’est pas elle-même une occasion actuelle. Ne se confond pas avec une œuvre particulière créée.','I, II'],
+ ['Ingression','Mode par lequel une potentialité de détermination intervient dans une occasion concrète.','I, II'],
+ ['Potentialité réelle','Potentialité pertinente relativement au monde actuel donné, distincte du domaine abstrait des potentialités pures.','I, II'],
+ ['Créativité','Principe ultime du passage des multiples à une nouvelle unité actuelle ; non une entité ou un agent indépendant.','I, II']]]
+];
+function registerWhiteheadGloss(){
+ GLOSS_CONTEXT_AUTHORS[whiteheadContext]='Whitehead';
+ for(const [,terms] of whiteheadVocabulary)for(const [name,description,source] of terms){
+  const sources='Procès et réalité, '+source+' — repère de lecture Atlas V11.1.';
+  if(!GLOSS[name])GLOSS[name]={hook:description,definition:description,steps:[],connections:[],guardrail:'Définition contextuelle : ne pas assimiler aux usages voisins sans comparaison.',sources};
+  addGlossContext(name,whiteheadContext,{hook:'',definition:description,sources});
+ }
+}
+registerWhiteheadGloss();
+function whTable(heads,rows){return '<table><thead><tr>'+heads.map(h=>'<th scope="col">'+e(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr><th scope="row">'+row[0]+'</th>'+row.slice(1).map(cell=>'<td>'+e(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+function installWhiteheadCourse(c,hero){
+ if(!hero)return;
+ const originals=[...c.children];const nav=originals.find(n=>n.matches('nav'));
+ hero.querySelector(':scope > p').textContent='Comment quelque chose de nouveau advient-il à partir du monde qui le précède ? Une lecture de la philosophie du procès, puis de sa transformation chez Deleuze.';
+ const panel=document.createElement('section');panel.id='a0-whitehead-parcours';panel.className='section-card a0-course-section';
+ panel.innerHTML='<h3>Parcours de lecture</h3><details id="a0-whitehead-map" class="a0-map-shell"><summary>Carte de la pensée</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],whiteheadCourse.map(ch=>[button(ch.title,'data-a0-jump="a0-wh-'+ch.k+'"','a0-map-title'),ch.problem,ch.result]))+'</div></details><details id="a0-whitehead-chapters"><summary>Les six moments</summary><div class="a0-depth-index-list">'+whiteheadCourse.map(ch=>button(ch.title,'data-a0-reader-preview="whitehead" data-a0-course-target="a0-wh-'+ch.k+'" data-a0-preview-summary="'+e(ch.preview)+'"','a0-index-question')).join('')+'</div></details><details id="a0-whitehead-commentaries"><summary>Commentaire des textes</summary><div class="a0-depth-index-list">'+whiteheadCourse.map(ch=>button(ch.detail,'data-a0-jump="a0-wh-deep-'+ch.k+'"','a0-index-question')).join('')+'</div></details><details id="a0-whitehead-glossary"><summary>Glossaire de Whitehead</summary>'+whiteheadVocabulary.map(([group,terms])=>'<section class="a0-gloss-group"><h4>'+e(group)+'</h4><div class="a0-gloss-terms">'+terms.map(([n])=>button(n,'data-a0-local-term="'+e(n)+'"','a0-gloss-term')).join('')+'</div></section>').join('')+'</details>';
+ const frag=document.createDocumentFragment();
+ for(const ch of whiteheadCourse){
+  const sec=document.createElement('section');sec.id='a0-wh-'+ch.k;sec.className='section-card a0-course-section';sec.dataset.a0CourseSection=ch.k;
+  sec.innerHTML='<h3>'+e(ch.title)+'</h3><div class="bodytext a0-course-body">'+ch.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</div><details class="a0-inline-chapter" id="a0-wh-deep-'+ch.k+'"><summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body a0-chapter-reading">'+ch.depth.map(p=>'<p>'+p+'</p>').join('')+(ch.table?'<h4>'+e(ch.table.title)+'</h4>'+whTable(ch.table.heads,ch.table.rows.map(row=>[e(row[0]),...row.slice(1)])):'')+'<p class="source-note">'+whSource(ch.locate,ch.url)+'</p><details id="a0-wh-exercise-'+ch.k+'"><summary>Question de travail</summary><div class="bodytext"><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></div></details></div></details>';
+  frag.append(sec);
+ }
+ const sources=document.createElement('section');sources.id='a0-whitehead-sources';sources.className='section-card a0-source-index';
+ sources.innerHTML='<h3>Textes et état de lecture</h3><div class="bodytext"><h4>Passages travaillés</h4><ul><li>'+whSource('Whitehead, Process and Reality (1929), édition corrigée Griffin et Sherburne, 1978',whPR)+' : I, II (catégories) ; passages de II (ordre, causalité, continu extensif) et III, I–II (sentiments, constitution). Lecture ciblée, non collation intégrale. Les traductions des termes sont celles du guide.</li><li>'+whSource('Deleuze, cours sur Leibniz du 10 mars 1987, Purdue University',whLecture)+' : transcription anglaise, pp. 6–10. La discussion avec Isabelle Stengers présente des lacunes de transcription.</li><li>'+whSource('Deleuze, cours du 28 avril 1987, Webdeleuze','https://www.webdeleuze.com/textes/292')+' : coordonnées de l’événement (lecture ciblée).</li><li>'+whSource('Stanford Encyclopedia of Philosophy — Alfred North Whitehead',whSEP)+' : repère secondaire pour la métaphysique de Dieu.</li></ul><h4>Lectures à poursuivre</h4><p>La partie V de <em>Procès et réalité</em>, les phases détaillées de la troisième partie, les œuvres antérieures et ultérieures de Whitehead ; collation complète du chapitre VI du <em>Pli</em> et des passages de <em>Qu’est-ce que la philosophie ?</em>. Le dossier est une reconstruction philosophique originale : les exemples filmiques et les rapprochements comparatifs ne sont pas des exemples attribués à Whitehead.</p></div>';
+ const annex=document.createElement('details');annex.id='a0-whitehead-annexes';annex.className='a0-annexes';annex.innerHTML='<summary>Annexes</summary>';
+ const families=new Map();
+ function keep(node,family){
+  if(!families.has(family)){const fold=document.createElement('details');fold.className='a0-annex-family';fold.innerHTML='<summary>'+e(family)+'</summary>';families.set(family,fold);annex.append(fold)}
+  const h=node.querySelector('h3,h2,h4');const item=document.createElement('details');item.className='a0-annex-item';item.innerHTML='<summary><span class="a0-annex-item-title">'+e(text(h)||'Notions et dossiers liés')+'</span></summary>';node.classList.add('a0-annex-section');item.append(node);families.get(family).append(item);
+ }
+ const legacy=['a0-wh-event','a0-wh-prehension','a0-wh-deleuze'];
+ originals.forEach(n=>{
+  if(n===hero||n===nav)return;
+  const heading=text(n.querySelector('h3,h2'));
+  const match=heading.match(/^([123])\. (Sujet-processus|Préhension et nexus|Leibniz transformé)/);
+  if(match){
+   const dest=frag.querySelector('#'+legacy[Number(match[1])-1]);alias(dest,n.id,dest.id);
+   const links=[...n.querySelectorAll('button.work-link,button[onclick^="go("]')];if(links.length){const sec=document.createElement('section');sec.className='section-card';sec.innerHTML='<h3>Le Pli — accès au dossier</h3>';links.forEach(b=>sec.append(b));keep(sec,'Deleuze et Whitehead')}return;
+  }
+  if(n.matches('.a1ped-compact')){if(n.id)alias(panel,n.id,panel.id);return}
+  const family=n.id.startsWith('a1-sim-')?'Simondon et l’individuation':/a1-(pli|qlp|ao|cc)-/.test(n.id)?'Deleuze et Whitehead':'Autres raccords et index';
+  keep(n,family);
+ });
+ c.replaceChildren(hero,panel,frag,sources,annex);if(nav)c.append(nav);
+ // The old generated indices were local scroll targets, not source anchors.
+ // Redirect them to representative passages without losing named reciprocal links.
+ ['a0-whitehead-parcours','a0-whitehead-annexes','a0-wh-event','a0-wh-prehension','a0-wh-deleuze','a0-whitehead-annexes','a0-whitehead-glossary'].forEach((dest,i)=>{const parent=c.querySelector('#'+dest);if(!c.querySelector('#a0-section-'+i))alias(parent,'a0-section-'+i,dest)});
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -878,7 +1081,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);categorize(c);setToc();decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);categorize(c);setToc();decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -912,7 +1115,7 @@ function definition(name,context=''){
  const r=getConceptRecord(name);
  if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
- const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':''].filter(Boolean).find(k=>r.regimes[k]);
+ const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:''].filter(Boolean).find(k=>r.regimes[k]);
  const localDef=p==='work-bergson'?bergsonLocalGloss.get(name):'';
  const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
@@ -1014,7 +1217,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.0',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.1',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
