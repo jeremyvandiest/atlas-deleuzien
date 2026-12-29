@@ -131,7 +131,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -1564,6 +1564,281 @@ function installWhiteheadNetwork(c,r){
  }
 }
 
+/* V11.6 — Peirce: the 1903 classification is one historically situated system,
+   not a catalogue of Deleuze's images. All examples are original working examples. */
+const peirceContext='Peirce · sémiotique et enquête';
+const peirceRefs={
+ categories:whSource('Peirce, On a New List of Categories (1867 ; vol. 7, 1868, pp. 287–298), §§ 1–15','https://www.peirce.org/writings/p32.html'),
+ triad:whSource('Peirce, Nomenclature et divisions des relations triadiques (1903), MS 540 / CP 2.233–2.272, traduction espagnole GEP–Universidad de Navarra','https://www.unav.es/gep/RelacionesTriadicas.html'),
+ definitions:whSource('Peirce, CP 2.242 (1903), définition dans le répertoire Arisbe','https://cspeirce.com/rsources/76defs/76defs.htm'),
+ belief:whSource('Peirce, The Fixation of Belief (1877), §§ III–V','https://www.peirce.org/writings/p107.html'),
+ clarity:whSource('Peirce, How to Make Our Ideas Clear (1878), §§ I–IV','https://www.peirce.org/writings/p119.html'),
+ inference:whSource('Peirce, Deduction, Induction, and Hypothesis (1878), pp. 470–482','https://en.wikisource.org/wiki/Illustrations_of_the_Logic_of_Science_VI'),
+ mature:whSource('IEP, Peirce’s Logic, § 2 : évolution de l’abduction, CP 5.172 et 5.189 (1903)','https://iep.utm.edu/peir-log/'),
+ sep:whSource('Stanford Encyclopedia of Philosophy, Peirce’s Theory of Signs, §§ 1–4 (repère secondaire)','https://plato.stanford.edu/entries/peirce-semiotics/'),
+ c1:'Deleuze, <em>Cinéma 1. L’image-mouvement</em> (1983), chap. IV, VI, XII et glossaire : PDF de travail pp. 111–112, 155–158, 300–304, 328–330.',
+ c2:'Deleuze, <em>Cinéma 2. L’image-temps</em> (1985), chap. II, § 2, PDF de travail pp. 47–53 et note 10, p. 66.'
+};
+const peirceGloss=[
+ ['Catégories et relation',[
+ ['Priméité','Qualité ou possibilité considérée en elle-même, sans référence nécessaire à un autre terme. Ce n’est ni le premier instant d’une suite ni toute sensation effectivement éprouvée.','CP 5.66 (1903)'],
+ ['Secondéité','Relation effective et irréductiblement duelle : résistance, choc, confrontation ou existence relative à un autre. Elle tient au fait, non à la loi qui l’explique.','CP 5.66 (1903)'],
+ ['Tiercéité','Médiation par laquelle deux termes entrent dans une relation qui ne se réduit pas à leur rencontre brute : généralité, habitude, loi ou représentation.','CP 5.66 (1903) ; CP 2.242'],
+ ['Préscision','Attention abstraite à un aspect sans supposer l’autre ; distincte de la simple distinction de sens et de la dissociation psychologique. L’opération peut être asymétrique.','On a New List of Categories, § 5'],
+ ['Représentamen','Premier corrélat d’une relation sémiotique ; ce qui tient lieu d’un objet sous un rapport déterminé, en déterminant un interprétant.','CP 2.242 (1903)'],
+ ['Objet du signe','Ce à quoi le signe renvoie et qui contraint sa signification. Il n’est pas nécessairement un objet matériel, ni le signifiant lui-même.','CP 2.242–2.243 (1903)'],
+ ['Interprétant','Corrélat médiateur déterminé par le signe dans sa relation à l’objet ; il peut à son tour faire signe. Ce n’est pas la personne qui interprète.','CP 2.242 (1903)'],
+ ['Sémiose','Processus relationnel par lequel un signe fait médiatiser son objet dans un interprétant. Le système ne se réduit pas à l’association de deux termes.','CP 2.242 ; SEP § 1']]],
+ ['Trois axes de classification',[
+ ['Qualisigne','Qualité envisagée en tant qu’elle peut signifier ; son incarnation rend possible son exercice effectif, sans constituer son caractère de qualité.','CP 2.244'],
+ ['Sinsigne','Occurrence ou événement singulier effectivement signifiant ; les qualités qu’il incarne participent à sa fonction.','CP 2.245'],
+ ['Légisigne','Type général ou loi de signe qui agit par des occurrences singulières, ses répliques.','CP 2.246'],
+ ['Réplique (Peirce)','Occurrence individuelle d’un légisigne : une inscription particulière réalise un type qui ne se réduit pas à cette seule inscription.','CP 2.246 ; 2.258–2.263'],
+ ['Icône','Signe qui renvoie à son objet par un caractère intrinsèque commun ou une analogie de structure. Il n’est pas limité à une ressemblance visuelle.','CP 2.247'],
+ ['Indice','Signe relié à son objet par une connexion de fait ; l’indice attire l’attention vers ce qui l’a déterminé ou l’affecte.','CP 2.248'],
+ ['Symbole','Signe dont le rapport à l’objet dépend d’une règle, d’une habitude ou d’une convention ; il n’est pas simplement une métaphore.','CP 2.249'],
+ ['Rhème','Signe interprété comme possibilité qualitative, à la manière d’un terme ou d’un prédicat non saturé ; il ne prétend pas encore affirmer un fait.','CP 2.250'],
+ ['Dicisigne','Signe interprété comme représentant son objet sous le rapport de l’existence effective ; l’énoncé assertif en est un cas important, mais pas le seul.','CP 2.251 ; 2.257'],
+ ['Argument','Signe compris selon une règle de passage des prémisses à une conclusion ; son interprétation engage une forme de raisonnement.','CP 2.252 ; 2.263']]],
+ ['Enquête et clarification',[
+ ['Doute (Peirce)','Perturbation effective d’une croyance qui suscite une recherche ; distincte de l’exercice verbal d’un doute universel.','The Fixation of Belief, §§ III–IV'],
+ ['Croyance','Disposition stabilisée à agir ou à raisonner d’une certaine façon, et non simple assentiment à une phrase.','The Fixation of Belief, §§ III–IV ; How to Make Our Ideas Clear, § II'],
+ ['Enquête','Activité déclenchée par le doute, qui éprouve et révise les croyances. Sa réussite ne se confond pas avec le retour subjectif au confort.','The Fixation of Belief, §§ IV–V'],
+ ['Habitude','Disposition générale à se conduire d’une certaine manière dans des conditions pertinentes ; elle participe à la généralité de la pensée et peut se transformer.','How to Make Our Ideas Clear, § II'],
+ ['Maxime pragmatique','Clarifier une conception en déterminant les différences pratiques concevables qu’entraînerait son objet dans des circonstances déterminées.','How to Make Our Ideas Clear, §§ II–III'],
+ ['Abduction','Formation d’une hypothèse explicative pour rendre intelligible un fait surprenant ; son statut est conjectural, non démonstratif.','CP 5.172, 5.189 (1903)'],
+ ['Déduction','Développement des conséquences qui suivraient de prémisses ou d’une hypothèse ; ne suffit pas à établir empiriquement ces prémisses.','Deduction, Induction, and Hypothesis (1878) ; CP 5.171–5.172'],
+ ['Induction','Dans le modèle de recherche mûr, confrontation réglée des conséquences d’une hypothèse aux observations pour apprécier sa tenue ; révisable.','CP 5.171–5.172 ; IEP, Peirce’s Logic'],
+ ['Faillibilisme','Toute croyance de fait est susceptible de révision ; cette possibilité ne dispense pas de chercher des raisons ou d’éprouver les hypothèses.','The Fixation of Belief, § V ; repère de synthèse, IEP']]]
+];
+GLOSS_CONTEXT_AUTHORS[peirceContext]='Peirce';
+for(const [,terms] of peirceGloss)for(const [term,definition,sources] of terms){
+ if(!GLOSS[term])GLOSS[term]={hook:definition,definition,steps:[],connections:[],guardrail:'Lire le contexte peircien avant de le rapprocher d’un usage deleuzien.',sources};
+ addGlossContext(term,peirceContext,{hook:'',definition,sources:'Peirce, '+sources});
+}
+// Preserve existing local cinema regimes; add explicit distinctions where a label is shared.
+for(const [name,context,extra] of [
+ ['Dicisigne','Cinéma 1. L’image-mouvement','Chez Peirce, signe de fait, dont une proposition est un cas ; chez Deleuze, perception saisie dans une autre perception.'],
+ ['Dicisigne','Cinéma 2. L’image-temps','Le terme désigne ici un pôle de composition de l’image-perception ; ne pas le classer comme dicisigne peircien sans une analyse indépendante.'],
+ ['Reume','Cinéma 1. L’image-mouvement','Le reume deleuzien décrit une perception fluide ; il ne constitue pas un synonyme du rhème peircien, qui indique une possibilité qualitative.'],
+ ['Reume','Cinéma 2. L’image-temps','Le reume est une transformation du vocabulaire et non le rhème de Peirce.'],
+ ['Icône','Cinéma 1. L’image-mouvement','Peirce analyse la relation du signe à son objet ; Deleuze nomme ici l’affect et son expression. Une icône filmique n’est donc pas nécessairement iconique au sens de Peirce.'],
+ ['Icône','Cinéma 2. L’image-temps','L’icône est réélaborée comme signe de composition de l’image-affection, et non catégorie générale de ressemblance.'],
+ ['Qualisigne / potisigne','Cinéma 2. L’image-temps','Le qualisigne peircien est une qualité signifiante ; le couple qualisigne/potisigne désigne chez Deleuze le signe génétique de l’affect dans un espace quelconque.'],
+ ['Indice cinématographique','Cinéma 2. L’image-temps','Le signe fait inférer une situation depuis une action ou un effet ; le lien indiciel chez Peirce n’implique pas en lui-même cette fonction narrative.'],
+ ['Symbole cinématographique','Cinéma 2. L’image-temps','Un symbole peircien renvoie à son objet par une loi ou une habitude ; la catégorie deleuzienne rend la comparaison de relations abstraites sensible.'],
+ ['Interprétant','Cinéma 2. L’image-temps','Le troisième corrélat de la relation peircienne ne doit pas être assimilé au spectateur ; la classification deleuzienne des images ne se déduit pas de ce troisième corrélat.']
+]){const before=GLOSS_CONTEXTS[name]?.[context];if(before)whReviseContext(name,context,{definition:before.definition+' '+extra},'Confrontation ciblée : Peirce, CP 2.242–2.263 ; Cinéma 1, glossaire (PDF 328–330) ; Cinéma 2, II, § 2 (PDF 47–53).')}
+const peirceClasses=[
+ ['111','Qualisigne iconique rhématique','Une tonalité rouge en tant que qualité susceptible d’évoquer une qualité semblable.'],
+ ['211','Sinsigne iconique rhématique','Un croquis individuel : sa structure permet d’imaginer l’agencement d’un lieu.'],
+ ['221','Sinsigne indiciel rhématique','Une trace effective au sol qui attire l’attention sur le passage qui l’a laissée.'],
+ ['222','Sinsigne indiciel dicent','Une girouette à un instant donné, en tant qu’elle renseigne sur la direction actuelle du vent.'],
+ ['311','Légisigne iconique rhématique','Un type de diagramme de proportion, dont chaque réalisation permet d’appréhender la même structure.'],
+ ['321','Légisigne indiciel rhématique','Le démonstratif « ceci » : type général dont l’occurrence désigne en fonction de la situation.'],
+ ['322','Légisigne indiciel dicent','Un cri d’annonce public qui, lorsqu’il est effectivement lancé, renseigne sur la situation actuelle.'],
+ ['331','Légisigne symbolique rhématique','Le terme général « caméra », pris isolément, sans affirmer l’existence d’une caméra particulière.'],
+ ['332','Légisigne symbolique dicent','L’énoncé « la caméra est prête », considéré comme proposition.'],
+ ['333','Légisigne symbolique argumentatif','Un argument qui conclut selon une règle d’inférence rendue intelligible par ses prémisses.']
+];
+const peirceCourse=[
+ {k:'origins',title:'1. Pourquoi une pensée des signes ?',problem:'Comment l’expérience multiple peut-elle devenir intelligible ?',result:'La représentation est une opération de médiation, non un simple double de la chose.',refs:['categories'],detail:'La liste de 1867 et l’opération de préscision',
+ paragraphs:[
+ 'Sur un plateau, la lumière d’un voyant change ; une porte résiste ; une personne fait signe d’attendre. Là où nous pourrions n’apercevoir que des choses successives, nous distinguons des qualités, des rapports de fait et des significations. Peirce ne commence pas par chercher ce que chacune de ces choses symbolise. Il demande ce qui rend leur expérience intelligible.',
+ 'Dans sa <em>Nouvelle liste de catégories</em> de 1867, il examine comment la diversité de ce qui se présente peut être unifiée dans une proposition. Il ne suffit pas de nommer la chose : pour lui attribuer une qualité, il faut dégager un caractère ; pour la comparer, il faut la mettre en rapport avec autre chose ; pour rendre intelligible le rapport, une médiation devient indispensable.',
+ 'Le problème du signe surgit donc de la logique de la relation. La représentation ne juxtapose pas simplement une chose et une image qui lui ressemble. Quelque chose rend leur rapport intelligible. Cette exigence conduira Peirce à distinguer trois dimensions irréductibles du phénomène.'
+ ],depth:[
+ 'Aux §§ 5–11, Peirce recherche les conceptions intermédiaires entre la substance (ce qui est présent) et l’être (l’unité exprimée par la copule). Dans cette architecture précoce, il distingue qualité, relation et représentation ; la théorie mûre des catégories ne se réduit pas exactement à cette liste de cinq conceptions.',
+ 'La préscision permet d’isoler par l’attention un aspect sans poser l’autre. On peut considérer une tonalité de rouge indépendamment de la porte rouge ; la relation à cette porte présuppose néanmoins qu’une détermination qualitative soit possible. La dissociation d’images dans l’imagination et la distinction des significations ne constituent pas la même opération logique. Ce caractère asymétrique prépare la hiérarchie des catégories.'
+ ],q:'Pourquoi la relation signe–objet ne suffit-elle pas à expliquer la représentation ?',a:'Parce qu’il faut encore rendre intelligible sous quel rapport le signe vaut pour l’objet. La médiation n’est pas un troisième objet ajouté arbitrairement.'},
+ {k:'categories',title:'2. Priméité, secondéité, tiercéité',problem:'Que distinguons-nous lorsque nous éprouvons, rencontrons et comprenons ?',result:'Trois dimensions, non trois degrés de développement psychologique.',refs:['categories','sep'],detail:'La qualité, le fait et la médiation',
+ paragraphs:[
+ 'Considérons le rouge du voyant pour lui-même, sans savoir à quoi il appartient ni ce qu’il annonce. Nous isolons une qualité possible : c’est la <strong>priméité</strong>. Ne la confondons pas avec le moment physique où notre œil perçoit effectivement le voyant.',
+ 'Lorsque nous essayons d’ouvrir une porte et que celle-ci résiste, notre effort rencontre autre chose que lui. Ce rapport effectif, qui peut nous surprendre, relève de la <strong>secondéité</strong>. Nous n’avons pas besoin de connaître la règle qui explique la résistance pour la rencontrer.',
+ 'Enfin, le voyant rouge nous fait attendre parce qu’une règle du plateau relie cette couleur à une prise en cours. La relation n’est plus seulement une rencontre entre deux faits : une généralité rend leur rapport intelligible et peut déterminer d’autres situations. C’est la <strong>tiercéité</strong>.',
+ 'Les trois dimensions peuvent être présentes dans un même acte. Elles ne constituent ni une chronologie « sentir puis agir puis réfléchir », ni un classement exhaustif des objets concrets en trois boîtes.'
+ ],depth:[
+ 'La qualité considérée pour elle-même ne demande pas une seconde chose. En revanche, la confrontation implique des termes déterminés et la médiation suppose une diversité à mettre en rapport. Un don se distingue ainsi de deux mouvements d’objets : le fait que A remette un objet à B comme destinataire s’inscrit dans une relation qui ne se résume pas à leur succession physique.',
+ 'Le caractère général d’une règle n’implique pas qu’un esprit humain doive la représenter à chaque occurrence. La tiercéité concerne aussi la médiation, l’habitude et la loi. Cette extension explique pourquoi Peirce n’élabore pas seulement une psychologie de la perception.'
+ ],table:{heads:['Dimension','Ce qui est considéré','Exemple de travail','À ne pas confondre'],rows:[['Priméité','Une qualité en elle-même.','Le rouge comme possibilité qualitative.','Le voyant effectivement allumé.'],['Secondéité','Une rencontre de fait.','La porte qui résiste.','La loi mécanique ou la signification.'],['Tiercéité','Une médiation générale.','La règle qui rend le voyant intelligible.','La troisième chose dans une série.']]},q:'Une image rouge est-elle nécessairement une image de priméité au sens exclusif ?',a:'Non. La qualité est isolable, mais l’image effective comporte des circonstances et peut être investie de significations. Les catégories sont des aspects de l’analyse.'},
+ {k:'sign',title:'3. Comment un signe fait-il signe ?',problem:'Qu’est-ce qui rend un rapport signifiant plutôt que simplement physique ?',result:'Le signe, son objet et son interprétant forment une relation triadique.',refs:['definitions','triad','sep'],detail:'L’interprétant n’est pas le spectateur',
+ paragraphs:[
+ 'Une empreinte humide sur le sol du studio peut être l’indice d’un passage. Le signe est la trace telle qu’elle fonctionne comme signe. Son objet est le passage auquel elle renvoie. Mais la présence d’eau et la présence d’une personne antérieure ne suffisent pas à constituer une signification : un rapport doit être médiatisé.',
+ 'Ce que Peirce appelle <strong>interprétant</strong> n’est pas le technicien qui regarde la trace. C’est la détermination suscitée par le signe dans son rapport à l’objet : par exemple, comprendre qu’un passage a pu avoir lieu. Cette compréhension peut à son tour être exprimée par un nouveau signe, puis précisée ou rectifiée.',
+ 'L’objet ne se réduit pas à ce que nous croyons actuellement de lui. La trace peut provenir d’un chariot plutôt que d’une chaussure. Le signe nous met en relation avec quelque chose qui peut résister à notre interprétation ; une enquête peut améliorer cette relation.',
+ 'La sémiose n’est donc ni une traduction de toutes choses en mots, ni une libre association illimitée. Elle organise des médiations susceptibles d’être éprouvées, approfondies et corrigées.'
+ ],depth:[
+ 'Le texte de 1903 (CP 2.242) définit la relation par ses trois corrélats : représentamen, objet et interprétant. Le troisième corrélat peut remplir à son tour la fonction du premier par rapport au même objet. C’est une structure de détermination, et non la description de trois objets successifs. Le texte de 1903 distingue en outre le représentamen général du signe dont un interprétant est une cognition ; l’usage du vocabulaire évolue selon les textes.',
+ 'Dans ses élaborations tardives, Peirce distingue notamment l’objet tel que le signe le présente et l’objet qui détermine effectivement la relation, puis plusieurs statuts de l’interprétant. On n’ajoutera pas ces divisions à la classification de 1903 comme si elle les contenait déjà. Leur examen détaillé relève d’une passe ultérieure.'
+ ],q:'Dans l’exemple de l’empreinte, la personne qui enquête est-elle l’interprétant ?',a:'Non : elle est l’interprète. L’interprétant est la médiation produite par le signe, par exemple la compréhension provisoire que quelque chose est passé.'},
+ {k:'axes',title:'4. Les trois questions qui classent un signe',problem:'Pourquoi icône, indice et symbole ne forment-ils pas toute la sémiotique ?',result:'Trois trichotomies répondent à trois questions différentes.',refs:['triad','sep'],detail:'Ne pas mélanger le type, l’objet et la valeur de l’interprétation',
+ paragraphs:[
+ 'Un plan d’un décor peut ressembler à la géométrie du lieu ; une photo de repérage provient d’une interaction avec le lieu réel ; un panneau portant un nom de pièce fonctionne par un usage appris. Cette première comparaison concerne la manière dont un signe renvoie à son objet : <strong>icône, indice, symbole</strong>.',
+ 'Mais une occurrence unique d’un panneau et le modèle reproductible de ce panneau ne sont pas la même chose. Il faut une autre question : le signe fonctionne-t-il comme qualité, occurrence ou type général ? Peirce distingue à cet endroit qualisigne, sinsigne et légisigne.',
+ 'Il reste enfin à déterminer ce que le signe donne à comprendre : une possibilité, un fait soumis à vrai ou faux, ou une inférence. C’est la troisième famille : rhème, dicisigne, argument.',
+ 'Une photo peut présenter une ressemblance, une connexion physique avec ce qui a été photographié et des usages conventionnels. L’analyse retient les aspects selon lesquels elle fonctionne ici. Peirce ne donne pas une étiquette immuable à chaque support matériel.'
+ ],depth:[
+ 'Un légisigne existe comme type général, mais il agit au moyen de répliques singulières. Le mot « porte » imprimé ici et le même mot écrit dans le scénario sont des occurrences différentes d’un même type. Une convention déterminée ne se réduit à aucune de ses occurrences.',
+ 'Un rhème ne prétend pas constater un fait : le terme « rouge » indique une possibilité. Un dicisigne peut renseigner sur un état effectif, y compris sans phrase verbale (une girouette orientée). Un argument fait intervenir la règle qui autorise le passage à une conclusion. Ces trois fonctions analytiques ne correspondent pas à trois supports réservés, comme mot, photo et texte.'
+ ],table:{heads:['Question posée','Qualité (1)','Fait (2)','Généralité (3)'],rows:[['Le signe en lui-même','Qualisigne','Sinsigne','Légisigne'],['Son rapport à l’objet','Icône','Indice','Symbole'],['Son rapport à l’interprétant','Rhème','Dicisigne','Argument']]},q:'Le mot « porte » et une occurrence de ce mot sur un panneau sont-ils exactement du même ordre ?',a:'Le mot comme type général relève du légisigne ; son inscription singulière en est une réplique. Son rapport symbolique à l’objet relève d’un autre axe.'},
+ {k:'classes',title:'5. Comment neuf termes donnent dix classes',problem:'Pourquoi les 27 combinaisons formelles ne sont-elles pas toutes admissibles ?',result:'La dépendance des trois axes impose dix combinaisons dans la taxinomie de 1903.',refs:['triad','sep'],detail:'La construction des dix classes (1903)',
+ paragraphs:[
+ 'Si l’on juxtapose trois choix pour chacune des trois questions, on obtient 27 triplets. Mais ces choix ne sont pas indépendants. Une simple qualité ne dispose pas par elle-même de la connexion effective exigée d’un indice ; elle ne peut pas non plus imposer seule une loi symbolique.',
+ 'Dans la reconstruction standard du système de 1903, on attribue à chaque ligne des valeurs 1, 2 et 3. L’ordre des trois chiffres est : mode du signe, relation à l’objet, relation à l’interprétant. Une combinaison est admissible si le premier chiffre est au moins égal au deuxième et le deuxième au moins égal au troisième. Il reste exactement dix associations.',
+ 'Ainsi, 111 est possible : une qualité signifiante par ressemblance, interprétée comme possibilité. 122 ne l’est pas : une qualité pure ne suffit pas à constituer une connexion de fait. 333 est possible : un type général symbolique compris comme argument. L’ordre est une règle de dépendance de cette classification, non une hiérarchie de valeur artistique.',
+ 'La carte des dix classes appartient à une étape historique du travail de Peirce. Les classifications tardives introduisent d’autres distinctions. Il serait incorrect de présenter ces dix classes comme tout le système achevé de Peirce.'
+ ],depth:[
+ 'La matrice ci-dessous déplie les noms parfois abrégés du texte de 1903. Les nombres sont ceux des catégories appliquées successivement aux trois aspects, et non des numéros de chapitre. Le but est de pouvoir reconstruire le système sans le réciter.',
+ 'Dans le manuscrit, l’indice suppose une connexion effective et ne saurait être un qualisigne ; le symbole implique un légisigne ; le dicisigne ne peut être une pure icône et l’argument implique un symbole. Ces restrictions expliquent la matrice. Le manuscrit étudie aussi les répliques : un légisigne indiciel rhématique se réalise par une occurrence indicielle rhématique ; un argument symbolique général s’exprime par des occurrences singulières. Un croquis particulier et le type de diagramme dont il est une occurrence diffèrent au premier axe, même si les deux fonctionnent iconiquement. Une girouette peut renseigner sur un fait actuel, sans qu’il soit nécessaire qu’elle produise un énoncé verbal. Il faut donc distinguer la forme matérielle de la fonction logique.'
+ ],table:{heads:['Combinaison','Classe','Exemple de travail'],rows:peirceClasses},q:'Pourquoi le triplet 312 est-il exclu ?',a:'Un légisigne peut être iconique, mais lorsqu’il fonctionne iconiquement (second chiffre 1), le troisième axe ne peut pas être 2 : il ne constate pas par ce seul rapport un fait actuel.'},
+ {k:'inquiry',title:'6. L’enquête : du doute à la mise à l’épreuve',problem:'Comment une croyance se stabilise-t-elle sans devenir dogmatique ?',result:'Former une hypothèse, en déduire des conséquences, les éprouver.',refs:['belief','inference','triad','mature'],detail:'Quatre façons de fixer une croyance et trois opérations de recherche',
+ paragraphs:[
+ 'Sur le plateau, le voyant reste rouge alors que la prise semble terminée. Une habitude jusque-là satisfaisante ne guide plus l’action. Ce trouble est le point de départ de l’enquête chez Peirce : le doute effectif interrompt une croyance et nous oblige à chercher une détermination meilleure.',
+ 'Nous supposons qu’un relais s’est bloqué. Cette hypothèse rendrait intelligible la persistance du voyant : c’est l’<strong>abduction</strong>. Nous en déduisons que le voyant devrait rester allumé lors d’une commande indépendante. Puis nous procédons à des essais qui permettent de confronter la prédiction aux faits : c’est le travail inductif de vérification.',
+ 'Une hypothèse intelligible peut pourtant être fausse : une nouvelle donnée peut indiquer que la commande est encore active. Déduire une conséquence correcte ne démontre pas à lui seul l’hypothèse ; constater plusieurs résultats compatibles n’exclut pas non plus toutes les autres explications.',
+ 'Le point n’est pas d’avoir absolument raison dès le départ. C’est de rendre ses croyances révisables par une enquête qui ne dépend pas seulement de ses préférences.'
+ ],depth:[
+ 'Dans The Fixation of Belief (1877), Peirce examine quatre manières de rendre une croyance stable : la ténacité résiste aux objections ; l’autorité impose une opinion ; la méthode a priori privilégie des idées jugées raisonnables ; la science s’appuie sur des réalités dont les caractères ne dépendent pas de nos préférences. Les trois premières peuvent stabiliser des opinions, mais n’offrent pas de la même façon un principe commun de correction.',
+ 'En 1878, Peirce distingue déduction, induction et hypothèse à partir des fonctions de règle, de cas et de résultat. La conception de l’abduction se transforme ensuite : les formulations de 1903 (CP 5.172, 5.189) en font la proposition conjecturale d’une explication, distincte de l’épreuve inductive. L’enquête en trois gestes est une reconstruction du modèle mûr, non le simple tableau des syllogismes de 1878. Dans le MS 540, Peirce distingue notamment déduction nécessaire et probable, et plusieurs opérations d’induction : notre exemple isole l’épreuve expérimentale d’une prédiction, non toute sa théorie de la preuve.'
+ ],table:{heads:['Opération','Fonction dans l’enquête','Ce qu’elle ne garantit pas'],rows:[['Abduction','Proposer une explication d’un fait surprenant.','Que l’explication soit vraie.'],['Déduction','Déterminer les conséquences de l’hypothèse.','Que les prémisses soient empiriquement vérifiées.'],['Induction','Évaluer les conséquences par des observations réglées.','Que la conclusion soit définitive.']]},q:'Un essai qui confirme une conséquence du relais bloqué prouve-t-il que ce relais est en cause ?',a:'Non. D’autres hypothèses pourraient rendre compte du résultat ; la confirmation constitue un élément de l’enquête, non une démonstration de la cause.'},
+ {k:'pragmatic',title:'7. Une idée claire se reconnaît à ce qu’elle change',problem:'Comment distinguer deux conceptions qui semblent identiques en discours ?',result:'La maxime pragmatique explicite les différences pratiques concevables.',refs:['clarity','belief'],detail:'La signification comme disposition conditionnelle, non comme utilité immédiate',
+ paragraphs:[
+ 'Dire qu’une porte est « verrouillée » semble clair, car nous savons employer le mot. Mais distinguer verrouillée, coincée ou seulement fermée exige autre chose. Que devrait-il se passer si l’on actionne la poignée, si l’on dispose de la clé, si l’on change la pression exercée ? La conception se précise par les différences que ces conditions permettraient d’observer.',
+ 'Dans How to Make Our Ideas Clear (1878), Peirce oppose à la seule familiarité des idées et à leur définition abstraite une troisième exigence : élaborer ce que leur objet impliquerait de pratiquement concevable. Il ne s’agit pas de choisir l’idée qui nous arrange ni de recommander l’action aveugle.',
+ 'Cette méthode explique pourquoi les signes, les habitudes et l’enquête appartiennent à un même projet. Comprendre un signe, c’est pouvoir déterminer ce qu’il rend intelligible ; clarifier une conception, c’est rendre explicite la conduite ou l’expérience qu’elle implique ; mettre à l’épreuve, c’est permettre au réel de modifier nos croyances.',
+ 'Le dossier a ainsi parcouru une logique : des catégories nécessaires à la représentation jusqu’au contrôle des effets de nos conceptions. Avec Deleuze, une autre question surgit : comment une image de cinéma produit-elle ses propres types et ses propres signes, indépendamment d’un modèle linguistique ? Cette confrontation est développée en annexe.'
+ ],depth:[
+ 'Peirce prend notamment l’exemple de la dureté : il ne suffit pas de reconnaître le mot ; il faut envisager les conditions dans lesquelles un corps résiste à certaines opérations. Les conséquences sont concevables et conditionnelles ; elles ne se limitent pas à un effet déjà produit ici et maintenant.',
+ 'La recherche de croyances contrôlables n’équivaut pas à l’affirmation que le vrai serait ce qui satisfait actuellement un individu. Peirce relie la réalité à ce qui contraint une enquête susceptible d’être poursuivie et corrigée. Les débats ultérieurs sur le pragmaticisme, le réalisme des généraux, le continuisme et la métaphysique restent à distinguer de ces textes de jeunesse.'
+ ],q:'Si deux concepts ont la même définition verbale, sont-ils nécessairement équivalents ?',a:'La méthode demande de préciser leurs conséquences concevables dans les situations pertinentes. Une différence dans ces conséquences révèle une différence de conception.'}
+];
+const peirceTargets={
+ categories:['author-peirce','a0-peirce-categories','Peirce · les trois catégories','Qualité, rencontre et médiation.'],
+ sign:['author-peirce','a0-peirce-sign','Peirce · la relation sémiotique','Représentamen, objet et interprétant.'],
+ axes:['author-peirce','a0-peirce-axes','Peirce · trois trichotomies','Distinguer ce qu’est le signe, son rapport à l’objet et son rapport à l’interprétant.'],
+ classes:['author-peirce','a0-peirce-classes','Peirce · dix classes en 1903','Reconstruire les combinaisons admises.'],
+ inquiry:['author-peirce','a0-peirce-inquiry','Peirce · l’enquête','Abduction, déduction, induction et mise à l’épreuve.'],
+ movement:['author-peirce','a0-peirce-film-movement','Peirce et Deleuze · genèse des images','La déduction de six types à partir de l’intervalle de mouvement.'],
+ terms:['author-peirce','a0-peirce-film-terms','Peirce et Deleuze · vocabulaire comparé','Distinguer dicisigne, rhème, reume, icône, qualisigne, indice et symbole.'],
+ hitchcock:['author-peirce','a0-peirce-film-hitchcock','Peirce et Hitchcock · la relation comme objet','L’image-relation et la clôture du régime sensori-moteur.'],
+ time:['author-peirce','a0-peirce-film-time','Peirce et Deleuze · au-delà de l’image-mouvement','Pourquoi opsigne et sonsigne relancent la classification.'],
+ cinema1:['work-cinema','a0-peirce-x-cinema1','Cinéma 1 · la déduction depuis Bergson','Chapitre IV : la genèse des variétés, puis définition du signe.'],
+ cinema12:['work-cinema','a0-peirce-x-cinema12','Cinéma 1 · la crise de l’image-action','Chapitre XII : le rôle de l’image mentale et de la relation.'],
+ cinema2:['work-cinema','a0-peirce-x-cinema2','Cinéma 2 · récapitulation des signes','Chapitre II : comparaison directe des deux taxinomies.'],
+ sense:['route-sense-event','a0-peirce-x-sense','Sens / proposition → événement','Distinguer le signifiant de fait, l’interprétant et l’incorporel exprimé.'],
+ routeTime:['route-time','a0-peirce-x-time','Temps · les deux régimes cinématographiques','L’écart entre le classement de Peirce et le problème du temps direct.'],
+ mp:['work-mp','a1-mp-depth-5','Mille Plateaux · régimes de signes','Retrouver le raccord historique à Peirce, Jakobson et au diagramme, sans prétendre à une nouvelle collation de ce plateau.']
+};
+function peirceLinks(keys){return '<div class="a0-wh-links">'+keys.map(k=>{const [r,id,t,desc]=peirceTargets[k];return button(t,'data-a0-peirce-dest="'+e(r)+'" data-a0-peirce-focus="'+e(id)+'" data-a0-peirce-summary="'+e(desc)+'"','a0-index-question')}).join('')+'</div>'}
+function peirceNote(parent,id,title,paragraphs,refs,links,table=null){
+ if(!parent)return null;if(parent.matches('.route-stage'))parent=parent.querySelector('.stage-card')||parent;
+ const d=document.createElement('details');d.id=id;d.dataset.peirceComparison='';d.className='a0-wh-comparison';
+ d.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext a0-course-body">'+paragraphs.map(p=>'<p>'+p+'</p>').join('')+(table?whTable(table.heads,table.rows.map(row=>[e(row[0]),...row.slice(1)])):'')+'<p class="source-note">'+refs.map(k=>peirceRefs[k]).join(' · ')+'</p>'+peirceLinks(links)+'</div>';parent.append(d);return d;
+}
+function installPeirceCourse(c,hero){
+ if(!hero)return;
+ const originals=[...c.children],nav=originals.find(n=>n.matches('nav'));
+ hero.querySelector(':scope > p').textContent='Qu’est-ce qui permet à une chose de faire signe, et comment l’interprétation devient-elle une enquête capable de se corriger ? Comprendre la sémiotique de Peirce avant sa transformation dans le cinéma de Deleuze.';
+ hero.querySelector('.tagline').textContent='Catégories · sémiose · signes · enquête · pragmatisme';
+ const panel=document.createElement('section');panel.id='a0-peirce-parcours';panel.className='section-card a0-course-section';
+ panel.innerHTML='<h3>Parcours de lecture</h3><details id="a0-peirce-map" class="a0-map-shell"><summary>Carte de la pensée</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],peirceCourse.map(ch=>[button(ch.title,'data-a0-jump="a0-peirce-'+ch.k+'"','a0-map-title'),ch.problem,ch.result]))+'</div></details><details id="a0-peirce-chapters"><summary>Les sept moments</summary><div class="a0-depth-index-list">'+peirceCourse.map(ch=>button(ch.title,'data-a0-reader-preview="peirce" data-a0-course-target="a0-peirce-'+ch.k+'" data-a0-preview-summary="'+e(ch.problem+' '+ch.result)+'"','a0-index-question')).join('')+'</div></details><details id="a0-peirce-commentaries"><summary>Commentaire des textes</summary><div class="a0-depth-index-list">'+peirceCourse.map(ch=>button(ch.detail,'data-a0-jump="a0-peirce-deep-'+ch.k+'"','a0-index-question')).join('')+'</div></details><details id="a0-peirce-glossary"><summary>Glossaire de Peirce</summary>'+peirceGloss.map(([group,terms])=>'<section class="a0-gloss-group"><h4>'+e(group)+'</h4><div class="a0-gloss-terms">'+terms.map(([n])=>button(n,'data-a0-local-term="'+e(n)+'"','a0-gloss-term')).join('')+'</div></section>').join('')+'</details><details id="a0-peirce-cinema-index"><summary>Peirce dans le cinéma de Deleuze</summary><div class="a0-depth-index-list">'+peirceLinks(['movement','terms','hitchcock','time'])+'</div></details>';
+ const frag=document.createDocumentFragment();
+ for(const ch of peirceCourse){
+  const sec=document.createElement('section');sec.id='a0-peirce-'+ch.k;sec.className='section-card a0-course-section';sec.dataset.a0CourseSection=ch.k;
+  sec.innerHTML='<h3>'+e(ch.title)+'</h3><div class="bodytext a0-course-body">'+ch.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</div><details class="a0-inline-chapter" id="a0-peirce-deep-'+ch.k+'"><summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body a0-chapter-reading">'+ch.depth.map(p=>'<p>'+p+'</p>').join('')+(ch.table?whTable(ch.table.heads,ch.table.rows.map(row=>[e(row[0]),...row.slice(1)])):'')+'<p class="source-note">'+ch.refs.map(k=>peirceRefs[k]).join(' · ')+'</p><details id="a0-peirce-exercise-'+ch.k+'"><summary>Question de travail</summary><div class="bodytext"><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></div></details></div></details>';
+  frag.append(sec);
+ }
+ const sources=document.createElement('section');sources.id='a0-peirce-sources';sources.className='section-card a0-source-index';
+ sources.innerHTML='<h3>Textes et état de lecture</h3><div class="bodytext"><h4>Textes travaillés</h4><ul><li>'+peirceRefs.categories+' : architecture de 1867, préscision et relation triadique, lecture ciblée.</li><li>'+peirceRefs.belief+' et '+peirceRefs.clarity+' : passages sur le doute, les quatre méthodes et la maxime pragmatique.</li><li>'+peirceRefs.inference+' : distinction précoce des formes d’inférence ; évolution de l’abduction vérifiée avec le repère IEP.</li><li>'+peirceRefs.definitions+' ; '+peirceRefs.triad+' : CP 2.242–2.263 lus dans la traduction espagnole de María Fernanda Benitti, et recoupés avec des extraits anglais et le tableau des contraintes dans '+peirceRefs.sep+'. Le texte MS 540 est un volet du Syllabus ; il ne s’agit pas d’une collation anglaise intégrale ni d’une lecture de toutes les conférences de 1903.</li><li>'+peirceRefs.c1+' '+peirceRefs.c2+' Les références de page sont celles des PDF de travail, non les pages imprimées Minuit.</li></ul><h4>À poursuivre</h4><p>Les textes de 1868 sur la cognition ; lecture continue de toutes les conférences de 1903 et collation des manuscrits ; les classifications tardives, notamment les lettres à Victoria Welby, la cosmologie, le continuisme et le réalisme des généraux. Les raccords historiques aux autres œuvres sont conservés sans affirmation de nouvelle lecture directe. Les exemples du studio sont des constructions originales de l’Atlas.</p></div>';
+ const annex=document.createElement('details');annex.id='a0-peirce-annexes';annex.className='a0-annexes';annex.innerHTML='<summary>Annexes</summary>';
+ const families=new Map();
+ function family(name){if(!families.has(name)){const f=document.createElement('details');f.className='a0-annex-family';f.innerHTML='<summary>'+e(name)+'</summary>';families.set(name,f);annex.append(f)}return families.get(name)}
+ const film=family('La sémiotique du cinéma : Deleuze et Peirce');
+ const m=peirceNote(film,'a0-peirce-film-movement','La genèse des images à partir de l’intervalle',[
+  'Dans le chapitre IV de <em>Cinéma 1</em>, Deleuze ne part pas d’un sujet spectateur ni d’un ensemble de signes déjà constitués. Dans sa lecture de Bergson, il part d’un champ d’images en mouvement et fait apparaître un centre qui sélectionne les mouvements reçus et diffère la réaction. C’est autour de cet intervalle que se différencient perception, affection et action.',
+  'Dans <em>Cinéma 2</em>, II, § 2, il revient sur cette déduction et compare les catégories de Peirce à ses propres résultats : priméité / affection, secondéité / action, tiercéité / relation. Ces rapprochements ne disent pas que Peirce aurait déjà pensé le cinéma. La zéroïté de l’image-perception appartient au point de départ deleuzien : elle concerne le rapport du mouvement au centre, avant que les autres types soient déduits.',
+  'L’image-pulsion intervient entre affection et action ; l’image-réflexion entre action et relation. Ce dispositif à six types est une déduction des transformations de l’intervalle, non la liste des classes possibles d’un signe selon trois trichotomies. À chaque type d’image correspondent des signes de composition et de genèse ; leur pluralité permet de décrire un fonctionnement concret plutôt que d’assigner un mot à chaque plan.'
+ ],['c1','c2'],['categories','classes','cinema1','cinema2'],{heads:['Type d’image','Ce qui se transforme autour de l’intervalle','Signes de composition et de genèse (repères)'],rows:[
+ ['Perception','Sélection et variation des mouvements reçus.','Dicisigne / reume ; engramme.'],
+ ['Affection','Qualité-puissance exprimée dans l’intervalle.','Icône à deux pôles ; qualisigne / potisigne.'],
+ ['Pulsion','Passage de l’affect à l’action par le monde originaire.','Fétiches ; symptômes.'],
+ ['Action','Réponse située, en rapport avec un milieu.','Synsigne / indice ; empreinte.'],
+ ['Réflexion','Rapports indirects entre situation et action.','Figures d’attraction ou d’inversion ; discursif.'],
+ ['Relation','Mouvement rapporté au tout et à ses relations.','Marque / démarque ; symbole.']
+ ]});
+ peirceNote(film,'a0-peirce-film-terms','Les mots changent de problème',[
+  'Un opérateur peut filmer un personnage qui regarde. Pour Peirce, l’image enregistrée peut fonctionner comme indice de sa situation de tournage, comme icône de ce qui est visible ou suivant des habitudes symboliques. Ce sont autant de rapports du signe à son objet. Pour Deleuze, un tel plan peut devenir le signe d’une perception prise dans une autre perception : cette fonction de composition est appelée dicisigne.',
+  'Le rhème de Peirce concerne un signe de possibilité ; le reume de Deleuze concerne le passage fluide à travers le cadre. Même proximité sonore, problèmes différents. Le changement est également net avec l’icône : ce n’est plus la ressemblance du signe avec un objet, mais l’affect considéré dans son expression. Un visage cadré dont le tremblement rend sensible une inquiétude impersonnelle peut fonctionner comme image-affection, sans que la ressemblance soit ce qui explique cette fonction.',
+  'Le glossaire de <em>Cinéma 1</em> et le chapitre II de <em>Cinéma 2</em> documentent ces décalages. La comparaison doit chaque fois dire quel mécanisme est repris et lequel est construit de nouveau, sans effacer le sens d’origine. Un film ne devient pas un système peircien par le seul réemploi de ces mots.'
+ ],['triad','c1','c2'],['axes','classes','cinema2'],{heads:['Terme','Chez Peirce','Chez Deleuze'],rows:[
+ ['Dicisigne','Signe compris comme renseignant sur un fait.','Perception incluse dans une autre perception.'],
+ ['Rhème / reume','Avant tout signe de possibilité.','Reume : perception liquide qui traverse le cadre.'],
+ ['Icône','Rapport à l’objet par caractère partagé ou structure analogue.','Qualité-puissance et son expression.'],
+ ['Qualisigne','Qualité en tant que signifiante.','Qualisigne / potisigne : genèse de l’affect dans l’espace quelconque.'],
+ ['Sinsigne / synsigne','Occurrence signifiante singulière.','Synsigne : milieu réel englobant une situation.'],
+ ['Indice','Connexion effective à l’objet.','Action ou effet qui fait inférer une situation non donnée ou équivoque.'],
+ ['Symbole','Relation à l’objet par une loi ou une habitude.','Support génétique d’une comparaison abstraite.']
+ ]});
+ peirceNote(film,'a0-peirce-film-hitchcock','Quand la relation devient le véritable objet de l’image',[
+  'Un film peut montrer une personne déposant un objet sur une table. Il peut aussi faire de la situation de cet objet le centre de plusieurs relations : un regard l’identifie, un autre l’ignore, une troisième personne noue avec lui une attente. L’action extérieure reste la même, mais la distribution des relations change ce que chaque image donne à penser.',
+  'Dans le chapitre XII de <em>Cinéma 1</em>, Deleuze examine précisément cette différence : une action implique des relations, mais une image mentale fait de la relation elle-même son objet. Hitchcock ne se borne pas à filmer des raisonnements psychologiques ; le cadre et la succession des plans organisent les rapports qui entourent une action. Les analyses de La Corde et du Grand Alibi développent cette construction.',
+  'Ce qu’il appelle tiercéité est alors l’achèvement logique de l’image-mouvement. Il ne faut ni réduire la tiercéité peircienne au cinéma d’Hitchcock ni conclure que tout montage de trois plans constitue une relation triadique. La logique des relations permet d’interroger la fonction de l’image sans que le film devienne un argument peircien au sens technique.'
+ ],['c1','c2'],['categories','cinema12','time']);
+ peirceNote(film,'a0-peirce-film-time','La rupture sensori-motrice et le problème du temps',[
+  'Si une perception entraîne normalement une décision et une action, l’intervalle produit une variation du mouvement. Mais imaginons une situation qui ne trouve plus de réponse adéquate : le personnage voit et entend, le montage ne délivre plus la résolution attendue. La perception acquiert une consistance que l’action ne suffit plus à expliquer.',
+  'Dans <em>Cinéma 2</em>, II, § 2, l’opsigne et le sonsigne sont des situations optiques et sonores pures qui défont le lien sensori-moteur. La relation ne clôt plus la classification comme dans le régime de l’image-mouvement : il faut chercher des signes capables de présenter l’image-temps. Ce n’est ni une quatrième catégorie phénoménologique de Peirce, ni une disparition du mouvement dans chaque film moderne.',
+  'L’enjeu devient la manière dont le temps se présente directement dans les images, au lieu de n’être reconstruit qu’indirectement à partir des variations de mouvement. L’opsigne et le sonsigne ouvrent ce problème ; ils ne sont pas déjà les cristaux, les chronosignes, les lectosignes ou les noosignes. Ces développements ont leur propre lecture dans les chapitres suivants.',
+  'Deleuze critique également dans ce chapitre la place qu’il estime rester accordée au langage dans la sémiotique de Peirce. Il faut prendre cette proposition au sérieux comme objection de Deleuze, et non la transformer en conclusion historique selon laquelle Peirce n’aurait pensé que des signes verbaux : ses icônes, indices, diagrammes et autres signes non linguistiques montrent précisément le contraire.'
+ ],['c2','c1','sep'],['cinema2','routeTime','movement']);
+ // Earlier local sections are represented by their rewritten destination; preserve all historical IDs.
+ const oldTargets={'1. Trois catégories devenues types d’images':'a0-peirce-film-movement','2. Reprendre les signes sans reprendre leurs définitions':'a0-peirce-film-terms','3. Hitchcock accomplit la tiercéité ; Cinéma 2 la déborde':'a0-peirce-film-hitchcock','Concepts et opérateurs du dossier':'a0-peirce-glossary'};
+ const legacyAliases=['a0-peirce-parcours','a0-peirce-film-movement','a0-peirce-film-terms','a0-peirce-film-hitchcock','a0-peirce-legacy-mp','a0-peirce-glossary'];
+ for(const n of originals){
+  if(n===hero||n===nav)continue;
+  const title=text(n.querySelector('h2,h3'));
+  if(title.startsWith('Découvrir ·'))continue;
+  if(oldTargets[title]){
+   const id=oldTargets[title],dest=frag.querySelector('#'+id)||panel.querySelector('#'+id)||annex.querySelector('#'+id);
+   if(dest){[n.id,...[...n.querySelectorAll('[id]')].map(x=>x.id)].filter(Boolean).forEach(id0=>{if(!dest.querySelector('#'+CSS.escape(id0)))alias(dest,id0,id)});}
+   continue;
+  }
+  const group=title.startsWith('Relais local')||n.id.startsWith('a1-mp-')?'Mille Plateaux et les régimes de signes':n.id.startsWith('a1-cinema-')?'Concordances historiques des deux Cinéma':n.id.startsWith('a1-proust-')||title.startsWith('Passages de Proust')?'Proust et les signes':'Autres rapprochements documentés';
+  if(title.startsWith('Relais local')){if(!n.id)n.id='a0-peirce-legacy-mp';n.insertAdjacentHTML('beforeend','<p class="source-note">Raccord V10 conservé ; le passage de <em>Mille Plateaux</em> n’a pas été recollationné dans cette version.</p>'+peirceLinks(['mp']));}
+  const item=document.createElement('details');item.className='a0-annex-item';item.innerHTML='<summary><span class="a0-annex-item-title">'+e(title||'Raccord')+'</span></summary>';n.classList.add('a0-annex-section');item.append(n);family(group).append(item);
+ }
+ const compare=family('Enquête, proposition et événement');
+ peirceNote(compare,'a0-peirce-compare-sense','Dire un fait et exprimer un événement',[
+  'Le dicisigne de Peirce peut présenter un fait, et un argument peut organiser le passage de prémisses à une conclusion. Dans <em>Logique du sens</em>, le problème du sens concerne au contraire ce que la proposition exprime en tant qu’événement incorporel, distinct de la désignation d’un état de choses.',
+  'Ces deux dispositifs ne découpent pas la proposition de la même façon : l’interprétant n’est pas le sens-événement. On peut les comparer pour ne pas réduire la signification à une simple relation entre un nom et une chose, mais ce rapprochement ne constitue pas une filiation historique attestée.'
+ ],['triad','sep'],['sign','sense']);
+ c.replaceChildren(hero,panel,frag,sources,annex);if(nav)c.append(nav);
+ // Access aliases for the old section positions; retain every original named anchor.
+ legacyAliases.forEach((id,i)=>{const dest=c.querySelector('#'+id);if(dest&&!c.querySelector('#a0-section-'+i))alias(dest,'a0-section-'+i,id)});
+}
+function installPeirceNetwork(c,r){
+ if(r==='work-cinema'){
+  peirceNote(c.querySelector('#a1-cinema-depth-1-4'),'a0-peirce-x-cinema1','Peirce ne fournit pas la déduction bergsonienne',[
+   'Au chapitre IV de <em>Cinéma 1</em>, l’intervalle entre mouvements reçus et exécutés rend possibles les variétés de l’image-mouvement. La référence à Peirce intervient après cette première construction : une classification des signes doit rendre compte de la composition ou de la formation d’un type d’image. Le chapitre annonce déjà la possibilité d’un temps qui ne se réduirait pas au mouvement.',
+   'La priméité, la secondéité et la tiercéité ont chez Peirce d’abord un statut catégorial. Les correspondances avec affection, action et relation seront explicitées puis déplacées dans <em>Cinéma 2</em>. Lire les catégories et les dix classes de Peirce indépendamment permet de comprendre ce que cette déduction transforme.'
+  ],['c1','c2'],['categories','movement','cinema2']);
+  peirceNote(c.querySelector('#a1-cinema-depth-1-12'),'a0-peirce-x-cinema12','Hitchcock : la relation n’est plus un arrière-plan',[
+   'Une action peut être comprise de plusieurs façons selon les relations dans lesquelles elle est inscrite. Deleuze fait de cette organisation le propre de l’image mentale chez Hitchcock : le film compose ce qui relie l’action, les autres personnes et le tout. Le régime est porté à sa limite, plutôt qu’abandonné immédiatement.',
+   'Ce point explique la référence à la tiercéité et permet de comprendre sa reprise au chapitre II de <em>Cinéma 2</em>. Il ne transforme pas le cinéaste en auteur d’une sémiotique peircienne.'
+  ],['c1','c2'],['hitchcock','time','cinema2']);
+  peirceNote(c.querySelector('#a1-cinema-depth-2-2'),'a0-peirce-x-cinema2','Deux taxinomies, deux critères',[
+   'Peirce distingue les trois modes du signe, de son rapport à l’objet et de son rapport à l’interprétant. L’ordre de dépendance de ces trois trichotomies produit dix classes en 1903. Deleuze reprend cette organisation dans la note 10 du chapitre II, mais ne s’en sert pas comme règle générative des types d’images.',
+   'La sémiotique deleuzienne déduit les six types de l’image-mouvement depuis l’intervalle, avec la perception comme zéroïté. Les signes de composition et de genèse déterminent ensuite les types. La rupture sensori-motrice oblige à reprendre le problème depuis l’opsigne et le sonsigne : il ne s’agit pas d’ajouter une quatrième catégorie à Peirce.',
+   'La réserve de Deleuze sur la place de la connaissance et du langage dans le système de Peirce est un geste philosophique de sa propre reconstruction. La théorie peircienne contient aussi explicitement des signes non verbaux : la question est donc celle de leur statut, non de leur absence.'
+  ],['c2','c1','triad'],['classes','terms','movement','time']);
+ }
+ if(r==='route-sense-event')peirceNote(whStage(c,'Logique du sens'),'a0-peirce-x-sense','Le sens et l’interprétant : deux problèmes de médiation',[
+  'Un dicisigne peircien est interprété comme renseignant sur un fait ; la proposition y est un cas, non sa seule forme. Le sens-événement de <em>Logique du sens</em> n’est ni le fait constaté, ni la médiation interprétative. La comparaison ne fait pas de la théorie de Peirce une étape historique de cette route : elle précise la différence entre les problèmes logiques.'
+ ],['triad','sep'],['sign','axes']);
+ if(r==='route-time')peirceNote(whStage(c,'Cinéma 2'),'a0-peirce-x-time','La tiercéité ne borne plus la sémiotique cinématographique',[
+  'La typologie de 1903 classe les relations sémiotiques. Le chapitre II de <em>Cinéma 2</em> montre pourquoi une classification des images depuis le mouvement ne peut plus se clore sur l’image-relation dès lors que la perception n’est plus prolongée par une réponse sensori-motrice adéquate. Les opsignes et sonsignes ouvrent un problème nouveau, celui du temps direct, sans constituer une nouvelle catégorie de Peirce.'
+ ],['c2'],['time','cinema2','movement']);
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -1574,7 +1849,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -1608,7 +1883,7 @@ function definition(name,context=''){
  const r=getConceptRecord(name);
  if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
- const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
+ const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
  const localDef=p==='work-bergson'?bergsonLocalGloss.get(name):'';
  const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
@@ -1630,6 +1905,7 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0PeirceDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0PeirceSummary,route:a.a0PeirceDest,target:a.a0PeirceFocus});return}
  if(a.a0WhDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0WhSummary,route:a.a0WhDest,target:a.a0WhFocus});return}
  if('a0LocalTerm'in a){definition(a.a0LocalTerm);return}
  if('a0MapAll'in a){const ds=[...main().querySelectorAll('#a0-map-shell details.a1kant-extra')],open=ds.some(d=>!d.open);ds.forEach(d=>d.open=open);b.setAttribute('aria-expanded',String(open));b.textContent=open?'Replier les six volets':'Ouvrir les six volets';savePosition();return}
@@ -1711,7 +1987,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.5',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.6',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
