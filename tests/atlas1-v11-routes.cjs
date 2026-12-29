@@ -4,12 +4,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.30');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.31');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
   const paths=[...new Set([...index,...records.map(r=>r.page),...Object.keys(PAGE_HANDLERS).filter(k=>k.startsWith('transversal-')),...['Durée','Différence','Individuation'].map(s=>'concept/'+encodeURIComponent(s))])];
   const failures=[],whLinks=[],whDestinations={},whNotes=[],peirceLinks=[],peirceNotes=[],riemannLinks=[],riemannNotes=[],lautmanLinks=[],lautmanNotes=[],maimonLinks=[],maimonNotes=[],tgLinks=[],tgSides=[],tgNotes=[],tgAnnexes={},teLinks=[],teNotes=[],teSides=[],teAnnexes={},teStages={},teTermButtons={},oiLinks=[],oiNotes=[],oiAnnexes={},oiStages={},oiTerms={},loLinks=[],loNotes=[],loAnnexes={},loStages={},loTerms={},caLinks=[],caNotes=[],caAnnexes={},caStages={},caTerms={},hiLinks=[],hiNotes=[],hiAnnexes={},hiStages={},hiTerms={},suLinks=[],suNotes=[],suAnnexes={},suStages={},suTerms={},diLinks=[],diNotes=[],diAnnexes={},diStages={},diTerms={},imLinks=[],imNotes=[],imAnnexes={},imStages={},imTerms={},afLinks=[],afNotes=[],afStages={},afTerms={},deLinks=[],deNotes=[],deStages={},deTerms={},muLinks=[],muNotes=[],muStages={},muTerms={},arLinks=[],arNotes=[],arStages={},arTerms={},laLinks=[],laNotes=[],laStages={},laTerms={},inLinks=[],inNotes=[],inStages={},inTerms={},geLinks=[],geNotes=[],geStages={},geTerms={},etLinks=[],etNotes=[],etStages={},etTerms={},scLinks=[],scNotes=[],scStages={},scTerms={},coLinks=[],coNotes=[],coStages={},coTerms={};
+  const auditSpecs={"route-transc-genesis": ["a0-tg-map", 4, "tg"], "route-difference": ["a0-di-map", 12, "di"], "route-being-immanence": ["a0-oi-map", 7, "oi"], "route-individuation-intensity-form": ["a0-in-map", 14, "in"], "route-science-mathematics-philosophy": ["a0-sc-map", 14, "sc"], "route-subject": ["a0-su-map", 10, "su"], "route-sense-event": ["a0-te-sense-map", 5, "te-sense"], "route-image-thought": ["a0-im-map", 12, "im"], "route-time": ["a0-te-time-map", 8, "te-time"], "route-body-affects": ["a0-af-map", 12, "af"], "route-multiplicities-assemblages": ["a0-mu-map", 13, "mu"], "route-art-sensation-creation": ["a0-ar-map", 14, "ar"], "route-language-signs-enunciation": ["a0-la-map", 14, "la"], "route-territory-space-geophilosophy": ["a0-ge-map", 14, "ge"], "route-history-becoming": ["a0-hi-map", 9, "hi"], "route-law": ["a0-lo-map", 8, "lo"], "route-capital-control": ["a0-ca-map", 9, "ca"], "route-desire-production": ["a0-de-map", 14, "de"], "route-ethics-evaluation-judgment": ["a0-et-map", 14, "et"], "route-community-resistance-people": ["a0-co-map", 14, "co"]},auditRoutes={},auditLinks=[],auditCatalog={};
   for(const route of paths){try{
    history.replaceState(null,'','#/'+route);render();
    const root=document.querySelector('.a0-app'),s=document.querySelector('#a0-content'),issues=[];
@@ -226,6 +227,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    for(const d of s.querySelectorAll('[data-riemann-comparison]'))riemannNotes.push([route,d.id]);
    for(const b of s.querySelectorAll('[data-a0-peirce-dest]'))peirceLinks.push([route,b.dataset.a0PeirceDest,b.dataset.a0PeirceFocus]);
    for(const d of s.querySelectorAll('[data-peirce-comparison]'))peirceNotes.push([route,d.id]);
+   if(route==='routes'){
+    const cards=[...s.querySelectorAll('[data-a0-audit-route]')];auditCatalog.routes=cards.map(n=>n.dataset.a0AuditRoute);auditCatalog.nodes=[...s.querySelectorAll('[data-a0-historical-node] h3')].map(n=>n.textContent.trim());
+    auditCatalog.groups=[...s.querySelectorAll('[data-a0-route-group]')].map(n=>[n.dataset.a0RouteGroup,n.querySelectorAll('.a0-list-card').length]);
+    if(cards.length!==20||cards.some(n=>!auditSpecs[n.dataset.a0AuditRoute]||n.dataset.a0AuditMap!==auditSpecs[n.dataset.a0AuditRoute][0]||+n.dataset.a0AuditSteps!==auditSpecs[n.dataset.a0AuditRoute][1]))issues.push('incorrect audit catalogue');
+    if(auditCatalog.nodes.length!==6||auditCatalog.nodes.some(n=>n.startsWith('transversal-')))issues.push('unlabelled historical node');
+   }
+   if(auditSpecs[route]){
+    const [map,expected,code]=auditSpecs[route],stages=[...s.querySelectorAll(':scope > .route-stage')],bodies=stages.map(n=>n.querySelector('.stage-card > .a0-course-body'));
+    const stem=code==='oi'?'oi-route':code;
+    const exercises=[...s.querySelectorAll('[id^="a0-'+stem+'-exercise-"]')];
+    auditRoutes[route]={stages:stages.length,mapRows:s.querySelectorAll('#'+map+'-fold tbody tr').length,prose:bodies.reduce((sum,n)=>sum+(n?.querySelectorAll(':scope > p:not(.source-note)').length||0),0),terms:bodies.reduce((sum,n)=>sum+(n?.querySelectorAll('[data-a0-context-regime]').length||0),0),sources:bodies.filter(n=>n?.querySelector('.source-note')?.textContent.trim()).length,exercises:exercises.length,corrections:exercises.filter(n=>[...n.querySelectorAll('details>summary')].some(s=>s.textContent.trim()==='Correction')).length};
+    const m=auditRoutes[route];if(m.stages!==expected||m.mapRows!==expected||m.prose<expected||m.terms<expected||m.sources!==expected||m.exercises!==expected||m.corrections!==expected||bodies.some(n=>!n?.querySelector('p:not(.source-note)')||!n.querySelector('[data-a0-context-regime]')))issues.push('audit stage coverage '+JSON.stringify(m));
+    if(stages.some((n,i)=>n.querySelector('.stage-no')?.textContent.trim()!==String(i+1)))issues.push('audit stage order');
+    const links=[...s.querySelectorAll('#a0-route-comparisons [data-a0-guide-dest]')];if(links.length<2)issues.push('missing complementary routes');
+    for(const b of links){auditLinks.push([route,b.dataset.a0GuideDest,b.dataset.a0GuideFocus]);if(!b.dataset.a0GuideSummary?.trim())issues.push('unqualified complementary route')}
+   }
    whDestinations[route]=[...s.querySelectorAll('[id]')].map(n=>n.id);
    for(const b of s.querySelectorAll('[data-a0-wh-dest]'))whLinks.push([route,b.dataset.a0WhDest,b.dataset.a0WhFocus]);
    for(const d of s.querySelectorAll('[data-wh-comparison]'))whNotes.push([route,d.id]);
@@ -256,9 +273,18 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const [from,to,id] of etLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing ET target '+to+' #'+id]});
   for(const [from,to,id] of scLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing SC target '+to+' #'+id]});
   for(const [from,to,id] of coLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing CO target '+to+' #'+id]});
-  return {paths:paths.length,failures,coLinks:coLinks.length,coNotes,coStages,coTerms,scLinks:scLinks.length,scNotes,scStages,scTerms,etLinks:etLinks.length,etNotes,etStages,etTerms,geLinks:geLinks.length,geNotes,geStages,geTerms,inLinks:inLinks.length,inNotes,inStages,inTerms,laLinks:laLinks.length,laNotes,laStages,laTerms,arLinks:arLinks.length,arNotes,arStages,arTerms,muLinks:muLinks.length,muNotes,muStages,muTerms,deLinks:deLinks.length,deNotes,deStages,deTerms,afLinks:afLinks.length,afNotes,afStages,afTerms,imLinks:imLinks.length,imNotes,imAnnexes,imStages,imTerms,diLinks:diLinks.length,diNotes,diAnnexes,diStages,diTerms,suLinks:suLinks.length,suNotes,suAnnexes,suStages,suTerms,hiLinks:hiLinks.length,hiNotes,hiAnnexes,hiStages,hiTerms,caLinks:caLinks.length,caNotes,caAnnexes,caStages,caTerms,loLinks:loLinks.length,loNotes,loAnnexes,loStages,loTerms,oiLinks:oiLinks.length,oiNotes,oiAnnexes,oiStages,oiTerms,teLinks:teLinks.length,teNotes,teSides,teAnnexes,teStages,teTermButtons,whLinks:whLinks.length,whNotes,peirceLinks:peirceLinks.length,peirceNotes,riemannLinks:riemannLinks.length,riemannNotes,lautmanLinks:lautmanLinks.length,lautmanNotes,maimonLinks:maimonLinks.length,maimonNotes,tgLinks:tgLinks.length,tgNotes,tgSides,tgAnnexes};
+  for(const [from,to,id] of auditLinks){
+   if(!whDestinations[to]?.includes(id)||auditSpecs[to]?.[0]!==id)failures.push({route:from,issues:['missing audit comparison '+to+' #'+id]});
+   if(!auditLinks.some(([a,b])=>a===to&&b===from))failures.push({route:from,issues:['non-reciprocal audit comparison '+to]});
+  }
+  return {paths:paths.length,failures,auditRoutes,auditCatalog,auditLinks,coLinks:coLinks.length,coNotes,coStages,coTerms,scLinks:scLinks.length,scNotes,scStages,scTerms,etLinks:etLinks.length,etNotes,etStages,etTerms,geLinks:geLinks.length,geNotes,geStages,geTerms,inLinks:inLinks.length,inNotes,inStages,inTerms,laLinks:laLinks.length,laNotes,laStages,laTerms,arLinks:arLinks.length,arNotes,arStages,arTerms,muLinks:muLinks.length,muNotes,muStages,muTerms,deLinks:deLinks.length,deNotes,deStages,deTerms,afLinks:afLinks.length,afNotes,afStages,afTerms,imLinks:imLinks.length,imNotes,imAnnexes,imStages,imTerms,diLinks:diLinks.length,diNotes,diAnnexes,diStages,diTerms,suLinks:suLinks.length,suNotes,suAnnexes,suStages,suTerms,hiLinks:hiLinks.length,hiNotes,hiAnnexes,hiStages,hiTerms,caLinks:caLinks.length,caNotes,caAnnexes,caStages,caTerms,loLinks:loLinks.length,loNotes,loAnnexes,loStages,loTerms,oiLinks:oiLinks.length,oiNotes,oiAnnexes,oiStages,oiTerms,teLinks:teLinks.length,teNotes,teSides,teAnnexes,teStages,teTermButtons,whLinks:whLinks.length,whNotes,peirceLinks:peirceLinks.length,peirceNotes,riemannLinks:riemannLinks.length,riemannNotes,lautmanLinks:lautmanLinks.length,lautmanNotes,maimonLinks:maimonLinks.length,maimonNotes,tgLinks:tgLinks.length,tgNotes,tgSides,tgAnnexes};
  });
  await page.waitForTimeout(300);
+ const totals=Object.values(report.auditRoutes).reduce((a,r)=>{for(const k of Object.keys(r))a[k]=(a[k]||0)+r[k];return a;},{});
+ console.log('V11.31 AUDIT',JSON.stringify({totals,routes:report.auditRoutes,catalog:report.auditCatalog,comparisons:report.auditLinks.length,failures:report.failures}));
+ assert.equal(Object.keys(report.auditRoutes).length,20);assert.equal(totals.stages,221);assert.equal(totals.mapRows,221);assert.equal(totals.exercises,221);assert.equal(totals.corrections,221);assert.equal(totals.sources,221);
+ assert.deepEqual(report.auditCatalog.groups,[['genese',5],['experience',5],['expression',4],['politique',6],['noeuds',6]]);
+ assert.equal(new Set(report.auditCatalog.routes).size,20);assert.equal(report.auditLinks.length,52);assert.equal(new Set(report.auditLinks.map(x=>x[0]+' '+x[1])).size,52);
  console.log("V11.30 CO",JSON.stringify({links:report.coLinks,notes:report.coNotes,stages:report.coStages,terms:report.coTerms,failures:report.failures}));
  assert.deepEqual(report.coStages,{'route-community-resistance-people':14});assert.equal(report.coLinks,172);assert.equal(report.coNotes.length,41);assert.deepEqual(report.coTerms,{'route-community-resistance-people':84});
  console.log("V11.29 SC",JSON.stringify({links:report.scLinks,notes:report.scNotes,stages:report.scStages,terms:report.scTerms,failures:report.failures}));
