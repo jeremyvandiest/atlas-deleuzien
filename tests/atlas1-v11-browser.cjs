@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.31',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.31'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.31'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -1133,13 +1133,29 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-route-comparisons>summary').click();await page.locator('#a0-route-comparisons [data-a0-guide-dest="route-art-sensation-creation"]').click();
   assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/route-art-sensation-creation'&&document.activeElement?.id==='a0-ar-map');
   await page.locator('#a0-route-comparisons>summary').click();await page.locator('#a0-route-comparisons [data-a0-guide-dest="route-community-resistance-people"]').click();await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/route-community-resistance-people'&&document.activeElement?.id==='a0-co-map');
+  // V11.32: exercise and correction remain independently optional on the four consolidated routes.
+  for(const [route,stem,index] of [['route-transc-genesis','tg',0],['route-time','te-time',4],['route-sense-event','te-sense',1],['route-being-immanence','oi-route',0]]){
+   await page.evaluate(r=>go(r),route);
+   const deep=page.locator('#a0-'+stem+'-deep-'+index),q=page.locator('#a0-'+stem+'-exercise-'+index);
+   await deep.waitFor({state:'attached'});
+   if(!(await deep.evaluate(n=>n.open)))await deep.locator(':scope > summary').click();
+   assert.equal(await q.evaluate(n=>n.open),false);
+   assert.equal(await q.locator(':scope > p').isVisible(),false);
+   await q.locator(':scope > summary').click();
+   assert.equal(await q.locator(':scope > p').isVisible(),true);
+   assert.equal(await q.locator(':scope > details > p').isVisible(),false);
+   await q.locator(':scope > details > summary').click();
+   assert.equal(await q.locator(':scope > details > p').isVisible(),true);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   await q.locator(':scope > summary').click();
+  }
   // Other Atlas routes continue to use their own reader.
   await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.31'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);

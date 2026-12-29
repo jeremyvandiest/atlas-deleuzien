@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.31');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -239,6 +239,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const exercises=[...s.querySelectorAll('[id^="a0-'+stem+'-exercise-"]')];
     auditRoutes[route]={stages:stages.length,mapRows:s.querySelectorAll('#'+map+'-fold tbody tr').length,prose:bodies.reduce((sum,n)=>sum+(n?.querySelectorAll(':scope > p:not(.source-note)').length||0),0),terms:bodies.reduce((sum,n)=>sum+(n?.querySelectorAll('[data-a0-context-regime]').length||0),0),sources:bodies.filter(n=>n?.querySelector('.source-note')?.textContent.trim()).length,exercises:exercises.length,corrections:exercises.filter(n=>[...n.querySelectorAll('details>summary')].some(s=>s.textContent.trim()==='Correction')).length};
     const m=auditRoutes[route];if(m.stages!==expected||m.mapRows!==expected||m.prose<expected||m.terms<expected||m.sources!==expected||m.exercises!==expected||m.corrections!==expected||bodies.some(n=>!n?.querySelector('p:not(.source-note)')||!n.querySelector('[data-a0-context-regime]')))issues.push('audit stage coverage '+JSON.stringify(m));
+    const historicalProse={'route-transc-genesis':17,'route-time':29,'route-sense-event':20,'route-being-immanence':31};
+    if(Object.hasOwn(historicalProse,route)){
+     if(m.prose!==historicalProse[route])issues.push('historical route prose count '+m.prose);
+     for(const q of exercises){
+      const question=q.querySelector(':scope > p')?.textContent.trim()||'',answer=q.querySelector(':scope > details > p')?.textContent.trim()||'';
+      if(q.querySelector(':scope > summary')?.textContent.trim()!=='Question de compréhension (facultatif)'||q.open||q.querySelector(':scope > details')?.open||question.length<45||answer.length<85||/^(Non|Oui)[.! ,:]/i.test(answer))issues.push('historical question not optional or insufficiently reasoned '+q.id);
+     }
+    }
     if(stages.some((n,i)=>n.querySelector('.stage-no')?.textContent.trim()!==String(i+1)))issues.push('audit stage order');
     const links=[...s.querySelectorAll('#a0-route-comparisons [data-a0-guide-dest]')];if(links.length<2)issues.push('missing complementary routes');
     for(const b of links){auditLinks.push([route,b.dataset.a0GuideDest,b.dataset.a0GuideFocus]);if(!b.dataset.a0GuideSummary?.trim())issues.push('unqualified complementary route')}
@@ -281,7 +289,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  });
  await page.waitForTimeout(300);
  const totals=Object.values(report.auditRoutes).reduce((a,r)=>{for(const k of Object.keys(r))a[k]=(a[k]||0)+r[k];return a;},{});
- console.log('V11.31 AUDIT',JSON.stringify({totals,routes:report.auditRoutes,catalog:report.auditCatalog,comparisons:report.auditLinks.length,failures:report.failures}));
+ console.log('V11.32 AUDIT',JSON.stringify({totals,routes:report.auditRoutes,catalog:report.auditCatalog,comparisons:report.auditLinks.length,failures:report.failures}));
  assert.equal(Object.keys(report.auditRoutes).length,20);assert.equal(totals.stages,221);assert.equal(totals.mapRows,221);assert.equal(totals.exercises,221);assert.equal(totals.corrections,221);assert.equal(totals.sources,221);
  assert.deepEqual(report.auditCatalog.groups,[['genese',5],['experience',5],['expression',4],['politique',6],['noeuds',6]]);
  assert.equal(new Set(report.auditCatalog.routes).size,20);assert.equal(report.auditLinks.length,52);assert.equal(new Set(report.auditLinks.map(x=>x[0]+' '+x[1])).size,52);
