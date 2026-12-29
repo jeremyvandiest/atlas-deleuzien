@@ -9,12 +9,13 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS0_V11?.version==='0.8',null,{timeout:30000});
-  const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas0-v11-reading-v2')));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0',null,{timeout:30000});
+  const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
-  assert.equal(await page.locator('.atlas-hub-lab').count(),1);
-  assert.doesNotMatch(await page.locator('.atlas-hub-lab').innerText(),/Ouvrir le prototype/i);
-  await page.locator('.atlas-hub-lab').click();await page.waitForSelector('.a0-lab');
+  assert.equal(await page.locator('.atlas-hub-lab').count(),0);
+  assert.equal(await page.locator('.atlas-hub-grid .atlas-hub-card').count(),3);
+  assert.doesNotMatch(await page.locator('#drawerNav').innerText(),/Atlas 0|Laboratoire V11/i);
+  await page.locator('.atlas-hub-card[onclick="go(\'atlas1\')"]').click();await page.waitForSelector('.a0-lab');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   assert.doesNotMatch(await page.locator('.a0-lab').innerText(),/Explorer|Ouvrir Le Bergsonisme/);
   await page.locator('.a0-lab-feature button').click();
@@ -46,7 +47,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   // Retained original layer: all 78 source locators, 21 tables, 30 original
   // exercises/corrections and all 73 annex sections; the prose is intentionally revised.
   const preservation=await page.evaluate(()=>{
-   const tpl=document.createElement('template');tpl.innerHTML=ATLAS0_V11.sourceMain('work-bergson');
+   const tpl=document.createElement('template');tpl.innerHTML=ATLAS1_V11.sourceMain('work-bergson');
    const norm=s=>s.replace(/\s+/g,' ').trim();
    const cells=n=>[...n.querySelectorAll('table th,table td')].map(x=>norm(x.textContent));
    const links=n=>[...n.querySelectorAll('a[href]')].map(x=>x.getAttribute('href')+'|'+norm(x.textContent)).sort();
@@ -72,7 +73,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.ok(preservation.data.every(x=>x.units&&x.revised&&x.links&&x.cells),JSON.stringify(preservation));
   // Exercises include new UI close labels; compare only original question / answer bodies below as well.
   for(const k of keys){
-   const compare=await page.evaluate(k=>{const tpl=document.createElement('template');tpl.innerHTML=ATLAS0_V11.sourceMain('work-bergson');const sel='[data-a1-bergson-deleuze-'+k+'-lab]';const read=root=>[...root.querySelectorAll(sel)];const a=read(tpl.content),b=read(document.getElementById('a0-content'));return a.length===b.length&&a.every((d,i)=>b[i].hasAttribute('data-a0-lab-revised')||JSON.stringify([...d.querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim()))===JSON.stringify([...b[i].querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim())))},k);
+   const compare=await page.evaluate(k=>{const tpl=document.createElement('template');tpl.innerHTML=ATLAS1_V11.sourceMain('work-bergson');const sel='[data-a1-bergson-deleuze-'+k+'-lab]';const read=root=>[...root.querySelectorAll(sel)];const a=read(tpl.content),b=read(document.getElementById('a0-content'));return a.length===b.length&&a.every((d,i)=>b[i].hasAttribute('data-a0-lab-revised')||JSON.stringify([...d.querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim()))===JSON.stringify([...b[i].querySelectorAll('p,summary')].map(n=>n.textContent.replace(/\s+/g,' ').trim())))},k);
    assert.equal(compare,true,k+' ateliers');
   }
   assert.equal(await c.locator('[data-a0-lab-revised]').count(),5);
@@ -160,19 +161,35 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   // Author link explicitly distinguishes the external dossier.
   await panel.locator('[data-a0-preview="author"]').click();assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier.*Henri Bergson/);
   assert.equal(await page.evaluate(()=>location.hash),hash);await page.locator('[data-a0-confirm-route]').click();await page.waitForSelector('.a0-book-list');
-  await page.waitForFunction(()=>location.hash.includes('atlas0/author-bergson'));assert.equal(await page.locator('.a0-book-list [data-a0-reader-preview="book"]').count(),8);
+  await page.waitForFunction(()=>location.hash==='#/author-bergson');assert.equal(await page.locator('.a0-book-list [data-a0-reader-preview="book"]').count(),8);
   await page.locator('.a0-book-list [data-a0-reader-preview="book"]').nth(1).click();assert.match(await page.locator('#a0-dialog-title').innerText(),/Matière et mémoire/);
   await page.locator('[data-a0-confirm-route]').click();assert.ok(await page.locator('[data-a1-bergson-original="1"]').evaluate(n=>n.open));
-  await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>location.hash.includes('atlas0/work-bergson')&&!!document.querySelector('#a0-depth-index'));
+  await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>location.hash==='#/work-bergson'&&!!document.querySelector('#a0-depth-index'));
   await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-gloss-results');
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
-  for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/atlas0/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
-  // Atlas 1 remains the intact source, not a second modified copy.
-  await page.evaluate(()=>{location.hash='#/work-bergson'});await page.waitForFunction(()=>!!document.querySelector('#a1-lock-work-bergson')&&!document.querySelector('.a0-app'));
-  assert.equal(await page.locator('#a1-lock-work-bergson table').count(),7);assert.equal(await page.locator('[data-a1-bergson-deleuze-three-unit]').count(),20);
-  assert.equal(await page.locator('.a0-depth-theme').count(),0);
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForSelector('.a0-app');assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
+  for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
+  // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0'&&location.hash==='#/work-bergson');
+  assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0'&&location.hash==='#/atlas1');
+  assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
+  // Simondon work, completed before the migration, must render in the V11 reader.
+  await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
+  assert.equal(await page.locator('[data-a1-sim-depth]').count(),12);
+  assert.equal(await page.locator('[data-a1-sim-depth] [data-a1-lds-depth-table]').count(),60);
+  await page.locator('#a1-sim-agenda').scrollIntoViewIfNeeded();
+  await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await page.screenshot({path:'atlas1-simondon-v11.png'});
+  // Other Atlas routes continue to use their own reader.
+  await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
+  // A previously installed application retains the canonical reader offline.
+  await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
+  await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+  await context.setOffline(true);await page.reload();
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0'&&!!document.querySelector('#a0-depth-index'));
+  assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
+  await context.setOffline(false);
   assert.deepEqual(errors,[]);
-  console.log('Atlas 0 0.8 — 78 références conservées, 17 thèmes de commentaire, 21 tableaux, 30 ateliers, 73 annexes, 46 termes, orientation et navigation OK',JSON.stringify(preservation.data.map(x=>[x.k,x.tables])));
+  console.log('Atlas 1 V11 — 78 références conservées, 17 thèmes de commentaire, 21 tableaux, 30 ateliers, 73 annexes, 46 termes, orientation et navigation OK',JSON.stringify(preservation.data.map(x=>[x.k,x.tables])));
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exit(1)});

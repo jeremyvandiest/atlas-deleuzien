@@ -21,7 +21,7 @@ jobs:
           python3 -m http.server 8000 --bind 127.0.0.1 > /tmp/atlas-http.log 2>&1 &
           trap 'kill $!' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
-          node tests/atlas1-nietzsche-browser.cjs
+          node --require ./tests/atlas1-source-mode.cjs tests/atlas1-nietzsche-browser.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

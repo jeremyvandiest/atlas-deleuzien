@@ -1,10 +1,10 @@
-/* Atlas 0 · prototype V11. Read-only adapter for the established Atlas 1 renderers. */
+/* Atlas 1 · lecteur V11. Les renderers sources restent le référentiel documentaire. */
 (function(){
 'use strict';
-if(window.ATLAS0_V11 || typeof PAGE_HANDLERS==='undefined')return;
-const baseGo=go,baseCurrent=current,baseAfter=afterRender,baseTerm=openTerm;
-const key='atlas0-v11-reading-v2';
-const readStore=()=>{try{return JSON.parse(localStorage.getItem(key)||'{}')}catch{return {}}};
+if(window.ATLAS1_V11 || typeof PAGE_HANDLERS==='undefined')return;
+const baseGo=go,baseCurrent=current,baseAfter=afterRender,baseTerm=openTerm,baseResolve=resolvePageHandler;
+const key='atlas1-v11-reading',oldKey='atlas0-v11-reading-v2';
+const readStore=()=>{try{return JSON.parse(localStorage.getItem(key)||localStorage.getItem(oldKey)||'{}')}catch{return {}}};
 let store=readStore(),activeRoute='',jumpStack=[],lastDetails=null,scrollTimer=0,glossPage=0,pendingJump='';
 if(!Array.isArray(store.trail))store.trail=store.trail?[store.trail]:[];
 // Chapter order changes only in this experimental dossier; old positional bookmarks are incompatible.
@@ -13,25 +13,29 @@ let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr');
-const active=()=>baseCurrent().split('/')[0]==='atlas0';
-const route=()=>baseCurrent().split('/').slice(1).join('/')||'work-bergson';
+const routeFor=r=>r==='atlas1'?'lab':r==='atlas0'||r==='atlas0/lab'?'lab':r.startsWith('atlas0/')?r.slice(7):r;
+const route=()=>routeFor(baseCurrent());
+const active=()=>route()==='lab'||adapted(route());
+const canonical=r=>r==='lab'?'atlas1':r;
 const split=r=>{const parts=r.split('/');let arg='';try{arg=decodeURIComponent(parts.slice(1).join('/'))}catch{arg=parts.slice(1).join('/')}return [parts[0],arg]};
 const types=[['authors','Auteurs','Comprendre une pensée'],['works','Œuvres','Suivre un raisonnement'],['concepts','Concepts','Suivre une transformation'],['glossary','Glossaire','Retrouver un sens local'],['routes','Routes','Traverser un problème'],['interludes','Interludes','Situer un territoire intellectuel']];
 const catalogs={authors:AUTHORS,works:WORKS,routes:ROUTES,interludes:INTERLUDES};
-const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
-const group=r=>{const [p]=split(r);return p==='concept'?'concepts':p==='glossary'?'glossary':p.startsWith('author-')?'authors':p.startsWith('work-')?'works':p.startsWith('route-')?'routes':p.startsWith('interlude-')?'interludes':types.some(t=>t[0]===p)?p:''};
-const groupName=r=>types.find(t=>t[0]===group(r))?.[1]||'Laboratoire';
-const titleFor=r=>{const [p,arg]=split(r);return records.find(x=>x.page===p)?.name||records.find(x=>x.page===p)?.title||((p==='concept'||p==='glossary')&&arg?arg:types.find(t=>t[0]===p)?.[1])||'Atlas 0'};
+const transversalTitles={'transversal-people':'Peuple à venir','transversal-anti-judgment':'Sortir du jugement','transversal-control':'Contrôle et devenirs'};
+const transversalRecords=Object.keys(PAGE_HANDLERS).filter(p=>p.startsWith('transversal-')).map(page=>({page,title:transversalTitles[page]||page,desc:'Dossier transversal'}));
+const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES,...transversalRecords];
+const group=r=>{const [p]=split(r);return p==='concept'?'concepts':p==='glossary'?'glossary':p.startsWith('author-')?'authors':p.startsWith('work-')?'works':(p.startsWith('route-')||p.startsWith('transversal-'))?'routes':p.startsWith('interlude-')?'interludes':types.some(t=>t[0]===p)?p:''};
+const groupName=r=>types.find(t=>t[0]===group(r))?.[1]||'Atlas 1';
+const titleFor=r=>{const [p,arg]=split(r);return records.find(x=>x.page===p)?.name||records.find(x=>x.page===p)?.title||((p==='concept'||p==='glossary')&&arg?arg:types.find(t=>t[0]===p)?.[1])||'Atlas 1'};
 const adapted=r=>{const [p]=split(r);return !!group(r)&&(p==='concept'||p==='glossary'||types.some(t=>t[0]===p)||typeof PAGE_HANDLERS[p]==='function')};
 const button=(label,attrs='',cls='a0-button')=>'<button type="button" class="'+cls+'" '+attrs+'>'+e(label)+'</button>';
 const link=(r,label,cls='a0-link')=>button(label,'data-a0-nav="'+e(r)+'"',cls);
 const withSource=(r,fn)=>{const saved=current;current=()=>r;try{return fn()}finally{current=saved}};
 function sourceMain(r){
   const [p,arg]=split(r);
-  const html=withSource(r,()=>resolvePageHandler(p,arg)());
+  const html=withSource(r,()=>baseResolve(p,arg)());
   const tpl=document.createElement('template');tpl.innerHTML=html;
   const main=tpl.content.querySelector('main');
-  if(!main)throw Error('Atlas 0 : contenu source indisponible');
+  if(!main)throw Error('Atlas 1 : contenu source indisponible');
   return main.innerHTML;
 }
 function persist(){try{localStorage.setItem(key,JSON.stringify(store))}catch{}}
@@ -47,10 +51,11 @@ function navigate(r,remember=true){
  if(!adapted(r)&&r!=='lab'){baseGo(r);return}
  closeDialog();
  if(active()&&remember){savePosition();const old=route();if(old!==r){store.trail.push({route:old,from:window.scrollY});if(store.trail.length>24)store.trail.shift();persist()}}
- baseGo('atlas0/'+r);
+ baseGo(canonical(r));
 }
 go=function(r){
- if(active()&&typeof r==='string'&&adapted(r)){navigate(r);return}
+ if(typeof r==='string'&&r.startsWith('atlas0')){const dest=routeFor(r);navigate(dest==='lab'||adapted(dest)?dest:'lab');return}
+ if(active()&&typeof r==='string'&&(adapted(r)||r==='atlas1')){navigate(r==='atlas1'?'lab':r);return}
  if(active())savePosition();
  return baseGo.apply(this,arguments);
 };
@@ -61,15 +66,15 @@ function navGroup(r){
 function viewTitle(r){const [p,arg]=split(r);return p==='glossary'&&arg?'Glossaire · '+arg:titleFor(r)}
 function breadcrumb(r){
  const g=group(r),[p,arg]=split(r);
- return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 0')+(g?'<span aria-hidden="true">/</span>'+((p===g&&!arg)?'<span aria-current="page">'+e(groupName(r))+'</span>':link(g,groupName(r))+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span>'):'')+'</nav>';
+ return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 1')+(g?'<span aria-hidden="true">/</span>'+((p===g&&!arg)?'<span aria-current="page">'+e(groupName(r))+'</span>':link(g,groupName(r))+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span>'):'')+'</nav>';
 }
 function lab(){
- return '<div class="a0-lab a0-intro"><h2>Atlas 0</h2><p>Laboratoire V11 · nouvelle architecture de lecture.</p><section class="a0-lab-feature"><h3>'+link('work-bergson','Le Bergsonisme','a0-entry-link')+'</h3><p>Gilles Deleuze · 1966</p></section><div class="a0-lab-grid">'+types.map(([r,n,d])=>'<article><h3>'+link(r,n,'a0-entry-link')+'</h3><p>'+e(d)+'</p></article>').join('')+'</div></div>';
+ return '<div class="a0-lab a0-intro"><h2>Atlas deleuzien</h2><p>Cartographier les pensées. Traverser les concepts.</p><div class="a0-list-controls"><label>Rechercher dans l’Atlas<input type="search" placeholder="Auteur, œuvre ou concept" onkeydown="if(event.key===&quot;Enter&quot;){searchGlobal(this.value)}"></label></div><section class="a0-lab-feature"><h3>'+link('work-bergson','Le Bergsonisme','a0-entry-link')+'</h3><p>Gilles Deleuze · 1966</p></section><div class="a0-lab-grid">'+types.map(([r,n,d])=>'<article><h3>'+link(r,n,'a0-entry-link')+'</h3><p>'+e(d)+'</p></article>').join('')+'</div></div>';
 }
 function listMarkup(r){
  const label=groupName(r),desc=types.find(t=>t[0]===r)?.[2]||'';
  const tier=r==='authors'?'<option value="">Tous les auteurs</option><option value="essential">Essentiels</option><option value="major">Majeurs</option><option value="secondary">Secondaires</option>':'';
- const list=r==='concepts'?CONCEPT_NAV_TERMS.map(n=>({name:n,desc:getConceptRecord(n).hook,page:'concept/'+encodeURIComponent(n)})):catalogs[r];
+ const list=r==='concepts'?CONCEPT_NAV_TERMS.map(n=>({name:n,desc:getConceptRecord(n).hook,page:'concept/'+encodeURIComponent(n)})):(r==='routes'?[...catalogs[r],...transversalRecords]:catalogs[r]);
  const cards=list.map(x=>'<article class="a0-list-card" data-a0-filter-text="'+e(norm((x.name||x.title)+' '+(x.desc||'')))+'" data-a0-tier="'+e(x.tier||'')+'">'+(x.year?'<span class="a0-card-meta">'+e(x.year)+'</span>':'')+'<h3>'+link(x.page,x.name||x.title,'a0-entry-link')+'</h3><p>'+e(x.desc||'')+'</p></article>').join('');
  return '<div class="a0-list-intro"><span class="a0-kicker">'+e(desc)+'</span><h2>'+e(label)+'</h2>'+(r==='concepts'?'<p>Étudier la genèse et les transformations d’une grande notion. Pour une définition locale rapide : '+link('glossary','Glossaire')+'.</p>':'')+'</div><div class="a0-list-controls"><label>Rechercher<input id="a0-search" type="search" placeholder="Rechercher dans '+e(label.toLowerCase())+'"></label>'+(tier?'<label>Catégorie<select id="a0-filter">'+tier+'</select></label>':'')+'<button type="button" class="a0-button" data-a0-compact aria-pressed="false">Vue compacte</button></div><p class="a0-count" aria-live="polite"></p><div class="a0-catalog">'+cards+'</div>';
 }
@@ -85,8 +90,8 @@ function app(){
  else if(p==='glossary')body=glossaryMarkup(arg);
  else if(isList)body=listMarkup(p);
  else if(adapted(r))body=original(r);
- else body='<h2>Dossier non disponible dans le laboratoire</h2>'+link('work-bergson','Revenir au Bergsonisme');
- return '<div class="app a0-app" data-a0-route="'+e(r)+'" data-table-view="auto"><header class="a0-top"><div class="a0-top-inner"><button type="button" class="a0-menu" data-a0-menu aria-label="Menu Atlas">☰</button><div class="a0-brand-context"><button type="button" class="a0-brand" data-a0-nav="lab"><img src="./atlas-bull.svg" alt="" width="28" height="28"><span>Atlas 0</span></button><span class="a0-active-title" aria-live="polite">'+e(r==='lab'?'Laboratoire V11':viewTitle(r))+'</span></div>'+button('Sommaire','data-a0-dialog="toc"','a0-top-button a0-toc-toggle')+'</div><div class="a0-returnbar" hidden><button type="button" data-a0-return>← Revenir au passage</button></div><div class="a0-progress" hidden role="progressbar" aria-label="Position dans le dossier" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div></header><div class="a0-layout"><aside class="a0-sidebar" hidden><div class="a0-side-toc"><p class="a0-side-title">Sommaire</p><nav id="a0-toc" aria-label="Sommaire du dossier"></nav></div></aside><main class="main a0-main">'+breadcrumb(r)+'<div id="a0-content">'+body+'</div></main></div><dialog class="a0-dialog" id="a0-dialog" aria-labelledby="a0-dialog-title"><div class="a0-dialog-header"><h2 id="a0-dialog-title"></h2><button type="button" aria-label="Fermer le panneau" data-a0-close-dialog>×</button></div><div id="a0-dialog-body"></div></dialog><div class="a0-bottom-tools" hidden><button type="button" data-a0-close-current>Fermer le volet</button></div></div>';
+ else body='<h2>Dossier non disponible</h2>'+link('work-bergson','Revenir au Bergsonisme');
+ return '<div class="app a0-app" data-a0-route="'+e(r)+'" data-table-view="auto"><header class="a0-top"><div class="a0-top-inner"><button type="button" class="a0-menu" data-a0-menu aria-label="Menu Atlas">☰</button><div class="a0-brand-context"><button type="button" class="a0-brand" data-a0-nav="lab"><img src="./atlas-bull.svg" alt="" width="28" height="28"><span>Atlas 1</span></button><span class="a0-active-title" aria-live="polite">'+e(r==='lab'?'Atlas deleuzien':viewTitle(r))+'</span></div>'+button('Sommaire','data-a0-dialog="toc"','a0-top-button a0-toc-toggle')+'</div><div class="a0-returnbar" hidden><button type="button" data-a0-return>← Revenir au passage</button></div><div class="a0-progress" hidden role="progressbar" aria-label="Position dans le dossier" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div></header><div class="a0-layout"><aside class="a0-sidebar" hidden><div class="a0-side-toc"><p class="a0-side-title">Sommaire</p><nav id="a0-toc" aria-label="Sommaire du dossier"></nav></div></aside><main class="main a0-main">'+breadcrumb(r)+'<div id="a0-content">'+body+'</div></main></div><dialog class="a0-dialog" id="a0-dialog" aria-labelledby="a0-dialog-title"><div class="a0-dialog-header"><h2 id="a0-dialog-title"></h2><button type="button" aria-label="Fermer le panneau" data-a0-close-dialog>×</button></div><div id="a0-dialog-body"></div></dialog><div class="a0-bottom-tools" hidden><button type="button" data-a0-close-current>Fermer le volet</button></div></div>';
 
 }
 function main(){return document.querySelector('#a0-content')}
@@ -650,6 +655,7 @@ function reviseBergsonDepth(target,k){
  const list=document.createElement('ol');list.className='a0-reference-list';
  buildContinuousCommentary(flow,groups,units,'a0-deep-'+k,list,'.a0-unit-source');
  const extras=fold.querySelector('.a0-chapter-support'),practice=fold.querySelector('.a0-chapter-practice'),refs=fold.querySelector('.a0-chapter-references');
+ if(k==='one')for(const title of extras.querySelectorAll('h3,h4,caption'))if(/^Cinq règles\s*:/.test(text(title)))title.textContent='Trois règles et deux compléments : l’architecture explicite de Deleuze';
  extras.id='a0-tables-'+k;extras.querySelector(':scope > summary').textContent='Tableaux de travail ('+extras.querySelectorAll('table').length+')';
  practice.id='a0-ateliers-'+k;const labs=[...practice.querySelectorAll('[data-a1-bergson-deleuze-'+k+'-lab]')];practice.querySelector(':scope > summary').textContent='Exercices et réponses ('+labs.length+')';
  for(const [index,[question,answer]] of Object.entries(bergsonLabRevisions[k]||{})){
@@ -750,6 +756,7 @@ function reviseBergsonGloss(panel,old,concepts){
  
 }
 function retargetBergsonMap(map){
+ for(const caption of map.querySelectorAll('h3,h4,caption'))if(text(caption)==='Les cinq règles de l’intuition')caption.textContent='L’intuition : trois règles et deux compléments';
  const tables=[...map.querySelectorAll('table')];
  const course=k=>'a0-course-'+k,unit=(k,n)=>'a0-unit-'+k+'-'+n;
  const destinations=[
@@ -987,13 +994,27 @@ function mounted(){
  document.querySelector('.a0-app').dataset.tableView='auto';const index=p==='glossary'||types.some(t=>t[0]===p)||activeRoute==='lab';document.querySelector('.a0-progress').hidden=index;if(index)document.querySelector('.a0-toc-toggle').hidden=true;updateReturn();
  requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else if(state.resumeAnchor&&state.anchor){const id=state.anchor;delete state.resumeAnchor;if(store[activeRoute])delete store[activeRoute].resumeAnchor;persist();reveal(id,false)}else window.scrollTo(0,Number(state.y)||0);updateProgress()}));
 }
-PAGE_HANDLERS.atlas0=app;
-afterRender=function(p,arg){baseAfter(p,arg);if(p==='atlas0')mounted();else{activeRoute='';jumpStack=[];lastDetails=null}};
+resolvePageHandler=function(p,arg){
+ if(p==='atlas0'){
+  const dest=routeFor(baseCurrent()),r=dest==='lab'||adapted(dest)?dest:'lab';
+  history.replaceState(history.state,'','#/'+canonical(r));
+  return app;
+ }
+ if(p==='atlas1'||adapted(p+(arg?'/'+encodeURIComponent(arg):'')))return app;
+ return baseResolve(p,arg);
+};
+afterRender=function(p,arg){
+ if(document.querySelector('.a0-app')){
+  document.body.classList.remove('nav-hidden');
+  mounted();
+ }else{baseAfter(p,arg);activeRoute='';jumpStack=[];lastDetails=null}
+};
 document.addEventListener('click',onClick,true);
 document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('details[data-a0-detail]')){updateProgress();savePosition()}},true);
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS0_V11=Object.freeze({version:'0.8',prototype:true,source:'Atlas 1',sourceMain,route,savePosition});
-if(active())render();
+window.ATLAS1_V11=Object.freeze({version:'11.0',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+persist();
+if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
