@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.33',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.33'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.33'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -1149,13 +1149,30 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
    await q.locator(':scope > summary').click();
   }
+  // V11.33: spelling variants converge without losing definitions, local contexts or old destinations.
+  await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-gloss-results');
+  for(const [canonical,variant,regime] of [['Aiôn','Aïon','Logique du sens'],['Épistémè','Épistémé','L’Archéologie du savoir']]){
+   const check=await page.evaluate(([a,b,r])=>{
+    const merged=getConceptRecord(a),alias=getConceptRecord(b);
+    return {definitions:[a,b].every(k=>merged.definition.includes(GLOSS[k].definition)),same:merged.definition===alias.definition,contexts:[a,b].every(k=>Object.entries(GLOSS_CONTEXTS[k]).every(([work,c])=>merged.regimes[work]?.definition.includes(c.definition)&&merged.regimes[work]?.sources.includes(c.sources))),regime:!!merged.regimes[r]};
+   },[canonical,variant,regime]);
+   assert.deepEqual(check,{definitions:true,same:true,contexts:true,regime:true});
+   await page.locator('#a0-filter').selectOption({label:regime});await page.locator('#a0-search').fill(variant);
+   assert.equal(await page.locator('[data-a0-gloss-open="'+canonical+'"]').count(),1);
+   assert.equal(await page.locator('[data-a0-gloss-open="'+variant+'"]').count(),0);
+   await page.locator('[data-a0-gloss-open="'+canonical+'"]').click();assert.match(await page.locator('.a0-context-label').innerText(),new RegExp(regime,"i"));
+   await page.locator('[data-a0-close-dialog]').click();
+   await page.evaluate(v=>openTerm(v),variant);assert.equal(await page.locator('#a0-dialog').evaluate(d=>d.open),true);await page.locator('[data-a0-close-dialog]').click();
+  }
+  await page.locator('#a0-filter').selectOption({label:'L’Archéologie du savoir'});await page.locator('#a0-search').fill('Cumul énonciatif');
+  await page.locator('[data-a0-gloss-open="Cumul énonciatif"]').click();assert.match(await page.locator('.a0-context-label').innerText(),/L’Archéologie du savoir/i);await page.locator('[data-a0-close-dialog]').click();
   // Other Atlas routes continue to use their own reader.
   await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.32'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.33'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
