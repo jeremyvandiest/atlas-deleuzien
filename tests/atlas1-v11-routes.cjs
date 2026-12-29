@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.2');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.3');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -24,7 +24,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
     if(expected!==actual)issues.push('tables '+expected+'/'+actual);
    }
-   if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==3+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
+   if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==6+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    whDestinations[route]=[...s.querySelectorAll('[id]')].map(n=>n.id);
    for(const b of s.querySelectorAll('[data-a0-wh-dest]'))whLinks.push([route,b.dataset.a0WhDest,b.dataset.a0WhFocus]);
    for(const d of s.querySelectorAll('[data-wh-comparison]'))whNotes.push([route,d.id]);
