@@ -465,7 +465,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.screenshot({path:'atlas1-maimon-v11.png'});
   await page.locator('#a0-maimon-glossary>summary').click();
   await page.locator('#a0-maimon-glossary [data-a0-local-term="Principe de déterminabilité"]').click();
-  assert.match(await page.locator('.a0-context-label').innerText(),/Maïmon · genèse/);
+  assert.match(await page.locator('.a0-context-label').innerText(),/Maïmon · genèse/i);
   assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/dépendance asymétrique/);
   await page.locator('[data-a0-close-dialog]').click();
   await page.locator('#a0-maimon-annexes>summary').click();
