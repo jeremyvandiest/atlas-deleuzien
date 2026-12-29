@@ -6887,9 +6887,37 @@ function filterList(){
  }else if(c)c.textContent=count+' dossier'+(count!==1?'s':'');
  savePosition();
 }
+// V11.33 : les variantes graphiques restent des destinations valides, mais ne fragmentent plus les contextes.
+const atlasGlossVariants=[['Aiôn','Aïon'],['Épistémè','Épistémé']];
+const atlasGlossVariantFor=name=>atlasGlossVariants.find(pair=>pair.includes(name)&&pair.every(k=>!!GLOSS[k]));
+const atlasGlossHiddenVariant=name=>atlasGlossVariantFor(name)?.[1]===name;
+const atlasGlossJoin=(items,sep)=>[...new Set(items.filter(Boolean))].join(sep);
+const atlasGlossBaseRegimes=glossaryRegimes,atlasGlossBaseRecord=getConceptRecord;
+glossaryRegimes=function(name){
+ const pair=atlasGlossVariantFor(name);
+ if(!pair)return atlasGlossBaseRegimes(name);
+ const regs={};
+ for(const term of pair)for(const [work,c] of Object.entries(atlasGlossBaseRegimes(term))){
+  const before=regs[work];
+  regs[work]=before?{...before,definition:atlasGlossJoin([before.definition,c.definition],' '),sources:atlasGlossJoin([before.sources,c.sources],' · ')}:{...c};
+ }
+ return regs;
+};
+getConceptRecord=function(name){
+ const pair=atlasGlossVariantFor(name);
+ if(!pair)return atlasGlossBaseRecord(name);
+ const [first,second]=pair.map(k=>atlasGlossBaseRecord(k));
+ const unique=items=>[...new Map(items.map(item=>[JSON.stringify(item),item])).values()];
+ return {...first,name,hook:first.hook||second.hook,definition:atlasGlossJoin([first.definition,second.definition],' '),sources:atlasGlossJoin([first.sources,second.sources],' · '),guardrail:atlasGlossJoin([first.guardrail,second.guardrail],' '),steps:unique([...first.steps,...second.steps]),connections:unique([...first.connections,...second.connections]),isConcept:first.isConcept||second.isConcept};
+};
+// La définition générale existante indiquait déjà ce contexte exact ; rendre le régime sélectionnable.
+if(GLOSS['Cumul énonciatif']&&!GLOSS_CONTEXTS['Cumul énonciatif']?.['L’Archéologie du savoir']){
+ const {hook,definition,sources}=GLOSS['Cumul énonciatif'];
+ addGlossContext('Cumul énonciatif','L’Archéologie du savoir',{hook,definition,sources});
+}
 function filterGloss(){
  const query=norm(document.getElementById('a0-search')?.value),regime=document.getElementById('a0-filter')?.value||'',letter=state.letter||'';
- const all=Object.keys(GLOSS).filter(n=>n!=='Récognition'||!recognitionAlias(n));
+ const all=Object.keys(GLOSS).filter(n=>(n!=='Récognition'||!recognitionAlias(n))&&!atlasGlossHiddenVariant(n));
  const exact=all.some(n=>(!regime||glossaryRegimes(n)[regime])&&norm(n).includes(query));
  const filtered=all.filter(n=>{
   if(letter&&!norm(n).startsWith(norm(letter)))return false;
@@ -7040,7 +7068,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.32',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.33',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
