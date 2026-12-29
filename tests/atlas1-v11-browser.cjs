@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.12',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.13',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -35,7 +35,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await panel.locator(':scope > details[open]').count(),0);
   assert.equal(await panel.locator('[data-a0-reader-preview="chapter"]').count(),5);
   assert.equal(await panel.locator('.a0-index-question').count(),17);
-  assert.equal(await panel.locator('.a0-gloss-term').count(),46);
+  assert.equal(await panel.locator('.a0-gloss-term').count(),48);
   assert.equal(await panel.locator('[data-a0-preview="author"]').count(),1);
   assert.equal(await panel.locator('[data-a1-bergson-reader-transformations],[data-a0-preview="map"]').count(),0);
   assert.equal(await panel.evaluate(n=>!!(n.querySelector('[data-a1-bergson-gloss-index]').compareDocumentPosition(n.querySelector('[data-a0-preview="author"]'))&Node.DOCUMENT_POSITION_FOLLOWING)),true);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.12'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.13'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.12'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.13'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -526,16 +526,63 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.match(await page.locator('.a0-context-label').innerText(),/Maïmon · genèse/i);
   assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/effectivement établie/i);
   await page.locator('[data-a0-close-dialog]').click();
+  // Time and sense/event: contextual distinctions, map previews, annexes, exact destinations.
+  await page.evaluate(()=>go('route-time'));await page.waitForSelector('#a0-te-time-map',{state:'attached'});
+  assert.equal(await page.locator('[data-te-stage]').count(),8);
+  assert.equal(await page.locator('#a0-te-time-map-fold tbody tr').count(),8);
+  assert.equal(await page.locator('#a0-te-annexes #a1-fh-local-route-time').count(),1);
+  assert.equal(await page.locator('#a0-toc [data-a0-jump^="a1-fh-local"]').count(),0);
+  await page.locator('#a0-te-time-map-fold>summary').click();
+  await page.locator('#a0-te-time-map-fold [data-a0-course-target="a0-section-6"]').click();
+  assert.match(await page.locator('.a0-destination').innerText(),/Dans ce dossier/);
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-section-6');
+  await page.locator('#a0-section-6 [data-a0-local-term="Présent vivant"]').click();
+  assert.match(await page.locator('.a0-context-label').innerText(),/Différence et répétition/i);
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/contraction/);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('#a0-te-time-deep-4>summary').click();
+  for(const [width,height,mode] of [[390,844,'block'],[844,390,'table']]){
+   await page.setViewportSize({width,height});
+   assert.equal(await page.locator('#a0-te-time-deep-4 table').evaluate(n=>getComputedStyle(n).display),mode);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('#a0-te-time-deep-4 table').scrollIntoViewIfNeeded();
+  await page.screenshot({path:'atlas1-te-time-v11.png'});
+  await page.locator('#a0-te-time-continuations [data-a0-te-dest="route-sense-event"]').click();
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>location.hash==='#/route-sense-event'&&document.activeElement?.id==='a0-te-sense-map');
+  assert.equal(await page.locator('[data-te-stage]').count(),5);
+  await page.locator('#a0-section-3 [data-a0-te-focus="a0-te-x-aion"]').click();
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>location.hash==='#/work-lds'&&document.activeElement?.id==='a0-te-x-aion');
+  await page.locator('#a0-te-x-aion [data-a0-te-dest="route-sense-event"]').click();
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>location.hash==='#/route-sense-event'&&document.activeElement?.id==='a0-te-sense-map');
+  await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-filter');
+  await page.locator('#a0-filter').selectOption({label:'Différence et répétition'});
+  await page.locator('#a0-search').fill('Temps');
+  await page.locator('[data-a0-gloss-open="Temps"]').click();
+  assert.match(await page.locator('.a0-context-label').innerText(),/Différence et répétition/i);
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/synthèse du passé pur/i);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('#a0-filter').selectOption({label:'Logique du sens'});
+  await page.locator('[data-a0-gloss-open="Temps"]').click();
+  assert.match(await page.locator('.a0-context-label').innerText(),/Logique du sens/i);
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/Aiôn/);
+  await page.locator('[data-a0-close-dialog]').click();
   // Other Atlas routes continue to use their own reader.
   await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.12'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.13'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
-  console.log('Atlas 1 V11 — 78 références conservées, 17 thèmes de commentaire, 21 tableaux, 30 ateliers, 73 annexes, 46 termes, orientation et navigation OK',JSON.stringify(preservation.data.map(x=>[x.k,x.tables])));
+  console.log('Atlas 1 V11 — 78 références conservées, 17 thèmes de commentaire, 21 tableaux, 30 ateliers, 73 annexes, 48 termes, orientation et navigation OK',JSON.stringify(preservation.data.map(x=>[x.k,x.tables])));
  }finally{await browser.close()}
 })().catch(err=>{console.error(err);process.exit(1)});
