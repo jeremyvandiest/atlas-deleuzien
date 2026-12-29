@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.14',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.15',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.14'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.15'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.14'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.15'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -635,13 +635,63 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.match(await page.locator('.a0-context-label').innerText(),/Mille Plateaux/i);
   assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/composition d’événements|ensemble de relations|agencement/i);
   await page.locator('[data-a0-close-dialog]').click();
+  // V11.15: eight stages and the contextual differences between legal techniques.
+  await page.evaluate(()=>go('route-law'));await page.waitForSelector('#a0-lo-map',{state:'attached'});
+  assert.equal(await page.locator('[data-lo-stage="route"]').count(),8);
+  assert.equal(await page.locator('#a0-lo-map-fold tbody tr').count(),8);
+  assert.equal(await page.locator('#a0-lo-annexes #a1-fh-local-route-law').count(),1);
+  assert.equal(await page.locator('#a0-toc [data-a0-jump^="a1-fh-local"]').count(),0);
+  assert.deepEqual(await page.locator('.route-stage .stage-no').allTextContents(),['1','2','3','4','5','6','7','8']);
+  await page.locator('#a0-lo-map-fold>summary').click();
+  await page.locator('#a0-lo-map-fold [data-a0-course-target="a0-lo-kant"]').click();
+  assert.match(await page.locator('.a0-destination').innerText(),/Dans ce dossier/);
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-lo-kant');
+  await page.locator('#a0-lo-kant [data-a0-local-term="Loi"][data-a0-context-regime="Kant · philosophie pratique"]').click();
+  assert.match(await page.locator('.a0-context-label').innerText(),/Kant · philosophie pratique/i);
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/libertés extérieures|rationnelle/i);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('#a0-section-5 [data-a0-local-term="Normalisation"][data-a0-context-regime="Foucault · Surveiller et punir"]').click();
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/correction|corrigibles/i);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('#a0-section-5 [data-a0-local-term="Normalisation"][data-a0-context-regime="Foucault · Sécurité, territoire, population"]').click();
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/distributions/i);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('#a0-lo-deep-5>summary').click();
+  for(const [width,height,mode] of [[390,844,'block'],[844,390,'table']]){
+   await page.setViewportSize({width,height});
+   assert.equal(await page.locator('#a0-lo-deep-5 table').evaluate(n=>getComputedStyle(n).display),mode);
+   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   await page.locator('#a0-lo-deep-5 table').scrollIntoViewIfNeeded();
+  }
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('#a0-lo-dispositif [data-a0-lo-dest="author-foucault"]').click();
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>location.hash==='#/author-foucault'&&document.activeElement?.id==='a0-lo-x-fouauthor');
+  await page.locator('#a0-lo-x-fouauthor [data-a0-lo-focus="a0-lo-map"]').click();
+  await page.locator('[data-a0-confirm-route]').click();
+  await page.waitForFunction(()=>location.hash==='#/route-law'&&document.activeElement?.id==='a0-lo-map');
+  await page.locator('#a0-section-6 [data-a0-local-term="Jurisprudence"][data-a0-context-regime="Deleuze · jurisprudence et droit"]').click();
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/cas/i);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-filter');
+  await page.locator('#a0-filter').selectOption({label:'Foucault · dispositif (1977)'});
+  await page.locator('#a0-search').fill('Dispositif');
+  await page.locator('[data-a0-gloss-open="Dispositif"]').click();
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/stratégique/i);
+  await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('#a0-filter').selectOption({label:'Qu’est-ce qu’un dispositif ?'});
+  await page.locator('[data-a0-gloss-open="Dispositif"]').click();
+  assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/visibilité/i);
+  await page.locator('[data-a0-close-dialog]').click();
   // Other Atlas routes continue to use their own reader.
   await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.14'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.15'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
