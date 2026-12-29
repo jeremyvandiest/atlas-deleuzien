@@ -1071,6 +1071,181 @@ function installWhiteheadCourse(c,hero){
  ['a0-whitehead-parcours','a0-whitehead-annexes','a0-wh-event','a0-wh-prehension','a0-wh-deleuze','a0-whitehead-annexes','a0-whitehead-glossary'].forEach((dest,i)=>{const parent=c.querySelector('#'+dest);if(!c.querySelector('#a0-section-'+i))alias(parent,'a0-section-'+i,dest)});
 }
 
+/* V11.2 — Reciprocal reading apparatus. The historical source renderer and its
+   locators are retained; corrections and contextual readings apply to the
+   canonical V11 public dossiers, not to the unrelated author pages. */
+const whMonad='https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt,_1885)';
+const whSim='https://parrhesiajournal.org/parrhesia07/parrhesia07_simondon1.pdf';
+const whCourse10='https://www.webdeleuze.com/textes/147';
+const whCourse28='https://www.webdeleuze.com/textes/292';
+const pliContext='Le Pli. Leibniz et le Baroque',leibContext='Leibniz · Monadologie';
+const whSourcePR='Procès et réalité, I, II, catégories d’explication (éd. corrigée, p. 22–24) ; III, I.';
+const pliSource='Le Pli, chapitre VI, p. 103–112 (repères du chantier V10) ; cours du 10 mars et du 28 avril 1987 (passages contrôlés).';
+const whGeneralPrehension='Chez Whitehead, la préhension est un facteur concret de constitution d’une occasion : elle articule sujet en devenir, donné et forme subjective. Ce n’est pas le facteur isolé qui se transmet à la suite du monde : l’actualité achevée peut être objectivée pour d’autres occasions. Deleuze transforme ce modèle dans sa lecture de Leibniz.';
+const whPliPrehension='Deleuze oppose à la clôture expressive de la monade un mode de constitution dans lequel la relation aux données est interne au devenir. Le passage est une transformation philosophique, non une identité monade = préhension. Chez Whitehead, l’occasion se forme par concrescence de préhensions ; son achèvement permet l’objectivation pour d’autres. distinguer l’individu en devenir, son facteur relationnel et le résultat.';
+function whReviseContext(term,regime,fields,src){
+ const before=GLOSS_CONTEXTS[term]?.[regime]||{};
+ addGlossContext(term,regime,{...before,...fields,sources:[before.sources,src].filter(Boolean).join(' · ')});
+}
+function whCrossGloss(){
+ // Correct the exposed general entry AND the context that had reproduced the error.
+ const g=GLOSS['Préhension'];
+ Object.assign(g,{hook:'Relation constitutive d’une occasion, non opération d’un sujet déjà formé.',definition:whGeneralPrehension,
+ steps:[['Donné','Des réalités accomplies sont disponibles selon des rapports déterminés.'],['Préhension','Le devenir intègre le donné selon une forme subjective.'],['Concrescence et satisfaction','Une actualité nouvelle se constitue et s’achève.'],['Objectivation','L’actualité achevée intervient pour d’autres occasions.']],
+ connections:[['Avec la concrescence','La préhension est un facteur de la genèse, non la genèse entière.'],['Avec le nexus','Le nexus est l’ensemble lié d’actualités, non une préhension individuelle.'],['Avec la monade','Deleuze déplace un modèle de constitution ; il ne substitue pas un nom à un autre.']],guardrail:'Ni perception nécessairement consciente, ni transmission intégrale de la subjectivité.',sources:whSourcePR+' '+pliSource});
+ whReviseContext('Préhension',pliContext,{hook:'La relation entre les devenirs déplace la clôture expressive.',definition:whPliPrehension.replace('distinguer','Il faut distinguer')},whSourcePR+' '+pliSource);
+ whReviseContext('Concrescence',pliContext,{hook:'La composition singularise la multiplicité.',definition:'Deleuze reprend la formation de l’unité à partir de séries et de préhensions. Chez Whitehead, la concrescence est le devenir interne d’une seule occasion, à distinguer d’un nexus et de la transition entre occasions. Le vocabulaire du cours ne constitue pas un décalque de la classification whiteheadienne.'},pliSource);
+ whReviseContext('Superjet',pliContext,{hook:'Le sujet se constitue dans le point de vue.',definition:'Dans Le Pli II, le point de vue est la condition d’une variation, et le sujet se constitue en l’occupant. Deleuze emprunte à Whitehead le terme de superjet mais lui donne ici cette fonction dans le perspectivisme, avant de déterminer l’inclusion monadique. Chez Whitehead, « sujet-superjet » désigne les deux aspects d’une même actualité, son devenir et son accomplissement. Les usages ne coïncident donc pas.'},'Le Pli, II, repères V10 ; Procès et réalité, I, II–III.');
+ Object.assign(GLOSS['Ingression'],{hook:'Intervention d’une possibilité de détermination dans le devenir.',definition:'Chez Whitehead, mode selon lequel un objet éternel contribue à la détermination d’une occasion actuelle. Ne pas identifier ce mécanisme à l’actualisation du virtuel chez Bergson ou à la réalisation du possible.',guardrail:'Ni déplacement spatial, ni production d’un objet éternel nouveau.',sources:whSourcePR+' '+pliSource});
+ whReviseContext('Ingression',pliContext,{hook:'Ce qui permet de retrouver une détermination dans le changement.',definition:'Dans sa reprise de Whitehead, Deleuze s’interroge sur ce qui entre dans plusieurs événements et peut être reconnu à travers leurs variations. Le cas d’un motif composé rend visible la distance avec l’objet éternel whiteheadien, qui a le statut de pure potentialité et ne naît pas comme une œuvre actuelle.'},pliSource);
+ whReviseContext('Objet éternel',pliContext,{hook:'Reconnaître une détermination malgré le devenir de l’événement.',definition:'Les exemples du cours du 10 mars 1987 (la pyramide, une phrase musicale) déplacent la question de la permanence vers des déterminations reprises dans plusieurs événements. Une œuvre déterminée créée par un artiste n’est pas pour autant, chez Whitehead, une potentialité pure nouvellement créée. Il faut distinguer l’exemple deleuzien de la catégorie de Procès et réalité.'},whSourcePR+' '+pliSource);
+ whReviseContext('Nexus',pliContext,{hook:'Relations concrètes entre actualités.',definition:'La lecture deleuzienne oppose le monde relationnel en devenir à une représentation des monades comme unités sans rapport constitutif horizontal. En toute rigueur whiteheadienne, le nexus regroupe des occasions liées ; il ne faut ni le confondre avec l’unité de leur concrescence ni le définir comme une série de préhensions devenant chacune une occasion.'},pliSource);
+ const ev=GLOSS_CONTEXTS['Événement']?.[pliContext];
+ if(ev)whReviseContext('Événement',pliContext,{definition:ev.definition+' Les quatre dimensions exposées au chapitre VI ne sont pas quatre phases temporelles d’une occasion actuelle. Il faut également distinguer l’événement-processus de cette lecture et l’incorporel exprimé dans Logique du sens.'},pliSource);
+ GLOSS_CONTEXT_AUTHORS[leibContext]='Leibniz';
+ whReviseContext('Monade',leibContext,{hook:'Substance simple dont les changements ont un principe interne.',definition:'La monade ne reçoit pas des éléments qui entreraient dans son intérieur depuis une autre créature (§7). La perception et l’appétition déterminent ses changements (§§14–15) ; elle exprime l’univers selon son point de vue (§§56–60). Harmonie et clôture sont liées : la clôture n’est pas absence d’expression du monde.'},'Monadologie, §§7, 14–15, 56–60, 78–81, éd. Gerhardt 1885.');
+ whReviseContext('Incompossibilité',leibContext,{hook:'Les possibles ne forment pas tous un seul monde possible.',definition:'La cohérence du monde choisi ne signifie pas que tous les possibles soient compatibles entre eux. La combinaison des possibles relève de la distinction entre mondes possibles et monde actualisé. Le néo-baroque de Deleuze ne doit pas être reporté tel quel dans la doctrine de Leibniz.'},'Monadologie, §§53–55, 60 ; Le Pli V et IX, lecture comparative.');
+ whReviseContext('Préindividuel','Simondon · ontogenèse et individuation',{hook:'Réalité porteuse de potentiels avant l’individu constitué.',definition:'Le préindividuel ne désigne ni un individu miniature ni une matière informe. Une individuation organise des tensions d’un système et forme individu et milieu, sans poser le résultat comme principe antérieur. Le champ préindividuel n’est pas le monde d’occasions accomplies de Whitehead.'},'Simondon, introduction de la thèse, Parrhesia 7, 2009, p. 4–10 (trad. anglaise).');
+ // The comparative reading is indexed as an additional relation, not as a
+ // whiteheadian redefinition of duration, individuation or virtuality.
+ for(const [term,title,description] of [
+ ['Monade','Avec Whitehead','La monade exprime le monde depuis un principe interne ; la préhension est relation constitutive. Comparer les architectures, non une équivalence.'],
+ ['Superjet','Avec Whitehead','Le sujet-superjet est l’actualité en devenir et accomplie ; distinguer l’emploi deleuzien du terme au chapitre II du Pli.'],
+ ['Durée','Avec Whitehead','La durée qualitative bergsonienne ne se confond pas avec le devenir atomique d’une occasion et la transition entre occasions.'],
+ ['Individuation','Avec Whitehead','La résolution de tensions préindividuelles et la concrescence ont en commun la question de la genèse de l’unité, mais pas le même mécanisme.'],
+ ['Transduction','Avec la concrescence','Une structuration qui se relaie dans un champ métastable n’est pas l’unification terminale d’une occasion actuelle.'],
+ ['Virtuel','Avec les objets éternels','Le virtuel bergsonien ou deleuzien n’est pas une simple pure possibilité de détermination au sens whiteheadien.']
+ ]){
+  const g=GLOSS[term];if(!g)continue;
+  const list=g.connections||[];g.connections=[...list.filter(x=>x[0]!==title),[title,description]];
+ }
+}
+whCrossGloss();
+const whTargets={
+ event:['route-sense-event','a0-whx-route-event','Sens / proposition → événement','Distinguer l’incorporel exprimé, le prédicat leibnizien et l’occasion actuelle.'],
+ subject:['route-subject','a0-whx-route-subject','Sujet → impersonnel / préindividuel','Comparer le sujet résultant de la concrescence et la genèse simondonienne.'],
+ genesis:['route-transc-genesis','a0-whx-route-genesis','Condition transcendantale → genèse','Trois manières distinctes de rechercher les conditions d’une formation.'],
+ difference:['route-difference','a0-whx-route-difference','Représentation → différence','Comparer nouveauté effective et actualisation différenciante sans assimiler leurs mécanismes.'],
+ time:['route-time','a0-whx-route-time','Temps','Durée qualitative, devenir individuel et transition entre actualités.'],
+ immanence:['route-being-immanence','a0-whx-route-immanence','Être → univocité → immanence','La créativité et Dieu chez Whitehead ne sont pas le plan deleuzien.'],
+ leib:['author-leibniz','a0-whx-leibniz','Leibniz · la monade et son expression','Revenir aux paragraphes de la Monadologie avant le déplacement du Pli.'],
+ sim:['author-simondon','a0-whx-simondon','Simondon · individuation et concrescence','Revenir au champ préindividuel et à la constitution individu–milieu.'],
+ pli:['work-pli','a0-whx-pli','Le Pli · quatre dimensions de l’événement','Lire le chapitre VI et distinguer ses dimensions des catégories de Whitehead.'],
+ whPre:['author-whitehead','a0-wh-prehension','Whitehead · la préhension','Relation constitutive, donné, forme subjective, exclusion et intégration.'],
+ whSub:['author-whitehead','a0-wh-subject','Whitehead · la genèse du sujet','Concrescence, satisfaction, objectivation et distinction sujet-superjet.'],
+ whPot:['author-whitehead','a0-wh-potential','Whitehead · potentialité et créativité','Voir pourquoi la nouveauté actuelle n’exige pas un nouvel objet éternel.'],
+ whWorld:['author-whitehead','a0-wh-world','Whitehead · permanence et monde','Nexus, société et différence des modèles de temporalité et de genèse.'],
+ whDeleuze:['author-whitehead','a0-wh-deleuze','Whitehead · la transformation deleuzienne','Distinguer la pensée du procès et sa réélaboration dans Le Pli.']
+};
+function whLink(k){const [dest,id,title,summary]=whTargets[k];return button(title,'data-a0-wh-dest="'+e(dest)+'" data-a0-wh-focus="'+e(id)+'" data-a0-wh-summary="'+e(summary)+'"','a0-index-question')}
+function whLinks(keys){return '<div class="a0-wh-links">'+keys.map(whLink).join('')+'</div>'}
+function whHeading(c,pattern){return [...c.children].find(n=>pattern.test(text(n.querySelector('h2,h3'))))}
+function whStage(c,title){return [...c.querySelectorAll(':scope > .route-stage')].find(n=>text(n.querySelector('h3'))===title)}
+function whNote(parent,id,title,paragraphs,refs,links){
+ if(!parent)return;
+ if(parent.matches('.route-stage'))parent=parent.querySelector('.stage-card')||parent;
+ const d=document.createElement('details');d.id=id;d.dataset.whComparison='';d.className='a0-wh-comparison';
+ d.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext">'+paragraphs.map(p=>'<p>'+p+'</p>').join('')+(refs.length?'<p class="source-note">'+refs.join(' · ')+'</p>':'')+whLinks(links)+'</div>';
+ parent.append(d);
+}
+const whRefs={
+ pr:whSource('Whitehead, Procès et réalité, I, II (catégories, p. 22–24)',whPR+'#page=49'),
+ sim:whSource('Simondon, introduction, Parrhesia 7, p. 4–13 (trad. anglaise)',whSim),
+ leib:whSource('Leibniz, Monadologie, §§7, 14–15, 53–60, 78–81',whMonad),
+ course:whSource('Deleuze, cours du 10 mars 1987',whCourse10),
+ course28:whSource('Deleuze, cours du 28 avril 1987',whCourse28)
+};
+function patchWhRouteStage(c,title,paragraphs,transition){
+ const stage=whStage(c,title);if(!stage)return;
+ const short=stage.querySelector('.route-short'),rich=stage.querySelector('.route-rich');
+ if(short)short.innerHTML='<p>'+paragraphs[0]+'</p>';
+ if(rich){const ps=rich.querySelectorAll(':scope > p');paragraphs.slice(1).forEach((p,i)=>{if(ps[i])ps[i].innerHTML=p});const trans=rich.querySelector('.route-transition');if(trans)trans.innerHTML='<b>Transformation.</b> '+transition}
+}
+function installWhiteheadNetwork(c,r){
+ const refs=whRefs;
+ if(r==='route-sense-event'){
+  patchWhRouteStage(c,'Leibniz',[
+   'L’événement comme prédicat inclus dans un sujet, puis la question des séries compossibles.',
+   'Prenons un personnage dont l’existence enveloppe un ensemble d’actions : sa singularité ne tient pas à une propriété ajoutée de l’extérieur. Pour Leibniz, le concept individuel comprend les prédicats qui lui appartiennent ; les monades expriment l’univers selon des points de vue différents. Cette doctrine donne un nouveau problème à la pensée de l’événement : comment articuler ce qui arrive à un individu et le monde dont il fait partie ?',
+   'La clôture monadique ne veut pas dire solitude ou ignorance du monde. Les changements viennent de son principe interne ; la correspondance des expressions appartient à l’ordre du monde commun. Dans sa lecture du prédicat comme verbe ou événement, Deleuze met cette architecture en mouvement, puis demande comment déplacer le modèle de cette correspondance.'
+  ],'Il ne suffit pas de nommer « événement » le prédicat. La question suivante concerne la constitution d’une réalité nouvelle en relation avec ce qui la précède.');
+  patchWhRouteStage(c,'Whitehead',[
+   'Une occasion se constitue par des relations, puis devient objectivable pour d’autres occasions.',
+   'Leibniz décrivait une unité expressive dont les changements ont leur principe intérieur. Whitehead part du devenir d’une occasion : les données héritées sont intégrées par des préhensions dotées de formes subjectives. Le sujet ne peut être séparé du processus qui l’engendre.',
+   'Lorsque la concrescence atteint sa satisfaction, l’actualité accomplie peut devenir donnée pour d’autres. Un nexus est un ensemble lié d’actualités, pas une préhension devenue une autre préhension. Cette distinction permet de penser ensemble la singularité du devenir et la transmission d’un ordre dans le monde.'
+  ],'L’événement est maintenant interrogé à partir d’une constitution réelle, distincte du problème logique de l’incorporel exprimé.');
+  patchWhRouteStage(c,'Le Pli',[
+   'Extension, intensité, préhension, objet éternel : dimensions de la nouvelle lecture de l’événement.',
+   'Dans le chapitre VI du Pli, Deleuze examine comment un monde événementiel présente à la fois rapports extensifs, qualités intensives, unités en formation et déterminations reconnaissables. Le terme « superjet » est déjà repris au chapitre II dans un autre dispositif : la variation et la constitution d’un sujet au point de vue.',
+   'Leibniz et Whitehead fournissent donc des modèles différents. Le déplacement néo-baroque permet à Deleuze d’interroger la composition de séries divergentes sans soumettre d’emblée leurs écarts à une harmonie unique. Cela ne transforme pas toutes les différences en contradictions logiques compatibles.'
+  ],'Le Pli réélabore la question de l’événement sans annuler le problème de son expression qu’étudiait Logique du sens.');
+  whNote(whStage(c,'Whitehead'),'a0-whx-route-event','Trois fonctions de l’événement',[
+   'Une table peut être décrite par ses transformations, par des propositions qui expriment ce qui lui arrive ou par l’organisation des occasions dont elle se compose. Le premier geste relève d’une description générale ; les deux suivants posent des problèmes différents. Le sens-événement de <em>Logique du sens</em> ne se réduit pas aux entités actuelles de Whitehead ; l’inclusion leibnizienne du prédicat ne se réduit pas davantage à une préhension.',
+   'Dans <em>Le Pli</em>, les dimensions de l’événement font travailler ensemble ces problèmes, sans produire la preuve d’une identité doctrinale. Le trajet est une construction de lecture, pas une chaîne historique d’influences.'
+  ],[refs.pr,refs.leib,refs.course],['whPre','leib','pli']);
+  const closing=c.querySelector('.route-closing p');if(closing)closing.textContent='La route articule trois problèmes sans les fusionner : l’expression incorporelle, l’inclusion du prédicat et le devenir d’une occasion. Le Pli les déplace dans sa pensée de la variation, de l’événement et des divergences.';
+ }
+ if(r==='route-subject')whNote(whStage(c,'Simondon'),'a0-whx-route-subject','Deux genèses de l’unité',[
+  'Si l’on part d’un individu déjà constitué, on ne peut plus expliquer sa formation sans présupposer ce que l’on cherche. Simondon examine les potentiels d’un système et l’apparition corrélative de l’individu et du milieu ; Whitehead examine les relations constitutives à partir desquelles une occasion se forme. C’est leur question commune.',
+  'La différence se fait sentir dès que l’on demande ce qu’il advient du devenir. Un vivant simondonien continue à s’individuer et garde une charge préindividuelle ; une occasion actuelle whiteheadienne atteint une satisfaction, puis devient disponible pour d’autres occasions. Le sujet-superjet n’est donc ni l’individu vivant de Simondon ni le sujet larvaire de Deleuze.'
+ ],[refs.sim,refs.pr],['sim','whSub']);
+ if(r==='route-transc-genesis')whNote(whStage(c,'Différence et répétition'),'a0-whx-route-genesis','Condition génétique et condition de concrescence',[
+  'En expliquant une forme par la seule ressemblance avec un modèle, on laisse sa singularité inexpliquée. Bergson et Deleuze refusent cette réduction par la différenciation du virtuel ; Simondon construit le problème de l’individuation depuis des tensions réelles. Whitehead examine plutôt comment les déterminations héritées du monde concourent à une nouvelle actualité.',
+  'Les conditions de la concrescence ne doivent pas être transportées telles quelles dans l’empirisme transcendantal. Les objets éternels ne sont pas les Idées différentielles de <em>Différence et répétition</em>, et le donné actuel n’est pas un champ préindividuel. La comparaison fait apparaître ce que chaque modèle doit expliquer : l’émergence d’une détermination qui n’est pas déjà un résultat constitué.'
+ ],[refs.pr,refs.sim],['whPot','sim']);
+ if(r==='route-difference')whNote(whStage(c,'Différence et répétition'),'a0-whx-route-difference','Deux statuts de la nouveauté',[
+  'Lorsque des prises différentes produisent des compositions inédites, on peut demander si la nouveauté tient à la composition concrète ou à la formation même des possibles. L’exemple conduit à distinguer les philosophies, non à les identifier.',
+  'Dans Whitehead, la création d’occasions nouvelles ne produit pas pour autant de nouveaux objets éternels. Dans la reconstruction bergsonienne de Deleuze, l’actualisation différencie un virtuel qui ne ressemble pas aux formes produites. Le rapprochement porte sur le refus de ramener la nouveauté à l’identité, mais ni la pure possibilité whiteheadienne ni le virtuel deleuzien ne peuvent servir de traduction immédiate l’un de l’autre.'
+ ],[refs.pr,refs.course],['whPot','genesis']);
+ if(r==='route-time'){
+  patchWhRouteStage(c,'Le Pli / Foucault',[
+   'Événement-processus : temporalité de la constitution ; temporalité historique du rapport à soi.',
+   'Le Pli reprend le problème whiteheadien de l’événement : le devenir de l’occasion et les transitions entre actualités ne se confondent pas. Les rapports entre des événements accomplis et leurs reprises éclairent autrement la permanence que ne le fait la mémoire virtuelle de Bergson.',
+   'Dans Foucault, le pli du dehors renvoie à la constitution historique d’un rapport à soi. Cette mémoire n’est ni le passé pur bergsonien ni l’objectivation whiteheadienne. Ces rapprochements interrogent différents modes de constitution temporelle.'
+  ],'Le temps ne se réduit pas à une chronologie extérieure, mais il n’en résulte pas une temporalité unique pour tous les auteurs.');
+  whNote(whStage(c,'Le Pli / Foucault'),'a0-whx-route-time','Durée vécue, devenir et transition',[
+   'Dans une mélodie, la note précédente modifie le sens de celle que l’on entend maintenant : l’analogie bergsonienne permet de saisir une continuité qualitative. Chez Whitehead, il faut distinguer la formation d’une occasion, unité du devenir, et les transitions par lesquelles des actualités accomplies contribuent à des occasions nouvelles. Une phase génétique n’est pas une minuscule actualité indépendante.',
+   'Une société whiteheadienne peut présenter une continuité grâce à un ordre transmis ; ce problème ne correspond pas à la thèse bergsonienne de la coexistence virtuelle du passé. Un rapprochement par la critique des instants immobiles n’autorise donc pas à identifier durée, concrescence et transition.'
+  ],[refs.pr,refs.course28],['whWorld','whSub']);
+ }
+ if(r==='route-being-immanence')whNote(whStage(c,'Une vie'),'a0-whx-route-immanence','Créativité et immanence : la limite du rapprochement',[
+  'Dans <em>Procès et réalité</em>, la créativité exprime le principe ultime de production d’unités nouvelles. Elle n’est pas une substance qui fabriquerait ses effets depuis l’extérieur. Cette priorité du procès peut être rapprochée du refus deleuzien de poser des identités déjà constituées au fondement des devenirs.',
+  'Mais la métaphysique de Whitehead accorde un rôle déterminé à Dieu, notamment dans la pertinence des pures possibilités pour les devenirs. On ne doit pas l’effacer pour obtenir une identité avec l’immanence spinoziste ou le plan de Deleuze. Cette comparaison indique une borne philosophique : elle ne fait pas de Whitehead un maillon supplémentaire de la route de l’univocité. La partie V de son livre reste à travailler directement.'
+ ],[refs.pr,whSource('Stanford Encyclopedia of Philosophy, Whitehead (repère secondaire)',whSEP)],['whPot','whDeleuze']);
+ if(r==='author-leibniz'){
+  const loc=c.querySelector('#a1-pli-cross-back-author-leibniz')||whHeading(c,/^2\. Deux étages/);
+  whNote(loc,'a0-whx-leibniz','Les monades n’ont pas besoin de fenêtres pour exprimer le monde',[
+   'Les §§7, 14–15 et 56–60 de la <em>Monadologie</em> doivent être lus ensemble. La monade ne reçoit pas de parties ni d’accidents d’une autre substance ; la perception change suivant un principe interne. Pourtant, chaque substance exprime l’univers selon sa perspective. La correspondance n’est ni un transfert entre substances ni l’isolement de consciences dans des petites boîtes.',
+   'Cette construction éclaire le déplacement de Deleuze. Chez Whitehead, les relations au donné appartiennent à la genèse même de l’occasion, et le monde ultérieur hérite d’actualités accomplies. La préhension n’est donc pas une monade à laquelle on aurait simplement ouvert une fenêtre. Deleuze transforme le problème de l’expression, de la singularité et de la divergence ; il faut maintenir le texte leibnizien avant cette transformation.'
+  ],[refs.leib,refs.pr,refs.course],['whPre','pli','event']);
+ }
+ if(r==='author-simondon'){
+  whNote(c.querySelector('#a1-sim-depth-2')||whHeading(c,/^1\. Champ/),'a0-whx-simondon','Transduction et concrescence : une différence de mécanisme',[
+   'L’amorce d’une cristallisation organise progressivement un système dont les potentiels appartiennent au milieu. Chez Simondon l’opération résout une incompatibilité en structurant ce système : la structure qui apparaît est condition de la poursuite de l’opération. Aucun individu en miniature ni dessin extérieur ne doit être posé comme explication.',
+   'Chez Whitehead, la concrescence se comprend par rapport à la donnée du monde actuel et à la détermination singulière d’une occasion. Sa satisfaction est l’achèvement d’une unité ; la transition concerne d’autres occasions. Le vivant simondonien, au contraire, poursuit l’individuation avec son milieu. Comparer la genèse permet de mieux lire chacun, sans appeler le préindividuel un ensemble de données whiteheadiennes ni faire de la transduction une préhension.'
+  ],[refs.sim,refs.pr],['whWorld','subject','genesis']);
+ }
+ if(r==='work-pli'){
+  const local=whHeading(c,/^10\. Qu’est-ce qu’un événement/);
+  if(local){
+   const ps=local.querySelectorAll('.bodytext > p');
+   if(ps[0])ps[0].textContent='Avec Whitehead, Deleuze examine quatre dimensions de l’événement : extension, intensité, préhension et objet éternel (ingression). Le crible permet de penser une composition singulière sans poser un chaos empirique qui aurait précédé le monde sous forme d’état initial. Ces dimensions ne sont pas les phases chronologiques d’une occasion actuelle.';
+   if(ps[1])ps[1].textContent='La préhension fournit un autre modèle que la clôture expressive de la monade. Dans la construction de Whitehead, une occasion se forme en préhendant des données ; après sa satisfaction, l’actualité achevée peut être objectivée pour d’autres. Le nexus est un ensemble lié d’actualités. Deleuze réélabore ce problème dans sa théorie de l’événement et du néo-baroque.';
+  }
+  whNote(c.querySelector('#a1-pli-depth-6')||local,'a0-whx-pli','Les quatre dimensions et la concrescence',[
+   'Reprenons le cas de la pyramide des cours de 1987. Ses rapports de parties et de durées éclairent l’extension ; ses qualités et variations d’intensité, la seconde dimension. Les devenirs singuliers ne sont cependant pas de simples intersections de séries : le problème de l’unification introduit la préhension. Le fait que la pyramide demeure reconnaissable conduit enfin à demander comment une détermination entre dans plusieurs événements.',
+   'Le cours décrit aussi des objets qui se retrouvent d’une occurrence à l’autre, notamment un motif artistique. Chez Whitehead, une possibilité pure de détermination n’est pas créée au moment où apparaît une œuvre actuelle. Les exemples deleuziens éclairent sa propre reconstruction : ils ne permettent pas de ranger les quatre dimensions dans la succession donnée → préhension → satisfaction → objectivation. Les deux architectures répondent à des questions distinctes.',
+   'Le chapitre II et le chapitre VI ne doivent pas non plus être lus comme deux définitions interchangeables du sujet. Le point de vue de la variation du chapitre II reçoit le nom de superjet dans la lecture de Deleuze ; l’analyse whiteheadienne distingue le procès de constitution et l’actualité achevée. Ce détour permet de comprendre la transformation du vocabulaire et pas seulement de l’apprendre.'
+  ],[refs.course,refs.course28,refs.pr,refs.leib],['whSub','whPot','leib','event']);
+ }
+ if(r==='author-whitehead'){
+  for(const [k,dests] of [['event',['event']],['prehension',['leib','event']],['subject',['sim','subject']],['potential',['genesis','difference','immanence']],['world',['sim','time']],['deleuze',['pli','leib']]]){
+   const d=c.querySelector('#a0-wh-deep-'+k);if(d){const wrap=document.createElement('div');wrap.className='bodytext';wrap.innerHTML=whLinks(dests);d.append(wrap)}
+  }
+  // Existing documentary titles and 20 reciprocal anchors remain exactly where they were.
+ }
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -1081,7 +1256,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);categorize(c);setToc();decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -1115,7 +1290,7 @@ function definition(name,context=''){
  const r=getConceptRecord(name);
  if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
- const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:''].filter(Boolean).find(k=>r.regimes[k]);
+ const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
  const localDef=p==='work-bergson'?bergsonLocalGloss.get(name):'';
  const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
@@ -1137,6 +1312,7 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0WhDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0WhSummary,route:a.a0WhDest,target:a.a0WhFocus});return}
  if('a0LocalTerm'in a){definition(a.a0LocalTerm);return}
  if('a0MapAll'in a){const ds=[...main().querySelectorAll('#a0-map-shell details.a1kant-extra')],open=ds.some(d=>!d.open);ds.forEach(d=>d.open=open);b.setAttribute('aria-expanded',String(open));b.textContent=open?'Replier les six volets':'Ouvrir les six volets';savePosition();return}
  if('a0Nav'in a){closeDialog();navigate(a.a0Nav);return}
@@ -1217,7 +1393,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.1',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.2',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();

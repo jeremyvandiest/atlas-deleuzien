@@ -4,12 +4,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.1');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.2');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
   const paths=[...new Set([...index,...records.map(r=>r.page),...Object.keys(PAGE_HANDLERS).filter(k=>k.startsWith('transversal-')),...['Durée','Différence','Individuation'].map(s=>'concept/'+encodeURIComponent(s))])];
-  const failures=[];
+  const failures=[],whLinks=[],whDestinations={},whNotes=[];
   for(const route of paths){try{
    history.replaceState(null,'','#/'+route);render();
    const root=document.querySelector('.a0-app'),s=document.querySelector('#a0-content'),issues=[];
@@ -25,12 +25,16 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(expected!==actual)issues.push('tables '+expected+'/'+actual);
    }
    if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==3+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
+   whDestinations[route]=[...s.querySelectorAll('[id]')].map(n=>n.id);
+   for(const b of s.querySelectorAll('[data-a0-wh-dest]'))whLinks.push([route,b.dataset.a0WhDest,b.dataset.a0WhFocus]);
+   for(const d of s.querySelectorAll('[data-wh-comparison]'))whNotes.push([route,d.id]);
    if(issues.length)failures.push({route,issues});
   }catch(e){failures.push({route,issues:[e.message]})}}
   history.replaceState(null,'','#/atlas1');render();
-  return {paths:paths.length,failures};
+  for(const [from,to,id] of whLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing reciprocal target '+to+' #'+id]});
+  return {paths:paths.length,failures,whLinks:whLinks.length,whNotes};
  });
  await page.waitForTimeout(300);
- assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.deepEqual(errors,[]);
- console.log('Atlas 1 V11 integrated DOM route matrix:',report.paths,'routes, table counts, anchors and mobile width OK');
+ assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.equal(report.whNotes.length,9);assert.ok(report.whLinks>=30);assert.deepEqual(errors,[]);
+ console.log('Atlas 1 V11 integrated DOM route matrix:',report.paths,'routes, table counts, anchors and mobile width OK; reciprocal links',report.whLinks,'notes',report.whNotes.length);
 }finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
