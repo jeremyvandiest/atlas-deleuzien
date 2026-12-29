@@ -990,13 +990,13 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.match(await page.locator('.a0-destination').innerText(),/Dans ce dossier/);
   await page.locator('[data-a0-confirm-route]').click();
   await page.waitForFunction(()=>document.activeElement?.id==='a0-mu-axes');
-  for(const [sel,term,reg] of [['#a0-mu-bergson','Multiplicité qualitative',/Bergson/],['#a0-mu-riemann','Métrique',/Riemann/],['#a0-mu-dr','Virtualité',/Différence/],['#a0-mu-rhizome','Multiplicité',/Rhizome/],['#a0-mu-axes','Contenu',/Postulats/]]){
-   const b=page.locator(sel+' [data-mu-stage] [data-a0-local-term="'+(term==='Virtualité'?'Virtuel':term)+'"]');await b.click();
+  for(const [sel,term,reg] of [['#a0-mu-bergson','Multiplicité qualitative',/Bergson/i],['#a0-mu-riemann','Métrique',/Riemann/i],['#a0-mu-dr','Virtuel',/Différence/i],['#a0-mu-rhizome','Multiplicité',/Rhizome/i],['#a0-mu-axes','Contenu',/Postulats/i]]){
+   const b=page.locator(sel+' [data-mu-stage] [data-a0-local-term="'+term+'"]');await b.click();
    assert.match(await page.locator('.a0-context-label').innerText(),reg);await page.locator('[data-a0-close-dialog]').click();
   }
   await page.locator('#a0-mu-deep-9>summary').click();
   for(const [width,height,mode] of [[390,844,'block'],[844,390,'table']]){
-   await page.setViewportSize({width,height});assert.equal(await page.locator('#a0-mu-deep-9 table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+   await page.setViewportSize({width,height});assert.equal(await page.locator('#a0-mu-deep-9 table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.locator('#a0-mu-deep-9 table').scrollIntoViewIfNeeded();await page.screenshot({path:'atlas1-multiplicites-'+width+'.png'});
   }
   await page.setViewportSize({width:390,height:844});
   await page.locator('#a0-mu-axes [data-a0-mu-focus="a0-mu-x-mp-axes"]').click();
