@@ -1,0 +1,35 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
+(async()=>{const browser=await chromium.launch();try{
+ const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0');
+ const report=await page.evaluate(()=>{
+  const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
+  const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
+  const paths=[...new Set([...index,...records.map(r=>r.page),...Object.keys(PAGE_HANDLERS).filter(k=>k.startsWith('transversal-')),...['Durée','Différence','Individuation'].map(s=>'concept/'+encodeURIComponent(s))])];
+  const failures=[];
+  for(const route of paths){try{
+   history.replaceState(null,'','#/'+route);render();
+   const root=document.querySelector('.a0-app'),s=document.querySelector('#a0-content'),issues=[];
+   if(!root||!s||!s.textContent.trim())issues.push('missing reader');
+   if(document.documentElement.scrollWidth>innerWidth+2)issues.push('overflow '+document.documentElement.scrollWidth);
+   const broken=[...s.querySelectorAll('[data-a1-anchor],[data-a0-jump]')].map(n=>n.dataset.a1Anchor||n.dataset.a0Jump).filter(x=>!document.getElementById(x));
+   if(broken.length)issues.push('anchors '+broken.join(','));
+   // Only the validated Bergsonisme has been rewritten; compare table counts
+   // of the other actual reader DOMs to their independent source renderer.
+   if(!index.includes(route)&&route!=='work-bergson'){
+    const original=document.createElement('template');original.innerHTML=ATLAS1_V11.sourceMain(route);
+    const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
+    if(expected!==actual)issues.push('tables '+expected+'/'+actual);
+   }
+   if(issues.length)failures.push({route,issues});
+  }catch(e){failures.push({route,issues:[e.message]})}}
+  history.replaceState(null,'','#/atlas1');render();
+  return {paths:paths.length,failures};
+ });
+ await page.waitForTimeout(300);
+ assert.ok(report.paths>=163);assert.deepEqual(report.failures,[]);assert.deepEqual(errors,[]);
+ console.log('Atlas 1 V11 integrated DOM route matrix:',report.paths,'routes, table counts, anchors and mobile width OK');
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exit(1)});
