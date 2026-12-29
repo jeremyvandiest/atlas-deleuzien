@@ -4,12 +4,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.17');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.18');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
   const paths=[...new Set([...index,...records.map(r=>r.page),...Object.keys(PAGE_HANDLERS).filter(k=>k.startsWith('transversal-')),...['Durée','Différence','Individuation'].map(s=>'concept/'+encodeURIComponent(s))])];
-  const failures=[],whLinks=[],whDestinations={},whNotes=[],peirceLinks=[],peirceNotes=[],riemannLinks=[],riemannNotes=[],lautmanLinks=[],lautmanNotes=[],maimonLinks=[],maimonNotes=[],tgLinks=[],tgSides=[],tgNotes=[],tgAnnexes={},teLinks=[],teNotes=[],teSides=[],teAnnexes={},teStages={},teTermButtons={},oiLinks=[],oiNotes=[],oiAnnexes={},oiStages={},oiTerms={},loLinks=[],loNotes=[],loAnnexes={},loStages={},loTerms={},caLinks=[],caNotes=[],caAnnexes={},caStages={},caTerms={},hiLinks=[],hiNotes=[],hiAnnexes={},hiStages={},hiTerms={};
+  const failures=[],whLinks=[],whDestinations={},whNotes=[],peirceLinks=[],peirceNotes=[],riemannLinks=[],riemannNotes=[],lautmanLinks=[],lautmanNotes=[],maimonLinks=[],maimonNotes=[],tgLinks=[],tgSides=[],tgNotes=[],tgAnnexes={},teLinks=[],teNotes=[],teSides=[],teAnnexes={},teStages={},teTermButtons={},oiLinks=[],oiNotes=[],oiAnnexes={},oiStages={},oiTerms={},loLinks=[],loNotes=[],loAnnexes={},loStages={},loTerms={},caLinks=[],caNotes=[],caAnnexes={},caStages={},caTerms={},hiLinks=[],hiNotes=[],hiAnnexes={},hiStages={},hiTerms={},suLinks=[],suNotes=[],suAnnexes={},suStages={},suTerms={};
   for(const route of paths){try{
    history.replaceState(null,'','#/'+route);render();
    const root=document.querySelector('.a0-app'),s=document.querySelector('#a0-content'),issues=[];
@@ -22,7 +22,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(!index.includes(route)&&!['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon'].includes(route)){
     const original=document.createElement('template');original.innerHTML=ATLAS1_V11.sourceMain(route);
     const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
-    if(expected+(route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:0)!==actual)issues.push('tables '+expected+'/'+actual);
+    if(expected+(route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:0)!==actual)issues.push('tables '+expected+'/'+actual);
    }
    if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==11+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    if(route==='author-peirce'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Peirce source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==13+src.content.querySelectorAll('table').length)issues.push('Peirce table count');const rows=[...s.querySelectorAll('#a0-peirce-deep-classes tbody th')].map(n=>n.textContent.trim());const expected=[];for(let a=1;a<=3;a++)for(let b=1;b<=a;b++)for(let c=1;c<=b;c++)expected.push(''+a+b+c);if(rows.join(',')!==expected.join(','))issues.push('Peirce class constraints '+rows.join(','));const lateRows=[...(s.querySelectorAll('#a0-peirce-deep-late-classes table')[1]?.querySelectorAll('tbody th')||[])].map(n=>n.textContent.trim());const expectedLate=[];const count=(prefix,last)=>{if(prefix.length===6){expectedLate.push(prefix);return}for(let i=1;i<=last;i++)count(prefix+i,i)};count('',3);if(lateRows.join(',')!==expectedLate.join(',')||lateRows.length!==28)issues.push('Peirce late class constraints '+lateRows.join(','));if(s.querySelectorAll('#a0-peirce-chapters [data-a0-course-target]').length!==11)issues.push('Peirce course count');}
@@ -86,6 +86,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if([...s.querySelectorAll('.route-stage .stage-no')].map(n=>n.textContent).join(',')!=='1,2,3,4,5,6,7,8,9')issues.push('HI stage numbering');
     if(!annex?.querySelector('#a0-te-history')||!s.querySelector('#a0-hi-marx #a0-ca-side-history'))issues.push('missing V11.13 or V11.16 links');
    }
+   if(route==='route-subject'){
+    const annex=s.querySelector('#a0-tg-annexes');if(!annex)issues.push('missing SU annex');else{suAnnexes[route]=annex.querySelectorAll('.a0-annex-item').length;for(const b of root.querySelectorAll('#a0-toc [data-a0-jump]'))if(annex.querySelector('#'+CSS.escape(b.dataset.a0Jump)))issues.push('SU annex in sommaire '+b.dataset.a0Jump)}
+    const n=s.querySelectorAll('[data-su-stage]').length;suStages[route]=n;suTerms[route]=s.querySelectorAll('[data-su-stage] [data-a0-context-regime]').length;
+    if(n!==10||s.querySelectorAll('#a0-su-map-fold tbody tr').length!==10||s.querySelectorAll('[id^=a0-su-exercise-]').length!==10)issues.push('SU stage/map/exercise counts');
+    if([...s.querySelectorAll('.route-stage .stage-no')].map(n=>n.textContent).join(',')!=='1,2,3,4,5,6,7,8,9,10')issues.push('SU numbering');
+    if(!annex?.querySelector('#a0-tg-subject')||!annex?.querySelector('#a0-hi-side-subject')||!s.querySelector('#a0-su-mp #a0-ca-side-subject')||!s.querySelector('#a0-section-5 #a0-whx-route-subject'))issues.push('missing prior subject anchors');
+   }
+   for(const b of s.querySelectorAll('[data-a0-su-dest]'))suLinks.push([route,b.dataset.a0SuDest,b.dataset.a0SuFocus]);
+   for(const d of s.querySelectorAll('[data-su-note]'))suNotes.push([route,d.id]);
    for(const b of s.querySelectorAll('[data-a0-hi-dest]'))hiLinks.push([route,b.dataset.a0HiDest,b.dataset.a0HiFocus]);
    for(const d of s.querySelectorAll('[data-hi-note]'))hiNotes.push([route,d.id]);
    for(const b of s.querySelectorAll('[data-a0-tg-dest]'))tgLinks.push([route,b.dataset.a0TgDest,b.dataset.a0TgFocus]);
@@ -116,9 +125,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   for(const [from,to,id] of loLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing LO target '+to+' #'+id]});
   for(const [from,to,id] of caLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing CA target '+to+' #'+id]});
   for(const [from,to,id] of hiLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing HI target '+to+' #'+id]});
-  return {paths:paths.length,failures,hiLinks:hiLinks.length,hiNotes,hiAnnexes,hiStages,hiTerms,caLinks:caLinks.length,caNotes,caAnnexes,caStages,caTerms,loLinks:loLinks.length,loNotes,loAnnexes,loStages,loTerms,oiLinks:oiLinks.length,oiNotes,oiAnnexes,oiStages,oiTerms,teLinks:teLinks.length,teNotes,teSides,teAnnexes,teStages,teTermButtons,whLinks:whLinks.length,whNotes,peirceLinks:peirceLinks.length,peirceNotes,riemannLinks:riemannLinks.length,riemannNotes,lautmanLinks:lautmanLinks.length,lautmanNotes,maimonLinks:maimonLinks.length,maimonNotes,tgLinks:tgLinks.length,tgNotes,tgSides,tgAnnexes};
+  for(const [from,to,id] of suLinks)if(!whDestinations[to]?.includes(id))failures.push({route:from,issues:['missing SU target '+to+' #'+id]});
+  return {paths:paths.length,failures,suLinks:suLinks.length,suNotes,suAnnexes,suStages,suTerms,hiLinks:hiLinks.length,hiNotes,hiAnnexes,hiStages,hiTerms,caLinks:caLinks.length,caNotes,caAnnexes,caStages,caTerms,loLinks:loLinks.length,loNotes,loAnnexes,loStages,loTerms,oiLinks:oiLinks.length,oiNotes,oiAnnexes,oiStages,oiTerms,teLinks:teLinks.length,teNotes,teSides,teAnnexes,teStages,teTermButtons,whLinks:whLinks.length,whNotes,peirceLinks:peirceLinks.length,peirceNotes,riemannLinks:riemannLinks.length,riemannNotes,lautmanLinks:lautmanLinks.length,lautmanNotes,maimonLinks:maimonLinks.length,maimonNotes,tgLinks:tgLinks.length,tgNotes,tgSides,tgAnnexes};
  });
  await page.waitForTimeout(300);
+ console.log("V11.18 SU",JSON.stringify({links:report.suLinks,notes:report.suNotes,annexes:report.suAnnexes,stages:report.suStages,terms:report.suTerms,failures:report.failures}));
+ assert.deepEqual(report.suStages,{'route-subject':10});assert.equal(report.suLinks,114);assert.equal(report.suNotes.length,16);assert.deepEqual(report.suTerms,{'route-subject':60});assert.deepEqual(report.suAnnexes,{'route-subject':189});
  console.log("V11.17 HI",JSON.stringify({links:report.hiLinks,notes:report.hiNotes,annexes:report.hiAnnexes,stages:report.hiStages,terms:report.hiTerms,failures:report.failures}));
  assert.equal(report.hiNotes.length,22);assert.equal(report.hiLinks,144);assert.deepEqual(report.hiStages,{'route-history-becoming':9});assert.deepEqual(report.hiTerms,{'route-history-becoming':64});assert.deepEqual(report.hiAnnexes,{'route-history-becoming':140});
  console.log("V11.16 CA",JSON.stringify({links:report.caLinks,notes:report.caNotes,annexes:report.caAnnexes,stages:report.caStages,terms:report.caTerms,failures:report.failures}));

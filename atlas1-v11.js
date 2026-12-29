@@ -4056,6 +4056,869 @@ function installHi(c,r){
  if(r==='route-image-thought')add('#a0-section-4 .stage-card','a0-hi-side-image','L’intempestif dans la transformation de la pensée',['Nietzsche examine dans la deuxième Inactuelle ce que la culture historique rend possible ou empêche ; penser contre les évidences de son temps n’est pas penser sans conditions. Chez Deleuze, la critique de l’image de la pensée pose un problème génétique de rencontre, de signe et de création. La géophilosophie permet de relier ces deux gestes sans les assimiler : l’histoire de leurs conditions n’épuise pas l’acte de pensée.'],['ni','dr','qlp'],['route','niet','goe','actual'],[['Intempestif',hiNI],['Temps stratigraphique',hiQ]]);
 }
 
+/* V11.18 — Sujet, impersonnel et préindividuel. */
+const suStages=[
+ {
+  "id": "a0-section-2",
+  "title": "Hume — Comment un esprit devient-il capable d’attendre et d’agir ?",
+  "summary": "Partir des perceptions et des principes qui constituent des habitudes, des croyances et une conduite.",
+  "acquis": "Le sujet n’est pas posé avant les relations qui lui donnent consistance.",
+  "reg": "Empirisme et subjectivité",
+  "refs": [
+   "hume",
+   "es"
+  ],
+  "body": [
+   "Au montage, on alterne plusieurs fois le regard d’un personnage et le bruit d’une porte. Au prochain bruit, le spectateur attend le regard avant même qu’il apparaisse. Aucun plan isolé ne contenait cette attente. Une disposition nouvelle s’est constituée dans la succession des perceptions. Hume permet de demander ce qui s’ajoute à une impression présente pour que nous croyions à ce qui n’est pas donné.",
+   "Dans le Traité de la nature humaine, les impressions et les idées ne sont pas des états appartenant d’emblée à un moi substantiel dont nous posséderions l’impression. Ressemblance, contiguïté et causalité expliquent différentes relations associatives. La répétition de conjonctions ne révèle pas une nécessité cachée entre les choses : elle forme une détermination de l’esprit à passer de l’apparition d’un événement à l’idée vive d’un autre. La croyance n’est donc pas une déduction qui rendrait l’avenir nécessaire. L’habitude nous rend capables de dépasser ce qui est actuellement perçu.",
+   "Dans sa discussion de l’identité personnelle, Hume ne trouve pas d’impression constante et identique du moi à travers toutes les expériences. Il étudie les relations entre perceptions et le rôle de la mémoire, de la ressemblance et de la causalité dans l’attribution d’une identité. L’appendice du Traité reconnaît une difficulté dans l’explication de leur unité : ne faisons pas de la théorie du faisceau une solution définitive que Hume lui-même aurait tenue pour achevée.",
+   "Dans Empirisme et subjectivité (1953), Deleuze déplace l’accent vers la constitution pratique du sujet dans le donné : les principes d’association et ceux de la passion font de l’esprit un système de tendances, de croyances et d’inventions. Par exemple, la justice ne résulte pas d’une sympathie universelle déjà donnée ; des conventions composent des intérêts partiels. Cette reconstruction ne signifie pas que Hume serait déjà le penseur des singularités impersonnelles de 1969. Une autre question se pose : qu’est-ce qui autorise à rapporter les représentations à un même sujet et à un même objet ? C’est le problème que Kant va transformer."
+  ],
+  "terms": [
+   [
+    "Sujet",
+    "Chez Deleuze lecteur de Hume, résultat de principes qui structurent le donné et permettent de croire et d’inventer."
+   ],
+   [
+    "Habitude",
+    "Disposition formée par la répétition ; passage à une attente qui n’est pas contenue dans une seule impression."
+   ],
+   [
+    "Croyance",
+    "Manière plus vive de concevoir une idée, liée ici à l’expérience et à l’habitude, non démonstration nécessaire."
+   ],
+   [
+    "Association",
+    "Principes reliant les perceptions et idées selon des relations telles que ressemblance, contiguïté et causalité."
+   ],
+   [
+    "Identité personnelle",
+    "Attribution d’une continuité à des perceptions reliées ; Hume ne découvre pas une impression constante du moi."
+   ],
+   [
+    "Convention",
+    "Coordination de conduites et d’intérêts dans une pratique commune, sans supposer un contrat explicite fondateur."
+   ]
+  ],
+  "detail": "De la perception à la conduite",
+  "rows": [
+   [
+    "Donné",
+    "Perceptions et idées ; aucun moi substantiel n’est inféré de leur seule présence."
+   ],
+   [
+    "Association",
+    "Relie des éléments distincts, sans les rendre identiques."
+   ],
+   [
+    "Habitude et croyance",
+    "Produisent le passage vers ce qui n’est pas actuellement donné."
+   ],
+   [
+    "Passions et convention",
+    "Constituent des fins et des moyens de vivre ensemble."
+   ],
+   [
+    "Identité personnelle",
+    "Problème de l’unité attribuée, dont l’appendice du Traité maintient une difficulté."
+   ]
+  ],
+  "q": "Pourquoi la répétition de deux plans n’établit-elle pas la nécessité de leur succession ?",
+  "a": "Elle produit une attente dans le spectateur ; ce changement de disposition n’est pas une preuve logique que le prochain montage ne pourra pas être différent. L’effet dans le sujet doit être distingué de la relation nécessaire prétendue entre les événements.",
+  "links": [
+   "hume",
+   "kant",
+   "time",
+   "law",
+   "genesis"
+  ]
+ },
+ {
+  "id": "a0-su-kant",
+  "title": "Kant — Qu’est-ce qui rend possible une expérience commune à mes représentations ?",
+  "summary": "Distinguer le moi empirique de l’unité transcendantale de l’aperception.",
+  "acquis": "Le Je pense est une condition formelle de synthèse, non la découverte d’une âme comme chose.",
+  "reg": "Kant · Critique de la raison pure",
+  "refs": [
+   "kant"
+  ],
+  "body": [
+   "Vous filmez un objet sous plusieurs angles. Reconnaître tous ces plans comme ceux d’un même objet suppose davantage que leur succession. Il faut que le divers puisse être combiné selon des règles. L’exemple aide à comprendre pourquoi Kant ne demande pas seulement comment une attente se forme mais comment une connaissance objective est possible.",
+   "La Déduction transcendantale de la Critique de la raison pure (édition B, §§15–20) distingue le divers donné dans l’intuition sensible et sa liaison. Les représentations doivent pouvoir appartenir à une seule conscience de soi. L’unité originaire de l’aperception n’est pas une représentation supplémentaire à côté des autres ; elle désigne la possibilité de les combiner dans une conscience. La diversité des impressions n’est pas niée, elle doit pouvoir recevoir une unité. La synthèse selon des règles permet de distinguer l’ordre subjectif des perceptions de ce qui vaut pour l’objet.",
+   "Il faut alors distinguer le moi que j’observe dans le sens interne (mes états dans le temps) du sujet de l’acte de liaison. Je ne peux pas transformer la fonction du Je pense en intuition d’une substance simple et immortelle. C’est précisément l’une des illusions que Kant analyse dans les Paralogismes. La fonction transcendantale ne constitue donc ni un ego psychologique tout-puissant ni un individu déjà décrit par ses traits biographiques.",
+   "Hume et Kant ne répondent pas à la même question : le premier étudie entre autres la formation effective de croyances et de conduites, le second leur prétention à une connaissance objective. La critique de Deleuze ne concerne pas seulement l’existence d’un moi : elle porte sur le fait de faire de l’unité du sujet la condition de synthèse. Peut-on rendre compte du sens d’une expérience sans présupposer une personne qui la contient ? La phénoménologie va déplacer cette interrogation vers le rapport intentionnel au monde."
+  ],
+  "terms": [
+   [
+    "Aperception",
+    "Conscience de soi dans laquelle les représentations doivent pouvoir être réunies ; son unité originaire rend possible la synthèse."
+   ],
+   [
+    "Je pense",
+    "Fonction formelle d’accompagnement possible des représentations, non description d’une âme."
+   ],
+   [
+    "Moi empirique",
+    "Soi tel qu’il apparaît dans le sens interne, déterminé dans le temps."
+   ],
+   [
+    "Sujet transcendantal",
+    "Pôle formel de l’unité qui rend possible une expérience objective ; il n’est pas connu comme objet en soi."
+   ],
+   [
+    "Synthèse",
+    "Acte de liaison du divers selon des conditions qui permettent une unité."
+   ],
+   [
+    "Paralogisme",
+    "Raisonnement qui traite illicitement la fonction du sujet pensant comme connaissance d’une substance."
+   ]
+  ],
+  "detail": "Les trois niveaux à ne pas confondre",
+  "rows": [
+   [
+    "Sens interne",
+    "Le moi empirique apparaît à travers des états temporels."
+   ],
+   [
+    "Unité de l’aperception",
+    "Condition de possibilité de rapporter le divers à une conscience."
+   ],
+   [
+    "Objet de l’expérience",
+    "Le divers est déterminé selon des règles, non simplement associé."
+   ],
+   [
+    "Paralogismes",
+    "Interdisent de conclure de la fonction logique à une substance connaissable."
+   ],
+   [
+    "Genèse chez Deleuze",
+    "Interroge ensuite la constitution de ce qui est posé comme condition."
+   ]
+  ],
+  "q": "Le Je pense prouve-t-il que je dispose d’une connaissance de mon âme comme chose indépendante du corps ?",
+  "a": "Non. La possibilité de rapporter les représentations à une conscience ne livre pas une intuition du sujet en lui-même. Kant refuse précisément cette inférence.",
+  "links": [
+   "kant",
+   "kantwork",
+   "hume",
+   "genesis",
+   "husserl"
+  ]
+ },
+ {
+  "id": "a0-section-3",
+  "title": "Husserl — Comment une chose garde-t-elle son sens à travers ses apparitions ?",
+  "summary": "Suivre l’intentionnalité, la réduction et la constitution du sens sans réduire la phénoménologie à une psychologie.",
+  "acquis": "La conscience est rapport à quelque chose ; le sens de l’objet ne se réduit pas aux vécus particuliers.",
+  "reg": "Husserl · Idées directrices I",
+  "refs": [
+   "hus"
+  ],
+  "body": [
+   "Quand un travelling révèle progressivement la face cachée d’un décor, le spectateur ne perçoit jamais toutes ses faces simultanément. Pourtant, il vise le même décor. Ce rapport à une chose à travers des apparitions partielles ouvre une question que la phénoménologie travaille avec précision : comment le monde se donne-t-il et prend-il sens dans l’expérience ?",
+   "L’intentionnalité ne désigne pas nécessairement une décision volontaire. Percevoir, se souvenir ou imaginer sont des manières différentes de se rapporter à quelque chose. L’épochè suspend la thèse naturelle de l’existence du monde afin d’étudier ces modes de donation ; elle ne conclut pas à l’inexistence du monde. La réduction ouvre ainsi un domaine d’analyse des corrélations entre actes, apparitions et sens.",
+   "Dans Idées I, la distinction noèse–noème permet de décrire le vécu intentionnel et ce qui est visé selon son mode de donation. Le noème n’est ni une simple image enfermée dans une tête ni un deuxième objet matériel à côté de la chose ; son statut exact fait l’objet de divergences interprétatives. Les profils perçus s’inscrivent dans des horizons d’apparitions possibles. L’unité de sens se constitue à travers cette multiplicité. La phénoménologie génétique de Husserl examine aussi les synthèses passives, les habitudes et la temporalité ; il serait injuste de faire de toute constitution un acte délibéré d’un ego.",
+   "Dans la perspective transcendantale de Husserl, l’ego et la vie intentionnelle restent toutefois déterminants pour l’enquête sur la constitution. Sartre contestera la nécessité d’un ego immanent à la conscience. Deleuze reprendra le problème du sens, mais ne voudra pas que les singularités dont il dépend soient déjà rapportées à la forme d’une conscience constituante. La critique deleuzienne est un déplacement philosophique, non une description exhaustive de la phénoménologie."
+  ],
+  "terms": [
+   [
+    "Intentionnalité",
+    "Structure du vécu par laquelle il se rapporte à quelque chose, indépendamment d’un projet volontaire."
+   ],
+   [
+    "Épochè",
+    "Suspension de l’adhésion spontanée à la thèse du monde pour en analyser les modes de donation."
+   ],
+   [
+    "Réduction phénoménologique",
+    "Conversion de l’enquête vers les corrélations constitutives de l’expérience, sans négation du monde."
+   ],
+   [
+    "Noèse",
+    "Dimension actantielle du vécu intentionnel."
+   ],
+   [
+    "Noème",
+    "Corrélat intentionnel, l’objet tel qu’il est visé selon son sens et mode de donation ; interprétation discutée."
+   ],
+   [
+    "Horizon",
+    "Ensemble ouvert de possibilités d’apparition et de détermination impliquées dans une expérience."
+   ],
+   [
+    "Ego transcendantal",
+    "Pôle de la vie intentionnelle dans le projet de constitution transcendantale, distinct du moi mondain."
+   ]
+  ],
+  "detail": "Une analyse de l’apparition",
+  "rows": [
+   [
+    "Épochè",
+    "Suspend l’attitude naturelle, pas l’existence de la chose."
+   ],
+   [
+    "Noèse",
+    "Percevoir, imaginer ou se rappeler : des actes différents."
+   ],
+   [
+    "Noème",
+    "Ce qui est visé tel que visé, sans le confondre avec l’acte."
+   ],
+   [
+    "Horizon et synthèse",
+    "Articulent les profils et les possibilités non données actuellement."
+   ],
+   [
+    "Genèse passive",
+    "Interroge la temporalité et les habitudes sans supposer une décision à chaque moment."
+   ]
+  ],
+  "q": "Si je tourne autour d’un décor, la réduction demande-t-elle de croire que le décor n’existe pas ?",
+  "a": "Non. Elle suspend la prise de position spontanée sur son existence pour analyser comment il apparaît selon ses profils, horizons et modes de donation. Il ne s’agit pas de remplacer le décor par une image mentale.",
+  "links": [
+   "husserl",
+   "sartre",
+   "phenom",
+   "sense"
+  ]
+ },
+ {
+  "id": "a0-section-4",
+  "title": "Sartre — Peut-il y avoir conscience sans Ego constituant ?",
+  "summary": "Distinguer conscience préréflexive, réflexion et Ego transcendant.",
+  "acquis": "Une expérience peut être consciente sans que le moi soit son objet ou son principe intérieur.",
+  "reg": "Sartre · La Transcendance de l’Ego",
+  "refs": [
+   "sartre"
+  ],
+  "body": [
+   "Imaginons un opérateur absorbé par un cadrage difficile. Il suit une lumière, ajuste son geste et anticipe un mouvement. Il n’a pas besoin de se représenter à chaque seconde comme un individu qui fait un cadrage. Lorsqu’il revient sur cette situation, il peut l’attribuer à son moi et raconter ce qu’il a fait. Sartre distingue ces deux régimes, sans faire du premier une action totalement inconsciente.",
+   "Dans La Transcendance de l’Ego (1936–1937), Sartre critique l’idée d’un Ego qui habiterait chacun des actes de conscience et les unifierait de l’intérieur. La conscience préréflexive vise quelque chose et est de manière non positionnelle conscience d’elle-même : elle n’a pas besoin d’opérer une réflexion sur elle pour être vécue. Cela ne veut pas dire qu’elle soit une chose dans laquelle aucun point de vue n’existe.",
+   "La réflexion prend le vécu pour objet ; l’Ego apparaît comme unité transcendante d’états, d’actions et de qualités, située du côté de ce qui est constitué. Il ne faut pas transformer le terme transcendant en une entité surnaturelle : il indique que l’Ego n’est pas un contenu interne qui produirait tous les actes de conscience. Cette thèse laisse subsister l’exigence d’une unité de la conscience, notamment temporelle et intentionnelle.",
+   "Deleuze reconnaît dans ce déplacement une ressource majeure pour penser un champ transcendantal sans personne préalable. Mais dans Logique du sens, il ne veut pas le définir par une conscience, même désubjectivée : il cherche des singularités et processus dont la conscience et les individus dépendent. Sartre retire l’Ego du champ de conscience ; Deleuze transforme le statut du champ. Pour comprendre comment une réalité individuée peut naître d’une réalité qui ne l’est pas encore de cette manière, Simondon fournit une autre voie."
+  ],
+  "terms": [
+   [
+    "Conscience préréflexive",
+    "Conscience intentionnelle qui ne se prend pas elle-même pour objet, sans être inconsciente."
+   ],
+   [
+    "Conscience non positionnelle",
+    "Présence à soi de la conscience qui vise un objet autre qu’elle-même ; distincte d’une représentation explicite du moi."
+   ],
+   [
+    "Réflexion",
+    "Acte par lequel une conscience se rapporte à un vécu de conscience comme objet."
+   ],
+   [
+    "Ego transcendant",
+    "Unité constituée des états, actions et qualités, non centre immanent préalable des consciences."
+   ],
+   [
+    "Champ transcendantal",
+    "Champ de conscience non soumis à un Ego intérieur dans ce texte ; à distinguer du champ de singularités deleuzien."
+   ]
+  ],
+  "detail": "Le déplacement du statut de l’Ego",
+  "rows": [
+   [
+    "Vécu préréflexif",
+    "Conscience de quelque chose et conscience non positionnelle de soi."
+   ],
+   [
+    "Réflexion",
+    "Prend le vécu pour objet ; elle ne produit pas rétroactivement toute conscience."
+   ],
+   [
+    "Ego transcendant",
+    "Unité constituée que la conscience peut viser."
+   ],
+   [
+    "Limite pour Deleuze",
+    "Le retrait de l’Ego ne suffit pas à rendre compte de la genèse de la conscience elle-même."
+   ]
+  ],
+  "q": "Être absorbé dans un geste sans penser « je suis en train de le faire » signifie-t-il être inconscient ?",
+  "a": "Non. Chez Sartre, la conscience préréflexive est vécue et dirigée vers quelque chose sans poser le moi comme objet. La réflexion explicite constitue un autre rapport au vécu.",
+  "links": [
+   "sartre",
+   "husserl",
+   "lds",
+   "phenom"
+  ]
+ },
+ {
+  "id": "a0-section-5",
+  "title": "Simondon — L’individu ne doit pas servir à expliquer sa propre naissance",
+  "summary": "Comprendre métastabilité, transduction et relation individu–milieu, puis individuation psychique et collective.",
+  "acquis": "L’individuation résout partiellement une problématique ; une réalité préindividuelle subsiste.",
+  "reg": "Simondon · ontogenèse et individuation",
+  "refs": [
+   "sim"
+  ],
+  "body": [
+   "Imaginez une solution sursaturée qui peut cristalliser à partir d’un germe. Le germe n’est pas un plan miniature du cristal achevé : la croissance dépend des potentiels et conditions du milieu. Une nouvelle structure se propage à travers lui. Ce cas physique fournit à Simondon un modèle d’opération, non une preuve que les relations psychiques ou sociales obéissent exactement aux mêmes lois.",
+   "Simondon critique les explications substantialistes et hylémorphiques lorsqu’elles prennent l’individu constitué pour point de départ et cherchent un principe qui annoncerait sa forme. Il propose de partir d’un système préindividuel porteur de potentiels incompatibles ou non encore résolus. Métastable ne veut pas dire instable au sens d’un chaos qui se défait : un système peut subsister et contenir une énergie potentielle de transformation.",
+   "La transduction décrit une opération structurante qui se propage, chaque région déjà structurée fournissant une condition à la suivante. L’individuation résout une problématique par une prise de forme et produit ensemble un individu et un milieu associé. Elle n’épuise pas nécessairement la réalité préindividuelle. La relation n’est plus un simple lien ajouté après coup entre deux termes suffisants à eux-mêmes. Le vivant poursuit des individuations à travers ses échanges et son milieu ; il ne se confond donc pas avec le cristal achevé.",
+   "Dans le régime psychique et collectif, le sujet comprend l’individu et la charge préindividuelle qu’il porte. L’affectivité manifeste une problématique qui ne se résout pas intégralement dans un moi isolé ; le transindividuel concerne une individuation qui engage le collectif, et non une simple transmission d’informations entre individus déjà formés. Il ne s’agit pas de dissoudre la personne dans un groupe. Deleuze reprend la priorité de l’individuation et des singularités mais ne reproduit pas l’ontogenèse de Simondon mot pour mot. Dans Différence et répétition, les différences d’intensité, les synthèses passives et l’actualisation jouent des rôles propres."
+  ],
+  "terms": [
+   [
+    "Préindividuel",
+    "Réalité porteuse de potentiels qui ne s’expliquent pas par les propriétés de l’individu constitué."
+   ],
+   [
+    "Métastabilité",
+    "Régime d’équilibre relatif qui conserve des potentiels de transformation."
+   ],
+   [
+    "Transduction",
+    "Propagation d’une structuration dont chaque région fournit le principe opératoire à la suivante."
+   ],
+   [
+    "Individuation",
+    "Opération qui résout une problématique de manière partielle en produisant l’individu et son milieu."
+   ],
+   [
+    "Milieu associé",
+    "Milieu corrélatif de l’individuation, non simple environnement extérieur ajouté à un individu achevé."
+   ],
+   [
+    "Transindividuel",
+    "Dimension psychique et collective de l’individuation engageant des potentiels préindividuels, non addition de moi isolés."
+   ]
+  ],
+  "detail": "Une ontogenèse, plusieurs régimes",
+  "rows": [
+   [
+    "Préindividuel",
+    "Les potentiels sont réels sans être déjà un individu miniature."
+   ],
+   [
+    "Individuation physique",
+    "Prise de forme et structuration d’un milieu ; le cristal fournit un modèle limité."
+   ],
+   [
+    "Individuation vitale",
+    "Le vivant maintient et reprend une problématique d’individuation."
+   ],
+   [
+    "Sujet psychique",
+    "L’individu et la charge préindividuelle qui reste en lui."
+   ],
+   [
+    "Transindividuel",
+    "Le collectif participe à la résolution de problématiques qui dépassent l’individu constitué."
+   ],
+   [
+    "Écart deleuzien",
+    "Intensité, Idée et singularités ont des fonctions propres ; ne pas assimiler transduction et synthèse passive."
+   ]
+  ],
+  "q": "Un collectif préexiste-t-il comme somme de personnes dont les relations seraient déjà déterminées ?",
+  "a": "Non. Chez Simondon, on peut examiner comment des relations nouvelles organisent une individuation psychique et collective à partir de potentiels qui excèdent les personnes déjà constituées. Cela ne nie pas leur existence préalable.",
+  "links": [
+   "simondon",
+   "dr",
+   "lds",
+   "whitehead",
+   "genesis"
+  ]
+ },
+ {
+  "id": "a0-section-6",
+  "title": "Différence et répétition — Les synthèses ne présupposent pas toutes un sujet actif",
+  "summary": "Relier synthèses passives, moi larvaires, Je fêlé et individuation intensive.",
+  "acquis": "La genèse du sujet n’est pas une simple psychologie de l’apprentissage : elle engage le temps et l’intensité.",
+  "reg": "Différence et répétition",
+  "refs": [
+   "dr"
+  ],
+  "body": [
+   "Au début d’une séquence, plusieurs pulsations sonores séparées deviennent pour nous un rythme. Nous n’avons pas besoin de compter consciemment toutes les impulsions. Leur contraction produit un présent vécu et une attente. L’exemple reprend la difficulté de Hume, mais Différence et répétition lui donne une portée nouvelle : la capacité même d’un sujet à reconnaître et à agir dépend de synthèses qu’il ne commande pas toutes.",
+   "Au chapitre II, la première synthèse passive du temps contracte des instants indépendants en présent vivant. Deleuze étend cette opération au-delà de la seule perception volontaire : corps, habitudes et besoins comportent des contractions. Les moi larvaires désignent ces foyers locaux de synthèse, et non de petites personnes cachées dans les organes. Cela ne constitue pas un résultat empirique de neurobiologie : c’est une construction philosophique sur les conditions de formation des unités.",
+   "L’habitude ne suffit cependant pas à expliquer le temps. La deuxième synthèse (mémoire) concerne le passé pur qui rend possible le passage du présent ; elle reprend Bergson selon l’économie du livre. La troisième synthèse, liée à la forme pure et vide du temps, fracture l’identité du Je et redistribue les rapports entre passé et avenir. Le Je fêlé et le moi passif mettent en question l’identité du sujet comme fondement. Ils ne sont pas des diagnostics médicaux.",
+   "Aux chapitres IV et V, l’Idée comme multiplicité de rapports différentiels et singularités est virtuelle, tandis que les différences d’intensité et les dynamismes spatio-temporels conditionnent l’individuation et l’actualisation. L’individu ne se laisse pas déduire d’une essence générale ni d’un modèle préformé. Dans ce contexte, les sujets larvaires sont capables de supporter des dynamismes auxquels le sujet constitué ne pourrait pas servir de condition. L’argument n’est pas que tout sujet se réduit à une contraction temporelle : plusieurs régimes de genèse doivent rester distincts. Logique du sens va interroger plus précisément la constitution de l’individu et de la personne à partir des événements singuliers."
+  ],
+  "terms": [
+   [
+    "Synthèse passive",
+    "Contraction ou synthèse qui ne dépend pas de l’activité volontaire d’un sujet déjà constitué."
+   ],
+   [
+    "Présent vivant",
+    "Présent produit par contraction d’instants, qui organise attente et rétention."
+   ],
+   [
+    "Moi larvaire",
+    "Foyer local de synthèses ou de dynamismes ; pas une personne miniature."
+   ],
+   [
+    "Je fêlé",
+    "Identité du Je mise en question par la forme du temps qui affecte le moi passif."
+   ],
+   [
+    "Sujet larvaire",
+    "Support des dynamismes d’individuation dans le chapitre V, non sujet conscient adulte."
+   ],
+   [
+    "Intensité",
+    "Différence impliquée dans les processus d’individuation qui conditionnent l’actualisation."
+   ],
+   [
+    "Individuation",
+    "Processus intensif qui conditionne l’actualisation et les formes constituées, distinct de la détermination virtuelle de l’Idée."
+   ]
+  ],
+  "detail": "Temps, sujet et actualisation",
+  "rows": [
+   [
+    "Première synthèse",
+    "Contraction et présent vivant ; les habitudes forment des unités locales."
+   ],
+   [
+    "Deuxième synthèse",
+    "Passé pur comme condition du passage des présents, non stockage de souvenirs."
+   ],
+   [
+    "Troisième synthèse",
+    "Forme du temps et fêlure du Je ; ne pas la réduire à l’oubli."
+   ],
+   [
+    "Idée virtuelle",
+    "Rapports différentiels et singularités déterminés, non sujet conscient."
+   ],
+   [
+    "Intensité et dynamisme",
+    "Conditions d’individuation et d’actualisation ; pas de copie du résultat."
+   ]
+  ],
+  "q": "Une synthèse passive signifie-t-elle que le sujet est inactif ou incapable de créer ?",
+  "a": "Non. Elle désigne une opération qui constitue des capacités sans être décidée par une conscience préalable. L’action active peut reposer sur ces synthèses. La passivité transcendantale ne correspond pas à l’impuissance psychologique.",
+  "links": [
+   "dr",
+   "drfive",
+   "time",
+   "difference",
+   "genesis",
+   "simondon"
+  ]
+ },
+ {
+  "id": "a0-su-lds",
+  "title": "Logique du sens — Comment les singularités engendrent-elles individus et personnes ?",
+  "summary": "Distinguer événement, champ transcendantal, genèses statique ontologique et logique.",
+  "acquis": "Les singularités sont déterminées sans être d’emblée individuées ou personnelles ; l’impersonnel n’est pas l’indifférencié.",
+  "reg": "Logique du sens",
+  "refs": [
+   "lds"
+  ],
+  "body": [
+   "Dans une scène, une rencontre prend un sens que ni l’un ni l’autre personnage ne possédait isolément. L’événement n’est pas une nouvelle personne cachée derrière eux. L’analogie introduit, mais ne démontre pas, le déplacement de Logique du sens : comment le sens et l’individu peuvent-ils être pensés sans qu’une personne déjà constituée en soit le principe ?",
+   "Le sens, dans les premières séries, n’est réductible ni aux choses désignées, ni aux manifestations subjectives, ni aux implications logiques des propositions. Il est l’exprimé de la proposition et se rapporte à l’événement incorporel. La série XV pose alors le problème des singularités préindividuelles et impersonnelles, distinctes d’une conscience unifiée autant que d’un fond informe. Elles se déterminent dans des relations, des séries et leurs distributions ; ce n’est pas un univers de petites personnes ni une réserve de possibilités indéterminées.",
+   "La genèse statique ontologique (série XVI) examine la formation d’individus et de mondes à travers l’actualisation de singularités, en transformant des ressources leibniziennes telles que la convergence des séries. La genèse statique logique (série XVII) aborde les formes de la personne et la constitution des dimensions de la proposition depuis le sens. Il ne s’agit pas d’un calendrier biologique où une singularité se transformerait en personne au fil de dates observables. Le livre distingue aussi ces genèses statiques de la genèse dynamique des surfaces.",
+   "Simondon aide à comprendre pourquoi le donné individué ne peut épuiser ses conditions ; Sartre permet de poser le champ sans Ego immanent. Mais Deleuze ne définit pas ce champ par la conscience préréflexive ni par une simple énergie métastable. Les singularités et l’événement appartiennent à sa construction du sens. Cette théorie ne suffit pas à expliquer toutes les formes historiques de sujets : c’est ici que le travail de Foucault ouvre un autre plan."
+  ],
+  "terms": [
+   [
+    "Singularité",
+    "Détermination d’un champ d’événements non encore rapportée à la forme d’un individu ou d’une personne."
+   ],
+   [
+    "Champ transcendantal",
+    "Champ de singularités impersonnelles et préindividuelles, qui ne se définit pas par une conscience déjà unifiée."
+   ],
+   [
+    "Événement",
+    "Ce qui s’exprime dans la proposition et s’effectue dans des états de choses sans leur être réductible."
+   ],
+   [
+    "Genèse statique ontologique",
+    "Constitution d’individus et de mondes à partir de singularités ; ordre de conditions, non histoire chronologique."
+   ],
+   [
+    "Genèse statique logique",
+    "Constitution des dimensions de la proposition et des formes personnelles à partir du sens."
+   ],
+   [
+    "Impersonnel",
+    "Régime de singularités qui n’ont pas pour principe une personne constituée, sans effacement de leur détermination."
+   ]
+  ],
+  "detail": "De l’événement au sujet constitué",
+  "rows": [
+   [
+    "État de choses",
+    "Relations et corps auxquels l’événement s’effectue."
+   ],
+   [
+    "Sens–événement",
+    "Exprimé de la proposition, irréductible à la volonté de celui qui parle."
+   ],
+   [
+    "Champ de singularités",
+    "Condition génétique impersonnelle, non fond sans différences."
+   ],
+   [
+    "Genèse ontologique",
+    "Actualisation et constitution d’individus et de mondes (XVI)."
+   ],
+   [
+    "Genèse logique",
+    "Personne et dimensions de la proposition (XVII)."
+   ],
+   [
+    "Genèse dynamique",
+    "Autre problème du livre : constitution des surfaces ; ne pas la rabattre sur XVI–XVII."
+   ]
+  ],
+  "q": "Une singularité impersonnelle est-elle une expérience que personne ne vit jamais ?",
+  "a": "Ce n’est pas sa définition. Une singularité peut s’effectuer dans la vie d’un individu ; son statut génétique ne dépend pas de l’identité personnelle de cet individu. Il faut distinguer champ, effectuation et sujet constitué.",
+  "links": [
+   "lds",
+   "sartre",
+   "simondon",
+   "sense",
+   "immanence"
+  ]
+ },
+ {
+  "id": "a0-section-7",
+  "title": "Foucault — Comment sommes-nous constitués comme sujets historiques ?",
+  "summary": "Articuler objectivation, rapports de pouvoir, assujettissement et pratiques de soi.",
+  "acquis": "Une forme de subjectivité s’inscrit dans des pratiques historiques et peut être travaillée ; elle n’est ni essence ni pur effet mécanique.",
+  "reg": "Foucault · Le sujet et le pouvoir",
+  "refs": [
+   "fou",
+   "foubook"
+  ],
+  "body": [
+   "Dans une organisation, quelqu’un est identifié à la fois par son poste, ses performances mesurées, ses droits et des attentes qu’il apprend à reconnaître comme les siennes. Ce ne sont pas seulement des informations sur un individu déjà donné : elles peuvent modifier ce qu’il doit faire, ce qu’il est autorisé à dire et la manière dont il se rapporte à lui-même. L’analyse de Foucault exige de documenter de tels rapports dans leurs conditions propres.",
+   "Dans Le sujet et le pouvoir (1982), Foucault distingue différentes voies par lesquelles les humains deviennent sujets : objectivation par des savoirs, pratiques de partage et rapports à soi. L’assujettissement peut impliquer la dépendance vis-à-vis d’autrui et l’attachement contraignant à une identité que l’on doit reconnaître comme vraie. Les relations de pouvoir structurent le champ des actions possibles ; elles ne sont pas seulement la violence directe ni une propriété que certains posséderaient une fois pour toutes. La possibilité de résistances n’est pas une garantie de liberté effective.",
+   "Les derniers travaux sur l’éthique étudient les pratiques par lesquelles les personnes se constituent et se transforment comme sujets de leur conduite. Foucault ne découvre pas sous les normes une identité naturelle qu’il suffirait de libérer. Il distingue notamment la matière éthique, le mode de relation à la règle, les pratiques de transformation et la forme d’existence visée. Les rapports à soi se construisent avec et parfois contre des normes instituées ; ils ne sont pas par essence émancipateurs.",
+   "Dans Foucault (1986), Deleuze reconstruit ces déplacements par les strates de savoir, les rapports de forces et les plissements du dehors. La subjectivation engage un rapport de la force à elle-même : la relation à soi peut acquérir une consistance relative sans être extérieure aux relations de pouvoir. Cette topologie est propre à sa lecture. Elle ne remplace ni les archives de Foucault ni l’ontogenèse simondonienne. Mille Plateaux propose en outre de distinguer la subjectivation et les formes de participation à une machine collective."
+  ],
+  "terms": [
+   [
+    "Subjectivation",
+    "Processus historiques de constitution et de transformation du sujet, notamment dans ses rapports à soi."
+   ],
+   [
+    "Assujettissement",
+    "Formation d’un sujet par des dépendances et des attaches identitaires contraignantes, à analyser dans ses pratiques."
+   ],
+   [
+    "Objectivation",
+    "Constitution des humains comme objets de savoirs ou de pratiques de division, qui contribue à définir des positions de sujet."
+   ],
+   [
+    "Rapport de pouvoir",
+    "Action sur le champ d’actions possibles d’autrui, distincte de la pure violence directe."
+   ],
+   [
+    "Pratiques de soi",
+    "Exercices et relations à des règles et à la vérité par lesquels on transforme sa conduite et son mode d’être."
+   ],
+   [
+    "Mode de subjectivation",
+    "Manière dont une personne est amenée à se constituer en sujet d’une pratique ou d’une obligation."
+   ]
+  ],
+  "detail": "Constitution historique et rapport à soi",
+  "rows": [
+   [
+    "Savoirs",
+    "Définissent des objets et positions de sujet dans des pratiques déterminées."
+   ],
+   [
+    "Pouvoir",
+    "Organise des conduites possibles, avec rapports asymétriques et résistances."
+   ],
+   [
+    "Assujettissement",
+    "Dépendances et attache à une identité qui peut être imposée."
+   ],
+   [
+    "Pratiques de soi",
+    "Engagent le sujet dans sa constitution ; analyser leurs formes historiques."
+   ],
+   [
+    "Pli (Deleuze)",
+    "Rapport de la force à elle-même, distinct du sujet constituant transcendantal."
+   ]
+  ],
+  "q": "Dire que notre identité est historiquement constituée revient-il à dire que nous ne pouvons rien transformer ?",
+  "a": "Non. Les rapports de pouvoir et les pratiques de soi engagent des capacités d’action et des limites historiquement déterminées. L’existence d’une marge de transformation n’est toutefois pas la preuve que toute contrainte serait surmontable.",
+  "links": [
+   "foucault",
+   "foubook",
+   "law",
+   "history",
+   "capital"
+  ]
+ },
+ {
+  "id": "a0-su-mp",
+  "title": "Mille Plateaux — Une personne est-elle toujours l’unité pertinente ?",
+  "summary": "Distinguer agencements, assujettissement social, asservissement machinique, heccéité et devenir.",
+  "acquis": "Une subjectivité peut être analysée à travers des composantes hétérogènes sans effacer les personnes ni leurs droits.",
+  "reg": "Mille Plateaux",
+  "refs": [
+   "mp",
+   "post"
+  ],
+  "body": [
+   "Sur un plateau, la personne créditée comme cadreur exerce une fonction reconnue, mais la production effective d’une image dépend de gestes, optiques, signaux, distances, lumière, instructions et rythmes. On peut analyser les relations entre ces éléments sans traiter chacun comme un sujet conscient. Une autre échelle d’analyse apparaît : celle d’un agencement.",
+   "Dans Mille Plateaux, un agencement compose corps, actions, énoncés et transformations ; sa consistance ne dépend pas d’une subjectivité centrale. Au plateau sur les régimes de signes, Deleuze et Guattari analysent notamment la subjectivation comme procédé sémiotique, avec des rapports entre point de subjectivation, sujet d’énonciation et sujet d’énoncé. Ce n’est pas le nom général de toute constitution psychologique. L’analyse des agencements collectifs d’énonciation interdit de faire de la parole l’expression exclusive d’un moi isolé.",
+   "Le plateau sur l’appareil de capture distingue assujettissement social et asservissement machinique. Dans le premier régime, l’individu est constitué comme sujet face à un objet ou une fonction ; dans le second, les composantes humaines et techniques participent à une machine. Ils peuvent coexister. Dans son Post-scriptum sur les sociétés de contrôle, Deleuze examine encore le dividuel et les modulations d’accès : certaines opérations s’effectuent au niveau de fragments d’information, et non plus seulement d’individus identifiés. Il ne faut pas assimiler automatiquement toute médiation technique à un contrôle ou une domination.",
+   "Le plateau des devenirs introduit aussi l’heccéité : un mode d’individuation par des relations, vitesses, lenteurs et capacités d’affecter, qui ne se laisse pas réduire à une chose ou un sujet. Une heure singulière de tournage peut servir d’analogie sans que l’heccéité se réduise à un souvenir personnel. Le devenir n’est ni imitation d’une identité ni disparition matérielle de celui qui devient. Il pose les transformations d’une composition. Il reste à demander quel statut donner à cette singularité sans la rapporter à une essence individuelle : c’est le problème final d’une vie."
+  ],
+  "terms": [
+   [
+    "Agencement",
+    "Composition hétérogène de corps, énoncés, pratiques et relations qui ne suppose pas de centre subjectif unique."
+   ],
+   [
+    "Agencement collectif d’énonciation",
+    "Conditions collectives et pragmatiques d’énoncés, irréductibles à l’intention d’un locuteur isolé."
+   ],
+   [
+    "Assujettissement social",
+    "Constitution d’un individu comme sujet de fonctions et rapports sociaux."
+   ],
+   [
+    "Asservissement machinique",
+    "Participation de composantes humaines et techniques à une machine, au-delà de la seule représentation de l’individu comme sujet."
+   ],
+   [
+    "Heccéité",
+    "Individuation par composition de rapports, vitesses, intensités et affects, pas nécessairement centrée sur une personne."
+   ],
+   [
+    "Devenir",
+    "Transformation de rapports et capacités, irréductible à l’imitation ou à l’identité finale."
+   ]
+  ],
+  "detail": "Analyser plusieurs unités de fonctionnement",
+  "rows": [
+   [
+    "Sujet attribué",
+    "Statut, responsabilité et identité définis socialement."
+   ],
+   [
+    "Machine",
+    "Opérations qui articulent des composantes humaines et non humaines."
+   ],
+   [
+    "Énonciation",
+    "Agencement sémiotique et collectif ; la relation à soi n’épuise pas le sens."
+   ],
+   [
+    "Heccéité",
+    "Composition singulière, par exemple un moment et ses rapports, distincte de la biographie d’une personne."
+   ],
+   [
+    "Devenir",
+    "Transformation de composition ; ne vaut pas automatiquement émancipation."
+   ]
+  ],
+  "q": "Si on analyse le cadreur comme composante d’une machine, faut-il ignorer sa responsabilité et ses droits ?",
+  "a": "Non. L’analyse machinique révèle un niveau de fonctionnement distinct de l’attribution sociale d’un rôle ou d’une responsabilité. Ces deux niveaux peuvent coexister ; la distinction n’autorise pas à traiter quelqu’un comme un objet sans droits.",
+  "links": [
+   "mp",
+   "capital",
+   "law",
+   "foubook",
+   "history",
+   "immanence"
+  ]
+ },
+ {
+  "id": "a0-section-8",
+  "title": "L’Immanence : une vie — La singularité sans identité personnelle préalable",
+  "summary": "Comprendre pourquoi le champ transcendantal ne relève ni d’un sujet ni d’un objet qui le contiendrait.",
+  "acquis": "Une vie désigne une immanence de singularités et virtualités, non un ego universel ou une biologie anonyme.",
+  "reg": "L’Immanence : une vie",
+  "refs": [
+   "life"
+  ],
+  "body": [
+   "On peut raconter l’histoire d’un personnage à travers son nom, ses actes et son rôle dans un récit. Il arrive aussi qu’une scène fasse éprouver un moment singulier qui excède ces qualifications : une relation, une fragilité, un passage. Cela ne suffit pas à en faire une illustration de l’immanence absolue ; l’exemple permet seulement de distinguer une singularité de son attribution biographique.",
+   "Dans L’Immanence : une vie… (1995), Deleuze reprend le problème du champ transcendantal à partir d’une exigence radicale d’immanence. Il ne s’agit pas d’un domaine contenu par un sujet et organisé par ses représentations, ni d’un ensemble d’objets constitué indépendamment de toute relation. Une conscience peut être rapportée à ce champ, mais elle ne peut pas en fournir la définition dès lors que la relation sujet–objet y apparaît comme constituée. L’immanence ne doit pas être rapportée à une entité supérieure qui en fixerait le principe.",
+   "Le texte mobilise un épisode de Dickens : dans la proximité de la mort d’un personnage habituellement mal considéré, une vie singulière devient perceptible indépendamment de l’ensemble de ses qualifications personnelles. Deleuze évoque aussi les singularités chez les tout jeunes enfants. Il ne prescrit cependant ni l'effacement des identités ni une idéalisation de la souffrance. Le singulier n’est pas le général : un événement peut être singulier sans être défini par les propriétés d’un moi. L’article articule événements et virtualités, et leur actualisation dans des sujets et des objets.",
+   "Le parcours ne conduit donc pas à un monde dans lequel les sujets seraient illusoires ou superflus. Des sujets se constituent, comprennent, agissent, souffrent et transforment leurs rapports ; les philosophies étudiées ne donnent pas toutes les mêmes conditions à cette constitution. Chez Deleuze, il faut rendre intelligible le champ qui permet leurs formations sans en faire dépendre la réalité d’une identité déjà constituée. Cette exigence relie l’empirisme transcendantal, l’individuation et le plan d’immanence, sans annuler les différences entre les œuvres."
+  ],
+  "terms": [
+   [
+    "Une vie",
+    "Régime d’immanence singulière, peuplée d’événements et de virtualités, non vie d’un ego universel."
+   ],
+   [
+    "Immanence",
+    "Ne dépend pas d’un sujet ou objet transcendant auquel elle serait rapportée."
+   ],
+   [
+    "Singularité",
+    "Détermination qui n’est pas réductible à l’ensemble des propriétés d’une personne."
+   ],
+   [
+    "Champ transcendantal",
+    "Champ dont les rapports de sujet et d’objet sont des déterminations constituées, non un contenant subjectif."
+   ],
+   [
+    "Virtuel",
+    "Réel en tant qu’il s’actualise dans des configurations singulières, distinct du possible déjà ressemblant à son résultat."
+   ]
+  ],
+  "detail": "Ni individu substantiel, ni anonymat indifférencié",
+  "rows": [
+   [
+    "Individu",
+    "Forme constituée et actualisée ; elle conserve toute sa réalité pratique."
+   ],
+   [
+    "Personne",
+    "Unité de qualifications et de rapports personnels, non condition unique du champ."
+   ],
+   [
+    "Singularité",
+    "Détermination qui peut s’effectuer dans une vie sans être possédée par son identité."
+   ],
+   [
+    "Virtualité",
+    "Dimension réelle de l’événement, non état possible simplement imaginaire."
+   ],
+   [
+    "Immanence",
+    "Le champ n’a pas besoin d’être immanent à une instance supérieure."
+   ]
+  ],
+  "q": "Une vie est-elle la substance commune qui se cacherait derrière toutes les personnes ?",
+  "a": "Non. Deleuze ne pose pas un être supérieur, un moi collectif ou une essence générale. Il pense la consistance du singulier et des virtualités sans les rapporter à la personne comme principe transcendant.",
+  "links": [
+   "immanence",
+   "lds",
+   "dr",
+   "mp",
+   "genesis"
+  ]
+ }
+]
+;
+const suSources={
+ hume:'Hume, Traité de la nature humaine, I, III, 6–8 et 14 ; I, IV, 6 et appendice ; III, II, 1–2. <a href="https://www.gutenberg.org/ebooks/4705" target="_blank" rel="noopener">Texte anglais (Project Gutenberg)</a>.',
+ es:'Deleuze, Empirisme et subjectivité (1953), I–III, V–VI ; lecture Atlas ; <a href="https://plato.stanford.edu/entries/deleuze/" target="_blank" rel="noopener">repère critique sur l’empirisme transcendantal</a>.',
+ kant:'Kant, Critique de la raison pure, B §§15–20 (B129–B143), Paralogismes A341/B399 et suivants ; <a href="https://plato.stanford.edu/entries/kant-transcendental/" target="_blank" rel="noopener">repère critique sur la déduction et l’aperception</a>.',
+ hus:'Husserl, Idées directrices pour une phénoménologie I, §§30–33, 84–90 et 128–135 ; Méditations cartésiennes, IV ; De la synthèse passive ; <a href="https://plato.stanford.edu/entries/phenomenology/" target="_blank" rel="noopener">repère phénoménologique</a>.',
+ sartre:'Sartre, La Transcendance de l’Ego (1936–1937), I–II ; <a href="https://plato.stanford.edu/entries/sartre/" target="_blank" rel="noopener">repère critique, section sur la phénoménologie et la conscience préréflexive</a>.',
+ sim:'Simondon, L’Individuation à la lumière des notions de forme et d’information (thèse, 1958), introduction et individuation psychique et collective ; <a href="https://parrhesiajournal.org/parrhesia07/parrhesia07_simondon1.pdf" target="_blank" rel="noopener">introduction, traduction Gregory Flanders, Parrhesia 7 (2009), p. 4–16</a>.',
+ dr:'Deleuze, Différence et répétition (1968), II (les trois synthèses du temps), IV–V (Idée, intensité, dramatisation et individuation) ; dossiers Atlas ; <a href="https://plato.stanford.edu/entries/deleuze/" target="_blank" rel="noopener">repère critique</a>.',
+ lds:'Deleuze, Logique du sens (1969), III, XV–XVII et XXVII–XXIX ; lectures Atlas. Les genèses statiques et la genèse dynamique remplissent des fonctions distinctes.',
+ fou:'Foucault, « Le sujet et le pouvoir » (1982), <a href="https://warwick.ac.uk/fac/soc/philosophy/intranets/undergraduate/modules/ph348/2013-14/foucault_-_the_subject_and_power.pdf" target="_blank" rel="noopener">Critical Inquiry 8(4), p. 777–795</a> ; L’Usage des plaisirs (1984), introduction, section Morale et pratique de soi ; <a href="https://plato.stanford.edu/entries/foucault/" target="_blank" rel="noopener">repère critique</a>.',
+ foubook:'Deleuze, Foucault (1986), troisième partie du développement sur la pensée : les plissements, ou le dedans de la pensée (subjectivation) ; lecture Atlas.',
+ mp:hiSources.mp+' ; en particulier plateaux 5 (régimes de signes), 10 et 13.',
+ post:caSources.post,
+ life:'Deleuze, « L’Immanence : une vie… », Philosophie 47 (1995), p. 3–7 ; <a href="https://doi.org/10.1177/026327697014002002" target="_blank" rel="noopener">notice de traduction anglaise (1997)</a>.'
+};
+for(const ch of suStages){
+ ch.terms=ch.terms.map(([name,definition])=>{
+  const sources=ch.refs.map(k=>suSources[k]).filter(Boolean).join(' · ');
+  const hook=definition;
+  if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[],connections:[],guardrail:'Lire la définition dans le contexte de son auteur ; ne pas assimiler les régimes entre eux.',sources};
+  if(!GLOSS_CONTEXTS[name]?.[ch.reg])addGlossContext(name,ch.reg,{hook,definition,sources});
+  return [name,ch.reg];
+ });
+}
+const suGeneral={
+ Sujet:['Pôle de connaissance ou d’action dont le statut dépend du problème posé.','Chez Hume et son lecteur Deleuze, il se constitue dans le donné ; chez Kant, l’unité de l’aperception conditionne l’expérience ; chez Sartre, le moi n’est pas le principe interne de la conscience ; chez Simondon et Deleuze, la genèse excède l’individu constitué ; chez Foucault, des pratiques historiques constituent des modes de subjectivité. Ces thèses ne sont pas univoques.'],
+ Impersonnel:['Qui n’a pas pour principe la forme d’une personne constituée.','Chez Deleuze, les singularités impersonnelles ont des déterminations propres ; l’impersonnel n’est ni anonymat indifférencié, ni disparition des personnes, ni synonyme d’inconscient. Sartre ouvre un champ de conscience sans Ego, dont Deleuze transforme le statut.'],
+ Subjectivation:['Constitution ou transformation d’une forme de subjectivité.','Distinguer chez Foucault les modes historiques de constitution, les dépendances identitaires et les pratiques de soi ; chez Deleuze lecteur de Foucault, les plissements des rapports de forces ; chez Deleuze et Guattari, notamment les régimes sémiotiques. L’individuation simondonienne ne s’y réduit pas.']
+};
+for(const [term,[hook,definition]] of Object.entries(suGeneral))if(GLOSS[term])GLOSS[term]={...GLOSS[term],hook,definition};
+const suDest={
+ route:['route-subject','a0-su-map','Sujet, impersonnel et préindividuel','Les dix problèmes de la constitution des sujets.'],
+ hume:['author-hume','a0-su-x-hume','Hume · l’identité et les principes du sujet','L’association, la croyance, la convention et les difficultés de l’identité personnelle.'],
+ kant:['author-kant','a0-su-x-kant','Kant · le sujet transcendantal et le moi empirique','L’aperception et les limites de la connaissance de soi.'],
+ kantwork:['work-kant','a0-tg-x-kantwork','La philosophie critique de Kant · déduction et schématisme','Les conditions a priori et les facultés dans la lecture deleuzienne.'],
+ husserl:['author-husserl','a0-su-x-hus','Husserl · la vie intentionnelle et la constitution','Noèse, noème, horizon et dimension génétique.'],
+ sartre:['author-sartre','a0-su-x-sartre','Sartre · la conscience sans Ego constituant','Distinguer conscience préréflexive et Ego transcendant.'],
+ simondon:['author-simondon','a0-su-x-sim','Simondon · du préindividuel au transindividuel','Distinguer individuation physique, vitale et psychique-collective.'],
+ dr:['work-dr','a0-su-x-dr','Différence et répétition · sujets et synthèses','Les trois synthèses du temps et la genèse des unités.'],
+ drfive:['work-dr','a0-tg-x-dr5','Différence et répétition V · individuation et intensité','Distinguer dynamismes, intensité et détermination de l’Idée.'],
+ lds:['work-lds','a0-su-x-lds','Logique du sens · genèses de l’individu et de la personne','Les séries XV–XVII et le champ transcendantal impersonnel.'],
+ foucault:['author-foucault','a0-su-x-fou','Foucault · les modes historiques de subjectivation','Rapports de savoir, pouvoir et soi.'],
+ foubook:['work-foucault','a0-su-x-foubook','Foucault selon Deleuze · le pli','Le rapport à soi comme reconstruction des forces, non principe transcendant.'],
+ mp:['work-mp','a0-su-x-mp','Mille Plateaux · subjectivation et agencement','Distinguer les régimes sémiotiques et machinique.'],
+ immanence:['route-being-immanence','a0-su-side-immanence','Être et immanence · une vie','Le champ des singularités et la constitution des personnes.'],
+ phenom:['interlude-phenom','a0-su-side-phenom','Phénoménologie · de la conscience au champ impersonnel','La réduction, la conscience préréflexive et les singularités.'],
+ genesis:['route-transc-genesis','a0-su-side-genesis','Transcendantal et genèse · la constitution du sujet','Distinguer la légitimation de la connaissance et les conditions génétiques.'],
+ time:['route-time','a0-su-side-time','Temps · les synthèses et le sujet','La contraction, le passé pur et la fêlure du Je.'],
+ sense:['route-sense-event','a0-su-side-sense','Sens et événement · singularités préindividuelles','Genèse du sens et constitution de la personne.'],
+ difference:['route-difference','a0-su-side-difference','Différence · individuation et sujet','Distinguer la différence virtuelle, la condition intensive et les unités constituées.'],
+ law:['route-law','a0-lo-map','Loi et institution','Conventions, institutions et rapports à soi.'],
+ history:['route-history-becoming','a0-hi-map','Histoire et devenir','Actualité et transformation des conditions historiques.'],
+ capital:['route-capital-control','a0-ca-map','Capital, axiomatique et contrôle','Assujettissement et modulation des accès.'],
+ whitehead:['author-whitehead','a0-whx-autojouissance','Whitehead · l’unité en train de se constituer','Comparer concrescence et individuation sans les assimiler.']
+};
+function suLinks(keys){return '<div class="a0-wh-links">'+keys.map(k=>{const [r,id,t,desc]=suDest[k];return button(t,'data-a0-su-dest="'+e(r)+'" data-a0-su-focus="'+e(id)+'" data-a0-su-summary="'+e(desc)+'"','a0-index-question')}).join('')+'</div>'}
+function suMap(){
+ const panel=document.createElement('section');panel.id='a0-su-map';panel.className='section-card a0-course-section';panel.innerHTML='<h3>Parcours de lecture</h3><div class="bodytext a0-course-body"><p>Nous pouvons percevoir, reconnaître, agir et parler de nous-mêmes. Est-ce pourtant un sujet déjà constitué qui explique toutes ces opérations ? Hume et Kant partent de deux problèmes différents : la formation du sujet et la possibilité d’une expérience objective. Husserl et Sartre déplacent la question vers la conscience et le sens ; Simondon interroge la naissance de l’individu. Les deux grandes œuvres de Deleuze déploient ensuite des genèses du sujet et de la personne. Foucault et Mille Plateaux permettent de comprendre d’autres échelles de constitution, avant la question de l’immanence et d’une vie.</p></div><details id="a0-su-map-fold" class="a0-map-shell"><summary>Carte du parcours</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],suStages.map(ch=>[button(ch.title,'data-a0-reader-preview="su" data-a0-course-target="'+ch.id+'" data-a0-preview-summary="'+e(ch.summary)+'"','a0-map-title'),ch.summary,ch.acquis]))+'</div></details><details id="a0-su-gloss"><summary>Notions dans leur contexte</summary><div class="bodytext">'+suStages.map(ch=>'<section class="a0-gloss-group"><h4>'+e(ch.title.split(' — ')[0])+'</h4>'+tgTerms(ch.terms)+'</section>').join('')+'</div></details>';return panel;
+}
+function suNote(parent,id,title,body,refs,links,terms){
+ if(!parent)return null;
+ const n=document.createElement('details');n.id=id;n.dataset.suNote='';n.className='a0-wh-comparison';n.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext a0-course-body">'+body.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(terms)+'<p class="source-note">'+refs.map(k=>suSources[k]).filter(Boolean).join(' · ')+'</p>'+suLinks(links)+'</div>';parent.append(n);return n;
+}
+function installSu(c,r){
+ if(r==='route-subject'){
+  const annex=c.querySelector('#a0-tg-annexes');if(!annex)return;
+  const hero=c.querySelector('.route-intro');if(hero?.querySelector('p'))hero.querySelector('p').textContent='Le sujet est-il le point de départ de l’expérience, ou peut-on en comprendre la constitution ? Plusieurs problèmes s’entrecroisent : connaissance, conscience, individuation et rapports à soi.';
+  const panel=suMap();if(hero)hero.after(panel);else c.prepend(panel);
+  const archive=document.createElement('details');archive.id='a0-su-archive';archive.className='a0-annex-family';archive.innerHTML='<summary>Rédactions et raccords antérieurs</summary>';annex.append(archive);
+  function preserve(nodes,id,label){if(!nodes.length)return;const d=document.createElement('details');d.id=id;d.className='a0-annex-item';d.innerHTML='<summary>'+e(label)+'</summary>';for(const n of nodes){n.removeAttribute('data-a0-section');d.append(n)}archive.append(d)}
+  const insertBefore={'a0-su-kant':'a0-section-3','a0-su-lds':'a0-section-7','a0-su-mp':'a0-section-8'};
+  for(const [i,ch] of suStages.entries()){
+   let n=c.querySelector('#'+ch.id), card=n?.querySelector('.stage-card');
+   if(!n){n=document.createElement('article');n.id=ch.id;n.className='route-stage';n.innerHTML='<div class="stage-no"></div><div class="stage-card"><h3></h3></div>';const before=c.querySelector('#'+insertBefore[ch.id]);if(!before)continue;before.before(n);card=n.querySelector('.stage-card')}
+   if(!card)continue;
+   const h=card.querySelector('h3');if(h)h.textContent=ch.title;
+   preserve([...card.querySelectorAll(':scope > .route-short,:scope > .route-rich')],'a0-su-archive-'+i,(i===0?'Hume / Kant':i===5?'Logique du sens / Différence et répétition':ch.title.split(' — ')[0])+' · rédaction antérieure');
+   const b=document.createElement('div');b.className='bodytext a0-course-body';b.dataset.suStage='route';b.innerHTML=ch.body.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(ch.terms)+'<p class="source-note">'+ch.refs.map(k=>suSources[k]).filter(Boolean).join(' · ')+'</p>';
+   const ref=card.querySelector(':scope > .stage-ref');if(ref)ref.before(b);else card.append(b);
+   const d=document.createElement('details');d.id='a0-su-deep-'+i;d.className='a0-inline-chapter';d.innerHTML='<summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body">'+whTable(['Distinction','Portée'],ch.rows.map(row=>[e(row[0]),row[1]]))+'<details id="a0-su-exercise-'+i+'"><summary>Question de travail</summary><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></details></div>';
+   card.append(d);card.insertAdjacentHTML('beforeend',suLinks(ch.links));n.dataset.a0CourseSection='su-'+i;
+  }
+  for(const [id,label] of [['a0-tg-subject','V11.12 · de l’unité de conscience à l’individuation'],['a0-lo-side-subject','V11.15 · subjectivation et assujettissement'],['a0-hi-side-subject','V11.17 · actualité et sujet'],['a0-oi-side-subject','V11.14 · l’impersonnel n’est pas l’indifférencié']]){
+   const old=c.querySelector('#'+id);if(old)preserve([old],'a0-su-archive-'+id,label);
+  }
+  const ca=c.querySelector('#a0-ca-side-subject'),mp=c.querySelector('#a0-su-mp .stage-card');if(ca&&mp)mp.append(ca);
+  [...c.querySelectorAll(':scope > .route-stage')].forEach((n,i)=>{const index=n.querySelector('.stage-no');if(index)index.textContent=i+1;});
+  const closing=c.querySelector('.route-closing');if(closing?.querySelector('p'))closing.querySelector('p').textContent='Il n’y a pas une théorie unique du sujet cachée sous ces dix étapes. L’unité de la connaissance, la conscience intentionnelle, la genèse des individus, la formation historique des sujets et la singularité d’une vie posent des problèmes distincts. Leur articulation permet de comprendre comment des sujets peuvent être pleinement réels sans être le principe préalable de tout ce qui les constitue.';
+  const cont=document.createElement('section');cont.id='a0-su-continuations';cont.className='section-card a0-course-section';cont.innerHTML='<h3>Les prolongements du parcours</h3>'+suLinks(['genesis','time','sense','difference','immanence','phenom','law','history','capital','whitehead']);annex.before(cont);
+  const source=document.createElement('details');source.id='a0-su-sources';source.className='a0-annex-family';source.innerHTML='<summary>Sources et état de lecture</summary><div class="bodytext">'+Object.values(suSources).filter(Boolean).map(ref=>'<p>'+ref+'</p>').join('')+'<p>Reconstruction éditoriale appuyée sur les lectures antérieures et les vérifications ciblées indiquées. Les exemples audiovisuels sont fictifs ; ils ne prouvent ni les arguments philosophiques ni des mécanismes neuroscientifiques ou sociologiques. Les divisions des œuvres servent de repères de lecture, sans nouvelle collation exhaustive des éditions. Les difficultés de l’appendice de Hume, les interprétations du noème et les différentes phases de la phénoménologie husserlienne restent des points d’approfondissement.</p></div>';annex.prepend(source);
+  categorize(c);setToc();
+ }
+ const add=(selector,id,title,body,refs,links,terms)=>suNote(c.querySelector(selector),id,title,[body],refs,links,terms);
+ const regime=i=>suStages[i].reg;
+ if(r==='author-hume')add('#a0-section-3','a0-su-x-hume','L’identité personnelle et la formation pratique du sujet','Le livre I du Traité critique l’impression d’un moi constant et tente de rendre compte de l’identité attribuée à des perceptions reliées. L’appendice en maintient une difficulté. Deleuze en 1953 privilégie la constitution pratique du sujet par les principes d’association et de passion : la capacité de croire et d’inventer ne se déduit pas de l’existence d’une substance. Ce problème ne se confond pas avec la déduction kantienne des conditions de l’expérience.',['hume','es'],['route','kant','time'],[['Identité personnelle',regime(0)],['Habitude',regime(0)]]);
+ if(r==='author-kant')add('#a0-section-3','a0-su-x-kant','Le Je pense n’est pas une connaissance du moi en soi','Dans la déduction B, le divers doit pouvoir être lié dans l’unité de l’aperception ; l’unité est synthétique et ne dérive pas de la simple identité verbale du Je. Les Paralogismes interdisent de conclure à l’âme comme substance à partir de cette fonction. Deleuze examine ensuite les conditions de la synthèse et la fêlure du Je, non une prétendue preuve kantienne d’un ego psychologique.',['kant','dr'],['route','hume','dr','genesis'],[['Aperception',regime(1)],['Paralogisme',regime(1)]]);
+ if(r==='author-husserl')add('#a0-section-3','a0-su-x-hus','L’intentionnalité ne se réduit pas à une image mentale','Le rapport noético-noématique n’est pas une duplication de la chose par une seconde chose dans l’esprit. Les horizons et les analyses génétiques de Husserl compliquent l’opposition entre constitution active et simple réception passive. Sartre et Deleuze transforment ensuite le statut de la conscience et du champ ; leur critique ne doit pas servir de résumé de toute la phénoménologie.',['hus','sartre','lds'],['route','sartre','phenom'],[['Noème',regime(2)],['Horizon',regime(2)]]);
+ if(r==='author-sartre')add('#a0-section-3','a0-su-x-sartre','Conscience préréflexive et statut de l’Ego','Une conscience peut être présente à son vécu sans en faire l’objet d’un acte réflexif. L’Ego transcendant de Sartre n’est pas une substance qui guiderait chaque expérience. Deleuze transfère l’exigence d’un champ non égologique vers les singularités préindividuelles : il ne confond pas conscience non positionnelle et champ de l’événement.',['sartre','lds'],['route','husserl','lds'],[['Conscience préréflexive',regime(3)],['Ego transcendant',regime(3)]]);
+ if(r==='author-simondon')add('#a0-section-4','a0-su-x-sim','Du sujet psychique au transindividuel','La métastabilité du système permet de penser la prise de forme sans un individu préfiguré. Dans le régime psychique et collectif, le sujet porte une réalité préindividuelle qui ne se résout pas intégralement dans l’individu. Le transindividuel ne désigne donc pas une addition d’identités achevées ; il ne se confond pas davantage avec la subjectivation foucaldienne.',['sim','dr'],['route','dr','foucault','whitehead'],[['Transindividuel',regime(4)],['Préindividuel',regime(4)]]);
+ if(r==='work-dr')add('#a0-tg-x-dr5','a0-su-x-dr','Les synthèses et les sujets larvaires','Le chapitre II examine les synthèses du temps et la constitution de foyers passifs ; le chapitre V l’individuation intensive et les sujets capables de supporter les dynamismes de l’actualisation. Ne pas convertir ces deux séries d’arguments en une théorie de petites consciences dans le corps. La détermination virtuelle de l’Idée et les conditions intensives ne sont pas identiques.',['dr','sim'],['route','simondon','time','lds'],[['Moi larvaire',regime(5)],['Sujet larvaire',regime(5)]]);
+ if(r==='work-lds')add('#a1-lds-depth-15','a0-su-x-lds','De la distribution des singularités aux individus et personnes','Les séries XV–XVII différencient champ transcendantal impersonnel, genèse statique ontologique et genèse statique logique. L’individu et la personne n’ont pas la même fonction ; l’événement s’effectue sans que sa singularité ait pour principe la biographie de celui qui l’éprouve. Les étapes dynamiques des surfaces relèvent d’un autre problème.',['lds','sartre'],['route','sense','sartre','immanence'],[['Genèse statique ontologique',regime(6)],['Genèse statique logique',regime(6)]]);
+ if(r==='author-foucault')add('#a0-section-11','a0-su-x-fou','Assujettissement, vérité et constitution de soi','Dans Le sujet et le pouvoir, Foucault relie la formation des sujets à l’objectivation, aux pratiques de partage et aux rapports à soi. L’étude de l’éthique ne restaure pas un sujet universel préhistorique : elle examine les façons historiquement déterminées de se constituer en sujet de sa conduite. Les prises sur soi peuvent soutenir une normalisation ou une transformation.',['fou'],['route','foubook','history','capital'],[['Objectivation',regime(7)],['Pratiques de soi',regime(7)]]);
+ if(r==='work-foucault')add('#a0-section-9','a0-su-x-foubook','La subjectivation dans la reconstruction deleuzienne','Le rapport de la force à elle-même fait apparaître un dedans construit par plissement, et non un centre intérieur séparé du dehors. La distinction savoir, pouvoir, subjectivation permet de poser leur articulation sans réduire la troisième aux deux premières. Ce vocabulaire topologique de Deleuze ne se substitue pas aux descriptions historiques de Foucault.',['fou','foubook'],['route','foucault','mp'],[['Subjectivation',caFou]]);
+ if(r==='work-mp')add('#a1-mp-history-5','a0-su-x-mp','Agencement collectif et formes de subjectivation','Le plateau 5 examine un régime sémiotique de subjectivation ; le plateau 13 distingue l’assujettissement social de l’asservissement machinique. Ces distinctions ne dédoublent pas exactement les formes étudiées par Foucault. Une même personne peut entrer dans différents agencements sans que ses droits ou son agentivité soient annulés.',['mp','post'],['route','capital','foucault'],[['Assujettissement social',regime(8)],['Asservissement machinique',regime(8)]]);
+ if(r==='route-being-immanence')add('#a0-section-6 .stage-card','a0-su-side-immanence','Une vie ne remplace pas le sujet par une essence anonyme','Le champ transcendantal de 1995 est pensé à partir d’événements et de virtualités, non d’un moi universel. Le passage par Hume, Kant, Sartre et Simondon permet de comprendre ce qu’implique le refus de faire de l’identité constituée le principe de toute genèse. Il ne faut toutefois pas assimiler leurs problèmes ni identifier l’immanence à la seule individuation.',['life','lds'],['route','lds','dr'],[['Une vie',regime(9)],['Immanence',regime(9)]]);
+ if(r==='interlude-phenom')add('#a0-section-5','a0-su-side-phenom','La réduction, l’Ego et le champ transcendantal','L’épochè husserlienne transforme la manière d’interroger le monde ; la thèse sartrienne retire l’Ego du champ immanent de la conscience ; chez Deleuze, la constitution de singularités impersonnelles ne se laisse pas définir par la seule conscience. Ces trois opérations ne sont ni trois degrés d’une même réduction ni une réfutation sommaire de Husserl.',['hus','sartre','lds'],['route','husserl','sartre'],[['Épochè',regime(2)],['Champ transcendantal',regime(3)]]);
+ if(r==='route-transc-genesis')add('#a0-section-5 .stage-card','a0-su-side-genesis','Comment la condition peut-elle ne pas ressembler au sujet constitué ?','L’aperception kantienne conditionne la liaison du divers. Hume analyse des dispositions acquises ; Simondon étudie les conditions d’individuation ; Deleuze relance la question du transcendantal à partir de synthèses et singularités. La genèse ne signifie pas seulement raconter comment un individu apprend à connaître.',['kant','sim','dr'],['route','kant','simondon','dr'],[['Aperception',regime(1)],['Individuation',regime(5)]]);
+ if(r==='route-time')add('#a0-section-2 .stage-card','a0-su-side-time','La contraction constitue un présent, pas un moi substantiel','La première synthèse deleuzienne permet de relier une série d’instants à une disposition temporelle, sans faire d’un spectateur intérieur le principe de chaque contraction. La mémoire pure et la forme vide du temps posent ensuite d’autres problèmes que l’habitude.',['dr','hume'],['route','hume','dr'],[['Synthèse passive',regime(5)],['Présent vivant',regime(5)]]);
+ if(r==='route-sense-event')add('#a0-section-4 .stage-card','a0-su-side-sense','Le sens et la formation de la personne','La genèse ontologique et la genèse logique des séries XVI–XVII font intervenir des singularités qui ne sont pas d’emblée la personne qui exprime une proposition. La manifestation subjective est une dimension de la proposition, non le principe transcendantal du sens.',['lds'],['route','lds','sartre'],[['Singularité',regime(6)],['Genèse statique logique',regime(6)]]);
+ if(r==='route-difference')add('#a0-section-6 .stage-card','a0-su-side-difference','Individuation et différence ne présupposent pas une identité','La différence intrinsèque de rapports virtuels et l’intensité qui conditionne l’individuation ne se laissent pas expliquer par la comparaison de sujets déjà identifiés. L’identité de la personne est un problème dérivé ; cela ne signifie pas que les individus constitués seraient irréels.',['dr','sim'],['route','drfive','simondon'],[['Individuation',regime(5)],['Intensité',regime(5)]]);
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -4066,7 +4929,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -4123,6 +4986,7 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0SuDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0SuSummary,route:a.a0SuDest,target:a.a0SuFocus});return}
  if(a.a0HiDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0HiSummary,route:a.a0HiDest,target:a.a0HiFocus});return}
  if(a.a0CaDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0CaSummary,route:a.a0CaDest,target:a.a0CaFocus});return}
  if(a.a0LoDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0LoSummary,route:a.a0LoDest,target:a.a0LoFocus});return}
@@ -4214,7 +5078,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.17',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.18',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
