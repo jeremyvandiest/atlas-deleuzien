@@ -1058,7 +1058,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await page.locator('[data-ge-stage="route"]').count(),14);assert.equal(await page.locator('#a0-ge-map-fold tbody tr').count(),14);
   await page.locator('#a0-ge-map-fold>summary').click();await page.locator('#a0-ge-map-fold [data-a0-course-target="a0-ge-refrain"]').click();
   assert.match(await page.locator('.a0-destination').innerText(),/Dans ce dossier/);await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ge-refrain');
-  for(const [sel,term,reg] of [['#a0-ge-kant-bergson','Espace (Kant)',/Kant/i],['#a0-ge-uexkull','Umwelt',/Uexküll/i],['#a0-ge-simondon','Milieu associé',/Simondon/i],['#a0-ge-refrain','Ritournelle',/Mille Plateaux/i],['#a0-ge-smooth','Espace lisse',/Mille Plateaux/i],['#a0-ge-geophil','Géophilosophie',/Géophilosophie/i]]){
+  for(const [sel,term,reg] of [['#a0-ge-kant-bergson','Espace (Kant)',/Kant/i],['#a0-ge-uexkull','Umwelt',/Uexküll/i],['#a0-ge-simondon','Milieu associé',/Simondon/i],['#a0-ge-refrain','Ritournelle',/De la ritournelle/i],['#a0-ge-smooth','Espace lisse',/Le lisse et le strié/i],['#a0-ge-geophil','Géophilosophie',/Géophilosophie/i]]){
    await page.locator(sel+' [data-ge-stage] [data-a0-local-term="'+term+'"]').click();assert.match(await page.locator('.a0-context-label').innerText(),reg);await page.locator('[data-a0-close-dialog]').click();
   }
   await page.locator('#a0-ge-deep-5>summary').click();
