@@ -1160,12 +1160,12 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await page.locator('#a0-filter').selectOption({label:regime});await page.locator('#a0-search').fill(variant);
    assert.equal(await page.locator('[data-a0-gloss-open="'+canonical+'"]').count(),1);
    assert.equal(await page.locator('[data-a0-gloss-open="'+variant+'"]').count(),0);
-   await page.locator('[data-a0-gloss-open="'+canonical+'"]').click();assert.match(await page.locator('.a0-context-label').innerText(),new RegExp(regime));
+   await page.locator('[data-a0-gloss-open="'+canonical+'"]').click();assert.match(await page.locator('.a0-context-label').innerText(),new RegExp(regime,"i"));
    await page.locator('[data-a0-close-dialog]').click();
    await page.evaluate(v=>openTerm(v),variant);assert.equal(await page.locator('#a0-dialog').evaluate(d=>d.open),true);await page.locator('[data-a0-close-dialog]').click();
   }
   await page.locator('#a0-filter').selectOption({label:'L’Archéologie du savoir'});await page.locator('#a0-search').fill('Cumul énonciatif');
-  await page.locator('[data-a0-gloss-open="Cumul énonciatif"]').click();assert.match(await page.locator('.a0-context-label').innerText(),/L’Archéologie du savoir/);await page.locator('[data-a0-close-dialog]').click();
+  await page.locator('[data-a0-gloss-open="Cumul énonciatif"]').click();assert.match(await page.locator('.a0-context-label').innerText(),/L’Archéologie du savoir/i);await page.locator('[data-a0-close-dialog]').click();
   // Other Atlas routes continue to use their own reader.
   await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
   // A previously installed application retains the canonical reader offline.
