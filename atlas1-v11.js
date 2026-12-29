@@ -131,7 +131,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes)].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -2781,6 +2781,225 @@ function installMaimonNetwork(c,r){
  ],['essay','dr4'],['d','cL']);
 }
 
+/* V11.12 — un axe transversal, et non une quatrième répétition des dossiers. */
+const tgKant='Kant · Critique de la raison pure',tgDR='Différence et répétition',tgKantReading='La philosophie critique de Kant';
+GLOSS_CONTEXT_AUTHORS[tgKant]='Kant';
+const tgSources={
+ kant:'<a href="https://www.gutenberg.org/files/4280/4280-h/4280-h.htm" target="_blank" rel="noopener">Kant, Critique de la raison pure, traduction anglaise Meiklejohn (1855)</a> · Déduction §13, A84/B116 ; Schématisme, A137/B176–A147/B187 ; Seconde analogie, A189/B232 sqq.',
+ maimon:maimonRefs.essay+' · II–IV, aperçu p. 203',
+ dr:maimonRefs.dr4+' ; '+maimonRefs.dr5+' ; DR III et V (repères des dossiers existants)',
+ bergson:'Deleuze, Le Bergsonisme, II et V (lecture suivie du dossier Atlas)',
+ voss:maimonRefs.voss,
+ lautman:'Lautman, Essai sur les notions de structure et d’existence en mathématiques ; Nouvelles recherches sur la structure dialectique des mathématiques (1938–1939) ; dossier Atlas',
+ simondon:'Simondon, L’individuation à la lumière des notions de forme et d’information (introduction) ; dossier Atlas',
+ hume:'Hume, Enquête sur l’entendement humain, section VII ; Deleuze, Empirisme et subjectivité (dossier Atlas)'
+};
+/* Each record adds a local reading, preserving other, longer contextual entries. */
+const tgGlossRecords=[
+ ['Transcendantal',tgKant,'Conditions a priori de la connaissance des objets de l’expérience.','L’enquête transcendantale s’intéresse à notre mode de connaissance des objets en tant qu’il est possible a priori. La déduction justifie la validité objective des catégories pour des objets donnés dans l’intuition sensible ; le schématisme précise la médiation temporelle. Il ne s’agit pas de connaître des choses en soi.','CRP B25 ; A84/B116 ; A137/B176 sqq.'],
+ ['Transcendantal',maimonContext,'L’interrogation critique devient exigence génétique.','Maïmon interroge la légitimité de l’application des catégories au sensible et le fait même de l’expérience nécessaire. Il demande que la relation à l’intuition trouve une intelligibilité interne ; la connaissance intégrale reste un idéal.','Essai, II–IV ; aperçu'],
+ ['Quid juris',tgKant,'Quel droit avons-nous d’employer un concept ?','La déduction transcendantale justifie la prétention à une validité objective des concepts purs de l’entendement. L’origine empirique ou psychologique de leur possession ne suffit pas à établir ce droit.','CRP A84/B116–A85/B117'],
+ ['Quid facti',tgKant,'Quel fait est établi ?','Dans l’analogie juridique de la déduction, la question de fait est distincte de celle du droit ou titre de légitimité. Maïmon la déplace en demandant si l’expérience objective et nécessaire qui constitue le point de départ kantien est effectivement établie.','CRP A84/B116 ; comparaison avec Maïmon'],
+ ['Condition de possibilité',tgKant,'Condition de droit de l’expérience objective.','Espace et temps, catégories et principes établissent les conditions sous lesquelles des phénomènes sont connaissables comme objets d’une expérience possible. Elles ne fournissent pas, à elles seules, les lois empiriques particulières.','CRP A158/B197 ; analogies A176/B218 sqq.'],
+ ['Condition de possibilité',tgDR,'La possibilité générale ne suffit pas à rendre raison du réel singulier.','Deleuze reprend la recherche des conditions mais critique leur décalque sur le conditionné. La genèse exige des conditions réelles qui ne soient pas simplement des formes plus générales du résultat : problème, rapports différentiels et intensités.','DR III–V'],
+ ['Conditionnement',tgKant,'Établir la validité de droit d’une expérience.','Expression comparative employée pour distinguer l’enquête sur les conditions de l’expérience possible de l’exigence génétique développée chez Maïmon et Deleuze. Ne pas en conclure que Kant ignore la synthèse, le schématisme, ou la production de l’unité de l’objet.','CRP Déduction et Schématisme ; reconstruction comparative'],
+ ['Genèse transcendantale',tgDR,'Expliquer les déterminations singulières du réel par leurs conditions génétiques.','Les rapports différentiels et les singularités déterminent un problème virtuel ; les processus intensifs et l’individuation conditionnent son actualisation dans des qualités et des étendues. La condition n’est ni le double du produit ni sa cause antérieure dans le temps.','DR IV–V'],
+ ['Empirisme transcendantal',tgDR,'Rechercher les conditions de l’expérience réelle, non décalquées sur les faits reconnus.','La rencontre force les facultés à un exercice qui échappe à leur accord ordinaire ; l’Idée-problème et les intensités permettent de rechercher les conditions génétiques du sensible et de la pensée. Ce n’est ni l’accumulation de perceptions ni la déduction depuis un sujet constituant déjà présupposé.','DR III–V ; p. 249–250'],
+ ['Expérience réelle',tgDR,'Le réel dans sa détermination singulière et ses conditions.','L’expression distingue l’enquête génétique deleuzienne de la seule recherche des conditions générales d’une expérience possible. Elle ne signifie pas que Kant se désintéresse des expériences effectives, ni que tout fait singulier révèle immédiatement sa genèse.','DR III–V'],
+ ['Donné',tgKant,'Divers reçu dans l’intuition sensible.','La sensibilité reçoit des représentations ; leur liaison par des synthèses et l’unité de l’entendement permettent une connaissance objective. Le donné ne signifie pas la chose en soi connue directement.','CRP A19/B33 ; B129–B136'],
+ ['Donné',tgDR,'Ce qui apparaît dans l’expérience et dont on recherche la genèse.','Les qualités et les étendues constituées ne suffisent pas à rendre intelligibles leurs propres conditions. La rencontre sensible et les différences intensives conduisent à examiner ce qui rend possible leur production, sans reproduire leurs formes.','DR III et V'],
+ ['Intuition',tgKant,'Rapport immédiat et singulier à un objet.','L’intuition humaine est sensible et réceptive ; ses formes pures sont espace et temps. Elle n’est pas le concept discursif sous lequel ses données sont pensées, et ne doit pas être confondue avec la méthode de l’intuition chez Bergson.','CRP A19/B33 ; A51/B75'],
+ ['Catégorie',tgKant,'Concept pur de l’entendement.','Forme de l’unité d’une synthèse du divers rapportée à un objet. Sa validité objective exige la déduction et son application aux phénomènes relève des conditions sensibles précisées dans le schématisme. Elle ne permet pas de déduire une loi empirique particulière.','CRP A79/B104–A83/B109 ; B143–B146'],
+ ['Schématisme',tgKant,'Médiation par une détermination du temps selon une règle.','Les concepts purs ne se rencontrent pas tels quels dans les intuitions ; le schème transcendantal rend possible leur emploi relatif aux phénomènes. Un schème n’est pas une image particulière : il est une règle de synthèse.','CRP A137/B176–A147/B187'],
+ ['Entendement',tgKant,'Faculté des règles et des concepts.','L’entendement humain est discursif : il pense par concepts ce qui est donné dans l’intuition sensible ; il ne crée pas l’objet de cette intuition par sa seule pensée.','CRP A51/B75 ; A68/B93 ; B145'],
+ ['Entendement infini',tgDR,'Un modèle dont Deleuze refuse de faire la condition de la genèse.','En discutant Maïmon, Deleuze critique l’opposition entre entendement fini et infini : les Idées appartiennent à l’exercice problématique des facultés, et le rapport différentiel n’est pas simplement la fiction d’un sujet privé d’un entendement supérieur.','DR IV, p. 249–250'],
+ ['Différentielle',tgDR,'Élément virtuel déterminable dans un rapport.','Le symbole différentiel ne désigne ni un petit objet actuel ni une quantité isolée. La théorie philosophique distingue déterminabilité des éléments, détermination réciproque des rapports et détermination complète du problème.','DR IV, p. 221–226'],
+ ['Déterminable',tgDR,'Première détermination de l’élément virtuel : il n’est déterminé qu’en entrant dans un rapport.','Ce moment ne doit pas être assimilé au principe de déterminabilité de Maïmon, qui décrit une asymétrie logique entre déterminable et détermination. Dans DR, le déterminable renvoie aux éléments différentiels indéterminés pris isolément.','DR IV, p. 221–223 ; comparaison Maïmon IV'],
+ ['Détermination',tgDR,'Opération interne à l’Idée et à son actualisation.','La déterminabilité des éléments, leur détermination réciproque et la détermination complète par les singularités constituent trois moments distincts de l’Idée. Une Idée complètement déterminée reste virtuelle : ce n’est pas encore son actualisation.','DR I, p. 66–67 ; IV, p. 221–230'],
+ ['Détermination réciproque',tgDR,'Détermination mutuelle des éléments dans un rapport différentiel.','Les éléments différentiels ne sont pas définis isolément puis mis en relation ; le rapport fixe leur détermination mutuelle. La seule réciprocité ne rend pas encore compte de la distribution des singularités.','DR I, p. 66–67 ; IV, p. 221–226'],
+ ['Détermination complète',tgDR,'Détermination du problème par ses rapports, valeurs et singularités.','Elle se distingue de la détermination réciproque des rapports et de l’existence actuelle des solutions. Une Idée peut être complètement déterminée sans ressembler à ce qui l’actualise ; complet ne veut pas dire entièrement réalisé.','DR I, p. 66–67 ; IV, p. 221–230'],
+ ['Principe de déterminabilité',tgDR,'Antécédent maïmonien à ne pas confondre avec les trois moments de l’Idée.','Chez Maïmon ce principe porte sur la dépendance asymétrique au sein d’une synthèse réelle. Deleuze transforme le problème : il distingue le déterminable, la réciprocité des rapports et la détermination complète. Le principe maïmonien ne constitue pas à lui seul cette théorie de l’Idée.','Maïmon IV ; DR I, p. 66–67 et IV, p. 221–226'],
+ ['Idée',tgKant,'Concept de la raison qui vise l’inconditionné.','Les Idées transcendantales dépassent la détermination d’un objet dans l’expérience possible. Elles orientent la systématisation de la connaissance mais ne permettent pas par elles-mêmes de connaître comme objets l’âme, le monde total ou Dieu.','CRP A327/B383 sqq. ; appendice à la dialectique'],
+ ['Idée',tgDR,'Multiplicité problématique réelle et virtuelle.','L’Idée est constituée d’éléments différentiels, de rapports et de singularités ; elle se détermine en elle-même sans être une copie de ses solutions. Deleuze transforme le caractère problématique des Idées kantiennes en fonction génétique.','DR IV, p. 218–230'],
+ ['Genèse',tgDR,'Production des déterminations et de l’acte de penser, non récit d’une succession.','Distinguer la détermination idéelle du problème, les conditions intensives et les processus d’individuation/actualisation ; distinguer aussi la genèse de la pensée dans la rencontre. Ces opérations n’ont pas toutes le même statut ni le même ordre chronologique.','DR III–V'],
+ ['Facultés',tgKantReading,'Pouvoirs distincts et rapports déterminés selon les régimes critiques.','Sensibilité, imagination, entendement et raison ne sont pas interchangeables. Dans la lecture de Deleuze, les trois Critiques donnent à voir des rapports différents ; la question de la genèse de leur accord apparaît notamment dans le jugement esthétique.','La philosophie critique de Kant, architecture des trois Critiques'],
+ ['Facultés',tgDR,'Exercice singulier des facultés au-delà de leur accord de récognition.','Une rencontre force une faculté à son exercice propre, communiquant une violence à d’autres. L’accord discordant ne fait pas de la raison ou de l’entendement infini une faculté qui coordonne le tout d’avance.','DR III et IV, p. 249–250'],
+ ['Accord discordant',tgDR,'Communication entre les exercices hétérogènes des facultés.','Le signe rencontré force à sentir, à se souvenir ou à penser ce qui ne peut être reconnu sur le modèle d’un objet commun. Discordance n’est ni dispersion arbitraire ni rejet de la connaissance ordinaire.','DR III ; IV, p. 249–250']
+];
+for(const [term,regime,hook,definition,sources] of tgGlossRecords){
+ if(!GLOSS[term])GLOSS[term]={hook,definition,steps:[],connections:[],guardrail:'Ne pas transférer une définition d’un auteur à l’autre sans examiner sa fonction.',sources};
+ const old=GLOSS_CONTEXTS[term]?.[regime];
+ // Preserve extensive local readings. Where a local entry exists, add only a distinct clarification.
+ if(old){
+  if(term==='Accord discordant')continue;
+  const joined=old.definition?.includes(definition)?old.definition:[old.definition,definition].filter(Boolean).join(' ');
+  addGlossContext(term,regime,{...old,hook:old.hook||hook,definition:joined,sources:[old.sources,sources].filter(Boolean).join(' · ')});
+ }else addGlossContext(term,regime,{hook,definition,sources});
+}
+const tgGeneral={
+ 'Transcendantal':['Interroger les conditions de droit d’une expérience ou d’une connaissance.','Chez Kant, l’enquête transcendantale examine les conditions a priori de la connaissance des objets de l’expérience possible. Maïmon met à l’épreuve la légitimité et le fait de cette expérience ; Deleuze transforme la question en exigence de genèse du réel. Ces opérations ne se confondent pas avec le transcendant, qui désigne ce qui prétend outrepasser un domaine ou son immanence.'],
+ 'Quid juris':['Question du droit ou de la légitimité.','Chez Kant, distinguer la légitimité objective des catégories du fait de leur possession. Chez Maïmon, examiner également si leur rapport au contenu sensible est intelligible génétiquement.'],
+ 'Quid facti':['Question du fait, distincte de celle du droit.','Chez Kant, la distinction juridique structure la déduction des concepts purs ; chez Maïmon, le fait même de l’expérience nécessaire est soumis à examen. Ne pas donner à ces deux emplois exactement le même sens.'],
+ 'Donné':['Ce qui se présente à la sensibilité ou à la pensée, dont le statut dépend du régime philosophique.','Kant distingue réceptivité et synthèse ; Maïmon interroge la formation inconnue du donné ; Deleuze recherche les conditions génétiques de ce qui apparaît.'],
+ 'Déterminable':['Ce qui peut recevoir ou entrer dans une détermination, selon un rapport précis.','Chez Maïmon, le déterminable peut être pensé indépendamment de sa détermination dans une synthèse asymétrique. Chez Deleuze, la déterminabilité des éléments différentiels est un moment de l’Idée distinct de la détermination réciproque et complète.'],
+ 'Détermination':['Ce qui confère une relation ou un contenu déterminé à ce qui est à penser.','Il faut préciser le régime : dépendance asymétrique chez Maïmon, déterminations différentielles et singularités dans DR, déterminations temporelles selon une règle chez Kant.'],
+ 'Détermination réciproque':['Détermination mutuelle dans une relation.','Le rapport différentiel permet de déterminer les termes relativement les uns aux autres. Le principe maïmonien de déterminabilité asymétrique ne se réduit pas à cette opération ; Deleuze distingue encore réciprocité et détermination complète du problème.'],
+ 'Genèse transcendantale':['Recherche des opérations déterminantes à l’intérieur des conditions du réel.','Maïmon recherche l’intelligibilité de la production de l’intuition. Deleuze transforme cette exigence en genèse problématique et intensive du réel et de la pensée, sans recours à un entendement infini. La genèse n’est pas une simple succession chronologique de faits.']
+};
+for(const [term,[hook,definition]] of Object.entries(tgGeneral)){const g=GLOSS[term];g.hook=hook;g.definition=definition;}
+const tgStageData=[
+ {id:'a0-section-2',title:'Kant — De la succession à l’expérience objective',summary:'Distinguer les conditions d’un jugement objectif de l’explication de tel événement singulier.',acquis:'La légitimité des catégories ne se réduit pas à une habitude.',body:[
+ 'Tu filmes un bateau qui descend un cours d’eau. Les prises de vue peuvent être montrées dans n’importe quel ordre au montage ; mais pour connaître son déplacement objectif, il faut déterminer l’ordre de ses positions. Kant utilise lui-même le déplacement d’un bateau pour distinguer la succession des perceptions d’une succession dans l’objet. Une série d’images est insuffisante pour décider à elle seule de cette différence.',
+ 'La catégorie de causalité n’est donc pas un contenu visible parmi les images : elle règle la liaison objective de leurs déterminations temporelles. Le schématisme n’est pas un simple pont extérieur ; il rend précisément possible l’application des concepts purs aux phénomènes par des déterminations du temps. Cela donne à Kant une théorie des synthèses et de l’objectivité, et non seulement un catalogue de formes.',
+ 'Reste pourtant à distinguer la règle générale de l’expérience et la loi qui détermine cette succession singulière. La déduction des catégories ne fournit pas la connaissance empirique du courant, du vent ou du moteur du bateau. Maïmon s’installe dans ce problème, en demandant à la fois le droit et le fait de l’expérience objective.'
+ ],terms:[['Quid juris',tgKant],['Quid facti',tgKant],['Schématisme',tgKant],['Catégorie',tgKant]],ref:'kant',detail:'Deux questions à ne pas confondre',rows:[['Droit','Comment la liaison catégoriale vaut-elle pour les phénomènes ?'],['Connaissance particulière','Quelle loi et quelles conditions déterminent ce déplacement effectif ?'],['Fait chez Maïmon','Est-il établi que nous connaissons effectivement cette nécessité ?']],q:'La seule observation de l’ordre des images suffit-elle à établir la loi du déplacement ?',a:'Non. L’ordre objectif et sa liaison sous une règle ne s’identifient ni à la succession subjective des images ni à la découverte d’une loi particulière.'},
+ {id:'a0-section-3',title:'Maïmon — La règle doit rendre raison du donné',summary:'Le double problème de droit et de fait conduit au modèle différentiel, sans supprimer la finitude.',acquis:'Les rapports déterminants ne ressemblent pas à la représentation achevée.',body:[
+ 'Le problème devient plus aigu si l’on suppose que sensibilité et entendement ont des sources irréductiblement distinctes. Comment une règle de l’entendement peut-elle expliquer une intuition dont le contenu lui serait extérieur ? Maïmon recherche une intelligibilité commune au donné et à sa détermination. Il définit le donné par l’ignorance où nous sommes de son mode de formation.',
+ 'Une courbe peut être visible sans que nous connaissions la règle qui l’engendre. Le modèle différentiel de Maïmon s’intéresse aux rapports des éléments de l’intuition plutôt qu’à une décomposition en petites perceptions. Une définition réelle exprime une règle de construction ; mais ce modèle n’établit pas à lui seul la genèse de toutes les qualités sensibles ni une loi empirique particulière.',
+ 'La déterminabilité chez Maïmon désigne aussi un rapport asymétrique : une ligne peut être pensée indépendamment de sa rectitude, mais la rectitude d’une ligne dépend d’elle. Cela se distingue de la réciprocité d’un rapport différentiel. La connaissance intégrale reste l’idéal d’un entendement infini, et l’objection sceptique demeure pour le sujet fini. Deleuze conservera la recherche des rapports déterminants tout en refusant de fonder la genèse sur cet entendement supérieur.'
+ ],terms:[['Donné',maimonContext],['Principe de déterminabilité',maimonContext],['Rapport différentiel',maimonContext],['Entendement infini',maimonContext]],ref:'maimon',detail:'Trois distinctions dans la recherche de la genèse',rows:[['Déterminabilité asymétrique','Ligne et rectitude : un terme dépend de l’autre.'],['Rapport différentiel','Des éléments sont déterminés dans leur relation.'],['Complétude idéale','La connaissance intégrale du donné ne résulte pas de la seule formulation de la règle.']],q:'Le fait de connaître une construction mathématique permet-il de déduire toutes nos perceptions ?',a:'Non. Le modèle de genèse et la connaissance effective des déterminations empiriques doivent être distingués.'},
+ {id:'a0-section-4',title:'Bergson — La condition ne ressemble pas à son produit',summary:'La réalité virtuelle et la différence de nature écartent le modèle d’une reproduction du possible.',acquis:'L’actualisation est différenciation, non reconnaissance d’une forme préexistante.',body:[
+ 'L’intuition bergsonienne ne se contente pas de chercher une cause derrière ce que l’on voit. Elle remonte du mixte de l’expérience aux tendances qui le composent, par exemple la perception et la mémoire. Il s’agit de distinguer des différences de nature que la comparaison des résultats tout faits tend à ramener à des différences de degré.',
+ 'Le passé pur de Bergson n’existe pas comme une petite image présente mise en réserve ; son actualisation en souvenir constitue une détermination nouvelle dans le présent. Deleuze trouve dans cette lecture la possibilité de penser un réel virtuel dont le mode d’existence diffère de celui de ses actualisations.',
+ 'Maïmon et Bergson ne forment pas une chaîne historique linéaire : leurs problèmes sont distincts. C’est leur rencontre dans la construction de Deleuze qui permet de tenir ensemble l’exigence de détermination interne et l’idée que l’actualisation ne reproduit pas une forme déjà donnée.'
+ ],terms:[['Virtuel','Le Bergsonisme'],['Actualisation','Le Bergsonisme'],['Intuition','Le Bergsonisme']],ref:'bergson',detail:'Le passage du possible au virtuel',rows:[['Possible / réalisation','L’objet réalisé possède la forme du possible représenté.'],['Virtuel / actualisation','Les conditions se différencient ; le produit n’est pas leur copie.'],['Limite de la comparaison','Le virtuel bergsonien et les rapports différentiels de Maïmon ne sont pas identiques.']],q:'Un souvenir actuel est-il exactement l’image déjà stockée d’une perception passée ?',a:'Selon la reconstruction bergsonienne, non : il résulte de l’actualisation d’un passé virtuel dans une situation présente.'},
+ {id:'a0-section-5',title:'Deleuze — De la rencontre à la genèse du sensible',summary:'Distinguer genèse de la pensée, détermination idéelle et individuation intensive.',acquis:'L’empirisme transcendantal cherche des conditions singulières du réel.',body:[
+ 'Différence et répétition ne se limite pas à remplacer les catégories kantiennes par des équations. Le chapitre III demande ce qui fait réellement penser : une rencontre qui déjoue la récognition ordinaire force les facultés à exercer ce qui leur est propre. Le sens commun et l’identité de l’objet reconnu ne sont donc pas le modèle suffisant de la genèse de l’acte de penser.',
+ 'Le chapitre IV reconstruit l’Idée comme multiplicité. Les éléments différentiels, indéterminés pris isolément, se déterminent réciproquement dans des rapports ; la distribution des singularités donne une détermination complète du problème. Lautman aide à préciser pourquoi un problème ne se confond pas avec ses solutions, et Maïmon pourquoi les rapports ne doivent pas être extérieurs à des termes déjà formés.',
+ 'Le chapitre V distingue cette détermination virtuelle du rôle des différences d’intensité : l’individuation et les dynamismes spatio-temporels conditionnent l’actualisation de l’Idée. Les qualités et étendues produites ne ressemblent pas aux conditions qui les engendrent. Simondon fournit une ressource pour penser les tensions préindividuelles et l’individu comme résultat, sans que les deux théories de l’individuation soient identiques.',
+ 'Ces trois mouvements sont complémentaires, mais ils ne décrivent pas trois étapes chronologiques d’un même calcul. C’est pourquoi l’empirisme transcendantal n’est ni un empirisme psychologique, ni la fiction d’un entendement infini, ni la simple application d’un modèle mathématique aux phénomènes.'
+ ],terms:[['Empirisme transcendantal',tgDR],['Détermination réciproque',tgDR],['Détermination complète',tgDR],['Facultés',tgDR],['Intensité',tgDR]],ref:'dr',detail:'Trois problèmes génétiques qui ne se confondent pas',rows:[['DR III','Qu’est-ce qui engendre la pensée ? Rencontre, signe et exercice discordant.'],['DR IV','Qu’est-ce qui détermine le problème ? Éléments, rapports différentiels, singularités.'],['DR V','Qu’est-ce qui préside à l’actualisation ? Intensités, dynamismes, individuation.'],['Garde-fou','Le virtuel complètement déterminé n’est pas un objet déjà actualisé.']],q:'Un problème complètement déterminé contient-il sa solution actuelle comme une image en miniature ?',a:'Non. Les rapports et singularités déterminent le problème ; l’actualisation suppose des conditions intensives et des processus qui produisent des termes d’un autre régime.'}
+];
+const tgRoutes={
+ 'route-transc-genesis':{id:'a0-tg-map',title:'Condition transcendantale → genèse',summary:'Quatre moments distincts : conditions de droit, détermination du donné, différenciation et genèse de la pensée et du sensible.'},
+ 'route-subject':{id:'a0-tg-subject',title:'Sujet → impersonnel / préindividuel',summary:'Distinguer sujet de connaissance, sujet fini, champ impersonnel et individuation.'},
+ 'route-difference':{id:'a0-tg-difference',title:'Représentation → différence',summary:'Distinguer différence conceptuelle, rapport différentiel et intensité.'},
+ 'route-image-thought':{id:'a0-tg-thought',title:'Image de la pensée',summary:'Le passage du modèle de la récognition à la genèse de l’acte de penser.'},
+ 'interlude-emp-rat':{id:'a0-tg-emp',title:'Empirisme ↔ rationalisme',summary:'Pourquoi Maïmon maintient une exigence rationaliste et un doute empirique, et pourquoi Deleuze est empiriste transcendantal.'},
+ 'interlude-struct':{id:'a0-tg-struct',title:'Structuralisme',summary:'Distinguer rapports structuraux, détermination du problème et actualisation.'}
+};
+const tgDest={
+ kant:['author-kant','a0-maimon-x-kant','Kant · le défi de Maïmon','Les questions de légitimité et de fait.'],
+ kantwork:['work-kant','a0-tg-x-kantwork','La philosophie critique de Kant · le droit et les facultés','Le rapport entre déduction, schématisme et genèse de l’accord.'],
+ hume:['author-hume','a0-maimon-x-hume','Hume · nécessité et succession','Ce que la répétition de perceptions ne suffit pas à établir.'],
+ maimon:['author-maimon','a0-maimon-question','Maïmon · la double question','Le droit et le fait de la connaissance, puis la genèse du donné.'],
+ md:['author-maimon','a0-maimon-differential','Maïmon · les différentielles','Le modèle de rapport et sa limite empirique.'],
+ mi:['author-maimon','a0-maimon-overview','Maïmon · le donné et l’entendement infini','La tension entre rationalisme et scepticisme.'],
+ bergson:['work-bergson','a0-course-five','Le Bergsonisme · actualisation et création','Les divergences et les conditions du nouveau.'],
+ dr3:['work-dr','a0-tg-x-dr3','Différence et répétition III · la rencontre','Genèse des actes de pensée et critique de la récognition.'],
+ dr4:['work-dr','a0-maimon-x-dr4','Différence et répétition IV · la triple genèse','Déterminabilité, rapports, singularités.'],
+ dr5:['work-dr','a0-tg-x-dr5','Différence et répétition V · l’intensité','La condition intensive ne se confond pas avec le rapport différentiel.'],
+ lautman:['author-lautman','a0-maimon-x-lautman','Lautman · structure et genèse','Différence entre problème dialectique et détermination de l’intuition.'],
+ simondon:['author-simondon','a0-tg-x-simondon','Simondon · individuation','Distinguer le champ préindividuel et le virtuel deleuzien.']
+};
+for(const [r,{id,title,summary}] of Object.entries(tgRoutes))tgDest[r]=[r,id,title,summary];
+function tgTerms(terms){return '<div class="a0-gloss-terms" aria-label="Notions dans ce régime">'+terms.filter(([name,regime])=>getConceptRecord(name).regimes[regime]).map(([name,regime])=>button(name,'data-a0-local-term="'+e(name)+'" data-a0-context-regime="'+e(regime)+'"','a0-gloss-term')).join('')+'</div>'}
+function tgLinks(keys){return '<div class="a0-wh-links">'+keys.map(k=>{const [r,id,t,desc]=tgDest[k];return button(t,'data-a0-tg-dest="'+e(r)+'" data-a0-tg-focus="'+e(id)+'" data-a0-tg-summary="'+e(desc)+'"','a0-index-question')}).join('')+'</div>'}
+function tgDeep(parent,id,title,paras,refs,links,terms=[]){
+ if(!parent)return null;
+ const d=document.createElement('details');d.id=id;d.dataset.tgNote='';d.className='a0-wh-comparison';d.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext a0-course-body">'+paras.map(t=>'<p>'+e(t)+'</p>').join('')+tgTerms(terms)+'<p class="source-note">'+refs.map(k=>tgSources[k]).join(' · ')+'</p>'+tgLinks(links)+'</div>';parent.append(d);return d;
+}
+function tgAnnex(c,r){
+ const original=[...c.children],nav=original.find(n=>n.matches('nav.entity-pager'));
+ const annex=document.createElement('details');annex.id='a0-tg-annexes';annex.className='a0-annexes';annex.innerHTML='<summary>Annexes</summary>';
+ const families=new Map();
+ function family(name){if(!families.has(name)){const f=document.createElement('details');f.className='a0-annex-family';f.innerHTML='<summary>'+e(name)+'</summary>';families.set(name,f);annex.append(f)}return families.get(name)}
+ const kept=original.filter(n=>{
+  if(!n.matches('section,article,.section-card')||n.matches('.route-stage,.a0-reader-hero'))return false;
+  const title=norm(text(n.querySelector('h2,h3,h4')));
+  return n.id==='a1-proust-territory'||!!appendixGroup(n)||/^raccord(s)? (avec|dans|spinoza|a |du |sur )/.test(title)||!!(nav&&original.indexOf(n)>original.indexOf(nav));
+ });
+ for(const n of kept){
+  const title=text(n.querySelector('h2,h3,h4'));
+  const otherFamilies={arch:'L’Archéologie du savoir',mas:'Présentation de Sacher-Masoch',sim:'Simondon',bacon:'Francis Bacon. Logique de la sensation',stoa:'Les Stoïciens',marx:'Karl Marx'};
+  const name=n.id==='a1-proust-territory'?'Proust et les signes':/^Raccord/i.test(title)&&!/^Raccords dans l’Atlas/.test(title)?'Raccords entre dossiers':otherFamilies[n.id.split('-')[1]]||annexFamily(n);
+  const d=document.createElement('details');d.className='a0-annex-item';d.innerHTML='<summary><span class="a0-annex-item-title">'+e(title||'Passage conservé')+'</span></summary>';
+  n.removeAttribute('data-a0-section');n.classList.add('a0-annex-section');d.append(n);family(name).append(d);
+ }
+ c.append(annex);if(nav)c.append(nav);
+ return {annex,family};
+}
+const tgSide=[
+ {route:'route-subject',id:'a0-tg-subject',title:'De l’unité de conscience à l’individuation',at:'a0-section-6',body:[
+ 'Hume demande comment se constitue un sujet dans le donné ; Kant établit le rôle de l’unité de l’aperception dans la possibilité d’une connaissance objective. Ces problèmes ne s’annulent pas l’un l’autre : ils n’accordent pas le même statut au sujet. Maïmon introduit une difficulté supplémentaire. Le moi unifie ses représentations, mais cette unité relative n’établit pas à elle seule une substance connue comme immuable (Essai X).',
+ 'Chez Deleuze, la genèse de la pensée ne repose pas sur une récognition préalable ni sur l’entendement infini de Maïmon. La théorie des singularités impersonnelles de Logique du sens et la théorie de l’individuation dans DR V ouvrent un autre plan. Simondon invite à penser la résolution des tensions d’un champ préindividuel ; il ne s’agit pas de remplacer le sujet kantien par une substance impersonnelle, mais de rendre compte de la formation d’individus et de milieux. L’impersonnel ne signifie donc ni indistinction ni disparition de toute subjectivité.'
+ ],refs:['maimon','dr','simondon'],links:['route-transc-genesis','maimon','mi','simondon','dr5'],terms:[['Facultés',tgDR],['Entendement infini',tgDR]]},
+ {route:'route-difference',id:'a0-tg-difference',title:'De la différence représentée à la relation déterminante',at:'a0-section-6',body:[
+ 'Dans le régime représentatif, une différence peut servir à distinguer des objets sous un concept commun. Kant ne réduit pas toute connaissance à ce classement : il examine la synthèse et la diversité sensible. Maïmon interroge la constitution de ce qui est ainsi déterminé, en recherchant des rapports différentiels plutôt que des termes donnés indépendamment les uns des autres.',
+ 'Deleuze pousse plus loin la critique de la primauté de l’identité. Le rapport virtuel se détermine en lui-même ; l’intensité joue un rôle dans l’actualisation, produisant qualités et étendues qui présentent des différences mesurables ou représentables. Il faut donc distinguer la différence entre objets déjà constitués, le problème différentiel et l’inégalité intensive. Passer de l’un à l’autre ne signifie pas que toute différence quantitative observable est un rapport différentiel virtuel.'
+ ],refs:['maimon','dr'],links:['route-transc-genesis','md','dr4','dr5','interlude-struct'],terms:[['Différence',maimonContext],['Rapport différentiel',tgDR],['Intensité',tgDR]]},
+ {route:'route-image-thought',id:'a0-tg-thought',title:'Pourquoi reconnaître n’explique pas encore la pensée',at:'a0-section-5',body:[
+ 'Le désaccord entre les facultés ne commence pas tout simplement avec Deleuze : sa lecture de la troisième Critique de Kant a déjà posé la question de la genèse de l’accord libre entre imagination et entendement. Il ne faut donc pas rabattre tout Kant sur le sens commun logique ni lui attribuer directement les huit postulats de l’image dogmatique de la pensée.',
+ 'Maïmon demande une genèse intelligible du donné mais conserve l’horizon de l’entendement infini. DR III et IV relancent le problème autrement : une rencontre sensible force les facultés à un exercice propre, sans garantie d’un objet commun déjà reconnu et sans se placer du point de vue d’un esprit supérieur. L’exercice discordant ne déprécie pas la reconnaissance quotidienne ; il en refuse le statut de modèle suffisant de la genèse de la pensée.'
+ ],refs:['dr','voss'],links:['route-transc-genesis','kantwork','mi','dr3'],terms:[['Sens commun',tgKantReading],['Facultés',tgDR],['Accord discordant',tgDR]]},
+ {route:'interlude-emp-rat',id:'a0-tg-emp',title:'Maïmon : pourquoi rationalisme et scepticisme coexistent',at:'a0-section-4',body:[
+ 'L’alternative entre l’empirisme comme inventaire des faits et le rationalisme comme déduction de vérités est trop simple. Hume interroge la formation des croyances et l’écart entre conjonction et nécessité ; Kant cherche une légitimité de droit des synthèses objectives. Maïmon revendique des rapports intelligibles, mais doute que notre connaissance finie atteigne effectivement la nécessité recherchée. Son rationalisme ne supprime pas le scepticisme : il en rend le problème plus exigeant.',
+ 'Deleuze nomme empirisme transcendantal une recherche des conditions de l’expérience réelle. La rencontre, l’Idée-problème et les intensités ne sont ni des perceptions élémentaires accumulées ni les déductions d’un entendement infini. Le terme empirisme n’efface donc pas l’ambition transcendantale ; il signale un déplacement du problème, non un compromis entre deux écoles.'
+ ],refs:['hume','maimon','dr','voss'],links:['route-transc-genesis','hume','maimon','mi','dr3'],terms:[['Quid facti',maimonContext],['Empirisme transcendantal',tgDR]]},
+ {route:'interlude-struct',id:'a0-tg-struct',title:'La structure peut être génétique sans devenir un mécanisme unique',at:'a0-section-4',body:[
+ 'Dans une structure relationnelle, les termes tirent certaines déterminations de leur place et de leurs relations. Maïmon permet de remonter à une question distincte : comment des éléments non donnés comme intuitions finies peuvent-ils entrer dans des rapports intelligibles ? Lautman examine comment les problèmes dialectiques trouvent leur réalisation dans les théories mathématiques. Ces rapprochements explicitent plusieurs usages de la genèse, non une filiation historique directe avec le structuralisme.',
+ 'Chez Deleuze, la structure virtuelle de l’Idée comprend des rapports différentiels et des singularités. Leur détermination complète ne correspond pas à un inventaire de positions fixes ni à l’existence des individus actuels. Il faut un autre niveau d’explication — les intensités, les dynamismes et l’individuation — pour rendre compte des solutions et des formes produites. Une théorie de la structure ne suffit donc pas en elle-même à rendre raison de l’actualisation.'
+ ],refs:['maimon','lautman','dr'],links:['route-transc-genesis','md','lautman','dr4','dr5','route-difference'],terms:[['Rapport différentiel',tgDR],['Détermination complète',tgDR],['Actualisation',tgDR]]}
+];
+function installTg(c,r){
+ const rec=tgRoutes[r];
+ if(rec){
+  // setToc has already assigned all historical generated section IDs.
+  // Move original nodes, not copies: links, anchors, tables and actions survive.
+  const {annex,family}=tgAnnex(c,r);
+  if(r==='route-transc-genesis'){
+   const hero=c.querySelector('.route-intro');if(hero){hero.querySelector('p').textContent='De la validité de l’expérience possible à la genèse de l’expérience réelle : pourquoi Deleuze reprend et transforme la question de Kant.'}
+   const panel=document.createElement('section');panel.id='a0-tg-map';panel.className='section-card a0-course-section';panel.innerHTML='<h3>Parcours de lecture</h3><div class="bodytext a0-course-body"><p>Les quatre moments de cette route ne sont pas quatre doctrines identiques : Maïmon interroge la détermination du donné, Bergson la différenciation du virtuel, et Deleuze reprend ces deux exigences dans un projet propre.</p></div><details id="a0-tg-map-fold" class="a0-map-shell"><summary>Carte du parcours</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],tgStageData.map(ch=>[button(ch.title,'data-a0-reader-preview="tg" data-a0-course-target="'+ch.id+'" data-a0-preview-summary="'+e(ch.summary)+'"','a0-map-title'),ch.summary,ch.acquis]))+'</div></details><details id="a0-tg-gloss"><summary>Les notions dans leur contexte</summary><div class="bodytext">'+tgStageData.map(ch=>'<section class="a0-gloss-group"><h4>'+e(ch.title.split(' — ')[0])+'</h4>'+tgTerms(ch.terms)+'</section>').join('')+'</div></details>';
+   hero?.after(panel);
+   const archive=family('Versions antérieures du parcours');
+   const stageLinks=[['kant','kantwork','hume'],['maimon','md','mi'],['bergson'],['dr3','dr4','dr5','lautman','simondon']];
+   for(const [i,ch] of tgStageData.entries()){
+    const n=c.querySelector('#'+ch.id), card=n?.querySelector('.stage-card');if(!card)continue;
+    const h=card.querySelector('h3');if(h)h.textContent=ch.title;
+    const prior=document.createElement('details');prior.id='a0-tg-archive-'+i;prior.className='a0-annex-item';prior.innerHTML='<summary>'+e(ch.title.split(' — ')[0]+' · rédaction antérieure')+'</summary>';
+    card.querySelectorAll(':scope > .route-short,:scope > .route-rich').forEach(x=>prior.append(x));archive.append(prior);
+    const content=document.createElement('div');content.className='bodytext a0-course-body';content.dataset.tgStage='';content.innerHTML=ch.body.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(ch.terms)+'<p class="source-note">'+tgSources[ch.ref]+'</p>';
+    const after=card.querySelector(':scope > .stage-ref:last-of-type')||card.querySelector(':scope > .stage-ref');if(after)after.before(content);else card.append(content);
+    const deep=document.createElement('details');deep.id='a0-tg-deep-'+i;deep.className='a0-inline-chapter';deep.innerHTML='<summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body">'+whTable(['Distinction','Portée'],ch.rows.map(row=>[e(row[0]),row[1]]))+'<details id="a0-tg-exercise-'+i+'"><summary>Question de travail</summary><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></details></div>';
+    card.append(deep);card.insertAdjacentHTML('beforeend',tgLinks(stageLinks[i]));n.dataset.a0CourseSection='tg-'+i;
+   }
+   const closing=c.querySelector('.route-closing');if(closing)closing.querySelector('p').textContent='Le geste transcendantal ne disparaît pas : il est transformé. Le problème est maintenant de comprendre les rapports qui déterminent les conditions, et la manière dont des déterminations singulières s’actualisent. La genèse du sensible et la genèse de la pensée sont deux problèmes articulés, non une même formule.';
+   const continuation=document.createElement('section');continuation.id='a0-tg-continuations';continuation.className='section-card a0-course-section';continuation.innerHTML='<h3>Les prolongements du parcours</h3><div class="bodytext a0-course-body"><p>Ces cinq dossiers reprennent chacun une conséquence distincte. Leurs titres indiquent la question étudiée avant le passage vers le dossier correspondant.</p></div>'+tgLinks(['route-subject','route-difference','route-image-thought','interlude-emp-rat','interlude-struct']);
+   annex.before(continuation);
+   const source=document.createElement('details');source.id='a0-tg-sources';source.className='a0-annex-family';source.innerHTML='<summary>Sources et état de lecture</summary><div class="bodytext"><p>'+tgSources.kant+'</p><p>'+tgSources.maimon+'</p><p>'+tgSources.dr+'</p><p>'+tgSources.voss+'</p><p>La V11.12 constitue une synthèse éditoriale appuyée sur les lectures antérieures et les passages kantiens de la déduction, du schématisme et de la seconde analogie, consultés en traduction. Elle n’est pas une nouvelle collation intégrale des œuvres ; les limites de lecture de chaque dossier demeurent explicites. Les exemples filmiques et les tableaux sont des reconstructions pédagogiques.</p></div>';annex.prepend(source);
+  }else{
+   const side=tgSide.find(x=>x.route===r);
+   if(side){
+    const sec=document.createElement('section');sec.id=side.id;sec.className='section-card a0-course-section';sec.dataset.tgSide='';sec.innerHTML='<h3>'+e(side.title)+'</h3><div class="bodytext a0-course-body">'+side.body.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(side.terms)+'<p class="source-note">'+side.refs.map(k=>tgSources[k]).join(' · ')+'</p>'+tgLinks(side.links)+'</div>';
+    const at=c.querySelector('#'+side.at);if(at&&!at.closest('.a0-annexes'))at.after(sec);else annex.before(sec);
+   }
+  }
+  // Old numbering is retained; the sommaire only contains the main reading.
+  categorize(c);setToc();
+ }
+ if(r==='author-kant')tgDeep(c.querySelector('#a0-maimon-x-kant'),'a0-tg-x-kant','Le parcours Kant–Maïmon–Deleuze',[],['kant','maimon'],['route-transc-genesis']);
+ if(r==='work-kant')tgDeep(c.querySelector('#a0-section-9'),'a0-tg-x-kantwork','De la déduction et du schématisme à la genèse de l’accord',[
+  'La Critique de la raison pure légitime la portée des catégories pour l’expérience possible ; le schématisme en expose la médiation temporelle. La troisième Critique, dans la lecture de Deleuze, aborde aussi la genèse du libre accord de l’imagination et de l’entendement : il serait donc erroné d’attribuer à Kant une absence pure et simple de tout problème génétique.'
+ ],['kant','voss'],['route-transc-genesis','route-image-thought'],[['Transcendantal',tgKant],['Schématisme',tgKant]]);
+ if(r==='author-maimon'){
+  const p=c.querySelector('#a0-maimon-parcours');if(p)p.insertAdjacentHTML('beforeend',tgLinks(['route-transc-genesis','interlude-emp-rat']));
+ }
+ if(r==='work-dr'){
+  tgDeep(c.querySelector('#a1-dr-three'),'a0-tg-x-dr3','Le problème transcendantal de la rencontre',[
+   'La récognition ne rend pas raison du commencement de la pensée. La critique du décalque des conditions sur les faits reconnus conduit à l’exercice propre et discordant des facultés. Le passage au chapitre IV ne remplace pas cette question par une équation ; il approfondit le statut du problématique.'
+  ],['dr','voss'],['route-transc-genesis','route-image-thought'],[['Empirisme transcendantal',tgDR],['Accord discordant',tgDR]]);
+  tgDeep(c.querySelector('#a1-dr-five'),'a0-tg-x-dr5','L’intensité n’est pas le rapport différentiel virtuel',[
+   'L’Idée détermine le problème dans les rapports et singularités ; l’intensité préside aux processus d’individuation et d’actualisation. Une genèse des qualités et des étendues ne s’explique donc ni par la seule structure virtuelle ni par leur comparaison représentative.'
+  ],['dr','simondon'],['route-transc-genesis','route-difference','route-subject','interlude-struct'],[['Intensité',tgDR],['Détermination complète',tgDR]]);
+ }
+ if(r==='author-simondon'){
+  const p=[...c.children].find(n=>/^\d+\.\s*.*[Ii]ndividuation/.test(text(n.querySelector('h3'))))||[...c.children].find(n=>n.matches('section.section-card')&&!n.matches('.a0-reader-hero'));
+  tgDeep(p,'a0-tg-x-simondon','Du préindividuel à la genèse deleuzienne',[
+   'La relation individu–milieu et le champ métastable font comprendre que l’individuation ne se déduit pas de l’individu achevé. Deleuze rapproche l’individuation de l’actualisation des Idées tout en maintenant un statut propre aux rapports virtuels et à l’intensité. Préindividuel et virtuel ne désignent donc pas deux noms rigoureusement synonymes.'
+  ],['simondon','dr'],['route-transc-genesis','route-subject','dr5']);
+ }
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -2791,7 +3010,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -2803,17 +3022,17 @@ function filterList(){
 function filterGloss(){
  const query=norm(document.getElementById('a0-search')?.value),regime=document.getElementById('a0-filter')?.value||'',letter=state.letter||'';
  const all=Object.keys(GLOSS).filter(n=>n!=='Récognition'||!recognitionAlias(n));
- const exact=all.some(n=>norm(n).includes(query));
+ const exact=all.some(n=>(!regime||glossaryRegimes(n)[regime])&&norm(n).includes(query));
  const filtered=all.filter(n=>{
   if(letter&&!norm(n).startsWith(norm(letter)))return false;
-  const regs=GLOSS_CONTEXTS[n]||{};
+  const regs=glossaryRegimes(n);
   if(regime&&!regs[regime])return false;
   if(!query||norm(n).includes(query))return true;
   if(exact)return false;
   return norm(Object.keys(regs).join(' ')+' '+(GLOSS[n]?.hook||'')+' '+(GLOSS[n]?.definition||'')).includes(query)
  }).sort((a,b)=>{if(query){const score=x=>norm(x)===query?0:norm(x).startsWith(query)?1:2;const d=score(a)-score(b);if(d)return d}return a.localeCompare(b,'fr')});
  const size=40,pages=Math.max(1,Math.ceil(filtered.length/size));glossPage=Math.min(Math.max(glossPage,0),pages-1);
- document.getElementById('a0-gloss-results').innerHTML=filtered.slice(glossPage*size,(glossPage+1)*size).map(n=>'<article class="a0-gloss-entry" data-a0-term="'+e(n)+'"><button type="button" class="a0-term-entry" data-a0-gloss-open="'+e(n)+'"><strong>'+e(n)+'</strong><span>'+e(GLOSS[n]?.hook||'')+'</span><span class="a0-term-cue">Consulter →</span></button></article>').join('')||'<p>Aucune entrée ne correspond à cette recherche.</p>';
+ document.getElementById('a0-gloss-results').innerHTML=filtered.slice(glossPage*size,(glossPage+1)*size).map(n=>'<article class="a0-gloss-entry" data-a0-term="'+e(n)+'"><button type="button" class="a0-term-entry" data-a0-gloss-open="'+e(n)+'"><strong>'+e(n)+'</strong><span>'+e((regime?glossaryRegimes(n)[regime]?.hook:'')||GLOSS[n]?.hook||'')+'</span><span class="a0-term-cue">Consulter →</span></button></article>').join('')||'<p>Aucune entrée ne correspond à cette recherche.</p>';
  document.getElementById('a0-gloss-page').textContent=(glossPage+1)+' / '+pages;
  document.querySelector('[data-a0-page="-1"]').disabled=glossPage===0;
  document.querySelector('[data-a0-page="1"]').disabled=glossPage>=pages-1;
@@ -2821,11 +3040,12 @@ function filterGloss(){
  document.querySelectorAll('[data-a0-letter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.a0Letter===letter)));
  savePosition();
 }
-function definition(name,context=''){
+function definition(name,context='',explicitRegime=''){
  const r=getConceptRecord(name);
  if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
- const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-riemann'?riemannContext:'',p==='author-lautman'?lautmanContext:'',p==='author-maimon'?maimonContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
+ const selectedRegime=p==='glossary'?document.getElementById('a0-filter')?.value:'';
+ const preferred=[explicitRegime,selectedRegime,...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-kant'?tgKant:'',p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-riemann'?riemannContext:'',p==='author-lautman'?lautmanContext:'',p==='author-maimon'?maimonContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
  const localDef=p==='work-bergson'?bergsonLocalGloss.get(name):'';
  const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
@@ -2847,12 +3067,13 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0TgDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0TgSummary,route:a.a0TgDest,target:a.a0TgFocus});return}
  if(a.a0MaimonDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0MaimonSummary,route:a.a0MaimonDest,target:a.a0MaimonFocus});return}
  if(a.a0LautmanDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0LautmanSummary,route:a.a0LautmanDest,target:a.a0LautmanFocus});return}
  if(a.a0RiemannDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0RiemannSummary,route:a.a0RiemannDest,target:a.a0RiemannFocus});return}
  if(a.a0PeirceDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0PeirceSummary,route:a.a0PeirceDest,target:a.a0PeirceFocus});return}
  if(a.a0WhDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0WhSummary,route:a.a0WhDest,target:a.a0WhFocus});return}
- if('a0LocalTerm'in a){definition(a.a0LocalTerm);return}
+ if('a0LocalTerm'in a){definition(a.a0LocalTerm,'',a.a0ContextRegime);return}
  if('a0MapAll'in a){const ds=[...main().querySelectorAll('#a0-map-shell details.a1kant-extra')],open=ds.some(d=>!d.open);ds.forEach(d=>d.open=open);b.setAttribute('aria-expanded',String(open));b.textContent=open?'Replier les six volets':'Ouvrir les six volets';savePosition();return}
  if('a0Nav'in a){closeDialog();navigate(a.a0Nav);return}
  if('a0Preview'in a||'a0ReaderPreview'in a){ev.preventDefault();ev.stopImmediatePropagation();previewForButton(b);return}
@@ -2932,7 +3153,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.11',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.12',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
