@@ -4919,6 +4919,1054 @@ function installSu(c,r){
  if(r==='route-difference')add('#a0-section-6 .stage-card','a0-su-side-difference','Individuation et différence ne présupposent pas une identité','La différence intrinsèque de rapports virtuels et l’intensité qui conditionne l’individuation ne se laissent pas expliquer par la comparaison de sujets déjà identifiés. L’identité de la personne est un problème dérivé ; cela ne signifie pas que les individus constitués seraient irréels.',['dr','sim'],['route','drfive','simondon'],[['Individuation',regime(5)],['Intensité',regime(5)]]);
 }
 
+/* V11.19 — De la représentation à la différence. */
+const diStages=[
+ {
+  "id": "a0-section-2",
+  "title": "Platon — La différence est-elle l’écart à un modèle ?",
+  "summary": "Distinguer participation, sélection des prétendants et altérité dans le Sophiste.",
+  "acquis": "Le simulacre dans la lecture deleuzienne remet en question la primauté du modèle ; l’Autre platonicien ne se réduit pas au néant.",
+  "reg": "Platon · Sophiste et division",
+  "refs": [
+   "platon",
+   "dr",
+   "lds"
+  ],
+  "body": [
+   "Sur un plateau, plusieurs interprètes jouent un même personnage. Si un modèle fixé à l’avance décide de la justesse de leur jeu, leurs différences se mesurent à leur fidélité. Mais il est aussi possible qu’une interprétation inattendue transforme ce que nous concevions du personnage. Ce contraste aide à entrer dans la lecture que Deleuze fait de Platon, à condition de ne pas faire de Platon le simple défenseur de la copie conforme.",
+   "Dans le Politique et le Sophiste, la division est une méthode de recherche et de définition : elle distingue des arts, pratiques et prétendants dont les titres sont difficiles à départager. Deleuze lit cette méthode comme une sélection qui met en jeu la participation à un fondement. Le Sophiste différencie notamment la production d’images ressemblantes et la production d’apparences qui modifient les proportions pour produire un effet. Le simulacre ne se réduit donc pas à une image moins réussie. Dans l’appendice de Logique du sens sur Platon, Deleuze transforme ce problème en critique de la distribution modèle–copie.",
+   "Le Sophiste contient toutefois une difficulté irréductible à cette sélection. Parmi les grands genres ou formes, il distingue l’être, le mouvement, le repos, le Même et l’Autre. Dire que le mouvement n’est pas le repos ne le fait pas tomber dans le néant : il participe à l’Autre par rapport au repos. Le non-être est examiné comme altérité, ce qui rend possible la proposition fausse sans faire du faux une parole sur rien. Cette distinction donne déjà à la différence une fonction positive dans la pensée platonicienne ; elle ne constitue pas encore l’ontologie de Deleuze.",
+   "Dans Différence et répétition, Deleuze interroge la manière dont la qualification des ressemblances s’appuie sur un fondement qui privilégie certaines identités et relations. Renverser le platonisme n’est pas simplement préférer une mauvaise copie à une bonne : il s’agit de transformer le principe de sélection, de penser des systèmes dont les séries divergentes ne sont pas subordonnées à un modèle identique. Pour comprendre pourquoi la différence reste souvent prise dans un cadre préalable, il faut maintenant examiner la définition aristotélicienne."
+  ],
+  "terms": [
+   [
+    "Division",
+    "Méthode de distinction et recherche de définition ; Deleuze y lit aussi une procédure de sélection des prétendants."
+   ],
+   [
+    "Participation",
+    "Relation aux formes dont le statut varie selon les dialogues ; dans la lecture de Deleuze, enjeu de qualification des prétendants."
+   ],
+   [
+    "Modèle",
+    "Terme qui permet d’évaluer certaines ressemblances ou prétentions ; cette reconstruction ne résume pas toute la théorie platonicienne."
+   ],
+   [
+    "Autre",
+    "Grand genre du Sophiste par lequel une chose diffère d’une autre."
+   ],
+   [
+    "Non-être",
+    "Dans le Sophiste, le non-être relatif peut se comprendre comme autre que, et non comme néant absolu."
+   ],
+   [
+    "Simulacre",
+    "Dans la lecture deleuzienne, système d’écarts qui ne se laisse pas mesurer seulement par ressemblance à un modèle ; distinguer la construction propre de Platon."
+   ]
+  ],
+  "detail": "Deux problèmes dans la lecture du Sophiste",
+  "rows": [
+   [
+    "Division",
+    "Distinguer des pratiques, prétentions et formes."
+   ],
+   [
+    "Image ressemblante et apparence",
+    "Distinguer production selon des proportions du modèle et production d’un effet d’apparence."
+   ],
+   [
+    "Même et Autre",
+    "Identité à soi et différence à l’égard d’autres ; ne pas assimiler l’Autre à un défaut."
+   ],
+   [
+    "Non-être relatif",
+    "Permet de penser l’altérité et d’analyser le faux."
+   ],
+   [
+    "Renversement deleuzien",
+    "Déplacer la mesure des copies vers la consistance de relations divergentes."
+   ]
+  ],
+  "q": "Dire qu’un mouvement n’est pas un repos revient-il à lui refuser toute réalité ?",
+  "a": "Non. La négation relative marque une différence à l’égard du repos. Le mouvement participe à l’être et à l’Autre ; le problème platonicien permet de distinguer différence et néant.",
+  "links": [
+   "platon",
+   "lds",
+   "dr1",
+   "aristote"
+  ]
+ },
+ {
+  "id": "a0-section-3",
+  "title": "Aristote — Que permet de connaître une différence spécifique ?",
+  "summary": "Comprendre genre, espèce, différence spécifique et multiplicité des sens de l’être.",
+  "acquis": "La définition différencie dans un domaine déterminé ; elle ne constitue pas à elle seule une genèse intensive.",
+  "reg": "Aristote · Métaphysique",
+  "refs": [
+   "aristote",
+   "dr"
+  ],
+  "body": [
+   "Si l’on classe des instruments de tournage, distinguer deux familles d’appareils par la fonction de leur dispositif permet de savoir ce que l’on peut attendre de chacun. Une différence sélectionnée comme essentielle organise ce classement. Aristote donne une portée autrement exigeante à ce problème : la définition doit rendre intelligible ce qu’est une chose, pas simplement lui attribuer une étiquette.",
+   "La différence spécifique détermine une espèce à l’intérieur d’un genre. Dans l’exemple traditionnel de l’animal doué de raison, le genre fournit une détermination commune et la différence exprime ce qui distingue une espèce d’autres espèces. Une différence accidentelle, telle la couleur d’un objet pris isolément, ne remplit pas nécessairement cette fonction. Dans Métaphysique Δ et Ι, identité, altérité, différence et contrariété ne sont pas équivalentes. La contrariété constitue un régime de différence maximale à l’intérieur d’un cadre pertinent ; toute différence n’est donc pas une opposition complète.",
+   "La question se complique lorsque l’on demande quel genre contient tous les êtres. L’être n’est pas un genre suprême : il se dit de plusieurs manières, notamment en relation à la substance. L’unité de référence ne doit pas être confondue avec un genre commun ni avec une théorie médiévale déjà constituée de l’analogie. L’expression analogie du jugement désigne chez Deleuze un des mécanismes qui organisent la représentation ; son usage à propos d’Aristote est une reconstruction philosophique.",
+   "Dans le chapitre I de Différence et répétition, Deleuze montre la puissance et la limite de la différence spécifique : elle détermine les différences à partir du même genre et traite les individus depuis des déterminations déjà exprimables. Mais Aristote dispose aussi de l’acte, de la puissance et de la causalité pour penser la formation des êtres. La critique porte sur la fonction représentative de la différence, non sur l’affirmation que toute la philosophie aristotélicienne serait un catalogue. Le prochain problème est celui de la certitude des distinctions elles-mêmes."
+  ],
+  "terms": [
+   [
+    "Genre",
+    "Détermination commune sous laquelle des espèces peuvent être définies."
+   ],
+   [
+    "Espèce",
+    "Détermination d’un genre au moyen d’une différence pertinente pour la définition."
+   ],
+   [
+    "Différence spécifique",
+    "Détermination essentielle qui distingue des espèces dans un genre donné."
+   ],
+   [
+    "Contrariété",
+    "Différence maximale dans un domaine adéquat ; distincte de toute altérité."
+   ],
+   [
+    "Analogie",
+    "Chez Aristote, l’être se dit de plusieurs manières et peut présenter une unité de référence ; ne pas confondre avec la doctrine scolastique ou la reconstruction deleuzienne."
+   ],
+   [
+    "Substance",
+    "Terme central des sens de l’être, dont le statut varie entre les Catégories et la Métaphysique."
+   ]
+  ],
+  "detail": "Classification et explication",
+  "rows": [
+   [
+    "Altérité",
+    "Deux êtres ne sont pas identiques ; cela ne fixe pas le domaine de comparaison."
+   ],
+   [
+    "Différence",
+    "Précise selon quoi des êtres différents le sont."
+   ],
+   [
+    "Différence spécifique",
+    "Définit des espèces dans un genre, non toute singularité individuelle."
+   ],
+   [
+    "Contrariété",
+    "Écart maximal sous une détermination commune."
+   ],
+   [
+    "Genèse",
+    "Question distincte : comment se constitue ce qui peut ensuite être défini ?"
+   ]
+  ],
+  "q": "Deux individus d’une même espèce n’ont-ils donc aucune différence ?",
+  "a": "Ils partagent ici une définition spécifique, mais présentent des déterminations individuelles distinctes. La différence spécifique ne prétend pas épuiser toutes les différences réelles. Deleuze demande comment penser les conditions de leur formation.",
+  "links": [
+   "aristote",
+   "platon",
+   "dr1",
+   "ontology"
+  ]
+ },
+ {
+  "id": "a0-section-4",
+  "title": "Descartes — Une distinction claire permet-elle de saisir la genèse ?",
+  "summary": "Distinguer critère de certitude, distinctions réelle, modale et de raison.",
+  "acquis": "La distinction claire règle une exigence de connaissance ; elle n’est pas un mécanisme d’individuation.",
+  "reg": "Descartes · Principes de la philosophie",
+  "refs": [
+   "descartes",
+   "dr"
+  ],
+  "body": [
+   "Il arrive qu’une scène filmée soit trouble à cause de la lumière. Une correction rend les formes plus nettes ; on peut alors discriminer deux objets autrefois confondus. Cette opération est nécessaire pour connaître ce que l’image présente. Elle ne dit pas, à elle seule, comment les objets se sont formés. Le contraste aide à poser la différence entre la distinction comme condition de certitude et la genèse ontologique.",
+   "Dans les Principes de la philosophie I, §§45–46, Descartes distingue perception claire et perception distincte : la première est présente à un esprit attentif, la seconde est séparée des autres de telle manière que ce qui lui appartient clairement soit saisi sans confusion. Le doute des Méditations cherche un fondement certain de la connaissance, et la règle du clair et distinct s’inscrit dans un argument sur la vérité dont la garantie divine est déterminante. Ce n’est pas un conseil pratique consistant à ne conserver que des images nettes.",
+   "Les §§60–62 des Principes font intervenir trois types de distinction. La distinction réelle concerne des substances que nous pouvons concevoir clairement et distinctement l’une sans l’autre ; la distinction modale distingue par exemple un mode de sa substance ou des modes d’une même substance ; la distinction de raison concerne notamment une substance et l’attribut sans lequel nous ne pouvons la concevoir. Ces distinctions ont des engagements ontologiques différents. La distinction réelle de l’âme et du corps ne fait d’ailleurs pas disparaître le problème de leur union, traité dans la sixième Méditation.",
+   "Deleuze conteste dans Différence et répétition la priorité donnée à la bonne nature de la pensée et à la récognition. Il propose aussi, au chapitre IV, un régime de l’Idée qui noue distinction et obscurité autrement : l’Idée est distincte en tant que déterminée par rapports et singularités sans pour autant constituer un objet clairement reconnu. Il ne suffit donc pas d’opposer la lumière cartésienne à un éloge du confus. Leibniz va montrer qu’une différence peut être interne et impliquer une détermination beaucoup plus riche que la distinction de deux choses reconnues."
+  ],
+  "terms": [
+   [
+    "Clair et distinct",
+    "Critère de perception vraie dans le cadre cartésien, dont les conditions sont examinées métaphysiquement."
+   ],
+   [
+    "Distinction réelle",
+    "Distinction entre substances concevables clairement et distinctement l’une sans l’autre."
+   ],
+   [
+    "Distinction modale",
+    "Distinction d’un mode par rapport à une substance ou entre modes de celle-ci, sans indépendance substantielle des modes."
+   ],
+   [
+    "Distinction de raison",
+    "Distinction de pensée entre déterminations qui ne se séparent pas ainsi dans la chose."
+   ],
+   [
+    "Attribut principal",
+    "Détermination par laquelle la nature d’une substance est connue, telle pensée ou étendue."
+   ]
+  ],
+  "detail": "La distinction ne possède pas toujours le même statut",
+  "rows": [
+   [
+    "Clarté",
+    "Ce qui est présent et manifeste à un esprit attentif."
+   ],
+   [
+    "Distinction",
+    "Délimitation de ce qui est connu sans confusion."
+   ],
+   [
+    "Réelle",
+    "Concerne des substances ; implique des thèses métaphysiques."
+   ],
+   [
+    "Modale",
+    "Concerne des manières d’être et leur dépendance."
+   ],
+   [
+    "De raison",
+    "Distinction de pensée sans séparation correspondante dans la chose."
+   ]
+  ],
+  "q": "Puis-je conclure de deux aspects que je distingue intellectuellement qu’il existe deux substances séparées ?",
+  "a": "Non. Descartes distingue précisément distinction de raison, modale et réelle. La distinction d’aspects d’une chose n’autorise pas automatiquement une séparation substantielle.",
+  "links": [
+   "descartes",
+   "kant",
+   "leibniz",
+   "image",
+   "dr4"
+  ]
+ },
+ {
+  "id": "a0-di-leibniz",
+  "title": "Leibniz — Une différence peut-elle être entièrement interne ?",
+  "summary": "Relier raison suffisante, concept individuel complet, indiscernables et compossibilité.",
+  "acquis": "L’individu ne se réduit pas à sa place ou à une espèce ; le cadre leibnizien garde la cohérence du monde et la raison suffisante.",
+  "reg": "Leibniz · Discours de métaphysique",
+  "refs": [
+   "leib",
+   "dr",
+   "lds"
+  ],
+  "body": [
+   "Deux prises d’une même scène paraissent identiques à un examen rapide. Elles comportent pourtant des microdifférences de lumière, de gestes ou de respiration. À pousser ce rapprochement, une question surgit : deux individus peuvent-ils être distincts uniquement par leur numéro ou leur place, sans aucune différence dans leurs déterminations ? Leibniz ne répond pas par une technique de détection ; son principe relève d’une métaphysique de l’individualité.",
+   "Dans le Discours de métaphysique §§8–9, l’individu possède une notion complète telle que tous ses prédicats vrais s’y inscrivent. La Monade telle que Leibniz la pense n’est pas une petite partie matérielle ; elle exprime le monde selon un point de vue. Le principe des indiscernables exclut l’existence de substances réelles ne présentant aucune différence interne ; la raison suffisante demande pourquoi il en est ainsi plutôt qu’autrement. La notion complète n’implique pas que nous puissions effectivement déduire toute la vie d’autrui ni que chaque vérité contingente devienne logiquement nécessaire.",
+   "La distinction entre possible, compossible et incompossible est décisive. Il n’est pas suffisant qu’une détermination soit pensable pour qu’elle coexiste avec toutes les autres dans un même monde. Les mondes possibles ont des rapports de compatibilité et le choix divin intervient dans l’explication de l’existence de ce monde. La logique des séries convergentes que Deleuze reconstruit chez Leibniz dans Logique du sens n’est pas identique à chacune des formulations leibniziennes. Elle fournit toutefois un outil pour poser un problème : les séries qui divergent doivent-elles toujours appartenir à des mondes exclusifs ?",
+   "Dans Différence et répétition, Deleuze oppose à la représentation organique, finie, une représentation orgique ou infinie dont Leibniz et Hegel offrent des versions distinctes. Leibniz rend pensable la différence infinitésimale et l’individu irréductible à une espèce ; cependant, la détermination demeure liée au concept et à la cohérence d’un monde. Deleuze cherche à rendre consistantes les divergences sans subordonner leur affirmation à un choix transcendant. Kant, lui, conteste déjà la suffisance de la comparaison des concepts pour rendre compte des différences données dans l’espace."
+  ],
+  "terms": [
+   [
+    "Concept complet",
+    "Notion individuelle comprenant les prédicats vrais de l’individu ; distinguer le concept métaphysique de notre connaissance finie."
+   ],
+   [
+    "Indiscernables",
+    "Principe selon lequel deux substances ne peuvent être distinctes par le seul nombre sans différence interne."
+   ],
+   [
+    "Raison suffisante",
+    "Exigence d’une raison pour laquelle une vérité ou un fait est ainsi plutôt qu’autrement."
+   ],
+   [
+    "Compossibilité",
+    "Compatibilité de possibles dans un même monde."
+   ],
+   [
+    "Incompossibilité",
+    "Rapport entre possibles dont la coexistence ne forme pas un même monde possible."
+   ],
+   [
+    "Point de vue",
+    "Mode singulier d’expression du monde par une substance, non simple emplacement extérieur."
+   ]
+  ],
+  "detail": "Le concept ne signifie pas toujours généralité",
+  "rows": [
+   [
+    "Genre et espèce",
+    "Portent sur des déterminations communes."
+   ],
+   [
+    "Notion individuelle complète",
+    "Comprend les prédicats d’un individu."
+   ],
+   [
+    "Indiscernables",
+    "Exclut des individus entièrement identiques quant à leurs déterminations internes."
+   ],
+   [
+    "Compossibilité",
+    "Condition de coexistence dans un monde."
+   ],
+   [
+    "Divergence (Deleuze)",
+    "Interroger le privilège de la convergence sans effacer la construction leibnizienne."
+   ]
+  ],
+  "q": "Le concept individuel complet fait-il de toutes les actions une nécessité logique ?",
+  "a": "Non. Leibniz distingue les vérités nécessaires et les vérités contingentes et ne confond pas certitude divine avec nécessité absolue. La notion complète est un principe métaphysique, non une capacité humaine de prédire une vie.",
+  "links": [
+   "leibniz",
+   "pli",
+   "kant",
+   "dr1",
+   "lds"
+  ]
+ },
+ {
+  "id": "a0-di-kant",
+  "title": "Kant et Maïmon — Pourquoi le concept ne suffit-il pas à produire le donné ?",
+  "summary": "Distinguer intuition, identité conceptuelle et détermination génétique.",
+  "acquis": "Deux contenus conceptuellement identiques peuvent différer par leurs positions sensibles ; Maïmon interroge la genèse des rapports.",
+  "reg": "Kant · Critique de la raison pure",
+  "refs": [
+   "kant",
+   "maimon",
+   "dr"
+  ],
+  "body": [
+   "Une main gauche et une main droite peuvent partager les mêmes rapports de longueur et d’angles, sans se superposer par translation ou rotation dans l’espace ordinaire. On peut les distinguer par leur orientation, même si leur description intrinsèque commune ne suffit pas à le faire. Kant examine les contreparties incongruentes dès 1768 ; la signification qu’il donne à cet exemple évolue avec son analyse de l’espace. Il ne s’agit pas d’une réfutation de toute métaphysique par une expérience de géométrie.",
+   "Dans l’Amphibolie des concepts de réflexion de la Critique de la raison pure, il conteste la transposition des conditions de comparaison intellectuelle aux phénomènes. Deux phénomènes ne sont pas nécessairement identiques parce que leurs concepts sont identiques : la situation dans l’espace peut les distinguer. L’espace et le temps sont des formes de l’intuition sensible, non de simples concepts. La distinction entre entendement et sensibilité rend donc impossible de traiter l’apport du donné comme une propriété déjà lisible dans le concept.",
+   "Maïmon retient le problème de la différence entre ce que l’entendement détermine et ce qui lui est donné. Il demande ce qui justifie la liaison du divers selon une règle et propose de penser les rapports d’éléments différentiels de la connaissance. Ses différentielles ne sont pas des petites sensations atomiques, mais des conditions intelligibles de détermination. Son horizon d’entendement infini et sa mise à l’épreuve sceptique de la connaissance finie ne se confondent pas avec l’empirisme transcendantal deleuzien.",
+   "Deleuze retient de ces débats l’exigence d’une différence génétique qui n’est pas épuisée par une comparaison de termes déjà donnés. Il ne fait pas simplement de Kant un penseur de l’identité : le rôle de l’intuition, les limites de la connaissance et les tensions entre facultés constituent des ressources. Dans Différence et répétition, la condition recherchée ne doit pas ressembler au donné qu’elle explique. Hegel, de son côté, déploie une autre théorie de la différence interne, pensée à travers la contradiction et le mouvement des déterminations."
+  ],
+  "terms": [
+   [
+    "Intuition",
+    "Mode de donation singulière et immédiate ; à distinguer du concept et de l’intuition bergsonienne."
+   ],
+   [
+    "Identité",
+    "L’identité des concepts ne décide pas à elle seule de l’identité de deux phénomènes présentés dans l’espace."
+   ],
+   [
+    "Amphibolie",
+    "Confusion entre les conditions de la comparaison intellectuelle et celles de la comparaison des phénomènes sensibles."
+   ],
+   [
+    "Différence",
+    "Chez Kant, distinguer différence selon des concepts et différence spatiale d’apparitions ; ce n’est pas encore la différence en elle-même de Deleuze."
+   ],
+   [
+    "Concept de réflexion",
+    "Concept intervenant dans la comparaison de représentations ; il faut déterminer à quelle faculté elles appartiennent."
+   ]
+  ],
+  "detail": "De l’identité conceptuelle à la détermination du donné",
+  "rows": [
+   [
+    "Intuition",
+    "Donne le divers sensible selon espace et temps."
+   ],
+   [
+    "Concept",
+    "Permet de déterminer ce divers et de penser un objet."
+   ],
+   [
+    "Identité conceptuelle",
+    "N’implique pas identité numérique de phénomènes."
+   ],
+   [
+    "Maïmon",
+    "Recherche les rapports qui rendent intelligible la liaison du donné."
+   ],
+   [
+    "Deleuze",
+    "Transforme la question en recherche de conditions génétiques de l’expérience réelle."
+   ]
+  ],
+  "q": "Pourquoi la même description géométrique intrinsèque des deux mains ne suffit-elle pas à les superposer ?",
+  "a": "L’orientation distingue deux figures qui possèdent les mêmes relations métriques internes. Pour Kant, l’exemple fait apparaître un problème propre à l’espace, dont il modifie l’interprétation entre ses écrits précritiques et critiques.",
+  "links": [
+   "kant",
+   "maimon",
+   "genesis",
+   "dr4",
+   "image"
+  ]
+ },
+ {
+  "id": "a0-di-hegel",
+  "title": "Hegel — La différence se développe-t-elle par la contradiction ?",
+  "summary": "Suivre identité, différence, opposition, contradiction et négation déterminée.",
+  "acquis": "La dialectique n’est pas un schéma extérieur ; Deleuze conteste le primat génétique de la contradiction sans nier ses effets.",
+  "reg": "Hegel · logique et dialectique",
+  "refs": [
+   "hegel",
+   "dr"
+  ],
+  "body": [
+   "Lorsque deux exigences d’un projet paraissent incompatibles, les opposer terme à terme n’explique pas encore leur relation. Il peut arriver que la formulation de l’une contienne une dépendance envers ce qu’elle exclut. Hegel donne une structure philosophique à cette difficulté : une détermination ne demeure pas simplement identique à elle-même lorsqu’on examine ce qui la rend intelligible.",
+   "Dans la Science de la logique, la doctrine de l’essence examine les déterminations de réflexion : identité, différence, diversité, opposition, contradiction. La différence ne survient pas seulement entre deux identités déjà fixées. À travers le mouvement de ces déterminations, chaque terme se révèle lié à ce dont il se distingue. Dans l’opposition, les termes s’impliquent et s’excluent selon des rapports déterminés ; la contradiction porte cette relation interne à son point de transformation. Il faut distinguer cette construction d’une contradiction formelle entre deux phrases incompatibles.",
+   "La négation déterminée n’aboutit pas à un néant sans relation au point de départ. Le résultat conserve ce dont il manifeste l’insuffisance et en transforme la détermination. L’Aufhebung articule ces gestes de suppression et conservation ; le moment spéculatif saisit la relation qui s’est constituée. L’Encyclopédie §§79–82 distingue des moments de la pensée logique, et non trois étapes chronologiques qu’un analyste plaquerait sur toutes les situations. Il n’est donc pas exact de faire de Hegel un penseur incapable de saisir la différence interne ou la production du nouveau.",
+   "Deleuze conteste plutôt que la contradiction et la négation constituent la forme décisive de la différence. Les oppositions pourraient exprimer des différences plus profondes qui ne leur ressemblent pas ; la négation, même déterminée, ne devrait pas être leur principe génétique ultime. La critique du primat du négatif ne supprime pas les conflits réels. Nietzsche lui offre une autre manière de poser le rapport différentiel : les forces se qualifient dans leur rapport, à partir de différences et de modes d’affirmation."
+  ],
+  "terms": [
+   [
+    "Identité",
+    "Détermination de réflexion dont l’examen chez Hegel engage la relation à la différence, plutôt qu’une identité abstraite isolée."
+   ],
+   [
+    "Différence",
+    "Détermination de réflexion qui se déploie en diversité, opposition et contradiction au sein de la logique de l’essence."
+   ],
+   [
+    "Opposition",
+    "Relation dans laquelle des déterminations se définissent par leur exclusion et implication réciproque."
+   ],
+   [
+    "Contradiction",
+    "Moment où une détermination se rapporte en elle-même à ce qui la nie ; ne pas confondre avec toute contradiction verbale."
+   ],
+   [
+    "Négation déterminée",
+    "Négation dont le résultat conserve le contenu et la détermination de ce qu’elle transforme."
+   ],
+   [
+    "Aufhebung",
+    "Mouvement de suppression et conservation dans une détermination transformée."
+   ]
+  ],
+  "detail": "Les déterminations de réflexion",
+  "rows": [
+   [
+    "Identité",
+    "Ne peut être comprise comme simple tautologie isolée de la différence."
+   ],
+   [
+    "Diversité",
+    "Différents termes saisis dans un rapport de comparaison."
+   ],
+   [
+    "Opposition",
+    "Les deux termes sont déterminés dans leur relation."
+   ],
+   [
+    "Contradiction",
+    "Mouvement interne qui fait apparaître la limite de la détermination."
+   ],
+   [
+    "Négation déterminée",
+    "Résultat qui conserve et transforme le contenu, non simple destruction."
+   ],
+   [
+    "Critique deleuzienne",
+    "Interroger l’explication de la différence par la négativité ; ne pas nier les conflits."
+   ]
+  ],
+  "q": "Une contradiction est-elle pour Hegel une opposition quelconque que l’on résout par un compromis ?",
+  "a": "Non. Il étudie la relation interne de déterminations dont la séparation supposée se révèle insuffisante. Le passage spéculatif n’est pas un compromis ajouté de l’extérieur. Deleuze en conteste ensuite la priorité génétique.",
+  "links": [
+   "hegel",
+   "history",
+   "nietzsche",
+   "dr1"
+  ]
+ },
+ {
+  "id": "a0-section-5",
+  "title": "Nietzsche selon Deleuze — Les forces diffèrent avant de s’opposer",
+  "summary": "Relier différence des forces, sens, valeur, actif/réactif et affirmation.",
+  "acquis": "Le différentiel est constitutif des rapports ; actif et réactif ne sont pas des étiquettes morales ni la seule mesure d’une force brute.",
+  "reg": "Nietzsche et la philosophie",
+  "refs": [
+   "nietzsche",
+   "np"
+  ],
+  "body": [
+   "Deux gestes extérieurement semblables peuvent exprimer des rapports différents. Un refus peut être l’ouverture d’un projet nouveau, un calcul imposé par une organisation ou une réaction à une menace. L’opposition visible entre acceptation et refus ne nous renseigne pas d’elle-même sur ce que ce geste produit ni sur les forces qui le déterminent. Chez Nietzsche et dans la lecture de Deleuze, cette différence engage le sens et l’évaluation.",
+   "Dans Nietzsche et la philosophie (1962), Deleuze reconstruit la généalogie autour des rapports de forces. Une force n’existe pas comme quantité isolée ; elle se détermine dans une relation. La volonté de puissance n’est pas simplement le désir psychologique d’un individu de dominer : Deleuze en fait l’élément différentiel et génétique qui rend compte du rapport des forces et de leur qualification. Actif et réactif ne sont pas des noms de personnes, ni les synonymes respectifs de puissant et faible au sens social. On ne déduit pas le sens d’un acte de l’avantage apparent de son auteur.",
+   "La généalogie des évaluations et la critique du ressentiment montrent pourquoi le négatif peut recevoir une puissance effective sans être placé au principe premier de toute différence. Dans la reconstruction deleuzienne, l’affirmation ne se définit pas seulement par la négation de la négation : elle engage une relation positive à la différence. Cette lecture constitue une polémique avec Hegel ; elle ne prouve pas que Hegel aurait méconnu tout rapport différentiel. Nietzsche lui-même n’expose pas une doctrine unifiée de ses forces sous la forme d’un système deleuzien.",
+   "L’éternel retour devient dans Nietzsche et la philosophie, puis Différence et répétition, une pensée de sélection et d’affirmation du devenir : Deleuze refuse de lui donner pour contenu le retour de l’identique. Cette interprétation ontologique est discutée et ne doit pas être attribuée sans précaution à Nietzsche ; le Gai savoir §341 et Ainsi parlait Zarathoustra posent des problèmes existentiels et cosmologiques dont les interprétations divergent. Une autre voie s’ouvre avec Bergson : la différence qui engage la nature d’une durée et le devenir de ses tendances."
+  ],
+  "terms": [
+   [
+    "Force",
+    "Relation différentielle qui détermine le sens de ce dont une force s’empare ; non quantité indépendante mesurée par une seule échelle."
+   ],
+   [
+    "Volonté de puissance",
+    "Élément différentiel et génétique du rapport des forces dans la lecture de Deleuze, non désir de pouvoir d’un moi."
+   ],
+   [
+    "Actif",
+    "Qualification d’une force selon son rapport et sa capacité de produire ou transformer, non classe morale de personnes."
+   ],
+   [
+    "Réactif",
+    "Qualification de forces qui composent, adaptent ou séparent d’autres forces de ce qu’elles peuvent ; ne pas confondre avec faiblesse physique."
+   ],
+   [
+    "Affirmation",
+    "Mode d’évaluation qui affirme le devenir et la différence, distinct d’une approbation morale de tous les faits."
+   ],
+   [
+    "Éternel retour",
+    "Chez Deleuze lecteur de Nietzsche, pensée de la sélection et de l’affirmation du devenir ; interprétation distincte d’une doctrine de retour empirique de l’identique."
+   ]
+  ],
+  "detail": "Interpréter et évaluer des relations",
+  "rows": [
+   [
+    "Geste observable",
+    "Ne suffit pas à déterminer le sens d’une pratique."
+   ],
+   [
+    "Rapports de forces",
+    "Ce qui s’empare d’une pratique et ce qu’elle peut faire dans un rapport."
+   ],
+   [
+    "Élément différentiel",
+    "La volonté de puissance explique, dans cette lecture, les rapports et qualifications."
+   ],
+   [
+    "Affirmation et négation",
+    "Modes d’évaluation, non simple comportement joyeux ou contrarié."
+   ],
+   [
+    "Éternel retour",
+    "Sélection et affirmation du devenir chez Deleuze ; ne pas imposer cette interprétation à tout Nietzsche."
+   ]
+  ],
+  "q": "Une personne socialement dominante est-elle nécessairement une force active au sens de Deleuze ?",
+  "a": "Non. La qualité d’une force ne se déduit pas de son rang ni de sa capacité de contrainte. Il faut analyser les rapports, ce qu’ils produisent, et le mode d’évaluation qui les anime.",
+  "links": [
+   "nietzsche",
+   "np",
+   "history",
+   "dr2",
+   "ontology"
+  ]
+ },
+ {
+  "id": "a0-di-bergson",
+  "title": "Bergson selon Deleuze — Distinguer une différence de nature d’une différence de degré",
+  "summary": "Passer de la méthode de séparation des mixtes à la durée et à l’actualisation divergente.",
+  "acquis": "Une différence de nature ne se déduit pas d’une mesure ; la différenciation produit des lignes qui ne préexistent pas comme formes possibles.",
+  "reg": "Le Bergsonisme",
+  "refs": [
+   "bergson",
+   "lb"
+  ],
+  "body": [
+   "Au montage, deux plans successifs de dix secondes ont la même durée mesurable. L’un peut préparer une attente croissante, l’autre donner le sentiment d’un moment suspendu. Cette variation qualitative n’est pas une mystérieuse deuxième mesure du chronomètre : elle concerne le rapport que les moments entretiennent dans un déroulement vécu. La distinction bergsonienne permet de ne pas rabattre une multiplicité qualitative sur une quantité homogène.",
+   "Dans l’Essai sur les données immédiates de la conscience, Bergson distingue la multiplicité numérique, dont les unités peuvent être juxtaposées et comptées, et la multiplicité qualitative, dans laquelle les moments s’interpénètrent et modifient la nature de l’ensemble. Le Bergsonisme de Deleuze fait de l’intuition une méthode qui détecte les faux problèmes et décompose les mixtes suivant les lignes de nature différente. Cela ne rend pas la mesure inutile : elle est adéquate à certaines opérations, mais insuffisante pour décider à elle seule de la nature du phénomène.",
+   "La différence de degré compare selon une propriété commune ; la différence de nature distingue des tendances irréductibles par leur opération et leur mode de composition. Pourtant, dans le déroulement d’une durée, la distinction de nature ne consiste pas à figer des essences. La durée diffère intérieurement en changeant. Le chapitre V du Bergsonisme demande comment des tendances contenues virtuellement dans un élan divergent en lignes d’actualisation. Le virtuel n’est pas un ensemble d’images préformées : il se différencie en s’actualisant, et les formes nouvelles ne lui ressemblent pas comme la copie d’un modèle.",
+   "Deleuze réinvestit cette logique dans Différence et répétition en la transformant : la différentiation de l’Idée, sa détermination par rapports et singularités, n’est pas identique à la différenciation de tendances de l’élan vital. La différence de nature et la différence intensive jouent des rôles distincts ; une différence intensive ne se ramène pas à une variation extensive mesurable. Bergson ouvre la question des modes de changement et de la création, mais l’architecture deleuzienne du virtuel et de l’individuation demande ses propres distinctions."
+  ],
+  "terms": [
+   [
+    "Différence de degré",
+    "Variation comparée suivant une même propriété ou échelle, distincte d’une différence entre modes d’organisation."
+   ],
+   [
+    "Différence de nature",
+    "Distinction de tendances ou modes hétérogènes que la seule mesure ne suffit pas à définir."
+   ],
+   [
+    "Multiplicité",
+    "Ensemble dont les éléments se composent soit selon une juxtaposition numérique, soit dans une durée qualitativement hétérogène."
+   ],
+   [
+    "Intuition",
+    "Méthode reconstruite par Deleuze de critique des problèmes et de distinction des lignes de nature différente."
+   ],
+   [
+    "Différenciation",
+    "Actualisation divergente de tendances virtuelles, dont les formes ne sont pas précontenues comme modèles."
+   ],
+   [
+    "Virtuel",
+    "Réalité qui se différencie en s’actualisant, et non possible ressemblant à ce qu’il deviendra."
+   ]
+  ],
+  "detail": "De la différence perçue aux tendances",
+  "rows": [
+   [
+    "Mixtes",
+    "Nos expériences articulent des opérations hétérogènes."
+   ],
+   [
+    "Différence de degré",
+    "Permet la comparaison quantitative sous un même rapport."
+   ],
+   [
+    "Différence de nature",
+    "Distingue des opérations irréductibles à cette comparaison."
+   ],
+   [
+    "Durée",
+    "Multiplicité dont les moments se pénètrent et changent la nature du tout."
+   ],
+   [
+    "Virtualité et divergence",
+    "La création des lignes actuelles n’est pas réalisation d’un plan préformé."
+   ]
+  ],
+  "q": "Un plan de vingt secondes est-il nécessairement deux fois plus long dans la durée vécue qu’un plan de dix secondes ?",
+  "a": "Non. Le chronomètre indique un rapport de longueurs mesurées. Il ne déduit pas la composition qualitative du vécu. Il faut distinguer les deux questions sans nier l’utilité de la mesure.",
+  "links": [
+   "bergson",
+   "lb",
+   "time",
+   "genesis",
+   "dr4"
+  ]
+ },
+ {
+  "id": "a0-section-6",
+  "title": "Différence et répétition I — Délier la différence des quatre formes de la représentation",
+  "summary": "Comprendre la quadruple racine de la représentation, l’univocité et le différentiel derrière les oppositions.",
+  "acquis": "La différence ne se réduit pas à ce qui sépare des identités déjà formées : elle peut avoir une fonction constituante.",
+  "reg": "Différence et répétition",
+  "refs": [
+   "dr"
+  ],
+  "body": [
+   "Les auteurs précédents ne sont pas des étapes imparfaites d’une même doctrine. Le chapitre I construit plutôt un problème à partir de leurs opérations : lorsqu’une pensée compare, définit, juge et perçoit des termes déjà donnés, qu’est-ce qui lui permet de penser leur différence ? Et comment pourrait-elle interroger la naissance de ces termes eux-mêmes ? Deleuze appelle représentation un régime philosophique, non toute image mentale ou toute connaissance des objets.",
+   "Il distingue quatre formes dont la réunion subordonne la différence : l’identité dans le concept, l’opposition dans la détermination des concepts, l’analogie dans le jugement et la ressemblance dans la perception. Elles permettent effectivement de reconnaître, classer et comparer. Leur limite apparaît quand la différence n’est admise qu’à condition d’entrer dans ces relations déjà organisées. La représentation finie, comme la différence spécifique reconstruite chez Aristote, et la représentation infinie dont Leibniz et Hegel constituent deux figures, ne procèdent pas identiquement : ce sont précisément leurs ressources et leurs limites que le chapitre examine.",
+   "L’univocité fournit une autre voie : l’être se dit en un même sens des différences qui sont, sans que cela abolisse les différences individuantes. La généalogie que Deleuze propose en passant par Duns Scot, Spinoza et Nietzsche n’établit pas qu’ils professent la même ontologie. Le passage à l’affirmation du devenir, dans sa lecture de l’éternel retour, permet de penser une identité qui résulte du retour plutôt qu’une identité que le retour aurait pour tâche de reproduire.",
+   "Au terme du chapitre, l’opposition est interrogée depuis les relations différentielles dont elle peut être un effet, et le simulacre depuis son affranchissement du primat du modèle. La différence en elle-même n’est donc pas un troisième objet caché entre deux objets distincts ; elle désigne une détermination qui n’a pas à emprunter son principe à leur identité. L’ouvrage doit encore établir les mécanismes de cette genèse. Le chapitre II transforme la répétition ; le chapitre IV déploie l’Idée différentielle ; le chapitre V explique comment les différences intensives conditionnent la production des individus."
+  ],
+  "terms": [
+   [
+    "Représentation",
+    "Régime qui rapporte la différence à des formes d’identité, d’opposition, d’analogie et de ressemblance."
+   ],
+   [
+    "Identité",
+    "Dans la quadruple racine, unité du concept sous laquelle on rapporte les différences."
+   ],
+   [
+    "Opposition",
+    "Rapport de déterminations qui peut exprimer des différences mais n’en épuise pas la genèse."
+   ],
+   [
+    "Analogie",
+    "Distribution de l’être dans l’ordre du jugement, reconstruite comme une des formes de la représentation."
+   ],
+   [
+    "Ressemblance",
+    "Relation de perception qui compare depuis des déterminations reconnaissables."
+   ],
+   [
+    "Univocité",
+    "L’être se dit en un même sens de différences individuantes ; non affirmation que tous les étants seraient identiques."
+   ],
+   [
+    "Différence",
+    "Détermination positive qui n’emprunte pas son principe à la comparaison d’identités constituées."
+   ]
+  ],
+  "detail": "La quadruple racine et son déplacement",
+  "rows": [
+   [
+    "Identité du concept",
+    "Regroupe sous une unité."
+   ],
+   [
+    "Opposition des déterminations",
+    "Distribue les termes par contraste."
+   ],
+   [
+    "Analogie du jugement",
+    "Ordonne les déterminations et les sens de l’être."
+   ],
+   [
+    "Ressemblance de la perception",
+    "Permet de reconnaître des termes comme comparables."
+   ],
+   [
+    "Différence individuante",
+    "Cherche les conditions de production des termes, non leur seule comparaison."
+   ],
+   [
+    "Univocité",
+    "Affirmer la différence sans lui assigner plusieurs degrés d’être."
+   ]
+  ],
+  "q": "Refuser le primat de la représentation signifie-t-il renoncer à toute reconnaissance et classification ?",
+  "a": "Non. Leur efficacité dans la connaissance ordinaire n’est pas niée. Le chapitre I conteste qu’elles puissent fournir les conditions ultimes de genèse des différences.",
+  "links": [
+   "dr1",
+   "ontology",
+   "platon",
+   "aristote",
+   "hegel",
+   "leibniz"
+  ]
+ },
+ {
+  "id": "a0-di-repetition",
+  "title": "Différence et répétition II — Répéter autre chose que l’identique",
+  "summary": "Distinguer généralité et répétition, puis les trois synthèses du temps et l’éternel retour.",
+  "acquis": "La répétition produit ou révèle de la différence : il faut distinguer les opérations temporelles des simples récurrences.",
+  "reg": "Différence et répétition",
+  "refs": [
+   "dr"
+  ],
+  "body": [
+   "Trois occurrences du même signal sonore peuvent être indiscernables si l’on examine seulement les fichiers numériques. Mais dans une séquence, la première surprend, la seconde confirme, la troisième suscite une attente ou une inquiétude. Ce qui paraît identique lorsqu’on isole les occurrences ne se répète pas de la même façon dans le présent de celui qui les entend. Cela ouvre la question de la répétition sans prétendre résumer la théorie à ce seul exemple de perception.",
+   "L’introduction de Différence et répétition oppose la généralité, qui permet l’équivalence et la substitution, à la répétition d’un singulier qui n’est pas simplement échangeable. Le chapitre II reprend Hume : une répétition de cas indépendants produit dans l’esprit une contraction, et la première synthèse du temps constitue un présent vivant. Cela ne signifie pas qu’un sujet conscient doive compter les occurrences et décider de leur liaison. Les synthèses passives contribuent à la formation de capacités et d’habitudes.",
+   "Le présent ne suffit pourtant pas à expliquer son propre passage. La deuxième synthèse, inspirée de Bergson, pose le passé pur comme condition du devenir-passé des présents et distingue ce passé de la reproduction empirique d’un ancien présent. La troisième synthèse interroge l’ordre du temps et sa forme vide, la césure et la fêlure du Je. Elle ne constitue pas un troisième mécanisme psychologique de mémorisation. L’articulation des trois synthèses est étudiée en détail dans le parcours Temps.",
+   "L’éternel retour dans l’économie de l’ouvrage ne répète pas une identité substantielle dont les événements seraient les copies. Il sélectionne et affirme la différence, en rapport avec la troisième synthèse et l’avenir. La formulation transforme celle de Nietzsche et la philosophie ; les différentes fonctions du retour dans ces œuvres ne se laissent pas assimiler sans examen. Le chapitre III interroge ensuite la naissance de l’acte de penser, à développer dans le parcours sur l’image de la pensée. L’Idée du chapitre IV devra donner une consistance positive aux problèmes et relations qui ne sont pas déjà données comme objets reconnus."
+  ],
+  "terms": [
+   [
+    "Répétition",
+    "Relation à un singulier non substituable dont les synthèses produisent des différences, distincte de la généralité."
+   ],
+   [
+    "Généralité",
+    "Régime d’équivalence ou de substitution selon une loi ou une ressemblance."
+   ],
+   [
+    "Synthèse passive",
+    "Opération constitutive qui n’est pas l’acte délibéré d’un sujet déjà constitué."
+   ],
+   [
+    "Présent vivant",
+    "Contraction des instants dans une synthèse temporelle, ouverte à l’attente."
+   ],
+   [
+    "Passé pur",
+    "Dimension du temps qui conditionne le passage des présents, non souvenir empirique."
+   ],
+   [
+    "Éternel retour",
+    "Dans l’économie de Différence et répétition, affirmation sélective de ce qui diffère, liée à la troisième synthèse."
+   ]
+  ],
+  "detail": "Quatre difficultés de la répétition",
+  "rows": [
+   [
+    "Généralité",
+    "Substitution d’occurrences équivalentes."
+   ],
+   [
+    "Répétition",
+    "Rapport au singulier ; ne se réduit pas à la représentation du même."
+   ],
+   [
+    "Habitude",
+    "Présent vivant produit par contraction."
+   ],
+   [
+    "Mémoire",
+    "Passé pur qui conditionne le passage du présent."
+   ],
+   [
+    "Troisième synthèse",
+    "Forme du temps, césure et avenir ; pensée du retour différentiel."
+   ]
+  ],
+  "q": "Si le même plan est réutilisé deux fois, produit-il nécessairement la même expérience ?",
+  "a": "Non. Sa position et son rapport aux autres moments transforment le présent vécu et son sens. Cela aide à distinguer généralité de la procédure et répétition singulière, sans réduire la théorie de Deleuze à un effet de montage.",
+  "links": [
+   "dr2",
+   "time",
+   "subject",
+   "np",
+   "image"
+  ]
+ },
+ {
+  "id": "a0-di-idee",
+  "title": "Différence et répétition IV — Comment un problème se détermine-t-il sans modèle ?",
+  "summary": "Comprendre la détermination de l’Idée par rapports différentiels et singularités, puis différentiation et différenciation.",
+  "acquis": "Le virtuel est réel et déterminé, mais il n’est pas un plan actuel déjà constitué ni une possibilité qui lui ressemble.",
+  "reg": "Différence et répétition",
+  "refs": [
+   "dr",
+   "maimon"
+  ],
+  "body": [
+   "Imaginons un problème de composition comportant des contraintes de distance, de lumière et de mouvement. Plusieurs configurations peuvent lui répondre sans être des copies les unes des autres. Une liste d’images possibles, déjà dessinées, ne donne toutefois pas la structure qui fait de ces contraintes un problème. C’est cette différence entre problème et solutions qui motive la construction de l’Idée chez Deleuze. L’analogie ne constitue pas une identité entre cette construction philosophique et un cahier des charges.",
+   "L’Idée est une multiplicité virtuelle : elle ne se définit pas par un genre commun ni par la réunion d’unités déjà déterminées. Dans l’analyse du calcul différentiel, Deleuze distingue le moment de l’indéterminé ou déterminable, la détermination réciproque des rapports et la détermination complète à partir des singularités. Il transforme des ressources de l’histoire des mathématiques et des philosophies de Maïmon et Lautman. Il ne déduit pas sa théorie de la simple opération de dérivation scolaire. Les éléments différentiels ne sont pas des objets miniatures attendant d’être agrandis.",
+   "La différentiation, avec un t, désigne chez Deleuze la détermination du contenu virtuel de l’Idée ; la différenciation, avec un c, désigne l’actualisation dans des qualités, espèces et parties. Ces opérations n’ont pas le même statut. La distinction couvre une difficulté essentielle : le virtuel n’est pas indéterminé, bien qu’il ne possède pas déjà la forme de ses actualisations. Le virtuel est opposé à l’actuel sans être opposé au réel ; le possible, dans la conception critiquée, est pensé à partir d’une ressemblance à sa réalisation. Cela ne condamne pas tout usage logique de la possibilité.",
+   "La multiplicité du problème peut être déterminée tout en admettant plusieurs lignes de résolution. Ses conditions ne se réduisent pas à une solution actuelle ou à sa négation. Mais l’Idée ne se différencie pas dans une copie à partir d’une simple déduction de qualités : les dynamismes spatio-temporels et différences d’intensité du chapitre V sont requis pour comprendre l’actualisation. Il faut alors distinguer la détermination virtuelle, l’individuation et les produits actuels."
+  ],
+  "terms": [
+   [
+    "Idée",
+    "Multiplicité problématique virtuelle déterminée par des rapports et des singularités, non représentation générale."
+   ],
+   [
+    "Rapport différentiel",
+    "Relation qui détermine réciproquement des éléments qui ne sont pas d’abord des termes indépendants."
+   ],
+   [
+    "Singularité",
+    "Détermination remarquable d’un problème qui organise des relations et des possibilités de solution, distincte d’un individu déjà constitué."
+   ],
+   [
+    "Différentiation",
+    "Détermination du contenu virtuel de l’Idée (avec t)."
+   ],
+   [
+    "Différenciation",
+    "Actualisation du virtuel dans des espèces, qualités et parties (avec c)."
+   ],
+   [
+    "Virtuel",
+    "Réel et déterminé, mais non actuel ; à distinguer du possible conçu comme image d’avance du résultat."
+   ],
+   [
+    "Problème",
+    "Multiplicité dont les conditions persistent dans les solutions sans se confondre avec elles."
+   ]
+  ],
+  "detail": "Deux opérations et trois déterminations",
+  "rows": [
+   [
+    "Déterminable",
+    "Éléments qui ne se définissent pas comme unités actuelles isolées."
+   ],
+   [
+    "Détermination réciproque",
+    "Les rapports déterminent les éléments les uns par les autres."
+   ],
+   [
+    "Détermination complète",
+    "Les singularités participent à la détermination du problème."
+   ],
+   [
+    "Différentiation (t)",
+    "Détermination du virtuel, non fabrication d’un modèle."
+   ],
+   [
+    "Différenciation (c)",
+    "Actualisation dans des qualités et étendues qui ne ressemblent pas simplement au virtuel."
+   ],
+   [
+    "Intensité",
+    "Condition de l’individuation à examiner au chapitre V."
+   ]
+  ],
+  "q": "Si le virtuel est déterminé, faudrait-il que l’ensemble de ses actualisations soit déjà donné avec leur forme actuelle ?",
+  "a": "Non. Les rapports et singularités déterminent la multiplicité problématique. Sa détermination ne précontient pas ses solutions comme objets ressemblants déjà formés ; les conditions intensives de l’actualisation doivent encore être examinées.",
+  "links": [
+   "dr4",
+   "maimon",
+   "lautman",
+   "genesis",
+   "struct",
+   "dr5"
+  ]
+ },
+ {
+  "id": "a0-di-intensite",
+  "title": "Différence et répétition V — La différence intensive conditionne l’individuation",
+  "summary": "Distinguer différence intensive, dynamismes spatio-temporels, individuation et différences extensives produites.",
+  "acquis": "Les individus actualisés ne constituent pas le principe de leur propre genèse ; intensité et Idée virtuelle ne sont pas identiques.",
+  "reg": "Différence et répétition",
+  "refs": [
+   "dr",
+   "simondon"
+  ],
+  "body": [
+   "Un écart de température peut mettre en mouvement un fluide ; un écart de pression peut engendrer un flux. Lorsque les conditions changent, l’écart peut diminuer et une forme relativement stabilisée apparaître. Ces exemples physiques aident à saisir que certaines différences sont productrices, et pas uniquement des écarts constatés après coup entre des choses. Ils ne démontrent ni que tout phénomène est un gradient physique, ni que l’intensité deleuzienne est un synonyme de température.",
+   "Deleuze distingue l’extension et la qualité produites des différences d’intensité qui conditionnent leur genèse. Dans l’étendue, certaines différences sont annulées ou égalisées par les processus mêmes qu’elles engendrent ; cette explication n’épuise pas pour autant l’intensif. L’intensité s’implique en elle-même et dans des différences d’ordre hétérogène. Il faut distinguer une différence extensive entre deux grandeurs mesurables, une différence de nature entre des qualités et la fonction génétique d’une différence intensive.",
+   "Le chapitre V articule l’Idée du chapitre IV, les différences d’intensité, les dynamismes spatio-temporels et l’individuation. L’individuation précède en droit la différenciation actuelle des qualités et des parties, sans constituer forcément un premier événement datable dans une succession empirique. Simondon apporte ici la pensée de la métastabilité, des potentiels préindividuels et de l’opération d’individuation. Deleuze transforme ces ressources dans une théorie de l’actualisation : ne pas confondre sa différence intensive, le rapport différentiel virtuel et la transduction simondonienne. Les sujets larvaires désignent des unités capables de supporter les dynamismes, non des individus réduits à de petites consciences.",
+   "L’écart entre les chapitres I et V est ainsi décisif : au départ, la différence semblait ce qui distingue les individus que l’on reconnaît ; à l’arrivée, les individus et qualités peuvent être compris comme les produits d’une genèse différentielle. Cela ne veut pas dire que toute identité serait illusoire ni que toute nouveauté serait meilleure que ce qui existe. Une représentation peut être exacte relativement à des objets déterminés ; elle ne constitue pas le fondement de leur devenir. Il reste à comprendre comment la pensée accède à ces conditions sans les rabattre sur la récognition : c’est le dernier grand parcours de l’Atlas."
+  ],
+  "terms": [
+   [
+    "Intensité",
+    "Différence impliquée et condition génétique de l’individuation ; ne pas la réduire à une quantité extensive ou aux rapports virtuels."
+   ],
+   [
+    "Différence intensive",
+    "Différence qui engage des différences d’ordres et conditionne la production de qualités et étendues."
+   ],
+   [
+    "Étendue",
+    "Dimension dans laquelle les différences peuvent être mesurées et égalisées ; ne pas la confondre avec la condition intensive."
+   ],
+   [
+    "Dynamisme spatio-temporel",
+    "Processus de dramatisation qui actualise une Idée en rapport avec les conditions intensives."
+   ],
+   [
+    "Individuation",
+    "Opération intensive qui conditionne la différenciation actuelle des qualités et parties, distincte de la détermination de l’Idée."
+   ],
+   [
+    "Actualisation",
+    "Production de formes actuelles à partir du virtuel, conditionnée par intensité et individuation."
+   ]
+  ],
+  "detail": "Relier les différents niveaux de genèse",
+  "rows": [
+   [
+    "Idée virtuelle",
+    "Rapports et singularités déterminés : structure du problème."
+   ],
+   [
+    "Intensité",
+    "Différences qui conditionnent l’individuation et ne sont pas identiques à l’Idée."
+   ],
+   [
+    "Dynamismes",
+    "Dramatisation des problèmes dans des processus spatio-temporels."
+   ],
+   [
+    "Individuation",
+    "Genèse de déterminations qui conditionne la différenciation."
+   ],
+   [
+    "Qualités et parties",
+    "Produits actuels ; on peut ensuite les comparer, définir et reconnaître."
+   ],
+   [
+    "Simondon et Deleuze",
+    "Parenté de la question génétique, distinction de leurs mécanismes."
+   ]
+  ],
+  "q": "Une différence intensive est-elle simplement un rapport différentiel de l’Idée mesuré dans le monde sensible ?",
+  "a": "Non. Les rapports et singularités virtuels déterminent le problème. Les différences intensives conditionnent la manière dont il s’actualise ; les qualités et étendues produites ne sont ni l’un ni l’autre. C’est leur articulation que l’ouvrage doit expliquer.",
+  "links": [
+   "dr5",
+   "simondon",
+   "genesis",
+   "subject",
+   "time",
+   "whitehead",
+   "image"
+  ]
+ }
+]
+;
+const diSources={
+ platon:'Platon, Sophiste, 235d–236c, 251a–259d, 263a–d ; Politique, 258b–268d. <a href="https://plato.stanford.edu/entries/plato-sophstate/" target="_blank" rel="noopener">Repère critique sur la division et les grands genres</a>.',
+ aristote:'Aristote, Métaphysique, Γ.2 (1003a33–b19), Δ.9–10 (1017b–1018b), Ι.3–4 (1054b–1055b), Z.12 ; Topiques I.5, VI.6. <a href="https://plato.stanford.edu/entries/aristotle-logic/" target="_blank" rel="noopener">Repère critique sur genre, espèce et différence</a>.',
+ descartes:'Descartes, Principes de la philosophie I, §§45–46, 53 et 60–62 ; Méditations II, IV, VI. <a href="https://plato.stanford.edu/entries/descartes-ideas/" target="_blank" rel="noopener">Repère critique sur les idées et les distinctions</a>.',
+ leib:'Leibniz, Discours de métaphysique §§8–9, 13 ; Monadologie §§8–9, 31–32, 53–57 ; <a href="https://plato.stanford.edu/entries/leibniz-modal/" target="_blank" rel="noopener">repère sur la modalité et le concept individuel complet</a>.',
+ kant:'Kant, Du premier fondement de la différence des régions dans l’espace (1768), Ak. II, 375–383 ; Critique de la raison pure, Amphibolie des concepts de réflexion, A260/B316–A292/B349 ; <a href="https://plato.stanford.edu/entries/kant-leibniz/" target="_blank" rel="noopener">repère critique sur Kant et Leibniz</a>.',
+ maimon:tgSources.maimon+' ; dossiers Atlas sur Lautman et Maïmon.',
+ hegel:'Hegel, Science de la logique, Doctrine de l’essence, première section, ch. 2 (identité, différence et contradiction) ; Encyclopédie I, §§79–82. <a href="https://plato.stanford.edu/entries/hegel-dialectics/" target="_blank" rel="noopener">Repère critique sur les moments dialectiques</a>.',
+ nietzsche:'Nietzsche, Le Gai savoir, §341 ; Ainsi parlait Zarathoustra III, « De la vision et de l’énigme » et « Le convalescent » ; La Généalogie de la morale, I et II. Les usages deleuziens de l’éternel retour sont distingués des interprétations concurrentes de Nietzsche.',
+ np:'Deleuze, Nietzsche et la philosophie (1962), I–II et V ; <a href="https://www.cambridge.org/core/books/abs/deleuze-and-the-body/dance-and-the-passing-moment-deleuzes-nietzsche/0C3BE15E7EE725D7BD543990AB895F56" target="_blank" rel="noopener">Philipa Rothfield, Deleuze and the Body, ch. 10</a>.',
+ bergson:'Bergson, Essai sur les données immédiates de la conscience, II ; L’Évolution créatrice, I–II ; La Pensée et le mouvant, « Le possible et le réel ». <a href="https://plato.stanford.edu/entries/bergson/" target="_blank" rel="noopener">Repère critique sur les multiplicités et la durée</a>.',
+ lb:'Deleuze, Le Bergsonisme (1966), I–II, V ; dossier Atlas intégral, distinguant Bergson de sa reconstruction deleuzienne.',
+ dr:'Deleuze, Différence et répétition (1968), introduction et ch. I–V ; <a href="https://plato.stanford.edu/entries/deleuze/" target="_blank" rel="noopener">repère critique</a> ; <a href="https://iep.utm.edu/differential-ontology/" target="_blank" rel="noopener">repère sur l’ontologie différentielle</a>.',
+ lds:'Deleuze, Logique du sens (1969), séries VIII et XXIV, appendice I « Platon et le simulacre » ; distinguer la reprise de Platon de la doctrine historique.',
+ simondon:suSources.sim
+};
+for(const ch of diStages){
+ ch.terms=ch.terms.map(([name,definition])=>{
+  const sources=ch.refs.map(k=>diSources[k]).filter(Boolean).join(' · ');
+  const hook=definition;
+  if(!GLOSS[name])GLOSS[name]={hook,definition,steps:[],connections:[],guardrail:'Distinguer ce régime philosophique de ses reconstructions et de ses autres usages.',sources};
+  if(!GLOSS_CONTEXTS[name]?.[ch.reg])addGlossContext(name,ch.reg,{hook,definition,sources});
+  return [name,ch.reg];
+ });
+}
+if(GLOSS['Différentiation']&&!GLOSS_CONTEXTS['Différentiation']?.['Différence et répétition'])addGlossContext('Différentiation','Différence et répétition',{hook:'Détermination du virtuel.',definition:'Chez Deleuze, différentiation avec t : détermination du contenu virtuel de l’Idée par rapports et singularités ; différenciation avec c : actualisation en qualités, espèces et parties.',sources:diSources.dr});
+const diDest={
+ route:['route-difference','a0-di-map','De la représentation à la différence','Les douze étapes de la question de la différence.'],
+ platon:['author-platon','a0-di-x-platon','Platon · altérité et sélection','Distinguer les grands genres de la lecture du modèle par Deleuze.'],
+ aristote:['author-aristote','a0-di-x-aristote','Aristote · différence spécifique et être','Distinguer l’altérité, la définition et le problème de la genèse.'],
+ descartes:['author-descartes','a0-di-x-descartes','Descartes · trois statuts de la distinction','Réelle, modale et de raison ; relation au clair et distinct.'],
+ leibniz:['author-leibniz','a0-di-x-leibniz','Leibniz · différence interne et compossibilité','Concept individuel complet, raison suffisante et mondes possibles.'],
+ pli:['work-pli','a0-section-13','Le Pli · point de vue et objectile','Réinscrire les rapports de différence dans la lecture de Leibniz.'],
+ kant:['author-kant','a0-di-x-kant','Kant · différence intuitive et conceptuelle','L’amphibolie et les contreparties incongruentes.'],
+ maimon:['author-maimon','a0-di-x-maimon','Maïmon · la détermination différentielle','Comparer analyse du donné et genèse deleuzienne.'],
+ hegel:['author-hegel','a0-di-x-hegel','Hegel · différence et contradiction','Distinguer diversité, opposition et négation déterminée.'],
+ nietzsche:['author-nietzsche','a0-di-x-nietzsche','Nietzsche · différence des forces','Le déplacement généalogique et la sélection.'],
+ np:['work-nietzsche','a0-di-x-np','Nietzsche et la philosophie · volonté de puissance','L’élément différentiel dans la reconstruction deleuzienne.'],
+ bergson:['author-bergson','a0-di-x-bergson','Bergson · différence de nature et durée','Distinguer une intensité, une durée et une différence de degré.'],
+ lb:['work-bergson','a0-course-one','Le Bergsonisme · intuition et différences de nature','La méthode et les faux problèmes ; suivre ensuite durée et création.'],
+ dr1:['work-dr','a0-di-x-dr1','Différence et répétition I · représentation et univocité','Les quatre formes de la représentation et le primat de la différence.'],
+ dr2:['work-dr','a0-di-x-dr2','Différence et répétition II · répétition et temps','La relation du singulier et des synthèses.'],
+ dr4:['work-dr','a0-di-x-dr4','Différence et répétition IV · Idée et différentiation','Rapports, singularités et conditions du problème.'],
+ dr5:['work-dr','a0-di-x-dr5','Différence et répétition V · intensité et individuation','Distinguer conditions virtuelles, dynamiques et produits.'],
+ lds:['work-lds','a0-di-x-lds','Logique du sens · séries divergentes','Le simulacre et l’affirmation de la divergence.'],
+ simondon:['author-simondon','a0-di-x-simondon','Simondon · disparation et individuation','Comprendre le système métastable et son écart avec l’intensité deleuzienne.'],
+ lautman:['author-lautman','a0-di-x-lautman','Lautman · problèmes et solutions mathématiques','Distinguer relations dialectiques et Idée virtuelle.'],
+ whitehead:['author-whitehead','a0-whx-autojouissance','Whitehead · concrescence','Comparer deux modes de genèse de la nouveauté.'],
+ genesis:['route-transc-genesis','a0-di-side-genesis','Transcendantal et genèse','Pourquoi les conditions ne ressemblent pas à ce qu’elles déterminent.'],
+ ontology:['route-being-immanence','a0-di-side-ontology','Être et univocité · différence individuante','L’ontologie n’est pas le mécanisme de l’individuation.'],
+ time:['route-time','a0-di-side-time','Temps et répétition','Les synthèses temporelles et la différence.'],
+ subject:['route-subject','a0-di-side-subject','Sujet et différence · genèse des individus','Distinguer synthèses, singularités et intensité.'],
+ sense:['route-sense-event','a0-di-side-sense','Sens et événement · divergence','L’événement et les relations entre séries.'],
+ image:['route-image-thought','a0-di-side-image','Image de la pensée · genèse de l’acte de penser','La rencontre et les limites de la récognition.'],
+ history:['route-history-becoming','a0-di-side-history','Histoire et devenir · différence et négation','Le statut de la négation dans la genèse.'],
+ struct:['interlude-struct','a0-di-side-struct','Structure · rapports différentiels et actualisation','Problème, relations et produits actuels.']
+};
+function diLinks(keys){return '<div class="a0-wh-links">'+keys.map(k=>{const [r,id,t,desc]=diDest[k];return button(t,'data-a0-di-dest="'+e(r)+'" data-a0-di-focus="'+e(id)+'" data-a0-di-summary="'+e(desc)+'"','a0-index-question')}).join('')+'</div>'}
+function diMap(){
+ const panel=document.createElement('section');panel.id='a0-di-map';panel.className='section-card a0-course-section';panel.innerHTML='<h3>Parcours de lecture</h3><div class="bodytext a0-course-body"><p>Nous savons distinguer des choses, les comparer et les classer. Mais comment ce qui diffère se forme-t-il ? La philosophie de Deleuze ne se contente pas de célébrer toutes les différences. Elle interroge la manière dont leur représentation dépend de cadres préalables, puis construit des conditions différentielles de genèse. Platon, Aristote, Descartes, Leibniz, Kant et Hegel offrent des opérations distinctes ; Nietzsche et Bergson ouvrent deux voies que Deleuze transforme dans quatre moments de <em>Différence et répétition</em>. Le chapitre III fera l’objet du parcours Image de la pensée, auquel les étapes renvoient.</p></div><details id="a0-di-map-fold" class="a0-map-shell"><summary>Carte du parcours</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],diStages.map(ch=>[button(ch.title,'data-a0-reader-preview="di" data-a0-course-target="'+ch.id+'" data-a0-preview-summary="'+e(ch.summary)+'"','a0-map-title'),ch.summary,ch.acquis]))+'</div></details><details id="a0-di-gloss"><summary>Notions dans leur contexte</summary><div class="bodytext">'+diStages.map(ch=>'<section class="a0-gloss-group"><h4>'+e(ch.title.split(' — ')[0])+'</h4>'+tgTerms(ch.terms)+'</section>').join('')+'</div></details>';return panel;
+}
+function diNote(parent,id,title,body,refs,links,terms){
+ if(!parent)return null;
+ const n=document.createElement('details');n.id=id;n.dataset.diNote='';n.className='a0-wh-comparison';n.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext a0-course-body"><p>'+e(body)+'</p>'+tgTerms(terms)+'<p class="source-note">'+refs.map(k=>diSources[k]).filter(Boolean).join(' · ')+'</p>'+diLinks(links)+'</div>';parent.append(n);return n;
+}
+function installDi(c,r){
+ if(r==='route-difference'){
+  const annex=c.querySelector('#a0-tg-annexes');if(!annex)return;
+  const hero=c.querySelector('.route-intro');if(hero?.querySelector('p'))hero.querySelector('p').textContent='Comment passer de la différence entre des identités déjà constituées à la différence qui participe à leur genèse ?';
+  const panel=diMap();if(hero)hero.after(panel);else c.prepend(panel);
+  const archive=document.createElement('details');archive.id='a0-di-archive';archive.className='a0-annex-family';archive.innerHTML='<summary>Rédactions et raccords antérieurs</summary>';annex.append(archive);
+  function preserve(nodes,id,label){if(!nodes.length)return;const d=document.createElement('details');d.id=id;d.className='a0-annex-item';d.innerHTML='<summary>'+e(label)+'</summary>';for(const n of nodes){n.removeAttribute('data-a0-section');d.append(n)}archive.append(d)}
+  const insertBefore={'a0-di-leibniz':'a0-section-5','a0-di-kant':'a0-section-5','a0-di-hegel':'a0-section-5','a0-di-bergson':'a0-section-6','a0-di-repetition':'a0-tg-difference','a0-di-idee':'a0-tg-difference','a0-di-intensite':'a0-tg-difference'};
+  for(const [i,ch] of diStages.entries()){
+   let n=c.querySelector('#'+ch.id), card=n?.querySelector('.stage-card');
+   if(!n){n=document.createElement('article');n.id=ch.id;n.className='route-stage';n.innerHTML='<div class="stage-no"></div><div class="stage-card"><h3></h3></div>';const before=c.querySelector('#'+insertBefore[ch.id]);if(!before)continue;before.before(n);card=n.querySelector('.stage-card')}
+   if(!card)continue;
+   const h=card.querySelector('h3');if(h)h.textContent=ch.title;
+   preserve([...card.querySelectorAll(':scope > .route-short,:scope > .route-rich')],'a0-di-archive-'+i,(i===2?'Descartes / Kant':i===6?'Nietzsche / Bergson':ch.title.split(' — ')[0])+' · rédaction antérieure');
+   const b=document.createElement('div');b.className='bodytext a0-course-body';b.dataset.diStage='route';b.innerHTML=ch.body.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(ch.terms)+'<p class="source-note">'+ch.refs.map(k=>diSources[k]).filter(Boolean).join(' · ')+'</p>';
+   const ref=card.querySelector(':scope > .stage-ref');if(ref)ref.before(b);else card.append(b);
+   const d=document.createElement('details');d.id='a0-di-deep-'+i;d.className='a0-inline-chapter';d.innerHTML='<summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body">'+whTable(['Distinction','Portée'],ch.rows.map(row=>[e(row[0]),row[1]]))+'<details id="a0-di-exercise-'+i+'"><summary>Question de travail</summary><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></details></div>';
+   card.append(d);card.insertAdjacentHTML('beforeend',diLinks(ch.links));n.dataset.a0CourseSection='di-'+i;
+  }
+  for(const [id,label] of [['a0-tg-difference','V11.12 · de la différence représentée à la relation déterminante'],['a0-hi-side-difference','V11.17 · dialectique et genèse des différences'],['a0-su-side-difference','V11.18 · individuation et différences']]){
+   const old=c.querySelector('#'+id);if(old)preserve([old],'a0-di-archive-'+id,label);
+  }
+  // The earlier ontology note is nested in the V11.12 synthesis. Keep its anchor there.
+  const wh=c.querySelector('#a0-whx-route-difference'),last=c.querySelector('#a0-di-intensite .stage-card');if(wh&&last)last.append(wh);
+  [...c.querySelectorAll(':scope > .route-stage')].forEach((n,i)=>{const index=n.querySelector('.stage-no');if(index)index.textContent=i+1;});
+  const closing=c.querySelector('.route-closing');if(closing?.querySelector('p'))closing.querySelector('p').textContent='La différence peut servir à sélectionner, définir, distinguer, opposer ou mesurer. Ces opérations ne rendent pas toujours compte de la genèse des termes qu’elles déterminent. Deleuze transforme cette difficulté par la différence individuante, la répétition, l’Idée virtuelle et l’intensité. Il ne supprime pas les identités constituées, mais refuse d’en faire la condition ultime de ce qui les produit.';
+  const cont=document.createElement('section');cont.id='a0-di-continuations';cont.className='section-card a0-course-section';cont.innerHTML='<h3>Les prolongements du parcours</h3>'+diLinks(['ontology','genesis','time','subject','sense','image','history','struct','whitehead']);annex.before(cont);
+  const source=document.createElement('details');source.id='a0-di-sources';source.className='a0-annex-family';source.innerHTML='<summary>Sources et état de lecture</summary><div class="bodytext">'+Object.values(diSources).filter(Boolean).map(ref=>'<p>'+ref+'</p>').join('')+'<p>Reconstruction éditoriale appuyée sur les lectures antérieures et les vérifications ciblées indiquées. Les exemples de création audiovisuelle sont fictifs ; les analogies mathématiques et physiques n’ont pas valeur de démonstration expérimentale de l’ontologie. Les références aux divisions usuelles sont des repères, sans nouvelle collation exhaustive des éditions. Les interprétations du Sophiste, du principe des indiscernables et de l’éternel retour restent discutées. Les anciennes rédactions et notes conservent leurs identifiants en annexe.</p></div>';annex.prepend(source);
+  categorize(c);setToc();
+ }
+ const add=(selector,id,title,body,refs,links,terms=[])=>diNote(c.querySelector(selector),id,title,body,refs,links,terms);
+ const regime=i=>diStages[i].reg;
+ if(r==='author-platon')add('#a0-section-4','a0-di-x-platon','L’Autre n’est pas une copie défectueuse','Le Sophiste 254–259 examine l’être, le Même, l’Autre, le mouvement et le repos. Le non-être comme altérité permet de distinguer différence et néant. Dans son appendice sur Platon, Deleuze transforme la sélection du modèle et la question de l’image en une critique du privilège de la ressemblance. Distinguer ces deux problèmes évite de faire de toute altérité platonicienne un simulacre au sens deleuzien.',['platon','lds'],['route','lds','dr1'],[['Autre',regime(0)],['Non-être',regime(0)]]);
+ if(r==='author-aristote')add('#a0-section-3','a0-di-x-aristote','Différence spécifique et différence individuante','L’identité générique permet à la différence spécifique de jouer un rôle dans la définition. Dans la Métaphysique, l’être n’est pourtant pas un genre suprême ; il ne se dit pas selon une unité simple d’espèce. Deleuze reconstruit ces relations pour interroger la primauté de la représentation ; son argument ne supprime pas l’analyse aristotélicienne de l’acte et de la puissance.',['aristote','dr'],['route','dr1','ontology'],[['Différence spécifique',regime(1)]]);
+ if(r==='author-descartes')add('#a0-section-4','a0-di-x-descartes','Le clair et le distinct, et les statuts de la distinction','Les Principes I §§60–62 distinguent les substances, les modes et la distinction de raison ; il ne suffit pas de percevoir deux aspects pour en faire deux substances. Le distinct-obscur deleuzien n’est pas une inversion arbitraire du critère de certitude, mais répond à une autre question : le statut déterminé du virtuel dont les solutions ne sont pas encore données comme claires et reconnaissables.',['descartes','dr'],['route','dr4','image'],[['Distinction réelle',regime(2)],['Distinction modale',regime(2)]]);
+ if(r==='author-leibniz')add('#a0-section-4','a0-di-x-leibniz','Concept individuel et exclusion des indiscernables','Le Discours §§8–9 rapporte les prédicats à une notion individuelle et ne réduit pas la différence à des positions externes. Dans le chapitre I de DR, cette intériorité contribue à la représentation infinie ; dans Logique du sens, Deleuze déplace la condition de convergence vers l’affirmation des divergences. Les mondes incompossibles leibniziens ne sont pas des virtualités au sens du chapitre IV.',['leib','dr','lds'],['route','pli','kant','lds'],[['Concept complet',regime(3)],['Indiscernables',regime(3)]]);
+ if(r==='author-kant')add('#a0-section-3','a0-di-x-kant','L’espace et l’identité conceptuelle','Dans l’Amphibolie, Kant refuse d’identifier la comparaison des phénomènes sensibles à celle de concepts intellectuels. Les écrits sur les contreparties incongruentes permettent de suivre les déplacements de cette difficulté, sans attribuer rétroactivement à 1768 toute la doctrine critique de l’espace. La critique de Deleuze interroge ensuite la genèse réelle plutôt que la seule légitimité d’une synthèse.',['kant','dr'],['route','leibniz','maimon','genesis'],[['Amphibolie',regime(4)]]);
+ if(r==='author-maimon')add('#a0-maimon-parcours','a0-di-x-maimon','Différentielles et détermination de l’Idée','Maïmon demande une détermination intelligible du donné à partir de rapports, et interroge le droit des jugements synthétiques effectivement construits. Le rapport différentiel de DR reprend une exigence de genèse, mais ne se confond pas avec le point de vue de l’entendement infini ni avec le problème épistémique de Maïmon.',['maimon','dr'],['route','dr4','genesis']);
+ if(r==='author-hegel')add('#a0-section-3','a0-di-x-hegel','Différence et contradiction dans la doctrine de l’essence','Identité, diversité, opposition et contradiction forment des déterminations de réflexion dont la logique n’est pas celle d’une opposition empirique. L’objection de DR concerne le privilège de la contradiction et de la médiation négative dans l’explication de la différence. L’opposition peut avoir une efficacité réelle sans fournir les conditions génétiques de ce qui s’oppose.',['hegel','dr'],['route','dr1','history']);
+ if(r==='author-nietzsche')add('#a0-section-4','a0-di-x-nietzsche','Différence et évaluation des forces','Dans Nietzsche et la philosophie, la différence de forces ne signifie pas seulement leur confrontation visible. Leur qualification dépend du rapport et du mode d’évaluation ; l’élément différentiel de la puissance constitue la relation. Distinguer cette reconstruction de la doctrine de la volonté de puissance telle que ses interprétations la discutent chez Nietzsche.',['nietzsche','np'],['route','np','dr1']);
+ if(r==='work-nietzsche')add('#a0-section-7','a0-di-x-np','Différence, affirmation et critique de la négation','La relation quantitative et qualitative des forces ouvre une pensée de la différence qui ne se réduit pas à la négation d’une identité. L’éternel retour comme sélection affirmative prend ensuite de nouvelles fonctions dans DR ; le passage de 1962 à 1968 ne se laisse pas traiter comme une seule formule.',['np','dr'],['route','nietzsche','dr2']);
+ if(r==='author-bergson')add('#a0-section-2','a0-di-x-bergson','Différence de nature et différenciation','L’intuition bergsonienne confrontée à une différence de nature distingue des tendances irréductibles par leur opération. La durée diffère intérieurement et l’élan vital se différencie en lignes divergentes. Dans DR, Deleuze détermine l’Idée virtuelle par rapports et singularités et la distingue de l’intensité ; c’est une construction spécifique, non le simple transfert de l’élan vital.',['bergson','lb','dr'],['route','lb','dr4','dr5']);
+ if(r==='work-dr'){
+  add('#a1-dr-one','a0-di-x-dr1','La représentation est une architecture de la différence','Les quatre formes de représentation permettent des opérations de comparaison et de reconnaissance. DR I les interroge depuis la différence individuante, sans confondre différence spécifique, négation hégélienne et concept individuel leibnizien. L’univocité ouvre la question des conditions de genèse, sans fournir à elle seule une théorie de l’actualisation.',['dr','aristote','hegel'],['route','ontology','dr4']);
+  add('#a1-dr-two','a0-di-x-dr2','Généralité, répétition et différence','La répétition ne se réduit pas à la substitution d’éléments semblables sous une loi. Les synthèses du temps montrent comment se constituent des présents, le passage des présents et la redistribution temporelle dans la troisième synthèse. Ce ne sont pas trois variantes de l’habitude.',['dr','np'],['route','time','subject']);
+  add('#a1-dr-four','a0-di-x-dr4','Différentiation et différenciation : la distinction des deux opérations','Les rapports différentiels et singularités déterminent la multiplicité de l’Idée. La différentiation avec t concerne ce contenu virtuel ; la différenciation avec c son actualisation dans des qualités et parties. Le statut génétique du problème ne dépend donc pas de la représentation d’une solution préformée.',['dr','maimon'],['route','maimon','lautman','dr5'],[['Différentiation',regime(10)],['Différenciation',regime(10)]]);
+  add('#a1-dr-five','a0-di-x-dr5','De la différence intensive aux différences produites','Le virtuel et l’intensif occupent des fonctions distinctes dans l’actualisation. Le système intensif conditionne l’individuation et les dynamismes de dramatisation ; les produits actuels ne ressemblent pas à leurs conditions. La transduction simondonienne ne constitue pas un équivalent terme à terme de ce processus.',['dr','simondon'],['route','simondon','subject','dr4']);
+ }
+ if(r==='work-lds')add('#a1-lds-depth-15','a0-di-x-lds','La divergence ne se définit pas par un manque de ressemblance','La relecture du simulacre dans l’appendice sur Platon et l’affirmation de la disjonction dans Logique du sens ne constituent pas une simple inversion des choix de modèles. Il faut distinguer les séries et singularités de la construction leibnizienne des mondes, puis la transformation de la divergence opérée par Deleuze.',['lds','leib','platon'],['route','platon','leibniz','sense']);
+ if(r==='author-lautman')add('#a0-lautman-parcours','a0-di-x-lautman','Le problème et ses solutions ne sont pas de même nature','Les relations dialectiques de Lautman posent le problème de leur réalisation dans des théories mathématiques. DR transforme cette distinction en genèse de solutions à partir de multiplicités problématiques virtuelles. Une référence à une structure mathématique ne démontre pas à elle seule l’ontologie deleuzienne.',['maimon','dr'],['route','dr4','struct']);
+ if(r==='author-simondon')add('#a0-section-5','a0-di-x-simondon','La disparation et les différences individuantes','La disparation indique une incompatibilité qui peut se résoudre par une nouvelle dimension de structuration, comme dans l’exemple de la vision binoculaire. Deleuze reprend la priorité de l’individuation et la communication de disparates, mais distingue rapports de l’Idée, intensités et différenciation actuelle. Une intensité chez Deleuze n’est pas une nouvelle unité de mesure issue de la physique simondonienne.',['simondon','dr'],['route','dr5','subject']);
+ if(r==='route-transc-genesis')add('#a0-section-5 .stage-card','a0-di-side-genesis','Du donné à ses conditions différentielles','Revenir de la solution à la structure problématique ne revient pas à déduire une copie : DR IV détermine l’Idée par rapports et singularités ; DR V distingue l’individuation intensive. Maïmon et Kant ouvrent des problèmes distincts que cette architecture transforme.',['kant','maimon','dr'],['route','dr4','dr5']);
+ if(r==='route-being-immanence')add('#a0-section-6 .stage-card','a0-di-side-ontology','Univocité et individuation : deux questions solidaires','L’être dit en un même sens des différences ne signifie ni que leurs déterminations sont homogènes ni que l’intensité est une mesure universelle de l’être. L’ontologie de DR I ouvre la question génétique que les chapitres IV–V reprennent.',['dr'],['route','dr1','dr5']);
+ if(r==='route-time')add('#a0-section-6 .stage-card','a0-di-side-time','Répétition et différence dans les synthèses','La répétition ne ramène pas les présents à une identité stable. Les différents régimes du temps chez Deleuze construisent des conditions distinctes du présent, du passé et de l’avenir. La troisième synthèse ne s’explique pas uniquement par une nouvelle contraction de l’habitude.',['dr','np'],['route','dr2','subject']);
+ if(r==='route-subject')add('#a0-section-6 .stage-card','a0-di-side-subject','Différence intensive et synthèses passives','Les foyers passifs de synthèse du chapitre II et les dynamismes du chapitre V ne sont pas une psychologie unique du sujet. Le problème est de saisir les conditions de genèse de différentes unités sans poser d’emblée leurs identités constituées.',['dr','simondon'],['route','dr2','dr5']);
+ if(r==='route-sense-event')add('#a0-section-4 .stage-card','a0-di-side-sense','Divergence des séries et singularités','Dans Logique du sens, la singularité de l’événement ne se réduit pas à la ressemblance d’états de choses. L’affirmation de la disjonction requiert un rapport entre séries divergentes : il faut distinguer cette construction de la détermination des multiplicités virtuelles dans DR.',['lds','dr'],['route','lds','dr4']);
+ if(r==='route-image-thought')add('#a0-section-5 .stage-card','a0-di-side-image','La récognition n’épuise pas le différent','Si la pensée se limite à reconnaître ce qui ressemble, la différence se rapporte à des identités préalables. DR III demande de penser l’engendrement de l’acte de penser par une rencontre, tandis que DR IV pose le statut positif du problème. Les deux opérations s’articulent sans se confondre.',['dr'],['route','dr4','descartes']);
+ if(r==='route-history-becoming')add('#a0-section-2 .stage-card','a0-di-side-history','La négation effective et la genèse de la différence','La critique deleuzienne du primat de la contradiction n’est pas une négation des conflits historiques ou du rôle de la négation chez Hegel. Elle pose la question de la condition différentielle des oppositions, qu’une analyse historique ne saurait remplacer.',['hegel','dr','np'],['route','hegel','dr1']);
+ if(r==='interlude-struct')add('#a0-section-4','a0-di-side-struct','Différentiation et actualisation : structure et genèse','Les termes d’une structure ne se définissent pas indépendamment de leurs relations. Dans DR, la détermination de l’Idée par rapports et singularités est distincte de son actualisation ; une description de relations entre unités déjà actualisées ne suffit pas à expliquer la genèse.',['dr','maimon'],['route','dr4','lautman']);
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -4929,7 +5977,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -4986,6 +6034,7 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0DiDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0DiSummary,route:a.a0DiDest,target:a.a0DiFocus});return}
  if(a.a0SuDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0SuSummary,route:a.a0SuDest,target:a.a0SuFocus});return}
  if(a.a0HiDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0HiSummary,route:a.a0HiDest,target:a.a0HiFocus});return}
  if(a.a0CaDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0CaSummary,route:a.a0CaDest,target:a.a0CaFocus});return}
@@ -5078,7 +6127,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.18',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.19',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
