@@ -548,3 +548,18 @@
 .a0-app #a0-content .a0-reference-list li strong {font:600 15px/1.45 Georgia,serif;color:#302d29}
 .a0-app #a0-content .a0-reference-list .a0-unit-source {font-size:13px;line-height:1.5;margin:5px 0 0!important;color:#61594c!important;background:transparent!important;border:0!important;padding:0!important}
 .a0-app #a0-content :is(section,p)[id^="a0-deep-"]:focus{outline:none!important;box-shadow:none!important}
+
+/* V11.31 — orientation des parcours */
+.a0-app .a0-route-family{margin:28px 0 34px}
+.a0-app .a0-route-family[hidden],.a0-app .a0-list-card[hidden]{display:none!important}
+.a0-app .a0-route-family>h3{font:500 clamp(23px,3vw,30px)/1.2 Georgia,serif;color:#262421;margin:0 0 7px}
+.a0-app .a0-route-family-intro{font:14px/1.6 system-ui,sans-serif;color:#605d57;margin:0 0 13px}
+.a0-app .a0-route-family .a0-card-meta{margin:11px 0 0;color:#685323}
+.a0-app .a0-route-family .a0-route-distinction{font-size:13px;border-top:1px solid #e6decb;padding-top:8px;margin-top:8px}
+.a0-app .a0-compact-list .a0-route-family .a0-card-meta{margin-top:5px}
+.a0-app .a0-route-comparisons{border-top:1px solid #d5c9ad;margin-top:20px;padding:14px 0 0}
+.a0-app .a0-route-comparisons>summary{cursor:pointer;font:600 16px/1.5 system-ui,sans-serif;color:var(--a0-ink)}
+.a0-app .a0-route-comparisons ul{list-style:none;padding:0;margin:6px 0 0}
+.a0-app .a0-route-comparisons li{padding:10px 0;border-bottom:1px solid #e5dbc6}
+.a0-app .a0-route-comp-link{display:block;max-width:100%;text-align:left;white-space:normal;overflow-wrap:anywhere;border:0;background:transparent;color:var(--a0-ink);padding:4px 0;font:600 16px/1.4 system-ui,sans-serif;text-decoration:underline;text-underline-offset:3px}
+.a0-app .a0-route-comparisons li p{margin:4px 0 0;color:#514b43;font:15px/1.6 system-ui,sans-serif}
