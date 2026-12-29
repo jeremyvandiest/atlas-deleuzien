@@ -131,7 +131,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['work-bergson','author-whitehead','author-peirce','author-riemann'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -1957,6 +1957,193 @@ function installPeirceNetwork(c,r){
  ],['c2'],['time','cinema2','movement']);
 }
 
+/* V11.8 — Riemann: the 1854 lecture first, then its philosophical migrations. */
+const riemannContext='Riemann · géométrie et multiplicités';
+const riemannRefs={
+ lecture:whSource('Riemann, Sur les hypothèses qui servent de fondement à la géométrie (1854), trad. J. Hoüel, Œuvres mathématiques, 1898, p. 280–299','https://fr.wikisource.org/wiki/Sur_les_hypoth%C3%A8ses_qui_servent_de_fondement_%C3%A0_la_g%C3%A9om%C3%A9trie'),
+ essai:whSource('Bergson, Essai sur les données immédiates de la conscience, II, éd. 1908, p. 57–106','https://fr.wikisource.org/wiki/Essai_sur_les_donn%C3%A9es_imm%C3%A9diates_de_la_conscience/Chapitre_II'),
+ bergson:'Deleuze, <em>Le Bergsonisme</em>, II, p. 30–33 (PDF de travail p. 18–20)',
+ dr:'Deleuze, <em>Différence et répétition</em>, III, p. 210–213 ; IV, p. 236–240 (PDF p. 214–217, 239–244)',
+ mp:'Deleuze et Guattari, <em>Mille Plateaux</em>, plateau XIV, p. 602–609 (PDF p. 472–475)'
+};
+const riemannCourse=[
+ {k:'hypotheses',title:'1. La géométrie cesse d’être un point de départ',problem:'Pourquoi les propriétés de notre espace devraient-elles être nécessaires ?',result:'Distinguer ce qui rend une géométrie possible de ce que l’expérience établit.',
+ paragraphs:[
+  'Sur un tournage, le plan du décor suppose que les distances sur le papier correspondent aux distances du plateau. Cette convention est suffisamment fiable pour organiser la journée. Mais elle ne dit pas pourquoi l’espace réel doit avoir exactement les propriétés qu’on lui attribue. Riemann ouvre sa leçon de 1854 en prenant cette difficulté au sérieux : les axiomes hérités ne suffisent pas à rendre compte de leur propre nécessité.',
+  'Au lieu de partir de l’espace ordinaire et de chercher à le justifier, il construit le concept plus général de grandeur à plusieurs dimensions. Il pourra alors demander quelles structures permettent de comparer des grandeurs, et lesquelles correspondent effectivement à l’espace physique. L’espace euclidien devient un cas dans un champ de possibilités, non la définition a priori de tout espace.',
+  'Le geste est décisif : on ne peut étudier les rapports de mesure sans avoir d’abord déterminé de quoi ils sont les rapports. La première partie distingue ainsi deux régimes de grandeurs avant de poser le problème de leur métrique.'
+ ],detail:'Les trois parties de la démarche',depth:[
+  'Le plan de la leçon distingue la notion de grandeur à plusieurs dimensions (A), ses rapports métriques possibles (B), puis leur application à l’espace (C). Ce déplacement est un ordre de construction, pas un refus de la preuve. Riemann cherche les hypothèses sous lesquelles on obtient des géométries, avant de demander si ces hypothèses décrivent la nature.',
+  'Le vocabulaire historique de variété et de grandeur ne coïncide pas terme à terme avec celui des variétés différentielles modernes. Les exemples et notations qui suivent rendent explicite un contenu mathématique ; ils ne sont pas présentés comme des formulations littérales de 1854.'
+ ],table:{heads:['Partie','Question','Ce qui ne doit pas être présupposé'],rows:[['A','Qu’est-ce qu’une variété de déterminations ?','Une métrique unique.'],['B','Comment mesurer directions, longueurs et courbures ?','La planéité.'],['C','Quelles hypothèses valent pour l’espace physique ?','Leur nécessité absolue.']]},ref:'Introduction et plan A–C',q:'Pourquoi la leçon ne commence-t-elle pas simplement par démontrer les axiomes d’Euclide ?',a:'Parce qu’elle distingue les structures de mesure possibles de la détermination empirique de l’espace. Démontrer les conséquences des axiomes ne prouve pas qu’ils soient les seules hypothèses possibles.'},
+ {k:'multiplicities',title:'2. Dénombrer ou mesurer',problem:'En quoi diffèrent les transitions dans une variété discrète ou continue ?',result:'La mesure du continu exige une structure supplémentaire.',
+ paragraphs:[
+  'Imaginez une liste de prises numérotées puis le déplacement continu d’une caméra sur un rail. Dans la liste, on peut passer d’une prise à la suivante sans qu’il existe nécessairement un élément intermédiaire. Sur le rail, une position peut être atteinte par une transition continue. Riemann appelle ces deux régimes des variétés discrètes et continues.',
+  'Dans le premier cas, une comparaison quantitative peut procéder par dénombrement. Dans le second, la seule continuité ne fournit pas une unité de longueur. Disposer d’une règle transportable et savoir comment la comparer à elle-même à différents endroits sont des conditions supplémentaires de mesure. Deux régions peuvent même être comparées par inclusion sans que l’on sache établir un rapport numérique exact entre leurs grandeurs.',
+  'Riemann dissocie donc la composition d’un domaine et le principe qui fournit ses rapports de mesure. C’est cette ouverture que d’autres penseurs pourront déplacer ; elle n’implique pas que la continuité mathématique soit un vécu temporel.'
+ ],detail:'Le continu avant le choix d’une métrique',depth:[
+  'Dans A § I, le critère est la possibilité d’un passage continu entre déterminations d’un concept général. Les déterminations individuelles se rapportent aux points d’un domaine continu ou aux éléments d’un domaine discret. Le comptage ne constitue pas à lui seul une distance entre éléments.',
+  'Une même droite peut être mesurée par des règles différentes : si la longueur infinitésimale vaut dx ou 2 dx, le domaine des positions et leurs voisinages ne changent pas, mais les longueurs changent. L’exemple isole le choix métrique. Une métrique mathématique moderne est une structure précise ; elle n’est ni le simple fait d’être continu, ni l’idée vague de proximité.'
+ ],table:{heads:['Régime','Comparaison','Ce qui reste à déterminer'],rows:[['Discret','Compter les éléments.','Les éventuelles relations ou distances entre eux.'],['Continu','Transition, inclusion ; mesure par étalon.','La structure qui assigne des longueurs.']]},ref:'A § I',q:'Deux métriques sur le même intervalle créent-elles nécessairement deux ensembles de points distincts ?',a:'Non. On peut conserver les mêmes points et voisinages tout en changeant les longueurs attribuées aux parcours.'},
+ {k:'dimension',title:'3. Construire plusieurs dimensions',problem:'Comment décrire la variation sans supposer déjà l’espace à trois dimensions ?',result:'Les paramètres locaux sont indépendants du nombre de points et de l’espace ambiant.',
+ paragraphs:[
+  'Pour préparer une prise, on peut régler la position d’une caméra le long du rail et son angle de rotation. Deux réglages indépendants sont nécessaires pour décrire son état. Cet ensemble de réglages est à deux dimensions, même si la caméra est un objet dans un espace physique à trois dimensions.',
+  'Riemann généralise la construction : une variation continue à une dimension peut servir de base à une famille qui varie à son tour ; on obtient ainsi deux dimensions, puis davantage. On représente localement une détermination par plusieurs nombres indépendants, sans imposer que ces nombres soient des coordonnées cartésiennes de l’espace usuel.',
+  'Il faut distinguer les paramètres de l’état du domaine ainsi décrit. Une carte de coordonnées n’est pas le domaine lui-même. Cette distinction autorise des changements de coordonnées et prépare la question suivante : comment attribuer une longueur à un déplacement lorsque le système de paramètres change ?'
+ ],detail:'Coordonnées, dimension et limites de la description',depth:[
+  'A §§ II–III construit les variétés par générations successives et explique leur réduction locale à des grandeurs numériques : sous des conditions de régularité, choisir une fonction et ses niveaux permet de faire descendre la dimension d’une unité. Les valeurs d’un ensemble de fonctions convenables repèrent alors les points.',
+  'Le procédé peut échouer près de déterminations singulières ou lorsque les fonctions ne sont pas indépendantes. Riemann envisage également des familles définies par des fonctions, donc des situations où un nombre fini de paramètres ne suffit pas. En langage moderne, une variété de dimension n ressemble localement à un ouvert de l’espace numérique de dimension n ; ses cartes compatibles se recouvrent. Ce langage formalise des distinctions de la leçon sans lui attribuer tous les axiomes modernes.'
+ ],table:{heads:['Exemple','Dimension locale','Raison'],rows:[['Rail','1','Un paramètre de position.'],['Surface d’une sphère','2','Deux paramètres locaux ; trois coordonnées ambiantes liées.'],['Réglage position + rotation','2','Deux variations indépendantes.'],['Famille de fonctions','Potentiellement infinie','Une liste finie de paramètres peut être insuffisante.']]},ref:'A §§ II–III',q:'La surface d’une sphère est-elle à trois dimensions parce qu’elle se trouve dans l’espace à trois dimensions ?',a:'Non : deux coordonnées indépendantes suffisent localement à repérer un point sur sa surface. La troisième coordonnée ambiante est contrainte.'},
+ {k:'metric',title:'4. Donner une longueur aux déplacements',problem:'Comment une grandeur continue devient-elle mesurable ?',result:'La métrique prescrit des longueurs locales ; les coordonnées ne la déterminent pas.',
+ paragraphs:[
+  'Sur un décor, un pas d’une unité sur un plan et un pas d’une unité sur un autre ne représentent pas nécessairement la même distance réelle. L’échelle et les déformations éventuelles de chaque plan doivent être connues. De même, les changements numériques de coordonnées ne suffisent pas à définir la longueur d’un déplacement.',
+  'Riemann examine un principe de mesure infinitésimal. Sous des hypothèses déterminées, la longueur d’un déplacement très petit est donnée par la racine d’une forme quadratique positive dont les coefficients peuvent varier d’un point à l’autre. C’est le cas qui donnera son nom à la métrique riemannienne moderne. La longueur d’un trajet s’obtient en intégrant les longueurs infinitésimales le long du trajet.',
+  'Cette règle ne dit pas encore si l’espace est plat. Il est possible de décrire un plan ordinaire par la distance au centre et l’angle, plutôt que par deux coordonnées cartésiennes. Les coefficients changent, mais le plan reste le même. Pour reconnaître une géométrie, il faut rechercher ce qui demeure invariant lorsque l’on change de carte.'
+ ],detail:'La forme quadratique et les changements de coordonnées',depth:[
+  'Écriture actuelle : ds² = Σ gᵢⱼ(x) dxⁱ dxʲ. Les coefficients symétriques gᵢⱼ définissent, au point x, un produit scalaire positif sur les directions tangentes. La longueur d’une courbe est l’intégrale de la norme de sa vitesse. La distance intrinsèque entre deux points est l’infimum des longueurs des courbes qui les relient, dans une composante connexe.',
+  'Dans le plan cartésien, ds² = dx² + dy². En coordonnées polaires, loin de l’origine, ds² = dr² + r² dθ² : la variation du coefficient angulaire vient de la carte, pas d’une courbure. B § I envisage aussi d’autres expressions de l’élément linéaire ; la restriction quadratique caractérise le cas riemannien usuel, non toute mesure possible.'
+ ],table:{heads:['Expression locale','Lecture','Géométrie possible'],rows:[['dx² + dy²','Axes cartésiens du plan.','Plate.'],['dr² + r² dθ²','Coordonnées polaires du même plan, r > 0.','Toujours plate.'],['Σ gᵢⱼ(x) dxⁱ dxʲ','Coefficients symétriques positifs variables.','Courbure à déterminer.']]},ref:'B § I',q:'Si les coefficients de la métrique varient dans une carte, l’espace est-il nécessairement courbe ?',a:'Non. Le plan en coordonnées polaires fournit un contre-exemple. La courbure est une propriété intrinsèque indépendante du choix des coordonnées.'},
+ {k:'curvature',title:'5. La courbure appartient à la géométrie elle-même',problem:'Comment savoir si un espace est courbe sans le regarder depuis l’extérieur ?',result:'La courbure se lit dans ses relations métriques internes.',
+ paragraphs:[
+  'On peut rouler une feuille de papier en cylindre sans l’étirer. Un petit triangle tracé sur elle conserve ses longueurs internes. En revanche, étaler une portion de sphère sur une feuille plane exige généralement de déformer les distances. Le premier objet paraît courbé vu de l’extérieur, mais sa géométrie intrinsèque est localement plane ; celle de la sphère ne l’est pas.',
+  'Riemann généralise le résultat de Gauss : la courbure ne dépend pas de la manière dont un domaine serait plongé dans un espace plus grand. Elle s’obtient à partir de la mesure interne des directions. Dans une dimension supérieure, elle varie notamment selon les plans de directions que l’on considère.',
+  'Des coordonnées adaptées permettent de retrouver localement, au point choisi, la forme habituelle du produit scalaire. Cela n’abolit pas la courbure : l’écart entre les mesures lorsqu’on s’éloigne de ce point en révèle la structure. Ce n’est donc pas l’apparence immédiate d’un petit fragment qui décide de la géométrie.'
+ ],detail:'Courbure, sections et invariance',depth:[
+  'B §§ II–III développe la généralisation des mesures de courbure et la comparaison des surfaces. En notation moderne, les coordonnées normales rendent la métrique euclidienne au point considéré et annulent ses dérivées premières en ce point. Les effets de courbure subsistent dans les termes d’ordre supérieur.',
+  'En dimension deux, la courbure de Gauss est scalaire. En dimension supérieure, la courbure sectionnelle dépend du point et du plan tangent de dimension deux. Les valeurs ne sont pas des nombres arbitraires que l’on attribue indépendamment : le tenseur de courbure et ses identités imposent des relations. Ce formalisme moderne éclaire le raisonnement de 1854 ; il ne remplace pas son argument historique.'
+ ],table:{heads:['Surface','Courbure intrinsèque','Test intuitif'],rows:[['Plan','Nulle.','Triangle euclidien.'],['Cylindre','Nulle localement.','Déroulable sans étirement.'],['Sphère','Positive.','Triangle géodésique à somme angulaire supérieure à 180° (triangle usuel).'],['Surface hyperbolique','Négative dans le modèle à courbure constante.','Triangle géodésique à somme inférieure à 180°.']]},ref:'B §§ II–III',q:'Pourquoi une feuille roulée n’est-elle pas un exemple de courbure intrinsèque positive ?',a:'Parce que les longueurs des courbes tracées sur la feuille sont conservées lors du roulage ; localement sa métrique reste celle du plan.'},
+ {k:'global',title:'6. Le local ne règle pas à lui seul le global',problem:'Une géométrie sans bord doit-elle nécessairement avoir une étendue infinie ?',result:'Courbure, topologie, absence de bord et volume doivent être distingués.',
+ paragraphs:[
+  'Une personne qui avance sur une sphère peut continuer sans rencontrer un bord, alors que la surface possède une aire finie. Une personne avançant sur un plan peut également poursuivre, mais son domaine est d’aire infinie. Une même expérience locale d’absence de bord ne permet donc pas de décider de toute l’organisation du domaine.',
+  'Après avoir étudié les conditions métriques, Riemann distingue les espaces selon leur courbure et examine les hypothèses qui permettraient de les traiter comme homogènes. Dans les modèles usuels à courbure constante, les géométries positive, nulle et négative ont des propriétés locales distinctes. Elles ne suffisent pourtant pas à déduire, sans hypothèses globales supplémentaires, la topologie entière.',
+  'L’enjeu devient physique : la possibilité de prolonger une mesure, l’absence de bord et le volume total ne sont pas la même propriété. Les affirmations sur l’univers ne peuvent pas être obtenues simplement en extrapolant un petit voisinage.'
+ ],detail:'Des modèles locaux à leurs prolongements',depth:[
+  'B §§ IV–V étudie les privilèges des structures à courbure constante et la possibilité de déplacer des figures suivant les hypothèses de mesure. C § II différencie l’illimitation et l’infinité : le sens historique de ces termes n’est pas exactement celui de la bornitude métrique contemporaine.',
+  'Une construction moderne rend la différence nette : le plan et un tore plat possèdent la même courbure locale nulle, mais le premier est non compact et le second compact, sans bord et d’aire finie. Ces modèles ne doivent pas être présentés comme une déduction détaillée de Riemann dans la leçon.'
+ ],table:{heads:['Modèle','Courbure locale','Propriété globale'],rows:[['Plan euclidien','Nulle.','Aire infinie, sans bord.'],['Tore plat','Nulle.','Aire finie, compact, sans bord.'],['Sphère ronde','Positive constante.','Aire finie, compact, sans bord.']]},ref:'B §§ IV–V ; C § II',q:'Si la courbure est nulle partout, peut-on conclure que l’espace est le plan infini ?',a:'Non. Une géométrie globalement différente, comme un tore plat, peut avoir exactement cette propriété locale.'},
+ {k:'physical',title:'7. Ce que l’expérience autorise à affirmer',problem:'Les rapports métriques de l’espace physique peuvent-ils être fixés indépendamment de la nature ?',result:'La géométrie physique relève d’hypothèses à éprouver, non d’une spéculation convertie en preuve.',
+ paragraphs:[
+  'Un plan peut être parfaitement fiable à l’échelle d’un décor. Rien n’autorise cependant à croire que la même approximation, avec une précision illimitée, vaut pour toutes les échelles de l’univers. Riemann interroge la portée des observations lorsque l’on passe de grandeurs accessibles à l’expérience à l’immensément grand ou petit.',
+  'Si le domaine physique est continu, les raisons de ses rapports métriques ne sont pas données par le seul caractère continu du domaine. Riemann envisage alors que le principe de ces rapports soit lié à des forces qui s’exercent sur lui ; il évoque aussi la possibilité d’une structure discrète. Ces pistes apparaissent comme des questions ouvertes, pas des résultats expérimentaux sur la constitution ultime de la matière.',
+  'Le résultat de la leçon n’est donc pas que toute géométrie serait subjective. Plusieurs structures sont mathématiquement pensables ; déterminer celle qui décrit le monde exige des hypothèses physiques et des observations. La distinction rend possible une nouvelle interrogation scientifique, sans confondre Riemann avec les théories ultérieures.'
+ ],detail:'Riemann, physique et relativité : les limites du rapprochement',depth:[
+  'Dans C §§ I–III, le raisonnement quitte le champ des constructions géométriques générales pour demander quelles hypothèses valent pour l’espace physique. La conclusion est programmatique : le manuscrit de la leçon comporte d’ailleurs des indications de travail encore à reprendre.',
+  'La relativité générale utilisera une métrique lorentzienne sur l’espace-temps, non une métrique riemannienne positive au sens strict. Elle établit sa propre dynamique et ses propres prédictions. Ni cette théorie ni la relativité restreinte ne se déduisent directement d’une lecture de 1854. Le problème de Bergson concernant la durée vécue doit encore être distingué de celui de la mesure physique des temps.'
+ ],table:{heads:['Énoncé','Statut'],rows:[['Une variété continue ne fixe pas à elle seule une métrique.','Distinction mathématique.'],['La métrique physique pourrait être liée à des forces.','Hypothèse historique et programme de recherche.'],['L’espace-temps est discret à petite échelle.','Non établi par la leçon.'],['La relativité générale emploie une géométrie lorentzienne.','Résultat théorique ultérieur.']]},ref:'C §§ I–III et notes du manuscrit',q:'Riemann a-t-il démontré que l’espace est discret ou que la gravitation courbe l’espace-temps ?',a:'Non. Il a dégagé des possibilités géométriques et posé un problème physique dont les développements ultérieurs nécessitent des théories et des preuves nouvelles.'}
+];
+const riemannGloss=[
+ ['Domaines et variation',[
+  ['Variété discrète','Domaine de déterminations sans passage continu entre éléments au sens étudié en A § I.','A § I'],
+  ['Variété continue','Domaine dans lequel on peut passer continûment d’une détermination à une autre ; ce caractère ne fixe pas ses longueurs.','A § I'],
+  ['Multiplicité','Chez Riemann, grandeur ou variété de déterminations, dont le nombre de dimensions et la structure métrique doivent être étudiés ; ne pas assimiler à la durée bergsonienne.','A §§ I–III'],
+  ['Dimension','Nombre de paramètres locaux indépendants nécessaires pour repérer les points d’une variété régulière de dimension finie.','A §§ II–III'],
+  ['Coordonnées locales','Paramètres numériques repérant les points d’un voisinage, distincts du domaine lui-même.','A § III'],
+  ['Carte de coordonnées','En terminologie moderne, représentation d’un voisinage de variété dans un ouvert numérique ; les cartes compatibles se raccordent.','A § III, formulation moderne']]],
+ ['Mesure et géométrie',[
+  ['Métrique','Structure de mesure ; dans le cas riemannien moderne, produit scalaire positif variable sur les directions tangentes, fournissant longueurs et distance.','B § I'],
+  ['Élément linéaire','Règle infinitésimale de longueur ; dans le cas quadratique, ds est la racine de la forme positive appliquée au déplacement.','B § I'],
+  ['Forme quadratique','Expression du deuxième degré dans les composantes d’un déplacement ; sa positivité permet de définir la norme riemannienne.','B § I'],
+  ['Longueur intrinsèque','Intégrale des normes locales du déplacement le long d’une courbe, indépendante des noms donnés aux coordonnées.','B § I'],
+  ['Distance intrinsèque','Infimum des longueurs des chemins admissibles entre les points ; définition moderne dans une composante connexe.','B § I, formulation moderne'],
+  ['Géodésique','Courbe dont le vecteur vitesse est parallèle le long d’elle-même ; elle minimise localement la longueur entre points assez proches dans le cas riemannien.','B §§ II–III, formulation moderne'],
+  ['Coordonnées normales','Coordonnées adaptées à un point par les géodésiques ; elles rendent euclidienne la métrique en ce point sans supprimer sa courbure.','B § II, formulation moderne']]],
+ ['Courbure et extension',[
+  ['Courbure intrinsèque','Propriété de la métrique locale indépendante de l’immersion dans un espace extérieur.','B §§ II–III'],
+  ['Courbure sectionnelle','Courbure associée à un plan tangent de dimension deux en un point.','B § II, formulation moderne'],
+  ['Courbure constante','Cas où toutes les courbures sectionnelles ont une même valeur constante, sous les hypothèses usuelles.','B §§ IV–V'],
+  ['Isométrie','Transformation préservant la métrique et les longueurs.','B § III, formulation moderne'],
+  ['Topologie','Organisation des voisinages et relations globales, que la courbure locale ne suffit pas à fixer.','C § II, distinction moderne'],
+  ['Absence de bord','Propriété du domaine qui ne dit pas, à elle seule, si le volume est fini.','C § II, distinction moderne'],
+  ['Volume fini','Mesure totale finie d’un domaine, compatible avec l’absence de bord.','C § II'],
+  ['Métrique lorentzienne','Métrique à signature indéfinie employée pour l’espace-temps relativiste ; distincte d’une métrique positive riemannienne.','C § III, comparaison moderne']]],
+ ['Déplacements philosophiques',[
+  ['Multiplicité qualitative','Chez Bergson et dans la lecture de Deleuze, multiplicité dont la division change la nature ; ne se déduit pas de la continuité d’une variété riemannienne.','Essai II ; Le Bergsonisme II'],
+  ['Idée (multiplicité)','Chez Deleuze, système de relations différentielles et de singularités se différenciant dans l’actualisation ; emprunt transformé, non objet géométrique identique.','Différence et répétition IV'],
+  ['Lisse et strié','Chez Deleuze et Guattari, modèles de spatialisation dont les formes se mélangent et se traduisent ; non synonymes du continu et du discret mathématiques.','Mille Plateaux XIV']]]
+];
+GLOSS_CONTEXT_AUTHORS[riemannContext]='Riemann';
+for(const [,terms] of riemannGloss)for(const [term,definition,sources] of terms){
+ if(!GLOSS[term])GLOSS[term]={hook:definition,definition,steps:[],connections:[],guardrail:'Distinguer le texte historique, le formalisme moderne et la reprise philosophique.',sources};
+ addGlossContext(term,riemannContext,{hook:'',definition,sources:'Riemann / confrontation, '+sources});
+}
+const riemannTargets={
+ multiplicities:['author-riemann','a0-riemann-multiplicities','Riemann · dénombrer ou mesurer','Comprendre le discret, le continu et les conditions de mesure.'],
+ metric:['author-riemann','a0-riemann-metric','Riemann · mettre en place une métrique','La mesure n’est pas contenue dans le seul domaine continu.'],
+ curvature:['author-riemann','a0-riemann-curvature','Riemann · courbure intrinsèque','Distinguer la courbure interne de la forme vue de l’extérieur.'],
+ global:['author-riemann','a0-riemann-global','Riemann · du local au global','Séparer les relations locales et les propriétés du domaine entier.'],
+ bergson:['work-bergson','a0-riemann-x-bergson','Le Bergsonisme · durée et multiplicités','Comment Deleuze transforme la distinction riemannienne.'],
+ dr:['work-dr','a0-riemann-x-dr','Différence et répétition · l’Idée comme multiplicité','Détermination réciproque, rapports différentiels et actualisation.'],
+ mp:['work-mp','a0-riemann-x-mp','Mille Plateaux · le modèle mathématique','Les déplacements du modèle géométrique dans le lisse et le strié.'],
+ bcompare:['author-riemann','a0-riemann-compare-bergson','De Riemann à Bergson','Le changement du critère de distinction.'],
+ dcompare:['author-riemann','a0-riemann-compare-dr','De Riemann à Différence et répétition','Le passage du modèle à l’ontologie de l’Idée.'],
+ mcompare:['author-riemann','a0-riemann-compare-mp','De Riemann au lisse et au strié','Ce que le patchwork conserve et transforme.']
+};
+function riemannLinks(keys){return '<div class="a0-wh-links">'+keys.map(k=>{const [r,id,t,desc]=riemannTargets[k];return button(t,'data-a0-riemann-dest="'+e(r)+'" data-a0-riemann-focus="'+e(id)+'" data-a0-riemann-summary="'+e(desc)+'"','a0-index-question')}).join('')+'</div>'}
+function riemannNote(parent,id,title,paragraphs,refs,links,table=null){
+ if(!parent)return null;
+ const d=document.createElement('details');d.id=id;d.dataset.riemannComparison='';d.className='a0-wh-comparison';
+ d.innerHTML='<summary>'+e(title)+'</summary><div class="bodytext a0-course-body">'+paragraphs.map(p=>'<p>'+p+'</p>').join('')+(table?whTable(table.heads,table.rows.map(row=>[e(row[0]),...row.slice(1)])):'')+'<p class="source-note">'+refs.map(k=>riemannRefs[k]).join(' · ')+'</p>'+riemannLinks(links)+'</div>';parent.append(d);return d;
+}
+function installRiemannCourse(c,hero){
+ if(!hero)return;
+ const originals=[...c.children],nav=originals.find(n=>n.matches('nav'));
+ hero.querySelector(':scope > p').textContent='Comment un domaine de variations reçoit-il sa mesure, et pourquoi la géométrie de l’espace ne se déduit-elle pas d’une définition unique ? Lire la leçon de 1854 avant ses transformations philosophiques.';
+ hero.querySelector('.tagline').textContent='Variétés · dimension · métrique · courbure · espace physique';
+ const panel=document.createElement('section');panel.id='a0-riemann-parcours';panel.className='section-card a0-course-section';
+ panel.innerHTML='<h3>Parcours de lecture</h3><details id="a0-riemann-map" class="a0-map-shell"><summary>Carte de la leçon de 1854</summary><div class="section-card">'+whTable(['Moment','Problème','Acquis'],riemannCourse.map(ch=>[button(ch.title,'data-a0-jump="a0-riemann-'+ch.k+'"','a0-map-title'),ch.problem,ch.result]))+'</div></details><details id="a0-riemann-chapters"><summary>Les sept moments</summary><div class="a0-depth-index-list">'+riemannCourse.map(ch=>button(ch.title,'data-a0-reader-preview="riemann" data-a0-course-target="a0-riemann-'+ch.k+'" data-a0-preview-summary="'+e(ch.problem+' '+ch.result)+'"','a0-index-question')).join('')+'</div></details><details id="a0-riemann-commentaries"><summary>Approfondissements de la leçon</summary><div class="a0-depth-index-list">'+riemannCourse.map(ch=>button(ch.detail,'data-a0-jump="a0-riemann-deep-'+ch.k+'"','a0-index-question')).join('')+'</div></details><details id="a0-riemann-glossary"><summary>Glossaire de Riemann</summary>'+riemannGloss.map(([group,terms])=>'<section class="a0-gloss-group"><h4>'+e(group)+'</h4><div class="a0-gloss-terms">'+terms.map(([n])=>button(n,'data-a0-local-term="'+e(n)+'"','a0-gloss-term')).join('')+'</div></section>').join('')+'</details>';
+ const frag=document.createDocumentFragment();
+ for(const ch of riemannCourse){
+  const sec=document.createElement('section');sec.id='a0-riemann-'+ch.k;sec.className='section-card a0-course-section';sec.dataset.a0CourseSection=ch.k;
+  sec.innerHTML='<h3>'+e(ch.title)+'</h3><div class="bodytext a0-course-body">'+ch.paragraphs.map(p=>'<p>'+p+'</p>').join('')+'</div><details class="a0-inline-chapter" id="a0-riemann-deep-'+ch.k+'"><summary><h4>'+e(ch.detail)+'</h4></summary><div class="bodytext a0-course-body a0-chapter-reading">'+ch.depth.map(p=>'<p>'+p+'</p>').join('')+whTable(ch.table.heads,ch.table.rows.map(row=>[e(row[0]),...row.slice(1)]))+'<p class="source-note">'+riemannRefs.lecture+' · '+e(ch.ref)+'</p><details id="a0-riemann-exercise-'+ch.k+'"><summary>Question de travail</summary><div class="bodytext"><p>'+e(ch.q)+'</p><details><summary>Correction</summary><p>'+e(ch.a)+'</p></details></div></details></div></details>';
+  frag.append(sec);
+ }
+ const sources=document.createElement('section');sources.id='a0-riemann-sources';sources.className='section-card a0-source-index';
+ sources.innerHTML='<h3>Textes et état de lecture</h3><div class="bodytext"><h4>Textes travaillés</h4><ul><li>'+riemannRefs.lecture+' : plan, A §§ I–III, B §§ I–V, C §§ I–III et indications du manuscrit. Lecture de la traduction française, pas collation de l’allemand.</li><li>'+riemannRefs.essai+' : chapitre II, passages sur nombre, multiplicité et durée.</li><li>'+riemannRefs.bergson+' : distinction riemannienne et transformation bergsonienne.</li><li>'+riemannRefs.dr+' : modèle de géométrie différentielle et théorie de l’Idée.</li><li>'+riemannRefs.mp+' : modèle mathématique du lisse et du strié et médiation de Lautman.</li></ul><h4>À poursuivre</h4><p>Les autres écrits de Riemann (analyse complexe, fonctions, théorie des nombres), la collation allemande, les textes de Lautman et la relativité dans leurs sources propres. Les références à Lautman passent ici par Deleuze et Guattari ; elles ne constituent pas une lecture directe de ses travaux. Les notations modernes et les exemples sont des reconstructions Atlas.</p></div>';
+ const annex=document.createElement('details');annex.id='a0-riemann-annexes';annex.className='a0-annexes';annex.innerHTML='<summary>Annexes</summary>';
+ const families=new Map();
+ function family(name){if(!families.has(name)){const f=document.createElement('details');f.className='a0-annex-family';f.innerHTML='<summary>'+e(name)+'</summary>';families.set(name,f);annex.append(f)}return families.get(name)}
+ const comp=family('Transformations de la multiplicité chez Bergson et Deleuze');
+ const bn=riemannNote(comp,'a0-riemann-compare-bergson','Le continu mathématique n’est pas encore la durée',[
+  'Riemann distingue le continu du discret selon le passage entre déterminations et les conditions de comparaison. Dans l’<em>Essai</em>, Bergson oppose le nombre, qui exige une juxtaposition d’unités, à la multiplicité de nos états de conscience, dont les moments peuvent se pénétrer. Une mélodie vécue n’est pas la somme de notes isolées : en séparant ses moments, on transforme le tout éprouvé.',
+  'Au chapitre II du <em>Bergsonisme</em>, Deleuze relit ce geste à partir de Riemann. La distinction ne porte plus seulement sur dénombrement et mesure : la multiplicité qualitative est divisible, mais chaque division change sa nature. Le continu est pensé comme virtuel et différenciant, tandis que les parties numériques sont actuelles. Cela ne fait pas de la durée une variété différentielle.',
+  'Deleuze avance également une hypothèse historique sur les rapports de Bergson à Riemann et sur la confrontation avec Einstein. Elle doit rester présentée comme son hypothèse de lecture ; elle ne prouve pas une filiation documentaire directe ni la validité physique des thèses sur la durée.'
+ ],['lecture','essai','bergson'],['multiplicities','bergson'],{heads:['Auteur','Critère','Problème'],rows:[['Riemann','Transition et mesure.','Qu’est-ce qui détermine les rapports métriques ?'],['Bergson','Juxtaposition ou pénétration des moments.','Comment penser une durée sans la spatialiser ?'],['Deleuze (1966)','Division avec ou sans changement de nature.','Comment une multiplicité virtuelle se différencie-t-elle ?']]});
+ const dn=riemannNote(comp,'a0-riemann-compare-dr','L’Idée comme multiplicité dans Différence et répétition',[
+  'Au chapitre III, Deleuze mobilise une géométrie différentielle de type riemannien pour penser les conditions internes d’un problème, plutôt que de calquer les conditions sur les solutions déjà constituées. Au chapitre IV, l’Idée est définie comme multiplicité : ses éléments différentiels ne sont pas des termes dotés d’une identité actuelle préalable ; ils se déterminent réciproquement par leurs rapports.',
+  'La distinction entre variation continue, dimension et relations internes permet de comprendre pourquoi une multiplicité n’est ni une simple collection d’unités ni une unité supérieure. Chez Deleuze, ces rapports constituent aussi les conditions de leur actualisation en qualités, espèces et parties. L’actualisation ne reproduit pas par ressemblance une solution déjà formée.',
+  'Cette construction philosophique utilise les mathématiques comme ressource problématique. Une variété géométrique peut être décrite par un cadre formel précis ; le statut ontologique du virtuel et des singularités ne découle pas de ce cadre comme un théorème.'
+ ],['lecture','dr'],['metric','dr']);
+ const mn=riemannNote(comp,'a0-riemann-compare-mp','Le modèle du lisse : des voisinages sans cadre global privilégié',[
+  'Dans le modèle mathématique du plateau XIV de <em>Mille Plateaux</em>, Deleuze et Guattari reprennent la transformation bergsonienne de la multiplicité. La description médiatisée par Lautman porte sur des voisinages raccordés comme un patchwork, sans système global privilégié de repérage. Elle sert à penser des distances non additives et un nombre qui indique des répartitions au lieu de simplement compter.',
+  'Une variété riemannienne au sens mathématique possède bien une métrique et des cartes compatibles. L’absence de carte globale unique ne veut pas dire que ses voisinages restent arbitrairement disjoints ni que toute comparaison de directions soit impossible : une connexion permet le transport parallèle, qui peut dépendre du chemin en présence de courbure.',
+  'Les auteurs ne posent pas une équivalence entre lisse, non-métrique, continu, et bon, d’une part, strié, métrique, discret, et mauvais, de l’autre. Le lisse et le strié passent l’un dans l’autre selon les opérations. Les exemples fractals ne fournissent pas un critère topologique universel : une dimension fractale non entière n’est pas une dimension de variété et un objet fractal peut être métrique.'
+ ],['lecture','mp'],['curvature','global','mp']);
+ const superseded={'Découvrir ·':'a0-riemann-hypotheses','Le Bergsonisme — transformer':'a0-riemann-compare-bergson','Mille Plateaux — multiplicité':'a0-riemann-compare-mp','Le modèle mathématique du lisse':'a0-riemann-compare-mp','Concepts et opérateurs':'a0-riemann-glossary','Raccord avec Bergson':'a0-riemann-compare-bergson'};
+ for(const n of originals){
+  if(n===hero||n===nav)continue;
+  const title=text(n.querySelector('h2,h3,h4'));
+  const replaced=Object.keys(superseded).find(k=>title.startsWith(k));
+  if(replaced){const id=superseded[replaced],dest=frag.querySelector('#'+id)||panel.querySelector('#'+id)||annex.querySelector('#'+id);if(dest){[n.id,...[...n.querySelectorAll('[id]')].map(x=>x.id)].filter(Boolean).forEach(id0=>{if(!dest.querySelector('#'+CSS.escape(id0)))alias(dest,id0,id)});continue}}
+  const item=document.createElement('details');item.className='a0-annex-item';item.innerHTML='<summary><span class="a0-annex-item-title">'+e(title||'Confrontation historique')+'</span></summary>';n.classList.add('a0-annex-section');item.append(n);family('Raccords et confrontations conservés').append(item);
+ }
+ c.replaceChildren(hero,panel,frag,sources,annex);if(nav)c.append(nav);
+ // Keep historic section positions for saved links, without duplicating text.
+ const legacy=['a0-riemann-hypotheses','a1-qlp-harm-back-author-riemann','a0-riemann-compare-bergson','a0-riemann-compare-mp','a0-riemann-compare-mp','a0-riemann-glossary'];
+ legacy.forEach((id,i)=>{const d=c.querySelector('#'+id);if(d&&!c.querySelector('#a0-section-'+i))alias(d,'a0-section-'+i,id)});
+ if(bn&&!c.querySelector('#a0-section-18'))alias(bn,'a0-section-18',bn.id);
+}
+function installRiemannNetwork(c,r){
+ if(r==='work-bergson')riemannNote(c.querySelector('#a0-chapter-two'),'a0-riemann-x-bergson','Riemann : ce que le chapitre II transforme',[
+ 'Avant de reprendre la division qualitative, il faut distinguer un domaine continu de sa métrique. La leçon de 1854 sépare précisément ces questions. Deleuze en déplace le critère : la division de la durée est différenciation qualitative, non mesure d’un trajet dans la variété. L’hypothèse historique d’une relation à Riemann ne remplace ni la lecture de l’Essai ni celle du débat avec Einstein.'
+ ],['lecture','essai','bergson'],['multiplicities','bcompare']);
+ if(r==='work-dr')riemannNote(c.querySelector('#a1-dr-four'),'a0-riemann-x-dr','Le modèle riemannien et la détermination réciproque',[
+ 'Le modèle de géométrie différentielle rend pensable une multiplicité déterminée par les relations de variation plutôt que par des éléments substantiels préexistants. Le chapitre IV de <em>Différence et répétition</em> reprend cette structure dans une théorie de l’Idée : les rapports différentiels se déterminent réciproquement et s’actualisent par différenciation. Le passage au virtuel ontologique est un geste propre à Deleuze : ce n’est pas une conclusion mathématique de la leçon de Riemann.'
+ ],['lecture','dr'],['metric','dcompare']);
+ if(r==='work-mp')riemannNote(c.querySelector('#a1-mp-depth-14'),'a0-riemann-x-mp','Riemann, Lautman et le modèle mathématique du lisse',[
+ 'Le plateau XIV associe les multiplicités riemanniennes au modèle de voisinages raccordés et transforme la question de la métrique en problème de répartition et de spatialisation. Une variété riemannienne moderne demeure métrique ; elle n’implique pas l’absence de connexions entre voisinages. La médiation de Lautman est ici lue dans <em>Mille Plateaux</em>. Ni la courbure, ni la dimension fractale ne constituent une frontière absolue entre lisse et strié.'
+ ],['lecture','mp'],['curvature','global','mcompare']);
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -1967,7 +2154,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);decorateTables(c);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -2001,7 +2188,7 @@ function definition(name,context=''){
  const r=getConceptRecord(name);
  if(!r.hook&&!r.definition&&!Object.keys(r.regimes).length&&!(activeRoute==='work-bergson'&&bergsonLocalGloss.has(name))){navigate('concept/'+encodeURIComponent(name));return}
  const [p]=split(activeRoute);
- const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
+ const preferred=[...(WORK_GLOSS_CONTEXT[p]||[]),p==='author-bergson'?'Le Bergsonisme':'',p==='author-whitehead'?whiteheadContext:'',p==='author-peirce'?peirceContext:'',p==='author-riemann'?riemannContext:'',p==='author-leibniz'?leibContext:'',p==='author-simondon'?'Simondon · ontogenèse et individuation':''].filter(Boolean).find(k=>r.regimes[k]);
  const localDef=p==='work-bergson'?bergsonLocalGloss.get(name):'';
  const first=localDef?{hook:'',definition:localDef,sources:preferred?r.regimes[preferred]?.sources:''}:preferred?r.regimes[preferred]:{hook:r.hook,definition:r.definition,sources:r.sources};
  const ordered=Object.entries(r.regimes).filter(([k])=>k!==preferred);
@@ -2023,6 +2210,7 @@ function onClick(ev){
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
  if('a0Menu'in a){closeDialog();openDrawer();return}
+ if(a.a0RiemannDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0RiemannSummary,route:a.a0RiemannDest,target:a.a0RiemannFocus});return}
  if(a.a0PeirceDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0PeirceSummary,route:a.a0PeirceDest,target:a.a0PeirceFocus});return}
  if(a.a0WhDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0WhSummary,route:a.a0WhDest,target:a.a0WhFocus});return}
  if('a0LocalTerm'in a){definition(a.a0LocalTerm);return}
@@ -2105,7 +2293,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.7',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.8',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
