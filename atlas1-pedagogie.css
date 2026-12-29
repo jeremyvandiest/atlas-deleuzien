@@ -274,3 +274,18 @@
 .lds-gloss-context{padding:10px 0;border-top:1px solid var(--softline,#e6ddcf);min-width:0;overflow-wrap:anywhere}
 .lds-gloss-context .gloss-source{white-space:normal}
 @media(max-width:640px){.lds-cross-grid{grid-template-columns:minmax(0,1fr)}.lds-reading-body{padding-left:8px;padding-right:8px}}
+
+/* Simondon : tables lisibles sans défilement horizontal sur les téléphones.
+   Ne modifie ni les données ni les tableaux des autres dossiers. */
+.a1sim-responsive .a1sim-cell-label{display:none}
+@media(max-width:640px){
+  .a1sim-responsive .lds-depth-table-scroll{overflow:visible;border:0;border-radius:0}
+  .a1sim-responsive table{display:block;width:100%;min-width:0;max-width:100%}
+  .a1sim-responsive thead{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .a1sim-responsive tbody{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;max-width:100%}
+  .a1sim-responsive tbody tr{display:block;max-width:100%;border:1px solid var(--line,#d7ccba);border-radius:8px;overflow:hidden}
+  .a1sim-responsive tbody :is(th,td){display:block;width:auto;max-width:100%;box-sizing:border-box;padding:9px 12px;overflow-wrap:break-word;word-break:normal;white-space:normal}
+  .a1sim-responsive tbody th{width:auto;background:var(--paper3,#efe7d9);color:var(--ink,#20282c);font-weight:650}
+  .a1sim-responsive tbody td:last-child{border-bottom:0}
+  .a1sim-responsive .a1sim-cell-label{display:block;font-weight:650;font-size:.81rem;line-height:1.35;margin-bottom:3px;color:var(--ink,#20282c)}
+}
