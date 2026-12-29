@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.1');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -17,13 +17,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(document.documentElement.scrollWidth>innerWidth+2)issues.push('overflow '+document.documentElement.scrollWidth);
    const broken=[...s.querySelectorAll('[data-a1-anchor],[data-a0-jump]')].map(n=>n.dataset.a1Anchor||n.dataset.a0Jump).filter(x=>!document.getElementById(x));
    if(broken.length)issues.push('anchors '+broken.join(','));
-   // Only the validated Bergsonisme has been rewritten; compare table counts
+   // The validated Bergsonisme and Whitehead have been rewritten; compare table counts
    // of the other actual reader DOMs to their independent source renderer.
-   if(!index.includes(route)&&route!=='work-bergson'){
+   if(!index.includes(route)&&!['work-bergson','author-whitehead'].includes(route)){
     const original=document.createElement('template');original.innerHTML=ATLAS1_V11.sourceMain(route);
     const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
     if(expected!==actual)issues.push('tables '+expected+'/'+actual);
    }
+   if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==3+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    if(issues.length)failures.push({route,issues});
   }catch(e){failures.push({route,issues:[e.message]})}}
   history.replaceState(null,'','#/atlas1');render();

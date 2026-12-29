@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.1',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.1'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.1'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -180,13 +180,33 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a1-sim-agenda').scrollIntoViewIfNeeded();
   await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await page.screenshot({path:'atlas1-simondon-v11.png'});
+  // Whitehead: true public dossier, coherent main reading, local commentaries, and retained reciprocal anchors.
+  await page.evaluate(()=>go('author-whitehead'));await page.waitForSelector('#a0-whitehead-parcours');
+  assert.equal(await page.locator('[id^="a0-wh-"][data-a0-course-section]').count(),6);
+  assert.equal(await page.locator('#a0-whitehead-glossary [data-a0-local-term]').count(),18);
+  const wm=page.locator('#a0-whitehead-map');await wm.locator(':scope > summary').click();
+  assert.equal(await wm.locator('tbody tr').count(),6);
+  for(const [w,h,mode] of [[390,844,'block'],[844,390,'table']]){
+   await page.setViewportSize({width:w,height:h});assert.equal(await wm.locator('table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  }
+  await wm.locator('[data-a0-jump="a0-wh-subject"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-wh-subject');assert.equal(await page.locator('#a0-wh-deep-subject').evaluate(n=>n.open),false);
+  await page.locator('[data-a0-return]').click();
+  const wg=page.locator('#a0-whitehead-glossary');await wg.locator(':scope > summary').click();await wg.locator('[data-a0-local-term="Concrescence"]').click();
+  assert.match(await page.locator('#a0-dialog-body .a0-context-label').innerText(),/Whitehead/i);assert.match(await page.locator('#a0-dialog-body .a0-definition').innerText(),/Procès interne/);
+  await page.locator('[data-a0-close-dialog]').click();await page.locator('#a0-whitehead-commentaries>summary').click();
+  await page.locator('#a0-whitehead-commentaries [data-a0-jump="a0-wh-deep-subject"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-wh-deep-subject');
+  assert.equal(await page.locator('#a0-wh-deep-subject').evaluate(n=>n.open),true);
+  assert.equal(await page.locator('#a0-wh-deep-subject table tbody tr').count(),5);
+  assert.ok(await page.locator('#a1-pli-back-2-author-whitehead').evaluate(n=>!!n.closest('#a0-whitehead-annexes')));
+  await page.locator('[data-a0-return]').click();assert.equal(await page.locator('#a0-wh-deep-subject').evaluate(n=>n.open),false);
+  await page.setViewportSize({width:390,height:844});await page.screenshot({path:'atlas1-whitehead-v11.png'});
   // Other Atlas routes continue to use their own reader.
   await page.evaluate(()=>go('atlas3'));await page.waitForFunction(()=>location.hash==='#/atlas3'&&!document.querySelector('.a0-app'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.0'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.1'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
