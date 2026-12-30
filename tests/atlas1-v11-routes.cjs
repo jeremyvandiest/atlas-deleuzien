@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.63');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.64');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -235,13 +235,20 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-genealogie"]'))issues.push('Généalogie corpus access');
    for(const [routeName,anchor,focus] of [["author-nietzsche","a0-np-author-style","p8"],["work-nietzsche","a0-np-deep-critique","a10"],["work-nietzsche","a0-np-deep-culture","b12"],["work-nietzsche","a0-np-deep-retouraffirmatif","c28"],["work-klossowski","a0-kl-culture","c12"],["author-spinoza","a0-af-x-spinoza","b15"],["work-nietzsche-pardela","a0-nt-bm-unit-257","a10"],["work-nietzsche-pardela","a0-nt-bm-unit-186","p6"],["work-nietzsche-aurore","a0-nt-au-unit-114","b16"],["work-nietzsche-humain","a0-nt-ht-reading","p2"],["work-nietzsche-gai","a0-nt-gs-unit-343","c24"],["work-nietzsche-zarathoustra","a0-nt-za-unit-u55","b25"],["route-ethics-evaluation-judgment","a0-et-map","p6"],["route-history-becoming","a0-hi-map","b12"],["route-law","a0-lo-map","b11"],["route-subject","a0-su-map","b16"],["route-image-thought","a0-im-map","c24"],["route-body-affects","a0-af-map","c15"],["route-community-resistance-people","a0-co-map","b9"],["route-art-sensation-creation","a0-ar-map","c25"],["route-language-signs-enunciation","a0-la-map","a4"]])if(route===routeName&&!s.querySelector('#'+anchor+' [data-a0-np-dest="work-nietzsche-genealogie"][data-a0-np-focus="a0-nt-gm-unit-'+focus+'"]'))issues.push('Généalogie reverse link '+anchor);
+   if(['work-nietzsche-cas-wagner','work-nietzsche-crepuscule'].includes(route)){
+    const cw=route==='work-nietzsche-cas-wagner',read=[...s.querySelectorAll('[data-nt64-reading]')],folds=[...s.querySelectorAll('[data-nt64-reference]')],units=cw?'[data-nt-cw-unit]':'[data-nt-gd-unit]';
+    if(read.length!==(cw?5:17)||folds.length!==read.length||read.some(n=>n.querySelectorAll('p').length!==3||n.closest('details')||n.querySelectorAll('[data-a0-context-regime]').length!==2)||folds.some(n=>n.open||!n.querySelector(':scope > summary')||!n.querySelector(':scope > [data-a0-close]'))||folds.reduce((sum,n)=>sum+n.querySelectorAll(units).length,0)!==(cw?34:117))issues.push('Wagner and Crépuscule continuous reading and complete reference folds');
+    if(cw&&s.querySelectorAll('#a0-nt-cw-map table:first-of-type [data-a0-course-target^="a0-nt64-cw-"]').length!==5){
+     const first=s.querySelector('#a0-nt-cw-map table');if(first?.querySelectorAll('[data-a0-course-target^="a0-nt64-cw-"]').length!==5)issues.push('Cas Wagner map to five narrative movements');
+    }
+   }
    if(route==='work-nietzsche-cas-wagner'){
     const units=[...s.querySelectorAll('[data-nt-cw-unit]')],ids=units.map(n=>n.dataset.ntCwUnit);
     const expected=['p1','p2','n1a','n1b','n2a','n2b','n3a','n3b','n3c','n4a','n4b','n5a','n5b','n6a','n6b','n7a','n7b','n8a','n8b','n9a','n9b','n10a','n10b','n11a','n11b','n12a','s1','s2','s3','t1','t2','e1','e2','e3'];
     const books=[...s.querySelectorAll('[data-nt-cw-book]')].map(n=>n.dataset.ntCwBook);
     if(JSON.stringify(ids)!==JSON.stringify(expected)||units.some(n=>n.querySelectorAll('.a0-course-body p').length!==2)||JSON.stringify(books)!==JSON.stringify(['p',...Array.from({length:12},(_,i)=>String(i+1)),'s','t','e']))issues.push('Cas Wagner original order and editorial subdivisions');
     const buttons=[...s.querySelectorAll('#a0-nt-cw-map [data-a0-course-target]')];
-    if(buttons.length!==56||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-cw-depth]').length!==16||s.querySelectorAll('[data-nt-cw-depth][open]').length||s.querySelectorAll('table').length!==20||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Le Cas Wagner"]').length!==68||s.querySelectorAll('[data-nt-cw-unit] [data-a0-np-dest]').length!==24||s.querySelectorAll('[data-nt-cw-book] > .a0-unit-source a').length!==16)issues.push('Cas Wagner map, depth, glossary and links');
+    if(buttons.length!==56||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-cw-depth]').length!==16||s.querySelectorAll('[data-nt-cw-depth][open]').length||s.querySelectorAll('table').length!==20||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Le Cas Wagner"]').length!==78||s.querySelectorAll('[data-nt-cw-unit] [data-a0-np-dest]').length!==24||s.querySelectorAll('[data-nt-cw-book] > .a0-unit-source a').length!==16)issues.push('Cas Wagner map, depth, glossary and links');
     if(s.querySelectorAll('details > summary .auto-term-link').length)issues.push('Cas Wagner nested glossary control');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-cas-wagner"]'))issues.push('Cas Wagner corpus access');
@@ -255,7 +262,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const full=['p0',...Object.entries({m:44,s:12,r:6,v:6,n:6,e:8,i:5,a:7,f:51,c:5}).flatMap(([g,num])=>Array.from({length:num},(_,i)=>g+(i+1))),'h0'];
     if(JSON.stringify(ids)!==JSON.stringify(expected)||JSON.stringify(ranges)!==JSON.stringify(full)||units.some(n=>n.querySelectorAll('.a0-course-body p').length!==2)||books.join('')!=='pmsrvneiafch')issues.push('Crépuscule original order and coverage');
     const buttons=[...s.querySelectorAll('#a0-nt-gd-map [data-a0-course-target]')];
-    if(buttons.length!==138||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-gd-depth]').length!==48||s.querySelectorAll('[data-nt-gd-depth][open]').length||s.querySelectorAll('table').length!==54||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Le Crépuscule des idoles"]').length!==239||s.querySelectorAll('[data-nt-gd-unit] [data-a0-np-dest]').length!==57||s.querySelectorAll('[data-nt-gd-book] > .a0-unit-source a').length!==12||s.querySelectorAll('[data-nt-gd-pending]').length!==0)issues.push('Crépuscule map, depth, glossary and links');
+    if(buttons.length!==138||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-gd-depth]').length!==48||s.querySelectorAll('[data-nt-gd-depth][open]').length||s.querySelectorAll('table').length!==54||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Le Crépuscule des idoles"]').length!==273||s.querySelectorAll('[data-nt-gd-unit] [data-a0-np-dest]').length!==57||s.querySelectorAll('[data-nt-gd-book] > .a0-unit-source a').length!==12||s.querySelectorAll('[data-nt-gd-pending]').length!==0)issues.push('Crépuscule map, depth, glossary and links');
     if(s.querySelectorAll('details > summary .auto-term-link').length)issues.push('Crépuscule nested glossary control');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-crepuscule"]'))issues.push('Crépuscule corpus access');
