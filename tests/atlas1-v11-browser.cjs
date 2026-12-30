@@ -1351,7 +1351,10 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await auIndex.locator('[data-a0-course-target="a0-nt-au-unit-114"]').click();assert.match(await page.locator('#a0-dialog-title').innerText(),/114–121/);
   await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-au-unit-114"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-au-unit-114');
   await page.locator('#a0-nt-au-unit-114 [data-a0-local-term="Instinct"]').click();assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Nietzsche — Aurore/i);await page.locator('#a0-dialog [data-a0-close-dialog]').click();
-  const auDepth=page.locator('#a0-nt-au-deep-interpretation');await auDepth.locator(':scope > summary').click();assert.equal(await auDepth.evaluate(d=>d.open),true);
+  const auDepth=page.locator('#a0-nt-au-deep-interpretation');
+  if(await auDepth.evaluate(d=>d.open)){await auDepth.locator(':scope > summary').click();await page.waitForFunction(()=>!document.getElementById('a0-nt-au-deep-interpretation').open);}
+  await auDepth.locator(':scope > summary').click();await page.waitForFunction(()=>document.getElementById('a0-nt-au-deep-interpretation').open);
+  assert.equal(await auDepth.evaluate(d=>d.open),true);
   await page.setViewportSize({width:390,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await page.setViewportSize({width:844,height:390});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
   await page.locator('#a0-nt-au-unit-114 [data-a0-np-focus="a0-su-map"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-su-map"]').click();await page.waitForFunction(()=>location.hash==='#/route-subject'&&!!document.getElementById('a0-su-map'));
