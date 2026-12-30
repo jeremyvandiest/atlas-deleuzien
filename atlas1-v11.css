@@ -601,3 +601,8 @@
  .a0-app[data-a0-route="lab"] .a0-home-title{font-size:18px}
  .a0-app[data-a0-route="lab"] .a0-home-desc{font-size:12px;text-align:right}
 }
+
+/* Atlas 1 : ordre de lecture du dossier auteur Nietzsche. */
+.a0-app[data-a0-route="author-nietzsche"] #a0-content #a0-np-author-reading{padding-bottom:0}
+.a0-app[data-a0-route="author-nietzsche"] #a0-content #a0-nt-tr-corpus{padding-top:0;border-top:0}
+.a0-app[data-a0-route="author-nietzsche"] #a0-nietzsche-corpus-registre>summary>h3{font:inherit!important;line-height:inherit!important;margin:0!important;font-weight:600!important}
