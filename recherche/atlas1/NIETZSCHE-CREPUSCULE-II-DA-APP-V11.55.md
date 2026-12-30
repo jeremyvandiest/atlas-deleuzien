@@ -11,3 +11,6 @@ Les Flâneries inactuelles (51 sections), Ce que je dois aux anciens (5 sections
 
 ## Sources
 Henri Albert, Mercure de France, vol. 12 (1908), p. 172–226 [Flâneries inactuelles](https://fr.wikisource.org/wiki/Le_Cr%C3%A9puscule_des_Idoles/Fl%C3%A2neries_inactuelles), p. 227–235 [Ce que je dois aux anciens](https://fr.wikisource.org/wiki/Le_Cr%C3%A9puscule_des_Idoles/Ce_que_je_dois_aux_anciens), p. 237–238 [Le marteau parle](https://fr.wikisource.org/wiki/Le_Cr%C3%A9puscule_des_Idoles/Le_marteau_parle). Confrontations ciblées au [texte allemand eKGWB GD](https://www.nietzschesource.org/eKGWB/GD) : Flâneries §§8–10 (Rausch et idéalisation), §14 (Malthus et sélection), §24 (fonction de l'art), Anciens §§4–5 (devenir et retour). Pas de collation exhaustive.
+
+## Erratum V11.57
+Le marteau parle reprend *Zarathoustra* III, Des vieilles et des nouvelles tables **§29**, non le §30 initialement indiqué ci-dessus. Confrontation : Andreas Urs Sommer, commentaire critique 2013, p. 316 (https://digi.hadw-bw.de/view/nietzsche_kom6_2/0339/text_ocr). Ancre corrigée t46 et tests de réciprocité actualisés.
