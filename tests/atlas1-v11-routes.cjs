@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.37');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.38');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -95,6 +95,16 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
      if(s.querySelectorAll('[data-np-reading] [data-a0-np-dest="work-nietzsche"]').length!==7)issues.push('Nietzsche reciprocal author');
      if(s.querySelectorAll('[data-a1-nietzsche-primary] a').length!==9)issues.push('Nietzsche primary text accessibility');
     }
+   }
+   if(route==='work-royaumont'){
+    const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const normalize=n=>n?.textContent.replace(/\s+/g,' ').trim();
+    const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Royaumont source anchors '+lost.join(','));
+    if(s.querySelectorAll('[data-roy-stage]').length!==5||s.querySelectorAll('[data-roy-unit]').length!==24||s.querySelectorAll('[data-roy-discussion]').length!==8||s.querySelectorAll('[data-roy-crossing]').length!==5)issues.push('Royaumont structure');
+    if(s.querySelectorAll('table').length!==139)issues.push('Royaumont preserved tables');
+    for(let i=1;i<=24;i++){const old=src.content.querySelector('#a1-roy-depth-'+i),next=s.querySelector('#a1-roy-depth-'+i),unit=s.querySelector('#a0-roy-unit-'+i);if(!old||!next||!unit?.contains(next)||next.closest('details')?.open||old.querySelectorAll('table').length!==next.querySelectorAll('table').length||[...old.querySelectorAll('table')].some((t,j)=>normalize(t)!==normalize(next.querySelectorAll('table')[j])))issues.push('Royaumont retained unit '+i);if(!unit?.querySelector('[data-a0-context-regime="Cahiers de Royaumont — Nietzsche"]'))issues.push('Royaumont local gloss '+i)}
+    const mapLinks=[...s.querySelectorAll('#a0-map-shell [data-a0-course-target]')];if(mapLinks.length!==29||mapLinks.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Royaumont map links '+mapLinks.length);
+    if(s.querySelectorAll('[data-roy-unit] [data-a0-np-dest]').length!==3)issues.push('Royaumont reciprocal links');
+    for(const id of ['a1-lock-work-royaumont','a1-roy-agenda']){const from=[...src.content.querySelectorAll('#'+id+' tbody :is(th,td)')].map(normalize),to=[...s.querySelectorAll('#'+id+' tbody :is(th,td)')].map(normalize);if(JSON.stringify(from)!==JSON.stringify(to))issues.push('Royaumont map cells '+id)}
    }
    if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==11+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    if(route==='author-peirce'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Peirce source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==13+src.content.querySelectorAll('table').length)issues.push('Peirce table count');const rows=[...s.querySelectorAll('#a0-peirce-deep-classes tbody th')].map(n=>n.textContent.trim());const expected=[];for(let a=1;a<=3;a++)for(let b=1;b<=a;b++)for(let c=1;c<=b;c++)expected.push(''+a+b+c);if(rows.join(',')!==expected.join(','))issues.push('Peirce class constraints '+rows.join(','));const lateRows=[...(s.querySelectorAll('#a0-peirce-deep-late-classes table')[1]?.querySelectorAll('tbody th')||[])].map(n=>n.textContent.trim());const expectedLate=[];const count=(prefix,last)=>{if(prefix.length===6){expectedLate.push(prefix);return}for(let i=1;i<=last;i++)count(prefix+i,i)};count('',3);if(lateRows.join(',')!==expectedLate.join(',')||lateRows.length!==28)issues.push('Peirce late class constraints '+lateRows.join(','));if(s.querySelectorAll('#a0-peirce-chapters [data-a0-course-target]').length!==11)issues.push('Peirce course count');}
