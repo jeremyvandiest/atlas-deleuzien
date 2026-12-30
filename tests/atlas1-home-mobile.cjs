@@ -14,10 +14,14 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
     const cards=page.locator('.a0-lab-grid a.a0-home-card');
     assert.equal(await cards.count(),6);
     assert.equal(await page.locator('.a0-lab-feature').count(),0);
-    const layout=await cards.evaluateAll(links=>({bounds:links.map(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}}),w:innerWidth,h:innerHeight,y:scrollY,overflow:document.documentElement.scrollWidth>innerWidth+2}));
+    const layout=await cards.evaluateAll(links=>({bounds:links.map(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height,right:r.right,bottom:r.bottom}}),w:innerWidth,h:innerHeight,y:scrollY,docHeight:document.documentElement.scrollHeight,overflow:document.documentElement.scrollWidth>innerWidth+2}));
     assert.equal(layout.overflow,false);
     assert.ok(layout.y<=1,'home must start at top');
     assert.ok(layout.bounds.every(r=>r.x>=0&&r.right<=layout.w+1&&r.y>=0&&r.bottom<=layout.h+1&&r.w>=44&&r.h>=44),JSON.stringify({kind,viewport,layout}));
+    assert.ok(layout.docHeight<=layout.h+2,'no vertical scroll: '+JSON.stringify({kind,viewport,layout}));
+    const first=layout.bounds[0],last=layout.bounds.at(-1);
+    assert.ok(layout.bounds.every((r,i)=>Math.abs(r.x-first.x)<=1&&Math.abs(r.w-first.w)<=1&&(i===0||r.y>=layout.bounds[i-1].bottom)), 'single vertical column: '+JSON.stringify({kind,viewport,layout}));
+    assert.ok(layout.h-last.bottom<=18,'last tab reaches the bottom: '+JSON.stringify({kind,viewport,layout}));
     const tile=cards.filter({has:page.locator('.a0-home-title',{hasText:new RegExp('^'+title+'$')})});
     assert.equal(await tile.getAttribute('href'),'#/'+route);
     const box=await tile.boundingBox();
@@ -28,7 +32,7 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
     if(route==='works')assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-bergson"]').count(),1);
    }
    assert.deepEqual(errors,[]);
-   console.log(kind,viewport.width+'×'+viewport.height,'6/6 liens tactiles et visibles');
+   console.log(kind,viewport.width+'×'+viewport.height,'6/6 liens verticaux tactiles, pleine hauteur sans défilement');
    await context.close();
   }
  }finally{await browser.close()}
