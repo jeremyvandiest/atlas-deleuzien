@@ -17,8 +17,12 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.doesNotMatch(await page.locator('#drawerNav').innerText(),/Atlas 0|Laboratoire V11/i);
   await page.locator('.atlas-hub-card[onclick="go(\'atlas1\')"]').click();await page.waitForSelector('.a0-lab');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
-  assert.doesNotMatch(await page.locator('.a0-lab').innerText(),/Explorer|Ouvrir Le Bergsonisme/);
-  await page.locator('.a0-lab-feature button').click();
+  assert.doesNotMatch(await page.locator('.a0-lab').innerText(),/Explorer|Le Bergsonisme/);
+  assert.equal(await page.locator('.a0-lab-feature').count(),0);
+  await page.locator('.a0-lab-grid .a0-entry-link').filter({hasText:'Œuvres'}).click();
+  await page.waitForSelector('.a0-catalog');
+  await page.locator('#a0-search').fill('Le Bergsonisme');
+  await page.locator('.a0-catalog .a0-entry-link').filter({hasText:/^Le Bergsonisme$/}).click();
   await page.waitForSelector('#a0-depth-index',{state:'attached'});
   assert.match(await page.locator('.a0-active-title').innerText(),/Le Bergsonisme/);
   const c=page.locator('#a0-content'),panel=page.locator('#a1-bergson-reader'),toc=page.locator('#a0-toc'),map=page.locator('#a0-map-shell'),annex=page.locator('#a0-annexes');
