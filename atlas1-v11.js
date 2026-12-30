@@ -1330,6 +1330,963 @@ function registerNietzscheAurore(){
 }
 registerNietzscheAurore();
 
+const ntGsUnits=[
+ [
+  1,
+  6,
+  "Les valeurs et la conservation de la vie",
+  [
+   "Valeur",
+   "Instinct",
+   "Conscience intellectuelle"
+  ],
+  "Au §1, la division spontanée entre individus utiles et nuisibles est déplacée : la contribution à la conservation de l’espèce ne coïncide pas avec les jugements moraux sur une personne. Même les doctrines qui donnent une fin à la vie peuvent remplir une fonction historique sans que leur prétention à connaître cette fin soit vraie.",
+  "Le §2 demande une autre probité : ne pas se contenter de croire parce que la croyance rassure ou paraît honorable. Les §§3–6 différencient ainsi les modes d’évaluation, les devoirs prétendus absolus et ce qui fait la dignité d’un esprit. Le rire du §1 a une fonction critique : il dégonfle l’absolutisation des rôles et permet d’interroger les conditions d’une valeur."
+ ],
+ [
+  7,
+  14,
+  "Former une connaissance des forces qui nous traversent",
+  [
+   "Conscience",
+   "Instinct",
+   "Sentiment de puissance"
+  ],
+  "Le §7 ouvre un champ de recherches sur tout ce qui est devenu habituel ou estimé sans avoir eu son histoire. Au §11, la conscience n’est pas donnée comme une faculté achevée et souveraine ; elle est une formation récente dont les erreurs peuvent coexister avec l’activité plus ancienne des instincts.",
+  "Les §§13–14 rapprochent des conduites que les catégories morales opposent : faire du bien ou du mal peut servir à éprouver une puissance, et l’amour peut comporter un mouvement d’appropriation. Cela ne rend pas les conduites identiques ni ne réduit chaque relation à une domination ; cela déplace la recherche vers leurs conditions et leurs effets."
+ ],
+ [
+  15,
+  24,
+  "Distance, désintéressement et transformations collectives",
+  [
+   "Désintéressement",
+   "Culture",
+   "Évaluation"
+  ],
+  "L’impression produite à distance, la dignité sociale ou la manière dont un acte devient admirable sont examinées comme des relations, et non comme de simples propriétés de son auteur. Au §21, une vertu dite désintéressée peut être louée par d’autres pour l'avantage qu'elle leur procure, tandis que son coût pour celui qui l’exerce est négligé.",
+  "Le §23 interroge les périodes dites de corruption comme moments où de nouveaux individus, rapports et usages deviennent possibles. Nietzsche ne propose pas de transformer la corruption en valeur universelle : il montre que le jugement de déclin peut masquer une réorganisation des formes de vie."
+ ],
+ [
+  25,
+  35,
+  "Renoncement, réputation et dissidence",
+  [
+   "Indépendance",
+   "Interprétation",
+   "Histoire"
+  ],
+  "Les différences entre vouloir connaître, refuser une conduite ou renoncer à un avantage ne sont pas lisibles à partir de la seule apparence de l’acte. Le renonciateur du §27 cherche une autre hauteur de vue plutôt qu’une suppression de tout désir. Les §§28–32 examinent notamment les effets imprévus de nos qualités et les rapports entre célébrité, commerce et disciples.",
+  "Le §34 rend pensable une histoire encore cachée, celle de ce qui a modifié la portée des événements. Le §35 rappelle la situation risquée de ceux qui inventaient de nouvelles évaluations. La dissidence ne vaut pas par elle-même comme vérité ; elle permet de voir ce que l’autorité et la répétition ont rendu invisible."
+ ],
+ [
+  36,
+  45,
+  "Goût, remords et temps disponible",
+  [
+   "Remords",
+   "Travail",
+   "Goût"
+  ],
+  "Les §§36–41 touchent aux erreurs héritées, aux modifications du goût et à la persistance du remords. Le §39 fait de la transformation du goût une affaire de forces capables de produire de nouvelles manières d’apprécier ; il ne suffit pas d'énoncer un jugement correct pour modifier ce que d’autres éprouvent.",
+  "Au §42, l’opposition entre travail rémunérateur et activités choisies pour elles-mêmes fait apparaître la valeur du temps d'ennui pour certaines créations. Les §§43–45 interrogent ce que révèlent les lois, les motifs que nous croyons connaître et le mode de vie d’Épicure. Le rapprochement avec Marx portera sur le temps du travail, non sur une identité d’analyse économique."
+ ],
+ [
+  46,
+  56,
+  "Apparence consciente et besoin de nouvelles épreuves",
+  [
+   "Apparence",
+   "Expérience",
+   "Souffrance"
+  ],
+  "Les objets d’étonnement, la répression des passions et les raisons de la générosité rendent visibles les cadres au sein desquels nous sélectionnons des faits. Le §54, par l’image du rêve dont le rêveur devient conscient, ne promet pas un accès extérieur à toute apparence : le savoir fait partie de la vie qu’il interroge.",
+  "Les §§55–56 déplacent l’appréciation de la noblesse et de la souffrance vers les conditions dans lesquelles elles acquièrent une valeur. Le désir de difficulté peut venir d’une vie qui ne trouve plus de prise, sans que la douleur constitue en elle-même une preuve de grandeur. La distinction sera reprise au livre V sous une autre forme."
+ ],
+ [
+  57,
+  59,
+  "Créer les conditions de l’apparition des choses",
+  [
+   "Apparence",
+   "Perspective",
+   "Création"
+  ],
+  "Le réaliste du §57 croit disposer d’une vision débarrassée de toute passion. Nietzsche l’invite à retrancher de ce qu’il voit toutes les dispositions, habitudes et évaluations de son histoire ; l’impossibilité de réaliser cette séparation montre que le regard n’est pas une simple réception.",
+  "Au §58, le nom, l’évaluation et la réputation peuvent devenir des conditions effectives de ce qu’est une chose pour une communauté. Dévoiler leur origine ne suffit donc pas à abolir leur efficacité. Il faut produire de nouvelles manières de nommer et d’évaluer. L’artiste du §59 rend sensible cette activité constitutive sans que tout puisse être arbitrairement inventé."
+ ],
+ [
+  60,
+  75,
+  "Relations, rôles et pouvoir de l’apparence",
+  [
+   "Relation",
+   "Interprétation",
+   "Contrainte"
+  ],
+  "Cette séquence passe des effets de la distance (§60) et de l’amitié (§61) à des considérations sur l’amour, l’imitation, le don de soi et les rapports de pouvoir. Au §68, le dialogue met en scène des interprétations concurrentes de la volonté et de la soumission plutôt qu’une démonstration abstraite.",
+  "Plusieurs aphorismes essentialisent les femmes et les sexes dans des termes historiquement situés. Il faut distinguer l’hypothèse féconde sur la formation sociale d’un rôle, la nécessité de paraître et les généralisations discriminatoires qui la limitent. La lecture ne transforme pas ces dernières en vérités anthropologiques."
+ ],
+ [
+  76,
+  83,
+  "Art, imperfection et déplacement culturel",
+  [
+   "Art",
+   "Goût",
+   "Traduction"
+  ],
+  "Le §76 rappelle l’importance vitale de conventions communes sans rendre toutes leurs formes nécessaires. Les §§77–82 mettent à l’épreuve les oppositions entre beauté, imperfection, nature et art, et interrogent le goût grec. L’art ne se laisse pas comprendre en supposant que l’objet doit d’abord posséder une beauté entièrement indépendante de sa mise en forme.",
+  "Le §83 examine la traduction comme appropriation historique et esthétique. Une culture peut déplacer dans son propre présent une œuvre venue d’un autre monde. La transformation rend parfois possible une nouvelle vie de l’œuvre, mais peut aussi effacer ce qui la singularise : la fidélité textuelle et la puissance artistique ne coïncident pas automatiquement."
+ ],
+ [
+  84,
+  94,
+  "Techniques poétiques et conditions de réception",
+  [
+   "Rythme",
+   "Art",
+   "Style"
+  ],
+  "Le §84 propose une généalogie de la poésie par les usages du rythme : il ne s’agissait pas seulement de plaisir esthétique, mais d’effets sur l’action et sur les puissances auxquelles on s’adressait. Les §§85–92 regardent ensuite les relations entre bien et beauté, théâtre, vérité, prose et poésie.",
+  "L'écriture et sa réception ont une temporalité propre (§§93–94). Une œuvre peut acquérir sa force après la disparition de son auteur, en rencontrant d'autres conditions de lecture. Cette perspective n’implique pas que sa valeur soit entièrement déterminée par son succès. Elle invite à étudier production, forme et réception séparément."
+ ],
+ [
+  95,
+  107,
+  "Apprendre à lire, écouter et supporter la vérité",
+  [
+   "Art",
+   "Connaissance",
+   "Apparence"
+  ],
+  "Les portraits d’écrivains, de philosophes et de musiciens permettent d'examiner différentes manières de produire un effet esthétique. Les §§98–102, de Shakespeare aux philologues, rappellent que les œuvres rendent parfois sensibles des conflits que la proposition générale ne sait pas faire éprouver. Les jugements sur les cultures et nations des §§103–106 sont des positions historiques, non des essences.",
+  "Le §107 explicite ce que nous devons à l’art lorsque nous reconnaissons les erreurs et les illusions à travers lesquelles la connaissance s’est formée. Il permet une distance envers nous-mêmes et nos propres vérités, plutôt qu'une fuite pure et simple devant l’enquête. L’apparence devient une ressource consciente pour continuer à vivre et à connaître."
+ ],
+ [
+  108,
+  112,
+  "Désanthropomorphiser la nature, historiciser la connaissance",
+  [
+   "Nature",
+   "Connaissance",
+   "Logique"
+  ],
+  "Le §108 annonce que l’effondrement de la croyance en Dieu ne supprime pas immédiatement ses ombres. Le §109 poursuit cette critique en refusant d’attribuer au monde une organisation, une beauté ou une finalité de type humain. Il n’en résulte pas un monde nécessairement désordonné : ce sont précisément les catégories de cet ordre qui demandent examen.",
+  "Aux §§110–112, la connaissance, le logique et la causalité cessent d’apparaître comme des structures données à une raison hors du temps. Des habitudes de distinction et d’identification ont servi la conservation avant d’être reconnues comme problématiques. La science corrige des représentations sans être dispensée d’une enquête sur ses propres instruments."
+ ],
+ [
+  113,
+  124,
+  "Morale de troupeau, santés plurielles et horizon ouvert",
+  [
+   "Morale de troupeau",
+   "Conscience",
+   "Connaissance"
+  ],
+  "Les §§113–119 étendent l’enquête à la fixation du domaine moral, aux erreurs sur l’être humain et aux rapports entre individus et groupe. Le §116 caractérise la moralité comme expression d’un instinct grégaire ; ce qu’un groupe estime bon ne constitue pas de ce seul fait une mesure universelle.",
+  "Le §120 conteste la santé de l’âme comme standard moral unique et la rapporte aux formes de vie différentes, ce qui ne remplace pas la médecine. Aux §§121–124, les conditions nécessaires à notre vie ne deviennent pas pour autant des arguments vrais, et la recherche peut devenir une activité aimée pour elle-même. La métaphore marine clôt l’idée d’une garantie retrouvée."
+ ],
+ [
+  125,
+  126,
+  "La scène de l’insensé et le retard de l’événement",
+  [
+   "Mort de Dieu",
+   "Événement",
+   "Interprétation"
+  ],
+  "Le §125 est un récit : un personnage cherche Dieu en plein jour, rencontre des incrédules et leur annonce la portée d’un événement dont ils ne mesurent pas encore les conséquences. Ce n’est donc pas une simple proclamation d’athéisme. Le fait qu’un fondement perde sa force ne signifie pas que les manières de vivre qui en dépendaient aient déjà changé.",
+  "Les figures de la disparition de l’horizon et du retard de la nouvelle font apparaître une temporalité historique de la transformation. Le §126 continue la critique des explications dites profondes qui se contentent de produire un effet de profondeur. Il faut distinguer une image philosophique performative d’une preuve d’un énoncé métaphysique."
+ ],
+ [
+  127,
+  151,
+  "Genèses religieuses et pluralité des normes",
+  [
+   "Religion",
+   "Genèse",
+   "Évaluation"
+  ],
+  "Les §§127–139 étudient les effets de représentations religieuses, la prière, le péché et les conditions du divin. Le §135 rapporte notamment l’interprétation du péché à un rapport avec Dieu, au lieu de prendre la culpabilité comme mesure de toute conduite. Les hypothèses historiques nécessitent d’être vérifiées indépendamment de leur fécondité philosophique.",
+  "Le §143 envisage la pluralité des dieux comme possibilité pour l’individu de concevoir d’autres normes d’existence. Puis les §§144–151 abordent les conflits religieux, les réformes et la formation de nouveaux rapports à la religion. Les stéréotypes historiques concernant les peuples et les sexes sont à distinguer de l’opération critique sur l’origine et les effets des croyances."
+ ],
+ [
+  152,
+  180,
+  "Défaire l’autorité des modèles de pensée",
+  [
+   "Esprit libre",
+   "Éducation",
+   "Interprétation"
+  ],
+  "À partir du §152, le livre multiplie de courtes configurations : la création poétique, l'influence, les rapports aux vertus, le besoin de repos, les rapports à la foule et la réputation. Elles montrent qu’une même désignation (vertu, gloire, bonté) peut réunir des pratiques très différentes.",
+  "Le §178 propose de rendre pensables des formes de libération à l’égard des obligations morales apprises. Aux §§179–180, l’autonomie se rencontre du côté des conditions concrètes des pensées et des esprits libres, non sous la forme d’un nouveau commandement qui rendrait chacun indépendant par décret."
+ ],
+ [
+  181,
+  209,
+  "Médiations sociales de la pensée et du jugement",
+  [
+   "Relation",
+   "Justice",
+   "Langage"
+  ],
+  "Les fragments abordent la solitude, la justice, les éloges, la défense d’une cause, les conditions du travail et l’attente d’approbation. La mauvaise conscience du §186 devient un problème de rapports avec un savoir ou une croyance ; au §193, Kant sert de figure polémique pour interroger la manière de rendre populaires certaines exigences philosophiques.",
+  "Les §§196–209 examinent les limites de l’entente, le rire, les besoins, les rapports d’envie et les motifs attribués aux personnes. La suite ne se laisse pas ramener à une théorie unique : elle exerce un regard discriminant qui refuse la confusion entre réputation d’une personne, valeur d’un acte et vérité d’une raison."
+ ],
+ [
+  210,
+  243,
+  "Causalité, châtiment, expression et évaluation",
+  [
+   "Causalité",
+   "Jugement",
+   "Interprétation"
+  ],
+  "Les §§210–228 traversent l’efficacité de l’activité, la foi, la voix, les buts du châtiment, les sacrifices, les médiations et l’expression des sens. Le §219 distingue l’effet ou la fonction pratique d’une sanction de l’idée qu’un châtiment pourrait rendre moralement bonne une conduite. Le §217 montre le risque d'inverser ce que l'on attribue à une cause et à son effet.",
+  "Les §§229–243 alternent figures du style, de la fidélité, du rêve, des rapports à la foule et du rapport entre œuvre et artiste. Le §243 esquisse une origine relationnelle des désignations du bon et du mauvais. C’est une piste d’enquête, non encore le récit généalogique de 1887."
+ ],
+ [
+  244,
+  275,
+  "La conscience et la liberté réinterrogées",
+  [
+   "Conscience intellectuelle",
+   "Hasard",
+   "Évaluation"
+  ],
+  "Les §§244–267 concernent langage, mathématique, habitude, expérience, hasard, originalité et finalités. L’opération consiste à dissocier un fait de la nécessité morale ou métaphysique qu’on lui prête. Le §258 interroge le refus du hasard et le §262 la perspective de l’éternité.",
+  "Les huit dernières questions et réponses (§§268–275) condensent l’exigence d’une autre évaluation : qu’est-ce qui rend héroïque, que dit la conscience, qui est qualifié de mauvais, comment devient-on libre ? Ce dispositif rhétorique oriente vers la transformation de la manière de juger et non vers la récitation d’un nouveau code."
+ ],
+ [
+  276,
+  289,
+  "Amor fati, contingence et nouvelles conditions de pensée",
+  [
+   "Amor fati",
+   "Affirmation",
+   "Providence"
+  ],
+  "L’ouverture de Saint Janvier au §276 formule le souhait d’apprendre à aimer ce qui est nécessaire. Le §277 empêche de confondre ce geste d’affirmation avec la croyance qu’une providence arrange tout spécialement à notre avantage : la puissance de mettre en relation les événements peut donner cette illusion.",
+  "Les §§278–289 prolongent l’ouverture par la question de la mort, l’amitié à distance, les lieux de pensée, la préparation d’un avenir et la mer. Au §289, la critique d’une terre morale supposée unique permet de penser d’autres formes de légitimation de l’existence. L’enjeu est d’ouvrir un horizon, non de garantir le résultat de toute exploration."
+ ],
+ [
+  290,
+  302,
+  "Produire un style plutôt que découvrir une essence personnelle",
+  [
+   "Style",
+   "Seconde nature",
+   "Création"
+  ],
+  "Le §290 propose une composition des forces et des faiblesses d’un caractère ; des habitudes s’ajoutent, certaines dispositions changent de place, d’autres demeurent mais prennent une fonction nouvelle. Cette unité de composition est un travail et non l’expression immédiate d’un moi caché.",
+  "Aux §§295–301, les habitudes brèves et la possibilité de se contredire s’opposent à la réputation figée. L’art apprend à faire varier la perspective, et le contemplatif méconnaît sa participation à la constitution du monde qu’il évalue. Ce ne sont pas des prescriptions obligatoires pour tout individu, mais des modèles concurrents d’invention de formes."
+ ],
+ [
+  303,
+  317,
+  "Situations de vie, langage et limites du contrôle",
+  [
+   "Expérience",
+   "Connaissance",
+   "Hasard"
+  ],
+  "Cette série se déploie entre plusieurs scènes brèves d'expérience et de conduite : l’idéal de l’abolition des actes interdits, les résistances, les interprétations de l’expérience, la pensée de la fin et les formes de lucidité. Nietzsche fait varier les situations plutôt que produire une déduction linéaire à partir de l’amor fati.",
+  "Le mouvement invite à ne pas confondre une habitude de pensée avec un principe immuable, ni une relation affective à un événement avec sa cause. L'image du chien (§312), celle du martyr (§313) et la figure prophétique (§316) font travailler des différences de rapport au danger, à la douleur et à la puissance de l’imagination."
+ ],
+ [
+  318,
+  329,
+  "L’existence comme expérimentation de la connaissance",
+  [
+   "Expérimentation",
+   "Probité",
+   "Travail"
+  ],
+  "Au §318, la douleur peut signaler une nécessité de réduire son activité ; Nietzsche distingue ce registre de la réaction de certains individus qui valorisent l’épreuve. Il ne faut en faire ni une obligation de souffrir ni une théorie médicale générale. Au §319, l’interprétation d’un événement personnel doit être soumise à une vigilance analogue à celle de la recherche.",
+  "Le §324 déplace la relation entre vivre et connaître : au lieu de considérer le savoir comme un poids extérieur, il permet d'éprouver l'existence comme une expérience de recherche. Le §329 montre ce qu'une économie du temps vouée au rendement peut retirer aux formes de pensée, de relation et de loisir."
+ ],
+ [
+  330,
+  340,
+  "Connaître, aimer, créer des évaluations",
+  [
+   "Instinct",
+   "Connaissance",
+   "Valeur"
+  ],
+  "Au §333, ce qui se présente comme compréhension sereine est rapporté aux relations entre pulsions qui rient, déplorent ou détestent. Le savoir est issu de leurs rapports et de leur composition, plutôt que produit en dehors de tout affect. Le §334 fait de l’amour une capacité qui se forme par fréquentations et apprentissages.",
+  "Au §335, la critique des jugements reçus exige un examen des raisons pour lesquelles nous estimons une pratique bonne. La connaissance de la nature accompagne la création des évaluations ; elle n’édicte pas à elle seule une loi morale. Le §340 lit l'ultime parole de Socrate comme indice d'une possible dépréciation de la vie : c'est une interprétation nietzschéenne."
+ ],
+ [
+  341,
+  342,
+  "L’épreuve de la répétition et le passage à Zarathoustra",
+  [
+   "Éternel retour",
+   "Affirmation",
+   "Événement"
+  ],
+  "Le §341 imagine qu’un démon annonce la répétition de cette existence, avec chacun de ses détails. Le problème est moins d'expliquer un mécanisme cosmologique dans ce passage que de faire varier le rapport du lecteur à la vie : écrasement par cette pensée ou puissance d'y répondre autrement.",
+  "Le §342 fait entrer la figure de Zarathoustra, qui quitte une solitude prolongée pour partager ce qui la déborde. L'épilogue dramatique de 1882 conduit ainsi vers le livre suivant, sans y exposer déjà toute sa doctrine. La lecture de Deleuze du retour comme affirmation sélective doit être distinguée de la formulation narrative de §341."
+ ],
+ [
+  343,
+  347,
+  "Après la mort de Dieu, éprouver la valeur de la vérité",
+  [
+   "Mort de Dieu",
+   "Volonté de vérité",
+   "Nihilisme"
+  ],
+  "Le §343 revient en 1887 sur l’événement annoncé au §125 : ce qui est touché n’est pas seulement une croyance particulière, mais l’architecture de valeurs qu’elle soutenait dans l'Europe chrétienne. L’horizon ouvert pour quelques esprits libres coexiste avec la perspective de conséquences inquiétantes qui ne sont pas encore comprises.",
+  "Le §344 interroge la volonté de vérité jusque dans la science : si l’on refuse les convictions non éprouvées, pourquoi érige-t-on le vrai en valeur inconditionnelle ? Les §§345–347 font de la morale et du besoin de croyance eux-mêmes un problème. Cela ne dispense pas de vérifier les énoncés ; la question porte sur la valeur et les conditions de cette exigence."
+ ],
+ [
+  348,
+  356,
+  "Le savant, le prêtre et la conscience communicable",
+  [
+   "Conscience",
+   "Langage",
+   "Socialisation"
+  ],
+  "La formation de dispositions savantes ou religieuses est l’objet des §§348–353. Le §354 avance l’hypothèse que la conscience se développe avec la nécessité sociale de communiquer ; une partie des singularités du vécu se transforme en signes transmissibles. Ce qui devient conscient n’épuise donc pas ce qui est vécu ou pensé.",
+  "Le §355 interroge la réduction du nouveau à ce qui est familier comme motif du sentiment de connaître. Le §356 examine les rôles sociaux dans une Europe où les métiers et positions deviennent davantage interprétables comme rôles. Ces hypothèses ne contiennent ni une théorie linguistique contemporaine ni une sociologie achevée."
+ ],
+ [
+  357,
+  363,
+  "Le pessimisme européen, les fonctions et la genèse des rôles",
+  [
+   "Pessimisme",
+   "Causalité",
+   "Contrainte"
+  ],
+  "Les §§357–359 relisent le christianisme, Luther, Schopenhauer et certaines fonctions de la morale en Europe. Le §360 distingue la force qui permet à une activité de se produire de ce qui lui donne une direction : une intention formulée peut être une orientation ou un prétexte plutôt que la source de l'énergie qui rend l'acte possible.",
+  "Les figures de la comédie et des rôles (§361) ouvrent vers une critique de la prétendue transparence de la personne. Les §§362–363 et certains développements du §361 contiennent des jugements essentialisants sur peuples et sexes ; ces généralisations sont à historiciser et ne prouvent pas les mécanismes sociaux qu'elles prétendent décrire."
+ ],
+ [
+  364,
+  370,
+  "Diagnostiquer l’art plutôt que juger uniformément ses formes",
+  [
+   "Art",
+   "Romantisme",
+   "Affirmation"
+  ],
+  "Du rapport de l'ermite aux autres jusqu'à la lecture d’un ouvrage savant (§§364–366), la manière de penser dépend aussi de conditions corporelles, d’habitudes et de rythmes. Les §§367–369 distinguent les formes d'adresse d'une œuvre, la réponse physiologique revendiquée contre Wagner et les écarts entre le goût d’un créateur et sa capacité de produire.",
+  "Le §370 revient explicitement sur l’erreur de jeunesse qui consistait à interpréter le pessimisme de Schopenhauer et la musique de Wagner comme expressions d’abondance. Pour un même désir de détruire ou de conserver, des sources affectives opposées peuvent exister. Ce diagnostic ne se réduit ni au genre de l’œuvre ni à la morale de son sujet."
+ ],
+ [
+  371,
+  376,
+  "Pluralité des interprétations et limites de la mesure",
+  [
+   "Perspectivisme",
+   "Science",
+   "Interprétation"
+  ],
+  "Le §371 présente le devenir du penseur comme croissance multidirectionnelle qui rend son identité difficile à fixer. Le §372 critique le privilège de l'idée sur les sens, en passant par des figures comme Spinoza. La cible polémique ne doit pas être confondue avec une exposition fidèle de la doctrine spinoziste.",
+  "Le §373 prend l’image de la musique : une mesure précise de ses rapports quantifiables ne suffit pas à en déterminer la valeur et le sens. Le §374 refuse de fermer par avance le nombre possible des interprétations. Cette limite vaut aussi pour les convictions du perspectiviste ; la pluralité n'est pas une démonstration de la vérité de toutes les interprétations."
+ ],
+ [
+  377,
+  383,
+  "L’Europe, la grande santé et l’ouverture poétique",
+  [
+   "Esprit libre",
+   "Grande santé",
+   "Affirmation"
+  ],
+  "Le §377 refuse le nationalisme et revendique un horizon européen, mais comporte aussi un anti-égalitarisme explicite et des formulations hiérarchiques qui doivent être discutées. Aux §§378–381, la générosité, la distance à la morale de son époque et le style de l’écriture rappellent que l’intelligence n’est pas une position sans conditions.",
+  "Le §382 figure la grande santé comme capacité de traverser des formes de vie et de reprendre la recherche, une santé qui se conquiert de nouveau plutôt que se possède. L’épilogue (§383) introduit rire, danse et chants : la forme poétique redonne à la question de la vie sa dimension de sensibilité. Ce n’est pas une recommandation clinique ni une doctrine de perfection biologique."
+ ]
+];
+const ntGsDepth=[
+ [
+  1,
+  "conservation",
+  "§1 — fonction d’une croyance et vérité d’une croyance",
+  [
+   "Une doctrine peut produire un mobile pour l’action tout en donnant une explication fausse de son origine ou de sa destination. Nietzsche invite à examiner la portée historique des prédicateurs de fins : la fonction qu’ils remplissent dans la conservation de la vie excède ce qu’ils comprennent eux-mêmes de cette fonction.",
+   "Distinguer ce qu’une doctrine affirme et ce qu’elle fait permet de comprendre la critique sans confondre vérité et utilité. Cette différence est décisive pour le passage à la généalogie de Deleuze : la question du sens d'une valeur ne se réduit pas à sa proposition littérale."
+  ],
+  [
+   [
+    "Contenu",
+    "la fin annoncée de la vie"
+   ],
+   [
+    "Fonction",
+    "les effets de la croyance"
+   ],
+   [
+    "Validité",
+    "la justification de l’explication"
+   ]
+  ]
+ ],
+ [
+  7,
+  "conscience",
+  "§§11 et 354 — deux moments d’une critique de la conscience",
+  [
+   "Au livre I, le §11 situe la conscience dans une histoire de développement incomplète. Elle ne règne pas sur tout ce qui conserve et organise l’activité du vivant. La surestimer revient à prendre l'aspect le plus accessible de l’agir pour sa condition générale.",
+   "Le §354 du livre V ajoute une fonction : la nécessité de transmettre et comprendre des signes dans des rapports sociaux. Il ne faut pas superposer les deux propositions, car l’histoire de formation et le mode de communication ne répondent pas exactement au même problème. Elles convergent vers la non-transparence du sujet qu’explorera Klossowski."
+  ],
+  [
+   [
+    "Activité",
+    "déborde la conscience"
+   ],
+   [
+    "Conscience",
+    "formation partielle"
+   ],
+   [
+    "Communication",
+    "signes de ce qui devient commun"
+   ]
+  ]
+ ],
+ [
+  57,
+  "creation",
+  "§58 — la critique doit devenir créatrice",
+  [
+   "Un nom peut d’abord être une appréciation contingente. Répété dans des dispositifs d’usage et de reconnaissance, il stabilise une certaine réalité sociale. Appeler une tâche « noble » ou « servile » n’est plus seulement décrire une tâche : une distribution de temps, de prestige et de possibilités d'action peut dépendre de cette qualification.",
+   "La dénonciation de l’origine arbitraire ne suffit donc pas. Le geste critique devient productif en intervenant dans les conditions d’usage et de reconnaissance. Chez Deleuze et Guattari, les agencements permettent d’examiner l’efficacité des actes de langage autrement : rapprochement de problème, sans anticipation d’une théorie du langage complète."
+  ],
+  [
+   [
+    "Qualification",
+    "attribution contingente"
+   ],
+   [
+    "Incorporation",
+    "usage et transmission"
+   ],
+   [
+    "Création",
+    "transformation des conditions"
+   ]
+  ]
+ ],
+ [
+  95,
+  "art",
+  "§107 — l’art comme contrepoids à la connaissance",
+  [
+   "L’art permet de regarder à distance ce que nous sommes lorsque la connaissance nous apprend à soupçonner nos anciennes évidences. Il ne faut pas choisir entre la vérité qui détruirait toute possibilité de vivre et une ignorance maintenue par principe.",
+   "Le savoir gai est capable d’intégrer des modes actifs d’apparence. L’art fait éprouver des rapports de composition plutôt que de soumettre toute production à l’exigence d’une copie exacte. Cela transforme déjà la question de la justification esthétique de la vie rencontrée dans La Naissance de la tragédie."
+  ],
+  [
+   [
+    "Enquête",
+    "reconnaître les erreurs"
+   ],
+   [
+    "Art",
+    "composer des apparences"
+   ],
+   [
+    "Distance",
+    "supporter et poursuivre l’enquête"
+   ]
+  ]
+ ],
+ [
+  108,
+  "logique",
+  "§§109–112 — l’origine du logique n’est pas sa justification",
+  [
+   "Sous des conditions de conservation, identifier rapidement des situations peut être plus efficace que distinguer toutes leurs différences. Une opération comme traiter deux cas différents comme identiques a donc une histoire possible. Cela ne démontre ni l’invalidité de toute règle logique ni son infaillibilité.",
+   "Le §109 récuse le transfert abusif de catégories humaines au monde ; les §§110–112 tournent ce soupçon vers la manière dont la logique et les explications se sont formées. La genèse d'une capacité et sa validité dans un raisonnement sont des questions à articuler, non à confondre."
+  ],
+  [
+   [
+    "Genèse",
+    "conditions de formation"
+   ],
+   [
+    "Usage",
+    "fonction et portée"
+   ],
+   [
+    "Justification",
+    "contrôler ce que permet d’inférer la règle"
+   ]
+  ]
+ ],
+ [
+  125,
+  "evenement",
+  "§§108, 125, 343 — trois statuts de la mort de Dieu",
+  [
+   "Au §108, les ombres persistent : on peut abandonner un principe tout en conservant ses schèmes. Au §125, l’insensé fait éprouver la portée de l’événement avec des images de désorientation. Le public qui se moque de lui manifeste le retard entre la disparition d'une croyance et la compréhension de ce qu’elle soutenait.",
+   "Au §343, la réédition de 1887 relit les conséquences à venir pour les valeurs européennes et le champ de recherche qui s’ouvre. La lecture de Deleuze en termes de nihilisme est une reconstruction du problème : ne pas rabattre ces trois mouvements sur un simple slogan."
+  ],
+  [
+   [
+    "§108",
+    "survivance des ombres"
+   ],
+   [
+    "§125",
+    "événement et retard"
+   ],
+   [
+    "§343",
+    "conséquences et ouverture"
+   ]
+  ]
+ ],
+ [
+  276,
+  "fati",
+  "§§276–277 — aimer la nécessité sans rétablir la providence",
+  [
+   "L’amor fati n’implique pas que ce qui arrive ait été choisi pour nous ou qu’une puissance transcendante en garantisse la valeur. Le §277 démonte précisément cette interprétation flatteuse quand nous devenons capables de faire usage des rencontres qui nous arrivent.",
+   "Le geste affirmatif concerne le rapport à ce qui arrive, et non une liste de situations que tout être humain devrait accepter passivement. La proximité apparente avec Spinoza (nécessité et critique des causes finales) ne supprime pas la différence entre le système démonstratif de l’Éthique et l’apprentissage expérimental annoncé par Nietzsche."
+  ],
+  [
+   [
+    "Providence",
+    "fin assignée au monde"
+   ],
+   [
+    "Nécessité",
+    "autre rapport à ce qui arrive"
+   ],
+   [
+    "Affirmation",
+    "activité d’appropriation et de transformation"
+   ]
+  ]
+ ],
+ [
+  290,
+  "style",
+  "§290 — l’esthétique du caractère n’est pas la découverte d’une identité",
+  [
+   "Une composition stylistique n’a pas besoin de supprimer tout élément résistant : l’artiste peut modifier son contexte, ses rapports ou son usage. Nietzsche insiste sur le travail lent et sur la manière dont une seconde nature change ce qui semblait le plus spontané.",
+   "La cohérence de style n’est pourtant pas légitime pour tous sous une forme unique : le texte considère aussi des caractères qui se font du bien en se donnant une allure sauvage. Le problème est moins d’obéir à un idéal de maîtrise que de trouver comment composer une manière de vivre soutenable. Pour Deleuze, la référence possède des résonances éthiques et esthétiques sans identité doctrinale."
+  ],
+  [
+   [
+    "Matériau",
+    "dispositions et résistances"
+   ],
+   [
+    "Composition",
+    "ajouter, déplacer, transformer"
+   ],
+   [
+    "Style",
+    "relation d’ensemble"
+   ]
+  ]
+ ],
+ [
+  330,
+  "connaissance",
+  "§333 — la connaissance comme rapport entre instincts",
+  [
+   "Nietzsche discute le mot d’ordre de Spinoza sur la compréhension distincte du rire, des larmes et de la détestation. Le déplacement ne consiste pas à dire que connaître se réduit à une colère ou une émotion unique : l’activité de comprendre est une certaine mise en rapport de forces dont la lutte demeure largement invisible.",
+   "La confrontation exige de rendre à Spinoza son problème propre : ne pas prendre les variations passionnelles pour la connaissance adéquate de leurs causes. Nietzsche demande pour sa part une généalogie de la compréhension. Le passage invite à comparer le statut des affects dans l’exercice de la pensée sans transformer la polémique en attribution doctrinale."
+  ],
+  [
+   [
+    "Spinoza",
+    "comprendre les causes"
+   ],
+   [
+    "Nietzsche",
+    "expliquer la genèse de comprendre"
+   ],
+   [
+    "Deleuze",
+    "rapports entre forces et pensée"
+   ]
+  ]
+ ],
+ [
+  341,
+  "retour",
+  "§341 — l’expérience de pensée de l’éternel retour",
+  [
+   "L’annonce du démon met au centre le rapport à une répétition intégrale, jusque dans les détails infimes. La réponse affective imaginée n’est pas une preuve cosmologique. La question est de savoir quel rapport à l’existence serait capable d’accueillir cette annonce sans en être écrasé.",
+   "Dans Nietzsche et la philosophie, Deleuze développe l’éternel retour comme épreuve sélective et retour du devenir. Chez Klossowski, la question conduit à la désappropriation du moi et aux intensités. Ces lectures ne doivent pas être reportées sans distinction dans le discours du démon : il faut comparer l’énoncé, la scène et la construction philosophique ultérieure."
+  ],
+  [
+   [
+    "Scène",
+    "hypothèse annoncée"
+   ],
+   [
+    "Épreuve",
+    "effet sur l’évaluation de la vie"
+   ],
+   [
+    "Interprétations",
+    "Deleuze et Klossowski"
+   ]
+  ]
+ ],
+ [
+  343,
+  "verite",
+  "§344 — interroger la valeur de la volonté de vérité",
+  [
+   "Le scientifique ne devrait admettre une conviction qu’à condition de la soumettre à des épreuves. Nietzsche demande pourtant si la croyance que rien ne vaut davantage que la vérité n’est pas elle-même une présupposition morale qui ne peut être démontrée par la science seule.",
+   "C’est une critique de second ordre : on évalue la valeur attribuée au vrai, non la vérité de l’équation, du fait ou de l’argument déjà soumis à vérification. La distinction prévient une lecture relativiste sommaire et permet de comprendre la question de Deleuze : quelle image de la pensée présuppose cette évaluation ?"
+  ],
+  [
+   [
+    "Méthode",
+    "contrôler les hypothèses"
+   ],
+   [
+    "Valeur",
+    "pourquoi privilégier le vrai"
+   ],
+   [
+    "Critique",
+    "examiner le type de pensée"
+   ]
+  ]
+ ],
+ [
+  348,
+  "langage",
+  "§354 — du vécu singulier aux signes partageables",
+  [
+   "Pour communiquer une situation il faut la rendre reconnaissable à d’autres. L’hypothèse nietzschéenne rattache le développement de la conscience à cette pression sociale. Le signe commun sélectionne et simplifie quelque chose d’un ensemble de dispositions et d’intensités qu'il ne restitue jamais totalement.",
+   "Il faut distinguer conscience de soi, activité mentale, langage et conditions de vie commune. Klossowski prolonge le problème en analysant le rapport entre les intensités et le code des signes quotidiens ; cette sémiotique n'est pas déjà développée chez Nietzsche dans le détail."
+  ],
+  [
+   [
+    "Singularité",
+    "processus vécus"
+   ],
+   [
+    "Transmission",
+    "sélection de signes"
+   ],
+   [
+    "Commun",
+    "intelligibilité sociale"
+   ]
+  ]
+ ],
+ [
+  364,
+  "romantisme",
+  "§370 — interpréter deux fois une même forme",
+  [
+   "La destruction peut exprimer une puissance qui a besoin de nouveaux rapports, ou une humeur qui ne peut supporter ce qui est. La conservation peut naître d’une reconnaissance abondante ou d’une volonté de fixer éternellement les limites d’une existence appauvrie. Le contenu manifeste ne permet pas de trancher.",
+   "La distinction corrige la lecture de jeunesse de Wagner et Schopenhauer. Il n'y a pas de tableau mécanique des genres nobles et des genres décadents : il faut rapporter les formes aux conditions qui les produisent. Cette méthode préfigure une évaluation différentielle, centrale chez Deleuze, sans dissoudre l'analyse esthétique dans un diagnostic personnel sommaire."
+  ],
+  [
+   [
+    "Destruction",
+    "surabondance ou ressentiment"
+   ],
+   [
+    "Éternisation",
+    "gratitude ou fixation"
+   ],
+   [
+    "Diagnostic",
+    "examiner les conditions et les effets"
+   ]
+  ]
+ ],
+ [
+  371,
+  "perspective",
+  "§§373–374 — mesurer ne clôt pas le sens",
+  [
+   "L’exemple musical du §373 dissocie une description exacte de rapports mesurables et la détermination exhaustive de ce que la musique est pour un être qui l’éprouve. Les méthodes quantitatives sont légitimes dans leur domaine ; la prétention à l’exhaustivité n'en résulte pas.",
+   "Le §374 maintient ouverte la question de la portée de notre caractère perspectif. Il ne sait pas d'avance quelles autres interprétations sont possibles. Le perspectivisme est ici une discipline du soupçon exercée aussi sur les propres limites de l'interprète, et non un permis de choisir sans justification une croyance."
+  ],
+  [
+   [
+    "Mesure",
+    "une relation déterminée"
+   ],
+   [
+    "Sens",
+    "non épuisé par elle"
+   ],
+   [
+    "Perspective",
+    "située et révisable"
+   ]
+  ]
+ ],
+ [
+  377,
+  "sante",
+  "§382 — la grande santé comme capacité de transformation",
+  [
+   "La santé dont parle Nietzsche ne constitue pas un état de repos définitif. Elle se reconquiert au cours d’expériences, implique la disponibilité à des changements de perspective et à la traversée de valeurs jusqu’alors vécues comme évidentes.",
+   "La figure ne justifie ni le refus de soins ni la recherche de la douleur. Elle ne se confond pas avec une norme de capacité physique. L’exigence propre à l’œuvre est de pouvoir encore interroger et créer des formes de vie, même quand les conditions antérieures sont devenues insuffisantes."
+  ],
+  [
+   [
+    "Possession",
+    "idéal d’un état fixe"
+   ],
+   [
+    "Expérience",
+    "exposer une évaluation à d’autres conditions"
+   ],
+   [
+    "Reprise",
+    "restaurer la possibilité de chercher"
+   ]
+  ]
+ ]
+];
+const ntGsGloss=[
+ [
+  "Valeur",
+  "Ce qui confère importance et orientation à des actes ou des choses dans une forme de vie, à distinguer de la vérité d’une proposition."
+ ],
+ [
+  "Instinct",
+  "Disposition ou force active qui produit des effets sans être nécessairement connue de la conscience."
+ ],
+ [
+  "Conscience intellectuelle",
+  "Exigence de s’interroger sur les conditions et la justification de ses propres croyances, notamment §2."
+ ],
+ [
+  "Conscience",
+  "Formation partielle et historiquement située de l’activité vivante ; dans §354, liée à la nécessité de communiquer."
+ ],
+ [
+  "Sentiment de puissance",
+  "Épreuve affective de sa capacité à modifier un rapport ; ne se confond pas avec une mesure objective de cette capacité."
+ ],
+ [
+  "Désintéressement",
+  "Qualification d’une conduite supposée sans bénéfice pour celui qui l’accomplit ; Nietzsche examine à qui profite son éloge."
+ ],
+ [
+  "Culture",
+  "Formation historique des goûts, pratiques, modèles et évaluations."
+ ],
+ [
+  "Évaluation",
+  "Attribution d’une importance positive ou négative qui doit être rapportée à ses conditions, ses effets et sa portée."
+ ],
+ [
+  "Indépendance",
+  "Capacité relative à se dégager d’une appréciation reçue, non séparation absolue de toutes les relations."
+ ],
+ [
+  "Interprétation",
+  "Attribution de sens à une expérience ou un signe à partir de conditions situées ; la comparer à d’autres exige des raisons."
+ ],
+ [
+  "Histoire",
+  "Étude de la formation, de la persistance et des transformations des rapports, non récit d’une fin prédéterminée."
+ ],
+ [
+  "Remords",
+  "Affect lié à la condamnation d’une action ; sa genèse collective et ses effets diffèrent de la preuve d’une faute."
+ ],
+ [
+  "Travail",
+  "Activité organisée, notamment sous la contrainte de la rémunération et du temps ; sa valorisation sociale est historique."
+ ],
+ [
+  "Goût",
+  "Disposition acquise qui sélectionne, hiérarchise et éprouve certaines formes comme importantes ou belles."
+ ],
+ [
+  "Apparence",
+  "Ce qui se présente selon une perspective ; sa constitution historique et l’usage artistique ne se réduisent pas à une faute."
+ ],
+ [
+  "Expérience",
+  "Situation vécue dont les conditions et le sens demeurent à examiner."
+ ],
+ [
+  "Souffrance",
+  "Épreuve pénible dont Nietzsche interroge les interprétations et les effets, sans qu’elle prouve à elle seule une valeur."
+ ],
+ [
+  "Perspective",
+  "Rapport situé au monde dans lequel certaines relations deviennent perceptibles et importantes."
+ ],
+ [
+  "Création",
+  "Formation de nouvelles relations, évaluations et formes qui ne se bornent pas à la réfutation d’un ordre existant."
+ ],
+ [
+  "Relation",
+  "Rapport entre des dispositions, personnes, pratiques ou événements, plutôt que propriété d’un terme isolé."
+ ],
+ [
+  "Contrainte",
+  "Force d’un usage, d’une organisation ou d’une composition qui oriente les conduites ; elle peut prendre des fonctions différentes."
+ ],
+ [
+  "Art",
+  "Composition sensible qui transforme la manière dont une situation apparaît et est éprouvée."
+ ],
+ [
+  "Traduction",
+  "Transformation d’une œuvre dans d’autres ressources linguistiques et culturelles ; elle soulève une question de fidélité et de création."
+ ],
+ [
+  "Rythme",
+  "Organisation temporelle sensible, dont le §84 examine les effets et l’histoire dans la poésie."
+ ],
+ [
+  "Style",
+  "Composition relativement cohérente de formes ou de dispositions ; dans §290, transformation progressive du caractère."
+ ],
+ [
+  "Connaissance",
+  "Activité de recherche et de compréhension dont Nietzsche distingue la genèse, la valeur et la validité."
+ ],
+ [
+  "Nature",
+  "Ce que l’enquête cherche à désanthropomorphiser, sans postuler un modèle moral ou finaliste."
+ ],
+ [
+  "Logique",
+  "Opérations réglées de pensée dont Nietzsche interroge la formation, sans que la genèse suffise à établir ou réfuter leur validité."
+ ],
+ [
+  "Morale de troupeau",
+  "Évaluation en fonction des besoins et habitudes du groupe, dont l’autorité peut être prise à tort pour mesure universelle."
+ ],
+ [
+  "Mort de Dieu",
+  "Perte de force du fondement divin chrétien et transformation différée des valeurs qui s’y adossaient (§§108, 125, 343)."
+ ],
+ [
+  "Événement",
+  "Transformation dont les effets et la compréhension ne sont pas donnés en totalité au moment où elle se produit."
+ ],
+ [
+  "Religion",
+  "Ensemble historique de croyances et de pratiques dont la formation et la portée affective et sociale restent à étudier."
+ ],
+ [
+  "Genèse",
+  "Recherche des conditions de formation d’un jugement, d’une disposition ou d’une pratique."
+ ],
+ [
+  "Esprit libre",
+  "Figure de l’enquête capable de suspendre et modifier des convictions incorporées, sans renoncer à leur examen."
+ ],
+ [
+  "Éducation",
+  "Formation durable des dispositions, goûts et pratiques ; elle peut rendre la pensée plus autonome ou la fixer."
+ ],
+ [
+  "Justice",
+  "Évaluation des rapports et de leurs règles, dont la portée ne se déduit pas de l’autorité d’un jugement."
+ ],
+ [
+  "Langage",
+  "Système de signes communicables qui rend possibles des échanges, au prix d’une sélection de la singularité vécue."
+ ],
+ [
+  "Causalité",
+  "Relation explicative dont Nietzsche examine les schémas ordinaires, à distinguer d’un but attribué après coup."
+ ],
+ [
+  "Jugement",
+  "Acte de distinguer, attribuer ou évaluer, lui-même formé dans des rapports et une histoire."
+ ],
+ [
+  "Hasard",
+  "Absence de fin préassignée dans un événement ou une rencontre ; critiquer la providence ne signifie pas nier toute nécessité."
+ ],
+ [
+  "Amor fati",
+  "Rapport affirmatif à la nécessité annoncé au §276, à distinguer d’une croyance en une providence personnelle."
+ ],
+ [
+  "Affirmation",
+  "Rapport à l’existence qui ne dépend pas de sa condamnation ou d’une justification transcendante."
+ ],
+ [
+  "Providence",
+  "Croyance selon laquelle des événements sont disposés pour une fin ou un bénéficiaire ; le §277 en interroge la séduction."
+ ],
+ [
+  "Seconde nature",
+  "Dispositions acquises progressivement qui semblent ensuite être spontanées."
+ ],
+ [
+  "Expérimentation",
+  "Mise à l’épreuve des manières de comprendre et de vivre, sans résultat fixé à l’avance."
+ ],
+ [
+  "Probité",
+  "Exigence de ne pas substituer l’intensité d’une conviction à l’examen de ce qui la justifie."
+ ],
+ [
+  "Éternel retour",
+  "Au §341, pensée de la répétition de cette vie jusque dans ses détails, formulée comme une épreuve ; les interprétations ultérieures sont distinguées."
+ ],
+ [
+  "Volonté de vérité",
+  "Valorisation du vrai comme exigence inconditionnelle, que le §344 soumet à la critique."
+ ],
+ [
+  "Nihilisme",
+  "Dans la lecture de l’événement chez Deleuze, problème de la dépréciation des valeurs dominantes et de la vie ; ne se réduit pas à une absence de croyance."
+ ],
+ [
+  "Socialisation",
+  "Formation des dispositions et des signes dans les rapports communs ; notion de commentaire autour du §354."
+ ],
+ [
+  "Pessimisme",
+  "Évaluation de l’existence comme décevante ou douloureuse ; le §370 en différencie les conditions de production."
+ ],
+ [
+  "Romantisme",
+  "Terme diagnostique du §370 pour certains besoins d’art et de philosophie liés à l’appauvrissement vécu ; non classement exhaustif des artistes."
+ ],
+ [
+  "Perspectivisme",
+  "Nom de la question ouverte au §374 sur les rapports entre connaissance et perspectives, sans garantie d’un point de vue absolu."
+ ],
+ [
+  "Science",
+  "Enquête réglée qui éprouve et corrige des hypothèses ; les §§344 et 373 interrogent ses valeurs et sa prétention éventuelle à l’exhaustivité."
+ ],
+ [
+  "Grande santé",
+  "Figure du §382 d’une capacité de reprise et de transformation des perspectives, non norme médicale ou biologique."
+ ]
+];
+const ntGsReg='Nietzsche — Le Gai savoir';
+function registerNietzscheGai(){
+ if(!WORKS.some(x=>x.page==='work-nietzsche-gai'))WORKS.push({id:'nietzsche-gai',title:'Le Gai savoir',year:'1882–1887',desc:'Friedrich Nietzsche — la connaissance, les apparences, la mort de Dieu, l’affirmation et l’éternel retour.',page:'work-nietzsche-gai'});
+ PAGE_HANDLERS['work-nietzsche-gai']=()=>ntGsSource();
+ GLOSS_CONTEXT_AUTHORS[ntGsReg]='Nietzsche';WORK_GLOSS_CONTEXT['work-nietzsche-gai']=[ntGsReg];
+ for(const [name,definition] of ntGsGloss){
+  const ranges=ntGsUnits.filter(u=>u[3].includes(name)).map(u=>'§§'+u[0]+'–'+u[1]);
+  const sources='Friedrich Nietzsche, Le Gai savoir, regroupements de lecture : '+ranges.join(', ')+'.';
+  if(!GLOSS[name])GLOSS[name]={hook:definition,definition,sources,steps:[],connections:[]};(GLOSS_CONTEXTS[name] ||= {})[ntGsReg]={definition,sources};
+ }
+}
+registerNietzscheGai();
+
+
 
 const catalogs={authors:AUTHORS,works:WORKS,routes:ROUTES,interludes:INTERLUDES};
 const transversalMeta={
@@ -9862,7 +10819,7 @@ function ntTragedieSource(){
 function installNietzscheTragedie(c,r){
  if(r==='author-nietzsche'){
   const section=document.createElement('section');section.className='section-card a0-course-section';section.id='a0-nt-tr-corpus';section.dataset.a0CourseSection='corpus';
-  section.innerHTML='<h3>Œuvres originales de Nietzsche</h3><p class="bodytext">Lire Nietzsche lui-même, puis distinguer ses transformations chez Deleuze et Klossowski. Le registre indique l’avancement des dossiers autonomes de cette reprise, et non un verdict de conformité DA APP.</p>'+npRelated('La Naissance de la tragédie — lecture suivie','work-nietzsche-tragedie','a0-nt-tr-reading','Lire les 25 sections et l’autocritique de 1886.')+npRelated('Considérations inactuelles — lecture des quatre essais','work-nietzsche-inactuelles','a0-nt-ci-reading','Lire les 41 sections et la préface, sans annexes posthumes.')+npRelated('Humain, trop humain — les deux volumes','work-nietzsche-humain','a0-nt-ht-reading','Lecture suivie des neuf chapitres et des deux recueils du volume II.')+npRelated('Aurore — lecture des cinq livres','work-nietzsche-aurore','a0-nt-au-reading','Lire les 575 aphorismes, la préface et les approfondissements.')+'<details class="a0-inline-chapter" id="a0-nietzsche-corpus-registre"><summary>Corpus prévu · 4 ensembles traités sur ' + ntTrCorpus.length + '</summary>'+whTable(['Œuvre ou ensemble','État de la reprise'],ntTrCorpus.map((title,i)=>[e(title),i<4?'Lecture et commentaire intégrés ; validation qualitative à venir.':'À reprendre selon son architecture propre.']))+'<p class="bodytext">Périmètre convenu : œuvres constituées et publiées du vivant de Nietzsche, y compris les livres achevés avant sa maladie mais publiés entre 1889 et 1895. Aucun dossier autonome pour La Volonté de puissance, les fragments, les manuscrits inédits ou les textes publiés après sa mort (dont Ecce Homo). Les références historiques de Deleuze et Klossowski restent consultables.</p></details>';
+  section.innerHTML='<h3>Œuvres originales de Nietzsche</h3><p class="bodytext">Lire Nietzsche lui-même, puis distinguer ses transformations chez Deleuze et Klossowski. Le registre indique l’avancement des dossiers autonomes de cette reprise, et non un verdict de conformité DA APP.</p>'+npRelated('La Naissance de la tragédie — lecture suivie','work-nietzsche-tragedie','a0-nt-tr-reading','Lire les 25 sections et l’autocritique de 1886.')+npRelated('Considérations inactuelles — lecture des quatre essais','work-nietzsche-inactuelles','a0-nt-ci-reading','Lire les 41 sections et la préface, sans annexes posthumes.')+npRelated('Humain, trop humain — les deux volumes','work-nietzsche-humain','a0-nt-ht-reading','Lecture suivie des neuf chapitres et des deux recueils du volume II.')+npRelated('Aurore — lecture des cinq livres','work-nietzsche-aurore','a0-nt-au-reading','Lire les 575 aphorismes, la préface et les approfondissements.')+npRelated('Le Gai savoir — lecture des cinq livres','work-nietzsche-gai','a0-nt-gs-reading','Lecture des 383 aphorismes, de l’avant-propos et des ensembles poétiques.')+'<details class="a0-inline-chapter" id="a0-nietzsche-corpus-registre"><summary>Corpus prévu · 5 ensembles traités sur ' + ntTrCorpus.length + '</summary>'+whTable(['Œuvre ou ensemble','État de la reprise'],ntTrCorpus.map((title,i)=>[e(title),i<5?'Lecture et commentaire intégrés ; validation qualitative à venir.':'À reprendre selon son architecture propre.']))+'<p class="bodytext">Périmètre convenu : œuvres constituées et publiées du vivant de Nietzsche, y compris les livres achevés avant sa maladie mais publiés entre 1889 et 1895. Aucun dossier autonome pour La Volonté de puissance, les fragments, les manuscrits inédits ou les textes publiés après sa mort (dont Ecce Homo). Les références historiques de Deleuze et Klossowski restent consultables.</p></details>';
   const loc=c.querySelector('#a0-np-author-reading');if(loc)loc.after(section);else c.append(section);setToc();
  }
  const pairs=[
@@ -11013,6 +11970,66 @@ function installNietzscheAurore(c,r){
  for(const [route,focus,n,label,back,explain] of ntAuPairs){const target='a0-nt-au-unit-'+n;if(r===route)c.querySelector('#'+focus)?.insertAdjacentHTML('beforeend',npRelated(label,'work-nietzsche-aurore',target,explain));if(r==='work-nietzsche-aurore')c.querySelector('#'+target)?.insertAdjacentHTML('beforeend',npRelated(back,route,focus,explain))}
 }
 
+const ntGsBooks=[
+ ['1','Livre I','1–56','Comment les valeurs, la conscience et la recherche se constituent-elles dans les rapports de vie ?','Livre_premier'],
+ ['2','Livre II','57–107','Comment l’art et la création transforment-ils notre rapport aux apparences et à la vérité ?','Livre_deuxi%C3%A8me'],
+ ['3','Livre III','108–275','Quelles croyances et habitudes de pensée survivent à la perte de leur fondement ?','Livre_troisi%C3%A8me'],
+ ['4','Livre IV — Saint Janvier','276–342','Comment passer de la critique à l’affirmation et à l’épreuve du retour ?','Livre_quatri%C3%A8me'],
+ ['5','Livre V — Nous qui sommes sans crainte (1887)','343–383','Quelles conséquences tirer de l’événement pour la science, la morale et la création ?','Livre_cinqui%C3%A8me']
+];
+const ntGsPreface=[
+ [1,'La convalescence comme nouvelle condition de la pensée','Le retour de possibilités de vie après une période de contrainte donne à l’œuvre sa tonalité singulière. La joie n’efface pas rétroactivement les difficultés : elle indique un changement dans la puissance de les penser. La préface de 1887 reconstruit cet itinéraire sans le prescrire à tous.'],
+ [2,'Les philosophies comme symptômes','Au lieu de considérer seulement les raisons avancées par une philosophie, Nietzsche demande quelles conditions corporelles et pratiques rendent ces raisons désirables. L’enquête sur les conditions d’une thèse n’est pas à confondre avec la vérification de sa vérité.'],
+ [3,'Une nouvelle manière de rencontrer le problème','Le passage entre plusieurs configurations de santé rend possible un autre questionnement de la vie. Nietzsche ne prétend pas que la douleur rende moralement meilleur. Cette rétrospection sur sa propre expérience n’est ni un conseil médical ni une théorie générale de la résilience.'],
+ [4,'Apparence, pudeur et art','Le désir de tout mettre à nu est lui-même une attitude à évaluer. La légèreté et l’artifice ne sont pas synonymes d’insignifiance : ils peuvent rendre possible une pensée profonde qui ne détruit pas les conditions de l’expérience sensible.']
+];
+const ntGsPoems=[
+ ['prologue','Prologue en vers — Plaisanterie, ruse et vengeance (1882)','Plaisanterie%2C_ruse_et_vengeance',[
+ ['1–13','Goûter, chercher, changer de peau','Le premier ensemble joue avec l’invitation, le savoir acquis à travers l’épreuve, la légèreté des vertus et le refus d’imitation. Le poème 7, par exemple, déplace l’idée de disciple : suivre le mouvement d’un penseur ne consiste pas à reproduire ses réponses.'],
+ ['14–25','L’écart entre l’identité et le regard','Amitié, vanité, désir et interprétation prennent la forme de petites scènes. Dans les poèmes 23 et 25, la proximité du regard sur soi rend l’interprétation problématique ; comprendre demande aussi de varier les distances.'],
+ ['26–38','Voyage et indépendance','Le voyageur du 27 quitte un chemin tracé ; le 32 met en scène la persistance de la mémoire des chaînes. Au 33, quitter les fonctions de guide et d’assujetti ouvre un rapport changeant à soi. Ces images ne sont pas des impératifs universels.'],
+ ['39–52','Déplacer le sérieux des jugements','Le 46 fait varier la valeur du soleil et de l’ombre selon l’état d’épuisement ; le 48 oppose la pluralité des rythmes de la nature à la mesure imposée par la montre. Le 52 associe le mouvement du corps à l’écriture.'],
+ ['53–63','Écrire, lire et rire de ses propres positions','Le retour sur Humain, trop humain, la caricature du réalisme et l’interrogation sceptique du 61 rendent sensible une philosophie qui se transforme ; les figures de la flamme et de l’étoile terminent le prologue. La forme brève permet la coexistence de tensions au lieu d’en produire immédiatement une synthèse.']
+ ]],
+ ['chants','Appendice — Chants du prince Vogelfrei (1887)','Appendice_%3A_Chants_du_prince_%C2%AB_Vogelfrei_%C2%BB',[
+ ['Ouverture et vocation','La voix poétique se met elle-même en cause','La figure du poète et les références à Goethe font jouer une relation de distance à la littérature et à l’autorité du poète. Le chant ne doit pas être traité comme une définition conceptuelle déguisée.'],
+ ['Du Midi à la barque','Paysages, personnages et rencontres','L’espace méditerranéen, les personnages et les déplacements maritimes donnent aux transformations de la sensibilité une existence figurée ; le chant met en scène des voix et des rapports, non un témoignage biographique à lire littéralement.'],
+ ['Rimes et satire','Se dégager du poids de la gravité','La rime, l’adresse et la satire exercent un pouvoir de variation. Il importe de rapporter les masques et les jugements de ces textes à leur contexte satirique sans transformer leurs caricatures en descriptions universelles.'],
+ ['Sils Maria et le Mistral','La danse et l’apparition d’une figure','Le poème de Sils Maria fait surgir Zarathoustra dans une scène d’attente ; le chant au Mistral engage le rythme, le mouvement et le rire. Le livre V s’ouvre ainsi sur une autre forme d’énonciation : la fin du raisonnement n’est pas nécessairement le silence.']
+ ]]
+];
+function ntGsPreview(label,id,summary){return button(label,'data-a0-reader-preview="ntgs" data-a0-course-target="'+e(id)+'" data-a0-preview-title="'+e(label)+'" data-a0-preview-summary="'+e(summary)+'"','a0-map-title')}
+function ntGsSource(){
+ const intro='<section class="work-hero"><div class="eyebrow">Friedrich Nietzsche · 1882 / 1887</div><h2>Le Gai savoir</h2><p>Comment connaître sans prendre la vérité pour une garantie transcendante, et affirmer la vie sans lui imposer une justification préalable ?</p></section>';
+ const unitsFor=([n,title,range])=>{const [a,b]=range.split('–').map(Number);return ntGsUnits.filter(u=>u[0]>=a&&u[1]<=b)};
+ const prefRow=[ntGsPreview('Avant-propos de 1887','a0-nt-gs-preface','Le rapport entre vie, santé, art et pensée.'),'§§1–4','Une rétrospection sur les conditions de l’enquête.'];
+ const poemRow=([k,title])=>[ntGsPreview(title,'a0-nt-gs-'+k,'Lire la forme poétique comme une opération de pensée.'),k==='prologue'?'63 poèmes':'Appendice','L’aphorisme, la parodie et la poésie ne sont pas des traités systématiques.'];
+ const map='<section class="section-card a1matrix-card" id="a0-nt-gs-map"><h3>Carte-mère</h3><div class="a1matrix-help">L’édition de 1887 ajoute avant-propos, livre V et chants au noyau de 1882. Les plages et leurs titres sont des regroupements éditoriaux.</div>'+whTable(['Section','Repères','Problème directeur'],[prefRow,poemRow(ntGsPoems[0]),...ntGsBooks.map(([n,t,r,q])=>[ntGsPreview(t,'a0-nt-gs-book-'+n,q),e(r),e(q)]),poemRow(ntGsPoems[1])])+'<details id="a0-nt-gs-index"><summary>Index des '+ntGsUnits.length+' unités de lecture</summary>'+ntGsBooks.map(b=>'<h4>'+e(b[1])+'</h4><div class="a0-index-list">'+unitsFor(b).map(([a,b,t,terms,p])=>ntGsPreview('§§ '+a+'–'+b+' · '+t,'a0-nt-gs-unit-'+a,p)).join('')+'</div>').join('')+'</details></section>';
+ const read='<section class="section-card a0-course-section" data-a0-course-section="gs-reading" id="a0-nt-gs-reading"><h3>Entrer dans l’œuvre</h3><div class="bodytext a0-course-body"><p>Imaginez qu’un principe auquel vous rapportiez depuis longtemps les décisions de votre vie perde son autorité. Les habitudes qu’il soutenait ne disparaissent pas aussitôt. Comment les interroger sans chercher immédiatement un autre principe absolu qui les remplace ? Nietzsche étend cette question à la connaissance elle-même.</p><p>La gaieté du titre ne signifie pas la satisfaction devant tout ce qui arrive. Elle signifie ici la possibilité de continuer à penser quand les garanties anciennes se dérobent : la critique devient un art de produire d’autres possibilités de connaissance, de relation et de vie. Le livre conserve la tension entre vérité, apparence et affirmation.</p><p>La lecture de Nietzsche et la philosophie ne tient pas lieu de lecture de Nietzsche. Les rapprochements avec Deleuze, Klossowski et Spinoza sont des confrontations explicites, notamment pour le retour, le rapport entre pensée et instincts et la critique de la valeur de vérité.</p></div></section>';
+ const pref='<section class="section-card a0-course-section" data-a0-course-section="gs-preface" id="a0-nt-gs-preface"><h3>Avant-propos de la deuxième édition (1887)</h3><p class="a0-unit-source"><a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Le_Gai_Savoir/Avant-propos">Lire les quatre sections</a></p>'+ntGsPreface.map(([a,t,p])=>'<article class="a0-reading-argument" data-nt-gs-preface="'+a+'"><h5>§'+a+' · '+e(t)+'</h5><p class="bodytext">'+e(p)+'</p></article>').join('')+'</section>';
+ function poems([k,title,slug,parts]){return '<section class="section-card a0-course-section" data-a0-course-section="gs-'+k+'" id="a0-nt-gs-'+k+'"><h3>'+e(title)+'</h3><p class="a0-unit-source"><a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Le_Gai_Savoir/'+slug+'">Lire les poèmes dans l’édition de référence</a> · Lecture par motifs, non commentaire individuel de chaque poème.</p>'+parts.map(([range,t,p])=>'<article class="a0-reading-argument" data-nt-gs-poem="'+k+'"><h5>'+e(range)+' · '+e(t)+'</h5><p class="bodytext">'+e(p)+'</p></article>').join('')+'</section>'}
+ const books=ntGsBooks.map(b=>{const [n,t,r,q,slug]=b;return '<section class="section-card a0-course-section" data-a0-course-section="gs-book-'+n+'" data-nt-gs-book="'+n+'" id="a0-nt-gs-book-'+n+'"><h3>'+e(t)+'</h3><p class="a0-unit-source">§§ '+e(r)+' · <a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Le_Gai_Savoir/'+slug+'">Consulter le livre original</a></p><p class="bodytext">'+e(q)+'</p>'+unitsFor(b).map(([a,z,title,terms,...paras])=>'<article class="a0-reading-argument" data-nt-gs-unit="'+a+'" data-nt-gs-from="'+a+'" data-nt-gs-to="'+z+'" data-a0-course-section="gs-'+a+'" id="a0-nt-gs-unit-'+a+'"><h5>§§ '+a+'–'+z+' · '+e(title)+'</h5><div class="bodytext a0-course-body">'+paras.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+tgTerms(terms.map(k=>[k,ntGsReg]))+ntGsDepth.filter(d=>d[0]===a).map(([a,id,t,ps,rows])=>'<details class="a0-inline-chapter" id="a0-nt-gs-deep-'+e(id)+'" data-nt-gs-depth="'+e(id)+'"><summary>'+e(t)+'</summary><div class="bodytext a0-depth-comment">'+ps.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+whTable(['Distinction','Rôle'],rows.map(row=>row.map(e)))+'</details>').join('')+'</article>').join('')+'</section>'}).join('');
+ const sources='<section id="a0-nt-gs-sources" class="section-card a0-source-index"><h3>Sources, couverture et limites</h3><p class="bodytext">Friedrich Nietzsche, <i>Die fröhliche Wissenschaft</i>, 1882 ; nouvelle édition 1887. Traduction Henri Albert, Mercure de France, vol. 8, 1901, p. 5–401. <a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Le_Gai_Savoir">Édition française et table des matières</a> ; <a target="_blank" rel="noopener noreferrer" href="https://www.nietzschesource.org/eKGWB/FW">texte critique allemand eKGWB, FW</a>. Les plages couvrent les 383 aphorismes sans signifier 383 commentaires individuels. Consultation de la structure et passages ciblés de chaque livre, sans collation exhaustive en allemand ; les notes du traducteur restent distinctes et les textes posthumes exclus. Les préjugés historiques sur la société et les sexes sont signalés et ne constituent pas des prescriptions. Approfondissements et titres sont des commentaires, pas des citations du texte.</p></section>';
+ return shell(intro+map+read+pref+poems(ntGsPoems[0])+books+poems(ntGsPoems[1])+sources,{title:'Le Gai savoir',sub:'Friedrich Nietzsche · 1882 / 1887'});
+}
+const ntGsPairs=[
+ ['author-nietzsche','a0-np-author-retour',341,'Le Gai savoir — l’épreuve du retour','Nietzsche — textes et retour','Relire le récit du §341 avant les interprétations de l’éternel retour.'],
+ ['work-nietzsche','a0-np-deep-retouraffirmatif',341,'Le Gai savoir §341 — l’annonce du démon','Nietzsche et la philosophie — retour et affirmation','Distinguer épreuve en 1882 et reconstruction sélective de Deleuze.'],
+ ['work-klossowski','a0-kl-culture',348,'Le Gai savoir §354 — conscience et communication','Klossowski — pensée et conditions','Distinguer l’hypothèse de Nietzsche du code des signes quotidiens chez Klossowski.'],
+ ['author-spinoza','a0-af-x-spinoza',330,'Le Gai savoir §333 — connaître et affects','Spinoza — rapports, affection, activité','Confronter la polémique sur comprendre et le problème des rapports affectifs.'],
+ ['work-nietzsche-aurore','a0-nt-au-unit-114',7,'Le Gai savoir — la genèse de la conscience','Aurore — le sujet inconnu','Relier les analyses des instincts, en respectant les différences des deux livres.'],
+ ['work-nietzsche-tragedie','a0-nt-tr-unit-24',364,'Le Gai savoir §370 — relire la philosophie de jeunesse','La Naissance de la tragédie — dissonance','La relecture du romantisme corrige le diagnostic initial sur Wagner et Schopenhauer.'],
+ ['route-time','a0-te-time-map',341,'Le Gai savoir §341 — retour et épreuve','Temps, sens et événement','Distinguer l’épreuve existentielle du retour et la théorie deleuzienne des synthèses du temps.'],
+ ['route-ethics-evaluation-judgment','a0-et-map',343,'Le Gai savoir — la valeur de la volonté de vérité','Éthique, évaluation et jugement','Faire de l’évaluation de la connaissance un problème distinct de sa méthode.'],
+ ['route-art-sensation-creation','a0-ar-map',57,'Le Gai savoir §58 — les créations de valeurs','Art, sensation et création','Distinguer composition sensible et production historique d’une appréciation.'],
+ ['route-subject','a0-su-map',348,'Le Gai savoir §354 — conscience et signes','Sujet, conscience et subjectivation','Rapporter le devenir conscient à des conditions sociales de transmission.'],
+ ['route-image-thought','a0-im-map',343,'Le Gai savoir §344 — la volonté de vérité','Image de la pensée','La valeur du vrai comme problème pour l’image de la pensée.']
+];
+function installNietzscheGai(c,r){
+ if(r==='work-nietzsche-gai')c.querySelectorAll('details > summary .auto-term-link').forEach(b=>b.replaceWith(document.createTextNode(b.textContent)));
+ for(const [route,focus,n,label,back,explain] of ntGsPairs){const target='a0-nt-gs-unit-'+n;if(r===route)c.querySelector('#'+focus)?.insertAdjacentHTML('beforeend',npRelated(label,'work-nietzsche-gai',target,explain));if(r==='work-nietzsche-gai')c.querySelector('#'+target)?.insertAdjacentHTML('beforeend',npRelated(back,route,focus,explain))}
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -11023,7 +12040,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -11227,7 +12244,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.45',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.46',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
