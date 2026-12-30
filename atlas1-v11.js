@@ -8030,18 +8030,51 @@ const npDepth=[
  [
   "transmutation",
   "five",
-  "Le point focal : négation active et double affirmation",
+  "Le point focal : raison de connaître et raison d’être",
   9,
-  13,
+  9,
   [
    "Transmutation",
-   "Affirmation / négation",
-   "Éternel retour",
-   "Surhomme"
+   "Volonté de puissance",
+   "Nihilisme",
+   "Affirmation / négation"
   ],
   [
-   "La négation active n’est pas une excuse pour détruire au nom d’une fin. Elle désigne le changement de fonction de la négation lorsqu’elle cesse de commander l’évaluation et devient subordonnée à l’affirmation. La volonté de néant se retourne alors contre les forces réactives dans la construction sélective que Deleuze donne du retour.",
-   "Le rapport Dionysos–Ariane figure l’affirmation qui se redouble : affirmer le devenir et affirmer cette affirmation. Ce n’est pas une seconde négation destinée à corriger la première. Le retour, dans cette lecture, est ce qui donne à l’affirmation sa portée ontologique. Le vocabulaire du même et de l’identité y reçoit un sens transformé, qu’il faudra confronter aux interprétations concurrentes de Nietzsche."
+   "Le fait que nous connaissions la volonté de puissance à travers le ressentiment et la mauvaise conscience ne signifie pas que sa nature soit la négation. Deleuze distingue la raison de connaître (ratio cognoscendi), ici le nihilisme qui révèle une puissance sous sa forme négative, et la raison d’être (ratio essendi), l’affirmation comme condition dont peuvent dériver des valeurs nouvelles. Cette dissymétrie explique pourquoi connaître la volonté de puissance à partir du négatif ne suffit pas à en penser l’élément affirmatif.",
+   "La transmutation ne remplace donc pas simplement un élément par son contraire : elle convertit la fonction de la négation. Lorsque la volonté de néant rompt avec les forces réactives qui l’avaient soutenue, le nihilisme atteint chez Deleuze son point d’achèvement en se retournant contre son propre principe. C’est une construction philosophique de dépassement des formes réactives, et non une prescription de destruction de personnes ou une invitation à se faire du mal."
+  ]
+ ],
+ [
+  "affirmation",
+  "five",
+  "Affirmer n’est ni porter ni consentir",
+  10,
+  11,
+  [
+   "Affirmation",
+   "Affirmation / négation",
+   "Transmutation"
+  ],
+  [
+   "Le oui de l’âne ne suffit pas à caractériser l’affirmation. On peut accepter toutes les charges du monde tout en leur attribuant la valeur que leur avait donnée la négation. Cette acceptation demeure tributaire des valeurs déjà constituées. Deleuze distingue le fait de supporter le réel tel qu’il est évalué et le geste qui transforme la production de sa valeur.",
+   "L’activité de la négation change elle aussi : la critique peut refuser une organisation qui entrave la vie sans faire du refus le principe de la valeur. Le passage de l’homme qui porte au créateur n’est donc pas une apologie de la passivité devant l’injustice. Il introduit un autre sens de l’affirmation, préparant son redoublement."
+  ]
+ ],
+ [
+  "retouraffirmatif",
+  "five",
+  "Ariane, Dionysos et l’affirmation redoublée",
+  12,
+  13,
+  [
+   "Éternel retour",
+   "Affirmation / négation",
+   "Surhomme",
+   "Transmutation"
+  ],
+  [
+   "La relation de Dionysos avec Ariane donne forme à la différence entre affirmer et affirmer cette affirmation. La multiplicité et le devenir ne reçoivent pas leur unité d’une identité qui les précède : Deleuze pense le retour comme affirmation de la puissance même qui affirme. La seconde affirmation ne résout pas une contradiction ; elle porte l’affirmation à une seconde puissance.",
+   "Zarathoustra intervient dans le passage entre transmutation et retour, tandis que Dionysos figure l’élément affirmatif. Cette distinction permet de relier la sélection à la pensée de l’être du devenir. Elle ne constitue pas l’unique interprétation possible de l’éternel retour chez Nietzsche ; la confrontation avec les lectures du colloque de Royaumont en rend les enjeux explicites."
   ]
  ]
 ];
@@ -8132,6 +8165,93 @@ const npPages={
   226
  ]
 };
+const npTitles={
+ "one": [
+  "Le concept de généalogie",
+  "Le sens",
+  "Philosophie de la volonté",
+  "Contre la dialectique",
+  "Le problème de la tragédie",
+  "L’évolution de Nietzsche",
+  "Dionysos et le Christ",
+  "L’essence du tragique",
+  "Le problème de l’existence",
+  "Existence et innocence",
+  "Le coup de dés",
+  "Conséquences pour l’éternel retour",
+  "Symbolisme de Nietzsche",
+  "Nietzsche et Mallarmé",
+  "La pensée tragique",
+  "La pierre de touche"
+ ],
+ "two": [
+  "Le corps",
+  "La distinction des forces",
+  "Quantité et qualité",
+  "Nietzsche et la science",
+  "Premier aspect de l’éternel retour : comme doctrine cosmologique et physique",
+  "Qu’est-ce que la volonté de puissance ?",
+  "La terminologie de Nietzsche",
+  "Origine et image renversée",
+  "Problème de la mesure des forces",
+  "La hiérarchie",
+  "Volonté de puissance et sentiment de puissance",
+  "Le devenir-réactif des forces",
+  "Ambivalence du sens et des valeurs",
+  "Deuxième aspect de l’éternel retour : comme pensée éthique et sélective",
+  "Le problème de l’éternel retour"
+ ],
+ "three": [
+  "Transformation des sciences de l’homme",
+  "La formule de la question chez Nietzsche",
+  "La méthode de Nietzsche",
+  "Contre ses prédécesseurs",
+  "Contre le pessimisme et contre Schopenhauer",
+  "Principes pour la philosophie de la volonté",
+  "Plan de « La généalogie de la morale »",
+  "Nietzsche et Kant du point de vue des principes",
+  "Réalisation de la critique",
+  "Nietzsche et Kant du point de vue des conséquences",
+  "Le concept de vérité",
+  "Connaissance, morale et religion",
+  "La pensée et la vie",
+  "L’art",
+  "Nouvelle image de la pensée"
+ ],
+ "four": [
+  "Réaction et ressentiment",
+  "Principe du ressentiment",
+  "Typologie du ressentiment",
+  "Caractères du ressentiment",
+  "Est-il bon ? Est-il méchant ?",
+  "Le paralogisme",
+  "Développement du ressentiment : le prêtre judaïque",
+  "Mauvaise conscience et intériorité",
+  "Le problème de la douleur",
+  "Développement de la mauvaise conscience : le prêtre chrétien",
+  "La culture envisagée du point de vue préhistorique",
+  "La culture envisagée du point de vue post-historique",
+  "La culture envisagée du point de vue historique",
+  "Mauvaise conscience, responsabilité, culpabilité",
+  "L’idéal ascétique et l’essence de la religion",
+  "Triomphe des forces réactives"
+ ],
+ "five": [
+  "Le nihilisme",
+  "Analyse de la pitié",
+  "Dieu est mort",
+  "Contre le hégélianisme",
+  "Les avatars de la dialectique",
+  "Nietzsche et la dialectique",
+  "Théorie de l’homme supérieur",
+  "L’homme est-il essentiellement « réactif » ?",
+  "Nihilisme et transmutation : le point focal",
+  "L’affirmation et la négation",
+  "Le sens de l’affirmation",
+  "La double affirmation : Ariane",
+  "Dionysos et Zarathoustra"
+ ]
+};
 const npRelated=(label,route,focus,summary)=>button(label,'data-a0-np-dest="'+e(route)+'" data-a0-np-focus="'+e(focus)+'" data-a0-np-summary="'+e(summary)+'"','a0-index-question');
 function installNietzscheReading(c,r,hero){
  if(!['author-nietzsche','work-nietzsche'].includes(r))return;
@@ -8159,16 +8279,16 @@ function installNietzscheReading(c,r,hero){
    const fold=document.createElement('details');fold.id=prefix+'depth-'+ch[0];fold.className='a0-inline-chapter';fold.dataset.npDepthChapter=ch[0];fold.innerHTML='<summary><h3>Commentaire approfondi</h3></summary>';
    for(const d of npDepth.filter(x=>x[1]===ch[0])){
     const [id,chapter,title,first,last,terms,paragraphs,authorId]=d;const a=document.createElement('article');a.className='a0-reading-argument';a.id='a0-np-deep-'+id;a.dataset.npTheme=id;
-    const refs=npPages[chapter].slice(first-1,last).map((page,j)=>'<li data-np-reference="'+roman[chapter]+'-'+(first+j)+'">'+e('Chapitre '+roman[chapter]+' · §'+(first+j)+' · PDF p. '+page)+'</li>').join('');
+    const refs=npPages[chapter].slice(first-1,last).map((page,j)=>'<li data-np-reference="'+roman[chapter]+'-'+(first+j)+'">'+e('§'+(first+j)+' · '+npTitles[chapter][first+j-1]+' — PDF p. '+page)+'</li>').join('');
     a.innerHTML='<h5>'+e(title)+'</h5><div class="bodytext a0-depth-comment">'+paragraphs.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+tgTerms(terms.map(term=>[term,'Nietzsche et la philosophie']))+'<details class="a0-annex-item"><summary>Repères dans le texte original</summary><ul class="a0-reference-list">'+refs+'</ul></details>';
     if(authorId)a.insertAdjacentHTML('beforeend',npRelated('Chez Nietzsche : '+npAuthor.find(x=>x[0]===authorId)[1],'author-nietzsche','a0-np-author-'+authorId,'Retrouver la difficulté dans les textes de Nietzsche et ses transformations.'));
     fold.append(a);
    }
    sections.get(ch[0]).append(fold);
   }
-  const sources=document.createElement('p');sources.className='a0-unit-source';sources.textContent='Les références suivent le relevé de la table analytique et les pages physiques du PDF de l’édition PUF utilisé dans la collation V10.92 ; elles ne renvoient pas à la pagination imprimée. Le texte privé n’est pas reproduit.';start.append(sources);
+  const sources=document.createElement('p');sources.className='a0-unit-source';sources.textContent='Les intitulés suivent la table analytique (PDF pp. 278–283, relue pour V11.37) et les pages physiques du PDF de l’édition PUF relevées dans la collation V10.92 ; elles ne renvoient pas à la pagination imprimée. Le texte privé n’est pas reproduit.';start.append(sources);
   fragment.querySelector('#a0-np-deep-critique')?.insertAdjacentHTML('beforeend',npRelated('Kant — le sens commun et l’illusion interne','work-kant','a0-kant-deep-illusion','Comparer la critique des usages illégitimes de la raison à la critique généalogique de la valeur.'));
-  fragment.querySelector('#a0-np-deep-transmutation')?.insertAdjacentHTML('beforeend',npRelated('Royaumont — conclusions de Deleuze','work-royaumont','a1-roy-depth-24','Confronter les conclusions de 1964 sur la volonté de puissance et le retour à l’argument de 1962.'));
+  fragment.querySelector('#a0-np-deep-retouraffirmatif')?.insertAdjacentHTML('beforeend',npRelated('Royaumont — conclusions de Deleuze','work-royaumont','a1-roy-depth-24','Confronter les conclusions de 1964 sur la volonté de puissance et le retour à l’argument de 1962.'));
  }
  const categories=author?['Textes, notions et dossier historique','Transformations et confrontations']:['Appareil analytique et développements historiques','Glossaire, sources et exercices','Confrontations et raccords'];
  const containers=categories.map((title,i)=>{const s=sec('reference-'+i,title);s.className='section-card a0-source-index';s.removeAttribute('data-a0-course-section');const d=document.createElement('details');d.id=prefix+'reference-fold-'+i;d.innerHTML='<summary>'+e(title)+'</summary>';s.append(d);return {s,d}});
@@ -8199,7 +8319,7 @@ function installNietzscheMap(c,r){
 }
 function installNietzscheComparisons(c,r){
  if(r==='work-kant')c.querySelector('#a0-kant-deep-illusion')?.insertAdjacentHTML('beforeend',npRelated('Nietzsche — la critique de la valeur','work-nietzsche','a0-np-deep-critique','Comprendre pourquoi Deleuze déplace la critique de la raison vers la généalogie des évaluations.'));
- if(r==='work-royaumont')c.querySelector('#a1-roy-depth-24')?.insertAdjacentHTML('beforeend',npRelated('Nietzsche et la philosophie — la transmutation','work-nietzsche','a0-np-deep-transmutation','Revenir à la construction du retour dans le cinquième chapitre de la monographie de 1962.'));
+ if(r==='work-royaumont')c.querySelector('#a1-roy-depth-24')?.insertAdjacentHTML('beforeend',npRelated('Nietzsche et la philosophie — la double affirmation','work-nietzsche','a0-np-deep-retouraffirmatif','Revenir à la construction du retour dans le cinquième chapitre de la monographie de 1962.'));
 }
 
 function decorateReader(r){

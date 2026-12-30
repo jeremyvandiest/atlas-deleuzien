@@ -84,10 +84,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(route==='work-nietzsche'){
      const cells=[...src.content.querySelectorAll('[data-a1-lock-cell]')],after=[...s.querySelectorAll('[data-a1-lock-cell]')];
      if(cells.length!==28||after.length!==28||cells.some((n,i)=>n.dataset.a1LockCell!==after[i]?.dataset.a1LockCell||normalize(n)!==normalize(after[i])))issues.push('Nietzsche LOCK content');
-     if(s.querySelectorAll('[data-np-theme]').length!==21||s.querySelectorAll('[data-np-depth-chapter]').length!==5||s.querySelectorAll('[data-np-theme] .a0-depth-comment p').length!==42)issues.push('Nietzsche depth');
+     if(s.querySelectorAll('[data-np-theme]').length!==23||s.querySelectorAll('[data-np-depth-chapter]').length!==5||s.querySelectorAll('[data-np-theme] .a0-depth-comment p').length!==46)issues.push('Nietzsche depth');
      const expected=[['I',16],['II',15],['III',15],['IV',16],['V',13]].flatMap(([ch,n])=>Array.from({length:n},(_,i)=>ch+'-'+(i+1)));
-     const refs=[...s.querySelectorAll('[data-np-reference]')];if(JSON.stringify(refs.map(n=>n.dataset.npReference))!==JSON.stringify(expected))issues.push('Nietzsche reference coverage');
-     if(s.querySelectorAll('[data-np-theme] [data-a0-context-regime="Nietzsche et la philosophie"]').length!==66)issues.push('Nietzsche context gloss');
+     const refs=[...s.querySelectorAll('[data-np-reference]')];if(JSON.stringify(refs.map(n=>n.dataset.npReference))!==JSON.stringify(expected)||!refs.every(n=>/§\d+ · .+ — PDF p\. \d+/.test(normalize(n))))issues.push('Nietzsche reference coverage');
+     if(s.querySelectorAll('[data-np-theme] [data-a0-context-regime="Nietzsche et la philosophie"]').length!==73)issues.push('Nietzsche context gloss');
      const links=[...s.querySelectorAll('#a1-nietzsche-matrix [data-a0-course-target]')];if(links.length!==12||links.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Nietzsche map destinations');
      if(s.querySelectorAll('[data-np-theme] [data-a0-np-dest="author-nietzsche"]').length!==7)issues.push('Nietzsche reciprocal work');
      for(const attr of ['data-a1-nietzsche-book','data-a1-nietzsche-source','data-a1-revision'])if(src.content.querySelectorAll('['+attr+']').length!==s.querySelectorAll('['+attr+']').length)issues.push('Nietzsche historical '+attr);

@@ -1242,7 +1242,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await page.locator('[data-np-reading]').count(),7);
   await page.locator('#a0-np-author-forces [data-a0-np-focus="a0-np-deep-corps"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-np-deep-corps"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-nietzsche'&&document.getElementById('a0-np-work-depth-two')?.open);
-  assert.equal(await page.locator('[data-np-reading]').count(),6);assert.equal(await page.locator('[data-np-theme]').count(),21);assert.equal(await page.locator('[data-np-reference]').count(),75);
+  assert.equal(await page.locator('[data-np-reading]').count(),6);assert.equal(await page.locator('[data-np-theme]').count(),23);assert.equal(await page.locator('[data-np-reference]').count(),75);
   await page.locator('#a0-np-deep-corps [data-a0-local-term="Force"]').click();assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Nietzsche et la philosophie/i);await page.locator('#a0-dialog [data-a0-close-dialog]').click();
   const npMap=page.locator('#a0-map-shell');if(!(await npMap.evaluate(d=>d.open)))await npMap.locator(':scope > summary').click();
   assert.equal(await npMap.locator('[data-a1-lock-cell]').count(),28);
