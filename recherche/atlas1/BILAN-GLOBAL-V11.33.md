@@ -29,3 +29,27 @@ Ne pas recommencer les ouvrages ou auteurs déjà rénovés à moins d'un défau
 
 ## Résultats de la validation de la V11.33
 PR #377 : contrôle intégré Atlas 1 réussi sur ad1916064a709c0448dbf4731997eeb79bbc3e52 ; 173 routes, aucune erreur. Les 107 auteurs et 7 interludes sont présents, les 23/23 dossiers d'œuvre possèdent une carte-mère trouvée et accessible dans le DOM (23/23). Les 137 dossiers ont au moins un lien vers un autre dossier ; cela ne prouve pas la pertinence intellectuelle ou la réciprocité de chaque lien. 87 volets explicitement libellés « Question de travail » ou « Question de compréhension » hors parcours ont été recensés ; les ateliers autrement libellés ne sont pas inclus. Les 221 questions corrigées des parcours restent à part. Au chargement complet : 3 376 clés de définitions, 5 383 contextes bruts sur 223 régimes, 154 concepts ; aucune définition, source indiquée ou définition contextuelle vide, aucun concept sans définition. Le nombre statique initial ne comprenait pas toutes les inscriptions du chargement réel. Les trois contrôles Atlas 3 ont réussi ; Nietzsche restait en cours au moment de la fusion. Fusion : 2d44265e9fbdf07c61f7639453970152a8c19452.
+
+## Directive de Jérémy — DA APP : étalon obligatoire pour toutes les œuvres et auteurs essentiels
+
+Rectification du périmètre : la rénovation philosophique V10 et la présence technique d'une carte-mère ne prouvent pas la conformité individuelle à DA APP. **Le Bergsonisme est le seul dossier de référence validé selon cet étalon.** Les 22 autres dossiers d’œuvre du catalogue et les sept dossiers d’auteurs essentiels (Hume, Kant, Nietzsche, Bergson, Stoïciens, Marx, Spinoza) doivent être repris selon cette méthode, y compris le dossier auteur Bergson qui est distinct de l’œuvre-étalon. L’étalon est préservé ; seuls d’éventuels défauts constatés justifient sa modification. Guattari demeure une priorité philosophique comme coauteur ; son nouveau dossier doit respecter le même étalon dès sa création.
+
+Source de la méthode : rapport DA APP revu (28 décembre 2026), en particulier la demande de ne pas réduire ou modifier la pédagogie textuelle déjà acquise, mais de réorganiser la pédagogie du parcours, la sobriété et la DA fonctionnelle.
+
+### Critères de conformité par dossier
+- Entrée sobre, problème directeur et légende de lecture adaptés à l'œuvre ou la pensée, une action principale et accès secondaires discrets.
+- Carte-mère synoptique fidèle aux opérations et transitions ; fil de lecture suivi distinct des compléments ; aucune répétition d'architecture sans nécessité.
+- Sommaire et progression toujours accessibles, fil d'Ariane, retour au passage d'origine et mémoire de position.
+- Chapitres : accès aux volets au début du chapitre, fermeture locale, ouverture sans saut aveugle ; renvois explicites et réversibles.
+- Glossaire : premier sens local pertinent, liens non envahissants, retour au texte ; distinguer dossier d'un concept et recherche d'une définition.
+- Sources, concordances, confrontations et ateliers facultatifs discernables du fil principal. Préserver toutes les annexes, distinctions et tableaux.
+- Tables : fiches empilées par défaut sur téléphone, vue comparative accessible ; pas de réduction arbitraire de police ni de mots fragmentés. Vérifier portrait/paysage et ordinateur.
+- Direction artistique calme : hiérarchie des actions, respiration, contraste entre liste et dossier, moins de cadres imbriqués. Aucun changement de texte de qualité pour résoudre un problème d'interface.
+- Contrôler chaque dossier dans le lecteur réel (entrée, carte, progression, volets, définitions, retours, largeur et conservation du contenu). Statut DA APP distinct des statuts rédactionnel, documentaire, technique et publication.
+
+### Nouvel ordre des chantiers
+1. Guattari : pensée autonome + conformité DA APP dès ce chantier.
+2. Généralisation de l'étalon Bergsonisme aux œuvres et auteurs essentiels, en lots philosophiques et par réutilisation des composants validés ; vérifier réellement les 22 autres œuvres et les 7 auteurs essentiels, sans assimiler adaptation du lecteur à certification individuelle.
+3. Dossiers majeurs et secondaires : reprendre les lacunes éditoriales et appliquer une navigation proportionnée au contenu ; ne pas alourdir une notice courte suffisante.
+4. Sept interludes, glossaire, concepts, parcours et rhizome : vérifier les interfaces et la continuité d’orientation sans réécrire systématiquement les 20 parcours achevés.
+5. Validation finale des six dimensions et publication, avec inventaire des dossiers effectivement conformes. Aucune clôture générale avant cette passe DA APP.
