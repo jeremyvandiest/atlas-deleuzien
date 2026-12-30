@@ -50,6 +50,21 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
   await page.waitForFunction(()=>location.hash==='#/author-nietzsche'&&document.querySelector('#a0-nietzsche-corpus-registre')?.open);
   const register=page.locator('#a0-nietzsche-corpus-registre');
   assert.equal(await register.locator('tbody tr').count(),13);
+  const readings=page.locator('#a0-nt60-interpretations');
+  assert.equal(await readings.evaluate(el=>el.tagName),'DIV');
+  assert.equal(await readings.evaluate(el=>!!el.closest('details')),false);
+  assert.equal(await readings.locator('[data-a0-np-dest]').count(),3);
+  assert.equal(await page.locator('#a0-np-author-reading [data-a0-np-dest="work-nietzsche"]').count(),1);
+  assert.equal(await page.locator('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche"]').count(),0);
+  for(const id of ['work-nietzsche','work-klossowski','work-royaumont']){
+   await page.goto(BASE+'#/author-nietzsche');
+   const reading=readings.locator('[data-a0-np-dest="'+id+'"]');
+   await reading.waitFor({state:'visible'});
+   await reading.click();
+   await page.locator('#a0-dialog [data-a0-confirm-route="'+id+'"]').click();
+   await page.waitForFunction(r=>location.hash==='#/'+r&&document.querySelector('.a0-app')?.dataset.a0Route===r,id);
+  }
+  console.log(kind,'3/3 lectures directes de Nietzsche, sans redondance ni volet dépliable');
   for(const id of originals){
    await page.goto(BASE+'#/author-nietzsche');
    await register.waitFor({state:'attached'});
