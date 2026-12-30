@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.36',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.37',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.36'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.37'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.36'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.37'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -1237,11 +1237,29 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await kantMap.evaluate(n=>n.open),true);
   await page.locator('#a0-kant-deep-deduction [data-a0-kant-focus="a0-kant-author-objet"]').click();
   await page.locator('#a0-dialog [data-a0-confirm-target="a0-kant-author-objet"]').click();await page.waitForFunction(()=>location.hash==='#/author-kant'&&!!document.getElementById('a0-kant-author-objet'));
+  // Nietzsche: maintain the different logics of the typology and the chapter order.
+  await page.evaluate(()=>go('author-nietzsche'));await page.locator('#a0-np-author-reading').waitFor();
+  assert.equal(await page.locator('[data-np-reading]').count(),7);
+  await page.locator('#a0-np-author-forces [data-a0-np-focus="a0-np-deep-corps"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-np-deep-corps"]').click();
+  await page.waitForFunction(()=>location.hash==='#/work-nietzsche'&&document.getElementById('a0-np-work-depth-two')?.open);
+  assert.equal(await page.locator('[data-np-reading]').count(),6);assert.equal(await page.locator('[data-np-theme]').count(),21);assert.equal(await page.locator('[data-np-reference]').count(),75);
+  await page.locator('#a0-np-deep-corps [data-a0-local-term="Force"]').click();assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Nietzsche et la philosophie/i);await page.locator('#a0-dialog [data-a0-close-dialog]').click();
+  const npMap=page.locator('#a0-map-shell');if(!(await npMap.evaluate(d=>d.open)))await npMap.locator(':scope > summary').click();
+  assert.equal(await npMap.locator('[data-a1-lock-cell]').count(),28);
+  for(const [width,height] of [[320,844],[390,844],[844,390]]){await page.setViewportSize({width,height});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2))}
+  await page.setViewportSize({width:1280,height:900});
+  await npMap.locator('[data-a1-lock-cell="5-0"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-np-deep-douleur"]').click();
+  assert.equal(await page.locator('#a0-np-work-depth-four').evaluate(n=>n.open),true);
+  await page.locator('.a0-returnbar button').click();assert.equal(await page.locator('#a0-np-work-depth-four').evaluate(n=>n.open),false);assert.equal(await npMap.evaluate(n=>n.open),true);
+  await npMap.locator('[data-a0-course-target="a0-np-work-five"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-np-work-five"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-np-work-five');await page.locator('.a0-returnbar button').click();
+  await page.locator('#a0-np-deep-corps [data-a0-np-focus="a0-np-author-forces"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-np-author-forces"]').click();
+  await page.waitForFunction(()=>location.hash==='#/author-nietzsche'&&!!document.getElementById('a0-np-author-forces'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.36'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.37'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
