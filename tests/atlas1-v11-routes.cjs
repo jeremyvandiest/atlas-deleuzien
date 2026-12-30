@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.68');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.69');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -105,6 +105,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Royaumont source anchors '+lost.join(','));
     if(s.querySelectorAll('[data-roy-stage]').length!==5||s.querySelectorAll('[data-roy-unit]').length!==24||s.querySelectorAll('[data-roy-discussion]').length!==8||s.querySelectorAll('[data-roy-crossing]').length!==5)issues.push('Royaumont structure');
     if(s.querySelectorAll('table').length!==139)issues.push('Royaumont preserved tables');
+    if(s.querySelectorAll('[data-roy69-reading]').length!==24||s.querySelectorAll('[data-roy69-reading] > p').length!==61||s.querySelectorAll('[data-roy69-crossing]').length!==5||s.querySelectorAll('[data-roy-unit] [data-a0-context-regime="Cahiers de Royaumont — Nietzsche"]').length!==74||s.querySelectorAll('[data-roy-crossing] [data-a0-course-target]').length!==20)issues.push('Royaumont DA APP continuous readings and comparisons');
     for(let i=1;i<=24;i++){const old=src.content.querySelector('#a1-roy-depth-'+i),next=s.querySelector('#a1-roy-depth-'+i),unit=s.querySelector('#a0-roy-unit-'+i);if(!old||!next||!unit?.contains(next)||next.closest('details')?.open||old.querySelectorAll('table').length!==next.querySelectorAll('table').length||[...old.querySelectorAll('table')].some((t,j)=>normalize(t)!==normalize(next.querySelectorAll('table')[j])))issues.push('Royaumont retained unit '+i);if(!unit?.querySelector('[data-a0-context-regime="Cahiers de Royaumont — Nietzsche"]'))issues.push('Royaumont local gloss '+i)}
     const mapLinks=[...s.querySelectorAll('#a0-map-shell [data-a0-course-target]')];if(mapLinks.length!==29||mapLinks.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Royaumont map links '+mapLinks.length);
     if(s.querySelectorAll('[data-roy-unit] [data-a0-np-dest]').length!==9)issues.push('Royaumont reciprocal links');
