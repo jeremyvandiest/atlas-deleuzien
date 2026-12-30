@@ -1,0 +1,19 @@
+# Atlas 1 V11.42 — Considérations inactuelles (corpus Nietzsche 2/13)
+
+## Architecture et sources
+Quatre essais publiés du vivant de Nietzsche : 12, 10, 8 et 11 sections, plus la préface du deuxième. Ne pas produire un traité homogène : la polémique sur Strauss, l'analyse des fonctions de l'histoire, l'exemplarité éducative et la création wagnérienne sont des opérations distinctes qui se répondent. Titres des unités éditoriaux ; renvois aux numéros du texte original. Les 41 sections ont été repérées et consultées, avec vérifications d'arguments ciblées (non collation exhaustive).
+
+- I. David Strauss, sectateur et écrivain, 1873. Henri Albert, Mercure de France, t. I, 1907, https://fr.wikisource.org/wiki/David_Strauss,_sectateur_et_%C3%A9crivain . La note du traducteur signale la suppression de spécimens de langue du §12 ; leur nature et des exemples de problèmes syntaxiques et d'images ont été contrôlés dans l'allemand : https://www.nietzschesource.org/eKGWB/DS (section 12).
+- II. De l'utilité et de l'inconvénient des études historiques pour la vie, 1874. Henri Albert, même tome, https://fr.wikisource.org/wiki/De_l%E2%80%99utilit%C3%A9_et_de_l%E2%80%99inconv%C3%A9nient_des_%C3%A9tudes_historiques_pour_la_vie . Préface et dix sections.
+- III. Schopenhauer éducateur, 1874. Henri Albert, t. II, 1922, https://fr.wikisource.org/wiki/Schopenhauer_%C3%A9ducateur . OCR dégradé dans certains passages, confrontation avec l'allemand (eKGWB) https://www.nietzschesource.org/eKGWB/SE-6 (texte, sections 1–8), notamment les trois dangers existentiels, les trois images de l'homme, les quatre intérêts de la culture.
+- IV. Richard Wagner à Bayreuth, 1876. Édition numérique Albert incomplète ; traduction contemporaine intégrale de Marie Baumgartner, Ernest Schmeitzner, 1877, p. 1–197, https://fr.wikisource.org/wiki/Richard_Wagner_%C3%A0_Bayreuth_(trad._Baumgartner) . Lecture des onze sections.
+- Annexe : ne pas traiter les réflexions sur Wagner et notes pour Le Cas Wagner, qui sont posthumes. Registre 13 ensembles inchangé ; ni fragments, ni Ecce Homo, ni manuscrits inédits dans le programme.
+
+## Méthode personnalisée
+- Dossier autonome dans Œuvres et ouverture depuis le corpus Nietzsche : 4 essais et 41 sections, préface, texte suivi (82 paragraphes du corps) et 12 volets d'approfondissement, 10 tableaux, 28 notions locales et 122 occurrences. 46 destinations de carte (4 essais, 41 sections et préface). Aucun atelier forcé.
+- L'analyse de Strauss combine critique du passage du succès à la valeur, critique de la nouvelle foi et examen de la composition de ses phrases. Distinguer une critique épistémique et une polémique située.
+- II : la force plastique explique le rapport au passé, trois usages distincts et leurs dégénérescences, cinq effets de la saturation savante, objectivité et justice, critiques de la téléologie, non-historique/supra-historique.
+- III : l'exemplaire n'impose pas une identité ; distinguer risques, images de l'homme, intérêts sociaux et institutionnels, autonomie du philosophe. L'idéal du génie est historiquement hiérarchisant, ne fonde aucune mesure de la dignité.
+- IV : situer l'hommage de 1876 ; ne pas lui attribuer les analyses ultérieures du Cas Wagner. Distinguer événement, réception, institutions et composition dramatique. Ne reproduire aucune musique ou texte des œuvres de Wagner.
+- Sept confrontations réciproques : Nietzsche auteur, Nietzsche et la philosophie, La Naissance de la tragédie, Histoire/devenir, Klossowski, Art/sensation, Royaumont. Routes existantes conservées ; pas d'ajout artificiel d'interludes ni de prétention à une reconstruction exhaustive du rhizome. La charte DA APP et l'étalon restent inchangés.
+- Contrôles de structure, nombre et ordre des sections, lecture de la carte, glossaire contextualisé, retour au passage, navigation en portrait/paysage et réciprocité ajoutés aux tests. Les résultats techniques ne constituent pas une validation éditoriale qualitative.
