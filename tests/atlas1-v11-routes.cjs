@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.34');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.35');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -44,6 +44,17 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-hume-reading]').length!==(route==='author-hume'?5:7))issues.push('Hume reading stages');
     if(s.querySelectorAll('[data-hume-historic]').length<20)issues.push('Hume historic apparatus');
     if(route==='work-es'&&(s.querySelectorAll('#a1-lock-work-es .a1matrix-cols-6 tbody tr').length!==14||s.querySelectorAll('#a1-lock-work-es .a1matrix-cols-2 tbody tr').length!==2))issues.push('Hume LOCK rows');
+    if(route==='work-es'){
+     if(s.querySelectorAll('[data-hume-deep]').length!==14||s.querySelectorAll('[data-hume-depth-chapter]').length!==7||s.querySelectorAll('[data-hume-deep] .a0-depth-comment p').length!==28)issues.push('Hume complementary reading');
+     if(s.querySelectorAll('[data-hume-deep] [data-a0-context-regime="Empirisme et subjectivité"]').length!==46)issues.push('Hume local gloss');
+     const normalize=q=>q?.textContent.replace(/\s+/g,' ').trim();
+     for(let i=1;i<=14;i++){
+      const before=src.content.querySelector('#a1-es-moment-'+i),after=s.querySelector('#a1-es-moment-'+i),archive=s.querySelector('[data-hume-archive-moment="'+i+'"]');
+      if(!after?.matches('[data-hume-deep]')||!after.closest('[data-hume-depth-chapter]')||!archive||normalize(before?.querySelector('.meta'))!==normalize(archive.querySelector('.meta'))||normalize(before?.querySelector('.explain'))!==normalize(archive.querySelector('.explain'))||normalize(before?.querySelector('[data-a1-hume-moment]'))!==normalize(archive.querySelector('[data-a1-hume-moment]')))issues.push('Hume retained moment '+i);
+     }
+     if(s.querySelectorAll('[data-hume-deep] [data-a0-hume-dest="author-hume"][data-a0-hume-focus]').length!==5)issues.push('Hume reciprocity work');
+    }else if(s.querySelectorAll('[data-hume-reading] [data-a0-hume-dest="work-es"][data-a0-hume-focus]').length!==5)issues.push('Hume reciprocity author');
+
    }
    if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==11+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    if(route==='author-peirce'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Peirce source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==13+src.content.querySelectorAll('table').length)issues.push('Peirce table count');const rows=[...s.querySelectorAll('#a0-peirce-deep-classes tbody th')].map(n=>n.textContent.trim());const expected=[];for(let a=1;a<=3;a++)for(let b=1;b<=a;b++)for(let c=1;c<=b;c++)expected.push(''+a+b+c);if(rows.join(',')!==expected.join(','))issues.push('Peirce class constraints '+rows.join(','));const lateRows=[...(s.querySelectorAll('#a0-peirce-deep-late-classes table')[1]?.querySelectorAll('tbody th')||[])].map(n=>n.textContent.trim());const expectedLate=[];const count=(prefix,last)=>{if(prefix.length===6){expectedLate.push(prefix);return}for(let i=1;i<=last;i++)count(prefix+i,i)};count('',3);if(lateRows.join(',')!==expectedLate.join(',')||lateRows.length!==28)issues.push('Peirce late class constraints '+lateRows.join(','));if(s.querySelectorAll('#a0-peirce-chapters [data-a0-course-target]').length!==11)issues.push('Peirce course count');}
