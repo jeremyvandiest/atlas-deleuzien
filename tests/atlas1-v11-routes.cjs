@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.67');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.68');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -118,7 +118,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(route==='work-klossowski'){
     const pages=[9,17,37,89,113,139,177,251,285,301,357];
     const chapters=[...s.querySelectorAll('[data-kl-chapter]')];if(chapters.length!==11||chapters.some((n,i)=>!n.querySelector('.a0-source-ref')?.textContent.endsWith('p. '+pages[i])))issues.push('Klossowski structure and pagination');
-    if(s.querySelectorAll('[data-kl-depth]').length!==8||s.querySelectorAll('table').length!==7||s.querySelectorAll('[data-kl-chapter] [data-a0-context-regime="Nietzsche et le cercle vicieux"]').length!==47)issues.push('Klossowski commentary and contextual glossary');
+    if(s.querySelectorAll('[data-kl-depth]').length!==8||s.querySelectorAll('table').length!==9||s.querySelectorAll('[data-kl-chapter] [data-a0-context-regime="Nietzsche et le cercle vicieux"]').length!==47)issues.push('Klossowski commentary and contextual glossary');
+    const local=[...s.querySelectorAll('[data-kl68-table] [data-a0-course-target]')];if(s.querySelectorAll('[data-kl68-reading]').length!==11||s.querySelectorAll('[data-kl68-reading] > p').length!==37||s.querySelectorAll('[data-kl68-table]').length!==2||local.length!==6||local.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Klossowski DA APP continuous reading');
     const links=[...s.querySelectorAll('#a0-kl-map [data-a0-course-target]')];if(links.length!==11||links.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Klossowski map destinations');
     if(s.querySelectorAll('[data-kl-chapter] [data-a0-np-dest]').length!==21||s.querySelectorAll('[data-kl-depth][open]').length)issues.push('Klossowski cross references and depth');
    }
