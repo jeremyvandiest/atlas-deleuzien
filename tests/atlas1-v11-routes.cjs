@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.61');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.62');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -182,11 +182,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-aurore"]'))issues.push('Aurore corpus access');
    for(const [routeName,anchor,focus] of [['author-nietzsche','a0-np-author-style',423],['work-nietzsche','a0-np-deep-critique',97],['author-spinoza','a0-af-x-spinoza',26],['route-law','a0-lo-map',105],['route-ethics-evaluation-judgment','a0-et-map',9],['route-subject','a0-su-map',114],['route-desire-production','a0-de-map',179],['route-capital-control','a0-ca-map',173],['route-history-becoming','a0-hi-map',534]])if(route===routeName&&!s.querySelector('#'+anchor+' [data-a0-np-dest="work-nietzsche-aurore"][data-a0-np-focus="a0-nt-au-unit-'+focus+'"]'))issues.push('Aurore reverse link '+anchor);
+   if(['work-nietzsche-gai','work-nietzsche-zarathoustra'].includes(route)){
+    const gs=route==='work-nietzsche-gai',read=[...s.querySelectorAll('[data-nt62-reading]')],folds=[...s.querySelectorAll('[data-nt62-reference]')],units=gs?'[data-nt-gs-unit],[data-nt-gs-preface],[data-nt-gs-poem]':'[data-nt-za-unit]';
+    if(read.length!==(gs?8:28)||folds.length!==read.length||read.some(n=>n.querySelectorAll('p').length!==(gs?3:2)||n.closest('details')||n.querySelectorAll('[data-a0-context-regime]').length!==2)||folds.some(n=>n.open||!n.querySelector(':scope > summary')||!n.querySelector(':scope > [data-a0-close]'))||folds.reduce((sum,n)=>sum+n.querySelectorAll(units).length,0)!==(gs?44:172))issues.push('Gai savoir and Zarathoustra continuous, genre-sensitive reading; preserved commentary');
+   }
    if(route==='work-nietzsche-gai'){
     const units=[...s.querySelectorAll('[data-nt-gs-unit]')],bounds=units.map(n=>[+n.dataset.ntGsFrom,+n.dataset.ntGsTo]);const books=[...s.querySelectorAll('[data-nt-gs-book]')],bookBounds=books.map(n=>{const children=[...n.querySelectorAll('[data-nt-gs-unit]')];return [+children[0].dataset.ntGsFrom,+children.at(-1).dataset.ntGsTo]});
     if(units.length!==31||bounds[0]?.[0]!==1||bounds.at(-1)?.[1]!==383||bounds.some(([a,b],i)=>b<a||(i&&a!==bounds[i-1][1]+1))||JSON.stringify(bookBounds)!==JSON.stringify([[1,56],[57,107],[108,275],[276,342],[343,383]])||units.some(n=>n.querySelectorAll('.a0-course-body p').length!==2))issues.push('Gai savoir continuous original order');
     const buttons=[...s.querySelectorAll('#a0-nt-gs-map [data-a0-course-target]')];
-    if(buttons.length!==39||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-gs-depth]').length!==15||s.querySelectorAll('[data-nt-gs-depth][open]').length||s.querySelectorAll('[data-nt-gs-preface]').length!==4||s.querySelectorAll('[data-nt-gs-poem]').length!==9||s.querySelectorAll('table').length!==16||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Le Gai savoir"]').length!==93||s.querySelectorAll('[data-nt-gs-unit] [data-a0-np-dest]').length!==26||s.querySelectorAll('[data-nt-gs-book] > .a0-unit-source a').length!==5)issues.push('Gai savoir map, depth, glossary and links');
+    if(buttons.length!==39||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-gs-depth]').length!==15||s.querySelectorAll('[data-nt-gs-depth][open]').length||s.querySelectorAll('[data-nt-gs-preface]').length!==4||s.querySelectorAll('[data-nt-gs-poem]').length!==9||s.querySelectorAll('table').length!==16||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Le Gai savoir"]').length!==109||s.querySelectorAll('[data-nt-gs-unit] [data-a0-np-dest]').length!==26||s.querySelectorAll('[data-nt-gs-book] > .a0-unit-source a').length!==5)issues.push('Gai savoir map, depth, glossary and links');
     if(s.querySelectorAll('details > summary .auto-term-link').length)issues.push('Gai savoir nested glossary control');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-gai"]'))issues.push('Gai savoir corpus access');
@@ -201,7 +205,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(JSON.stringify(sectionsIV)!==JSON.stringify(expectedIV))issues.push('Zarathoustra IV original numbered sections');
     if(s.querySelectorAll('#a0-nt-za-synthesis table').length!==2||s.querySelector('#a0-nt-za-synthesis table')?.querySelectorAll('tbody tr').length!==8)issues.push('Zarathoustra whole-work synthesis and eight figures');
     const buttons=[...s.querySelectorAll('#a0-nt-za-map [data-a0-course-target]')];
-    if(buttons.length!==205||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-za-depth]').length!==61||s.querySelectorAll('[data-nt-za-depth][open]').length||s.querySelectorAll('table').length!==68||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Ainsi parlait Zarathoustra"]').length!==516||s.querySelectorAll('[data-nt-za-unit] [data-a0-np-dest]').length!==71)issues.push('Zarathoustra map, depth, glossary and links');
+    if(buttons.length!==205||buttons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-nt-za-depth]').length!==61||s.querySelectorAll('[data-nt-za-depth][open]').length||s.querySelectorAll('table').length!==68||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Ainsi parlait Zarathoustra"]').length!==572||s.querySelectorAll('[data-nt-za-unit] [data-a0-np-dest]').length!==71)issues.push('Zarathoustra map, depth, glossary and links');
     if(s.querySelectorAll('details > summary .auto-term-link').length)issues.push('Zarathoustra nested glossary control');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-zarathoustra"]'))issues.push('Zarathoustra corpus access');

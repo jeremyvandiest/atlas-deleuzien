@@ -2591,7 +2591,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-nietzsche-gai','work-nietzsche-zarathoustra','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -12846,6 +12846,403 @@ function installNietzscheAphorismes(c,r){
  if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-humain'?'Suivez le problème propre à chaque chapitre du premier volume, puis les mouvements de lecture proposés pour les deux recueils du second. Les volets permettent d’ouvrir les commentaires numérotés et leurs approfondissements, ou de les rejoindre directement depuis les cartes. Les dialogues, poèmes et préfaces gardent leur place distincte.':'La lecture traverse les cinq livres, chacun selon son propre problème. Sous chaque développement continu, le commentaire suivi permet de retrouver les aphorismes, les approfondissements et les raccords. La carte et l’index donnent également accès aux plages numérotées sans devoir tout dérouler.';intro.append(p)}
 }
 
+const nt62Readings=[
+ [
+  "gs",
+  "preface",
+  [
+   "Grande santé",
+   "Expérience"
+  ],
+  "La préface de 1887 ne se contente pas d’annoncer un programme : elle relit les conditions dans lesquelles le livre de 1882 est devenu possible. Une pensée peut porter la marque d’une souffrance, d’une fatigue ou d’une guérison sans que sa validité philosophique se réduise au diagnostic de son auteur. Le problème est de savoir comment un changement dans notre manière de vivre modifie les questions que nous sommes capables de poser.",
+  "La convalescence ouvre une relation particulière à la connaissance. Une expérience douloureuse peut défaire des attentes que le penseur croyait nécessaires ; le retour de forces nouvelles ne restaure pas automatiquement l’ancien monde. Nietzsche donne à cette transformation un caractère expérimental : varier les perspectives, éprouver des interprétations, revenir autrement vers les choses les plus familières.",
+  "La gaieté de la pensée se comprend à partir de cette capacité à ne pas rester prisonnier d’une seule manière de sentir et de juger. Il faut toutefois distinguer la mise en scène philosophique de la santé des prescriptions médicales ; Nietzsche ne fournit pas un régime universel. Le prologue en vers donne immédiatement une forme à la mobilité dont cette préface a dégagé les conditions."
+ ],
+ [
+  "gs",
+  "prologue",
+  [
+   "Rythme",
+   "Apparence"
+  ],
+  "Pourquoi ouvrir un livre de philosophie par des poèmes brefs, des plaisanteries et des changements de ton ? Une pensée habituée à reconnaître la vérité à la gravité de celui qui parle doit d’abord apprendre à écouter autrement. Une forme comique peut rendre visible une prétention, déplacer une évaluation ou retourner contre lui-même le sérieux d’un jugement, sans pour autant constituer à elle seule une preuve.",
+  "Les soixante-trois poèmes du prologue multiplient les gestes de goût, de parole, de distance et de métamorphose. Leur juxtaposition n’est pas un catalogue de thèses. Il faut entendre les écarts entre les voix et entre ce que la forme produit et la proposition qu’elle semble énoncer. La légèreté éprouve ici les dispositions affectives du lecteur ; elle ne lui demande pas de bannir toute difficulté.",
+  "Cette entrée poétique prépare les analyses du livre I : avant de demander ce qu’une valeur affirme, examinons le type de vie auquel elle est liée, la situation dans laquelle elle agit et ce qu’elle rend possible. L’apparence cesse ainsi d’être seulement l’obstacle qu’il faudrait éliminer pour accéder à la vérité."
+ ],
+ [
+  "gs",
+  "1",
+  [
+   "Valeur",
+   "Instinct"
+  ],
+  "La première série d’aphorismes demande comment les conduites humaines, y compris celles que l’on condamne, participent à des transformations de la vie collective. Le §1 ébranle une histoire morale qui n’accorderait une fonction positive qu’aux comportements approuvés. Cette interrogation n’équivaut pas à justifier tout ce qui arrive au nom de la conservation de l’espèce ; elle rend insuffisante la distinction immédiate entre valeur déclarée et effets réels.",
+  "Le regard se déplace ensuite vers les forces qui composent le sujet. Le §7 esquisse un travail de connaissance de nos dispositions dont les conditions restent largement à construire. Les réflexions sur la distance, le prestige, le désintéressement et le remords permettent d’observer que la manière dont un acte est évalué dépend d’un milieu et de ses attentes autant que de sa description extérieure.",
+  "Enfin, le livre met en jeu les situations dans lesquelles le jugement devient révisable : la disponibilité du temps, les différences de goût et la conscience du rôle des apparences. Comprendre que nos habitudes intellectuelles ont été formées ne suffit pas à en créer d’autres. Il devient nécessaire d’examiner l’art et la manière dont il transforme notre accès sensible aux choses."
+ ],
+ [
+  "gs",
+  "2",
+  [
+   "Art",
+   "Création"
+  ],
+  "Le livre II examine la puissance d’une forme à faire apparaître quelque chose autrement. Le §57 interroge la possibilité de saisir les choses à distance de nos manières de percevoir et de nommer. Le §58 suggère que des interprétations initialement arbitraires peuvent devenir effectives dans le monde humain, parce qu’elles s’incorporent dans des conduites. Modifier les évaluations exige donc davantage que déclarer leurs origines contingentes.",
+  "Cette question n’est pas réservée aux œuvres consacrées comme artistiques. Nous apprenons des rôles et des manières de nous présenter, construisons des relations et subissons les attentes de ceux qui nous regardent. Nietzsche traverse ces problèmes, parfois au moyen de portraits de femmes et d’hommes qui comportent des généralisations historiquement situées : distinguer la composition d’une relation du préjugé qui accompagne sa description demeure indispensable.",
+  "L’écriture, la musique et la poésie rendent particulièrement visible l'écart entre une intention, les moyens qu’elle mobilise et les effets qu’elle obtient. Le §107 donne à l’art une fonction importante dans une existence qui a découvert la fragilité de ses illusions. L’art ne prouve pas une vérité du monde, mais il peut rendre vivable et féconde une connaissance qui ne possède plus de garantie métaphysique. Le livre III affronte cette perte de garantie directement."
+ ],
+ [
+  "gs",
+  "3",
+  [
+   "Mort de Dieu",
+   "Événement"
+  ],
+  "Le début du livre III met en cause les habitudes par lesquelles nous projetons sur la nature les catégories de l’action humaine. Il faut distinguer l’ordre que nos connaissances parviennent à construire d’une intention du monde dont cet ordre serait l’expression. Cette exigence s’étend aux origines de la logique et aux jugements qui ont acquis leur autorité à travers des formes de vie, sans ramener toute connaissance à une opinion arbitraire.",
+  "Au §125, l’insensé annonce la mort de Dieu à ceux qui ne croient déjà plus en lui. Leur rire et leur incapacité à comprendre l’annonce donnent à l’événement sa profondeur : abandonner consciemment une croyance et transformer tout ce qui dépendait d’elle ne sont pas la même opération. Le personnage est en avance sur la reconnaissance de ce qui arrive ; l’événement ne se réduit donc pas à un énoncé d’athéisme.",
+  "La suite du livre explore les survivances de cette ancienne manière de juger dans la conscience, les mœurs, les pratiques du savoir et les rapports sociaux. Il ne faut pas attendre une fondation immédiatement substituable à la précédente. La critique de la causalité anthropomorphique, des sanctions morales et des modèles d’autorité prépare une question affirmative : comment engager son existence lorsque les valeurs qu’elle doit inventer ne sont plus garanties d’avance ?"
+ ],
+ [
+  "gs",
+  "4",
+  [
+   "Amor fati",
+   "Éternel retour"
+  ],
+  "Le livre IV commence par une orientation nouvelle : au §276, l’amor fati ne demande pas que le sujet attribue à tout événement une intention heureuse. Il met à l’épreuve la possibilité de transformer le rapport à ce qui arrive, sans faire d’un autre monde la condition de l’affirmation de celui-ci. Les observations sur le style et les contraintes de l’existence montrent que cette tâche porte également sur les dispositions et les pratiques dont nous sommes capables.",
+  "Les aphorismes suivants font de la connaissance un problème vécu : des rencontres, des limites, des manières d’ordonner nos forces peuvent augmenter ou diminuer notre capacité à expérimenter. Donner un style à son existence (§290) ne consiste pas simplement à exprimer un moi déjà constitué ; c’est travailler avec des matériaux, des résistances et des rapports qui nous échappent en partie. Cette élaboration rend plus précise la question de l’affirmation.",
+  "Le §341 la place sous une forme hypothétique : le démon annonce le retour de cette vie, jusque dans ses moindres détails, et demande quelle transformation ce poids exercerait sur celui qui l’entend. La question n’est pas encore une preuve cosmologique. Le §342 donne à cette épreuve un autre registre, en faisant entrer Zarathoustra dans le livre. Distinguer ces deux formes est décisif pour lire ensuite le récit, et distinguer le texte des interprétations de Deleuze et de Klossowski."
+ ],
+ [
+  "gs",
+  "5",
+  [
+   "Volonté de vérité",
+   "Grande santé"
+  ],
+  "Ajouté en 1887, le cinquième livre reprend l’événement du §125 depuis un autre moment. Au §343, la disparition du fondement religieux est une ouverture dont les conséquences sont encore difficiles à mesurer. La question de la valeur de la vérité (§344) rend possible un examen du savoir lui-même : pourquoi accordons-nous à la vérité une priorité inconditionnelle, y compris lorsqu’elle défait des valeurs auxquelles nous sommes attachés ?",
+  "Les analyses de la conscience communicable (§354), du pessimisme et des formes de vie intellectuelles montrent que les pratiques de connaissance ont des conditions affectives, historiques et sociales. Nietzsche n’en conclut pas simplement que toute proposition se vaut : le travail de comparaison et de justification demeure, mais doit reconnaître ses propres conditions. La confrontation avec l’art romantique (§370) distingue notamment des créations dont les fonctions affectives ne coïncident pas.",
+  "Le §382 donne à la grande santé une forme dynamique, faite de passages, de pertes, de réacquisitions et d'expérimentations plutôt que d’une possession définitivement assurée. Le dernier livre ne résout pas la tension entre connaissance et affirmation en proclamant une harmonie obligatoire. Il ouvre la possibilité d’un autre type de pensée dont l’appendice poétique prolonge l’expérience, par ses tensions de voix et de rythme."
+ ],
+ [
+  "gs",
+  "chants",
+  [
+   "Style",
+   "Rythme"
+  ],
+  "L’appendice de 1887 ne répète pas simplement le prologue. Après le cinquième livre, les chants modifient encore la relation entre savoir et parole. La voix qui chante peut se déplacer, prendre distance avec son propre sérieux, revenir vers l’expérience de la solitude et du désir. La forme autorise des changements de perspective qui ne s’expriment pas de la même façon dans une proposition argumentée.",
+  "Le plaisir du jeu ne fait pas disparaître les tensions entre vérités, attaches et métamorphoses. Lire ces chants exige donc de ne pas attribuer automatiquement chaque parole à l’auteur comme si elle était un principe abstrait. Les motifs et les transformations du ton agissent sur les conditions de l’écoute ; ils peuvent éprouver ce que les aphorismes ont interrogé.",
+  "La distinction entre le noyau de 1882 et la réédition de 1887 reste essentielle : dans le livre achevé, les poèmes encadrent des moments historiques différents de la recherche. Le lien avec Zarathoustra concerne cette invention des formes et des voix autant que les thèmes communs. Il ne fait pas du récit qui suit l’illustration littéraire d’un enseignement déjà fixé."
+ ],
+ [
+  "za",
+  "prologue",
+  [
+   "Surhumain",
+   "Compagnon"
+  ],
+  "Le récit commence par une descente, non par la présentation d’un système. Zarathoustra quitte une solitude dans laquelle sa sagesse est devenue abondante et découvre que le passage vers les hommes ne lui est nullement garanti. Le saint de la forêt et la foule de la place publique ne sont pas deux objections abstraites : ils incarnent des rapports différents à la valeur de l’existence. L’annonce du surhumain rencontre la préférence de la foule pour le dernier homme ; la chute du funambule ramène la parole à une rencontre singulière et mortelle.",
+  "Après avoir accompagné le mourant, Zarathoustra change la destination de son enseignement. Le problème de la transmission se précise : il ne veut plus posséder des adeptes, mais rencontrer ceux qui puissent créer avec lui. La traversée du prologue ne transforme donc pas immédiatement la foule en communauté idéale ; elle produit une transformation du personnage lui-même, qui doit apprendre à parler autrement."
+ ],
+ [
+  "za",
+  "formation",
+  [
+   "Métamorphose",
+   "Corps"
+  ],
+  "Les trois métamorphoses donnent d’abord une forme concrète à la transformation de la valeur. Le chameau reçoit et porte des exigences ; le lion parvient à refuser leur autorité ; l’enfant figure une capacité d’inauguration qui ne se confond pas avec le refus. Il ne s’agit pas d’une hiérarchie psychométrique universelle ou d’étapes garanties à tout lecteur, mais de trois opérations que les discours suivants mettent à l’épreuve.",
+  "La critique des chaires de vertu, des arrière-mondes et des contempteurs du corps rend visibles les dispositions qui résistent à cette transformation. Lorsque Zarathoustra décentre le moi au profit du corps, il interroge la multiplicité et l’organisation des forces qui rendent sa pensée possible. Les passions ne sont plus seulement les adversaires de la vertu : elles fournissent aussi des matériaux de transformation. La création ne vient pas d’un sujet pur qui commanderait de l’extérieur son existence."
+ ],
+ [
+  "za",
+  "epreuves",
+  [
+   "Jugement",
+   "Style"
+  ],
+  "Le changement de valeurs n’élimine pas immédiatement les impasses de la conduite. La scène du pâle criminel sépare ce qui arrive, l’interprétation du sujet et le jugement qui vient fixer son identité. Le discours sur lire et écrire pose ensuite le problème de la transmission des forces par le style : une écriture peut viser une modification du lecteur sans devenir un ensemble d’injonctions morales à reproduire.",
+  "Les passages de l’arbre sur la montagne, des prédicateurs de la mort et de la guerre déplacent cette question vers le prix de l’indépendance. L’image du combat appartient à la dramatisation nietzschéenne des conflits entre évaluations ; elle n’autorise pas à considérer la violence réelle comme une preuve de grandeur. Zarathoustra éprouve les difficultés de se transformer sans transformer le renoncement ou la lutte elle-même en valeur suprême."
+ ],
+ [
+  "za",
+  "collectif",
+  [
+   "État",
+   "Relation"
+  ],
+  "En entrant dans les rapports collectifs, le récit différencie plusieurs formes d’autorité. L’État, l’opinion de la place publique et les interprétations morales de la chasteté organisent les manières dont les hommes se reconnaissent et se jugent. Les images polémiques de Zarathoustra ne constituent pas une théorie politique achevée ; elles exposent les risques de l’identification de la valeur à une puissance de reconnaissance institutionnelle.",
+  "Il faut alors comprendre le passage par l’amitié, la pluralité des buts et la critique de l’amour du prochain. Une relation ne devient pas libre parce que chacun s’en déclare indépendant ; elle doit rendre possible la différence de l’autre. En examinant comment les peuples ont créé des évaluations, Zarathoustra nous fait passer de la dénonciation de l’idole à la question de la formation d’autres rapports."
+ ],
+ [
+  "za",
+  "createur",
+  [
+   "Liberté",
+   "Don"
+  ],
+  "L’itinéraire du créateur présente la solitude comme une épreuve, et non comme la garantie d’une valeur supérieure. L’abandon de l’approbation collective peut faire surgir d’autres dépendances : une image de soi, une révolte devenue mécanique ou un besoin de se singulariser. Les discours sur les relations, la morsure, le mariage et la finitude examinent des situations où la puissance de transformation engage aussi l’autre.",
+  "Le chapitre de la vertu qui donne clôt la première partie par une scène de départ. Le don s’éprouve dans la capacité à ne pas retenir celui à qui l’on s’adresse ; le disciple ne devient pas libre en imitant indéfiniment son maître. Le récit prend ainsi une direction paradoxale : transmettre la création exige de renoncer à la certitude que la transmission produira exactement ce que l’on avait voulu."
+ ],
+ [
+  "za",
+  "retour",
+  [
+   "Création",
+   "Transmission"
+  ],
+  "L’enfant au miroir met en scène un risque nouveau : Zarathoustra ne peut pas choisir l’image de lui-même que d’autres produisent. La solitude ne le protège pas contre la transformation de sa parole en doctrine, en objet de haine ou en caricature. Son retour vers les hommes devient nécessaire parce que le rapport entre création et transmission reste ouvert.",
+  "Sur les îles bienheureuses, la création est rapportée au devenir terrestre plutôt qu’à une puissance transcendante qui en déterminerait la forme. Cette réorientation expose la pensée à l’incertitude de ce qu’elle crée : rien ne garantit que l’œuvre créée soit fidèle à son intention initiale. La suite examinera les valeurs qui risquent de reproduire dans les relations les dépendances dont Zarathoustra cherche à s’affranchir."
+ ],
+ [
+  "za",
+  "morale",
+  [
+   "Pitié",
+   "Vengeance"
+  ],
+  "Les discours sur les miséricordieux, les prêtres et les vertueux mettent en question la signification que chacun attribue à ses actes. Un secours peut être effectivement utile et en même temps devenir une occasion d’exercer une supériorité ; une souffrance peut être transformée par une interprétation qui reproduit les conditions de sa condamnation. Il convient de distinguer la critique de ces usages de la compassion d’un rejet indistinct de toute aide.",
+  "Les figures de la canaille, des tarentules et des sages illustres étendent ce diagnostic au dégoût, à la vengeance et à l’approbation publique. Zarathoustra polémique contre les évaluations qui prennent la négation de l’autre pour la preuve de leur justice. Ces attaques, souvent excessives dans leur forme, ne dispensent pas d’examiner les rapports concrets de domination ; elles interrogent le type d’affect par lequel une valeur en vient à réclamer son autorité."
+ ],
+ [
+  "za",
+  "chants",
+  [
+   "Danse",
+   "Dépassement"
+  ],
+  "Au milieu des discours critiques, les chants changent le mode de lecture. Dans le chant de la nuit, donner sans pouvoir recevoir fait apparaître une solitude de l’abondance ; dans le chant de la danse, la vie se dérobe à la tentative de la fixer ; dans celui du tombeau, l’affirmation rencontre la perte. Les voix, rythmes et figures rendent sensibles des épreuves qu’un énoncé doctrinal ne suffirait pas à faire comprendre.",
+  "Le dépassement de soi reprend cette difficulté sur un autre plan : une puissance vivante transforme les formes qu’elle a elle-même constituées. Les hommes sublimes rendent ensuite nécessaire une transformation de la gravité du dépassement lui-même, puisque la puissance peut demeurer prisonnière de son effort à s’affirmer comme puissance. La danse désigne une autre manière de composer avec les forces ; elle n’est pas un simple ornement de cette analyse."
+ ],
+ [
+  "za",
+  "connaissance",
+  [
+   "Perspective",
+   "Poésie"
+  ],
+  "Le pays de la civilisation est traversé par les signes de multiples héritages ; leur accumulation ne constitue pas encore une orientation. De même, la connaissance qui se proclame immaculée peut méconnaître les désirs et les dispositions qui la rendent possible. Zarathoustra met ainsi le savoir à l’épreuve de ses propres moyens, sans que la découverte des conditions de la connaissance justifie l’abandon de tout critère de vérité.",
+  "Les figures du savant et du poète évitent une alternative simpliste entre science et art. Chacun possède des puissances et des risques particuliers ; le poète peut, lui aussi, produire des images séduisantes auxquelles il croit trop vite. La scène des grands événements complique enfin l’idée que l’importance d’une transformation serait mesurable à son éclat public, préparant la crise intime qui clôt la deuxième partie."
+ ],
+ [
+  "za",
+  "temps",
+  [
+   "Rédemption",
+   "Temporalité"
+  ],
+  "Le devin représente une fatigue qui prend le devenir lui-même pour une répétition stérile. À cette lassitude se joint le problème décisif de la rédemption : une volonté capable de transformer l’avenir ne peut pas faire que ce qui a eu lieu n’ait pas eu lieu. Le discours sur la vengeance associe cette impuissance devant l’irréversible à la tentation de condamner le temps et l’existence.",
+  "La transformation ne consiste pas à effacer le passé par un acte de volonté. Zarathoustra doit concevoir un rapport au passé qui ne se réduise ni à une acceptation passive ni à une justification de ce qui a eu lieu. Sa parole se heurte pourtant à une limite : l’heure silencieuse lui demande de dire ce qu’il ne parvient pas encore à dire. La troisième partie donnera à cette difficulté la forme d’une vision et d’une épreuve."
+ ],
+ [
+  "za",
+  "ascension",
+  [
+   "Instant",
+   "Hasard"
+  ],
+  "Le voyageur rencontre la difficulté du sommet et de la descente. Dans la vision, le nain énonce une circularité du temps ; Zarathoustra ne se satisfait pas de cette réponse. La scène du portique où passé et avenir se rencontrent, puis celle du berger qui mord et rejette le serpent avant de rire, déplacent le retour d’une formule générale vers un problème d’affirmation qui engage celui qui la pense.",
+  "La béatitude involontaire et la bénédiction du ciel matinal ne clôturent pas cette énigme par une démonstration. Elles mettent en jeu la disponibilité au bonheur et au hasard sans convertir les événements en moyens d’un ordre providentiel. Il faut conserver cette hétérogénéité des scènes : le discours du nain, l’image du berger et la parole de Zarathoustra ne sont pas trois preuves équivalentes de l’éternel retour."
+ ],
+ [
+  "za",
+  "epreuves3",
+  [
+   "Solitude",
+   "Fatigue"
+  ],
+  "La descente ramène Zarathoustra vers des valeurs qui rapetissent l’existence et vers des habitudes dont il ne suffit pas de se moquer pour les transformer. Les petites maisons, les formes de satisfaction et la parole hivernale rendent perceptibles des contraintes et des protections. Le silence apparaît comme une technique de distance, non comme une vertu qui rendrait toute relation indigne.",
+  "L’imitateur rencontré en chemin et les transfuges montrent deux risques symétriques : adopter le ton de Zarathoustra sans éprouver son problème, ou abandonner l’exigence de liberté quand celle-ci devient fatigante. Le retour chez soi distingue la solitude féconde de l’abandon subi : la relation à autrui doit pouvoir conserver une distance sans tourner à l’isolement comme valeur absolue."
+ ],
+ [
+  "za",
+  "balance",
+  [
+   "Réévaluation des valeurs",
+   "Esprit de lourdeur"
+  ],
+  "Lorsque Zarathoustra reprend les trois maux, il ne substitue pas simplement un signe positif à trois signes négatifs. Chacun des termes exige de déterminer les rapports dans lesquels il agit : une puissance peut s’approprier la vie ou rendre une transformation possible ; l’amour de soi peut prendre des formes qui ne se réduisent pas à la vanité. Réévaluer signifie changer les conditions du jugement et non inverser indistinctement les interdits.",
+  "L’esprit de lourdeur rend cette opération sensible dans les images de la charge, du goût et du mouvement. Celui qui se contente de rejeter l’ancien code peut continuer de mesurer sa liberté par rapport à lui. Apprendre un chemin propre engage une capacité de discernement dont les vieilles et nouvelles tables vont maintenant multiplier les épreuves."
+ ],
+ [
+  "za",
+  "tables1",
+  [
+   "Héritage",
+   "Création"
+  ],
+  "La première série des tables commence dans une situation d’attente : Zarathoustra tient ensemble des tables anciennes, brisées, et de nouvelles tables qui ne sont pas achevées. Il ne se donne donc pas comme législateur ayant déjà résolu toutes les difficultés de la valeur. La transmission du passé, le commandement de soi et la gratitude constituent des problèmes de formation dont les aphorismes dramatisés montrent les tensions.",
+  "Délivrer le passé ne revient pas à prétendre que tout ce qui l’a constitué était bon. Il faut distinguer ce que le passé nous transmet et les évaluations qui veulent en figer définitivement le sens. L’image du dégel donne à cette série son mouvement propre : les anciennes formes d’autorité cessent d’apparaître comme des propriétés nécessaires des choses, et l’enquête s’ouvre sur la possibilité d’autres jugements."
+ ],
+ [
+  "za",
+  "tables2",
+  [
+   "Fatalité",
+   "Loi"
+  ],
+  "Cette deuxième série soumet la réévaluation à des obstacles plus précis : la fatalité, l’interdit sacralisé, le jugement sur les héritages et les portraits de noblesse. Si une valeur tire son autorité de son ancienneté, elle immunise souvent sa propre formation contre l’enquête. Le désaccord avec l’héritage ne permet cependant pas d’effacer les conditions par lesquelles il continue de nous déterminer.",
+  "La critique du monde impur et des évaluations nihilistes refuse de faire de l’absence de pureté un argument suffisant contre l’existence. Les dernières tables de ce mouvement relient l’apprentissage à la création : le savoir des déterminations peut accroître les possibilités de produire et non simplement révéler leur impossibilité. La noblesse du devenir est donc à interpréter dans son contexte, sans justifier par elle une hiérarchie naturelle des personnes."
+ ],
+ [
+  "za",
+  "tables3",
+  [
+   "Terre",
+   "Promesse"
+  ],
+  "L’attention se déplace vers les rapports à la terre, au travail, à la fatigue et à la vulnérabilité. Les valeurs sont mises à l’épreuve dans des situations où les forces se rencontrent, se soutiennent ou s’opposent. Le langage polémique des tables sur les conflits et le travail ne définit pas la légitimité de n’importe quelle domination ; c’est la fonction de ces rapports dans le devenir des évaluations qui reste à examiner.",
+  "Les images de la vérité et de la danse, puis la question de la promesse, donnent une nouvelle portée collective à la création. Il ne suffit pas de proclamer la mobilité lorsqu’il faut s’engager envers quelqu’un ; la possibilité de promettre met en relation un présent, des capacités et un avenir. La transformation des jugements débouche ainsi sur celle des relations où ils acquièrent une efficacité."
+ ],
+ [
+  "za",
+  "tables4",
+  [
+   "Collectif",
+   "Volonté"
+  ],
+  "Les dernières tables traitent la société comme une formation qui pourrait être reprise autrement et questionnent la bonne conscience de ceux qui se disent justes. Le retour de la figure du dernier homme montre que l’abandon d’une ancienne valeur peut ouvrir aussi bien un espace de création qu’un refuge dans la satisfaction minimale. L’image de la navigation exprime cette absence de rive garantie.",
+  "Les dernières injonctions de dureté et la victoire de la volonté ne doivent pas être isolées pour en faire un culte de l’insensibilité. La transformation des valeurs rend difficile le rapport avec ses propres attachements : elle n’équivaut pas à s’autoriser à maltraiter autrui. L’œuvre met maintenant cette exigence à l’épreuve de son personnage lui-même, lorsque celui-ci convoque la pensée du retour et doit en supporter les effets."
+ ],
+ [
+  "za",
+  "conval",
+  [
+   "Éternel retour",
+   "Convalescence"
+  ],
+  "Le convalescent ne parvient pas à porter immédiatement la pensée qu’il a appelée. Le retour de l’homme petit constitue pour lui une épreuve de dégoût : si l’on ne veut le retour que de ce que l’on préfère, qu’affirme-t-on exactement ? Les animaux énoncent le cycle des choses, tandis que la réaction de Zarathoustra rend sensible l’écart entre réciter cette formule et parvenir à l’existence qu’elle exige.",
+  "Les chants qui suivent poursuivent cette transformation dans une autre forme. Désirer, donner une parole à la vie, écouter minuit engagent des variations affectives que le commentaire d’une proposition ne peut remplacer. Le retour n’est pas présenté ici sous la seule forme d’une théorie : la comparaison avec Deleuze ou Klossowski doit partir de cette pluralité des scènes, plutôt que leur attribuer rétrospectivement la même thèse."
+ ],
+ [
+  "za",
+  "sceaux",
+  [
+   "Anneau",
+   "Éternité"
+  ],
+  "Les sept sceaux donnent une forme répétée à ce qui avait été une énigme et une maladie. Chaque variation associe un motif à l’image de l’anneau : tombeaux, mers, jeu des dés, mélanges, navigation ou légèreté. La répétition du refrain n’efface pas ces différences ; elle permet d’entendre une affirmation à travers des conditions et des images successives, et engage le sens même du retour.",
+  "La dernière variation transforme l’éternité en horizon d’une parole chantée. L’affirmation ne se présente plus seulement comme réponse à une objection ; elle met en jeu la façon dont un acte peut porter avec lui la totalité du devenir auquel il est lié. La troisième partie se clôt par cette forme poétique, mais la quatrième rouvrira le problème de sa transmission au contact d’autres figures."
+ ],
+ [
+  "za",
+  "offrande",
+  [
+   "Miel",
+   "Cri de détresse"
+  ],
+  "L’offrande du miel transforme l’abondance de Zarathoustra en appât : la figure devenue solitaire expérimente à nouveau la possibilité d’une rencontre. La générosité n’a pas disparu, mais le désir d’attirer des compagnons pose aussi le problème de la séduction et de la sélection. Le cri de détresse, relayé par le devin, brise la maîtrise apparente du solitaire.",
+  "Il faut alors distinguer le secours apporté à celui qui souffre de la transformation de toute l’œuvre en réponse à la détresse. Le récit ne déclare pas les deux orientations inconciliables ; il fait de leur tension une épreuve de Zarathoustra. La dernière partie organise ainsi son mouvement autour de rencontres dont aucune ne peut être assimilée d’emblée au surhumain attendu."
+ ],
+ [
+  "za",
+  "figures",
+  [
+   "Homme supérieur",
+   "Masque"
+  ],
+  "Les personnages rencontrés ne forment pas une catégorie homogène : les rois doutent du rang, le consciencieux s’enferme dans la spécialisation, l’enchanteur joue de sa détresse, le pape reste lié à son Dieu disparu. Le plus laid des hommes, le mendiant volontaire et l’ombre ajoutent d’autres formes de rupture, de fatigue et de déracinement. Chacun possède une relation singulière à ce qu’il a quitté.",
+  "La différence entre les personnages est nécessaire pour comprendre la notion d’homme supérieur. Avoir rompu avec une institution, avec une croyance ou avec une image de soi ne garantit pas de nouvelles capacités de création. Le récit donne à ces hommes des voix et des demandes opposées, plutôt que de proposer une définition graduée de la grandeur. Leur réunion dans la caverne mettra leurs dispositions à l’épreuve les unes des autres."
+ ],
+ [
+  "za",
+  "rassemblement",
+  [
+   "Grand Midi",
+   "Hospitalité"
+  ],
+  "La scène de midi suspend un instant la recherche : Zarathoustra se trouve dans une expérience de plénitude qui ne dépend pas de l’accomplissement d’un objectif public. En revenant à sa caverne, il découvre que le cri qu’il poursuivait émanait de plusieurs voix. L’événement se transforme ainsi en un problème de coexistence plutôt que de sauvetage d’un personnage unique.",
+  "La cène introduit des besoins concrets au milieu des grands discours. Recevoir les invités, trouver de quoi manger et partager un repas modifie la position du maître et des disciples possibles. Cette scène d’hospitalité n’installe pas durablement une communauté exemplaire : elle rend possibles des prises de parole divergentes que Zarathoustra devra écouter et parfois contester."
+ ],
+ [
+  "za",
+  "superieurs1",
+  [
+   "Autonomie",
+   "Courage"
+  ],
+  "Le discours aux hommes supérieurs commence dans une situation d’adresse précise : Zarathoustra ne parle plus à la foule indifférenciée du prologue. La mort de Dieu signifie ici une ouverture mais aussi une difficulté pour ceux dont la grandeur avait été mesurée à une ancienneté, un rang ou une garantie transcendante. La différence entre ceux qui ont quitté ces garanties et ceux qui peuvent créer reste le problème central.",
+  "Les premières sections mettent le courage, le secours, la vérité et l’usage des forces à l’épreuve des rapports entre maître et compagnons. Le secours ne doit pas dispenser celui qui le reçoit de former ses propres capacités ; la victoire ne constitue pas à elle seule une preuve de vérité. La possibilité de se tenir sur ses propres jambes donne à cette série une orientation pratique sans définir un modèle unique de personne supérieure."
+ ],
+ [
+  "za",
+  "superieurs2",
+  [
+   "Enfantement",
+   "Rire"
+  ],
+  "La seconde moitié du discours déplace la valeur de la création vers les conditions de son enfantement. Ce qui vient au jour ne peut pas être entièrement déterminé par son auteur, en particulier lorsqu’il s’agit de transformer des valeurs partagées. L’échec et l’imprévu ne constituent donc pas de simples anomalies que l’on pourrait supprimer par une exigence accrue de maîtrise.",
+  "Le rire, les jambes du danseur et la couronne du rieur transforment le ton du discours. Apprendre à rire de son propre échec ne revient pas à nier sa difficulté ni à moquer indistinctement les autres ; la question est de savoir si le créateur peut modifier la valeur qu’il attribue à son échec, et continuer autrement. Les contre-chants éprouveront aussitôt cette capacité."
+ ],
+ [
+  "za",
+  "contrechants",
+  [
+   "Mélancolie",
+   "Vérité"
+  ],
+  "Quand Zarathoustra s’éloigne, les invités ne répètent pas docilement son enseignement. Le chant de l’enchanteur produit une séduction mélancolique dont le pouvoir affectif ne suffit pas à prouver la vérité de ses images. Le consciencieux et Zarathoustra opposent ensuite des interprétations différentes de l’origine de la science, notamment autour de la peur et du courage.",
+  "Le chant de l’ombre apporte encore une autre manière de répondre à la pesanteur. Le récit ne permet pas de décider de la valeur de chaque parole par sa seule gaieté ou sa seule gravité : il expose l’effet qu’elle produit sur les autres voix et sur l’orientation collective de la fête. C’est pourquoi les contre-chants comptent autant dans la lecture que les discours du personnage principal."
+ ],
+ [
+  "za",
+  "feteane",
+  [
+   "Parodie",
+   "Survivance"
+  ],
+  "Le réveil et l’apparition d’un culte de l’âne retournent l’affirmation dans une scène équivoque : ceux qui se disaient libérés d’anciennes autorités semblent réinventer une forme de vénération. La litanie et le caractère comique du nouvel objet ne suffisent pas à rendre cet assentiment univoque. Le rire peut désamorcer une autorité, mais aussi reproduire un geste ancien sous une forme nouvelle.",
+  "Zarathoustra conteste d’abord le culte, puis reconnaît dans la fête un signe de convalescence. Ce retournement montre pourquoi il ne faut pas lire la scène comme une simple condamnation ou une prescription de culte. La question de la survivance des valeurs, déjà rencontrée dans Le Gai Savoir, reçoit une forme dramatique : elle se joue dans les gestes et la pluralité des intentions des convives."
+ ],
+ [
+  "za",
+  "ivresse",
+  [
+   "Minuit",
+   "Ivresse"
+  ],
+  "Le chant d’ivresse rassemble les voix autour de l’écoute de minuit. Il ne transforme pas la joie en un état psychologique isolé : ses variations font revenir la douleur, la nuit, les souvenirs et les pertes dans la question de ce qu’une joie serait capable d’affirmer. La formulation du retour porte ainsi sur l’enchaînement des choses plutôt que sur la sélection d’un moment plaisant.",
+  "La forme du chant à la ronde donne à cette affirmation une dimension collective, sans assurer que tous les personnages l’éprouvent de la même manière. La joie qui désire l’éternité ne doit pas être interprétée comme obligation faite à une personne de justifier la souffrance qu’elle a subie. Le récit éprouve la portée et la difficulté d’un rapport au devenir ; il maintient des différences entre voix, images et interprétations philosophiques."
+ ],
+ [
+  "za",
+  "signe",
+  [
+   "Enfants de Zarathoustra",
+   "Attente"
+  ],
+  "Le dernier matin ne résout pas les ambiguïtés de la fête par une conversion de tous les invités. L’arrivée du lion et des colombes, puis la fuite des hommes supérieurs, distingue leur épreuve du signe que Zarathoustra attend. Les enfants nomment ici la possibilité de compagnons à venir, non une catégorie humaine définie par une origine ou une dignité biologique.",
+  "Le personnage quitte de nouveau le lieu qui l’avait rassemblé avec ceux qui ont entendu sa parole. Cette nouvelle sortie répond à la descente initiale sans répéter la même situation : le problème de la transmission s’est transformé à travers les échecs de la prédication, de la maîtrise et de la création. Le livre se clôt sur l’ouverture d’un avenir, et non sur la preuve que le surhumain a été réalisé."
+ ]
+];
+// V11.62 : deux formes de progression, aphoristique et dramatique.
+function installNietzscheGaiZarathoustra(c,r){
+ if(!['work-nietzsche-gai','work-nietzsche-zarathoustra'].includes(r))return;
+ if(r==='work-nietzsche-zarathoustra'){
+  const table=c.querySelector('#a0-nt-za-map table');
+  if(table&&table.tBodies[0]?.rows.length===4){
+   const header=table.tHead?.rows[0]?.cells[2];if(header)header.textContent='Transformation dans le récit';
+   const shifts=['De la prédication à la recherche de compagnons créateurs.','De la création des valeurs à l’impuissance de la volonté devant le passé.','De l’énigme du retour à son épreuve et à son expression chantée.','De l’accueil des hommes supérieurs à une nouvelle sortie.'];
+   [...table.tBodies[0].rows].forEach((row,i)=>{if(row.cells[2])row.cells[2].textContent=shifts[i]});
+  }
+ }
+ for(const [b,key,terms,...paras] of nt62Readings){
+  if((b==='gs')!==(r==='work-nietzsche-gai'))continue;
+  const book=b==='gs'&&/^\d+$/.test(key);
+  const section=c.querySelector(b==='za'?'[data-nt-za-group="'+key+'"]':book?'[data-nt-gs-book="'+key+'"]':'#a0-nt-gs-'+key);
+  if(!section)continue;
+  const selector=b==='za'?'[data-nt-za-unit]':book?'[data-nt-gs-unit]':key==='preface'?'[data-nt-gs-preface]':'[data-nt-gs-poem]';
+  const articles=[...section.children].filter(a=>a.matches(selector));if(!articles.length)continue;
+  const reading=document.createElement('div');reading.className='bodytext a0-course-body';reading.dataset.nt62Reading=b+'-'+key;reading.innerHTML=paras.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(terms.map(t=>[t,b==='za'?ntZaReg:ntGsReg]));
+  const fold=document.createElement('details');fold.className='a0-inline-chapter';fold.id='a0-nt62-ref-'+b+'-'+key;fold.dataset.nt62Reference=b+'-'+key;
+  const summary=document.createElement('summary');summary.textContent=b==='za'?(articles.length===1?'Commentaire de ce passage':'Commentaire des '+articles.length+' unités de cet ensemble'):book?'Commentaire suivi des §§ '+articles[0].dataset.ntGsFrom+'–'+articles.at(-1).dataset.ntGsTo:key==='preface'?'Commentaire des quatre sections':'Lecture détaillée des motifs poétiques';
+  fold.append(summary);articles[0].before(reading,fold);for(const a of articles)fold.append(a);
+ }
+ const intro=c.querySelector(r==='work-nietzsche-gai'?'#a0-nt-gs-reading > .a0-course-body':'#a0-nt-za-reading > .a0-course-body');
+ if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-gai'?'Suivez séparément la préface rétrospective, le prologue en vers, les cinq livres et l’appendice de 1887. Le fil principal traverse le problème propre à chaque forme ; les commentaires numérotés et leurs approfondissements restent accessibles dans les volets et directement depuis la carte.':'Suivez les scènes, les voix, les déplacements et les tensions du récit. Chaque ensemble reçoit un fil dramaturgique avant son commentaire suivi, accessible par un volet local ou directement depuis l’index. Ne confondez pas la parole d’un personnage, un motif poétique et une thèse de Nietzsche ou de ses interprètes.';intro.append(p)}
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -12856,7 +13253,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -13060,7 +13457,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.61',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.62',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
