@@ -2591,7 +2591,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-nietzsche-gai','work-nietzsche-zarathoustra','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-nietzsche-gai','work-nietzsche-zarathoustra','work-nietzsche-pardela','work-nietzsche-genealogie','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -13243,6 +13243,332 @@ function installNietzscheGaiZarathoustra(c,r){
  if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-gai'?'Suivez séparément la préface rétrospective, le prologue en vers, les cinq livres et l’appendice de 1887. Le fil principal traverse le problème propre à chaque forme ; les commentaires numérotés et leurs approfondissements restent accessibles dans les volets et directement depuis la carte.':'Suivez les scènes, les voix, les déplacements et les tensions du récit. Chaque ensemble reçoit un fil dramaturgique avant son commentaire suivi, accessible par un volet local ou directement depuis l’index. Ne confondez pas la parole d’un personnage, un motif poétique et une thèse de Nietzsche ou de ses interprètes.';intro.append(p)}
 }
 
+const nt63Readings=[
+ [
+  "bm",
+  "preface",
+  [
+   "Dogmatisme",
+   "Perspectivisme"
+  ],
+  "La préface prend la forme d’un défi à l’assurance avec laquelle certains philosophes ont voulu posséder la vérité. La satire initiale mobilise une image sexuée historiquement située ; distinguer son procédé rhétorique de ses présupposés est déjà une manière de pratiquer l’enquête nietzschéenne. Que devient une pensée si elle interroge non seulement ce qu’elle affirme, mais aussi la manière dont elle est portée vers la certitude ?",
+  "La critique du dogmatisme ne signifie nullement qu’un philosophe ne pourrait jamais établir une proposition. Elle prend pour objet la transformation d’une perspective située en principe censé s’imposer indépendamment des conditions depuis lesquelles il est pensé. Nietzsche vise notamment l’idéal platonicien du bien en soi et la persistance de cette structure dans l’Europe chrétienne.",
+  "L’image de l’arc tendu présente cette histoire comme une tension qui pourrait être reprise autrement. Le livre ne prétend donc pas simplement effacer tout l’héritage dont il provient ; il interroge ce que l’on peut créer avec les forces que cet héritage a formées. Le premier chapitre porte cette interrogation dans les principes mêmes de la philosophie."
+ ],
+ [
+  "bm",
+  "1",
+  [
+   "Volonté de vérité",
+   "Sujet"
+  ],
+  "Le §1 renverse l’ordre habituel du questionnement philosophique : au lieu de prendre l’exigence de vérité comme une valeur incontestable, Nietzsche demande quel sens possède la volonté qui la poursuit. Cette interrogation ne rend pas les énoncés vrais équivalents aux énoncés faux. Elle distingue la procédure de justification d’une proposition et l’évaluation de la connaissance qui conduit à rechercher cette justification en toute circonstance.",
+  "Le regard passe des principes aux dispositions de celui qui les adopte. Une philosophie peut organiser son monde autour de distinctions dont la nécessité semble démontrée alors qu’elles sont liées à une orientation plus profonde. Les §§16–19 décomposent ainsi les apparentes données immédiates du « je pense » et du vouloir : la forme grammaticale d’un énoncé ne suffit pas à prouver l’existence ou la simplicité du sujet qui y figure.",
+  "Au §23, la psychologie des forces reçoit une portée philosophique majeure. Il ne s’agit pas seulement d’ajouter des causes psychologiques à une pensée par ailleurs autonome ; comprendre les rapports entre les dispositions qui forment une pensée est nécessaire pour interroger ses valeurs. Le chapitre II se demandera désormais ce qu’une pensée indépendante peut faire de cette découverte."
+ ],
+ [
+  "bm",
+  "2",
+  [
+   "Esprit libre",
+   "Hypothèse"
+  ],
+  "L’esprit libre est mis devant les difficultés de l’indépendance. Rompre avec un jugement établi ne prouve pas nécessairement que l’on a gagné en liberté : la révolte peut continuer de tirer tout son contenu de ce qu’elle combat. Nietzsche examine donc les conditions qui rendent possibles la distance, le courage de se tromper et la capacité de suspendre l’adhésion à une certitude rassurante.",
+  "Le passage des conséquences de l’acte à l’intention, puis aux conditions de l’intention, introduit une manière de remettre en question le cadre moral lui-même (§32). Au §36, Nietzsche met à l’épreuve, sur le mode conditionnel, l’hypothèse d’une explication par les rapports de volonté de puissance. Sa portée doit être distinguée d’une conclusion déjà démontrée, d’un simple appétit individuel de domination et de la compilation posthume exclue du corpus.",
+  "La question des philosophes à venir naît ainsi de la critique des garanties acquises. Il ne leur suffit pas de proclamer un scepticisme généralisé : ils devront pouvoir expérimenter des évaluations et reconnaître les conditions de leur propre manière de penser. L’esprit religieux représente alors un terrain particulièrement difficile, où une croyance peut à la fois organiser une existence et en limiter les possibilités."
+ ],
+ [
+  "bm",
+  "3",
+  [
+   "Religion",
+   "Éternel retour"
+  ],
+  "Pourquoi analyser l’expérience religieuse après la critique du dogmatisme ? Parce que le rapport d’un être à une croyance ne se laisse pas épuiser par le seul énoncé qu’il affirme. Les formes de renoncement, de sacrifice, de discipline et d’espérance constituent des transformations affectives qui possèdent leur histoire. La psychologie de la religion examine ces opérations sans les confondre avec une démonstration de la vérité ou de la fausseté d’une doctrine.",
+  "Le §56 envisage le dépassement du pessimisme par l’affirmation de la répétition de l’existence. Cette figure ne correspond pas simplement à la recherche d’un sens supérieur de la souffrance : elle pose la difficulté d’affirmer le devenir sans exiger d’abord sa justification par un autre monde. La confrontation avec Le Gai Savoir et Zarathoustra doit néanmoins distinguer les conditions d’énonciation et les formes de cette épreuve.",
+  "Les dernières observations sur les usages politiques et éducatifs des religions introduisent une autre échelle de lecture. Une croyance peut contribuer à former ou à subordonner des types de conduite par l’intermédiaire d’institutions ; cette constatation n’autorise pas à faire de cette subordination une fin légitime. Le livre passe ensuite à une forme plus fragmentaire d’observation, celle des maximes et intermèdes."
+ ],
+ [
+  "bm",
+  "4",
+  [
+   "Véracité",
+   "Interprétation"
+  ],
+  "Le quatrième chapitre modifie délibérément la manière de lire. Les aphorismes brefs ne constituent pas une démonstration continue dont chaque numéro serait une prémisse. Ils font varier la situation du jugement : l’aveu, le compliment, le remords, la pudeur, le désir d’être reconnu ou le doute devant une conviction. Leur voisinage permet de confronter plusieurs lectures d’une conduite sans imposer une loi psychologique universelle.",
+  "Les maximes ramènent l’enquête précédente vers des expériences ordinaires : le sujet n’exprime pas nécessairement ce qui le détermine en décrivant ce qu’il fait. L’amour, par exemple, peut être interprété tantôt comme reconnaissance d’une différence, tantôt comme désir de possession ; le même mot ne garantit pas une opération affective identique. Ce jeu de déplacement oblige à distinguer le procédé satirique, l’observation et l’hypothèse.",
+  "Les regroupements thématiques du commentaire sont des accès éditoriaux ; les numéros originaux incluent 65a et 73a, notés bis dans l’édition de référence. Rien n’oblige à lire ces maximes comme le portrait intemporel d’un type humain. Au terme de cette série d’épreuves, le chapitre V transformera explicitement la question des jugements en celle d’une histoire naturelle des morales."
+ ],
+ [
+  "bm",
+  "5",
+  [
+   "Généalogie",
+   "Morale de troupeau"
+  ],
+  "Le §186 marque un déplacement méthodologique : les philosophes de la morale s’efforcent souvent de fonder une morale qu’ils ont déjà choisie, tandis que Nietzsche exige d’abord de comparer les morales et leurs conditions. Cela implique de différencier le contenu d’une règle, les dispositions acquises par son exercice et le type de rapports qu’elle favorise. L’histoire naturelle ne part donc pas d’une définition universelle du bien qu’elle se contenterait de retrouver.",
+  "Le caractère contraignant de certaines habitudes morales est examiné dans ses effets de formation. L’obéissance peut produire des capacités réelles tout en limitant les possibilités de modification de la règle ; cette efficacité ne justifie pas à elle seule sa légitimité. Les analyses de la peur, de la sécurité et du troupeau posent la question de la valeur accordée à une conduite selon le milieu où elle agit.",
+  "La diversité des morales invite à distinguer la description historique des types de valeur de l’évaluation que Nietzsche propose lui-même. Il serait contradictoire de traiter sans examen ses jugements sur les sociétés comme des vérités définitives. Le chapitre VI tire de cette enquête une conséquence concernant la philosophie : posséder du savoir n’est pas encore être capable de déterminer la valeur de ce que l’on cherche."
+ ],
+ [
+  "bm",
+  "6",
+  [
+   "Scepticisme",
+   "Philosophe de l’avenir"
+  ],
+  "La question des savants prolonge la critique d’une philosophie qui ne connaîtrait pas ses propres évaluations. Une compétence spécialisée possède ses procédures, ses objets et ses exigences de justification ; elle ne confère pas d’emblée la capacité de décider de la place que doit occuper ce savoir dans une existence. La distinction n’a pas pour effet de disqualifier le travail scientifique, dont une nouvelle philosophie a également besoin.",
+  "Nietzsche observe plusieurs manières de douter. Un scepticisme peut exprimer la fatigue de celui qui ne parvient plus à s’orienter ; un autre peut rendre possible l’expérimentation en empêchant une hypothèse de prendre la place d’une nécessité démontrée. La valeur du doute dépend donc des rapports dans lesquels il s’exerce, non de sa formulation seule.",
+  "Aux §§211–213, le philosophe de l’avenir apparaît comme celui qui doit assumer la création d’évaluations. La portée de cette figure est distincte du droit de commander politiquement à autrui ; elle pose le problème de la responsabilité intellectuelle d’une orientation que les seules connaissances disponibles ne sauraient fournir. Le chapitre suivant examinera les vertus dont une telle activité pourrait dépendre."
+ ],
+ [
+  "bm",
+  "7",
+  [
+   "Vertu",
+   "Assimilation"
+  ],
+  "Le titre Nos vertus empêche de reconduire la critique sous la forme d’un simple tribunal des vertus d’autrui. Nietzsche interroge les dispositions du penseur qui lui permettent de poursuivre son travail : indépendance, probité, goût de la vérité et capacité à supporter les conséquences de ses interprétations. Une vertu qui rend une recherche possible peut toutefois devenir un dispositif d’aveuglement si elle se considère elle-même comme intouchable.",
+  "Les discussions sur la pitié et le bien-être interrogent la réduction de la valeur d’une existence à un seul critère. Il faut distinguer l’influence formatrice ou destructrice d’une épreuve d’une valorisation abstraite de la souffrance. Le §230 met particulièrement en jeu l’activité de l’esprit, qui assimile, simplifie et construit des formes afin de connaître, quitte à devoir ensuite en transformer les limites.",
+  "Les passages de la fin portent aussi des jugements sur les femmes et les hommes que l’enquête critique ne doit pas naturaliser. Ils constituent un test de cohérence : appliquer à Nietzsche lui-même l’examen des présuppositions, des contextes et des effets. Le chapitre VIII étendra cette vigilance aux appartenances culturelles et nationales, où des facultés de perception et de jugement acquièrent une orientation collective."
+ ],
+ [
+  "bm",
+  "8",
+  [
+   "Bon Européen",
+   "Culture"
+  ],
+  "Les observations sur la musique, le style et les différences culturelles déplacent le problème de la pensée libre vers les formes historiques dans lesquelles elle apprend à entendre et à juger. Une même composition peut être reçue différemment selon les dispositions que des pratiques ont formées dans son public. L’horizon européen de Nietzsche suppose une capacité de circulation entre ces formes, plutôt qu’une origine nationale qui déterminerait toute valeur.",
+  "Le chapitre oppose en particulier la formation d’un type européen à diverses fixations nationalistes. Mais ses nombreux portraits nationaux et les propositions sur les peuples comportent eux-mêmes des préjugés et des stéréotypes historiques : on ne peut les convertir en savoir vérifié sur des groupes humains. La comparaison doit porter sur les mécanismes de l’appartenance et de la circulation des formes, et non reconduire l’identité comme essence.",
+  "En prolongeant les questions de formation collective du chapitre V, ces observations préparent la difficulté de la noblesse : comment une différence de type, d’éducation ou de perspective reçoit-elle une valeur de rang ? Il faut désormais distinguer cette enquête de toute légitimation automatique des privilèges sociaux ou de la domination."
+ ],
+ [
+  "bm",
+  "9",
+  [
+   "Pathos de la distance",
+   "Morale des maîtres"
+  ],
+  "Le dernier chapitre examine les conditions dans lesquelles une distinction acquiert la valeur d’un rang. La typologie des deux morales au §260 contraste deux directions de l’évaluation : l’une procède de ce qui est valorisé à partir de soi, l’autre répond en premier lieu à ce dont elle cherche à se protéger. Cette distinction fournit une question à la Généalogie, mais ne se confond pas avec une classification exhaustive et définitive des personnes.",
+  "Les réflexions sur la formation du commun, la langue et le caractère situé d’une perspective rendent insuffisante l’idée d’une noblesse possédée comme propriété intérieure fixe. Les propos de Nietzsche sur la hiérarchie, l’exploitation et les conditions du rang demeurent historiquement et politiquement contestables ; comprendre leur place dans le texte ne revient pas à adopter leurs prescriptions. Le sens précis des relations entre capacité, distance et domination doit être interrogé.",
+  "La fin du livre passe de la typologie à des figures de solitude, de retrait et de parole, jusqu’à Dionysos et aux difficultés de l’écriture. Ce détour problématise l’image du philosophe qui pourrait exposer parfaitement ce qu’il a créé. Le poème final rendra sensible la difficulté de cette transmission, que la question de l’indépendance n’a pas résolue."
+ ],
+ [
+  "bm",
+  "epilogue",
+  [
+   "Solitude",
+   "Transmission"
+  ],
+  "Sur les hautes montagnes ne constitue pas un dixième chapitre de propositions philosophiques. Le poème met en scène une attente dont les conditions ont changé. La voix qui a préparé une rencontre découvre que des amis autrefois proches ne la reconnaissent plus ; l’ancien refuge relationnel ne peut donc pas simplement être retrouvé à l’identique.",
+  "Cette difficulté ne se résout pas en déclarant les anciens amis sans valeur ou en opposant la solitude à toute communauté possible. Le paysage, le miel et la table dressée rappellent certaines scènes de Zarathoustra, où donner et recevoir ne sont jamais des opérations entièrement maîtrisables. La transformation de celui qui parle affecte les conditions mêmes dans lesquelles il peut rencontrer quelqu’un.",
+  "Le nouveau midi laisse ouverte l’attente de relations dont les participants ne sont pas encore définis. Il donne au philosophe de l’avenir une portée affective et poétique que les chapitres précédents ne pouvaient pas achever sous la forme de concepts. La conclusion ne garantit donc pas que la création des valeurs soit accomplie : elle fait apparaître la tâche relationnelle que cette création implique."
+ ],
+ [
+  "gm",
+  "p1",
+  [
+   "Généalogie",
+   "Valeur des valeurs"
+  ],
+  "La préface commence par constater que la connaissance que nous possédons ne nous donne pas d’emblée connaissance de nous-mêmes. Nos valeurs peuvent orienter l’enquête depuis longtemps sans avoir été examinées comme des problèmes. Nietzsche reprend cette difficulté en poursuivant la discussion commencée dans Humain, trop humain et dans sa confrontation avec Paul Rée : d’où viennent nos jugements moraux, et quelle valeur leur accordons-nous ?",
+  "Les deux questions ne sont pas équivalentes. Trouver des conditions historiques qui ont rendu une valeur possible ne suffit pas à la réfuter ; inversement, reconnaître qu’une valeur a contribué à conserver une forme de vie ne suffit pas à la justifier. L’examen de la pitié fait apparaître cet écart : les effets et l’orientation d’une interprétation doivent eux-mêmes entrer dans l’enquête.",
+  "L’exigence du travail gris de l’histoire et celle de lire patiemment les aphorismes terminent la préface. Les trois dissertations ne se présentent pas comme une histoire définitive de toute morale : elles construisent trois enquêtes à partir d’hypothèses, de comparaisons et de problèmes distincts. Il nous faut suivre leurs opérations et conserver leur statut conjectural lorsque les preuves historiques manquent."
+ ],
+ [
+  "gm",
+  "a1",
+  [
+   "Bon et mauvais",
+   "Utilité"
+  ],
+  "Nietzsche commence par contester les psychologues qui expliquent le bon par l’utilité d’actions pour leurs destinataires, puis par l’oubli de cette origine. Cette critique ne suppose pas que l’utilité n’intervienne jamais dans une évaluation. Elle demande si cette reconstruction explique réellement l’apparition du mot et de sa valeur, plutôt que de projeter nos attentes morales présentes sur leur provenance.",
+  "Le premier déplacement consiste à partir du pouvoir de se nommer et de nommer ce qui est différent. Dans l’hypothèse nietzschéenne, le bon s’applique d’abord à une forme de distinction ; le mauvais apparaît dans un contraste qui n’est pas encore la condamnation d’un adversaire comme méchant. Le rang fournit ici une situation historique supposée de l’acte d’évaluer, non un critère moral que le lecteur aurait à adopter.",
+  "Les rapprochements de mots des premiers paragraphes doivent être traités comme des arguments historiques et philologiques à contrôler, non comme des démonstrations autosuffisantes par l’étymologie. Ce premier mouvement établit la différence de direction du jugement qui permettra de comprendre le renversement étudié dans le suivant."
+ ],
+ [
+  "gm",
+  "a6",
+  [
+   "Type sacerdotal",
+   "Bon et méchant"
+  ],
+  "La différenciation du type sacerdotal introduit un autre rapport entre l’évaluation et la capacité d’agir. Nietzsche reconstruit la possibilité qu’une forme de puissance ne s’exerce pas de la même façon que celle du type guerrier. Dans cette opposition typologique, la production de valeurs peut prendre pour point de départ la dépréciation d’un adversaire et donner ensuite une valeur à celui qui se constitue en opposition à lui.",
+  "Le renversement que Nietzsche associe à des traditions religieuses apparaît donc comme création de valeurs et non comme obéissance passive. Il s’agit d’une hypothèse généalogique et polémique, non d’une essence de peuples ni d’une explication historique monocausale de religions. Les formulations hostiles ou hiérarchiques du texte ne doivent pas être reprises comme faits sur les personnes ou les traditions auxquelles elles se rapportent.",
+  "Les figures de la haine et de l’amour abordées ensuite rendent le problème plus complexe qu’une inversion de vocabulaire. Une nouvelle valeur peut se constituer à travers des interprétations affectives durables et acquérir une puissance historique qui dépasse les conditions de sa naissance. Le §10 déplace le centre de l’enquête vers cette activité productrice : le ressentiment."
+ ],
+ [
+  "gm",
+  "a10",
+  [
+   "Ressentiment",
+   "Sujet"
+  ],
+  "Au §10, le ressentiment devient créateur de valeurs lorsque sa première opération est la négation de ce qui est autre. Le mécanisme ne se réduit pas à une colère consciente ou au fait de se souvenir d’un tort. Il concerne la formation d’une évaluation qui dépend de la qualification de l’adversaire et acquiert son orientation à travers cette dépendance.",
+  "Les §§11–13 distinguent ainsi le mauvais, le méchant et la construction du sujet à qui l’acte est imputé. En séparant artificiellement une force de ce qu’elle fait, une interprétation peut faire comme si un agent entièrement indépendant de ses déterminations choisissait de l’exercer ou de ne pas l’exercer. Il ne s’agit pas de nier la distinction pratique entre un acte dommageable et son auteur, mais de critiquer une fiction métaphysique employée pour l’interpréter.",
+  "L’atelier des idéaux (§14) rend visible la transformation du langage par laquelle une situation de faiblesse peut être interprétée comme mérite moral, et une impossibilité comme choix. Cette analyse doit rester une interrogation des fonctions d’une interprétation : la vulnérabilité ou la demande de justice d’une personne ne constitue pas en elle-même une preuve de ressentiment. Le dernier mouvement élargit l’enquête à la lutte historique entre évaluations."
+ ],
+ [
+  "gm",
+  "a16",
+  [
+   "Évaluation",
+   "Bon et mauvais"
+  ],
+  "Les deux derniers paragraphes présentent l’histoire européenne à travers des conflits de valeurs dont Nietzsche propose des figures symboliques. Ce récit, très condensé, n’est pas une histoire exhaustive des sociétés : il cherche à rendre perceptible la persistance et la transformation de deux directions d’évaluation, à travers des héritages politiques, religieux et culturels hétérogènes.",
+  "La conclusion rétablit une distinction essentielle pour comprendre le titre Par-delà bien et mal : dépasser une opposition de valeurs ne signifie pas supprimer toute différence d’évaluation. La tâche de la pensée n’est pas de déclarer indistinctement tous les actes équivalents, mais d’examiner les forces et les conditions auxquelles sont liés les jugements.",
+  "Il faut alors distinguer cette première enquête de celle qui suit. La production d’une valeur à partir de la négation de l’autre ne fournit pas à elle seule une explication de la culpabilité intérieure. La deuxième dissertation reprendra la formation de la mémoire, des engagements et des pratiques de sanction afin de saisir d’autres opérations en jeu."
+ ],
+ [
+  "gm",
+  "b1",
+  [
+   "Oubli actif",
+   "Promesse"
+  ],
+  "La deuxième dissertation commence par un paradoxe : pour qu’un être vivant puisse agir, il faut qu’il ne soit pas continuellement submergé par tout ce qu’il a éprouvé. L’oubli actif désigne une capacité positive à dégager un espace d’action, plutôt qu’un simple défaut de mémoire. Une autre capacité doit cependant s’y articuler lorsqu’un être s’engage pour l’avenir.",
+  "La mémoire de la volonté, à travers laquelle un être peut maintenir une orientation entre le moment où il promet et celui où il doit agir, devient alors un problème de formation. Nietzsche interroge les conditions collectives qui ont rendu des conduites prévisibles et l’individu capable d’engagement. Cette mémoire ne se confond ni avec le souvenir intégral du passé, ni avec une garantie absolue de maîtrise de l’avenir.",
+  "Le §3 rattache cette formation à une histoire de la contrainte et de la douleur. Le fait que des pratiques violentes aient pu participer à la formation de certaines habitudes n’autorise nullement à légitimer leur usage. L’enquête va maintenant différencier le rapport de dette, la fonction de la peine et l’interprétation du sujet qui se juge responsable."
+ ],
+ [
+  "gm",
+  "b4",
+  [
+   "Dette",
+   "Justice"
+  ],
+  "Nietzsche ouvre une enquête sur le rapprochement, en allemand, de la faute et de la dette, Schuld et Schulden. Les échanges et les rapports entre créancier et débiteur rendent possible une mesure de ce qui est dû et des compensations lorsqu’un engagement n’est pas honoré. Ce rapprochement philologique met en évidence une piste d’enquête plutôt qu’une origine unique démontrée de toute culpabilité morale.",
+  "Les pratiques de compensation sont explorées dans leur violence historique, y compris les formes de satisfaction et de spectacle qui ont pu leur être attachées. Il faut distinguer le constat polémique de Nietzsche de toute justification de ces pratiques. Mesurer un dommage, contraindre un débiteur et éprouver un sentiment de supériorité sont des opérations distinctes, même lorsqu’elles sont associées dans une institution.",
+  "La relation à une communauté élargit ce problème à des conditions juridiques. Les §§10–11 distinguent la justice de la vengeance et montrent que l’exercice d’une puissance peut aussi prendre la forme de la clémence. Aucun droit ne découle mécaniquement d’un rapport de forces : la question concerne le devenir des pratiques à travers lesquelles des rapports sont institués et évalués."
+ ],
+ [
+  "gm",
+  "b12",
+  [
+   "Châtiment",
+   "Interprétation"
+  ],
+  "Le §12 fournit une règle décisive de méthode : la raison pour laquelle une pratique existe actuellement ne permet pas de déduire la raison pour laquelle elle est apparue. Une institution peut durer tout en étant reprise par plusieurs rapports de forces qui lui attribuent des fonctions différentes. L’enquête généalogique doit donc séparer provenance, réinterprétation et fonction actuelle au lieu de construire une histoire qui ferait du présent le but du passé.",
+  "Appliquée au châtiment, cette distinction interdit de prendre une seule de ses significations comme son essence. Une même pratique peut être mobilisée pour la dissuasion, la compensation ou la mise à l’écart selon les arrangements historiques. Elle ne produit pas nécessairement la culpabilité que l’interprétation morale lui attribue ; le condamné peut ne pas partager le jugement porté sur son acte.",
+  "Le rapprochement de Nietzsche avec Spinoza au §15 sur les effets de la peine et le remords invite à distinguer compréhension des causes et condamnation métaphysique. Il ne démontre pas une identité entre leurs éthiques. La question décisive se déplace : si la punition n’engendre pas mécaniquement la mauvaise conscience, de quelles transformations de l’activité celle-ci pourrait-elle provenir ?"
+ ],
+ [
+  "gm",
+  "b16",
+  [
+   "Intériorisation",
+   "Mauvaise conscience"
+  ],
+  "Le §16 propose une hypothèse de genèse de la mauvaise conscience. Les modifications des conditions sociales qui limitent certaines possibilités d’action conduisent des forces à chercher d’autres voies d’exercice. L’activité qui ne peut plus se déployer sous les mêmes formes se retourne vers l’intérieur de l’être qui l’exerce. Nietzsche donne à cette transformation, plutôt qu’à la présence préalable d’une âme autonome, une place dans la formation de la vie intérieure.",
+  "Le récit du §17 associe ce déplacement à la constitution violente de nouvelles formes d’organisation politique. Il faut conserver à cette scène son statut de reconstruction conjecturale, et distinguer l’activité intérieure qui en résulterait de la légitimité de l’organisation imposée. L’intériorité n’est pas créée dans cette hypothèse par un acte libre d’un sujet dont on présupposerait déjà la formation.",
+  "Le §18 souligne une ambivalence : cette puissance devenue intérieure peut prendre la forme de l’auto-cruauté, mais aussi participer à une transformation créatrice des formes de vie. La mauvaise conscience initiale ne coïncide donc pas avec la culpabilisation religieuse accomplie. Celle-ci requiert une nouvelle opération d’interprétation, que les paragraphes suivants reconstruisent à travers la dette."
+ ],
+ [
+  "gm",
+  "b19",
+  [
+   "Dette",
+   "Culpabilité"
+  ],
+  "Les rapports envers les ancêtres et les dieux offrent à Nietzsche les éléments d’une nouvelle transformation du sentiment de dette. Une communauté peut interpréter son existence, son héritage et sa prospérité à partir des obligations qu’elle attribue à ceux qui l’ont rendue possible. La dette ne porte alors plus seulement sur un échange entre personnes, mais sur le sens d’une existence reçue.",
+  "La moralisation religieuse de cette dette la transforme en obligation dont la mesure devient difficile ou impossible à déterminer. Le §21 examine la structure paradoxale d’un créancier qui prend lui-même sur lui la dette du débiteur dans le récit chrétien. Dans la reconstruction nietzschéenne, ce rapport peut aussi amplifier le sentiment de culpabilité plutôt que simplement le supprimer ; il ne constitue pas une interprétation exhaustive du christianisme.",
+  "Le contraste avec d’autres usages de figures divines (§23) rend visible la contingence des liens entre douleur, responsabilité, folie et péché. La culpabilisation n’est pas une conséquence nécessaire de toute intériorisation. La dissertation s’ouvre ainsi sur une question positive : la puissance retournée vers soi peut-elle être orientée vers une transformation qui ne donne pas à la vie la forme d’une dette infinie ?"
+ ],
+ [
+  "gm",
+  "b24",
+  [
+   "Affirmation",
+   "Mauvaise conscience"
+  ],
+  "Les derniers paragraphes déplacent l’enquête vers une possibilité de renversement : ce qui a été historiquement formé sous la direction de valeurs hostiles à l’existence pourrait recevoir une autre orientation. Nietzsche imagine une force capable de faire du rejet des idéaux négateurs une nouvelle exigence intérieure. Cette figure n’est pas à lire comme une autorisation à culpabiliser ceux qui souffrent ou doutent de ces idéaux.",
+  "La difficulté consiste à ne pas simplement reproduire le modèle que la critique a mis en question. Retourner une condamnation contre ses auteurs sans modifier le mode même de l’évaluation pourrait prolonger le ressentiment. La possibilité d’une transformation affirmative exige donc d’interroger les conditions et les effets des nouvelles valeurs autant que ceux des anciennes.",
+  "La parole s’interrompt devant une figure que Nietzsche ne prétend pas pouvoir pleinement annoncer. Ce passage laisse ouverte la question de ce que peut vouloir une volonté qui cesse d’être orientée par une dette et une négation. La troisième dissertation examine précisément pourquoi l’idéal ascétique a été capable de donner une orientation à cette volonté."
+ ],
+ [
+  "gm",
+  "c1",
+  [
+   "Art",
+   "Idéal ascétique"
+  ],
+  "La troisième dissertation commence en différenciant le sens que peut prendre l’idéal ascétique selon celui qui le mobilise. Une conduite de retrait, de renoncement ou de discipline ne signifie pas la même chose chez un artiste, un philosophe ou un prêtre. Il faut donc étudier la fonction dans une situation et ne pas déduire la valeur d’une pratique de son apparence extérieure.",
+  "Le cas Wagner et l’ambiguïté de Parsifal permettent à Nietzsche d’interroger le rapport entre le créateur, ses images et les autorités auxquelles il s’attache. Une œuvre peut produire des effets hétérogènes aux convictions de son auteur ; le jugement sur ces convictions ne constitue donc pas une analyse suffisante de l’œuvre. Le problème de l’interprétation des effets est ici central.",
+  "La critique du désintéressement esthétique au §6 déplace ensuite l’attention vers les conditions de l’expérience de l’art. L’évaluation d’une expérience esthétique n’est pas nécessairement identique selon qu’elle est envisagée depuis celui qui la reçoit ou celui qui la produit. Le mouvement prépare ainsi l’enquête sur ce que des pratiques parfois appelées ascétiques rendent possible pour le philosophe."
+ ],
+ [
+  "gm",
+  "c7",
+  [
+   "Idéal ascétique",
+   "Perspectivisme"
+  ],
+  "Les §§7–10 examinent le retrait, la discipline et la limitation de certaines sollicitations comme conditions possibles du travail philosophique. La fonction de ces pratiques ne doit pas être identifiée d’emblée à la condamnation de l’existence terrestre. Une même conduite peut servir à former une capacité de pensée ou à donner au renoncement une valeur absolue.",
+  "La reconstitution historique des conditions de la contemplation montre également que le philosophe n’a pas toujours disposé d’une place autonome dans la société. Certaines formes de vie autorisées, par exemple la figure sacerdotale, peuvent avoir rendu une manière de penser possible en même temps qu’elles en fixaient les limites. Nietzsche interroge le prix de ces médiations, sans identifier tout philosophe à un prêtre.",
+  "La difficulté devient alors celle d’un idéal susceptible de transformer ces moyens en finalités : au lieu que la discipline augmente une capacité de penser, la négation devient elle-même la valeur à laquelle sont subordonnées les activités. Le mouvement suivant étudiera le paradoxe d’une vie qui trouve à se conserver en adoptant une orientation opposée à elle-même."
+ ],
+ [
+  "gm",
+  "c11",
+  [
+   "Idéal ascétique",
+   "Ressentiment"
+  ],
+  "Le §11 présente l’idéal ascétique comme une apparente contradiction : comment une vie peut-elle établir sa valeur dans ce qui paraît la nier ? Il faut ici distinguer les dispositions qui font souffrir une existence et le sens qu’elle trouve pour continuer à vouloir. Le §13 propose de comprendre la fonction conservatrice de cet idéal, sans transformer cette fonction en preuve qu’il serait bénéfique de manière générale.",
+  "Entre ces deux étapes, le §12 critique la conception d’un sujet de connaissance pur, indépendant de tout intérêt et de toute perspective. La multiplication de perspectives doit permettre une connaissance plus riche, et non l’affirmation que toutes sont également justifiées. Ainsi, l’analyse de l’ascèse rejoint celle des conditions d’une pensée qui méconnaît le type d’existence dont elle procède.",
+  "La figure du prêtre ascétique introduit ensuite la direction du ressentiment (§15). Il peut réorienter vers celui qui souffre la recherche d’une cause coupable de sa souffrance. Ce mécanisme d’interprétation articule les deux premières dissertations à la troisième ; il ne se confond ni avec un diagnostic clinique ni avec une explication unique des pratiques religieuses."
+ ],
+ [
+  "gm",
+  "c17",
+  [
+   "Souffrance",
+   "Culpabilité"
+  ],
+  "Les §§17–19 différencient plusieurs procédés de soulagement : modification de l’usage de l’activité, attention à des formes d’apaisement, organisation collective, intensification des affects. Ils ne constituent pas un programme médical à appliquer aujourd’hui. Nietzsche examine la différence entre transformer les conditions qui font souffrir, modifier l’expérience de la souffrance et lui donner un sens dans un système de valeurs.",
+  "Le §20 montre comment l’interprétation culpabilisante peut produire une orientation forte de l’activité : la souffrance devient la conséquence signifiante d’une faute et appelle une transformation de soi. Cette organisation de l’expérience peut être affectivement efficace tout en amplifiant un sentiment de dette ou d’incapacité. L’efficacité et les conséquences ne constituent donc pas une seule et même question.",
+  "Les §§21–22 prolongent cette distinction en interrogeant le prix du remède et les transformations durables du goût. Le problème n’est pas de reprocher à celui qui souffre de rechercher un soulagement ; c’est de comprendre pourquoi certaines interprétations deviennent difficiles à abandonner lorsque toute la cohérence de l’existence leur a été confiée. La dernière enquête se tourne vers un idéal qui pourrait avoir survécu jusque dans la science."
+ ],
+ [
+  "gm",
+  "c23",
+  [
+   "Volonté de vérité",
+   "Nihilisme"
+  ],
+  "La science semble à première vue être un adversaire évident de l’idéal ascétique puisqu’elle conteste certaines vérités dogmatiques dans lesquelles cet idéal s’est incarné. Nietzsche rend la question plus difficile : quelles évaluations de la vérité sont encore présupposées par celui qui refuse les croyances ? La critique porte sur la valeur inconditionnelle attribuée au vrai, non sur l’utilité des preuves ni sur la légitimité de les exiger.",
+  "La confrontation avec l’art et l’observation désengagée invite à examiner plusieurs manières de s’opposer à l’ascétisme. Au §27, l’exigence de véracité formée dans une histoire chrétienne peut se retourner contre les croyances qui l’ont rendue nécessaire et ensuite contre sa propre valeur présupposée. Ce mouvement ne prouve pas qu’il suffirait d’abandonner la probité intellectuelle pour inventer une manière affirmative de vivre.",
+  "Le §28 donne enfin sa portée au paradoxe de l’idéal : même orientée vers la négation, la volonté reçoit un sens qui la protège d’une absence complète d’orientation. La question du nihilisme porte donc non seulement sur ce qui est refusé, mais sur ce que l’on trouve encore à vouloir. C’est à partir de cette articulation, et non d’une identification immédiate de l’ascèse, du ressentiment et de la mauvaise conscience, que Deleuze construira sa propre lecture."
+ ]
+];
+// V11.63 : suivre la construction des problèmes, et les enchaînements généalogiques.
+function installNietzscheGenealogieConsolidation(c,r){
+ if(!['work-nietzsche-pardela','work-nietzsche-genealogie'].includes(r))return;
+ for(const [b,key,terms,...paras] of nt63Readings){
+  if((b==='bm')!==(r==='work-nietzsche-pardela'))continue;
+  const book=b==='bm'&&/^\d+$/.test(key);
+  const section=c.querySelector(b==='gm'?'[data-nt-gm-moment="'+key+'"]':book?'[data-nt-bm-book="'+key+'"]':'#a0-nt-bm-'+key);
+  if(!section)continue;
+  const selector=b==='gm'?'[data-nt-gm-unit]':book?'[data-nt-bm-unit]':'[data-nt-bm-extra]';
+  const articles=[...section.children].filter(a=>a.matches(selector));if(!articles.length)continue;
+  const reading=document.createElement('div');reading.className='bodytext a0-course-body';reading.dataset.nt63Reading=b+'-'+key;reading.innerHTML=paras.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(terms.map(t=>[t,b==='gm'?ntGmReg:ntBmReg]));
+  const fold=document.createElement('details');fold.className='a0-inline-chapter';fold.id='a0-nt63-ref-'+b+'-'+key;fold.dataset.nt63Reference=b+'-'+key;
+  const summary=document.createElement('summary');summary.textContent=b==='gm'?'Commentaire suivi des §§ '+articles[0].dataset.ntGmSection+'–'+articles.at(-1).dataset.ntGmSection:book?'Commentaire des §§ '+articles[0].dataset.ntBmFrom+'–'+articles.at(-1).dataset.ntBmTo:key==='preface'?'Commentaire de l’avant-propos':'Lecture détaillée du poème final';
+  fold.append(summary);articles[0].before(reading,fold);for(const a of articles)fold.append(a);
+ }
+ if(r==='work-nietzsche-genealogie'){
+  const transitions={
+   a:'Première opération : comment une direction de l’évaluation devient-elle créatrice de valeurs ? Le fil traverse la provenance hypothétique des qualifications, le renversement sacerdotal, puis le ressentiment. La distinction entre bon et mauvais et bon et méchant est le résultat de cette reconstruction et ne doit pas devenir une étiquette psychologique appliquée à n’importe quel individu.',
+   b:'Deuxième opération : il faut changer de problème. La première dissertation a interrogé les directions du jugement ; celle-ci remonte des engagements et de la dette aux transformations de l’activité intérieure, puis à l’interprétation culpabilisante. Ni la dette, ni la sanction, ni la mauvaise conscience initiale ne sont déjà la faute religieuse ; l’enquête explique comment ces rapports peuvent s’articuler.',
+   c:'Troisième opération : lorsque la souffrance reçoit une interprétation, que fait cette interprétation à la volonté ? L’enquête compare les fonctions d’un idéal, son rôle dans la conservation d’une vie souffrante et le sens qu’il donne à cette vie. L’ascèse ne se confond pas avec la culpabilité ; la volonté de vérité soumet finalement l’idéal à une question qui porte sur ses propres conditions.'
+  };
+  for(const [key,body] of Object.entries(transitions)){const section=c.querySelector('[data-nt-gm-book="'+key+'"]'),moment=section?.querySelector(':scope > [data-nt-gm-moment]');if(moment){const p=document.createElement('p');p.className='bodytext';p.dataset.nt63Transition=key;p.textContent=body;moment.before(p)}}
+ }
+ const intro=c.querySelector(r==='work-nietzsche-pardela'?'#a0-nt-bm-reading > .a0-course-body':'#a0-nt-gm-reading > .a0-course-body');
+ if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-pardela'?'Suivez la question propre à chacun des neuf chapitres, et le changement de forme au quatrième. Les plages d’aphorismes et les deux textes d’encadrement restent accessibles dans les volets ou depuis la carte. Les hypothèses de Nietzsche ne se confondent ni avec les faits historiques établis ni avec les conclusions de ses lecteurs.':'Pour chaque dissertation, repérez l’opération dont Nietzsche cherche à reconstruire les conditions. Les seize développements restent lisibles d’un seul fil ; leurs 78 sections numérotées, approfondissements et raccords sont accessibles depuis les volets locaux et l’index. Chaque passage distingue autant que possible la provenance d’une pratique, ses fonctions ultérieures et son évaluation.';intro.append(p)}
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -13253,7 +13579,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -13457,7 +13783,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.62',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.63',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
