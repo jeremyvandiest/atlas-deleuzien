@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.66');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.67');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -35,7 +35,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    // of the other actual reader DOMs to their independent source renderer.
    if(!index.includes(route)&&!['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon'].includes(route)){
     const original=document.createElement('template');original.innerHTML=ATLAS1_V11.sourceMain(route);
-    const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
+    // Exclude only the separately validated additions (three monograph tables and two Klossowski tables).
+    const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length-s.querySelectorAll('[data-np67-table] table,[data-kl68-table] table').length;
     if(expected+(route==='author-nietzsche'?2:route==='author-hume'||route==='author-kant'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
    }
    if(['author-hume','work-es'].includes(route)){
@@ -79,9 +80,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(['author-nietzsche','work-nietzsche'].includes(route)){
     const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const normalize=n=>n?.textContent.replace(/\s+/g,' ').trim();
     const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Nietzsche source anchors '+lost.join(','));
-    const count=route==='author-nietzsche'?7:6;if(s.querySelectorAll('[data-np-reading]').length!==count||s.querySelectorAll('[data-np-reading] .a0-course-body p').length!==count*(route==='author-nietzsche'?4:3))issues.push('Nietzsche reading');
+    const count=route==='author-nietzsche'?7:6;if(s.querySelectorAll('[data-np-reading]').length!==count||s.querySelectorAll('[data-np-reading] .a0-course-body p').length!==(route==='author-nietzsche'?28:35))issues.push('Nietzsche reading');
     if(!s.querySelector('[data-np-historic]'))issues.push('Nietzsche historic source');
     if(route==='work-nietzsche'){
+     const course=[...s.querySelectorAll('[data-np67-reading]')],tables=[...s.querySelectorAll('[data-np67-table]')],jumps=[...s.querySelectorAll('[data-np67-table] [data-a0-course-target]')];
+     if(JSON.stringify(course.map(n=>n.querySelectorAll('p').length))!==JSON.stringify([6,7,6,6,7,3])||course.some(n=>n.closest('details'))||s.querySelectorAll('[data-np67-reading] [data-a0-context-regime="Nietzsche et la philosophie"]').length!==27)issues.push('Nietzsche monograph visible argument');
+     if(tables.length!==3||tables.some(n=>n.querySelectorAll('tbody tr').length!==4)||jumps.length!==12||jumps.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Nietzsche monograph analytical tables');
+
      const cells=[...src.content.querySelectorAll('[data-a1-lock-cell]')],after=[...s.querySelectorAll('[data-a1-lock-cell]')];
      if(cells.length!==28||after.length!==28||cells.some((n,i)=>n.dataset.a1LockCell!==after[i]?.dataset.a1LockCell||normalize(n)!==normalize(after[i])))issues.push('Nietzsche LOCK content');
      if(s.querySelectorAll('[data-np-theme]').length!==23||s.querySelectorAll('[data-np-depth-chapter]').length!==5||s.querySelectorAll('[data-np-theme] .a0-depth-comment p').length!==46)issues.push('Nietzsche depth');
