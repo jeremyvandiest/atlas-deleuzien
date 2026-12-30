@@ -9,7 +9,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.addInitScript(()=>{if(!sessionStorage.getItem('a0-test-old-store')){sessionStorage.setItem('a0-test-old-store','1');localStorage.setItem('atlas0-v11-reading-v2',JSON.stringify({'work-bergson':{y:99999,open:['d0'],old:true},'author-bergson':{marker:'keep'},trail:[{route:'work-bergson',from:99999}],bergsonLayout:7}))}});
   await page.goto(BASE);
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42',null,{timeout:30000});
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43',null,{timeout:30000});
   const migrated=await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')));
   assert.equal(migrated.bergsonLayout,8);assert.equal(migrated['work-bergson'],undefined);assert.equal(migrated['author-bergson'].marker,'keep');assert.deepEqual(migrated.trail,[]);
   assert.equal(await page.locator('.atlas-hub-lab').count(),0);
@@ -169,9 +169,9 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
-  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42'&&location.hash==='#/work-bergson');
+  await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
-  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42'&&location.hash==='#/atlas1');
+  await page.goto(BASE+'#/atlas0/lab');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&location.hash==='#/atlas1');
   assert.equal(await page.locator('.a0-lab-grid .a0-entry-link').count(),6);
   // Simondon work, completed before the migration, must render in the V11 reader.
   await page.evaluate(()=>go('author-simondon'));await page.waitForSelector('.a0-app[data-a0-route="author-simondon"]');
@@ -1284,7 +1284,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await klDeep.locator(':scope > summary').click();assert.equal(await klDeep.evaluate(d=>d.open),true);await page.locator('.a0-returnbar button').click();assert.equal(await klDeep.evaluate(d=>d.open),false);assert.equal(await klMap.evaluate(d=>d.open),true);
   await page.locator('#a0-kl-retour [data-a0-np-focus="a0-roy-unit-20"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-roy-unit-20"]').click();await page.waitForFunction(()=>location.hash==='#/work-royaumont'&&!!document.getElementById('a0-roy-unit-20'));
   await page.locator('#a0-roy-unit-20 [data-a0-np-focus="a0-kl-retour"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-kl-retour"]').click();await page.waitForFunction(()=>location.hash==='#/work-klossowski'&&!!document.getElementById('a0-kl-retour'));
-  await page.goto(BASE+'#/work-klossowski');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42'&&!!document.getElementById('a0-kl-reading'));
+  await page.goto(BASE+'#/work-klossowski');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&!!document.getElementById('a0-kl-reading'));
   // Nietzsche original book: corpus, map with both dates, local regime, return and reciprocal comparison.
   await page.evaluate(()=>go('author-nietzsche'));await page.locator('#a0-nt-tr-corpus').waitFor();
   await page.locator('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-tragedie"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-tr-reading"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-tragedie'&&!!document.getElementById('a0-nt-tr-reading'));
@@ -1299,7 +1299,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await ntMap.locator('[data-a0-course-target="a0-nt-tr-autocritique"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-tr-autocritique"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-tr-autocritique');
   await page.locator('#a0-nt-tr-unit-24 [data-a0-np-focus="a0-np-deep-art"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-np-deep-art"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche'&&!!document.getElementById('a0-np-deep-art'));
   await page.locator('#a0-np-deep-art [data-a0-np-focus="a0-nt-tr-unit-24"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-tr-unit-24"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-tragedie'&&!!document.getElementById('a0-nt-tr-unit-24'));
-  await page.goto(BASE+'#/work-nietzsche-tragedie');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42'&&!!document.getElementById('a0-nt-tr-reading'));
+  await page.goto(BASE+'#/work-nietzsche-tragedie');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&!!document.getElementById('a0-nt-tr-reading'));
   // The four Inactuelles: corpus access, all numbered sections, chapter and subject map, return and reciprocal comparison.
   await page.evaluate(()=>go('author-nietzsche'));await page.locator('#a0-nt-tr-corpus').waitFor();
   await page.locator('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-inactuelles"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-ci-reading"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-inactuelles'&&!!document.getElementById('a0-nt-ci-reading'));
@@ -1314,12 +1314,25 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await ciMap.locator('[data-a0-course-target="a0-nt-ci-wagner"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-ci-wagner"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-ci-wagner');
   await page.locator('#a0-nt-ci-wagner-9 [data-a0-np-focus="a0-nt-tr-unit-20"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-tr-unit-20"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-tragedie'&&!!document.getElementById('a0-nt-tr-unit-20'));
   await page.locator('#a0-nt-tr-unit-20 [data-a0-np-focus="a0-nt-ci-wagner-9"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-ci-wagner-9"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-inactuelles'&&!!document.getElementById('a0-nt-ci-wagner-9'));
-  await page.goto(BASE+'#/work-nietzsche-inactuelles');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42'&&!!document.getElementById('a0-nt-ci-reading'));
+  await page.goto(BASE+'#/work-nietzsche-inactuelles');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&!!document.getElementById('a0-nt-ci-reading'));
+  // Humain, trop humain I: entry, nine chapters, full range index, focused navigation, context and return.
+  await page.evaluate(()=>go('author-nietzsche'));await page.locator('#a0-nt-tr-corpus').waitFor();
+  await page.locator('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-humain"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-ht-reading"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-humain'&&!!document.getElementById('a0-nt-ht-reading'));
+  assert.equal(await page.locator('[data-nt-ht-chapter]').count(),9);assert.equal(await page.locator('[data-nt-ht-unit]').count(),35);
+  const htMap=page.locator('#a0-map-shell');if(!(await htMap.evaluate(d=>d.open)))await htMap.locator(':scope > summary').click();
+  await page.setViewportSize({width:844,height:390});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
+  await page.setViewportSize({width:390,height:844});const htIndex=page.locator('#a0-nt-ht-index');if(!(await htIndex.evaluate(d=>d.open)))await htIndex.locator(':scope > summary').click();
+  await htIndex.locator('[data-a0-course-target="a0-nt-ht-unit-92"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-ht-unit-92"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-ht-unit-92');
+  await page.locator('#a0-nt-ht-unit-92 [data-a0-local-term="Justice"]').click();assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Humain, trop humain I/i);await page.locator('#a0-dialog [data-a0-close-dialog]').click();
+  const htDepth=page.locator('#a0-nt-ht-deep-justice');assert.equal(await htDepth.evaluate(d=>d.open),false);await htDepth.locator(':scope > summary').click();assert.equal(await htDepth.evaluate(d=>d.open),true);await page.locator('.a0-returnbar button').click();assert.equal(await htDepth.evaluate(d=>d.open),false);assert.equal(await htIndex.evaluate(d=>d.open),true);
+  await page.locator('#a0-nt-ht-unit-145 [data-a0-np-focus="a0-nt-tr-unit-20"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-tr-unit-20"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-tragedie'&&!!document.getElementById('a0-nt-tr-unit-20'));
+  await page.locator('#a0-nt-tr-unit-20 [data-a0-np-focus="a0-nt-ht-unit-145"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-ht-unit-145"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-humain'&&!!document.getElementById('a0-nt-ht-unit-145'));
+  await page.goto(BASE+'#/work-nietzsche-humain');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&!!document.getElementById('a0-nt-ht-reading'));
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
   await context.setOffline(true);await page.reload();
-  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.42'&&!!document.querySelector('#a0-depth-index'));
+  await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.43'&&!!document.querySelector('#a0-depth-index'));
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
   await context.setOffline(false);
   assert.deepEqual(errors,[]);
