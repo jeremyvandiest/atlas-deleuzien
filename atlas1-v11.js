@@ -11,6 +11,7 @@ if(!Array.isArray(store.trail))store.trail=store.trail?[store.trail]:[];
 if(store.bergsonLayout!==8){const old=store['work-bergson'],valid=old?.anchor&&/^a0-course-(intro|one|two|three|four|five|end)$/.test(old.anchor);delete store['work-bergson'];if(valid)store['work-bergson']={anchor:old.anchor,y:0,open:[],resumeAnchor:true};store.trail=store.trail.filter(t=>t.route!=='work-bergson');store.bergsonLayout=8;persist()}
 if(store.humeLayout!==2){const r='work-es',old=store[r];if(store.humeLayout!==1)delete store['author-hume'];delete store[r];if(old?.anchor&&/^a0-hume-es-(reading|one|two|three|four|five|six|end)$/.test(old.anchor))store[r]={anchor:old.anchor,y:0,open:[],resumeAnchor:true};store.trail=store.trail.filter(t=>t.route!==r&&(store.humeLayout===1||t.route!=='author-hume'));store.humeLayout=2;persist()}
 if(store.kantLayout!==1){for(const r of ['author-kant','work-kant'])delete store[r];store.trail=store.trail.filter(t=>!['author-kant','work-kant'].includes(t.route));store.kantLayout=1;persist()}
+if(store.nietzscheLayout!==1){for(const r of ['author-nietzsche','work-nietzsche'])delete store[r];store.trail=store.trail.filter(t=>!['author-nietzsche','work-nietzsche'].includes(t.route));store.nietzscheLayout=1;persist()}
 let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
@@ -233,7 +234,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -7536,6 +7537,791 @@ function installKantMapTargets(c,r){
  }));
 }
 
+const npAuthor=[
+ [
+  "tragique",
+  "L’expérience tragique et la question de la vie",
+  "Que peut l’art devant ce qui rend l’existence douloureuse ?",
+  "Partir du problème grec puis suivre la transformation de Nietzsche.",
+  [
+   "La Naissance de la tragédie n’oppose pas le plaisir au malheur. Elle demande comment les Grecs ont inventé un art capable de présenter une existence marquée par la destruction et la souffrance. Nietzsche distingue l’apollinien, qui donne des contours et des images à l’expérience, et le dionysiaque, qui met en question les frontières de l’individu. La tragédie se forme dans leur relation, non dans la suppression de l’un au profit de l’autre.",
+   "Ce premier livre conserve des présupposés liés à Schopenhauer et à Wagner, que Nietzsche remettra lui-même en question. Son Essai d’autocritique de 1886 en fournit un indice : l’art grec n’autorise pas une simple métaphysique de consolation. Le problème de savoir si l’existence mérite d’être affirmée persiste, mais ses moyens de formulation changent.",
+   "Dans les textes ultérieurs, il ne s’agit plus principalement de justifier l’existence par une métaphysique de l’art. Il faut examiner les évaluations qui rendent la vie désirable ou condamnable. Voilà pourquoi le tragique conduit à la critique de la morale et non à une théorie esthétique isolée."
+  ],
+  "La Naissance de la tragédie, §§1–7 ; Essai d’autocritique (§§5–7)."
+ ],
+ [
+  "perspective",
+  "Les perspectives et la valeur de la vérité",
+  "Pourquoi rechercher la vérité, et au nom de quoi ?",
+  "Éprouver les prétentions de la connaissance sans sombrer dans le relativisme.",
+  [
+   "Supposons que deux historiens expliquent une institution par des documents différents et des problèmes différents. Le fait qu’ils occupent des perspectives ne signifie pas que leurs recherches se valent. Nietzsche conteste la possibilité d’un regard absolument dégagé des affects, des intérêts et des conditions de la connaissance. Une perspective peut néanmoins être étendue, comparée et éprouvée.",
+   "La critique devient plus radicale lorsqu’elle interroge la valeur de la vérité. Pourquoi l’exigence de vérité est-elle tenue pour inconditionnelle ? Dans Le Gai savoir, Nietzsche demande si la science elle-même ne conserve pas une conviction morale qu’elle n’a pas pensée. Cette question ne demande pas de préférer le mensonge mais d’examiner l’évaluation dont dépend la recherche.",
+   "Par-delà bien et mal et la troisième dissertation de La Généalogie de la morale poursuivent cette enquête. Une interprétation ne porte donc pas uniquement sur les opinions exprimées : elle examine les dispositions et les pratiques qui leur donnent sens, et ce que ces pratiques rendent possible ou impossible."
+  ],
+  "Le Gai savoir, §§110, 344 ; Par-delà bien et mal, §§1–6 ; Généalogie, III, §§12, 24–25."
+ ],
+ [
+  "forces",
+  "Le corps, les pulsions et la volonté de puissance",
+  "Pourquoi un sujet n’est-il pas le maître transparent de ses actes ?",
+  "Distinguer pluralité des tendances, ordre et commandement.",
+  [
+   "Une décision peut sembler sortir d’une volonté unique alors qu’elle mobilise des impulsions opposées, des habitudes, des attentes et des résistances. Nietzsche interroge l’unité derrière laquelle nous oublions cette pluralité. Le corps est aussi l’organisation de rapports entre activités qui ne se réduisent pas à une représentation consciente.",
+   "La volonté de puissance ne s’identifie pas au projet conscient de posséder un bien ou de commander aux autres. Nietzsche examine des phénomènes d’appropriation, de transformation et de résistance, y compris dans la connaissance et la maîtrise de soi. Le statut exact de la volonté de puissance varie suivant les textes publiés et les fragments posthumes : il ne faut pas la transformer sans précaution en une loi physique.",
+   "Deleuze construira à partir de ces problèmes une distinction systématique entre qualités des forces et qualités de la volonté de puissance. C’est une reconstruction philosophique déterminée, qu’il faut étudier dans son livre, et non supposer déjà exposée comme telle dans chaque ouvrage de Nietzsche."
+  ],
+  "Par-delà bien et mal, §§19, 23, 36 ; La Généalogie de la morale, II, §12."
+ ],
+ [
+  "morale",
+  "La généalogie des évaluations et de la culpabilité",
+  "Comment des valeurs finissent-elles par sembler évidentes ?",
+  "Lire les trois dissertations comme trois enquêtes distinctes et liées.",
+  [
+   "La première dissertation oppose deux manières de former les évaluations. Une évaluation aristocratique part d’une affirmation de soi ; la révolte morale des esclaves commence par constituer ce qu’elle dénonce. Nietzsche cherche à distinguer leurs genèses, pas seulement la signification courante des mots bien et mal. Ce diagnostic comporte des thèses historiques et des jugements de rang dont il faut discuter la portée.",
+   "La deuxième dissertation pose une autre question : comment un être capable d’oublier devient-il capable de répondre d’une promesse ? La formation d’une mémoire, les pratiques de dette et de châtiment, l’intériorisation des pulsions produisent des effets différents. La mauvaise conscience n’est pas identique à la simple mémoire de nos engagements.",
+   "La troisième demande pourquoi la souffrance reçoit un sens ascétique. Donner un sens à la douleur peut permettre de supporter l’existence, tout en retournant la volonté contre elle. Les trois dissertations convergent ainsi vers une critique de la valeur des évaluations morales, sans raconter trois étapes uniformes de l’histoire."
+  ],
+  "La Généalogie de la morale, Avant-propos §6 ; I §§10–13 ; II §§1–4, 12, 16 ; III §§13–28."
+ ],
+ [
+  "nihilisme",
+  "La mort de Dieu et le problème du nihilisme",
+  "Que devient une culture lorsque ses fondements cessent de convaincre ?",
+  "Distinguer disparition d’une croyance et transformation de l’évaluation.",
+  [
+   "Le récit de l’insensé dans Le Gai savoir ne se contente pas d’annoncer un athéisme. Il présente un événement dont les conséquences n’ont pas encore été assimilées : les cadres de signification et d’orientation d’une culture peuvent persister alors même que la croyance qui les soutenait a perdu sa force. L’annonce porte donc autant sur l’avenir des valeurs que sur la religion.",
+   "Le nihilisme désigne une difficulté plus profonde que la tristesse ou l’absence de règles. Les valeurs héritées peuvent continuer à dévaluer ce monde au nom d’un autre ; lorsqu’elles perdent leur crédit, l’existence semble à son tour perdre sa valeur. Substituer une nouvelle autorité à l’ancienne ne suffit pas nécessairement à transformer cette manière d’évaluer.",
+   "Zarathoustra expérimente une langue de la transformation. Les métamorphoses du chameau, du lion et de l’enfant font apparaître les limites successives de l’obéissance et de la libération. Il faut pouvoir créer une évaluation, et non seulement détruire une obligation."
+  ],
+  "Le Gai savoir, §§125, 343 ; Ainsi parlait Zarathoustra, Prologue et Les trois métamorphoses."
+ ],
+ [
+  "retour",
+  "L’éternel retour et la création des valeurs",
+  "Pourrions-nous affirmer notre vie sans réclamer qu’elle ait été autre ?",
+  "Distinguer épreuve de pensée, hypothèse cosmologique et lecture deleuzienne.",
+  [
+   "Le §341 du Gai savoir met le lecteur devant une hypothèse : chaque événement de cette vie, dans son détail, reviendrait. Nietzsche ne donne pas dans cet aphorisme une démonstration cosmologique. La manière dont on reçoit cette pensée révèle un rapport à l’existence, et la difficulté demeure même si l’on ne tranche pas son statut métaphysique.",
+   "Dans Zarathoustra, le retour engage aussi le problème du dégoût, du temps et de la possibilité d’affirmer ce qui ne peut être changé. L’affirmation ne se confond pas avec le fait d’approuver tout ce que font les autres ou de consentir à l’injustice. Elle désigne une transformation de la manière de rapporter l’existence à ses conditions.",
+   "Deleuze fait du retour un principe sélectif et une affirmation du devenir : il ne s’agit pas simplement de reproduire chaque identité. Cette lecture constitue un geste philosophique singulier, discuté parmi les lecteurs de Nietzsche. La distinguer de l’expérience proposée dans Le Gai savoir ouvre un vrai dialogue entre les deux philosophes."
+  ],
+  "Le Gai savoir, §§276, 341 ; Zarathoustra III, De la vision et de l’énigme et Le convalescent."
+ ],
+ [
+  "style",
+  "Devenir philosophe : exercices de perspective, styles et conflits",
+  "Par quel type d’écriture une pensée peut-elle transformer l’évaluation ?",
+  "Lire les ouvrages comme des interventions différentes, non comme un système à déduire.",
+  [
+   "Le Gai savoir, les discours de Zarathoustra et les dissertations de la Généalogie ne font pas travailler le lecteur de la même façon. L’aphorisme appelle une reprise et une interprétation ; le récit dramatise des problèmes ; la dissertation reconstruit des processus. Les formes sont des instruments de pensée et ne sont pas interchangeables.",
+   "Il faut en outre prendre au sérieux les tensions du corpus : les critiques nietzschéennes de la moralité égalitaire, ses propositions de hiérarchie et ses affirmations sur la culture ne disparaissent pas en les renommant « création personnelle ». Lire avec rigueur suppose de comprendre et de discuter leurs présupposés sans transformer une philosophie de l’affirmation en programme d’adhésion.",
+   "Le Crépuscule des idoles et Ecce Homo donnent enfin à la critique une forme rétrospective, polémique et expérimentale. Le projet de Deleuze, lui, sélectionne et articule plusieurs opérations de Nietzsche pour renouveler la philosophie de la différence. Les deux corpus restent ouverts à la confrontation, sans que la lecture de 1962 se substitue à Nietzsche."
+  ],
+  "Généalogie, Avant-propos §8 ; Crépuscule des idoles, préface ; Ecce Homo, Pourquoi j’écris de si bons livres."
+ ]
+];
+const npWork=[
+ [
+  "one",
+  "I — Le tragique",
+  "Comment donner sens et valeur à un phénomène sans poser d’emblée un juge extérieur ?",
+  "Passer de l’interprétation des forces à l’affirmation du devenir.",
+  [
+   "Deleuze part de deux questions liées : quel rapport de forces donne son sens à un phénomène, et quel mode d’existence donne valeur à cette évaluation ? Un même rite peut servir une puissance de création ou un mécanisme de culpabilisation. Ce changement ne réside pas dans le rite considéré isolément ; il dépend de la force qui s’en empare. La généalogie remonte donc à la différence des évaluations, au lieu de prendre leur contenu déclaré pour leur fondement.",
+   "Le tragique donne à cette démarche sa portée philosophique. Dans une lecture dialectique, la contradiction et sa résolution paraissent nécessaires pour penser l’existence. Deleuze oppose à cette image le mouvement d’une force qui affirme sa différence, et relit les transformations de Dionysos depuis La Naissance de la tragédie. Le tragique ne consiste pas à valoriser la souffrance ; il refuse d’en faire l’argument d’une condamnation du devenir.",
+   "Ce déplacement conduit à l’innocence du devenir et au coup de dés : affirmer le hasard qui se présente, puis la nécessité de sa combinaison, plutôt que d’expliquer l’existence en invoquant une intention cachée. Le retour prend ici une première figure. Mais cette philosophie de l’affirmation exige à présent une théorie précise de la différence entre les forces."
+  ],
+  "Chapitre I, §§1–16 (pagination PDF historique 6–49)."
+ ],
+ [
+  "two",
+  "II — Actif et réactif",
+  "Comment distinguer des forces qui s’exercent les unes sur les autres ?",
+  "Comprendre la différence de quantité, la qualité et l’élément génétique.",
+  [
+   "Un corps, pour Deleuze lisant Nietzsche, se définit par un rapport de forces. Une force n’existe pas comme une substance isolée qui posséderait ensuite des relations. Sa qualité active ou réactive dépend de sa différence avec d’autres forces. Il serait donc erroné de juger cette qualité à partir de la seule réussite d’un individu ou de sa place sociale.",
+   "La volonté de puissance est l’élément différentiel et génétique du rapport : elle ne désigne pas le complément psychologique d’un pouvoir déjà constitué. Elle rend intelligible la détermination des forces et le sens dans lequel un rapport se forme. Il faut distinguer force et volonté, actif et réactif, affirmation et négation ; leurs correspondances ne sont pas de simples synonymes.",
+   "Le devenir-réactif montre pourquoi la domination effective ne permet pas de reconnaître automatiquement l’activité. Les forces réactives peuvent triompher par séparation des forces actives d’avec ce qu’elles peuvent. Deleuze revient alors au retour, d’abord par la question cosmologique du devenir, puis comme épreuve sélective. À partir de ces rapports, la critique peut maintenant demander quelles forces parlent dans une vérité ou une valeur."
+  ],
+  "Chapitre II, §§1–15 (PDF 50–89)."
+ ],
+ [
+  "three",
+  "III — La critique",
+  "Que faudrait-il critiquer pour que la pensée ne présuppose pas déjà ses valeurs ?",
+  "Transformer la question de la légitimité en évaluation généalogique.",
+  [
+   "La question qui ? ne vise pas le nom d’un individu derrière toute pensée. Elle demande quel type de force et de volonté s’exprime dans une assertion, une conduite ou une institution. La dramatisation substitue ces déterminations à l’abstraction qui suppose le sens et la valeur du phénomène donnés d’avance. Une même notion peut recevoir des interprétations opposées.",
+   "Deleuze confronte cette méthode à Kant et à Schopenhauer. Il reconnaît dans Kant le projet d’une critique immanente mais estime que la raison y soustrait certaines de ses propres évaluations à la critique. Il conteste également une conception de la volonté qui ferait de la puissance un objet représenté et de la négation de la volonté une issue. La critique de Nietzsche exige d’évaluer les valeurs elles-mêmes, pas simplement de dénoncer les erreurs au nom d’une vérité incontestée.",
+   "Ce déplacement affecte l’image de la pensée. La vérité d’une proposition ne suffit pas à en déterminer le sens ; la pensée peut conserver des valeurs qui l’empêchent d’explorer ce qu’elle peut. L’art et la possibilité d’une science active donnent un contrepoint à cette réduction de la pensée à la reconnaissance. La critique appelle alors la genèse concrète des évaluations réactives."
+  ],
+  "Chapitre III, §§1–15 (PDF 90–134)."
+ ],
+ [
+  "four",
+  "IV — Du ressentiment à la mauvaise conscience",
+  "Comment les forces réactives modifient-elles les conditions mêmes de l’action ?",
+  "Reconstruire les mécanismes distincts de ressentiment, intériorisation et culpabilisation.",
+  [
+   "Le ressentiment ne signifie pas seulement garder rancune. Deleuze reconstruit un rapport où les traces d’excitations anciennes envahissent la conscience et empêchent la réaction de se terminer dans l’activité. La faculté active d’oubli ne détruit pas les souvenirs ; elle empêche qu’ils occupent tout le champ de l’action. C’est à partir de ce fonctionnement que le ressentiment devient producteur d’évaluations.",
+   "La fiction morale sépare ensuite la force de ce qu’elle peut faire : on postule un sujet libre de ne pas exercer sa force et on transforme l’activité en faute. Le retournement de la force contre elle-même et l’interprétation sacerdotale de la douleur forment deux moments de la mauvaise conscience. Cette distinction permet de comprendre comment la culpabilité multiplie la souffrance plutôt que de l’expliquer par une essence du sujet.",
+   "La culture, la dette et le châtiment apportent un autre plan : la formation d’un être capable de répondre de ses actes ne se réduit pas à sa culpabilisation. Deleuze distingue une activité générique, ses détournements historiques et la perspective de l’individu souverain. L’idéal ascétique rassemble les mécanismes réactifs en donnant à la souffrance une valeur contre la vie. Il ouvre le problème du nihilisme."
+  ],
+  "Chapitre IV, §§1–16 (PDF 135–177)."
+ ],
+ [
+  "five",
+  "V — Le surhomme : contre la dialectique",
+  "Pourquoi renverser les anciennes valeurs ne suffit-il pas ?",
+  "Suivre les métamorphoses du nihilisme jusqu’à la transmutation.",
+  [
+   "La volonté de néant donne d’abord un sens aux forces réactives, puis leur rapport se modifie quand les valeurs supérieures cessent d’être crues. Le nihilisme peut prendre des formes négative, réactive ou passive. Il ne faut donc pas mesurer la rupture à l’annonce de la mort de Dieu : les hommes peuvent conserver son mode d’évaluation jusque dans la refonte de leurs valeurs.",
+   "La critique de la dialectique prend ici une fonction précise. Dépasser une négation par une autre négation n’engendre pas, aux yeux de Deleuze, une affirmation première. Même l’homme supérieur, capable de contester Dieu et de porter de nouvelles charges, reste pris dans la logique qu’il critique. Le surhomme n’est pas son degré le plus élevé mais l’indice d’une autre manière d’évaluer.",
+   "La transmutation désigne ce changement d’élément. La négation devient active en s’opposant à ce qui nie la vie ; elle n’est plus le principe qui justifie la création. Dans la double affirmation, l’affirmation du devenir est elle-même affirmée : Deleuze lit Dionysos et Ariane comme des figures de ce redoublement. L’éternel retour devient la pensée de la sélection du devenir affirmatif, interprétation propre au livre."
+  ],
+  "Chapitre V, §§1–13 (PDF 178–231)."
+ ],
+ [
+  "end",
+  "Conclusion — La critique au service de l’affirmation",
+  "Pourquoi la généalogie ne conduit-elle pas à un scepticisme généralisé ?",
+  "Dégager la cohérence du trajet sans réduire Nietzsche à Deleuze.",
+  [
+   "Relire le trajet montre que la théorie des forces ne constitue pas un chapitre détachable d’une doctrine de la morale. Elle permet de passer du sens des phénomènes au type d’évaluation qui les produit, puis à la genèse du nihilisme. Ainsi la critique n’est pas l’activité d’un juge qui applique un modèle à l’existence : elle examine la production de ce modèle et son effet sur la vie.",
+   "L’affirmation s’oppose moins à telle proposition négative qu’à une manière de faire de la négation le fondement de l’existence. C’est ce que la confrontation avec la dialectique cherche à rendre intelligible. Dans Différence et répétition, Deleuze réinvestira certaines de ces opérations dans une ontologie de la différence et du retour ; il ne suffit pas de transférer mécaniquement toute la typologie de 1962.",
+   "Le dossier des textes de Nietzsche et le colloque de Royaumont demeurent des lectures distinctes. Les positions des intervenants sur le retour, le monde, la valeur et l’interprétation rencontrent le projet de Deleuze sans lui être subordonnées. C’est le rôle de ces raccords de rendre des écarts lisibles."
+  ],
+  "Conclusion (PDF 232–236)."
+ ]
+];
+const npDepth=[
+ [
+  "sens",
+  "one",
+  "L’interprétation multiple et la valeur des valeurs",
+  1,
+  4,
+  [
+   "Sens",
+   "Valeur",
+   "Généalogie"
+  ],
+  [
+   "Une histoire de la punition peut expliquer sa formation et pourtant manquer sa fonction actuelle : châtier, intimider, compenser ou exclure ne sont pas une essence immuable. Le texte de Nietzsche sur la généalogie distingue précisément l’origine d’une pratique et les usages dont elle devient l’instrument. Deleuze étend cette distinction : le phénomène est le signe d’une force qui se l’approprie, et la pluralité des appropriations n’est pas une indétermination pure.",
+   "L’évaluation demande ensuite de quelle qualité de volonté dépend l’interprétation. On peut expliquer une valeur par sa fonction et continuer à présupposer que cette fonction est bonne. La généalogie doit atteindre cette différence sans invoquer une valeur abstraite de la valeur. C’est le ressort de la critique du modèle dialectique de la contradiction."
+  ],
+  "perspective"
+ ],
+ [
+  "art",
+  "one",
+  "De la tragédie grecque à l’affirmation dionysiaque",
+  5,
+  8,
+  [
+   "Affirmation",
+   "Valeur",
+   "Volonté de puissance"
+  ],
+  [
+   "Dionysos ne conserve pas un sens identique dans tous les textes. Le jeune Nietzsche conçoit encore une relation entre l’individuation apollinienne et une unité dionysiaque qui s’en distingue. Deleuze souligne la transformation du tragique lorsque l’affirmation se rapporte à la multiplicité et au devenir eux-mêmes, et non à une unité profonde qui les rachèterait.",
+   "La confrontation de Dionysos et du Crucifié porte alors sur deux interprétations de la souffrance. Le même fait de souffrir peut devenir signe d’une existence à condamner ou relever d’une existence qui n’a pas à être justifiée par une instance transcendante. La distinction n’autorise pas à valoriser la douleur pour elle-même."
+  ],
+  "tragique"
+ ],
+ [
+  "des",
+  "one",
+  "Le hasard, l’innocence et le coup de dés",
+  9,
+  12,
+  [
+   "Éternel retour",
+   "Affirmation / négation"
+  ],
+  [
+   "Dans un lancer de dés, on pourrait vouloir éliminer le hasard par une série de tentatives jusqu’à obtenir un résultat prévu. Deleuze donne au coup de dés un autre sens : affirmer le hasard de la rencontre et la nécessité de ce qui en résulte. Il ne s’agit pas d’une théorie des probabilités, mais d’un rapport entre hasard et nécessité qui refuse de les opposer comme erreur et loi.",
+   "L’innocence du devenir écarte une hypothèse morale préalable selon laquelle l’existence devrait rendre des comptes à un tribunal métaphysique. La nécessité de la combinaison ne signifie pas que chaque événement soit voulu consciemment. Le rapport au retour va permettre de penser cette affirmation sans réinstaller une finalité qui expliquerait le devenir de l’extérieur."
+  ],
+  "retour"
+ ],
+ [
+  "symboles",
+  "one",
+  "Le tragique comme épreuve, et non décor héroïque",
+  13,
+  16,
+  [
+   "Affirmation",
+   "Sens",
+   "Valeur"
+  ],
+  [
+   "Le rapprochement de Nietzsche et Mallarmé fait apparaître la différence entre l’affirmation du hasard et une tentative de donner au hasard une résolution symbolique. L’intérêt de la confrontation n’est pas de classer les deux poètes par une étiquette commune : il faut examiner la fonction attribuée à l’événement du lancer et à sa nécessité.",
+   "La pierre de touche du tragique est la possibilité d’affirmer la vie sans lui demander une justification dans la souffrance même. À ce niveau, le rire, la danse et le jeu sont des opérateurs d’évaluation : ils signalent un autre rapport à la lourdeur, non des preuves biographiques de bonheur."
+  ]
+ ],
+ [
+  "corps",
+  "two",
+  "Quantité, qualité et hiérarchie relationnelle",
+  1,
+  5,
+  [
+   "Corps",
+   "Force",
+   "Force active",
+   "Force réactive"
+  ],
+  [
+   "Une seule force isolée ne donne aucune mesure de sa qualité. Dans un rapport, la différence de quantité fait apparaître une force dominante et une force dominée, mais Deleuze n’identifie pas cette relation initiale à n’importe quel résultat historique. La quantité est relationnelle, non une unité universelle qui permettrait une addition de forces indépendantes.",
+   "La discussion de la science et de l’équilibre ne fournit pas une réfutation expérimentale des lois physiques. Elle interroge les modèles qui privilégient la conservation, l’annulation des différences ou l’état terminal. L’aspect cosmologique du retour doit donc être distingué de son statut spéculatif et de la preuve scientifique que le livre ne fournit pas."
+  ],
+  "forces"
+ ],
+ [
+  "puissance",
+  "two",
+  "Ce qui engendre la différence dans le rapport",
+  6,
+  10,
+  [
+   "Volonté de puissance",
+   "Force",
+   "Actif / réactif",
+   "Évaluation"
+  ],
+  [
+   "Deleuze refuse de définir la volonté de puissance comme la force elle-même, ou comme la représentation d’une puissance à acquérir. Elle est la détermination différentielle et génétique par laquelle des forces entrent dans un rapport et reçoivent leurs qualités. On peut comprendre la distinction en examinant le mode de relation plutôt qu’en recherchant un agent supplémentaire caché derrière les forces.",
+   "La hiérarchie généalogique mesure le type de rapport, non le nombre de succès ou de dominés. L’image renversée que les forces réactives donnent de l’activité doit être comprise avant de juger ce qui a gagné. À cet endroit, la méthode de la mesure devient inséparable de la critique de la représentation."
+  ]
+ ],
+ [
+  "pathos",
+  "two",
+  "Pouvoir d’être affecté et devenir-réactif",
+  11,
+  13,
+  [
+   "Pouvoir d’être affecté",
+   "Actif / réactif",
+   "Volonté de puissance"
+  ],
+  [
+   "Il ne suffit pas de demander ce qu’une force impose. Il faut aussi examiner comment elle est affectée, ce qu’elle accueille et ce que ses relations lui permettent d’effectuer. Deleuze met le pathos au centre de ce problème. Être affecté ne signifie donc pas être automatiquement réactif, pas plus qu’agir ne signifie toujours commander consciemment.",
+   "Une force peut être séparée de sa puissance d’agir par un rapport qui transforme ses conditions d’exercice. Cette transformation explique comment l’activité devient réactive ; elle ne se réduit pas à la diminution arithmétique d’une énergie. Voilà pourquoi le problème du devenir ne peut être résolu par une typologie statique des personnes."
+  ]
+ ],
+ [
+  "selection",
+  "two",
+  "Les deux sélections et la difficulté du retour",
+  14,
+  15,
+  [
+   "Éternel retour",
+   "Affirmation / négation",
+   "Nihilisme"
+  ],
+  [
+   "La première sélection donne au vouloir une règle exigeante : ne pas se contenter d’une volonté qui ne veut qu’une fois, à condition de se retrancher de ses conséquences. Cependant, cette règle ne suffit pas à exclure les formes les plus puissantes de négation, qui peuvent elles-mêmes prétendre à la répétition.",
+   "Le deuxième moment, ontologique selon Deleuze, concerne le rapport de la négation à l’affirmation dans le retour. Le devenir-actif requiert une transformation qui exclut le devenir-réactif en tant que tel, et non une liste de personnes jugées indignes de revenir. Cette construction n’est ni une version littérale incontestée du §341 du Gai savoir ni une doctrine de répétition chronologique."
+  ]
+ ],
+ [
+  "qui",
+  "three",
+  "La dramatisation et les sciences humaines",
+  1,
+  3,
+  [
+   "Généalogie",
+   "Sens",
+   "Évaluation"
+  ],
+  [
+   "Demander ce qu’est une loi morale en général fait perdre la diversité des pratiques qui peuvent lui donner sens. Demander qui veut cette loi, dans quelles conditions, et ce que cette volonté produit, conduit à déterminer un type de rapport. Le type n’est ni l’identité civile de celui qui parle ni une étiquette psychologique appliquée à son caractère.",
+   "La méthode impose de différencier les objets des sciences humaines : une institution peut changer de fonction sans changer immédiatement de forme. Interpréter le signe signifie établir des rapports déterminés, non attribuer arbitrairement une intention cachée à toute conduite. La question qui ? est alors une question de genèse."
+  ]
+ ],
+ [
+  "volonte",
+  "three",
+  "Trois contresens sur la volonté, création et Schopenhauer",
+  4,
+  6,
+  [
+   "Volonté de puissance",
+   "Affirmation / négation",
+   "Valeur"
+  ],
+  [
+   "Chercher la puissance comme objet de représentation, juger la volonté par des valeurs déjà établies ou limiter sa manifestation à un affrontement externe reconduisent ce que Deleuze veut dépasser. La volonté ne devient pas créatrice parce qu’elle gagne une compétition dont les critères de réussite auraient été fixés avant elle.",
+   "La confrontation avec Schopenhauer déplace donc aussi le problème de la souffrance. Si l’essence de la volonté est conçue comme manque ou contradiction, la négation de la volonté devient une issue intelligible. Deleuze rapporte au contraire les valeurs à la qualité de la volonté qui les engendre. Créer n’est pas combler un manque en possédant son objet."
+  ]
+ ],
+ [
+  "critique",
+  "three",
+  "Le plan généalogique et la critique de Kant",
+  7,
+  10,
+  [
+   "Généalogie",
+   "Valeur",
+   "Volonté de puissance"
+  ],
+  [
+   "Kant demande à quelles conditions une faculté peut faire un usage légitime de ses prétentions. Deleuze reconnaît l’importance de cette immanence critique, mais demande si les facultés, leurs accords et les intérêts de la raison ont eux-mêmes fait l’objet d’une évaluation. L’objection ne veut pas disqualifier Kant par une psychologie de ses intentions.",
+   "Dans sa reconstruction de Nietzsche, la critique devient inséparable d’une genèse des valeurs : il ne suffit pas de vérifier la validité d’une règle, il faut demander selon quelle différence elle s’est constituée. Cette transformation n’abolit pas la distinction entre vrai et faux ; elle ajoute à la question de leur validité celle du sens et de la valeur."
+  ]
+ ],
+ [
+  "verite",
+  "three",
+  "Vérité, art et nouvelle image de la pensée",
+  11,
+  15,
+  [
+   "Volonté de vérité",
+   "Image de la pensée",
+   "Pensée forcée",
+   "Affirmation"
+  ],
+  [
+   "Une proposition vraie peut être mobilisée pour interrompre une recherche ou pour ouvrir un problème. La vérité ne suffit donc pas à expliquer la force qui s’exprime dans son usage. Nietzsche examine l’idéal ascétique jusque dans le rapport de la science à la vérité ; Deleuze en tire une critique de l’image selon laquelle la pensée voudrait naturellement le vrai.",
+   "L’art intervient par sa puissance de produire des perspectives et des formes de vie, non parce que tout énoncé faux serait libérateur. La pensée ne commence plus uniquement avec une bonne volonté de reconnaître ce qui est déjà constitué. Cette inflexion prépare les analyses de la rencontre et de la pensée forcée dans Différence et répétition."
+  ],
+  "style"
+ ],
+ [
+  "oubli",
+  "four",
+  "Mémoire des traces et faculté d’oubli",
+  1,
+  4,
+  [
+   "Ressentiment",
+   "Actif / réactif",
+   "Force"
+  ],
+  [
+   "L’oubli actif n’est ni absence de mémoire ni décision de se détourner d’un incident. Il est la possibilité de maintenir une distinction fonctionnelle entre les traces du passé et la réaction à une excitation présente. Dans le modèle de Deleuze, les traces peuvent être conservées sans déterminer directement chaque réaction.",
+   "Le ressentiment se constitue lorsque ces traces occupent la conscience et empêchent la réaction d’être agie. L’incapacité d’en finir ne produit pourtant pas encore nécessairement une morale. Pour rendre compte du passage vers une évaluation, il faut introduire le renversement du rapport entre la puissance effective et ce que l’on lui impute."
+  ]
+ ],
+ [
+  "fiction",
+  "four",
+  "La fiction du sujet et le renversement des valeurs",
+  5,
+  7,
+  [
+   "Ressentiment",
+   "Généalogie",
+   "Actif / réactif"
+  ],
+  [
+   "Une fiction consiste à représenter la force comme une activité dont un sujet indépendant pourrait librement choisir de ne pas faire usage. Le critère de jugement se déplace : l’action spontanée devient imputable comme faute, et l’impuissance peut être représentée comme mérite. C’est le mécanisme qu’examine Nietzsche dans la première dissertation de la Généalogie.",
+   "Le prêtre donne à ce renversement une fonction de direction et d’organisation. Il ne suffit donc pas d’invoquer une mauvaise intention individuelle pour rendre compte de la production de valeurs réactives. Deleuze cherche à décrire comment des rapports de forces s’organisent dans un dispositif d’interprétation."
+  ],
+  "morale"
+ ],
+ [
+  "douleur",
+  "four",
+  "Intériorisation de la force, puis interprétation de la douleur",
+  8,
+  10,
+  [
+   "Mauvaise conscience",
+   "Dette",
+   "Ressentiment"
+  ],
+  [
+   "La force empêchée de se déployer vers l’extérieur se retourne contre elle-même. Ce premier moment explique la production d’une douleur intérieure, mais pas encore le jugement selon lequel elle sanctionnerait une faute. Le retournement matériel et l’interprétation morale sont deux opérations qu’une lecture trop rapide confond.",
+   "Le prêtre ascétique dirige ensuite le ressentiment vers le sujet souffrant en lui proposant une explication de sa douleur. Le sens de la souffrance est obtenu au prix d’une multiplication de la culpabilité. Dans cette généalogie le mécanisme n’est pas un diagnostic clinique que l’on pourrait appliquer à un individu simplement parce qu’il éprouve de la culpabilité."
+  ]
+ ],
+ [
+  "culture",
+  "four",
+  "La promesse, la dette et les trois régimes de culture",
+  11,
+  14,
+  [
+   "Individu souverain",
+   "Dette",
+   "Mauvaise conscience"
+  ],
+  [
+   "Rendre possible une promesse engage une mémoire de la volonté, distincte de l’accumulation indéfinie de traces. Nietzsche examine les pratiques historiques et cruelles par lesquelles une telle capacité a été formée. Le caractère violent de ces pratiques ne suffit cependant pas à identifier tout effet culturel à la mauvaise conscience.",
+   "Deleuze distingue l’activité générique de culture, son appropriation historique par des forces réactives et le produit posthistorique qu’est l’individu souverain. La responsabilité ne doit pas être uniformément confondue avec dette infinie et culpabilité. Cette distinction qualifie la carte de la culture : elle n’est pas une justification de la violence historique."
+  ]
+ ],
+ [
+  "ascese",
+  "four",
+  "Trois fictions et organisation ascétique",
+  15,
+  16,
+  [
+   "Idéal ascétique",
+   "Nihilisme",
+   "Mauvaise conscience"
+  ],
+  [
+   "Le mouvement du ressentiment, de la mauvaise conscience et de l’idéal ascétique ne répète pas trois fois le même processus : chacun ajoute une détermination spécifique. Le renversement moral, l’intériorisation de la force et l’interprétation qui valorise la négation donnent à la souffrance des fonctions différentes.",
+   "L’idéal ascétique procure une orientation à la volonté en donnant un sens à la souffrance, fût-il négateur. Il faut donc expliquer sa capacité d’organisation, non simplement l’identifier à l’absence de volonté. Cette puissance paradoxale annonce la rupture et l’alliance du nihilisme avec les forces réactives dans le dernier chapitre."
+  ]
+ ],
+ [
+  "nihil",
+  "five",
+  "Les figures du nihilisme et la mort de Dieu",
+  1,
+  3,
+  [
+   "Nihilisme",
+   "Mort de Dieu",
+   "Idéal ascétique"
+  ],
+  [
+   "La volonté de néant soutient d’abord la dévaluation de l’existence au nom de valeurs supérieures. Lorsque les valeurs supérieures disparaissent, les forces réactives peuvent vouloir les remplacer sans changer leur qualité : l’homme se fait lui-même instance de jugement. Le nihilisme passif désigne une autre issue, l’épuisement du vouloir.",
+   "La mort de Dieu reçoit donc plusieurs interprétations suivant les forces qui la signifient. Il n’existe pas une succession psychologique obligatoire dans la vie d’une personne. Les analyses de la pitié et de la religion permettent à Deleuze de différencier les formes d’un nihilisme historiquement et généalogiquement déterminé."
+  ],
+  "nihilisme"
+ ],
+ [
+  "dialectique",
+  "five",
+  "Pourquoi la négation de la négation ne suffit pas",
+  4,
+  6,
+  [
+   "Transmutation",
+   "Affirmation / négation",
+   "Nihilisme"
+  ],
+  [
+   "Deleuze conteste une reconstruction qui ferait du dépassement de l’ancien idéal la négation d’une négation et verrait dans ce mouvement une affirmation par principe. Le modèle du ressentiment montre au contraire comment une activité peut rester dépendante de ce à quoi elle s’oppose. La confrontation avec Hegel et Stirner précise ainsi le problème.",
+   "La transmutation porte sur l’élément qui engendre les valeurs. Il ne s’agit pas de choisir le contenu inverse d’une valeur morale donnée, mais de rendre possible une création qui ne tire pas son principe du rejet. D’où la distinction entre reconnaissance du nihilisme et transformation effective du vouloir."
+  ]
+ ],
+ [
+  "superieur",
+  "five",
+  "L’homme supérieur et l’échec du porteur",
+  7,
+  8,
+  [
+   "Surhomme",
+   "Transmutation",
+   "Affirmation"
+  ],
+  [
+   "Les personnages de la quatrième partie de Zarathoustra ne composent pas une définition uniforme de l’homme supérieur. Ils montrent des puissances et des faiblesses différentes, notamment l’ambivalence d’une activité qui s’exerce encore sous le régime réactif. On peut accomplir un exploit tout en rapportant sa valeur à l’obligation de porter une charge.",
+   "Le surhomme ne désigne donc pas une catégorie biologique, un idéal d’homme plus fort physiquement ou un groupe social privilégié. Dans la lecture de Deleuze il est lié à une mutation du principe d’évaluation. La distinction empêche de rabattre le devenir-actif sur le perfectionnement quantitatif d’un type déjà constitué."
+  ]
+ ],
+ [
+  "transmutation",
+  "five",
+  "Le point focal : raison de connaître et raison d’être",
+  9,
+  9,
+  [
+   "Transmutation",
+   "Volonté de puissance",
+   "Nihilisme",
+   "Affirmation / négation"
+  ],
+  [
+   "Le fait que nous connaissions la volonté de puissance à travers le ressentiment et la mauvaise conscience ne signifie pas que sa nature soit la négation. Deleuze distingue la raison de connaître (ratio cognoscendi), ici le nihilisme qui révèle une puissance sous sa forme négative, et la raison d’être (ratio essendi), l’affirmation comme condition dont peuvent dériver des valeurs nouvelles. Cette dissymétrie explique pourquoi connaître la volonté de puissance à partir du négatif ne suffit pas à en penser l’élément affirmatif.",
+   "La transmutation ne remplace donc pas simplement un élément par son contraire : elle convertit la fonction de la négation. Lorsque la volonté de néant rompt avec les forces réactives qui l’avaient soutenue, le nihilisme atteint chez Deleuze son point d’achèvement en se retournant contre son propre principe. C’est une construction philosophique de dépassement des formes réactives, et non une prescription de destruction de personnes ou une invitation à se faire du mal."
+  ]
+ ],
+ [
+  "affirmation",
+  "five",
+  "Affirmer n’est ni porter ni consentir",
+  10,
+  11,
+  [
+   "Affirmation",
+   "Affirmation / négation",
+   "Transmutation"
+  ],
+  [
+   "Le oui de l’âne ne suffit pas à caractériser l’affirmation. On peut accepter toutes les charges du monde tout en leur attribuant la valeur que leur avait donnée la négation. Cette acceptation demeure tributaire des valeurs déjà constituées. Deleuze distingue le fait de supporter le réel tel qu’il est évalué et le geste qui transforme la production de sa valeur.",
+   "L’activité de la négation change elle aussi : la critique peut refuser une organisation qui entrave la vie sans faire du refus le principe de la valeur. Le passage de l’homme qui porte au créateur n’est donc pas une apologie de la passivité devant l’injustice. Il introduit un autre sens de l’affirmation, préparant son redoublement."
+  ]
+ ],
+ [
+  "retouraffirmatif",
+  "five",
+  "Ariane, Dionysos et l’affirmation redoublée",
+  12,
+  13,
+  [
+   "Éternel retour",
+   "Affirmation / négation",
+   "Surhomme",
+   "Transmutation"
+  ],
+  [
+   "La relation de Dionysos avec Ariane donne forme à la différence entre affirmer et affirmer cette affirmation. La multiplicité et le devenir ne reçoivent pas leur unité d’une identité qui les précède : Deleuze pense le retour comme affirmation de la puissance même qui affirme. La seconde affirmation ne résout pas une contradiction ; elle porte l’affirmation à une seconde puissance.",
+   "Zarathoustra intervient dans le passage entre transmutation et retour, tandis que Dionysos figure l’élément affirmatif. Cette distinction permet de relier la sélection à la pensée de l’être du devenir. Elle ne constitue pas l’unique interprétation possible de l’éternel retour chez Nietzsche ; la confrontation avec les lectures du colloque de Royaumont en rend les enjeux explicites."
+  ]
+ ]
+];
+const npPages={
+ "one": [
+  6,
+  9,
+  12,
+  14,
+  17,
+  20,
+  22,
+  25,
+  28,
+  31,
+  34,
+  37,
+  39,
+  42,
+  44,
+  47
+ ],
+ "two": [
+  50,
+  52,
+  54,
+  56,
+  59,
+  62,
+  65,
+  69,
+  72,
+  73,
+  76,
+  79,
+  81,
+  84,
+  87
+ ],
+ "three": [
+  90,
+  93,
+  96,
+  98,
+  101,
+  103,
+  106,
+  109,
+  111,
+  114,
+  115,
+  119,
+  122,
+  124,
+  126
+ ],
+ "four": [
+  135,
+  136,
+  139,
+  141,
+  145,
+  148,
+  150,
+  154,
+  156,
+  158,
+  161,
+  163,
+  166,
+  170,
+  172,
+  176
+ ],
+ "five": [
+  178,
+  180,
+  184,
+  188,
+  192,
+  195,
+  198,
+  200,
+  205,
+  210,
+  216,
+  222,
+  226
+ ]
+};
+const npTitles={
+ "one": [
+  "Le concept de généalogie",
+  "Le sens",
+  "Philosophie de la volonté",
+  "Contre la dialectique",
+  "Le problème de la tragédie",
+  "L’évolution de Nietzsche",
+  "Dionysos et le Christ",
+  "L’essence du tragique",
+  "Le problème de l’existence",
+  "Existence et innocence",
+  "Le coup de dés",
+  "Conséquences pour l’éternel retour",
+  "Symbolisme de Nietzsche",
+  "Nietzsche et Mallarmé",
+  "La pensée tragique",
+  "La pierre de touche"
+ ],
+ "two": [
+  "Le corps",
+  "La distinction des forces",
+  "Quantité et qualité",
+  "Nietzsche et la science",
+  "Premier aspect de l’éternel retour : comme doctrine cosmologique et physique",
+  "Qu’est-ce que la volonté de puissance ?",
+  "La terminologie de Nietzsche",
+  "Origine et image renversée",
+  "Problème de la mesure des forces",
+  "La hiérarchie",
+  "Volonté de puissance et sentiment de puissance",
+  "Le devenir-réactif des forces",
+  "Ambivalence du sens et des valeurs",
+  "Deuxième aspect de l’éternel retour : comme pensée éthique et sélective",
+  "Le problème de l’éternel retour"
+ ],
+ "three": [
+  "Transformation des sciences de l’homme",
+  "La formule de la question chez Nietzsche",
+  "La méthode de Nietzsche",
+  "Contre ses prédécesseurs",
+  "Contre le pessimisme et contre Schopenhauer",
+  "Principes pour la philosophie de la volonté",
+  "Plan de « La généalogie de la morale »",
+  "Nietzsche et Kant du point de vue des principes",
+  "Réalisation de la critique",
+  "Nietzsche et Kant du point de vue des conséquences",
+  "Le concept de vérité",
+  "Connaissance, morale et religion",
+  "La pensée et la vie",
+  "L’art",
+  "Nouvelle image de la pensée"
+ ],
+ "four": [
+  "Réaction et ressentiment",
+  "Principe du ressentiment",
+  "Typologie du ressentiment",
+  "Caractères du ressentiment",
+  "Est-il bon ? Est-il méchant ?",
+  "Le paralogisme",
+  "Développement du ressentiment : le prêtre judaïque",
+  "Mauvaise conscience et intériorité",
+  "Le problème de la douleur",
+  "Développement de la mauvaise conscience : le prêtre chrétien",
+  "La culture envisagée du point de vue préhistorique",
+  "La culture envisagée du point de vue post-historique",
+  "La culture envisagée du point de vue historique",
+  "Mauvaise conscience, responsabilité, culpabilité",
+  "L’idéal ascétique et l’essence de la religion",
+  "Triomphe des forces réactives"
+ ],
+ "five": [
+  "Le nihilisme",
+  "Analyse de la pitié",
+  "Dieu est mort",
+  "Contre le hégélianisme",
+  "Les avatars de la dialectique",
+  "Nietzsche et la dialectique",
+  "Théorie de l’homme supérieur",
+  "L’homme est-il essentiellement « réactif » ?",
+  "Nihilisme et transmutation : le point focal",
+  "L’affirmation et la négation",
+  "Le sens de l’affirmation",
+  "La double affirmation : Ariane",
+  "Dionysos et Zarathoustra"
+ ]
+};
+const npRelated=(label,route,focus,summary)=>button(label,'data-a0-np-dest="'+e(route)+'" data-a0-np-focus="'+e(focus)+'" data-a0-np-summary="'+e(summary)+'"','a0-index-question');
+function installNietzscheReading(c,r,hero){
+ if(!['author-nietzsche','work-nietzsche'].includes(r))return;
+ const author=r==='author-nietzsche',data=author?npAuthor:npWork,prefix=author?'a0-np-author-':'a0-np-work-';
+ const map=c.querySelector(':scope > .a0-map-shell'),source=[...c.children].filter(n=>n!==hero&&n!==map);
+ const fragment=document.createDocumentFragment(),sections=new Map();
+ function sec(id,title){const s=document.createElement('section');s.id=prefix+id;s.className='section-card a0-course-section';s.dataset.a0CourseSection=id;s.innerHTML='<h3>'+e(title)+'</h3>';return s}
+ const start=sec('reading','Parcours de lecture');
+ const description=author?'Suivre les problèmes et les transformations des écrits de Nietzsche, de la tragédie à la généalogie et à l’affirmation. La lecture historique des textes demeure distincte de la construction conceptuelle de Deleuze.':'La carte historique présente les mécanismes actif et réactif ensemble ; la lecture qui suit restitue l’ordre du livre, du sens et de la valeur jusqu’à l’affirmation. Le commentaire précise les articulations qui ne se déduisent pas directement de la carte.';
+ const link=ch=>button(ch[1],'data-a0-reader-preview="nietzsche" data-a0-course-target="'+prefix+ch[0]+'" data-a0-preview-summary="'+e(ch[2]+' '+ch[3])+'"','a0-index-question');
+ start.innerHTML+='<div class="bodytext a0-course-body"><p>'+e(description)+'</p></div>'+(author?'<details id="'+prefix+'map" class="a0-map-shell"><summary>Carte de la pensée</summary><div class="section-card">'+whTable(['Problème','Question','Opération'],data.map(ch=>[link(ch),ch[2],ch[3]]))+'</div></details>':'')+'<details id="'+prefix+'index" class="a0-inline-chapter"><summary>Sommaire de la lecture</summary><div class="a0-index-list">'+data.map(link).join('')+'</div></details>';
+ start.insertAdjacentHTML('beforeend',author?npRelated('Nietzsche et la philosophie (1962)','work-nietzsche','a0-np-work-reading','Lire la reconstruction de la généalogie et du retour par Deleuze.'):npRelated('Friedrich Nietzsche — dossier auteur','author-nietzsche','a0-np-author-reading','Relire les questions à partir des ouvrages propres de Nietzsche.'));
+ fragment.append(start);
+ for(const ch of data){const s=sec(ch[0],ch[1]);s.dataset.npReading='';s.innerHTML+='<div class="bodytext a0-course-body">'+ch[4].map(p=>'<p>'+e(p)+'</p>').join('')+'</div><p class="a0-source-ref">'+e(ch[5])+'</p>';fragment.append(s);sections.set(ch[0],s)}
+ if(author){
+  const primary=new Map();for(const n of c.querySelectorAll('[data-a1-nietzsche-primary]')){n.id=n.id||'a0-np-primary-'+n.dataset.a1NietzschePrimary;primary.set(n.dataset.a1NietzschePrimary,n.id)}
+  const primaryByStage={perspective:['8'],forces:['1'],morale:['1','5','6'],nihilisme:['6','7'],retour:['7'],style:['9']};
+  for(const [id,keys] of Object.entries(primaryByStage))for(const k of keys){const dest=primary.get(k);if(dest)sections.get(id).insertAdjacentHTML('beforeend',button('Accès aux textes — '+text(c.querySelector('#'+dest+' a')),'data-a0-jump="'+dest+'"','a0-index-question'))}
+  const loc={tragique:[['Affirmation','Nietzsche · La Naissance de la tragédie / reprise deleuzienne']],perspective:[['Généalogie','Nietzsche — La Généalogie de la morale']],forces:[['Volonté de puissance','Nietzsche et la philosophie']],morale:[['Généalogie','Nietzsche — La Généalogie de la morale'],['Ressentiment','Nietzsche — La Généalogie de la morale'],['Mauvaise conscience','Nietzsche / Deleuze · Généalogie de la morale I–III']],nihilisme:[['Nihilisme','Nietzsche / Deleuze · Généalogie de la morale I–III']],retour:[['Éternel retour','Nietzsche — Le Gai savoir'],['Éternel retour','Nietzsche et la philosophie']],style:[['Grande santé','Nietzsche — Le Gai savoir']]};
+  for(const [id,terms] of Object.entries(loc))sections.get(id).insertAdjacentHTML('beforeend',tgTerms(terms));
+  for(const d of npDepth.filter(x=>x[7]))sections.get(d[7])?.insertAdjacentHTML('beforeend',npRelated('Dans Nietzsche et la philosophie : '+d[2],'work-nietzsche','a0-np-deep-'+d[0],d[6][0].split('. ')[0]+'.'));
+ }else{
+  const roman={one:'I',two:'II',three:'III',four:'IV',five:'V'};
+  for(const ch of data.filter(x=>x[0]!=='end')){
+   const fold=document.createElement('details');fold.id=prefix+'depth-'+ch[0];fold.className='a0-inline-chapter';fold.dataset.npDepthChapter=ch[0];fold.innerHTML='<summary><h3>Commentaire approfondi</h3></summary>';
+   for(const d of npDepth.filter(x=>x[1]===ch[0])){
+    const [id,chapter,title,first,last,terms,paragraphs,authorId]=d;const a=document.createElement('article');a.className='a0-reading-argument';a.id='a0-np-deep-'+id;a.dataset.npTheme=id;
+    const refs=npPages[chapter].slice(first-1,last).map((page,j)=>'<li data-np-reference="'+roman[chapter]+'-'+(first+j)+'">'+e('§'+(first+j)+' · '+npTitles[chapter][first+j-1]+' — PDF p. '+page)+'</li>').join('');
+    a.innerHTML='<h5>'+e(title)+'</h5><div class="bodytext a0-depth-comment">'+paragraphs.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+tgTerms(terms.map(term=>[term,'Nietzsche et la philosophie']))+'<details class="a0-annex-item"><summary>Repères dans le texte original</summary><ul class="a0-reference-list">'+refs+'</ul></details>';
+    if(authorId)a.insertAdjacentHTML('beforeend',npRelated('Chez Nietzsche : '+npAuthor.find(x=>x[0]===authorId)[1],'author-nietzsche','a0-np-author-'+authorId,'Retrouver la difficulté dans les textes de Nietzsche et ses transformations.'));
+    fold.append(a);
+   }
+   sections.get(ch[0]).append(fold);
+  }
+  const sources=document.createElement('p');sources.className='a0-unit-source';sources.textContent='Les intitulés suivent la table analytique (PDF pp. 278–283, relue pour V11.37) et les pages physiques du PDF de l’édition PUF relevées dans la collation V10.92 ; elles ne renvoient pas à la pagination imprimée. Le texte privé n’est pas reproduit.';start.append(sources);
+  fragment.querySelector('#a0-np-deep-critique')?.insertAdjacentHTML('beforeend',npRelated('Kant — le sens commun et l’illusion interne','work-kant','a0-kant-deep-illusion','Comparer la critique des usages illégitimes de la raison à la critique généalogique de la valeur.'));
+  fragment.querySelector('#a0-np-deep-retouraffirmatif')?.insertAdjacentHTML('beforeend',npRelated('Royaumont — conclusions de Deleuze','work-royaumont','a1-roy-depth-24','Confronter les conclusions de 1964 sur la volonté de puissance et le retour à l’argument de 1962.'));
+ }
+ const categories=author?['Textes, notions et dossier historique','Transformations et confrontations']:['Appareil analytique et développements historiques','Glossaire, sources et exercices','Confrontations et raccords'];
+ const containers=categories.map((title,i)=>{const s=sec('reference-'+i,title);s.className='section-card a0-source-index';s.removeAttribute('data-a0-course-section');const d=document.createElement('details');d.id=prefix+'reference-fold-'+i;d.innerHTML='<summary>'+e(title)+'</summary>';s.append(d);return {s,d}});
+ for(const n of source){if(n.nodeType!==1)continue;const title=text(n.querySelector('h2,h3,h4'))||text(n).slice(0,100)||'Repères';const t=norm(title);let i;
+  if(author)i=/^([1-9]\. |10\. |oeuvre principale|œuvre principale|decouvrir)/.test(t)?0:1;
+  else if(/^(23\.|24\.|25\.|comprendre sans reciter|concepts de cette œuvre)/.test(t))i=1;
+  else if(/^([1-9]\. |1\d\. |20\. |decouvrir)/.test(t))i=0;
+  else i=2;
+  const d=document.createElement('details');d.className='a0-annex-item';d.id=prefix+'historic-'+i+'-'+containers[i].d.children.length;const summary=document.createElement('summary');summary.textContent=title;d.append(summary);n.removeAttribute('data-a0-section');n.dataset.npHistoric='';d.append(n);containers[i].d.append(d);
+ }
+ for(const {s,d} of containers)if(d.children.length>1)fragment.append(s);
+ if(map)map.after(fragment);else if(hero)hero.after(fragment);else c.prepend(fragment);setToc();
+}
+function installNietzscheMap(c,r){
+ if(r!=='work-nietzsche')return;
+ const ids=['art','oubli','culture','oubli','fiction','douleur','ascese'];
+ const map=c.querySelector('#a1-nietzsche-matrix');if(!map)return;
+ map.querySelectorAll('tbody tr').forEach((row,i)=>{
+  const label=row.querySelector('[data-a1-lock-cell$="-0"]'),old=row.querySelector('button[data-a1-anchor]'),target='a0-np-deep-'+ids[i];if(!label||!old||!ids[i])return;
+  const dest=c.querySelector('#'+target),b=document.createElement('button');b.type='button';b.className='a0-map-title';b.dataset.a1LockCell=label.dataset.a1LockCell;b.dataset.a0ReaderPreview='nietzsche';b.dataset.a0CourseTarget=target;b.dataset.a0PreviewTitle=text(dest?.querySelector('h5'));b.textContent=text(label);label.replaceWith(b);old.hidden=true;
+ });
+ const chapterIds=['one','two','three','four','five'];
+ map.querySelectorAll('[data-a1-nietzsche-chapters] .a1matrix-jump').forEach((b,i)=>{b.dataset.a0ReaderPreview='nietzsche';b.dataset.a0CourseTarget='a0-np-work-'+chapterIds[i]});
+ const help=map.querySelector('.a1matrix-help');if(help)help.textContent='Les titres des sept lignes ouvrent les explications des mécanismes. Les cinq mouvements conduisent aux chapitres du livre.';
+ map.querySelectorAll('[data-nietzsche-label]').forEach(n=>n.dataset.a0Label=n.dataset.nietzscheLabel);
+ map.querySelectorAll('.a1matrix-quality').forEach(n=>n.dataset.a0Label='Qualité de la volonté de puissance');
+ // Keep the 7 × 4 LOCK text values intact; only the row title is made interactive.
+}
+function installNietzscheComparisons(c,r){
+ if(r==='work-kant')c.querySelector('#a0-kant-deep-illusion')?.insertAdjacentHTML('beforeend',npRelated('Nietzsche — la critique de la valeur','work-nietzsche','a0-np-deep-critique','Comprendre pourquoi Deleuze déplace la critique de la raison vers la généalogie des évaluations.'));
+ if(r==='work-royaumont')c.querySelector('#a1-roy-depth-24')?.insertAdjacentHTML('beforeend',npRelated('Nietzsche et la philosophie — la double affirmation','work-nietzsche','a0-np-deep-retouraffirmatif','Revenir à la construction du retour dans le cinquième chapitre de la monographie de 1962.'));
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -7546,7 +8332,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);decorateTables(c);installKantMapTargets(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installNietzscheComparisons(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -7648,6 +8434,7 @@ function onClick(ev){
  if(a.a0MuDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0MuSummary,route:a.a0MuDest,target:a.a0MuFocus});return}
  if(a.a0DeDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0DeSummary,route:a.a0DeDest,target:a.a0DeFocus});return}
  if(a.a0AfDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0AfSummary,route:a.a0AfDest,target:a.a0AfFocus});return}
+ if(a.a0NpDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0NpSummary,route:a.a0NpDest,target:a.a0NpFocus});return}
  if(a.a0KantDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0KantSummary,route:a.a0KantDest,target:a.a0KantFocus});return}
  if(a.a0HumeDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0HumeSummary,route:a.a0HumeDest,target:a.a0HumeFocus});return}
  if(a.a0ImDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0ImSummary,route:a.a0ImDest,target:a.a0ImFocus});return}
@@ -7749,7 +8536,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.36',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.37',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();

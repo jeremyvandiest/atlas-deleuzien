@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.36');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.37');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -36,7 +36,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(!index.includes(route)&&!['work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon'].includes(route)){
     const original=document.createElement('template');original.innerHTML=ATLAS1_V11.sourceMain(route);
     const expected=original.content.querySelectorAll('table').length,actual=s.querySelectorAll('table').length;
-    if(expected+(route==='author-hume'||route==='author-kant'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
+    if(expected+(route==='author-hume'||route==='author-kant'||route==='author-nietzsche'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
    }
    if(['author-hume','work-es'].includes(route)){
     const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);
@@ -75,6 +75,26 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
      const mapTargets=[...s.querySelectorAll('[data-a0-kant-targets]')];if(mapTargets.length!==31||mapTargets.some(b=>JSON.parse(b.dataset.a0KantTargets).some(id=>!s.querySelector('#'+id))))issues.push('Kant map focus '+mapTargets.length);
      if(s.querySelectorAll('[data-kant-theme] [data-a0-kant-dest="author-kant"]').length!==6)issues.push('Kant work reciprocity');
     }else if(s.querySelectorAll('[data-kant-reading] [data-a0-kant-dest="work-kant"]').length!==6)issues.push('Kant author reciprocity');
+   }
+   if(['author-nietzsche','work-nietzsche'].includes(route)){
+    const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const normalize=n=>n?.textContent.replace(/\s+/g,' ').trim();
+    const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Nietzsche source anchors '+lost.join(','));
+    const count=route==='author-nietzsche'?7:6;if(s.querySelectorAll('[data-np-reading]').length!==count||s.querySelectorAll('[data-np-reading] .a0-course-body p').length!==count*3)issues.push('Nietzsche reading');
+    if(!s.querySelector('[data-np-historic]'))issues.push('Nietzsche historic source');
+    if(route==='work-nietzsche'){
+     const cells=[...src.content.querySelectorAll('[data-a1-lock-cell]')],after=[...s.querySelectorAll('[data-a1-lock-cell]')];
+     if(cells.length!==28||after.length!==28||cells.some((n,i)=>n.dataset.a1LockCell!==after[i]?.dataset.a1LockCell||normalize(n)!==normalize(after[i])))issues.push('Nietzsche LOCK content');
+     if(s.querySelectorAll('[data-np-theme]').length!==23||s.querySelectorAll('[data-np-depth-chapter]').length!==5||s.querySelectorAll('[data-np-theme] .a0-depth-comment p').length!==46)issues.push('Nietzsche depth');
+     const expected=[['I',16],['II',15],['III',15],['IV',16],['V',13]].flatMap(([ch,n])=>Array.from({length:n},(_,i)=>ch+'-'+(i+1)));
+     const refs=[...s.querySelectorAll('[data-np-reference]')];if(JSON.stringify(refs.map(n=>n.dataset.npReference))!==JSON.stringify(expected)||!refs.every(n=>/§\d+ · .+ — PDF p\. \d+/.test(normalize(n))))issues.push('Nietzsche reference coverage');
+     if(s.querySelectorAll('[data-np-theme] [data-a0-context-regime="Nietzsche et la philosophie"]').length!==73)issues.push('Nietzsche context gloss');
+     const links=[...s.querySelectorAll('#a1-nietzsche-matrix [data-a0-course-target]')];if(links.length!==12||links.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Nietzsche map destinations');
+     if(s.querySelectorAll('[data-np-theme] [data-a0-np-dest="author-nietzsche"]').length!==7)issues.push('Nietzsche reciprocal work');
+     for(const attr of ['data-a1-nietzsche-book','data-a1-nietzsche-source','data-a1-revision'])if(src.content.querySelectorAll('['+attr+']').length!==s.querySelectorAll('['+attr+']').length)issues.push('Nietzsche historical '+attr);
+    }else{
+     if(s.querySelectorAll('[data-np-reading] [data-a0-np-dest="work-nietzsche"]').length!==7)issues.push('Nietzsche reciprocal author');
+     if(s.querySelectorAll('[data-a1-nietzsche-primary] a').length!==9)issues.push('Nietzsche primary text accessibility');
+    }
    }
    if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==11+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    if(route==='author-peirce'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Peirce source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==13+src.content.querySelectorAll('table').length)issues.push('Peirce table count');const rows=[...s.querySelectorAll('#a0-peirce-deep-classes tbody th')].map(n=>n.textContent.trim());const expected=[];for(let a=1;a<=3;a++)for(let b=1;b<=a;b++)for(let c=1;c<=b;c++)expected.push(''+a+b+c);if(rows.join(',')!==expected.join(','))issues.push('Peirce class constraints '+rows.join(','));const lateRows=[...(s.querySelectorAll('#a0-peirce-deep-late-classes table')[1]?.querySelectorAll('tbody th')||[])].map(n=>n.textContent.trim());const expectedLate=[];const count=(prefix,last)=>{if(prefix.length===6){expectedLate.push(prefix);return}for(let i=1;i<=last;i++)count(prefix+i,i)};count('',3);if(lateRows.join(',')!==expectedLate.join(',')||lateRows.length!==28)issues.push('Peirce late class constraints '+lateRows.join(','));if(s.querySelectorAll('#a0-peirce-chapters [data-a0-course-target]').length!==11)issues.push('Peirce course count');}
