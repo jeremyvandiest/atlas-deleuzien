@@ -11009,6 +11009,7 @@ const ntAuPairs=[
  ['route-history-becoming','a0-hi-map',534,'Aurore — la transformation lente','Histoire, devenir, intempestif et actualité','Distinguer les processus historiques d’incorporation des valeurs et les devenirs deleuziens.']
 ];
 function installNietzscheAurore(c,r){
+ if(r==='work-nietzsche-aurore')c.querySelectorAll('details > summary .auto-term-link').forEach(b=>b.replaceWith(document.createTextNode(b.textContent)));
  for(const [route,focus,n,label,back,explain] of ntAuPairs){const target='a0-nt-au-unit-'+n;if(r===route)c.querySelector('#'+focus)?.insertAdjacentHTML('beforeend',npRelated(label,'work-nietzsche-aurore',target,explain));if(r==='work-nietzsche-aurore')c.querySelector('#'+target)?.insertAdjacentHTML('beforeend',npRelated(back,route,focus,explain))}
 }
 

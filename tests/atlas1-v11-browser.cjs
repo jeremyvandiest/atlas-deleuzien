@@ -1352,6 +1352,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-au-unit-114"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-au-unit-114');
   await page.locator('#a0-nt-au-unit-114 [data-a0-local-term="Instinct"]').click();assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Nietzsche — Aurore/i);await page.locator('#a0-dialog [data-a0-close-dialog]').click();
   const auDepth=page.locator('#a0-nt-au-deep-interpretation');
+  assert.equal(await auDepth.locator(':scope > summary button').count(),0);
   if(await auDepth.evaluate(d=>d.open)){await auDepth.locator(':scope > summary').click();await page.waitForFunction(()=>!document.getElementById('a0-nt-au-deep-interpretation').open);}
   await auDepth.locator(':scope > summary').click();await page.waitForFunction(()=>document.getElementById('a0-nt-au-deep-interpretation').open);
   assert.equal(await auDepth.evaluate(d=>d.open),true);
