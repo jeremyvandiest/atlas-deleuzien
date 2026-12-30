@@ -1188,7 +1188,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await page.setViewportSize({width:1280,height:900});
    if(route==='work-es'){
     const map=page.locator('#a0-map-shell');if(!(await map.evaluate(d=>d.open)))await map.locator(':scope > summary').click();
-    assert.equal(await map.locator('#a1-lock-work-es tbody tr').count(),14);assert.equal(await map.locator('#a1-lock-work-es tbody tr').first().locator('td,th').count(),6);
+    assert.equal(await map.locator('#a1-lock-work-es .a1matrix-cols-6 tbody tr').count(),14);assert.equal(await map.locator('#a1-lock-work-es .a1matrix-cols-6 tbody tr').first().locator('td,th').count(),6);assert.equal(await map.locator('#a1-lock-work-es .a1matrix-cols-2 tbody tr').count(),2);
    }
   }
   // A previously installed application retains the canonical reader offline.
