@@ -829,6 +829,508 @@ function registerNietzscheHumainII(){
 registerNietzscheHumainII();
 
 
+const ntAuUnits=[
+ [
+  1,
+  8,
+  "Dénaturaliser le jugement moral",
+  [
+   "Genèse",
+   "Préjugé",
+   "Évaluation"
+  ],
+  "Le livre s’ouvre par une difficulté de méthode. Une coutume acquiert au fil du temps des raisons qui rendent son commencement difficile à imaginer (§1). L’historien doit résister à l’évidence présente, y compris à la certitude des savants qu’ils sauraient mieux que leurs prédécesseurs ce qui est bon (§2). Nietzsche distingue la réalité des choses et la signification éthique dont nous les revêtons (§3).",
+  "Attribuer un sexe au soleil semblait autrefois faire connaître le monde ; la comparaison du §3 suggère que lui attribuer une valeur morale pourrait procéder d’une projection analogue. Le refus de cette projection ne nous condamne pas à une vision désenchantée où tout serait sans valeur : §§4–8 interrogent la peur, la consolation et la capacité de transfigurer l’expérience. Il faut distinguer la chose, l’évaluation et la formation de l’évaluation."
+ ],
+ [
+  9,
+  16,
+  "La moralité des mœurs et la surprise de l’exception",
+  [
+   "Coutume",
+   "Causalité",
+   "Folie"
+  ],
+  "Le §9 définit historiquement la moralité comme obéissance à la manière traditionnelle d’agir, indépendamment du contenu de cette tradition. Dans ce régime, un acte nouveau peut paraître mauvais simplement parce qu’il échappe au prévisible. Le §10 propose une explication de la diminution de cette autorité : comprendre les enchaînements causaux réduit le domaine des causalités imaginaires que les usages entretenaient.",
+  "Le §14 étudie pourquoi l’innovation a parfois été rendue recevable sous l’apparence de la folie, attribuée à des forces surhumaines. Il ne prescrit ni pathologie ni conduite dangereuse : il compare des conditions historiques d’autorisation de la nouveauté. La stabilité des mœurs est aussi une condition de civilisation (§16), d’où la tension entre transmission et émergence de l’inédit."
+ ],
+ [
+  17,
+  25,
+  "La souffrance et les garanties de la règle",
+  [
+   "Souffrance",
+   "Autorité",
+   "Obéissance"
+  ],
+  "Les §§17–19 montrent comment l’épreuve, la privation et la souffrance volontaire ont pu obtenir une signification morale. L’effort consenti peut passer pour une preuve de valeur, alors que le coût d’une action ne suffit pas à en établir la justesse. L’obéissance devient une manière d’attester la fidélité à une communauté et à son ordre.",
+  "Les §§20–25 déplacent l’attention des prescriptions vers les façons dont elles se démontrent et se donnent en spectacle : action libre et pensée libre, œuvre et foi, pratique du précepte, beauté des usages. Nietzsche ne récuse pas l’existence de règles ; il demande comment un usage obtient une force normative et esthétique qui rend son origine moins visible."
+ ],
+ [
+  26,
+  40,
+  "De l’instinct au sentiment moral",
+  [
+   "Instinct",
+   "Sentiment moral",
+   "Jugement",
+   "Seconde nature"
+  ],
+  "La comparaison avec les comportements animaux (§26) défait l’idée que l’ensemble des habitudes morales dépendrait d’une révélation exclusivement humaine. Aux §§27–33, les passions supposées surhumaines, certaines mises en scène de la vertu et les jugements sur les motifs constituent des moyens de légitimation. Décrire le mécanisme ne revient pas à traiter toutes les personnes vertueuses de menteurs.",
+  "Les §§34–35 distinguent l’apprentissage affectif par imitation et la formulation tardive des raisons. Ce qui paraît être une intuition intime peut donc être un jugement hérité. Au §38, une inclination comparable reçoit selon les mœurs des valeurs et des tonalités affectives opposées : elle n’est ni bonne ni mauvaise avant ces relations. La genèse explique comment un instinct est effectivement transformé, non seulement rebaptisé."
+ ],
+ [
+  41,
+  51,
+  "Origine, connaissance et valeur des choses prochaines",
+  [
+   "Origine",
+   "Connaissance",
+   "Langage"
+  ],
+  "Nietzsche replace la vie contemplative parmi les formes historiques d’existence (§§41–43), avec ses forces et ses conditions. Le §44 rompt avec l’idée que la découverte d’une origine confère une signification suprême à ce qui en procède. La recherche d’origine peut au contraire dissoudre un prestige tandis que les phénomènes proches deviennent plus intéressants.",
+  "Les mots et les habitudes du doute (§§46–48) peuvent fixer ce que l’examen voudrait rendre mobile. Le caractère périssable de l’existence (§49) et le rapport à l’ivresse ou à la croyance (§§50–51) mettent à l’épreuve les formes de certitude. Il ne suffit donc pas d’enlever une croyance : il faut acquérir une manière de connaître capable de supporter le changement."
+ ],
+ [
+  52,
+  67,
+  "Interpréter le malaise et fabriquer une consolation",
+  [
+   "Religion",
+   "Corps",
+   "Passion"
+  ],
+  "Aux §§52–57, le problème n’est pas seulement de distinguer croyance et science mais de comprendre les interprétations de l’âme, de la maladie et de la conscience qui produisent certains sentiments de culpabilité. Le §54 s’inscrit dans une histoire de la lecture morale de la souffrance ; ces hypothèses anciennes ne constituent pas une médecine.",
+  "Les §§58–67 examinent la manière dont le christianisme et d’autres croyances prennent appui sur des passions, des situations de détresse, des expériences et des consolations. Un effet vécu de réconfort ne démontre pas à lui seul la vérité d’une explication. Nietzsche propose une histoire psychologique des croyances, dont la portée doit être distinguée de la détermination historique effective de chaque tradition."
+ ],
+ [
+  68,
+  83,
+  "Le christianisme comme transformation d’évaluations",
+  [
+   "Religion",
+   "Culpabilité",
+   "Interprétation"
+  ],
+  "Le §68 propose une interprétation polémique de Paul : le devenir du christianisme s’éclaire par une histoire de conflits entre la loi, l’exigence morale et la culpabilité. L’analyse attribue à un cas singulier une grande puissance interprétative. Il faut rappeler qu’il s’agit de la reconstruction de Nietzsche et non d’une histoire exhaustive des communautés chrétiennes.",
+  "Les §§69–83 poursuivent l’étude des valeurs de vérité, de vengeance, d’au-delà, de souffrance, de sainteté et de compassion. La critique d’une promesse de salut vise son mode de construction et ses effets sur l’existence. Elle ne permet pas de déduire une motivation uniforme chez tous les croyants."
+ ],
+ [
+  84,
+  96,
+  "Lire historiquement au lieu de combattre des absolus",
+  [
+   "Philologie",
+   "Vérité",
+   "Genèse"
+  ],
+  "Le §84 interroge les procédures de lecture chrétienne, et les §§85–91 montrent l’interdépendance des interprétations des corps, de la croyance au miracle, du sentiment de bonne foi et de la condamnation du doute. Nietzsche distingue ce qu’un texte dit, ce qu’on y cherche et l’autorité attribuée à son interprétation. L’examen philologique exige de résister à la conclusion désirée.",
+  "La proposition du §95 transforme la réfutation : plutôt que de retourner éternellement contre la croyance théologique des contre-preuves, Nietzsche veut comprendre comment elle s’est formée et a obtenu son importance. Cette opération historique n’est pas une preuve logique de fausseté : elle retire à la croyance son évidence originelle et rend son statut examinable."
+ ],
+ [
+  97,
+  104,
+  "Deux sens de la négation de la morale",
+  [
+   "Motif",
+   "Jugement",
+   "Évaluation"
+  ],
+  "Respecter une règle ne prouve pas qu’on l’a respectée par moralité (§97), et un sentiment peut survivre à la doctrine dont il provient (§99). Le §102 expose trois glissements : l’effet d’un acte sur nous est traité comme son intention, puis l’intention comme caractère durable, puis ce caractère comme essence valable pour tous les rapports du prochain.",
+  "Le §103 distingue la contestation de la sincérité des mobiles annoncés et la contestation du fondement vrai des jugements moraux ; Nietzsche privilégie la seconde sans exclure la première enquête. Il ne nie ni la réalité des actes ni l’exigence de combattre certains d’entre eux. Le §104 réoriente la question vers l’histoire de nos appréciations."
+ ],
+ [
+  105,
+  113,
+  "Les forces qui se transforment entre elles",
+  [
+   "Instinct",
+   "Maîtrise de soi",
+   "Droit",
+   "Puissance"
+  ],
+  "Les §§105–108 soumettent à examen l’opposition entre égoïsme et action morale et la définition d’un but valable pour tous. Le §109 recense six formes distinctes de lutte contre la vigueur d’un instinct, puis déplace la question : le désir même de le maîtriser dépend lui aussi d’instincts. La maîtrise n’est pas une instance pure qui règnerait de l’extérieur sur les forces.",
+  "Au §112, devoirs et droits apparaissent dans des rapports de reconnaissance, d’appui, d’engagement et de puissance. L’étude du désir de distinction (§113) demande ce que nous recherchons dans l’effet produit en autrui. Une action altruiste en apparence peut aussi participer d’un jeu de forces ; cette observation n’autorise pas à attribuer un mobile identique à tous."
+ ],
+ [
+  114,
+  121,
+  "Le sujet inconnu et l’interprétation du vécu",
+  [
+   "Sujet",
+   "Instinct",
+   "Langage",
+   "Interprétation"
+  ],
+  "Les §§114–117 montrent les limites de l’accès à notre propre activité. Au §115, les noms de passions désignent surtout des états saillants alors que les variations plus discrètes tissent la continuité d’une disposition personnelle. L’assurance d’être maître de ses actions (§116) n’est pas encore une connaissance de leur production.",
+  "Au §119, les événements offrent des occasions inégalement distribuées aux instincts, qui leur prêtent un sens selon leurs tensions et besoins. Ainsi le même événement peut nourrir des interprétations différentes. Le récit conscient qui en résulte est une activité de composition ; ce n’est ni une transparence du moi à lui-même, ni l’affirmation que le monde matériel n’existe pas."
+ ],
+ [
+  122,
+  130,
+  "Défaire l’évidence du vouloir",
+  [
+   "Finalité",
+   "Libre arbitre",
+   "Causalité"
+  ],
+  "Les §§122–127 examinent la projection de fins dans la nature et l’idée de volonté comme cause première. Au §124, Nietzsche juxtapose des déclarations de volonté à des processus déjà engagés : annoncer que l’on veut ce qui arrive ne suffit pas à démontrer qu’on en est l’origine. Le §125 distingue ce que la pensée imagine librement des capacités effectivement disponibles.",
+  "Le §129 distingue la comparaison consciente de conséquences possibles et la lutte effective dont l’acte procède. Le choix n’est donc pas analysé seulement au niveau de la décision formulée. Cela n’implique pas que l’enquête, la délibération ou la formation d’habitudes ne puissent elles-mêmes modifier les conditions d’un acte."
+ ],
+ [
+  131,
+  140,
+  "La compassion à l’épreuve de ses effets",
+  [
+   "Compassion",
+   "Altruisme",
+   "Souffrance"
+  ],
+  "Les §§131–133 demandent comment des jugements chrétiens peuvent se prolonger dans des morales qui ne revendiquent plus leur origine religieuse. Le §133 conteste l’idée que la compassion soit nécessairement oubli de soi : la réaction à une souffrance peut être rapportée à notre propre désarroi, à notre représentation de la situation et à des motifs non conscients.",
+  "Le §134 distingue les effets d’une compassion qui ajoute de la souffrance et ceux d’un secours qui en réduit. Les §§135–140 examinent les jeux de reconnaissance, de plaisir et de louange qui traversent l’assistance. L’enjeu philosophique est d’évaluer les effets et de ne pas faire d’un sentiment un critère suffisant de moralité, non de déconseiller l’aide."
+ ],
+ [
+  141,
+  148,
+  "Au-delà de l’alternative égoïsme-altruisme",
+  [
+   "Altruisme",
+   "Évaluation",
+   "Libre arbitre"
+  ],
+  "La sympathie et la bienveillance ne se ramènent pas à un seul mécanisme : les §§141–147 examinent leur portée, leur dépendance aux attentes et les limites de l’opposition entre moi et prochain. Nietzsche cherche des formes d’attention qui ne transforment pas l’autre en simple objet de pitié ni en instrument de la valorisation de soi.",
+  "Le §148 examine deux définitions concurrentes de l’action morale : action accomplie exclusivement pour autrui et action issue d’une volonté libre. Les contester n’efface pas les actions dont on voulait rendre compte ; il faut expliquer comment leur valeur exceptionnelle leur a été attribuée. Le livre II se termine par le problème positif de nouvelles évaluations."
+ ],
+ [
+  149,
+  160,
+  "La cohérence de l’esprit libre dans ses actes",
+  [
+   "Esprit libre",
+   "Coutume",
+   "Convention"
+  ],
+  "Le §149 insiste sur les petites actions divergentes : la personne qui désapprouve une coutume mais la reproduit en pratique peut renforcer son autorité auprès des autres. La critique n’est donc pas qu’une conviction privée ; elle prend corps dans une conduite. Les §§150–152 interrogent les conventions matrimoniales et le serment, avec des jugements sur les sexes historiquement situés.",
+  "Les §§153–160 font varier les rapports entre civilisation, danger, scepticisme, orgueil et flatterie. Certaines dispositions changent de signification avec le milieu qui les a produites : le risque peut d’abord appartenir à la vie extérieure, puis à l’enquête intellectuelle (§154). Il faut décrire les conditions de cette variation avant d’en tirer une norme."
+ ],
+ [
+  161,
+  172,
+  "Culture, distance historique et manières de sentir",
+  [
+   "Culture",
+   "Histoire",
+   "Art"
+  ],
+  "La beauté conforme à une époque (§161), l’ironie moderne et la critique de Rousseau (§§162–163) rappellent que les critères esthétiques et moraux ne se transportent pas sans changement d’un contexte à l’autre. Les figures grecques (§169) sont aussi des objets de distance, pas de simple identification nostalgique.",
+  "Les §§170–172 rapprochent les perspectives du sentiment, les conditions matérielles de la vie moderne et le rapport à la tragédie et à la musique. Ils permettent de relire le problème du tragique sans revenir automatiquement à la métaphysique artistique de 1872. Les modes de sentir et d’apprécier ont des conditions historiques et corporelles."
+ ],
+ [
+  173,
+  178,
+  "Travail, commerce et distribution des capacités",
+  [
+   "Travail",
+   "Culture",
+   "Indépendance"
+  ],
+  "Le §173 interroge la glorification du travail : au-delà de l’utilité d’une activité, l’occupation incessante peut limiter le temps, l’énergie et le désir d’indépendance. Au §175, la culture commerçante tend à évaluer des productions non seulement selon leur composition mais selon leur demande et leur circulation.",
+  "Nietzsche ne produit pas ici une analyse marxienne de la valeur. Il examine une forme collective d’évaluation et ses effets sur l’individu, jusqu’à l’apprentissage de la solitude (§177) et à l’usure quotidienne (§178). Le rapprochement avec Marx et les analyses deleuziennes du contrôle doit distinguer organisation du travail, exploitation économique et effets sur la conduite."
+ ],
+ [
+  179,
+  189,
+  "État, législation et désir politique de puissance",
+  [
+   "État",
+   "Droit",
+   "Puissance"
+  ],
+  "Les §§179–186 questionnent l’absorption des individus dans l’activité politique, la guerre, le gouvernement et l’autorité d’État. Les jugements aristocratiques de Nietzsche ne se confondent pas avec une démonstration de la légitimité d’un régime. Le §187 imagine une loi dont les personnes se reconnaîtraient auteurs, jusque dans leur manière de répondre d’un délit.",
+  "Le §189 élargit l’analyse de la puissance aux masses : l’attachement à la grandeur nationale peut motiver des sacrifices que ne suffit pas à expliquer le calcul de l’intérêt personnel. Il s’agit d’une hypothèse sur l’investissement affectif du pouvoir. Elle fournit un raccord avec Reich et Guattari, sans anticiper leur théorie de l’inconscient politique."
+ ],
+ [
+  190,
+  207,
+  "L’indépendance dans une société historique",
+  [
+   "Culture",
+   "Indépendance",
+   "Travail"
+  ],
+  "Les §§190–204 confrontent des représentations de la culture allemande, de l’éducation, des antagonismes intellectuels et de la noblesse. Le §205 évoque la situation historique des Juifs européens : son propos mêle reconnaissance des persécutions et essentialisations collectives contestables. Ces généralisations sont à contextualiser, non à valider ou reproduire comme faits.",
+  "Au §206, Nietzsche critique la condition impersonnelle des ouvriers de fabrique et refuse de croire qu’un supplément de salaire suffise à résoudre la question de l’asservissement. Les issues historiques qu’il envisage ne sont pas un programme à reprendre. Le problème durable est de distinguer une compensation financière de la réalité des capacités, de l’autonomie et des rapports de travail."
+ ],
+ [
+  208,
+  225,
+  "Attribuer des qualités et composer une manière de vivre",
+  [
+   "Évaluation",
+   "Art",
+   "Conscience morale"
+  ],
+  "Au §210, Nietzsche substitue à la question des propriétés risibles ou belles en soi celle de la production du rire ou du jugement de beauté. Ce déplacement ne doit pas abolir la possibilité d’inventer et de prêter du sens aux choses. Les §§208–215 interrogent aussi la conscience, les prétentions à l’éternité et les jugements portés sur sa propre vie.",
+  "Les §§216–225 déplacent les frontières de l’art et de la morale : agir en artiste avec une faiblesse (§218) n’est pas nier celle-ci mais composer avec ses effets, comme l’exemple musical le suggère. Les scènes du sacrifice, de l’humiliation et de la dignité interrogent le contraste entre une conduite et le jugement qui la fait apparaître."
+ ],
+ [
+  226,
+  244,
+  "Les signes sociaux du jugement et de l’indépendance",
+  [
+   "Vanité",
+   "Jugement",
+   "Indépendance"
+  ],
+  "Les §§226–240 déplient les formes indirectes de dépendance : éloge qui se venge, crainte de la gloire, remerciement refusé, punition et danger de parti. Un même signe peut avoir plusieurs fonctions et être interprété différemment selon la situation. Il faut partir des rapports précis et non d’une liste de vices abstraits.",
+  "Les §§241–244 confrontent crainte, intelligence, indépendance et plaisir de la réalité. L’émancipation ne consiste pas à supprimer toute relation à autrui ; elle demande de reconnaître les rapports qui règlent notre jugement. Nietzsche examine ici la texture quotidienne de ces dépendances, plutôt que d’écrire une théorie de l’État."
+ ],
+ [
+  245,
+  263,
+  "Le sentiment de puissance et ses détours",
+  [
+   "Puissance",
+   "Passion",
+   "Art"
+  ],
+  "Au §245, le rapport de Napoléon à son éloquence sert à mettre en scène une puissance qui peut chercher sa satisfaction dans un détour, et jusque dans une faiblesse. Les §§247–261 traversent des scènes de simulation, de musique, de flatterie et de dépendance où ce qui est dit n’épuise pas l’effet recherché.",
+  "Le §262 distingue le désir de puissance de la satisfaction des besoins ordinaires. Il ne réduit pas pour autant tous les aphorismes à la future doctrine de la volonté de puissance ; la portée du passage dépend de sa formulation et de son voisinage. La différence entre puissance effectivement exercée et sentiment de puissance est essentielle."
+ ],
+ [
+  264,
+  280,
+  "Images, transformations et préjugés de culture",
+  [
+   "Interprétation",
+   "Art",
+   "Devenir"
+  ],
+  "Les §§264–271 examinent le désir de se tromper, le théâtre, les effets de l’éloquence, la tolérance et la composition des dispositions sensibles. Le §272 formule une théorie racialisée des mélanges et de la prétendue pureté : elle relève d’un essentialisme historique contestable et ne saurait fonder une distinction réelle de valeur entre populations.",
+  "Les §§273–280 interrogent louange, droits, transformation humaine, vertus et mémoire. Le passage de l’individu comme caractère fixé à l’individu en devenir ne légitime pas les hiérarchies raciales formulées dans le recueil. La lecture doit préserver à la fois l’innovation conceptuelle et l’examen critique de ses limites."
+ ],
+ [
+  281,
+  301,
+  "L’extension du moi et les scènes de la reconnaissance",
+  [
+   "Sujet",
+   "Possession",
+   "Amitié"
+  ],
+  "Le §281 remarque que certaines formes grammaticales présentent l’action passée comme une possession. Au §285, l’élargissement du moi peut s’approprier jusqu’aux choses ou aux personnes que l’on protège ou admire. Nietzsche interroge les rapports par lesquels une identité se représente comme centre de ses possessions et de son prestige.",
+  "Les §§286–301 étudient les amitiés, la noblesse affichée, la gratitude, la sainteté, le service, le duel, le culte des héros et le caractère. Leur enjeu commun n’est pas de les dénoncer en bloc : c’est de faire apparaître la mobilité des intentions, des conduites et de leurs interprétations. Une relation véritablement favorable ne se mesure pas à sa seule image."
+ ],
+ [
+  302,
+  318,
+  "L’histoire, le récit et la séduction du système",
+  [
+   "Histoire",
+   "Interprétation",
+   "Système"
+  ],
+  "Les §§302–306 soulignent la pluralité des contextes d’appréciation. Au §307, Nietzsche demande comment les événements tels qu’ils ont été représentés peuvent produire des effets historiques : les récits agissent, même quand leurs représentations sont incertaines. Il faut distinguer cette puissance des interprétations de l’établissement critique des faits.",
+  "Les §§308–318 mettent en scène l’échange, l’attachement, la société des penseurs, les sectes, la mémoire et le besoin d’un système. Le §318 soupçonne la contrainte de totalité qui fait maquiller les points faibles d’un système pour leur donner le même style que les points forts. La cohérence apparente n’est donc pas une garantie de vérité."
+ ],
+ [
+  319,
+  338,
+  "Conditions concrètes de la pensée et des relations",
+  [
+   "Corps",
+   "Idéal",
+   "Justice"
+  ],
+  "Les §§319–330 interrogent l’hospitalité, le beau et mauvais temps, l’isolement, les circonstances et les théories idéalistes. Les remarques médicales anciennes (§322 notamment) ne sont pas prescriptives. Le §326 dirige l’attention vers les conditions de vie qui rendent un rapport à soi possible, plutôt que vers la seule intention morale.",
+  "Les §§331–338 observent les limites de droit, le style, la charité, la reconnaissance de l’amour, ce que l’on peut et la compensation de conscience. Le critère de l’action n’est jamais épuisé par le nom qu’on lui donne. Il faut distinguer la réalité d’un rapport et le prestige du titre sous lequel il est décrit."
+ ],
+ [
+  339,
+  358,
+  "Devoirs acquis et transformations de leurs motifs",
+  [
+   "Devoir",
+   "Habitude",
+   "Puissance"
+  ],
+  "Le §339 analyse le passage d’un devoir pénible à un penchant agréable : après un long exercice, le droit d’autrui est rencontré dans une relation affective nouvelle. Le §340 oppose à l’évidence du présent la difficulté de l’enquête historique, et le §345 refuse de faire du bonheur une preuve pour ou contre une opinion.",
+  "Dans les §§346–358, les rapports de sexe, la rhétorique, le sentiment de puissance (§348), les promesses et les façons de convaincre sont interrogés. Le §358 dénonce la transformation d’une aversion en déduction logique par des raisons rétrospectives. L’enjeu est d’apprendre à distinguer raison formulée et condition affective, tout en conservant la possibilité de les examiner."
+ ],
+ [
+  359,
+  379,
+  "La probité de la pensée contre ses propres fidélités",
+  [
+   "Vérité",
+   "Probité",
+   "Jugement"
+  ],
+  "Les §§359–369 examinent approbation, utilité, haine, choix des fréquentations, vanité et remords. Le §366 propose de distinguer la honte d’avoir été découvert, les effets de la punition et le remords : ce sont des hypothèses psychologiques, pas un jugement uniforme sur les personnes condamnées.",
+  "Au §370, la probité du penseur exige de ne pas se dissimuler les objections possibles. Les §§371–379 prolongent cette enquête sur la force, les connaisseurs, le blâme, le sacrifice, l’expression, la vraisemblance. La vérité d’une proposition ne se confond ni avec la victoire personnelle ni avec la souffrance que coûte sa défense."
+ ],
+ [
+  380,
+  397,
+  "Voir les relations qui font paraître le caractère",
+  [
+   "Caractère",
+   "Éducation",
+   "Compassion"
+  ],
+  "Les §§380–387 confrontent la singularité, le jardin, la comédie de la pitié et les relations entre apparence personnelle et appréciation d’autrui. Au §381, le détail perceptible qui domine une rencontre peut recouvrir l'ensemble des qualités réelles d’un individu. La réputation résulte donc aussi de la situation perceptive et de ses attentes.",
+  "Les §§388–397 étudient la bonne conscience, la dissimulation, le moment opportun, les règles de politesse, les vertus dangereuses, la contemplation et l’éducation. Leur point de convergence est la formation de la conduite et du regard par des micro-rapports répétés ; ils ne constituent pas une typologie immuable des caractères."
+ ],
+ [
+  398,
+  422,
+  "Sortir du théâtre de l’innocence",
+  [
+   "Vérité",
+   "Caractère",
+   "Relation"
+  ],
+  "Les §§398–409 font varier la défense de soi, la tolérance, la fierté, la reconnaissance, le luxe, la mémoire et les caractères acquis. Au §407, Nietzsche indique un paradoxe : dire quelque chose qui contrevient à notre caractère habituel peut nous faire paraître menteurs aux yeux des autres, alors même que nous disons vrai.",
+  "Les §§410–422 interrogent la crainte, les accusations, l’aveuglement volontaire, les limites de l’humilité, le jeu de la vérité et les manières de se tenir dans un parti. La pluralité des cas oblige à séparer ce qui se passe, ce qui en est perçu et ce qui en est évalué. Le livre IV constitue ainsi un laboratoire de micro-observations et non une liste de préceptes uniformes."
+ ],
+ [
+  423,
+  437,
+  "La connaissance comme passion et comme expérience",
+  [
+   "Connaissance",
+   "Passion",
+   "Expérimentation"
+  ],
+  "Le livre V débute par le silence, les destinataires de la vérité et le regard transformé du penseur (§§423–428). Au §429, la connaissance est devenue une passion dont les exigences ne se réduisent pas à la recherche du bonheur. Cette passion a elle-même une histoire : il ne faut donc pas en faire une raison désincarnée ou universelle avant toute expérience.",
+  "Au §432, le chercheur varie les attitudes avec lesquelles il s’approche des phénomènes : curiosité, distance, sympathie, examen plus rude. Les §§433–437 prolongent cette expérimentation par le changement de regard et la question des privilèges du penseur. La diversité des démarches ne signifie pas que tous les résultats aient la même valeur."
+ ],
+ [
+  438,
+  452,
+  "Les limites de l'homme qui interroge les choses",
+  [
+   "Connaissance",
+   "Perspective",
+   "Éducation"
+  ],
+  "Au §438, l’être humain peut masquer les choses en se plaçant entre elles et son regard. Les §§439–447 interrogent les indices du bonheur, la règle par rapport à l’exception, l’éducation et le rapport maître-élève. Connaître exige aussi de modifier ce qui nous rendait certains de connaître.",
+  "Les §§448–452 insistent sur la réalité et la séduction propre de la recherche. Il faut distinguer la joie que l’enquête procure, sa puissance de transformation et la solidité de ses résultats : la première ne garantit pas la troisième. Le lecteur est invité à examiner ses propres conditions de réception plutôt qu’à admettre un nouveau dogme."
+ ],
+ [
+  453,
+  468,
+  "L'interrègne moral : expérimenter sans code définitif",
+  [
+   "Interrègne moral",
+   "Seconde nature",
+   "Probité"
+  ],
+  "Le §453 reconnaît que la déstabilisation des jugements moraux anciens ne fournit pas aussitôt une loi nouvelle de vie. Nietzsche voit dans certaines sciences des ressources pour reconstruire les conditions de l’évaluation, tout en reconnaissant leur insuffisance à son époque. L'interrègne désigne précisément ce passage ouvert et non un programme qui serait déjà arrêté.",
+  "Les §§455–456 décrivent la seconde nature acquise par l’éducation et le devenir historique de la loyauté elle-même. Les §§457–468 confrontent discrétion, générosité, patience, usages des moments difficiles et valeur de la beauté. Le changement de vie requiert une durée et des transformations effectives ; il ne se résume pas à proclamer une nouvelle valeur."
+ ],
+ [
+  469,
+  485,
+  "Le penseur, les autres et les limites de sa perspective",
+  [
+   "Relation",
+   "Solitude",
+   "Perspective"
+  ],
+  "Les §§469–477 étudient la difficulté de guider autrui, la distance, le partage et la délivrance du scepticisme. Au §471, Nietzsche rend pensable un amour du prochain compatible avec le recul et une passion intérieure, à distinguer du besoin constant d’approbation. La solitude ne signifie donc pas que toute relation soit un obstacle.",
+  "Le §483 met en scène l’inquiétude devant les conditions humaines de la connaissance : peut-on espérer dépasser la forme de regard de notre espèce ? Sa forme dialoguée remet en jeu cette inquiétude plutôt que de la conclure par une thèse absolue. Les perspectives lointaines (§485) élargissent la question de ce qu’il est possible de penser."
+ ],
+ [
+  486,
+  501,
+  "Vivre une conviction ne suffit pas à l'établir",
+  [
+   "Vérité",
+   "Expérience",
+   "Amitié"
+  ],
+  "Les §§486–493 comparent besoin, honte, amour, amitié, petites vérités et solitude. Au §490, le prix payé dans sa propre existence pour une croyance ne garantit pas sa grandeur ni sa justesse. L'expérience donne un accès singulier à ce dont on parle mais reste distincte d’une preuve partageable.",
+  "Les §§494–501 interrogent le courage, les maîtres, la méchanceté, les exigences et la mortalité de l’âme. Il faut savoir distinguer une existence dont la pensée a effectivement été modifiée de la prétention à transformer son expérience singulière en loi générale pour les autres."
+ ],
+ [
+  502,
+  516,
+  "La pluralité des passions et la résistance au vrai tyrannique",
+  [
+   "Passion",
+   "Vérité",
+   "Art"
+  ],
+  "Le §502 montre qu’un seul mot désigne des états et des effets profondément différents : la passion ne définit pas en elle-même une qualité morale. Les §§503–506 explorent les relations et l’exigence d’accomplir ce que l’on tient pour bon. Au §507, Nietzsche refuse le règne exclusif d’une opinion qui se croirait vraie, et maintient l’importance de la résistance.",
+  "Le §509 propose une figure esthétique du regard capable de prendre du recul sur les drames de l’existence ; le §510 exige que le penseur ne devienne pas prisonnier de ses propres vertus. Il ne s’agit pas de relativiser toute preuve : la pensée demande des contre-forces, des perspectives et des formes de création qui la préservent du dogmatisme."
+ ],
+ [
+  517,
+  533,
+  "Les formes de la transmission et les recommencements",
+  [
+   "Éducation",
+   "Solitude",
+   "Devenir"
+  ],
+  "Les §§517–528 interrogent l’amour, la résignation, la vanité, l’absence d’interlocuteurs, les éloges et la tentation de devenir un symbole. Les rapports entre un penseur et son public peuvent accroître ou restreindre ce qu’il devient capable de penser ; le retrait n’en est qu’une possibilité parmi d’autres.",
+  "Les §§529–533 examinent ce qui fait briller un peuple ou une personne, les détours de l’enquête, un autre rapport à l’art et l’égalité dans l’amour. La figure des commençants au §533 résiste à la prétention de clore le mouvement de transformation qui occupe l’œuvre."
+ ],
+ [
+  534,
+  550,
+  "Transformer lentement et donner des forces au vrai",
+  [
+   "Habitude",
+   "Puissance",
+   "Probité"
+  ],
+  "La transformation profonde, au §534, procède par variations répétées dans une longue durée et non par décret instantané. Le §535 distingue tenir une proposition pour vraie et donner au vrai une force effective dans l’existence. Ce dernier problème ne permet pas de conclure que le rapport de puissance décide en soi de la vérité.",
+  "Les §§536–550 interrogent maîtrise, fragilité du génie, apprentissage, vieillesse et domination intellectuelle. Le §543 sépare expressément l’intensité d’une passion de la valeur d’un argument. Contre le fanatisme, il faut préserver l’épreuve des raisons même quand elle déstabilise la direction affective d’une vie."
+ ],
+ [
+  551,
+  563,
+  "Vertus à venir et culture des instincts",
+  [
+   "Instinct",
+   "Devenir",
+   "Évaluation"
+  ],
+  "Les §§551–559 envisagent une transformation des vertus et des formes de loyauté : le §556 propose par exemple loyauté envers soi et ses amis, courage devant l’ennemi, générosité pour le vaincu et politesse. Ces dispositions ne sont pas un code moral nécessaire au sens que l’œuvre met en question.",
+  "Au §560, la métaphore du jardinier donne plusieurs façons de se rapporter à ses inclinations : les cultiver, les disposer, les laisser croître ou accueillir leur lutte. Le caractère n’est donc pas nécessairement un fait achevé. Au §563, Nietzsche rejette l’illusion qu’un ordre universel exigerait automatiquement l’expiation de chaque faute supposée : la conduite reste transformable."
+ ],
+ [
+  564,
+  575,
+  "L’aurore comme ouverture d’un avenir de la pensée",
+  [
+   "Expérience",
+   "Connaissance",
+   "Devenir"
+  ],
+  "Les dernières sections confrontent expérience, gravité, conditions de la vie, poésie, solitude, perte et renouvellement. Le §573 reprend une image de transformation personnelle : ce qui nous permettait de vivre et penser peut devenir une limite. Le commencement ne se réduit pas à une première date ; il peut se produire à nouveau.",
+  "Au §575, le vol des aéronautes de l’esprit dépasse la personne qui a d’abord pris son essor. L’arrêt du chercheur n’est pas celui de l’enquête : d’autres peuvent poursuivre plus loin. La pensée ne s’achève donc pas dans la possession individuelle d’une vérité définitive, mais s’ouvre vers un horizon qu’elle ne peut d’avance déterminer."
+ ]
+];
+
+const ntAuGloss=[["Altruisme", "Nom donné aux actions rapportées exclusivement à autrui ; cette exclusivité est soumise à l’enquête, sans nier la réalité de l’aide."], ["Amitié", "Rapport de proximité et de distance qui ouvre des possibilités d’existence sans réduire l’autre à la confirmation de soi."], ["Art", "Composition de relations, de moyens et d’effets qui transforme la manière d’éprouver une situation."], ["Autorité", "Force reconnue à une prescription et à ses porteurs ; objet d’histoire, non garantie par elle-même."], ["Caractère", "Organisation acquise et variable des dispositions ; à distinguer d’un fond personnel immuable."], ["Causalité", "Enchaînement explicatif d’effets et de conditions, par opposition aux liaisons imaginaires attribuant à un événement une sanction morale."], ["Compassion", "Participation à la souffrance d’autrui dont il faut examiner les motifs et les effets ; ne se confond pas avec le secours effectif."], ["Connaissance", "Activité historiquement formée de l’enquête, dont les capacités, les perspectives et la passion sont elles-mêmes des problèmes."], ["Conscience morale", "Sentiment d’une obligation ou d’un blâme dont il faut rechercher les conditions acquises et les évaluations héritées."], ["Convention", "Usage commun transmis et confirmé par les conduites, susceptible de transformation."], ["Corps", "Conditions sensibles, physiologiques et pratiques de l’expérience ; non simple instrument d’un sujet souverain."], ["Coutume", "Manière traditionnelle d’agir reconnue comme contraignante, indépendamment de la vérité ou de l’utilité de son contenu."], ["Culpabilité", "Interprétation d’une conduite comme faute dont le sujet porterait la responsabilité morale ; sa réalité affective ne garantit pas sa validité."], ["Culture", "Formation historique des manières de penser, sentir et évaluer, distribuée entre pratiques et milieux."], ["Devenir", "Transformation progressive des relations et des dispositions, incompatible avec leur fixation définitive en essences."], ["Devoir", "Obligation comprise dans des rapports de droits, de capacités reconnues et de transmission d'habitudes."], ["Droit", "Part de puissance reconnue et garantie dans des rapports ; sa genèse historique ne suffit pas à justifier juridiquement tous les rapports de force."], ["Esprit libre", "Figure de l’enquête capable de modifier non seulement ses convictions mais ses conduites, sans imposer une croyance nouvelle."], ["Expérience", "Événement et transformation vécus, dont l’interprétation et la portée probante restent à distinguer."], ["Expérimentation", "Mise à l’épreuve des variations d'attitude, de pensée ou de vie ; non adoption immédiate d’un code."], ["Finalité", "Attribution d’une fin préalable à un processus ; exige examen avant de valoir comme explication."], ["Folie", "Catégorie et figure historiquement investies d’autorité ou de crainte ; son rôle dans la transgression des coutumes n’est pas une prescription."], ["Genèse", "Recherche des conditions par lesquelles une représentation, une disposition ou une règle s’est formée."], ["Habitude", "Répétition capable de transformer la force et la tonalité affective d’une pratique."], ["Histoire", "Enquête sur les formations et les modifications des choses, y compris les effets historiques des récits ; distinction entre faits et représentations maintenue."], ["Idéal", "Représentation d’une forme d’existence qui attire ou dirige l’évaluation ; son prestige ne démontre ni sa vérité ni sa réalisabilité."], ["Indépendance", "Capacité relative de se déterminer dans des rapports, non séparation absolue de toutes les conditions collectives."], ["Instinct", "Force ou disposition dont l’activité et les rapports avec d’autres forces sont en partie inconnus ; aucune qualification morale innée."], ["Interprétation", "Attribution de sens à un événement ou une excitation, variable avec les conditions, les attentes et les instincts."], ["Interrègne moral", "Période ouverte où les anciennes garanties morales perdent leur autorité sans qu’un nouvel ensemble de règles soit constitué (§453)."], ["Jugement", "Acte d’apprécier ou d’imputer ; peut se transformer en sentiment ou fixer abusivement une relation en propriété essentielle."], ["Justice", "Évaluation des rapports et des obligations, distincte du sentiment de sanction ou du prestige de l’autorité."], ["Langage", "Réseau de noms et de distinctions pouvant figer les variations des instincts et conférer à leur description l’apparence de leur cause."], ["Libre arbitre", "Hypothèse d’une volonté capable de déterminer un acte indépendamment des conditions et des forces qui le produisent."], ["Maîtrise de soi", "Relation changeante entre instincts et dispositions, et non commandement d’un moi placé hors de la lutte."], ["Motif", "Raison attribuée à une action, à distinguer des conditions qui en déterminent la réalisation et l’interprétation."], ["Obéissance", "Conduite conforme à une prescription, qui peut procéder de motifs très différents ; ne démontre pas à elle seule une vertu."], ["Origine", "Conditions de première formation ; rechercher l’origine ne confère pas automatiquement une valeur ou un sens supérieur à ce qui se forme."], ["Passion", "Orientation intense de l’activité affective ou intellectuelle ; ne suffit jamais à constituer une preuve de vérité."], ["Perspective", "Disposition située à partir de laquelle des aspects du monde apparaissent et d’autres deviennent invisibles."], ["Philologie", "Lecture attentive aux mots et à leur contexte, qui résiste à la projection d’une conclusion préétablie."], ["Possession", "Rapport d’appropriation par lequel une chose, une expérience ou le prestige d’autrui peut être intégré à la représentation de soi."], ["Probité", "Exigence d’examiner ce qui résiste à ses propres convictions et de ne pas substituer l’intensité du sentiment aux raisons."], ["Préjugé", "Évaluation ou croyance prise pour évidente avant examen de sa genèse et de son bien-fondé."], ["Puissance", "Capacité effective de modifier des rapports ou de produire des effets ; à distinguer du sentiment de puissance et d’un système tardif de volonté de puissance."], ["Relation", "Rapport dans lequel les actes, les attentes et les évaluations se produisent et se transforment."], ["Religion", "Ensemble historique d’interprétations et de pratiques dont l’autorité et les effets sont examinés."], ["Seconde nature", "Dispositions acquises et incorporées qui semblent spontanées ; leur genèse et leur transformabilité restent à expliquer."], ["Sentiment moral", "Disposition affective associée à des jugements transmis et à des usages, distincte des raisons explicitées après coup."], ["Solitude", "Figure de la distance rendue possible dans certains rapports ; non idéal uniforme ou prescription d’isolement."], ["Souffrance", "Épreuve vécue, à distinguer de l’interprétation qui la transforme en preuve de faute, de valeur ou de vérité."], ["Sujet", "Nom de l’unité vécue ou supposée de l’agir, dont les conditions multiples échappent en partie à la connaissance de soi."], ["Système", "Organisation d’énoncés en ensemble cohérent ; la cohérence affichée ne dispense pas de contrôler chacune de ses propositions."], ["Travail", "Activité socialement organisée dont les rythmes, évaluations et effets sur l’indépendance sont interrogés."], ["Vanité", "Recherche d’une valeur personnelle configurée par l’effet que l’on croit produire sur le regard d’autrui."], ["Vérité", "Prétention à une connaissance étayée ; à distinguer de la certitude affective, de la puissance de diffusion et du coût vécu d’une conviction."], ["Éducation", "Formation durable des dispositions et des capacités par l’exercice, les usages, les relations et les modèles."], ["État", "Organisation historique de pouvoirs, de prescriptions et d’obligations, dont Nietzsche questionne l’emprise sur la vie individuelle."], ["Évaluation", "Attribution de valeur conditionnée par des rapports et des perspectives ; sa genèse ne tranche pas à elle seule sa portée."]];
+
+const ntAuReg='Nietzsche — Aurore';
+function registerNietzscheAurore(){
+ if(!WORKS.some(x=>x.page==='work-nietzsche-aurore'))WORKS.push({id:'nietzsche-aurore',title:'Aurore',year:'1881–1887',desc:'Friedrich Nietzsche — formation des jugements moraux, multiplicité des instincts, expérience et transformation des valeurs.',page:'work-nietzsche-aurore'});
+ PAGE_HANDLERS['work-nietzsche-aurore']=()=>ntAuSource();
+ GLOSS_CONTEXT_AUTHORS[ntAuReg]='Nietzsche';WORK_GLOSS_CONTEXT['work-nietzsche-aurore']=[ntAuReg];
+ for(const [name,definition] of ntAuGloss){
+  const ranges=ntAuUnits.filter(u=>u[3].includes(name)).map(u=>'§§'+u[0]+'–'+u[1]);
+  const sources='Friedrich Nietzsche, Aurore, regroupements de lecture : '+ranges.join(', ')+'.';
+  if(!GLOSS[name])GLOSS[name]={hook:definition,definition,sources,steps:[],connections:[]};(GLOSS_CONTEXTS[name] ||= {})[ntAuReg]={definition,sources};
+ }
+}
+registerNietzscheAurore();
+
+
 const catalogs={authors:AUTHORS,works:WORKS,routes:ROUTES,interludes:INTERLUDES};
 const transversalMeta={
  'transversal-critique-clinique':['Critique et clinique','Suivre les signes, symptômes, forces et possibilités de vie.'],
@@ -9360,7 +9862,7 @@ function ntTragedieSource(){
 function installNietzscheTragedie(c,r){
  if(r==='author-nietzsche'){
   const section=document.createElement('section');section.className='section-card a0-course-section';section.id='a0-nt-tr-corpus';section.dataset.a0CourseSection='corpus';
-  section.innerHTML='<h3>Œuvres originales de Nietzsche</h3><p class="bodytext">Lire Nietzsche lui-même, puis distinguer ses transformations chez Deleuze et Klossowski. Le registre indique l’avancement des dossiers autonomes de cette reprise, et non un verdict de conformité DA APP.</p>'+npRelated('La Naissance de la tragédie — lecture suivie','work-nietzsche-tragedie','a0-nt-tr-reading','Lire les 25 sections et l’autocritique de 1886.')+npRelated('Considérations inactuelles — lecture des quatre essais','work-nietzsche-inactuelles','a0-nt-ci-reading','Lire les 41 sections et la préface, sans annexes posthumes.')+npRelated('Humain, trop humain — les deux volumes','work-nietzsche-humain','a0-nt-ht-reading','Lecture suivie des neuf chapitres et des deux recueils du volume II.')+'<details class="a0-inline-chapter" id="a0-nietzsche-corpus-registre"><summary>Corpus prévu · 3 ensembles traités sur ' + ntTrCorpus.length + '</summary>'+whTable(['Œuvre ou ensemble','État de la reprise'],ntTrCorpus.map((title,i)=>[e(title),i<3?'Lecture et commentaire intégrés ; validation qualitative à venir.':'À reprendre selon son architecture propre.']))+'<p class="bodytext">Périmètre convenu : œuvres constituées et publiées du vivant de Nietzsche, y compris les livres achevés avant sa maladie mais publiés entre 1889 et 1895. Aucun dossier autonome pour La Volonté de puissance, les fragments, les manuscrits inédits ou les textes publiés après sa mort (dont Ecce Homo). Les références historiques de Deleuze et Klossowski restent consultables.</p></details>';
+  section.innerHTML='<h3>Œuvres originales de Nietzsche</h3><p class="bodytext">Lire Nietzsche lui-même, puis distinguer ses transformations chez Deleuze et Klossowski. Le registre indique l’avancement des dossiers autonomes de cette reprise, et non un verdict de conformité DA APP.</p>'+npRelated('La Naissance de la tragédie — lecture suivie','work-nietzsche-tragedie','a0-nt-tr-reading','Lire les 25 sections et l’autocritique de 1886.')+npRelated('Considérations inactuelles — lecture des quatre essais','work-nietzsche-inactuelles','a0-nt-ci-reading','Lire les 41 sections et la préface, sans annexes posthumes.')+npRelated('Humain, trop humain — les deux volumes','work-nietzsche-humain','a0-nt-ht-reading','Lecture suivie des neuf chapitres et des deux recueils du volume II.')+npRelated('Aurore — lecture des cinq livres','work-nietzsche-aurore','a0-nt-au-reading','Lire les 575 aphorismes, la préface et les approfondissements.')+'<details class="a0-inline-chapter" id="a0-nietzsche-corpus-registre"><summary>Corpus prévu · 4 ensembles traités sur ' + ntTrCorpus.length + '</summary>'+whTable(['Œuvre ou ensemble','État de la reprise'],ntTrCorpus.map((title,i)=>[e(title),i<4?'Lecture et commentaire intégrés ; validation qualitative à venir.':'À reprendre selon son architecture propre.']))+'<p class="bodytext">Périmètre convenu : œuvres constituées et publiées du vivant de Nietzsche, y compris les livres achevés avant sa maladie mais publiés entre 1889 et 1895. Aucun dossier autonome pour La Volonté de puissance, les fragments, les manuscrits inédits ou les textes publiés après sa mort (dont Ecce Homo). Les références historiques de Deleuze et Klossowski restent consultables.</p></details>';
   const loc=c.querySelector('#a0-np-author-reading');if(loc)loc.after(section);else c.append(section);setToc();
  }
  const pairs=[
@@ -10131,6 +10633,386 @@ function installNietzscheHumain(c,r){
  for(const [route,focus,n,label,back,explain] of ntHtPairs){if(r===route)c.querySelector('#'+focus)?.insertAdjacentHTML('beforeend',npRelated(label,'work-nietzsche-humain','a0-nt-ht-unit-'+n,explain));if(r==='work-nietzsche-humain')c.querySelector('#a0-nt-ht-unit-'+n)?.insertAdjacentHTML('beforeend',npRelated(back,route,focus,explain))}
 }
 
+const ntAuDepth=[
+ [
+  9,
+  "coutume",
+  "Mœurs, moralité et libération du possible",
+  [
+   "Le §9 oblige à séparer la force sociale d’une règle, son contenu et sa justification. La stabilité des usages donne aux actes une prévisibilité, mais l’exception peut être jugée mauvaise précisément parce qu’elle n’est pas conforme.",
+   "§10 déplace le pouvoir des mœurs en étudiant les conditions de l'explication causale. Si l’on comprend un événement sans l'attribuer à un manquement moral, un domaine de crainte peut perdre sa sanction. L’enquête ne démontre pas que toute tradition soit nuisible."
+  ],
+  [
+   [
+    "Mœurs",
+    "Pratique régulièrement transmise."
+   ],
+   [
+    "Moralité des mœurs",
+    "Obéissance valorisée à cette pratique."
+   ],
+   [
+    "Évaluation critique",
+    "Examen de la genèse et des effets, distinct de l’obéissance."
+   ]
+  ]
+ ],
+ [
+  26,
+  "affects",
+  "Genèse affective : le jugement devient une seconde nature",
+  [
+   "Les §§34–35 décrivent deux temporalités distinctes : l’enfant acquiert des attirances et répulsions par le spectacle des adultes, puis donne des raisons à ce qu’il éprouve. Un jugement historique peut donc agir dans une personne qui ne le formule plus.",
+   "Au §38, une inclination comparable est appréciée différemment selon les rapports dans lesquels elle entre ; cette appréciation modifie aussi la joie, la douleur ou la honte qui l’accompagnent. Chez Spinoza, les affects varient suivant les rapports de puissance ; le rapprochement ne supprime pas la différence entre théorie spinoziste des affects et histoire nietzschéenne des évaluations."
+  ],
+  [
+   [
+    "Formation",
+    "Imitation et transmission de jugements."
+   ],
+   [
+    "Incorporation",
+    "La valeur devient disposition de plaisir ou de déplaisir."
+   ],
+   [
+    "Justification",
+    "Le sujet formule des raisons, parfois après la constitution de la disposition."
+   ],
+   [
+    "Transformation",
+    "De nouveaux rapports et évaluations modifient l’affect."
+   ]
+  ]
+ ],
+ [
+  41,
+  "origine",
+  "Origine et valeur : éviter l’erreur génétique",
+  [
+   "Au §44, connaître une origine n’est pas lui restituer un prestige ; cela peut au contraire montrer que l’autorité placée dans l'origine avait été projetée. Les usages, la connaissance et les choses proches demeurent des problèmes positifs après ce déplacement.",
+   "Une genèse n’est pas une déduction de valeur. Même si une croyance s’est formée dans des circonstances peu crédibles, on doit encore examiner les raisons de la maintenir ou de la rejeter aujourd’hui. Cette distinction prévient une réduction de la philosophie nietzschéenne à une dénonciation de toute valeur par son origine."
+  ],
+  [
+   [
+    "Genèse",
+    "Comment cela est devenu possible ?"
+   ],
+   [
+    "Validité",
+    "Quelles raisons justifient actuellement l’énoncé ?"
+   ],
+   [
+    "Évaluation",
+    "Quels effets et quelles capacités le rapport produit-il ?"
+   ]
+  ]
+ ],
+ [
+  84,
+  "refutation",
+  "La critique historique du §95",
+  [
+   "Nietzsche déplace la réfutation d’une croyance vers la reconstruction de sa formation et de sa force. Une preuve théorique à laquelle une conviction affective survit n'épuise pas le problème qui rend cette conviction résistante.",
+   "Il ne faut pas substituer la psychologie à la logique. L’enquête explique la croyance et son autorité ; la vérification d’une proposition exige encore ses critères propres. Le passage prépare un geste généalogique, mais il n’est pas encore la méthode différenciée des trois dissertations de 1887."
+  ],
+  null
+ ],
+ [
+  97,
+  "double",
+  "Deux négations, trois erreurs (§§102–103)",
+  [
+   "Le §102 décompose la substantialisation du jugement : l'effet produit sur moi est traité comme intention de celui qui agit ; cette intention présumée devient son caractère ; ce caractère est étendu à tous ses rapports possibles. Le processus transforme une relation en essence.",
+   "Le §103 oppose deux critiques. La première conteste que les raisons morales déclarées aient déterminé l’acte ; la seconde, revendiquée par Nietzsche, conteste la vérité supposée des jugements moraux sans nier leur efficacité. Les deux opérations peuvent s’articuler sans se recouvrir."
+  ],
+  [
+   [
+    "Enquête sur le motif",
+    "Le mobile annoncé a-t-il produit l’acte ?"
+   ],
+   [
+    "Enquête sur le fondement",
+    "La valeur attribuée est-elle établie ?"
+   ],
+   [
+    "Évaluation située",
+    "Que produit l’action dans ces rapports ?"
+   ]
+  ]
+ ],
+ [
+  105,
+  "instinct",
+  "Maîtriser un instinct : une lutte immanente (§109)",
+  [
+   "Nietzsche répartit six modes historiques de transformation des inclinations : modification des occasions, régularisation, modification par satiété, association affective, redistribution entre forces et affaiblissement global. Cette typologie comprend des pratiques risquées et n’est pas ici un ensemble de conseils de conduite ou de santé.",
+   "Le renversement du passage est au terme du §109 : la volonté de lutter contre un instinct, le choix du moyen et son succès dépendent eux aussi d'un rapport de forces. Une autre inclination rend l’excès insupportable ; l’intellect participe de cette lutte. Le rapprochement avec Spinoza porte sur le refus d'une volonté souveraine extérieure aux déterminations, pas sur l’identité des modèles."
+  ],
+  [
+   [
+    "Volonté souveraine",
+    "Supposée opposer un ordre rationnel extérieur aux instincts."
+   ],
+   [
+    "Lutte immanente",
+    "Une disposition s’oppose à une autre et mobilise l'intelligence."
+   ],
+   [
+    "Transformation",
+    "Les conditions de la lutte modifient les dispositions en présence."
+   ]
+  ]
+ ],
+ [
+  105,
+  "droit",
+  "La formation réciproque du devoir et du droit (§112)",
+  [
+   "Pour Nietzsche, le devoir résulte notamment de l’attente que suscite une reconnaissance de capacités, un soutien et des engagements. Le droit est une part de pouvoir reconnue et garantie. À mesure que les rapports changent, l’équilibre des attentes et des garanties peut se déplacer.",
+   "Cette description ne constitue pas un principe selon lequel le plus fort aurait juridiquement raison. Elle distingue la formation historique des rapports, leur stabilisation et la question de leur justice. On peut comparer ce déplacement à la genèse du droit chez Hume et Spinoza sans les confondre."
+  ],
+  [
+   [
+    "Droit",
+    "Puissance reconnue et protégée."
+   ],
+   [
+    "Devoir",
+    "Attente et obligation corrélatives dans un rapport."
+   ],
+   [
+    "Équité",
+    "Appréciation difficile de rapports variables."
+   ],
+   [
+    "Justification normative",
+    "Question distincte de l’histoire du rapport de force."
+   ]
+  ]
+ ],
+ [
+  114,
+  "interpretation",
+  "Du stimulus à l’expérience interprétée (§119)",
+  [
+   "Les instincts dont nous ignorons le nombre, la force et les rythmes reçoivent des occasions inégalement distribuées. Nietzsche compare les récits du rêve avec les interprétations de l’expérience éveillée. La pluralité des réponses à une même moquerie rend visible le rôle des dispositions dans ce qui devient un événement pour quelqu’un.",
+   "Le sujet de l’expérience n'est donc pas une unité transparente qui constaterait seulement une excitation. Il faut distinguer l’événement matériel, les rapports d’instincts et le récit qui en résulte. Le rapprochement avec la lecture deleuzienne des forces et du signe éclaire cette distinction, sans attribuer à Nietzsche les cadres de la psychanalyse ultérieure."
+  ],
+  [
+   [
+    "Événement",
+    "Situation ou excitation rencontrée."
+   ],
+   [
+    "Rapport d'instincts",
+    "Conditions variables de l’attention et de l’interprétation."
+   ],
+   [
+    "Vécu interprété",
+    "Sens et tonalité qui deviennent conscients."
+   ],
+   [
+    "Récit",
+    "Explication que l’on formule après ou pendant l’expérience."
+   ]
+  ]
+ ],
+ [
+  122,
+  "volonte",
+  "Intention consciente et production effective de l'acte",
+  [
+   "Les §§124 et 129 attaquent deux images complémentaires du vouloir : celle d’un premier moteur et celle d’un arbitrage conscient entièrement connu. Le sujet peut comparer des conséquences d’actions possibles sans saisir la totalité des forces qui déterminent l’exécution.",
+   "Il ne faut pas transformer cela en fatalisme. Délibérer, connaître, modifier une habitude ou changer une situation constituent eux-mêmes des processus susceptibles de devenir des conditions efficaces. Cette différence est centrale pour confronter la nécessité chez Spinoza, Nietzsche et Deleuze."
+  ],
+  null
+ ],
+ [
+  131,
+  "compassion",
+  "Compassion, secours et évaluation (§§133–134)",
+  [
+   "La compassion peut être un affect vécu, une réaction à ce que l’on anticipe pour soi, ou une occasion d'aider. Nietzsche refuse de traiter ces éléments comme un tout indivisible dont le nom suffirait à démontrer la valeur morale.",
+   "Il faut distinguer la manière dont un secours arrive, sa motivation et ses effets sur celui qui le reçoit. La critique de la pitié ne doit pas être convertie en règle de refus du secours. L’enquête est plus exigeante lorsqu’elle rend possible l’évaluation des effets réels plutôt qu’une célébration du seul sentiment."
+  ],
+  [
+   [
+    "Sentiment",
+    "Participation à une détresse."
+   ],
+   [
+    "Motif",
+    "Conditions conscientes et non conscientes de l’acte."
+   ],
+   [
+    "Secours",
+    "Intervention dont les effets doivent être évalués."
+   ],
+   [
+    "Valeur",
+    "N’est pas déduite automatiquement du nom du sentiment."
+   ]
+  ]
+ ],
+ [
+  173,
+  "travail",
+  "Les louanges du travail et la culture marchande",
+  [
+   "Au §173, l’occupation incessante peut être appréciée parce qu’elle maintient une forme de sécurité et réduit les possibilités de conduite individuelle. Au §175, la logique de l’évaluation commerciale pénètre les productions intellectuelles et artistiques. Le §206 distingue revenu et qualité d'indépendance dans le travail.",
+   "La comparaison pertinente avec Marx concerne la formation sociale de ces rapports, tandis que chez Deleuze le problème porte notamment sur les formes de contrôle. Nietzsche ne construit pas la théorie économique de l’exploitation et ne décrit pas les dispositifs contemporains. Les trois registres restent distincts."
+  ],
+  [
+   [
+    "Nietzsche",
+    "Valeurs attribuées au travail, commerce, indépendance."
+   ],
+   [
+    "Marx",
+    "Rapports de production et exploitation."
+   ],
+   [
+    "Deleuze et Guattari",
+    "Rapports du capital, assujettissement et processus de capture."
+   ]
+  ]
+ ],
+ [
+  245,
+  "puissance",
+  "La puissance n’est pas un simple besoin satisfait",
+  [
+   "Le §245 met en scène un sentiment de domination qui peut se composer jusque dans une insuffisance et son effet sur des auditeurs. Le §262 confronte l’amour de la puissance à l’assouvissement de besoins. Le §348, plus loin, distingue la quête de ce sentiment et celui qui l’éprouve déjà.",
+   "Ce sont des études de rapports, et non encore une présentation doctrinale de la volonté de puissance comme définition de l’être. Il importe de distinguer la force qui agit, l’effet sur l’autre, et l’affect dont l’individu fait l’expérience. Le rapprochement avec Deleuze ne vaut qu’à cette condition."
+  ],
+  null
+ ],
+ [
+  423,
+  "passion",
+  "La passion de connaître et ses limites",
+  [
+   "Au §429, connaître prend la forme d’une passion qui compte parfois davantage que le bonheur. Au §432, le chercheur essaye plusieurs attitudes ; le §543 interdira précisément de transformer cette passion en preuve.",
+   "Une pensée se forme par des affects sans que ces affects suffisent à la justifier. Nous pouvons distinguer les conditions génétiques d’une recherche, les critères de vérification de ses résultats et le sens qu’elle prend dans une existence. La fidélité de la pensée libre passe par l’acceptation d’une critique de sa passion même."
+  ],
+  null
+ ],
+ [
+  453,
+  "interregne",
+  "L’interrègne moral et la temporalité de la transformation",
+  [
+   "La disparition graduelle des anciennes garanties laisse au §453 une transition : aucune doctrine n'a déjà fixé les nouveaux jugements. Nietzsche propose d’expérimenter et de s’instruire des sciences ; il reconnaît néanmoins leurs limites. C’est une ouverture problématique, pas une dérivation de normes à partir de faits.",
+   "Au §456, la loyauté apparaît elle-même en devenir. Les §§534 et 560 prolongent cette perspective : transformation répétée et reconfiguration des dispositions. Le rapport entre incorporation, habitude et critique rend pensable une autre manière de vivre sans promesse de conversion instantanée."
+  ],
+  [
+   [
+    "Anciennes valeurs",
+    "Leur sanction s'affaiblit."
+   ],
+   [
+    "Interrègne",
+    "Recherche ouverte des conditions d’une nouvelle évaluation."
+   ],
+   [
+    "Transformation",
+    "Durée des pratiques et formation d'autres penchants."
+   ]
+  ]
+ ],
+ [
+  534,
+  "veracite",
+  "Vérité, force et probité (§§535 et 543)",
+  [
+   "Le §535 soutient que le vrai ne s’impose pas mécaniquement : il a besoin de conditions pour être entendu, transmis et devenir efficace. Le §543 distingue l’ardeur sincère du penseur de la force de ses raisons. Cette articulation prévient deux contresens symétriques.",
+   "Ni l’idéal rationaliste d’un vrai qui triompherait par sa seule existence, ni la réduction de la vérité à la victoire d’une force ne rendent justice au problème. Il faut étudier à la fois les raisons d’un énoncé et les rapports qui lui permettent d’agir. Le §534 rend également visible la temporalité de son incorporation."
+  ],
+  [
+   [
+    "Validité",
+    "Qualité des raisons et des preuves."
+   ],
+   [
+    "Puissance du vrai",
+    "Conditions sociales et sensibles de son efficacité."
+   ],
+   [
+    "Probité",
+    "Ne pas substituer une passion ou une victoire à la vérification."
+   ]
+  ]
+ ],
+ [
+  551,
+  "jardinier",
+  "Cultiver les instincts, plutôt que présupposer un caractère achevé (§560)",
+  [
+   "Le jardinier figure des relations diverses aux dispositions, qui ne se réduisent ni à laisser tout aller ni à exercer un commandement souverain sur soi. La métaphore permet de penser des manières de modifier les conditions de croissance, de coexistence et de fécondité des instincts.",
+   "Ce n’est ni une psychologie expérimentale moderne ni une prescription générale de soin. Le modèle permet de reprendre le §109 : les transformations ont lieu au sein des forces. Le lien avec les modes d’existence chez Deleuze porte sur la construction relativement immanente de capacités, sans ramener l’individu à un projet statique."
+  ],
+  [
+   [
+    "Caractère fixé",
+    "Identité supposée immuable."
+   ],
+   [
+    "Jardin",
+    "Rapport multiple et temporel entre dispositions."
+   ],
+   [
+    "Culture",
+    "Transformation de relations et de milieux."
+   ],
+   [
+    "Ouverture",
+    "Des possibilités d’existence demeurent à construire."
+   ]
+  ]
+ ]
+];
+
+const ntAuBooks=[
+ ['1','Livre I','1–96','Comment les usages, les croyances et les sentiments ont-ils acquis leur force morale ?','Livre_premier'],
+ ['2','Livre II','97–148','Quelles forces et interprétations produisent les actes et les jugements ?','Livre_deuxi%C3%A8me'],
+ ['3','Livre III','149–207','Comment les évaluations se forment-elles dans le travail, la culture et la politique ?','Livre_troisi%C3%A8me'],
+ ['4','Livre IV','208–422','Comment distinguer les motifs, relations et effets que recouvrent des appréciations quotidiennes ?','Livre_quatri%C3%A8me'],
+ ['5','Livre V','423–575','Comment expérimenter un devenir de la pensée et des manières de vivre sans nouvelle garantie absolue ?','Livre_cinqui%C3%A8me']
+];
+const ntAuPreface=[
+ ['1','L’homme souterrain','Nietzsche présente son enquête comme un travail lent qui atteint les conditions d’une évidence plutôt que son simple énoncé. La figure souterraine annonce une recherche qui rendra à nouveau possible une aurore : non une doctrine complète, mais une autre manière de poser le problème.'],
+ ['2','Saper la confiance dans la morale','Le fond à examiner est celui sur lequel les philosophes ont continué à construire : la confiance dans la moralité. Nietzsche relit cette entreprise depuis un autre moment, en reconnaissant son caractère risqué, sans faire de son itinéraire une prescription universelle.'],
+ ['3','La morale comme autorité et séduction','La condamnation d’une critique morale peut déjà présupposer l’autorité que cette critique veut précisément examiner. La morale ne possède pas seulement des moyens de contrainte ; elle sait aussi attirer la pensée de son côté. Étudier cette force, c’est rendre problématique la règle de jugement elle-même.'],
+ ['4','Critiquer la morale par probité','La confiance en la raison est elle-même interrogée comme un phénomène moral. L’exigence de ne pas revenir à ce qui ne paraît plus justifié demeure pourtant active : une certaine probité conduit la critique de la confiance morale. Cette tension ne signifie pas que Nietzsche renonce à tout critère.'],
+ ['5','Apprendre à lire lentement','La philologie est présentée comme une attention patiente aux mots, à leurs contextes et aux questions qu’ils rendent possibles. Cette préface tardive demande de ne pas clore le livre avant de l’avoir vraiment interrogé. La forme du dossier doit donc respecter les différences entre ses aphorismes.']
+];
+function ntAuPreview(label,id,summary){return button(label,'data-a0-reader-preview="ntau" data-a0-course-target="'+e(id)+'" data-a0-preview-title="'+e(label)+'" data-a0-preview-summary="'+e(summary)+'"','a0-map-title')}
+function ntAuSource(){
+ const intro='<section class="work-hero"><div class="eyebrow">Friedrich Nietzsche · 1881 / 1887</div><h2>Aurore</h2><p>Réflexions sur les préjugés moraux : comment comprendre la formation de nos évaluations et transformer leurs conditions, plutôt que présupposer une loi morale éternelle ?</p></section>';
+ const unitsFor=([n,title,range])=>{const [a,b]=range.split('–').map(Number);return ntAuUnits.filter(u=>u[0]>=a&&u[1]<=b)};
+ const map='<section class="section-card a1matrix-card" id="a0-nt-au-map"><h3>Carte-mère</h3><div class="a1matrix-help">Les cinq livres dans leur ordre original ; les titres des problèmes guident la lecture, les regroupements d’aphorismes sont éditoriaux.</div>'+whTable(['Livre','Aphorismes','Problème directeur'],ntAuBooks.map(([n,t,r,q])=>[ntAuPreview(t,'a0-nt-au-book-'+n,q),e(r),e(q)]).concat([[ntAuPreview('Préface de 1887','a0-nt-au-preface','Le travail souterrain et la lecture lente.'),'§§1–5','Relire le projet depuis 1886–1887.']]))+'<details id="a0-nt-au-index"><summary>Index des 40 unités de lecture</summary>'+ntAuBooks.map(b=>'<h4>'+e(b[1])+'</h4><div class="a0-index-list">'+unitsFor(b).map(([a,b,t,terms,p])=>ntAuPreview('§§ '+a+'–'+b+' · '+t,'a0-nt-au-unit-'+a,p)).join('')+'</div>').join('')+'</details></section>';
+ const read='<section class="section-card a0-course-section" data-a0-course-section="au-reading" id="a0-nt-au-reading"><h3>Entrer dans l’œuvre</h3><div class="bodytext a0-course-body"><p>Imaginez que vous ressentiez immédiatement de la honte devant un acte que votre milieu a toujours condamné. Vous pourriez prendre ce sentiment pour une preuve indépendante que cet acte est mauvais. Mais si l’évaluation apprise a elle-même formé le sentiment, la preuve devient circulaire. Ce que nous éprouvons n’est pas à nier : il faut en reconstruire les conditions de formation.</p><p>Le livre étend cette opération aux mœurs, à la religion, aux forces qui constituent le sujet, au travail et aux relations les plus quotidiennes. L’originalité d’Aurore ne consiste pas seulement à dénoncer des convictions fausses, mais à rendre pensable leur incorporation et leur transformation. La question finale est celle d’une vie et d’une recherche en devenir.</p><p>Le lien avec Deleuze est important : chercher ce qui produit une évaluation, plutôt que partir d’un sujet et d’un bien donnés. Il ne faut toutefois pas confondre la philosophie historique de Nietzsche en 1881 avec la généalogie de 1887 ou avec la reconstruction deleuzienne des forces de 1962.</p></div></section>';
+ const books=ntAuBooks.map(b=>{const [n,t,r,q,slug]=b;return '<section class="section-card a0-course-section" data-a0-course-section="au-book-'+n+'" data-nt-au-book="'+n+'" id="a0-nt-au-book-'+n+'"><h3>'+e(t)+'</h3><p class="a0-unit-source">§§ '+e(r)+' · <a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Aurore_(Nietzsche)/'+slug+'">Consulter le livre original</a></p><p class="bodytext">'+e(q)+'</p>'+unitsFor(b).map(([a,z,title,terms,...paras])=>'<article class="a0-reading-argument" data-nt-au-unit="'+a+'" data-nt-au-from="'+a+'" data-nt-au-to="'+z+'" data-a0-course-section="au-'+a+'" id="a0-nt-au-unit-'+a+'"><h5>§§ '+a+'–'+z+' · '+e(title)+'</h5><div class="bodytext a0-course-body">'+paras.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+tgTerms(terms.map(k=>[k,ntAuReg]))+ntAuDepth.filter(d=>d[0]===a).map(([a,id,t,ps,rows])=>'<details class="a0-inline-chapter" id="a0-nt-au-deep-'+e(id)+'" data-nt-au-depth="'+e(id)+'"><summary>'+e(t)+'</summary><div class="bodytext a0-depth-comment">'+ps.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+(rows?whTable(['Distinction','Rôle'],rows):'')+'</details>').join('')+'</article>').join('')+'</section>'}).join('');
+ const preface='<section class="section-card a0-course-section" data-a0-course-section="au-preface" id="a0-nt-au-preface"><h3>Préface de la réédition de 1887</h3><p class="a0-unit-source"><a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Aurore_(Nietzsche)/Avant-propos">Lire les cinq sections</a> · rédigée en 1886</p>'+ntAuPreface.map(([a,t,p])=>'<article class="a0-reading-argument" data-nt-au-preface="'+a+'"><h5>§'+a+' · '+e(t)+'</h5><p class="bodytext">'+e(p)+'</p></article>').join('')+'</section>';
+ const sources='<section id="a0-nt-au-sources" class="section-card a0-source-index"><h3>Sources, couverture et limites</h3><p class="bodytext">Aurore (Morgenröthe), première édition 1881, préface écrite en 1886 et publiée dans la nouvelle édition de 1887. Traduction Henri Albert, Mercure de France, vol. 7, 1901, p. 5–14 et 15–419. <a target="_blank" rel="noopener noreferrer" href="https://fr.wikisource.org/wiki/Aurore_(Nietzsche)">Édition française et table des matières</a> ; <a target="_blank" rel="noopener noreferrer" href="https://www.nietzschesource.org/eKGWB/M">édition critique allemande eKGWB, M</a>. La table française donne par erreur 108 comme premier numéro du livre IV : le texte commence au §208. Les 575 numéros et les cinq sections de la préface ont été repérés et le texte des cinq livres consulté ; 40 plages contiguës, non 575 commentaires individuels. Vérifications ciblées notamment §§9, 109, 453 et 560 en allemand, sans collation exhaustive. Les formulations discriminatoires, médicales et politiques historiquement situées sont contextualisées et non prescrites. Aucun texte posthume.</p></section>';
+ return shell(intro+map+read+books+preface+sources,{title:'Aurore',sub:'Friedrich Nietzsche · 1881 / 1887'});
+}
+const ntAuPairs=[
+ ['author-nietzsche','a0-np-author-style',423,'Aurore — la passion de connaître','Nietzsche — textes et styles','La forme de l’aphorisme et les conditions du regard libre.'],
+ ['work-nietzsche','a0-np-deep-critique',97,'Aurore — deux sens de la négation de la morale','Nietzsche et la philosophie — critique','Distinguer les hypothèses psychologiques d’Aurore et la reconstruction généalogique de Deleuze.'],
+ ['author-spinoza','a0-af-x-spinoza',26,'Aurore — genèse des sentiments moraux','Spinoza — rapports, affection, activité','Mettre en regard la formation affective des mœurs et les variations de puissance, sans identifications doctrinales.'],
+ ['route-law','a0-lo-map',105,'Aurore — genèse du droit et du devoir','Loi, institution et jurisprudence','Comparer la constitution des garanties et des engagements aux autres analyses historiques du droit.'],
+ ['route-ethics-evaluation-judgment','a0-et-map',9,'Aurore — moralité des mœurs','Éthique, évaluation et jugement','Distinguer obéissance à la coutume, genèse de la valeur et évaluation critique.'],
+ ['route-subject','a0-su-map',114,'Aurore — le sujet inconnu','Sujet, conscience et subjectivation','Les dispositions multiples et l’interprétation du vécu distinctes d’une conscience constituante.'],
+ ['route-desire-production','a0-de-map',179,'Aurore — le désir politique de puissance','Désir, inconscient et production','L’investissement affectif du pouvoir comme problème à confronter à Reich et Guattari, sans anticipation doctrinale.'],
+ ['route-capital-control','a0-ca-map',173,'Aurore — travail et évaluation marchande','Capital, axiomatique et contrôle','Distinguer évaluation sociale du travail, analyse économique et dispositifs de pouvoir.'],
+ ['route-history-becoming','a0-hi-map',534,'Aurore — la transformation lente','Histoire, devenir, intempestif et actualité','Distinguer les processus historiques d’incorporation des valeurs et les devenirs deleuziens.']
+];
+function installNietzscheAurore(c,r){
+ if(r==='work-nietzsche-aurore')c.querySelectorAll('details > summary .auto-term-link').forEach(b=>b.replaceWith(document.createTextNode(b.textContent)));
+ for(const [route,focus,n,label,back,explain] of ntAuPairs){const target='a0-nt-au-unit-'+n;if(r===route)c.querySelector('#'+focus)?.insertAdjacentHTML('beforeend',npRelated(label,'work-nietzsche-aurore',target,explain));if(r==='work-nietzsche-aurore')c.querySelector('#'+target)?.insertAdjacentHTML('beforeend',npRelated(back,route,focus,explain))}
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -10141,7 +11023,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -10345,7 +11227,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.44',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.45',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();

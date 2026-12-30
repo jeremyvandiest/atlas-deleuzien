@@ -130,3 +130,6 @@ Troisième dossier autonome ouvert ; **2/13 ensembles traités, un en cours** ju
 
 ### V11.44 — Humain, trop humain, volume II
 3/13 ensembles traités (validation qualitative à venir). Deux recueils : 408 et 350 aphorismes, en 46 groupes continus ; sept sections de la préface de 1886 et deux dialogues du Voyageur. 13 approfondissements, deux cartes de recueil et huit tableaux de distinctions, 54 notions contextualisées, sept raccords réciproques. Les deux volumes partagent une carte-mère et demeurent accessibles à la même adresse. Sources et limites : NIETZSCHE-HUMAIN-II-DA-APP-V11.44.md. Prochain : Aurore, avec méthode et découpage adaptés à son architecture propre.
+
+### V11.45 — Aurore
+4/13 ensembles traités, validation qualitative à venir. Les cinq livres (96, 52, 59, 215 et 153 aphorismes) sont lus dans leur ordre : 40 groupes, 80 paragraphes de commentaire, cinq sections de préface, 16 approfondissements et 13 tableaux avec carte-mère. 59 notions distinctes et neuf raccords réciproques. Adaptation de l'étalon à la genèse des évaluations et aux transformations des instincts, avec distinction entre formation, validité et évaluation. Voir NIETZSCHE-AURORE-DA-APP-V11.45.md. Prochain : Le Gai savoir.
