@@ -136,3 +136,6 @@ Troisième dossier autonome ouvert ; **2/13 ensembles traités, un en cours** ju
 
 ### V11.46 — Le Gai savoir
 5/13 ensembles construits, validation qualitative à venir. Distinguer quatre livres de 1882 et l'extension de 1887. Les 383 aphorismes sont répartis en 31 plages contiguës, avec 62 paragraphes de lecture, quatre commentaires d'avant-propos, neuf entrées poétiques, 15 approfondissements et 16 tableaux avec carte-mère ; 55 notions contextualisées et onze raccords réciproques. Commentaire ciblé des mécanismes, pas de collation exhaustive ni de commentaire individuel des aphorismes ou poèmes. Voir NIETZSCHE-GAI-SAVOIR-DA-APP-V11.46.md. Prochain : Ainsi parlait Zarathoustra.
+
+### V11.47 — Ainsi parlait Zarathoustra, première partie
+**5/13 ensembles construits, un en cours.** Carte des quatre parties (seule la première étudiée), cinq moments de lecture pour le prologue et les 22 discours, 32 unités avec liens directs, 64 paragraphes de lecture, 12 approfondissements et 14 tableaux avec les deux cartes ; 59 notions distinctes, 96 occurrences et onze paires de raccords. Traiter les figures comme des opérations narratives, rythmiques et philosophiques, non comme une échelle universelle de développement ni un traité déductif. Voir NIETZSCHE-ZARATHOUSTRA-I-DA-APP-V11.47.md. Prochain : deuxième partie ; aucune conformité qualitative présumée.
