@@ -1333,7 +1333,11 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await page.locator('#a0-nt-h2-map [data-a0-course-target]').count(),46);
   await page.locator('#a0-nt-h2-map [data-a0-course-target="a0-nt-h2-v-9"]').click();
   assert.match(await page.locator('#a0-dialog-title').innerText(),/9–17/);
-  await page.keyboard.press('Escape');
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-h2-v-9"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-h2-v-9');
+  await page.locator('#a0-nt-h2-v-9 [data-a0-local-term="Nécessité"]').click();
+  assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Humain, trop humain II/i);
+  await page.locator('#a0-dialog [data-a0-close-dialog]').click();
   await page.locator('#a0-nt-h2-deep-necessite > summary').click();
   assert.equal(await page.locator('#a0-nt-h2-deep-necessite').getAttribute('open'),'');
   await page.setViewportSize({width:390,height:844});
