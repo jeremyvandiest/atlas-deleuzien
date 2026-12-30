@@ -2511,7 +2511,7 @@ function breadcrumb(r){
  return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 1')+(g?'<span aria-hidden="true">/</span>'+((p===g&&!arg)?'<span aria-current="page">'+e(groupName(r))+'</span>':link(g,groupName(r))+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span>'):'')+'</nav>';
 }
 function lab(){
- return '<div class="a0-lab a0-intro"><h2>Atlas deleuzien</h2><p>Cartographier les pensées. Traverser les concepts.</p><div class="a0-list-controls"><label>Rechercher dans l’Atlas<input type="search" placeholder="Auteur, œuvre ou concept" onkeydown="if(event.key===&quot;Enter&quot;){searchGlobal(this.value)}"></label></div><div class="a0-lab-grid">'+types.map(([r,n,d])=>'<article><h3>'+link(r,n,'a0-entry-link')+'</h3><p>'+e(d)+'</p></article>').join('')+'</div></div>';
+ return '<div class="a0-lab a0-intro"><h2>Atlas deleuzien</h2><div class="a0-list-controls"><label>Rechercher dans l’Atlas<input type="search" placeholder="Auteur, œuvre ou concept" onkeydown="if(event.key===&quot;Enter&quot;){searchGlobal(this.value)}"></label></div><nav class="a0-lab-grid" aria-label="Onglets d’Atlas 1">'+types.map(([r,n,d])=>'<a class="a0-entry-link a0-home-card" href="#/'+e(r)+'" data-a0-home-link="'+e(r)+'"><span class="a0-home-title">'+e(n)+'</span><span class="a0-home-desc">'+e(d)+'</span></a>').join('')+'</nav></div>';
 }
 function routeDirectory(){
  const cards=(family,items)=>'<section class="a0-route-family" data-a0-route-group="'+e(family[0])+'"><h3>'+e(family[1])+'</h3><p class="a0-route-family-intro">'+e(family[2])+'</p><div class="a0-catalog">'+items.map(x=>{
@@ -14019,6 +14019,12 @@ function toolDetails(id){
  dialog('Volets de cette section','<div class="a0-dialog-tools">'+button('Tout ouvrir','data-a0-all="'+e(id)+'" data-open="true"')+button('Tout fermer','data-a0-all="'+e(id)+'" data-open="false"')+'</div>'+ds.map(d=>button(text(d.querySelector(':scope > summary')),'data-a0-jump="'+e(d.id)+'"','a0-toc-item')).join(''));
 }
 function onClick(ev){
+ // Home links use native hash navigation; the reader's history is optional and never cancels the link.
+ const homeLink=ev.target.closest?.('a[data-a0-home-link]');
+ if(homeLink&&homeLink.closest('.a0-app')&&activeRoute==='lab'){
+  if(!ev.defaultPrevented&&ev.button===0&&!ev.ctrlKey&&!ev.metaKey&&!ev.shiftKey&&!ev.altKey){savePosition();store.trail.push({route:'lab',from:0});if(store.trail.length>24)store.trail.shift();persist()}
+  return
+ }
  const b=ev.target.closest('button');if(!b)return;
  const a=b.dataset;
  if(!b.closest('.a0-app'))return;
@@ -14114,7 +14120,7 @@ function mounted(){
  if(content){const event=()=>{glossPage=0;p==='glossary'?filterGloss():filterList()};document.getElementById('a0-search')?.addEventListener('input',event);document.getElementById('a0-filter')?.addEventListener('change',event)}
  if(Array.isArray(state.open)){const opens=new Set(state.open);document.querySelectorAll('.a0-app details[data-a0-detail]').forEach(d=>d.open=opens.has(d.dataset.a0Detail))}
  document.querySelector('.a0-app').dataset.tableView='auto';const index=p==='glossary'||types.some(t=>t[0]===p)||activeRoute==='lab';document.querySelector('.a0-progress').hidden=index;if(index)document.querySelector('.a0-toc-toggle').hidden=true;updateReturn();
- requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else if(state.resumeAnchor&&state.anchor){const id=state.anchor;delete state.resumeAnchor;if(store[activeRoute])delete store[activeRoute].resumeAnchor;persist();reveal(id,false)}else window.scrollTo(0,Number(state.y)||0);updateProgress()}));
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{if(pendingJump){const id=pendingJump;pendingJump='';if(!reveal(id,false))window.scrollTo(0,Number(state.y)||0)}else if(state.resumeAnchor&&state.anchor){const id=state.anchor;delete state.resumeAnchor;if(store[activeRoute])delete store[activeRoute].resumeAnchor;persist();reveal(id,false)}else window.scrollTo(0,activeRoute==='lab'?0:Number(state.y)||0);updateProgress()}));
 }
 resolvePageHandler=function(p,arg){
  if(p==='atlas0'){

@@ -1,0 +1,35 @@
+name: Atlas 1 accueil tactile
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'atlas1-v11.*'
+      - 'tests/atlas1-home-mobile.cjs'
+      - '.github/workflows/atlas1-home-mobile.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mobile:
+    name: mobile-${{ matrix.browser }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock playwright@1.58.2
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Tester les six liens sur quatre formats mobiles
+        env:
+          ATLAS_BROWSER: ${{ matrix.browser }}
+        run: |
+          python3 -m http.server 8000 --bind 127.0.0.1 >/tmp/atlas-home-http.log 2>&1 &
+          trap 'kill $!' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node tests/atlas1-home-mobile.cjs
