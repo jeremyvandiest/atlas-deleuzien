@@ -2591,7 +2591,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -12560,6 +12560,292 @@ function installNietzscheConsolidation(c,r){
  if(intro){const p=document.createElement('p');p.textContent=branch==='tr'?'Le parcours de lecture suit les cinq mouvements de 1872, puis le retour de 1886. Chaque mouvement est expliqué avant son commentaire détaillé : les sections numérotées, approfondissements, définitions et sources restent accessibles dans le volet de commentaire. Les titres de la carte permettent aussi de rejoindre directement un mouvement ou une section.':'Les quatre essais se lisent séparément, dans leur ordre historique. Chacun s’ouvre sur son raisonnement propre et le déplacement vers l’essai suivant ; le commentaire des sections, leurs notions et leurs sources restent accessibles dans le même essai. La carte et l’index donnent également accès à un passage précis.';intro.append(p)}
 }
 
+const nt61Readings=[
+ [
+  "ht",
+  "I",
+  1,
+  34,
+  [
+   "Philosophie historique",
+   "Genèse"
+  ],
+  "Comment une valeur apparemment supérieure peut-elle provenir de conditions ordinaires ? Le §1 prend au sérieux cet étonnement, mais refuse de transformer l’opposition que nous percevons entre deux résultats en opposition absolue entre leurs origines. Une conduite désintéressée ou une recherche de vérité peut résulter de transformations très éloignées de l’image que le sujet se fait de sa conduite. La tâche est de retrouver les transitions que cette image efface.",
+  "La difficulté se déplace vers le monde même dans lequel nous raisonnons : certaines divisions nous semblent être celles des choses alors qu’elles sont liées à nos habitudes de perception et de pensée. Les concepts ne sont donc pas rejetés parce qu’ils ont une histoire ; leur efficacité et leurs prétentions à la vérité doivent être distinguées. L’enquête historique devient aussi une enquête sur ses propres instruments.",
+  "Il reste à savoir comment vivre lorsqu’une croyance cesse d’être tenue pour un fondement. Nietzsche n’en déduit pas mécaniquement que ce qui naît d’une erreur est sans valeur. Comprendre les conditions d’un sentiment permet d’examiner ce qu’il fait, plutôt que de lui opposer une vérité que nous présumerions déjà acquise. Cette épreuve prépare l’histoire des valeurs morales."
+ ],
+ [
+  "ht",
+  "II",
+  35,
+  107,
+  [
+   "Justice",
+   "Responsabilité"
+  ],
+  "Appliquons maintenant cette méthode à un jugement de reproche. Nous pouvons constater un dommage, identifier celui qui l’a causé et trouver légitime d’y répondre ; pourtant, chacune de ces opérations est différente de la supposition qu’il aurait pu agir indépendamment de toutes les conditions de son action. Nietzsche met à l’épreuve les oppositions morales en examinant les mobiles, l’attribution des mérites et les représentations de la responsabilité.",
+  "Le regard d’autrui est lui-même une force de formation. Une action nous apparaît honorable lorsqu’elle correspond à certaines attentes ; la réputation, la récompense et la sanction contribuent ensuite à produire les conduites qui justifient ces attentes. Le §92 rend particulièrement visible une genèse de la justice dans les rapports de forces, à partir de la possibilité d’un échange entre puissances comparables, non à partir d’une règle descendue d’un monde idéal.",
+  "La critique de la rétribution au terme du chapitre ne dispense pas de considérer les effets de nos actes. Elle conduit à distinguer la transformation des conditions de la conduite d’une vengeance contre un sujet supposé absolument libre. C’est pourquoi les derniers aphorismes sur l’innocence du devenir humain ont une portée pratique : apprendre à juger autrement. Cette enquête sera reprise et transformée dans Aurore puis dans la Généalogie, sans que les trois livres se confondent."
+ ],
+ [
+  "ht",
+  "III",
+  108,
+  144,
+  [
+   "Religion",
+   "Rédemption"
+  ],
+  "Le problème religieux prolonge exactement celui des sentiments moraux. Quelqu’un qui souffre peut trouver dans une croyance une manière de rendre sa souffrance intelligible ; l’apaisement qu’il obtient est bien réel, même si les causes qu’il attribue à son état ne sont pas démontrées. Nietzsche propose d’examiner séparément une interprétation, sa puissance de consolation et sa prétention à expliquer le monde.",
+  "Les croyances acquises ne disparaissent pas au moment où leur justification devient douteuse. Les manières de s’examiner, d’attendre un secours, de se sentir redevable survivent parfois à l’adhésion explicite à une doctrine. La critique doit donc aussi étudier les pratiques que ces croyances ont cultivées et les conditions dans lesquelles de nouvelles habitudes d’enquête peuvent prendre forme.",
+  "L’analyse de l’ascète et du saint met en jeu un retournement : une puissance exercée sur soi peut recevoir le nom d’un renoncement à soi. Reconstruire la composition de dispositions aussi différentes empêche de traiter la sainteté comme une propriété mystérieuse ou de ramener tous ses effets à un seul mobile. L’enjeu du chapitre suivant sera comparable : l’impression d’une création miraculeuse peut masquer un travail réel."
+ ],
+ [
+  "ht",
+  "IV",
+  145,
+  223,
+  [
+   "Génie",
+   "Travail artistique"
+  ],
+  "Lorsque l’on rencontre une œuvre accomplie, son unité semble parfois donnée d’emblée. La situation du lecteur ou du spectateur ne lui permet pourtant pas d’apercevoir les tâtonnements, renoncements et corrections qui l’ont rendue possible. Nietzsche déplace ainsi la question du génie de l’origine surnaturelle vers le devenir d’une capacité, sans réduire la qualité de l’œuvre à un simple nombre d’heures de travail.",
+  "La création a aussi une histoire collective : des formes héritées, un public, des manières de comparer et des attentes rendent certaines inventions perceptibles. L’investissement du public dans la figure du créateur exceptionnel peut entretenir l’idée que l’œuvre ne devait sa forme à aucune médiation. En revenant aux procédés d’écriture et de composition, l’enquête transforme les conditions de notre admiration plutôt que de l’abolir.",
+  "On mesure ici l’écart avec La Naissance de la tragédie : l’art n’est plus interrogé de la même façon comme justification métaphysique de l’existence. L’analyse peut reconnaître des puissances de transformation de l’art tout en questionnant les croyances qu’il entretient. Le chapitre suivant étend cette attention à la formation d’un milieu culturel qui puisse faire place à l’esprit libre."
+ ],
+ [
+  "ht",
+  "V",
+  224,
+  292,
+  [
+   "Esprit libre",
+   "Culture"
+  ],
+  "La liberté de l’esprit est d’abord relative à un milieu : une opinion peut être audacieuse dans une communauté et parfaitement conventionnelle dans une autre. Nietzsche s’intéresse moins à la proclamation de son indépendance qu’aux conditions qui rendent une déviation possible. Les attachements d’un groupe rendent sa continuité possible, mais peuvent aussi devenir des obstacles pour celui qui veut examiner leur légitimité.",
+  "Une culture élevée ne se laisse pas mesurer seulement à la quantité de connaissances accumulées. Il faut encore que les différentes capacités de sentir, de juger et de créer puissent coexister, se corriger et se transformer. Les observations sur l’éducation et le travail intellectuel mettent en jeu la composition de ces capacités ; savoir beaucoup n’est pas encore être capable de modifier une manière de vivre.",
+  "Il n’y a pas d’esprit libre sans une certaine disponibilité : la fatigue, la dispersion ou la dépendance à l’approbation peuvent empêcher l’enquête même lorsque sa nécessité a été comprise. La préparation d’une pensée engage donc un régime de vie, non le seul exercice de la logique. Le livre passe ensuite de cette formation culturelle aux rapports ordinaires avec les autres qui la rendent possible ou l’entravent."
+ ],
+ [
+  "ht",
+  "VI",
+  293,
+  376,
+  [
+   "Relation",
+   "Amitié"
+  ],
+  "Une phrase échangée entre deux personnes ne transmet pas simplement une idée déjà formée chez l’une vers l’autre. Chacune interprète un ton, une intention et une position dans une relation qui a son histoire. Les aphorismes consacrés aux conversations, aux gestes et à la politesse montrent comment des affects peuvent se former autour d’une intention attribuée à autrui, parfois sans que cette intention soit effectivement établie.",
+  "Le désir d’être reconnu ajoute une autre difficulté : un compliment, un service ou une critique peuvent transformer simultanément les deux places d’une relation. Nietzsche examine ces échanges sans supposer que la sincérité suffirait à en rendre la structure transparente. Reconnaître la variété des mobiles permet de ne pas confondre immédiatement un comportement visible avec la qualité morale d’une personne.",
+  "L’amitié et la conversation offrent alors un terrain où éprouver la distance nécessaire à la liberté d’esprit. Une relation stimulante ne nécessite pas que l’autre confirme toujours notre jugement. Elle peut nous rendre sensibles à des déterminations qui nous échappaient. Cette lecture prépare le chapitre sur la famille, où de tels rapports sont liés à des institutions, à la transmission et à des dépendances historiquement situées."
+ ],
+ [
+  "ht",
+  "VII",
+  377,
+  437,
+  [
+   "Éducation",
+   "Mariage"
+  ],
+  "Aborder ce chapitre demande de distinguer sa question historique de la validité des portraits qu’il propose. Nietzsche examine des rapports intimes dans lesquels se forment des habitudes intellectuelles et affectives : la transmission entre générations, les relations conjugales, les attentes familiales. Une disposition paraissant appartenir à la nature d’un individu peut résulter de l’organisation durable de ces rapports.",
+  "Le mariage est notamment interrogé à partir de la conversation et des conditions concrètes d’une existence partagée. Cette attention aux pratiques invite à ne pas épuiser la relation dans le sentiment immédiat qui l’a fait naître. Mais elle coexiste, dans le texte, avec des généralisations hiérarchiques sur les femmes et les hommes que l’enquête historique ne suffit pas à justifier. Nous devons distinguer le mécanisme qu’un passage rend visible de son jugement historiquement situé.",
+  "La question du départ hors du milieu familial prolonge enfin le problème de la formation de l’esprit libre. S’éloigner n’efface pas d’un coup les habitudes apprises ; encore faut-il comprendre leurs effets et acquérir d’autres relations. L’horizon s’élargit au chapitre suivant : les valeurs incorporées dépendent aussi des formes politiques et juridiques dans lesquelles les individus ont grandi."
+ ],
+ [
+  "ht",
+  "VIII",
+  438,
+  482,
+  [
+   "État",
+   "Institution"
+  ],
+  "Le passage à l’État n’abandonne pas l’analyse des sentiments : il interroge les structures qui donnent aux attentes collectives un caractère durable et obligatoire. Derrière une loi reconnue, il faut rechercher les conflits, rapports d’autorité et pratiques qui l’ont rendue efficace. Que le droit ait une histoire n’implique pas que seules comptent les intentions de ceux qui l’imposent ; il transforme aussi les conduites de ceux qui y sont pris.",
+  "Une institution peut survivre aux croyances et à la configuration de forces qui ont accompagné sa formation. Le §472 envisage ainsi les conséquences politiques du recul de l’autorité religieuse ; il ne suffit pas de déclarer une croyance fausse pour déterminer ce qui prendra la place de ses fonctions sociales. Les scénarios de Nietzsche doivent être lus comme des diagnostics et des hypothèses historiquement datés, non comme des prescriptions politiques.",
+  "De même, la circulation des individus et des idées transforme les conditions auxquelles la pensée peut s’affranchir d’une autorité. L’État et l’individu ne forment donc pas simplement deux termes opposés, car l’exercice même de la liberté dépend de rapports collectifs. Le dernier chapitre ramène ces questions à l’épreuve singulière d’un esprit qui essaie de modifier ses convictions."
+ ],
+ [
+  "ht",
+  "IX",
+  483,
+  638,
+  [
+   "Conviction",
+   "Voyageur"
+  ],
+  "Comprendre que nos valeurs ont une histoire et parvenir à modifier une conviction enracinée sont deux opérations différentes. Les aphorismes finaux observent les résistances affectives du penseur : il a investi du temps, des relations et une image de lui-même dans certaines croyances. Elles peuvent continuer à lui paraître indubitables pour des raisons indépendantes des preuves qu’il est capable de présenter.",
+  "L’examen de soi n’est donc pas l’accès instantané à un moi transparent. Il implique des occasions de comparaison, des objections et un apprentissage de la correction. La probité de l’enquête consiste notamment à distinguer l’intensité avec laquelle on adhère à une idée de sa justification ; changer d’avis peut être un progrès alors même que ce changement est d’abord inconfortable.",
+  "À la fin du §638, le voyageur donne une figure à cette mobilité. Il ne garantit pas une existence délivrée de toute difficulté : le déplacement a ses fatigues, ses incertitudes et ses rencontres. La liberté esquissée dans les neuf chapitres est une capacité à continuer la recherche sans transformer ses résultats provisoires en demeure définitive. Les recueils suivants mettront cette capacité à l’épreuve des détails de l’existence."
+ ],
+ [
+  "h2",
+  "o-1",
+  1,
+  98,
+  [
+   "Probabilité",
+   "Observation psychologique"
+  ],
+  "Sur le seuil des Opinions, la disparition d’une explication métaphysique n’autorise pas à déclarer immédiatement l’existence dépourvue de valeur. Une conclusion pessimiste peut conserver la prémisse de ce qu’elle prétend réfuter : supposer qu’une vie ne mérite d’être vécue qu’à la condition d’avoir un fondement transcendant. Le recueil commence donc par distinguer l’abandon d’une croyance et la réévaluation de la vie qui s’ensuit.",
+  "Les observations sur le savoir et les jugements moraux mettent ensuite le lecteur devant ses propres réflexes. Un jugement de condamnation semble parfois d’autant plus certain que la vanité, l’intérêt ou le sentiment d’appartenance que ce jugement satisfait sont puissants. Ces observations ne constituent pas une explication unique des conduites ; elles rendent nécessaire une enquête qui différencie les motifs et accepte plusieurs degrés de justification.",
+  "Les aphorismes sur les mœurs, la compassion et l’irréligion conduisent à examiner la forme de la certitude plutôt que son seul contenu. Une conviction antireligieuse peut fonctionner comme une croyance dogmatique. Le premier mouvement ne constitue donc pas une réfutation définitive du monde ancien : il prépare un art de regarder qui pourra aussi s’appliquer aux productions esthétiques et culturelles."
+ ],
+ [
+  "h2",
+  "o-99",
+  99,
+  230,
+  [
+   "Style",
+   "Culture"
+  ],
+  "Dans les passages sur l’art, une chose qui semblait insignifiante reprend de l’importance : le choix du matériau, d’une forme, d’un ordre ou d’une manière de s’adresser à un public. Ce qui paraissait être l’expression immédiate de l’âme de l’auteur devient une composition dont plusieurs conditions peuvent être examinées. La lecture elle-même acquiert une histoire, puisqu’un effet dépend des attentes et des capacités du destinataire.",
+  "Les analyses de l’écriture et de la musique prolongent par un autre moyen les observations sur les convictions. Un effet esthétique intense n’établit pas à lui seul la vérité d’une proposition ; inversement, examiner les procédés d’un art ne rend pas ses effets illusoires. La différence entre moyens, effets et interprétations aide à comprendre comment des formes culturelles peuvent être reprises et transformées.",
+  "À cette échelle, le travail de la connaissance ne peut plus être représenté comme une aventure entièrement solitaire. Le penseur reçoit des pratiques, des instruments de comparaison et des problèmes d’une histoire collective, tout en pouvant en transformer l’usage. Voyager dans cette histoire devient une manière de prendre distance avec le présent, puis de revenir aux relations familières avec un regard moins assuré de lui-même."
+ ],
+ [
+  "h2",
+  "o-231",
+  231,
+  408,
+  [
+   "Relation",
+   "Convalescence"
+  ],
+  "Les dernières grandes plages du recueil déplacent l’enquête vers les relations singulières et leurs différences d’âge, de situation et d’attachement. Comprendre une variation dans une conduite suppose de ne pas traiter le caractère comme une essence entièrement fixée. Les rencontres obligent à reprendre nos interprétations, à distinguer la situation de l’autre des besoins que nous projetons sur lui.",
+  "Cette exigence vaut aussi pour les appartenances collectives. Les passages sur les partis, la propriété et les identités historiques montrent combien la possibilité d'une pensée autonome dépend des prises qu’un milieu exerce sur une personne. La critique des appartenances ne consiste pas à imaginer une conscience qui pourrait s’en délivrer sans histoire ni ressources propres.",
+  "Nietzsche revient enfin sur les convictions, la guérison et la manière de converser avec des pensées différentes. La convalescence désigne ici une transformation dont les conditions anciennes n’ont pas été effacées d’un trait. Le recueil trouve son unité dans une série de déplacements du regard, plutôt que dans une conclusion systématique. Le Voyageur et son ombre resserre encore cette enquête sur les pratiques ordinaires."
+ ],
+ [
+  "h2",
+  "v-1",
+  1,
+  86,
+  [
+   "Choses prochaines",
+   "Nécessité"
+  ],
+  "Le dialogue initial rend sensible la situation de l’enquêteur : ce dernier n’est pas un regard sans ombre, placé au-dessus des choses dont il parle. Les premiers aphorismes privilégient les degrés de vraisemblance, les conditions ordinaires de la vie et les difficultés d’une explication de la conduite par le libre arbitre métaphysique. S’occuper des choses proches revient à interroger ce qui semblait trop banal pour la philosophie.",
+  "La critique de la responsabilité absolue se prolonge dans une analyse de la justice et de la peine. Les pratiques de rétribution possèdent plusieurs fonctions et plusieurs histoires ; leur efficacité comme règles ne fournit pas nécessairement la preuve de la culpabilité qu’on attribue à un sujet. Les aphorismes sur la convention et l’oubli montrent comment une obligation d’abord liée à une situation peut être ressentie ensuite comme intrinsèquement morale.",
+  "La continuité des déterminations devient alors un problème pour l’expérience de soi. Prendre acte de la nécessité ne veut pas dire ne plus agir, puisque nos efforts de connaissance et les transformations des circonstances font eux-mêmes partie de ce qui arrive. Les passages religieux achèvent ce premier déplacement avant que les arts ne fournissent des exemples de transformation opérant à l’intérieur de contraintes."
+ ],
+ [
+  "h2",
+  "v-87",
+  87,
+  217,
+  [
+   "Écriture",
+   "Histoire"
+  ],
+  "L’écriture fait l’objet d’une enquête particulièrement concrète : transmettre clairement demande de composer, d’ajuster et parfois de retrancher. Une formule que l’auteur trouve nécessaire parce qu’il connaît déjà son intention peut rester opaque pour le lecteur. Le souci de la forme ne se réduit ainsi ni à l’ornement ni à la transmission passive d’une pensée préalablement achevée.",
+  "Les observations sur l’invention et la musique permettent d’aller plus loin. Les moyens dont dispose un créateur proviennent de pratiques collectives et d’habitudes d’écoute ; ces conditions peuvent être autant des ressources que des obstacles. Une nouveauté n’a pas à provenir d’un dehors absolu pour transformer ce qui existe. L’enquête sur l’art devient une enquête sur les possibilités effectives de composition.",
+  "De là, l’attention se porte sur les médiations culturelles qui rendent une pensée possible. Comparer plusieurs époques ou plusieurs formes de vie empêche de raconter leur histoire comme le développement nécessaire d’une valeur connue d’avance. Le mouvement se prépare ainsi à rencontrer les formes contemporaines du travail, de la technique et de l’existence commune, où se jouent d’autres possibilités d’indépendance."
+ ],
+ [
+  "h2",
+  "v-218",
+  218,
+  350,
+  [
+   "Machine",
+   "Indépendance"
+  ],
+  "Les pratiques collectives ne forment pas seulement le décor de notre expérience : les manières de compter le temps, d’organiser le travail ou de converser déterminent les possibilités concrètes dont nous disposons. Dans les passages sur la machine, il devient possible de distinguer les gains d’efficacité d’une organisation et les modifications qu’elle impose aux manières de sentir et d’agir, sans rabattre la question sur une condamnation abstraite de la technique.",
+  "Les aphorismes sur la reconnaissance, l’éducation et les institutions politiques poursuivent ce déplacement. L’indépendance ne peut être exigée au seul titre d’un choix intérieur lorsque certaines conditions de vie la rendent plus difficile que d’autres. Nietzsche observe les tensions entre capacités singulières, propriété et institutions ; les solutions qu’il avance restent à distinguer du problème que ces tensions nous permettent de formuler.",
+  "Le retour aux choses prochaines à la fin du livre donne sa portée à ces détours : un esprit ne devient pas libre en oubliant toutes ses conditions, mais en apprenant à en modifier certaines et à reconnaître les autres. Le dialogue final, où le voyageur perd la présence de son ombre, ne ferme pas la recherche par un principe. Il la reconduit à une expérience située, mobile et finie."
+ ],
+ [
+  "au",
+  "1",
+  1,
+  96,
+  [
+   "Coutume",
+   "Sentiment moral"
+  ],
+  "Le point de départ d’Aurore n’est pas l’application d’un critère connu du bien : c’est la difficulté de retrouver la formation d’un sentiment d’évidence. Le §9 distingue la moralité de l’obéissance aux mœurs de l’idée selon laquelle le contenu de ces mœurs serait par nature bon. Une coutume peut acquérir un pouvoir d’obligation avant que celui qui s’y soumet puisse en fournir les raisons.",
+  "La transformation ne concerne pas seulement les idées. L’anticipation de certaines sanctions, les réactions du groupe et la répétition de conduites peuvent produire une sensibilité dans laquelle l’obligation semble spontanée. Une personne peut ainsi se sentir coupable même sans témoin. Expliquer la formation du sentiment n’est pas nier qu’elle le ressente ; c’est rendre problématique la valeur de preuve qu’elle lui attribue.",
+  "L’étude de différentes interprétations religieuses de la souffrance reprend cette enquête sur l’incorporation des valeurs. Nietzsche cherche la transformation par laquelle un état vécu reçoit une signification et devient un argument moral. Il prépare par là une nouvelle difficulté : si nos affects contribuent à former nos jugements, connaissons-nous réellement les forces à l’œuvre en nous ?"
+ ],
+ [
+  "au",
+  "2",
+  97,
+  148,
+  [
+   "Instinct",
+   "Interprétation"
+  ],
+  "Le §97 ouvre le livre sur une distinction décisive : contester la véracité des motifs affichés par les hommes n’est pas la même chose que contester la vérité des jugements moraux auxquels ils adhèrent. L’enquête porte sur les deux problèmes sans les confondre. Il faut donc éviter de réduire la critique nietzschéenne à l’accusation selon laquelle tout acte déclaré bon serait secrètement hypocrite.",
+  "Les passages sur les instincts compliquent ensuite l’idée d’un sujet maître de ses actions. Le §109 envisage plusieurs façons de lutter contre l’intensité d’une impulsion : il fait apparaître la multiplicité des forces à travers lesquelles cette transformation s’effectue. Au §119, la diversité des interprétations que nos dispositions donnent à une même excitation indique que notre expérience n’est pas un compte rendu neutre de ce qui arrive.",
+  "Les analyses de la volonté, de la compassion et de l’altruisme invitent ainsi à étudier les effets produits au lieu de prendre l’explication consciente pour la cause suffisante. Ce n’est ni la négation de toute aide ni une découverte anticipée des théories psychanalytiques : c’est un questionnement des conditions affectives du jugement. Le troisième livre élargit cette perspective aux formes de vie historiques et collectives."
+ ],
+ [
+  "au",
+  "3",
+  149,
+  207,
+  [
+   "Travail",
+   "État"
+  ],
+  "La pensée qui se dit indépendante doit maintenant être examinée dans les conduites et les situations qui lui donnent corps. Une même affirmation de liberté n’a pas les mêmes conséquences pour celui qui dispose de temps et de ressources et pour celui dont les capacités sont absorbées par une tâche. Les évaluations de la vie intellectuelle supposent donc d’interroger les conditions matérielles et sociales de son exercice.",
+  "Les observations sur le travail et le commerce montrent que la valeur assignée à une activité dépend aussi du regard qu’une société porte sur ses membres. Le §173 questionne notamment un culte du travail qui absorbe et discipline les forces de l’individu. L’analyse ne se confond pas avec celle de Marx : elle examine les effets des formes de vie et des évaluations qui les accompagnent, plutôt que la seule production des rapports économiques.",
+  "Les passages sur le désir de puissance dans le champ politique permettent de comprendre que des institutions peuvent être investies affectivement, et pas seulement choisies pour des raisons conscientes. Cela ouvre une confrontation possible avec les réflexions de Deleuze et Guattari sur le désir social, et non une identité entre leurs démarches. Le livre suivant ramène cette enquête sur le pouvoir vers le détail des relations, des signes et des expériences."
+ ],
+ [
+  "au",
+  "4",
+  208,
+  422,
+  [
+   "Puissance",
+   "Probité"
+  ],
+  "Le quatrième livre déploie largement une méthode de lecture des conduites : ce que nous attribuons au caractère de quelqu’un dépend parfois du rôle qu’il joue dans nos propres attentes. Une qualité est reconnue, une image se stabilise et cette image devient à son tour une condition du rapport avec la personne. Nietzsche multiplie les situations plutôt que d’en déduire une psychologie définitive.",
+  "Les passages sur le sentiment de puissance et le besoin de reconnaissance permettent de différencier une capacité effective d’agir de l’interprétation affective d’une situation. Une personne peut chercher des signes de sa supériorité au prix d’une dépendance accrue à l’approbation d’autrui. C’est pourquoi l’étude de la vanité et de l’image du moi prolonge les problèmes de connaissance du deuxième livre.",
+  "Le mouvement des derniers groupes porte cette critique jusque dans le travail du penseur. La probité suppose de pouvoir résister aux séductions d’un récit qui donnerait immédiatement à tous les phénomènes une cohérence rassurante, y compris au récit de sa propre innocence. La multiplicité des observations prépare une recherche qui ne peut plus être subordonnée à un code moral unique : c’est l’objet du dernier livre."
+ ],
+ [
+  "au",
+  "5",
+  423,
+  575,
+  [
+   "Interrègne moral",
+   "Expérimentation"
+  ],
+  "Le dernier livre ne commence pas par annoncer un système destiné à remplacer ceux que la critique a ébranlés. Il explore la connaissance comme passion, c’est-à-dire comme une orientation effective de l’existence qui rencontre d’autres passions, des limites et des risques. Le chercheur ne s’extrait pas des processus qu’il examine : son désir de vérité possède lui aussi des conditions de formation et des effets.",
+  "Le §453 formule le problème d’un interrègne moral : les anciennes justifications perdent leur prise, alors que les savoirs nécessaires pour former d’autres manières d’agir ne sont pas encore suffisamment établis. Cet intervalle oblige à différencier la critique des jugements hérités, l’enquête sur leurs conditions et la formation prudente de nouvelles possibilités. Aucune de ces opérations ne dispense des deux autres.",
+  "Le dernier mouvement insiste sur la lenteur des transformations et sur la capacité à soutenir la recherche en l’absence de résultat définitif. Ainsi, l’aurore n’est pas le nom d’une doctrine morale enfin découverte : elle indique un horizon que le livre laisse ouvert. Ce rapport entre les forces qui composent une existence et la connaissance qu’elle développe préparera un autre problème du Gai Savoir, celui d’une affirmation qui traverse ses propres épreuves."
+ ]
+];
+// V11.61 : la lecture principale reste continue, les unités numérotées et leurs ancres restent intactes.
+function installNietzscheAphorismes(c,r){
+ if(!['work-nietzsche-humain','work-nietzsche-aurore'].includes(r))return;
+ for(const [b,key,from,to,terms,...paras] of nt61Readings){
+  if((b==='au')!==(r==='work-nietzsche-aurore'))continue;
+  const collection=key.split('-')[0];
+  const section=c.querySelector(b==='ht'?'[data-nt-ht-chapter="'+key+'"]':b==='h2'?'[data-nt-h2-collection="'+collection+'"]':'[data-nt-au-book="'+key+'"]');
+  if(!section)continue;
+  const attr=b==='ht'?'data-nt-ht-':b==='h2'?'data-nt-h2-':'data-nt-au-';
+  const articles=[...section.children].filter(a=>a.hasAttribute(attr+'unit')&&Number(a.getAttribute(attr+'from'))>=from&&Number(a.getAttribute(attr+'to'))<=to);
+  if(!articles.length)continue;
+  const reading=document.createElement('div');reading.className='bodytext a0-course-body';reading.dataset.nt61Reading=b+'-'+key;
+  if(b==='h2'){
+   const heading=document.createElement('h4');heading.textContent={'o-1':'Mettre les croyances à l’épreuve','o-99':'Comprendre la formation des œuvres et des cultures','o-231':'Réexaminer les relations et les appartenances','v-1':'Revenir aux conditions ordinaires de la conduite','v-87':'Observer les moyens de l’invention','v-218':'Former une indépendance dans des conditions collectives'}[key];reading.append(heading);
+  }
+  reading.insertAdjacentHTML('beforeend',paras.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(terms.map(t=>[t,b==='ht'?ntHtReg:b==='h2'?ntHt2Reg:ntAuReg])));
+  const fold=document.createElement('details');fold.className='a0-inline-chapter';fold.id='a0-nt61-ref-'+b+'-'+key;fold.dataset.nt61Reference=b+'-'+key;
+  const summary=document.createElement('summary');summary.textContent='Commentaire suivi des §§ '+from+'–'+to;fold.append(summary);
+  articles[0].before(reading,fold);for(const a of articles)fold.append(a);
+ }
+ const intro=c.querySelector(r==='work-nietzsche-humain'?'#a0-nt-ht-reading > .a0-course-body':'#a0-nt-au-reading > .a0-course-body');
+ if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-humain'?'Suivez le problème propre à chaque chapitre du premier volume, puis les mouvements de lecture proposés pour les deux recueils du second. Les volets permettent d’ouvrir les commentaires numérotés et leurs approfondissements, ou de les rejoindre directement depuis les cartes. Les dialogues, poèmes et préfaces gardent leur place distincte.':'La lecture traverse les cinq livres, chacun selon son propre problème. Sous chaque développement continu, le commentaire suivi permet de retrouver les aphorismes, les approfondissements et les raccords. La carte et l’index donnent également accès aux plages numérotées sans devoir tout dérouler.';intro.append(p)}
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -12570,7 +12856,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -12774,7 +13060,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.60',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.61',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
