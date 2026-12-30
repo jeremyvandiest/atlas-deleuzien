@@ -88,3 +88,10 @@ Le registre des 23 dossiers Œuvres ne ferme pas le périmètre : tout texte ori
 - **Décision de clôture** : consigner pour le dossier précis ce qui existait, les lacunes diagnostiquées, le choix personnalisé, les éléments conservés et les contrôles avec leurs limites. Une réussite technique, une réécriture de premier niveau ou une mise en ligne ne sont pas la validation DA APP. Seule la comparaison qualitative avec l'étalon et une validation par le lecteur permettent d'affirmer atteint le niveau demandé.
 
 Ces mandats restent amendables selon l'audit réel de chaque livre. Leur rédaction ne revendique aucune nouvelle collation ni validation des 22 autres dossiers.
+
+### Extension du périmètre validée après Royaumont (V11.39)
+Klossowski est promu auteur essentiel. *Nietzsche et le cercle vicieux* devient un dossier œuvre autonome ; suivre ses onze ensembles, leur spirale entre sémiotique, retour vécu, essai de formulation scientifique, doctrine sélective et retour à la sémiotique. Les lectures des œuvres de Nietzsche, de Klossowski et les constructions de Deleuze doivent rester distinctes. Les œuvres littéraires et *La Monnaie vivante* ne sont pas réputées traitées par ce dossier.
+
+Ordre de travail demandé : Klossowski → œuvres originales de Nietzsche → harmonisation Nietzsche/Klossowski/Deleuze → Spinoza et son corpus. Inventorier et vérifier les éditions des œuvres de Nietzsche avant de les traiter de manière autonome : *La Naissance de la tragédie*, *Considérations inactuelles*, *Humain, trop humain*, *Aurore*, *Le Gai savoir*, *Ainsi parlait Zarathoustra*, *Par-delà bien et mal*, *La Généalogie de la morale*, *Le Crépuscule des idoles*, *L'Antéchrist*, *Ecce Homo*, fragments posthumes. La Volonté de puissance n'est pas un ouvrage achevé de Nietzsche ; distinguer la chronologie des fragments, les projets et les recueils posthumes. Ne pas imposer de format uniforme : respect des aphorismes, essais, discours poétiques, traités généalogiques et fragments.
+
+Le Bergsonisme reste le seul étalon validé ; cette extension est un mandat de travail et non un verdict de conformité.
