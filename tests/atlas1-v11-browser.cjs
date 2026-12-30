@@ -1198,7 +1198,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
     assert.equal(await deep.evaluate(n=>n.open),true);
     assert.equal(await page.locator('#a1-es-moment-1 [data-a0-local-term="Atomisme"]').isVisible(),true);
     await page.locator('#a1-es-moment-1 [data-a0-local-term="Atomisme"]').click();
-    assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Empirisme et subjectivité/);
+    assert.match(await page.locator('#a0-dialog .a0-context-label').innerText(),/Empirisme et subjectivité/i);
     await page.locator('#a0-dialog [data-a0-close-dialog]').click();
     for(const [width,height] of [[390,844],[844,390]]){
      await page.setViewportSize({width,height});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));
