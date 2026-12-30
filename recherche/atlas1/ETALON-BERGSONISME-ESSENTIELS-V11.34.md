@@ -98,3 +98,26 @@ Le Bergsonisme reste le seul étalon validé ; cette extension est un mandat de 
 
 ### V11.40 — premier dossier autonome du corpus Nietzsche
 *La Naissance de la tragédie* : dossier original indexé dans Œuvres et dans le dossier Nietzsche. Lecture des 25 sections (cinq mouvements), dédicace, sept sections de l'autocritique de 1886. Édition de référence identifiée, huit approfondissements ciblés et carte-mère ; les 11 ensembles suivants restent à traiter. Les exigences de la DA APP s'appliquent au contenu et à la navigation ; cette intégration constitue une proposition à confronter à l'étalon, non une nouvelle validation qualitative. Voir le journal V11.40.
+
+### V11.41 — Périmètre Nietzsche révisé sur demande de Jérémy (30 décembre 2026)
+
+Ce mandat remplace la liste de douze ensembles de V11.39–40. Nietzsche : **aucun dossier autonome pour La Volonté de puissance ni pour les autres textes posthumes**. En application stricte, écarter les recueils de fragments, notes et manuscrits non destinés à la publication, ainsi que les textes publiés après la mort de Nietzsche (dont *Ecce Homo*, paru en 1908). Ne pas traiter *Vérité et mensonge au sens extra-moral* ni *La Philosophie à l'époque tragique des Grecs* en tant que dossiers autonomes. Conserver les références historiques déjà présentes dans les lectures de Deleuze et Klossowski ; leur supprimer ces références déformerait leurs propres livres. La restriction porte sur les nouvelles lectures autonomes de Nietzsche, pas sur la fidélité aux ouvrages existants.
+
+Le corpus prévu est désormais composé de treize ensembles :
+1. La Naissance de la tragédie — lecture proposée V11.40, à valider qualitativement.
+2. Considérations inactuelles — quatre essais distincts.
+3. Humain, trop humain — deux volumes, préfaces, annexes constitutives.
+4. Aurore — genèse des jugements moraux.
+5. Le Gai savoir — distinguer éditions 1882 et 1887.
+6. Ainsi parlait Zarathoustra — quatre parties ; discours, figures et composition.
+7. Par-delà bien et mal — préjugés, perspectives et critique.
+8. La Généalogie de la morale — trois dissertations.
+9. Le Cas Wagner — décadence et art musical.
+10. Le Crépuscule des idoles — critique des idoles et de la division du monde.
+11. L'Antéchrist — critique des valeurs chrétiennes.
+12. Nietzsche contre Wagner — recueil composé par Nietzsche, distinguer la reprise des textes et la nouvelle composition.
+13. Dithyrambes de Dionysos — cycle poétique composé par Nietzsche, lire figures et énonciation sans en faire un traité.
+
+Les derniers livres écrits et préparés par Nietzsche avant son effondrement (Le Crépuscule des idoles, L'Antéchrist, Nietzsche contre Wagner, Dithyrambes) ont paru de son vivant, même si certaines publications sont intervenues après son incapacité. Ce critère concorde avec l'exclusion des œuvres véritablement posthumes ; Ecce Homo reste hors mandat sauf demande explicite contraire. Bibliographie consultée : Stanford Encyclopedia of Philosophy, « Friedrich Nietzsche », https://plato.stanford.edu/Entries/nietzsche/ ; Cambridge University Press, chronologie https://assets.cambridge.org/97805215/67046/frontmatter/9780521567046_frontmatter.pdf et https://assets.cambridge.org/97805216/91635/frontmatter/9780521691635_frontmatter.pdf . Les dates précises d'édition seront vérifiées à l'ouverture des dossiers.
+
+Prochain dossier : *Considérations inactuelles*. Source primaire repérée : traduction Henri Albert, Mercure de France, t. I (1907), t. II (1922), https://fr.wikisource.org/wiki/Consid%C3%A9rations_inactuelles ; quatre essais de 1873 à 1876. Écarter les appendices posthumes éventuellement présents dans cette édition. La V11.41 modifie le mandat et le registre, pas le niveau de couverture textuelle : 1/13. Aucun nouveau livre n'est réputé étudié dans cette version.

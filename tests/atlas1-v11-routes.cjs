@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.40');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.41');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -128,6 +128,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-nt-tr-unit] [data-a0-np-dest]').length!==5)issues.push('Tragédie reciprocal links');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-tragedie"]'))issues.push('Nietzsche corpus original access');
+   if(route==='author-nietzsche'){
+    const titles=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th')].map(n=>n.textContent.trim());
+    const expected=['La Naissance de la tragédie','Considérations inactuelles','Humain, trop humain','Aurore','Le Gai savoir','Ainsi parlait Zarathoustra','Par-delà bien et mal','La Généalogie de la morale','Le Cas Wagner','Le Crépuscule des idoles','L’Antéchrist','Nietzsche contre Wagner','Dithyrambes de Dionysos'];
+    if(JSON.stringify(titles)!==JSON.stringify(expected))issues.push('Nietzsche corpus agreed exclusions and order');
+   }
+
    for(const [routeName,anchor] of [['author-nietzsche','a0-np-author-tragique'],['work-nietzsche','a0-np-deep-art'],['work-klossowski','a0-kl-culture'],['work-royaumont','a0-roy-unit-15'],['route-art-sensation-creation','a0-ar-map']])if(route===routeName&&!s.querySelector('#'+anchor+' [data-a0-np-dest="work-nietzsche-tragedie"]'))issues.push('Tragédie reverse link '+anchor);
    if(route==='author-whitehead'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Whitehead source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==11+src.content.querySelectorAll('table').length)issues.push('Whitehead table count');}
    if(route==='author-peirce'){const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Peirce source anchors '+lost.join(','));if(s.querySelectorAll('table').length!==13+src.content.querySelectorAll('table').length)issues.push('Peirce table count');const rows=[...s.querySelectorAll('#a0-peirce-deep-classes tbody th')].map(n=>n.textContent.trim());const expected=[];for(let a=1;a<=3;a++)for(let b=1;b<=a;b++)for(let c=1;c<=b;c++)expected.push(''+a+b+c);if(rows.join(',')!==expected.join(','))issues.push('Peirce class constraints '+rows.join(','));const lateRows=[...(s.querySelectorAll('#a0-peirce-deep-late-classes table')[1]?.querySelectorAll('tbody th')||[])].map(n=>n.textContent.trim());const expectedLate=[];const count=(prefix,last)=>{if(prefix.length===6){expectedLate.push(prefix);return}for(let i=1;i<=last;i++)count(prefix+i,i)};count('',3);if(lateRows.join(',')!==expectedLate.join(',')||lateRows.length!==28)issues.push('Peirce late class constraints '+lateRows.join(','));if(s.querySelectorAll('#a0-peirce-chapters [data-a0-course-target]').length!==11)issues.push('Peirce course count');}
