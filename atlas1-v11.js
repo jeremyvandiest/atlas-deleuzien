@@ -10,6 +10,7 @@ if(!Array.isArray(store.trail))store.trail=store.trail?[store.trail]:[];
 // Chapter order changes only in this experimental dossier; old positional bookmarks are incompatible.
 if(store.bergsonLayout!==8){const old=store['work-bergson'],valid=old?.anchor&&/^a0-course-(intro|one|two|three|four|five|end)$/.test(old.anchor);delete store['work-bergson'];if(valid)store['work-bergson']={anchor:old.anchor,y:0,open:[],resumeAnchor:true};store.trail=store.trail.filter(t=>t.route!=='work-bergson');store.bergsonLayout=8;persist()}
 if(store.humeLayout!==2){const r='work-es',old=store[r];if(store.humeLayout!==1)delete store['author-hume'];delete store[r];if(old?.anchor&&/^a0-hume-es-(reading|one|two|three|four|five|six|end)$/.test(old.anchor))store[r]={anchor:old.anchor,y:0,open:[],resumeAnchor:true};store.trail=store.trail.filter(t=>t.route!==r&&(store.humeLayout===1||t.route!=='author-hume'));store.humeLayout=2;persist()}
+if(store.kantLayout!==1){for(const r of ['author-kant','work-kant'])delete store[r];store.trail=store.trail.filter(t=>!['author-kant','work-kant'].includes(t.route));store.kantLayout=1;persist()}
 let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
@@ -232,7 +233,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -7052,6 +7053,489 @@ function installHumeReading(c,r,hero){
  setToc();
 }
 
+const kantAuthorReading=[
+ [
+  "droit",
+  "Pourquoi une critique de la raison ?",
+  "Comment un jugement peut-il valoir nécessairement au-delà de ce que nous avons observé ?",
+  "Distinguer ce que la pensée reçoit de ce qui rend possible sa validité.",
+  [
+   "Si nous observons plusieurs fois qu’une pierre échauffée se dilate, nous recueillons des faits ; nous ne voyons jamais avec nos yeux la nécessité selon laquelle tout changement doit avoir une cause. Hume a rendu ce problème décisif. Kant demande à quelles conditions une connaissance qui dépasse l’observation particulière peut pourtant prétendre à une validité objective. Il ne cherche pas à supprimer l’expérience, mais à rendre intelligible sa possibilité comme connaissance.",
+   "Le terme transcendantal désigne cette enquête sur le mode de connaissance des objets en tant qu’il doit être possible a priori. Le synthétique a priori réunit deux déterminations : le jugement ajoute quelque chose qui ne se tire pas de la seule analyse du concept et sa validité ne se réduit pas à une induction. La critique examine le titre de légitimité de ces prétentions, non l’histoire psychologique de leur apparition.",
+   "Il ne s’agit donc ni de tout déduire d’une raison indépendante du sensible ni de tout tirer de la répétition sensible. L’entreprise critique est une délimitation positive : comprendre ce que nous pouvons connaître permet de déterminer aussi pourquoi certaines prétentions métaphysiques ne peuvent pas être satisfaites par la connaissance."
+  ],
+  "Critique de la raison pure, préfaces et introduction."
+ ],
+ [
+  "objet",
+  "Comment le divers devient-il un objet ?",
+  "Pourquoi voir des changements ne suffit-il pas à connaître un événement ?",
+  "Articuler intuition sensible, synthèse et unité de l’aperception.",
+  [
+   "Imaginez une maison : vous pouvez parcourir son toit puis sa porte, ou inversement. Mais lorsqu’un bateau descend le fleuve, l’ordre des états de son mouvement n’est pas à votre discrétion. Cette distinction permet de comprendre pourquoi la suite subjective de nos perceptions ne suffit pas à déterminer un ordre objectif. L’entendement doit pouvoir rapporter le divers de l’intuition à des règles.",
+   "La sensibilité donne des intuitions selon les formes de l’espace et du temps ; l’entendement pense les objets au moyen des concepts. Les catégories ne sont pas des images innées des objets. Elles expriment les fonctions selon lesquelles un divers peut être unifié comme objet d’une expérience. L’imagination intervient dans la synthèse, le schème rend applicable un concept pur au sensible, et l’aperception désigne l’unité sous laquelle nos représentations doivent pouvoir être réunies.",
+   "Cette constitution n’est pas une création matérielle des choses par un moi personnel. Kant maintient à la fois la réalité empirique des objets et la limitation de la connaissance aux conditions sous lesquelles ils nous apparaissent. La différence entre phénomène et chose en soi empêche de transformer des conditions de notre expérience en propriétés connaissables de toute réalité en soi."
+  ],
+  "Critique de la raison pure, Esthétique et Analytique transcendantales."
+ ],
+ [
+  "limite",
+  "Pourquoi la raison dépasse-t-elle ses limites ?",
+  "Pourquoi l’illusion métaphysique persiste-t-elle même lorsqu’elle est reconnue ?",
+  "Distinguer usage régulateur et prétention constitutive.",
+  [
+   "Nous cherchons les conditions d’un événement, puis les conditions de ces conditions. La raison ne se satisfait pas indéfiniment de réponses partielles : elle tend vers l’inconditionné. Cette aspiration à l’unité est féconde lorsqu’elle guide la recherche ; elle devient problématique si nous traitons l’unité recherchée comme un objet dont nous posséderions une connaissance.",
+   "Les antinomies rendent visible cette difficulté. La raison peut construire des arguments opposés lorsqu’elle traite le monde comme une totalité donnée au-delà de l’expérience possible. La critique ne se contente pas d’arbitrer entre deux hypothèses physiques ; elle interroge le présupposé qui permet à ces prétentions de s’opposer.",
+   "La limite critique ne consiste donc pas à condamner le travail de la raison. Les idées orientent l’unification de la connaissance sans que leur objet soit pour autant donné dans l’intuition. Distinguer deux usages de la raison évite aussi bien le dogmatisme que la conclusion selon laquelle toute recherche d’unité serait illégitime."
+  ],
+  "Critique de la raison pure, Dialectique transcendantale et Appendice."
+ ],
+ [
+  "liberte",
+  "La liberté et l’autonomie",
+  "Une décision est-elle libre simplement parce qu’elle suit nos désirs ?",
+  "Distinguer causalité naturelle, détermination pratique et autonomie.",
+  [
+   "Une promesse peut être tenue par crainte d’une sanction, pour obtenir une récompense ou parce que nous reconnaissons une obligation. Les trois actions peuvent extérieurement coïncider. La philosophie morale distingue pourtant leur principe de détermination. L’autonomie n’est pas la permission d’agir selon nos préférences, mais la capacité de la volonté rationnelle de se donner une loi universalisable.",
+   "Lorsque Kant distingue phénomènes et choses en soi, il ne démontre pas une causalité libre comme un fait observable. La loi morale rend la liberté pratiquement connaissable, sans que nous obtenions une intuition de son mécanisme suprasensible. Cette distinction entre le point de vue pratique et le point de vue spéculatif est déterminante : expliquer une action selon les lois naturelles ne répond pas à la question de sa justification morale.",
+   "Il reste à comprendre comment les fins de la raison peuvent s’effectuer dans un monde sensible. Cette question introduit les conditions de la réalisation du souverain bien sans faire du bonheur le fondement de la loi morale. La critique pratique ne se borne donc pas à opposer la pure intention à toute conséquence : elle distingue le principe du devoir et la question de ce que l’action doit rendre possible."
+  ],
+  "Fondements de la métaphysique des mœurs ; Critique de la raison pratique, Analytique et Dialectique."
+ ],
+ [
+  "juger",
+  "Juger sans règle préétablie",
+  "Comment trouver une unité lorsque nous ne possédons pas déjà le concept approprié ?",
+  "Distinguer jugement déterminant et réfléchissant, goût et finalité naturelle.",
+  [
+   "Classer un triangle sous un concept géométrique et sentir qu’une forme nous plaît sans pouvoir démontrer sa beauté sont deux opérations différentes. Dans le premier cas, une règle est donnée et nous déterminons le particulier. Dans le second, le jugement réfléchissant cherche l’universel à partir du particulier. Le goût prétend à la communicabilité d’un plaisir sans disposer d’un concept déterminant qui imposerait l’assentiment.",
+   "Dans l’expérience du beau, l’imagination et l’entendement se trouvent en libre accord. Le sublime présente une autre configuration : l’imagination éprouve son insuffisance devant la grandeur ou la puissance, tandis que la raison fait valoir une destination qui excède le sensible. Ce malaise ne constitue pas un simple degré supérieur de beauté.",
+   "Le jugement téléologique réfléchit autrement sur certains objets naturels, notamment les organismes dont les parties sont réciproquement moyens et fins. Penser leur organisation comme finalisée ne prouve pas qu’un artisan divin les ait produits. La finalité fournit un principe de réflexion, non une nouvelle connaissance constitutive de la nature en soi."
+  ],
+  "Critique de la faculté de juger, Introduction ; §§ 1–9, 23–29, 64–68."
+ ],
+ [
+  "passage",
+  "Nature, liberté et postérité critique",
+  "Comment ne pas laisser deux domaines légitimes entièrement séparés ?",
+  "Comprendre le rôle du jugement et distinguer Kant de ses lecteurs.",
+  [
+   "La première Critique établit les conditions selon lesquelles nous pouvons connaître la nature ; la deuxième détermine la loi selon laquelle nous devons agir. Or l’action libre doit produire des effets dans la nature. La troisième Critique cherche un passage dans notre manière de juger, sans déduire les lois physiques de la moralité ni faire de la liberté un objet de la physique.",
+   "La réflexion sur l’histoire et sur les fins naturelles prolonge ce problème : il devient possible de penser les dispositions et les institutions comme conditions d’une réalisation, sans identifier le cours observable de l’histoire à une garantie morale. Le projet historique de Kant ne remplace jamais le jugement sur ce que nous devons faire par l’assurance que la nature le fera à notre place.",
+   "Deleuze reprend la critique comme examen immanent des prétentions, mais sa question génétique se précise au contact de Maïmon et de Nietzsche. Au lieu de prendre les facultés et leurs accords comme simplement donnés, il interroge les conditions de leur formation et la rencontre qui force à penser. Il faut suivre cette transformation depuis Kant, et non attribuer rétroactivement à Kant l’empirisme transcendantal de Différence et répétition."
+  ],
+  "Critique de la faculté de juger, Introduction IX et §§ 83–84 ; Idée d’une histoire universelle ; Deleuze, Différence et répétition."
+ ]
+];
+const kantWorkReading=[
+ [
+  "intro",
+  "Introduction — Les deux sens de faculté",
+  "Pourquoi Deleuze commence-t-il par les facultés plutôt que par une théorie des objets ?",
+  "Définir les intérêts de la raison et la distribution des fonctions.",
+  [
+   "Deleuze entre dans Kant par un problème d’organisation : qu’est-ce qui détermine une activité rationnelle, et qu’est-ce qui la rend légitime ? Le même mot faculté désigne d’abord une manière dont la représentation se rapporte à quelque chose : connaître, désirer, éprouver du plaisir ou du déplaisir. Une activité atteint sa forme supérieure lorsque le principe qui la détermine ne dépend pas seulement d’une excitation empirique ou d’un objet désiré.",
+   "Le mot désigne aussi les sources et opérations des représentations : l’imagination, l’entendement et la raison. La sensibilité apporte ce qui est présenté à l’intuition ; Deleuze la distingue des facultés actives au sens strict. Il faut garder les deux classifications en tête. Demander quelle faculté est supérieure n’est pas encore demander quelle puissance légifère dans le rapport entre les facultés.",
+   "Les trois Critiques ne décrivent donc pas trois sujets entièrement différents. Elles étudient trois rapports et leurs conditions : dans la connaissance l’entendement légifère, dans la pratique la raison légifère, tandis que le jugement esthétique manifeste un accord sans législation objective sur la nature. Cette distribution devient la question directrice du livre."
+  ],
+  "Introduction, p. 5–18 (Quadrige 2004)."
+ ],
+ [
+  "one",
+  "I — Le rapport des facultés dans la Critique de la raison pure",
+  "Comment une connaissance objective est-elle possible ?",
+  "Faire comprendre la législation de l’entendement et ses limites.",
+  [
+   "Le problème humien de la liaison conduit à une question de droit : comment la nécessité a priori peut-elle concerner des objets qui nous sont donnés ? La révolution copernicienne ne signifie pas que le sujet invente la nature, mais que l’objet connaissable doit satisfaire les conditions de son apparition et de sa détermination pour nous. La synthèse relie le divers ; la législation de l’entendement donne à cette liaison sa règle objective dans l’expérience.",
+   "Une règle intellectuelle ne se confond cependant pas avec une intuition singulière. L’imagination opère la synthèse et produit la médiation schématique. La raison, pour sa part, oriente les connaissances vers une unité systématique. Il faut expliquer comment les facultés collaborent sans leur assigner la même fonction : l’entendement légifère, les autres facultés contribuent à des opérations distinctes.",
+   "Le sens commun logique exprime cet accord déterminé. La critique devient nécessaire parce que chaque fonction peut être étendue hors de son domaine légitime. L’illusion consiste notamment à prétendre connaître l’inconditionné comme un objet. Une fois la législation spéculative délimitée, une nouvelle question s’impose : la raison pourrait-elle légiférer dans un autre intérêt que celui de connaître ?"
+  ],
+  "Chapitre I, p. 19–41."
+ ],
+ [
+  "two",
+  "II — Le rapport des facultés dans la Critique de la raison pratique",
+  "Comment la raison peut-elle déterminer la volonté sans recevoir sa loi d’un objet ?",
+  "Distinguer autonomie, liberté et réalisation des fins.",
+  [
+   "Le second chapitre modifie la hiérarchie. Dans la connaissance, les objets sont déterminés selon les catégories de l’entendement ; dans l’activité pratique supérieure, la raison détermine la volonté par la forme de la loi morale. La représentation d’un bien désiré ne doit pas fournir la loi qui juge l’action. C’est la loi qui permet de qualifier le bien moralement.",
+   "La liberté acquiert une réalité objective dans l’usage pratique, non comme objet de connaissance théorique. L’entendement participe au jugement pratique en donnant un type sensible de la légalité universelle : nous pouvons examiner une maxime comme si elle devait valoir comme loi de la nature, sans confondre nécessité physique et obligation. Ce nouvel accord est qualifié de sens commun moral.",
+   "Reste une difficulté que la pureté du principe ne supprime pas : une volonté agit dans la nature sensible. La réalisation du souverain bien engage un horizon rationnel et des conditions auxquelles la raison spéculative ne donne pas une connaissance constitutive. Le changement de législation appelle alors un examen plus profond des rapports entre nature, liberté et facultés."
+  ],
+  "Chapitre II, p. 42–66."
+ ],
+ [
+  "three",
+  "III — Le rapport des facultés dans la Critique de la faculté de juger",
+  "Que révèle un accord qui n’est pas produit sous une législation déterminée ?",
+  "Reconstruire la genèse esthétique et le passage au jugement téléologique.",
+  [
+   "Le sentiment pur du beau ne se définit ni par un intérêt pour l’existence de l’objet ni par sa perfection selon un concept. Pourtant le jugement de goût réclame une communicabilité. Deleuze y reconnaît un libre accord de l’imagination et de l’entendement, plus fondamental que les accords déterminés sous un législateur. Il devient alors nécessaire de chercher comment un tel rapport peut se former.",
+   "Le sublime rend visible un accord qui passe par une dissonance : l’imagination rencontre sa limite, la raison affirme une destination suprasensible. Mais cet accord discordant n’est pas celui du beau. Le livre distingue ensuite les conditions de genèse, l’intérêt rationnel porté au beau naturel, le symbolisme et le génie artistique ; ces voies ne se réduisent pas à une seule expérience esthétique.",
+   "La faculté de juger réfléchit à partir du particulier lorsque l’universel n’est pas donné d’avance. Dans la téléologie, elle cherche un principe de finalité pour penser les organismes et les relations naturelles. Son activité ne devient pas pour autant une nouvelle législation constitutive de l’objet. La troisième Critique permet ainsi de repenser les conditions des deux accords antérieurs et la possibilité d’un passage entre leurs domaines."
+  ],
+  "Chapitre III, p. 67–96."
+ ],
+ [
+  "end",
+  "Conclusion — Facultés, fins et réalisation",
+  "Quel rapport est le plus profond, et quel intérêt est le plus haut ?",
+  "Ordonner la découverte génétique et la primauté pratique sans les confondre.",
+  [
+   "Les facultés ne changent pas simplement de place dans un tableau. Dans les deux premières parties, un accord déterminé se réalise sous une faculté législatrice ; dans la troisième, l’accord libre révèle une condition plus profonde de ces rapports. Deleuze distingue la profondeur de cette découverte de la hiérarchie des intérêts : la raison pratique conserve sa primauté.",
+   "Le livre ordonne ensuite les différents rapports entre la nature et les fins de la raison. Le sublime, le symbolisme naturel, l’art et la téléologie ne présentent pas la liberté de la même façon. Distinguer leurs modes de médiation permet de suivre le passage vers la théorie des fins sans traiter les signes sensibles comme des preuves théoriques du suprasensible.",
+   "Enfin, l’histoire et les ruses de la Nature déplacent la question de l’accord vers la réalisation. Les mécanismes naturels et sociaux peuvent produire des conditions qui servent une destination rationnelle sans être eux-mêmes des actions morales. Le dernier mouvement ne démontre pas que tout événement historique est bon : il interroge les conditions dans lesquelles la raison peut penser son effectuation."
+  ],
+  "Conclusion, p. 97–108."
+ ]
+];
+const kantDepth=[
+ [
+  "faculte",
+  "intro",
+  "Deux classifications, une question d’intérêt",
+  [
+   5,
+   8,
+   9,
+   11
+  ],
+  [
+   "Faculté",
+   "Faculté supérieure",
+   "Intérêt de la raison"
+  ],
+  [
+   "Connaître une pomme, vouloir la manger et éprouver un plaisir à sa vue ne sont pas trois listes de contenus : ce sont trois rapports différents de la représentation à son objet ou au sujet. L’activité supérieure ne signifie pas une intensité plus forte. Dans la connaissance, une représentation peut se rapporter a priori à un objet possible ; dans le désir, la représentation de la loi peut déterminer la volonté indépendamment d’un plaisir attendu.",
+   "Deleuze organise les Critiques en fonction d’intérêts de la raison. L’intérêt spéculatif ne devient pas une préférence personnelle et l’intérêt pratique ne se ramène pas au souci de notre avantage. La distinction prépare la question de la faculté qui fournit la loi dans chaque rapport. Elle explique pourquoi une simple liste des facultés manquerait l’architecture du livre."
+  ],
+  "droit"
+ ],
+ [
+  "sources",
+  "intro",
+  "Présentation, représentation et attribution des rôles",
+  [
+   13,
+   15
+  ],
+  [
+   "Sensibilité",
+   "Faculté",
+   "Législation"
+  ],
+  [
+   "Recevoir un divers sensible et le reprendre sous une règle ne sont pas la même opération. Dans la terminologie choisie par Deleuze, la sensibilité présente ce dont les facultés actives produisent ou organisent les représentations. Il ne faut pas en conclure que Kant refuse à la sensibilité toute forme propre : espace et temps sont précisément les formes a priori de l’intuition sensible.",
+   "Les rôles des facultés varient selon le problème. L’imagination ne devient pas un autre organe lorsqu’elle passe de la synthèse cognitive au libre jeu esthétique ; c’est la règle de son rapport à l’entendement et à la raison qui change. Le tableau des facultés doit donc se lire comme une distribution fonctionnelle et non comme une anatomie de l’esprit."
+  ]
+ ],
+ [
+  "deduction",
+  "one",
+  "La déduction est une question de droit",
+  [
+   19,
+   22,
+   24
+  ],
+  [
+   "A priori",
+   "Transcendantal",
+   "Synthèse",
+   "Noumène / phénomène"
+  ],
+  [
+   "Pourquoi le concept de causalité s’applique-t-il nécessairement à des événements, alors qu’aucune observation isolée ne donne cette nécessité ? La déduction transcendantale n’est pas une déduction des objets particuliers à partir de concepts purs. Elle justifie le rapport des catégories aux objets de l’expérience possible, en montrant que l’unité objective du divers présuppose une synthèse réglée.",
+   "Cette réponse permet de préciser le sens de la révolution copernicienne : ce qui est soumis à l’entendement, c’est la nature comme ensemble des phénomènes en tant qu’elle doit être connaissable selon des lois. L’entendement ne décrète ni la température de demain ni les propriétés empiriques d’une pierre. Il donne les règles formelles qui rendent possible la détermination objective de tels phénomènes."
+  ],
+  "objet"
+ ],
+ [
+  "schema",
+  "one",
+  "Schématiser et systématiser ne sont pas légiférer",
+  [
+   28,
+   29
+  ],
+  [
+   "Schème",
+   "Imagination",
+   "Idée régulatrice / constitutive"
+  ],
+  [
+   "Le schème du triangle n’est aucun dessin particulier, puisqu’un dessin aurait toujours des angles et des proportions déterminés. Le schème est la règle d’une procédure par laquelle un concept peut se présenter dans l’intuition. Les schèmes transcendantaux relient les catégories à des déterminations du temps ; par exemple, la causalité se rapporte à une succession selon une règle, non à n’importe quelle succession observée.",
+   "La raison remplit une autre fonction : elle demande des principes toujours plus universels à l’entendement. L’idée d’unité systématique guide l’enquête, mais ne donne pas à voir l’inconditionné. Si l’on confond cette orientation avec la législation sur les phénomènes, on transforme une exigence de la recherche en affirmation métaphysique."
+  ]
+ ],
+ [
+  "illusion",
+  "one",
+  "Accord logique et illusion interne",
+  [
+   33,
+   37
+  ],
+  [
+   "Sens commun",
+   "Illusion transcendantale",
+   "Antinomie",
+   "Raison"
+  ],
+  [
+   "Le sens commun logique ne désigne pas les opinions qui circulent le plus souvent. Il désigne la possibilité d’un accord des facultés selon lequel une connaissance peut valoir pour tout sujet placé dans les mêmes conditions transcendantales. La législation de l’entendement détermine cet accord ; elle n’abolit pas la spécificité de l’imagination ou de la raison.",
+   "La critique ne dénonce pas seulement une erreur volontaire. L’illusion transcendantale est liée à la tendance de la raison à rechercher l’inconditionné. Il faut donc corriger un usage de la raison au nom des conditions de sa propre légitimité, et non éliminer son exigence d’unité. C’est en ce sens que la critique a une portée immanente."
+  ],
+  "limite"
+ ],
+ [
+  "type",
+  "two",
+  "Le type de la loi et la réalité pratique de la liberté",
+  [
+   42,
+   44,
+   48
+  ],
+  [
+   "Loi morale",
+   "Liberté",
+   "Type"
+  ],
+  [
+   "Une maxime d’action ne peut recevoir sa valeur morale de la seule observation de ses conséquences habituelles. Pourtant nous pouvons nous demander si elle serait pensable comme règle universelle : une promesse mensongère généralisée détruirait l’institution de la promesse dont elle dépend. La loi de nature sert de type pour cette appréciation, et non de schème qui ferait connaître la causalité libre comme un phénomène.",
+   "La distinction est décisive : chez Kant, le concept de liberté acquiert une réalité du point de vue pratique par la loi morale ; le sujet ne découvre pas par là un objet suprasensible qu’il pourrait contempler. Deleuze présente donc l’entendement comme auxiliaire de la raison pratique, au lieu de transférer sans changement la hiérarchie de la première Critique."
+  ],
+  "liberte"
+ ],
+ [
+  "dialectiques",
+  "two",
+  "Deux difficultés pratiques : corruption et réalisation",
+  [
+   52,
+   56
+  ],
+  [
+   "Sens commun",
+   "Respect",
+   "Souverain Bien"
+  ],
+  [
+   "Il faut distinguer la tendance à justifier par la raison nos inclinations, qui compromet la pureté du principe moral, de la difficulté dialectique liée au souverain bien. Dans le second cas, la raison exige que bonheur et vertu soient compatibles, alors que le cours de la nature ne garantit pas la proportion du bonheur au mérite. La difficulté ne naît pas simplement d’une tentation égoïste.",
+   "Le souverain bien ne devient donc pas le salaire qui rendrait la vertu intéressée. La loi détermine d’abord ce qui doit être fait ; c’est ensuite que la raison examine l’objet total de ses fins. La distinction des deux ordres permet de comprendre pourquoi le problème de la réalisation requiert une nouvelle analyse du monde sensible."
+  ]
+ ],
+ [
+  "postulats",
+  "two",
+  "Postulats, conditions sensibles et primauté pratique",
+  [
+   60,
+   63
+  ],
+  [
+   "Souverain Bien",
+   "Liberté",
+   "Intérêt de la raison",
+   "Idée de la raison"
+  ],
+  [
+   "La liberté n’occupe pas exactement le même rang doctrinal que Dieu et l’immortalité : elle est impliquée par la loi morale et reçoit une réalité pratique ; les autres postulats concernent les conditions sous lesquelles la raison peut penser la possibilité du souverain bien. Les trois ne sont pas trois résultats d’une démonstration spéculative. La foi rationnelle ne transforme pas les postulats en objets d’intuition.",
+   "La réalisation exige aussi que les fins se présentent dans le sensible. Deleuze relève l’intervention de l’imagination et la question d’un accord entre exigences rationnelles et nature ; cette articulation ne fait pas de la moralité une règle de production des phénomènes. La primauté pratique ordonne les intérêts sans supprimer les limites imposées à la connaissance."
+  ]
+ ],
+ [
+  "gout",
+  "three",
+  "Une universalité sans concept déterminant",
+  [
+   67,
+   70
+  ],
+  [
+   "Beau",
+   "Héautonomie",
+   "Libre jeu",
+   "Sens commun"
+  ],
+  [
+   "Dire que ce fruit me plaît parce qu’il apaise ma faim n’implique aucune prétention à l’accord d’autrui. Dire qu’une composition est belle implique une demande d’assentiment qui ne peut pourtant être réglée par une preuve géométrique. Le désintéressement est la condition de cette distinction ; il ne signifie pas que la beauté nous laisse indifférents.",
+   "Le libre jeu de l’imagination et de l’entendement ne produit pas un concept de l’objet. Le jugement donne sa loi à sa propre réflexion, non à la nature comme objet de connaissance. Ce que Deleuze fait ressortir est l’existence d’un accord dont la forme n’est pas déterminée par une faculté objectivement législatrice."
+  ],
+  "juger"
+ ],
+ [
+  "sublime",
+  "three",
+  "La discordance et le problème de la genèse",
+  [
+   73,
+   75
+  ],
+  [
+   "Sublime",
+   "Accord discordant",
+   "Méta-esthétique matérielle"
+  ],
+  [
+   "Face à une grandeur immense, l’imagination peut poursuivre l’appréhension des parties sans parvenir à en donner une présentation sensible adéquate comme totalité. Dans le sublime dynamique, c’est la disproportion avec la puissance naturelle qui apparaît, sous des conditions où nous pouvons juger sans être effectivement accablés par le danger. Dans les deux cas, le rapport à la raison excède l’accord harmonieux du goût.",
+   "Le sublime éclaire la possibilité d’une genèse des rapports entre facultés : la contrainte et la discordance peuvent faire apparaître une destination commune. Il n’explique pas mécaniquement la genèse du beau ; Deleuze examine d’autres médiations pour celle-ci. Le déplacement importe pour sa philosophie ultérieure, où penser n’est pas réductible à reconnaître harmonieusement un objet donné."
+  ]
+ ],
+ [
+  "symboles",
+  "three",
+  "Symbole naturel, intérêt du beau et génie",
+  [
+   78,
+   81
+  ],
+  [
+   "Symbolisme",
+   "Génie",
+   "Idée esthétique",
+   "Intérêt du beau"
+  ],
+  [
+   "Une beauté naturelle peut devenir l’occasion d’un intérêt rationnel lorsqu’elle fait réfléchir à un accord possible entre la nature et nos fins. Cet intérêt s’ajoute à l’expérience pure du goût sans en constituer le critère. Le symbole ne présente pas une idée suprasensible comme une image adéquate ; c’est par analogie dans la manière de réfléchir que le sensible prend une portée indirecte.",
+   "Dans l’art, le génie donne à l’œuvre une richesse de présentation qui excède la détermination par un concept. L’idée esthétique donne beaucoup à penser sans qu’un concept déterminé puisse épuiser cette présentation ; elle ne se confond pas avec l’idée rationnelle, pour laquelle aucune intuition sensible adéquate n’est disponible. Le goût et le génie coopèrent sans devenir une seule faculté."
+  ]
+ ],
+ [
+  "teleologie",
+  "three",
+  "Réfléchir sur un organisme sans inventer sa cause",
+  [
+   84,
+   87
+  ],
+  [
+   "Jugement réfléchissant",
+   "Jugement déterminant",
+   "Fin naturelle",
+   "Entendement archétype"
+  ],
+  [
+   "Les parties d’un organisme ne sont pas simplement juxtaposées : il faut comprendre leur rapport au tout et leur contribution mutuelle à sa production et à sa conservation. Le jugement réfléchissant introduit une maxime qui rend cette organisation intelligible pour notre entendement discursif. Cela ne permet pas de substituer un récit d’intention à la recherche des mécanismes naturels.",
+   "L’idée d’un autre type d’entendement, pour lequel la relation du tout aux parties ne présenterait pas la même difficulté, aide à situer les limites propres à notre mode de connaissance. Elle ne constitue pas une connaissance de cet entendement. Le passage de l’esthétique à la téléologie est donc un changement d’objet et de mode de réflexion, non la conversion de la beauté en preuve d’un plan cosmique."
+  ]
+ ],
+ [
+  "profondeur",
+  "end",
+  "Le plus profond et le plus haut",
+  [
+   97
+  ],
+  [
+   "Sens commun",
+   "Facultés",
+   "Intérêt de la raison"
+  ],
+  [
+   "Il serait tentant de placer la troisième Critique au sommet d’une hiérarchie parce qu’elle explicite un rapport plus profond entre les facultés. Pourtant profondeur génétique et rang de l’intérêt rationnel répondent à deux questions différentes. L’accord libre précède en droit les déterminations particulières de l’accord ; il ne retire pas à la raison pratique sa primauté.",
+   "Cette distinction rend intelligible le projet de Deleuze : la doctrine kantienne des facultés porte en elle un problème de genèse qui pourra être radicalisé. Dans sa pensée ultérieure, l’accord discordant et l’exercice transcendant des facultés prennent un autre statut ; ils ne sont pas une simple reproduction de la solution kantienne."
+  ],
+  "passage"
+ ],
+ [
+  "histoire",
+  "end",
+  "Les fins de la nature et la réalisation historique",
+  [
+   99,
+   104
+  ],
+  [
+   "Fin dernière",
+   "But final",
+   "Ruse de la Nature",
+   "Finalité"
+  ],
+  [
+   "Kant distingue la fin dernière qu’on peut attribuer au système de la nature, liée à la culture des êtres humains, du but final, qui ne se comprend que relativement à la liberté et à la moralité. Deleuze ordonne les rapports par lesquels la nature apparaît en relation avec les fins de la raison : la négativité sublime, le symbolisme indirect, la création artistique et la réflexion sur un système de fins. Ces médiations n’ont pas la même portée.",
+   "La question historique est celle des conditions d’effectuation. Le jeu des antagonismes humains et la pression des rapports entre États peuvent favoriser certains développements juridiques ou culturels sans que les agents poursuivent une fin morale. La distinction entre conditions naturelles de réalisation et principe de la moralité empêche de convertir la lecture des ruses de la Nature en justification de tout ce qui arrive."
+  ]
+ ]
+];
+const kantRelated=(label,route,focus,summary)=>button(label,'data-a0-kant-dest="'+e(route)+'" data-a0-kant-focus="'+e(focus)+'" data-a0-kant-summary="'+e(summary)+'"','a0-index-question');
+function installKantReading(c,r,hero){
+ if(!['author-kant','work-kant'].includes(r))return;
+ const author=r==='author-kant',data=author?kantAuthorReading:kantWorkReading,prefix=author?'a0-kant-author-':'a0-kant-work-';
+ const map=c.querySelector(':scope > .a0-map-shell'),source=[...c.children].filter(n=>n!==hero&&n!==map);
+ const fragment=document.createDocumentFragment(),sections=new Map();
+ function sec(id,title){const s=document.createElement('section');s.id=prefix+id;s.className='section-card a0-course-section';s.dataset.a0CourseSection=id;s.innerHTML='<h3>'+e(title)+'</h3>';return s}
+ const start=sec('reading','Parcours de lecture');
+ const description=author?'Suivre les problèmes de Kant lui-même : le droit de connaître, les conditions de l’expérience, les limites de la raison, l’autonomie et le jugement. La lecture de Deleuze constitue un second niveau, accessible aux passages où son interprétation se précise.':'Suivre les cinq parties de La philosophie critique de Kant dans leur ordre argumentatif. La carte historique conserve son contenu ; les titres des lignes conduisent aux problèmes précis. Chaque partie propose une lecture suivie et un commentaire distinct, adossé aux intertitres du livre.';
+ const link=ch=>button(ch[1],'data-a0-reader-preview="kant" data-a0-course-target="'+prefix+ch[0]+'" data-a0-preview-summary="'+e(ch[2]+' '+ch[3])+'"','a0-index-question');
+ start.innerHTML+='<div class="bodytext a0-course-body"><p>'+e(description)+'</p></div>'+(author?'<details id="'+prefix+'map" class="a0-map-shell"><summary>Carte de la pensée</summary><div class="section-card">'+whTable(['Problème','Question','Opération'],data.map(ch=>[link(ch),ch[2],ch[3]]))+'</div></details>':'')+'<details id="'+prefix+'index" class="a0-inline-chapter"><summary>Sommaire de la lecture</summary><div class="a0-index-list">'+data.map(link).join('')+'</div></details>';
+ start.insertAdjacentHTML('beforeend',author?kantRelated('La philosophie critique de Kant (1963)','work-kant','a0-kant-work-reading','Lire la reconstruction des rapports de facultés proposée par Deleuze.'):kantRelated('Immanuel Kant — dossier auteur','author-kant','a0-kant-author-reading','Revenir aux questions propres de la philosophie kantienne et aux trois Critiques.'));
+ fragment.append(start);
+ for(const ch of data){
+  const s=sec(ch[0],ch[1]);s.dataset.kantReading='';s.innerHTML+='<div class="bodytext a0-course-body">'+ch[4].map(p=>'<p>'+e(p)+'</p>').join('')+'</div><p class="a0-source-ref">'+e(ch[5])+'</p>';
+  fragment.append(s);sections.set(ch[0],s);
+ }
+ if(author){
+  const terms=[
+   [['Quid juris','Kant · Critique de la raison pure'],['A priori','La philosophie critique de Kant'],['Condition de possibilité','Kant · Critique de la raison pure']],
+   [['Catégorie','Kant · Critique de la raison pure'],['Aperception','Kant · Critique de la raison pure'],['Schématisme','Kant · Critique de la raison pure']],
+   [['Antinomie','La philosophie critique de Kant'],['Idée régulatrice / constitutive','La philosophie critique de Kant']],
+   [['Autonomie','Kant · philosophie pratique'],['Maxime','Kant · Fondements et Critique de la raison pratique'],['Liberté','La philosophie critique de Kant']],
+   [['Jugement de goût','Kant · Critique de la faculté de juger'],['Désintéressement','Kant · Critique de la faculté de juger'],['Jugement réfléchissant','La philosophie critique de Kant']],
+   [['Genèse','Kant / Maïmon · Philosophie transcendantale'],['Fin dernière','La philosophie critique de Kant'],['But final','La philosophie critique de Kant']]
+  ];
+  data.forEach((ch,i)=>sections.get(ch[0]).insertAdjacentHTML('beforeend',tgTerms(terms[i])));
+  for(const d of kantDepth.filter(d=>d[6]))sections.get(d[6])?.insertAdjacentHTML('beforeend',kantRelated('Dans le commentaire de Deleuze : '+d[2],'work-kant','a0-kant-deep-'+d[0],d[5][0].split('. ')[0]+'.'));
+ }else{
+  const refs=new Map();
+  for(const li of c.querySelectorAll('li[data-a1-kant-primary]')){
+   const title=text(li.querySelector('h5')),page=Number(title.match(/p\.\s*(\d+)$/)?.[1]);
+   if(!page)continue;li.id='a0-kant-repere-'+page;refs.set(page,{title,id:li.id});
+  }
+  for(const ch of data){
+   const fold=document.createElement('details');fold.id=prefix+'depth-'+ch[0];fold.className='a0-inline-chapter';fold.dataset.kantDepthChapter=ch[0];fold.innerHTML='<summary><h3>Commentaire approfondi</h3></summary>';
+   for(const d of kantDepth.filter(d=>d[1]===ch[0])){
+    const [id,chapter,title,pages,terms,paragraphs,authorId]=d; // structure : id, chapter, title, pages, terms, paragraphs, auteur
+    const a=document.createElement('article');a.className='a0-reading-argument';a.id='a0-kant-deep-'+id;a.dataset.kantTheme=id;
+    a.innerHTML='<h5>'+e(title)+'</h5><div class="bodytext a0-depth-comment">'+paragraphs.map(p=>'<p>'+e(p)+'</p>').join('')+'</div>'+tgTerms(terms.map(term=>[term,'La philosophie critique de Kant']))+'<details class="a0-annex-item"><summary>Repères dans le texte original</summary><ul class="a0-reference-list">'+pages.map(page=>{const ref=refs.get(page);return ref?'<li data-kant-reference="'+page+'">'+button(ref.title,'data-a0-jump="'+ref.id+'"','a0-index-question')+'</li>':''}).join('')+'</ul></details>';
+    if(authorId)a.insertAdjacentHTML('beforeend',kantRelated('Chez Kant : '+kantAuthorReading.find(ch=>ch[0]===authorId)[1],'author-kant','a0-kant-author-'+authorId,'Retrouver le problème dans les textes de Kant, avant le déplacement opéré par Deleuze.'));
+    fold.append(a);
+   }
+   sections.get(ch[0]).append(fold);
+  }
+  const sources=document.createElement('p');sources.className='a0-unit-source';sources.innerHTML='Pour confronter les problèmes aux textes de Kant : '+whSource('philosophie critique','https://plato.stanford.edu/entries/kant/')+' · '+whSource('philosophie morale','https://plato.stanford.edu/entries/kant-moral/')+' · '+whSource('esthétique et téléologie','https://plato.stanford.edu/entries/kant-aesthetics/')+'. Les intertitres et pages suivent l’édition Quadrige 2004 relevée dans la reprise historique.';start.append(sources);
+ }
+ const categories=author?['Textes, concepts et dossier d’auteur','Transformations et confrontations']:['Appareil analytique et repères historiques','Glossaire, sources et exercices','Confrontations et raccords'];
+ const containers=categories.map((title,i)=>{const s=sec('reference-'+i,title);s.className='section-card a0-source-index';s.removeAttribute('data-a0-course-section');const d=document.createElement('details');d.id=prefix+'reference-fold-'+i;d.innerHTML='<summary>'+e(title)+'</summary>';s.append(d);return {s,d}});
+ for(const n of source){
+  if(n.nodeType!==1)continue;
+  const title=text(n.querySelector('h2,h3,h4'))||text(n).slice(0,100)||'Repères';const t=norm(title);let i;
+  if(author)i=/^(1\.|2\.|oeuvre consacree|œuvre consacree|decouvrir|concepts et operateurs)/.test(t)?0:1;
+  else if(/^(7\.|9\.|comprendre sans reciter|concepts de cette œuvre)/.test(t))i=1;
+  else if(/^(1\.|2\.|3\.|4\.|5\.|6\.|decouvrir)/.test(t)||n.querySelector('[data-a1-kant-primary]'))i=0;
+  else i=2;
+  const d=document.createElement('details');d.className='a0-annex-item';d.id=prefix+'historic-'+i+'-'+containers[i].d.children.length;const summary=document.createElement('summary');summary.textContent=title;d.append(summary);n.removeAttribute('data-a0-section');n.dataset.kantHistoric='';d.append(n);containers[i].d.append(d);
+ }
+ for(const {s,d} of containers)if(d.children.length>1)fragment.append(s);
+ if(map)map.after(fragment);else if(hero)hero.after(fragment);else c.prepend(fragment);
+ setToc();
+}
+const kantMapTargets=[
+ [['faculte','gout'],['faculte','postulats','symboles'],['deduction','type','gout'],['deduction','type','teleologie'],['schema','type','symboles'],['deduction','type','gout'],['schema','type','sublime'],['deduction','type','gout','teleologie'],['illusion','dialectiques','profondeur'],['illusion','dialectiques','gout']],
+ [['faculte'],['sources'],['sources','profondeur']],
+ [['gout','sublime'],['gout','sublime'],['gout','sublime'],['gout','sublime'],['sublime','symboles'],['symboles','sublime']],
+ [['sublime'],['symboles'],['symboles'],['teleologie','histoire']],
+ [['deduction','illusion'],['schema','illusion'],['type'],['dialectiques'],['gout','teleologie']],
+ [['type','postulats'],['postulats'],['postulats']]
+];
+function installKantMapTargets(c,r){
+ if(r!=='work-kant')return;
+ [...c.querySelectorAll('#a1-lock-work-kant table')].forEach((table,i)=>[...table.querySelectorAll('tbody tr')].forEach((row,j)=>{
+  const b=row.querySelector('.a0-map-title'),ids=kantMapTargets[i]?.[j];if(b&&ids)b.dataset.a0KantTargets=JSON.stringify(ids.map(id=>'a0-kant-deep-'+id));
+ }));
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -7062,7 +7546,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);decorateTables(c);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);decorateTables(c);installKantMapTargets(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -7164,6 +7648,7 @@ function onClick(ev){
  if(a.a0MuDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0MuSummary,route:a.a0MuDest,target:a.a0MuFocus});return}
  if(a.a0DeDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0DeSummary,route:a.a0DeDest,target:a.a0DeFocus});return}
  if(a.a0AfDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0AfSummary,route:a.a0AfDest,target:a.a0AfFocus});return}
+ if(a.a0KantDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0KantSummary,route:a.a0KantDest,target:a.a0KantFocus});return}
  if(a.a0HumeDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0HumeSummary,route:a.a0HumeDest,target:a.a0HumeFocus});return}
  if(a.a0ImDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0ImSummary,route:a.a0ImDest,target:a.a0ImFocus});return}
  if(a.a0DiDest){ev.preventDefault();ev.stopImmediatePropagation();previewDestination({title:text(b),summary:a.a0DiSummary,route:a.a0DiDest,target:a.a0DiFocus});return}
@@ -7184,6 +7669,11 @@ function onClick(ev){
  if('a0Nav'in a){closeDialog();navigate(a.a0Nav);return}
  if('a0Preview'in a||'a0ReaderPreview'in a){ev.preventDefault();ev.stopImmediatePropagation();previewForButton(b);return}
  if('a0ConfirmRoute'in a){const r=a.a0ConfirmRoute,id=a.a0ConfirmTarget;closeDialog();if(r===activeRoute){if(id)reveal(id)}else{pendingJump=id;navigate(r)}return}
+ if('a0KantTargets'in a){
+  const ids=JSON.parse(a.a0KantTargets),targets=ids.map(id=>document.getElementById(id)).filter(Boolean);
+  if(targets.length===1){const t=targets[0],summary=text(t.querySelector('p'));previewDestination({title:text(t.querySelector('h5')),summary:summary.length>330?summary.slice(0,327)+'…':summary,target:t.id});return}
+  dialog(text(b),'<p class="a0-destination">'+e(destinationText(activeRoute))+'</p>'+targets.map(t=>{const summary=text(t.querySelector('p'));return '<div class="a0-index-list">'+button(text(t.querySelector('h5')),'data-a0-jump="'+e(t.id)+'"','a0-toc-item')+'<p class="a0-preview-summary">'+e(summary.length>190?summary.slice(0,187)+'…':summary)+'</p></div>'}).join(''));return
+ }
  if('a0MapTargets'in a){const ids=JSON.parse(a.a0MapTargets);const hm=activeRoute==='work-es'&&ids.find(id=>/^a1-es-moment-\d+$/.test(id));if(hm){const target=document.getElementById(hm),summary=text(target?.querySelector('[data-hume-deep] p,.a0-depth-comment p'));previewDestination({title:text(b),summary:summary.length>330?summary.slice(0,327)+'…':summary,target:hm});return}if(ids.length===1){reveal(ids[0]);return}dialog(text(b),'<p class="a0-destination">'+e(destinationText(activeRoute))+'</p>'+ids.map(id=>button(text(document.getElementById(id)?.querySelector('h2,h3,h4,summary')||document.getElementById(id))||id,'data-a0-jump="'+e(id)+'"','a0-toc-item')).join(''));return}
  if('a0Exit'in a){savePosition();baseGo('home');return}
  if('a0CloseDialog'in a){closeDialog();return}
@@ -7259,7 +7749,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.35',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.36',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
