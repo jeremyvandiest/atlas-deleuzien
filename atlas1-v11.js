@@ -10623,7 +10623,7 @@ function installNietzscheReading(c,r,hero){
  const start=sec('reading','Parcours de lecture');
  const description=author?'Suivre les problèmes et les transformations des écrits de Nietzsche, de la tragédie à la généalogie et à l’affirmation. La lecture historique des textes demeure distincte de la construction conceptuelle de Deleuze.':'La carte historique présente les mécanismes actif et réactif ensemble ; la lecture qui suit restitue l’ordre du livre, du sens et de la valeur jusqu’à l’affirmation. Le commentaire précise les articulations qui ne se déduisent pas directement de la carte.';
  const link=ch=>button(ch[1],'data-a0-reader-preview="nietzsche" data-a0-course-target="'+prefix+ch[0]+'" data-a0-preview-summary="'+e(ch[2]+' '+ch[3])+'"','a0-index-question');
- start.innerHTML+='<div class="bodytext a0-course-body"><p>'+e(description)+'</p></div>'+(author?'<details id="'+prefix+'map" class="a0-map-shell"><summary>Carte de la pensée</summary><div class="section-card">'+whTable(['Problème','Question','Opération'],data.map(ch=>[link(ch),ch[2],ch[3]]))+'</div></details>':'')+'<details id="'+prefix+'index" class="a0-inline-chapter"><summary>Sommaire de la lecture</summary><div class="a0-index-list">'+data.map(link).join('')+'</div></details>';
+ start.innerHTML+='<div class="bodytext a0-course-body"><p>'+e(description)+'</p></div>'+'<details id="'+prefix+'index" class="a0-inline-chapter"><summary>Sommaire de la lecture</summary><div class="a0-index-list">'+data.map(link).join('')+'</div></details>'+(author?'<details id="'+prefix+'map" class="a0-map-shell a0-inline-chapter"><summary>Carte-mère de la pensée</summary><div class="section-card">'+whTable(['Problème','Question','Opération'],data.map(ch=>[link(ch),ch[2],ch[3]]))+'</div></details>':'');
  if(!author)start.insertAdjacentHTML('beforeend',npRelated('Friedrich Nietzsche — dossier auteur','author-nietzsche','a0-np-author-reading','Relire les questions à partir des ouvrages propres de Nietzsche.'));
  if(!author)start.insertAdjacentHTML('beforeend','<div class="a0-index-list">'+npRelated('Œuvres originales de Nietzsche (13)','author-nietzsche','a0-nietzsche-corpus-registre','Accéder au corpus de Friedrich Nietzsche : les treize dossiers de lecture originaux, classés sous Auteurs, et leurs transformations dans le commentaire de Deleuze.')+'</div>');
  fragment.append(start);
@@ -12526,8 +12526,10 @@ function installNietzscheConsolidation(c,r){
   if(section&&register){
    const links=[...section.querySelectorAll(':scope > [data-a0-np-dest]')],rows=[...register.querySelectorAll('tbody tr')];
    if(links.length===nt60Corpus.length&&rows.length===nt60Corpus.length){
-    section.querySelector(':scope > p').textContent='Le fil principal ci-dessous suit les transformations des problèmes. Cette carte permet d’entrer directement dans chaque œuvre originale, avec sa propre architecture de lecture.';
-    register.querySelector(':scope > summary').textContent='Les treize œuvres et ensembles';
+    const intro=section.querySelector(':scope > p'),title=section.querySelector(':scope > h3'),summary=register.querySelector(':scope > summary');
+    intro.textContent='Le fil principal ci-dessous suit les transformations des problèmes. Cette carte permet d’entrer directement dans chaque œuvre originale, avec sa propre architecture de lecture.';
+    title.textContent='Œuvres de Nietzsche (13)';
+    summary.replaceChildren(title);summary.after(intro);
     const oldTable=register.querySelector('table');
     const table=document.createElement('table');
     table.innerHTML='<thead><tr><th scope="col">Œuvre</th><th scope="col">Période</th><th scope="col">Transformation étudiée</th></tr></thead><tbody></tbody>';
@@ -12538,11 +12540,11 @@ function installNietzscheConsolidation(c,r){
      row.append(title,year,role);table.tBodies[0].append(row);
     }
     oldTable.replaceWith(table);register.open=false;
-    const lineage=document.createElement('div');lineage.id='a0-nt60-interpretations';lineage.innerHTML='<h4>Lectures de Nietzsche</h4><p class="bodytext">Trois lectures différentes : une reconstruction philosophique, une enquête sur le retour vécu et les signes, et des interventions de colloque. Aucune ne remplace le corpus de Nietzsche.</p><div class="a0-index-list">'+
-     npRelated('Nietzsche et la philosophie (1962)','work-nietzsche','a0-np-work-reading','Reconstruction par Deleuze des rapports entre forces, critique, généalogie et affirmation.')+
-     npRelated('Nietzsche et le cercle vicieux (1969)','work-klossowski','a0-kl-reading','Suivre chez Klossowski la spirale de l’expérience, de la sémiotique et de la sélection.')+
-     npRelated('Cahiers de Royaumont : Nietzsche (1967)','work-royaumont','a0-roy-reading','Retrouver les positions singulières du colloque de 1964 et les confrontations entre interprètes.')+'</div>';
-    c.querySelector('#a0-np-author-reading').append(lineage);
+    const lineage=document.createElement('div');lineage.id='a0-nt60-interpretations';lineage.className='a0-index-list';lineage.innerHTML=
+     npRelated('Nietzsche et la philosophie (1962) — Gilles Deleuze','work-nietzsche','a0-np-work-reading','Reconstruction par Deleuze des rapports entre forces, critique, généalogie et affirmation.')+
+     npRelated('Nietzsche et le cercle vicieux (1969) — Pierre Klossowski','work-klossowski','a0-kl-reading','Suivre chez Klossowski la spirale de l’expérience, de la sémiotique et de la sélection.')+
+     npRelated('Cahiers de Royaumont : Nietzsche (1967)','work-royaumont','a0-roy-reading','Retrouver les positions singulières du colloque de 1964 et les confrontations entre interprètes.');
+    register.after(lineage);
    }
   }
   for(const [key,p] of nt60Author){const body=c.querySelector('#a0-np-author-'+key+' > .a0-course-body');if(body){const paragraph=document.createElement('p');paragraph.dataset.nt60Transition='';paragraph.textContent=p;body.append(paragraph)}}

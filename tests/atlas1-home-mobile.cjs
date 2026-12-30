@@ -54,8 +54,23 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
   assert.equal(await readings.evaluate(el=>el.tagName),'DIV');
   assert.equal(await readings.evaluate(el=>!!el.closest('details')),false);
   assert.equal(await readings.locator('[data-a0-np-dest]').count(),3);
-  assert.equal(await page.locator('#a0-np-author-reading [data-a0-np-dest="work-nietzsche"]').count(),1);
-  assert.equal(await page.locator('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche"]').count(),0);
+  const readingIds=['work-nietzsche','work-klossowski','work-royaumont'];
+  assert.equal(await page.locator('#a0-np-author-reading [data-a0-np-dest="work-nietzsche"]').count(),0);
+  assert.equal(await page.locator('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche"]').count(),1);
+  const links=await readings.locator('[data-a0-np-dest]').evaluateAll(nodes=>nodes.map(el=>el.dataset.a0NpDest));
+  assert.deepEqual(links,readingIds);
+  const menu=await page.evaluate(()=>{
+   const ids=['a0-np-author-index','a0-np-author-map','a0-nietzsche-corpus-registre'];
+   const nodes=ids.map(id=>document.getElementById(id)).concat([...document.querySelectorAll('#a0-nt60-interpretations [data-a0-np-dest]')]);
+   return {ordered:nodes.every((el,i)=>i===0||!!(nodes[i-1].compareDocumentPosition(el)&Node.DOCUMENT_POSITION_FOLLOWING)),
+    labels:nodes.map(el=>(el.querySelector(':scope > summary')||el).textContent.trim()),
+    duplicate:[...document.querySelectorAll('#a0-content button')].filter(el=>/^Nietzsche et la philosophie \(1962\)(?: — Gilles Deleuze)?$/.test(el.textContent.trim())).length,
+    reader:document.querySelector('script[src*="atlas1-v11.js"]')?.getAttribute('src')};
+  });
+  assert.equal(menu.ordered,true);
+  assert.deepEqual(menu.labels,['Sommaire de la lecture','Carte-mère de la pensée','Œuvres de Nietzsche (13)','Nietzsche et la philosophie (1962) — Gilles Deleuze','Nietzsche et le cercle vicieux (1969) — Pierre Klossowski','Cahiers de Royaumont : Nietzsche (1967)']);
+  assert.equal(menu.duplicate,1);
+  assert.equal(menu.reader,'./atlas1-v11.js?v=11.66.2');
   for(const id of ['work-nietzsche','work-klossowski','work-royaumont']){
    await page.goto(BASE+'#/author-nietzsche');
    const reading=readings.locator('[data-a0-np-dest="'+id+'"]');
