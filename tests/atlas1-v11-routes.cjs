@@ -4,7 +4,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 (async()=>{const browser=await chromium.launch();try{
  const ctx=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
  page.on('pageerror',e=>errors.push(e.message));await page.goto(BASE);
- await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.59');
+ await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.60');
  const report=await page.evaluate(()=>{
   const records=[...AUTHORS,...WORKS,...ROUTES,...INTERLUDES];
   const index=['atlas1','authors','works','concepts','glossary','routes','interludes'];
@@ -79,7 +79,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(['author-nietzsche','work-nietzsche'].includes(route)){
     const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const normalize=n=>n?.textContent.replace(/\s+/g,' ').trim();
     const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Nietzsche source anchors '+lost.join(','));
-    const count=route==='author-nietzsche'?7:6;if(s.querySelectorAll('[data-np-reading]').length!==count||s.querySelectorAll('[data-np-reading] .a0-course-body p').length!==count*3)issues.push('Nietzsche reading');
+    const count=route==='author-nietzsche'?7:6;if(s.querySelectorAll('[data-np-reading]').length!==count||s.querySelectorAll('[data-np-reading] .a0-course-body p').length!==count*(route==='author-nietzsche'?4:3))issues.push('Nietzsche reading');
     if(!s.querySelector('[data-np-historic]'))issues.push('Nietzsche historic source');
     if(route==='work-nietzsche'){
      const cells=[...src.content.querySelectorAll('[data-a1-lock-cell]')],after=[...s.querySelectorAll('[data-a1-lock-cell]')];
@@ -118,6 +118,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-kl-chapter] [data-a0-np-dest]').length!==21||s.querySelectorAll('[data-kl-depth][open]').length)issues.push('Klossowski cross references and depth');
    }
    for(const [routeName,anchors] of [['work-royaumont',['a0-roy-unit-20']],['author-nietzsche',['a0-np-author-retour']],['work-nietzsche',['a0-np-deep-retouraffirmatif']],['work-dr',['a0-di-x-dr5']],['work-lds',['a0-di-x-lds']],['work-ao',['a0-de-x-ao-synth','a0-de-x-ao-social']],['route-subject',['a0-su-map']],['route-time',['a0-te-time-map']],['route-desire-production',['a0-de-map']]])if(route===routeName)for(const id of anchors)if(!s.querySelector('#'+id+' [data-a0-np-dest="work-klossowski"]'))issues.push('Klossowski reverse link '+id);
+   if(route==='author-nietzsche'){
+    const rows=[...s.querySelectorAll('[data-nt60-corpus-entry]')];
+    if(rows.length!==13||rows.some((row,i)=>row.cells.length!==3||!row.querySelector('th [data-a0-np-dest]')||!row.cells[2].textContent.trim())||s.querySelectorAll('[data-nt60-transition]').length!==7||s.querySelectorAll('#a0-nt60-interpretations [data-a0-np-dest]').length!==3||s.querySelector('#a0-nietzsche-corpus-registre').open)issues.push('Nietzsche consolidated corpus and distinct interpretations');
+   }
+   if(['work-nietzsche-tragedie','work-nietzsche-inactuelles'].includes(route)){
+    const tr=route==='work-nietzsche-tragedie',read=[...s.querySelectorAll('[data-nt60-reading]')],folds=[...s.querySelectorAll('[data-nt60-reference]')],articleSelector=tr?'[data-nt-tr-unit],[data-nt-tr-auto]':'[data-nt-ci-unit],[data-nt-ci-preface]';
+    if(read.length!==(tr?6:4)||folds.length!==read.length||read.some(n=>n.querySelectorAll('p').length!==3)||folds.some(n=>n.open||!n.querySelector(':scope > summary')||!n.querySelector(':scope > [data-a0-close]'))||folds.reduce((sum,n)=>sum+n.querySelectorAll(articleSelector).length,0)!==(tr?32:42)||read.some(n=>n.closest('details'))||read.reduce((sum,n)=>sum+n.querySelectorAll('[data-a0-context-regime]').length,0)!==(tr?14:12))issues.push('Nietzsche continuous reading and preserved source commentary');
+   }
+   for(const [r,id] of [['work-nietzsche','a0-np-work-reading'],['work-klossowski','a0-kl-reading'],['work-royaumont','a0-roy-reading']])if(route===r&&!s.querySelector('#'+id))issues.push('Nietzsche interpretation destination '+id);
    if(route==='work-nietzsche-tragedie'){
     const pages=[27,35,41,47,53,62,68,77,87,96,102,111,121,127,134,142,151,161,168,181,186,198,205,212,219],autoPages=[4,7,9,11,14,18,21];
     const units=[...s.querySelectorAll('[data-nt-tr-unit]')],auto=[...s.querySelectorAll('[data-nt-tr-auto]')];
@@ -138,7 +147,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(route==='work-nietzsche-inactuelles'){
     const units=[...s.querySelectorAll('[data-nt-ci-unit]')],expected=[['strauss',12],['histoire',10],['education',8],['wagner',11]].flatMap(([k,n])=>Array.from({length:n},(_,i)=>k+'-'+(i+1)));
     if(JSON.stringify(units.map(n=>n.dataset.ntCiUnit))!==JSON.stringify(expected)||units.some(n=>n.querySelectorAll('.a0-course-body p').length!==2)||s.querySelectorAll('[data-nt-ci-preface]').length!==1||s.querySelectorAll('[data-nt-ci-essay]').length!==4)issues.push('Inactuelles four essays and source order');
-    if(s.querySelectorAll('[data-nt-ci-depth]').length!==12||s.querySelectorAll('table').length!==10||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Considérations inactuelles"]').length!==122)issues.push('Inactuelles depth, tables and glossary');
+    if(s.querySelectorAll('[data-nt-ci-depth]').length!==12||s.querySelectorAll('table').length!==10||s.querySelectorAll('[data-a0-context-regime="Nietzsche — Considérations inactuelles"]').length!==134)issues.push('Inactuelles depth, tables and glossary');
     const links=[...s.querySelectorAll('#a0-nt-ci-map [data-a0-course-target]')];if(links.length!==46||links.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)))issues.push('Inactuelles map destinations');
     if(s.querySelectorAll('[data-nt-ci-unit] [data-a0-np-dest]').length!==13||s.querySelectorAll('[data-nt-ci-essay] > .a0-unit-source a').length!==4)issues.push('Inactuelles source access and reciprocal links');
    }
