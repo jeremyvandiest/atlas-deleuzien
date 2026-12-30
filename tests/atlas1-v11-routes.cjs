@@ -115,7 +115,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const chapters=[...s.querySelectorAll('[data-kl-chapter]')];if(chapters.length!==11||chapters.some((n,i)=>!n.querySelector('.a0-source-ref')?.textContent.endsWith('p. '+pages[i])))issues.push('Klossowski structure and pagination');
     if(s.querySelectorAll('[data-kl-depth]').length!==8||s.querySelectorAll('table').length!==7||s.querySelectorAll('[data-kl-chapter] [data-a0-context-regime="Nietzsche et le cercle vicieux"]').length!==47)issues.push('Klossowski commentary and contextual glossary');
     const links=[...s.querySelectorAll('#a0-kl-map [data-a0-course-target]')];if(links.length!==11||links.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Klossowski map destinations');
-    if(s.querySelectorAll('[data-kl-chapter] [data-a0-np-dest]').length!==12||s.querySelectorAll('[data-kl-depth][open]').length)issues.push('Klossowski cross references and depth');
+    if(s.querySelectorAll('[data-kl-chapter] [data-a0-np-dest]').length!==13||s.querySelectorAll('[data-kl-depth][open]').length)issues.push('Klossowski cross references and depth');
    }
    for(const [routeName,anchors] of [['work-royaumont',['a0-roy-unit-20']],['author-nietzsche',['a0-np-author-retour']],['work-nietzsche',['a0-np-deep-retouraffirmatif']],['work-dr',['a0-di-x-dr5']],['work-lds',['a0-di-x-lds']],['work-ao',['a0-de-x-ao-synth','a0-de-x-ao-social']],['route-subject',['a0-su-map']],['route-time',['a0-te-time-map']],['route-desire-production',['a0-de-map']]])if(route===routeName)for(const id of anchors)if(!s.querySelector('#'+id+' [data-a0-np-dest="work-klossowski"]'))issues.push('Klossowski reverse link '+id);
    if(route==='work-nietzsche-tragedie'){
