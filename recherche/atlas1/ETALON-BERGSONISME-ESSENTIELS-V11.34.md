@@ -133,3 +133,6 @@ Troisième dossier autonome ouvert ; **2/13 ensembles traités, un en cours** ju
 
 ### V11.45 — Aurore
 4/13 ensembles traités, validation qualitative à venir. Les cinq livres (96, 52, 59, 215 et 153 aphorismes) sont lus dans leur ordre : 40 groupes, 80 paragraphes de commentaire, cinq sections de préface, 16 approfondissements et 13 tableaux avec carte-mère. 59 notions distinctes et neuf raccords réciproques. Adaptation de l'étalon à la genèse des évaluations et aux transformations des instincts, avec distinction entre formation, validité et évaluation. Voir NIETZSCHE-AURORE-DA-APP-V11.45.md. Prochain : Le Gai savoir.
+
+### V11.46 — Le Gai savoir
+5/13 ensembles construits, validation qualitative à venir. Distinguer quatre livres de 1882 et l'extension de 1887. Les 383 aphorismes sont répartis en 31 plages contiguës, avec 62 paragraphes de lecture, quatre commentaires d'avant-propos, neuf entrées poétiques, 15 approfondissements et 16 tableaux avec carte-mère ; 55 notions contextualisées et onze raccords réciproques. Commentaire ciblé des mécanismes, pas de collation exhaustive ni de commentaire individuel des aphorismes ou poèmes. Voir NIETZSCHE-GAI-SAVOIR-DA-APP-V11.46.md. Prochain : Ainsi parlait Zarathoustra.
