@@ -2591,7 +2591,7 @@ function updateReturn(){
  el.hidden=!jumpStack.length&&!store.trail.length;el.closest('.a0-app').classList.toggle('a0-has-return',!el.hidden);const previous=store.trail.at(-1);el.querySelector('button').textContent=jumpStack.length?'← Retour au passage précédent':previous?'← Retour à '+titleFor(previous.route):'← Retour au passage';
 }
 function returnPassage(){
- if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-nietzsche-gai','work-nietzsche-zarathoustra','work-nietzsche-pardela','work-nietzsche-genealogie','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
+ if(jumpStack.length){const pos=jumpStack.pop();if(['author-nietzsche','work-nietzsche','work-nietzsche-tragedie','work-nietzsche-inactuelles','work-nietzsche-humain','work-nietzsche-aurore','work-nietzsche-gai','work-nietzsche-zarathoustra','work-nietzsche-pardela','work-nietzsche-genealogie','work-nietzsche-cas-wagner','work-nietzsche-crepuscule','work-royaumont','work-klossowski','author-klossowski','author-kant','work-kant','author-hume','work-es','work-bergson','author-whitehead','author-peirce','author-riemann','author-lautman','author-maimon',...Object.keys(tgRoutes),...Object.keys(teRoutes),'route-being-immanence','author-scot','route-law','route-capital-control','route-history-becoming'].includes(activeRoute)&&pos.open){const ids=new Set(pos.open);main().querySelectorAll('details').forEach(d=>d.open=ids.has(d.id))}window.scrollTo({top:pos.y,behavior:'auto'});if(pos.focus)document.getElementById(pos.focus)?.focus({preventScroll:true});updateReturn();savePosition();return}
  if(store.trail.length){savePosition();const {route:r,from}=store.trail.pop();store[r]={...store[r],y:from};persist();navigate(r,false)}
 }
 function decorateTables(c){
@@ -13569,6 +13569,280 @@ function installNietzscheGenealogieConsolidation(c,r){
  if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-pardela'?'Suivez la question propre à chacun des neuf chapitres, et le changement de forme au quatrième. Les plages d’aphorismes et les deux textes d’encadrement restent accessibles dans les volets ou depuis la carte. Les hypothèses de Nietzsche ne se confondent ni avec les faits historiques établis ni avec les conclusions de ses lecteurs.':'Pour chaque dissertation, repérez l’opération dont Nietzsche cherche à reconstruire les conditions. Les seize développements restent lisibles d’un seul fil ; leurs 78 sections numérotées, approfondissements et raccords sont accessibles depuis les volets locaux et l’index. Chaque passage distingue autant que possible la provenance d’une pratique, ses fonctions ultérieures et son évaluation.';intro.append(p)}
 }
 
+const nt64Readings=[
+ [
+  "cw",
+  "p",
+  [
+   "Convalescence",
+   "Fécondité"
+  ],
+  "Le problème du livre est d’abord celui de Nietzsche lui-même : il a investi dans Wagner des attentes artistiques et philosophiques dont sa pensée dépendait. Sa rupture ne peut donc pas être réduite à une préférence nouvelle entre deux compositeurs. La métamorphose de son écoute devient une façon d’interroger les valeurs que son ancienne admiration contribuait à entretenir. La critique de Wagner engage une critique du penseur qui l’avait admiré.",
+  "La confrontation à Carmen de Bizet aux §§1–2 fournit une expérience de comparaison. Nietzsche décrit une musique qui lui semble faire travailler l’oreille, rendre possible la distinction des parties et accroître le désir de penser, plutôt que mobiliser indistinctement l’auditeur par l’intensité d’un effet. Cette expérience d’écoute, historiquement située, ne démontre ni la supériorité intrinsèque d’un genre ni une réaction universelle des corps.",
+  "La question du dénouement tragique devient alors décisive. Il ne faut pas confondre l’affirmation de la vie avec le récit d’une existence heureuse : une œuvre peut représenter une perte irréversible sans faire de la négation de la vie la condition d’un salut. Ce contraste ouvre l’enquête sur les différentes orientations que le motif de la rédemption reçoit dans l’œuvre de Wagner."
+ ],
+ [
+  "cw",
+  "3",
+  [
+   "Rédemption",
+   "Interprétation"
+  ],
+  "Un même motif dramatique ne conserve pas nécessairement le même sens lorsqu’il est repris dans des œuvres et des contextes différents. Nietzsche examine les figures du salut, du sacrifice et du renoncement chez Wagner pour interroger les valeurs que leur représentation rend sensibles. Le §3 décompose avec ironie les promesses et les conduites associées à cette rédemption. Le registre parodique doit être distingué de la description historique précise des intrigues.",
+  "Le §4 applique la distinction entre provenance et fonction à une œuvre dont la composition s’étend dans le temps. Nietzsche relit le projet de L’Anneau du Nibelung à travers la rencontre ultérieure de Wagner avec la philosophie de Schopenhauer. Il propose ainsi un scénario de réorientation du projet : ce qui était susceptible de signifier une transformation de la vie reçoit une interprétation liée au renoncement. Cette reconstruction doit être confrontée à la chronologie de la composition et non transformée en explication exhaustive du cycle.",
+  "Le problème est donc moins de savoir si une œuvre représente un salut que de comprendre ce que cette représentation fait à notre manière d’évaluer l’existence. Une lecture doit distinguer le motif, l’organisation effective de l’œuvre et la direction affective qu’elle lui donne. Nietzsche ne prétend pas perdre toute sensibilité à Wagner ; il cherche maintenant à expliquer le pouvoir de séduction que sa musique continue d’exercer."
+ ],
+ [
+  "cw",
+  "5",
+  [
+   "Style de décadence",
+   "Organisation"
+  ],
+  "Le diagnostic des §§5–7 ne part pas d’un refus de reconnaître la puissance des effets de Wagner. Nietzsche examine les conditions d’écoute dans lesquelles la stimulation intense devient désirable, puis interroge le rapport entre cette stimulation et les activités qu’elle peut rendre possibles ou épuiser. Le compositeur représente à ses yeux une sensibilité moderne dont il possède aussi les moyens d'accentuer certaines orientations.",
+  "Le §7 donne une formulation particulièrement féconde à ce diagnostic : la force d’un détail ne garantit pas la force de la composition qui l’englobe. Une phrase, un geste ou un épisode peuvent devenir remarquables tout en cessant de contribuer à l’organisation de l’ensemble. Le problème n’est pas l’existence de différences locales ; il est de savoir comment ces différences se rapportent les unes aux autres et quelles transformations du tout elles produisent.",
+  "Nietzsche peut par là reconnaître l’invention locale du compositeur sans donner à l’intensité de l’effet la valeur d’un critère suffisant. Il faut toutefois distinguer la désorganisation qu’il dénonce de la création d’autres types de composition : une œuvre non organique, discontinue ou composée de fragments n’est pas par nature déficiente. Le passage par Deleuze permettra plus tard de déplacer cette question vers d’autres modes de relation entre multiplicités, non de reconduire les préférences musicales de Nietzsche."
+ ],
+ [
+  "cw",
+  "8",
+  [
+   "Théâtre",
+   "Autonomie esthétique"
+  ],
+  "Les §§8–9 déplacent le problème de la composition vers le rapport entre les arts. Nietzsche interroge ce qui arrive lorsque la musique est organisée pour exprimer des gestes, préparer une situation ou renforcer l’effet d’un moment dramatique. La musique peut acquérir dans cette relation de nouvelles possibilités expressives ; elle risque aussi, selon lui, de voir sa valeur réduite à son efficacité théâtrale. Il faut distinguer l’association entre les arts du primat d’un seul critère de réussite.",
+  "Cette question formelle prend ensuite une dimension théorique et institutionnelle. Les §§10–11 analysent les discours qui rendent une œuvre admirable, les dispositions du public et le type d’artiste que le succès favorise. L’existence d’une justification philosophique ou morale d’une création ne garantit pas sa valeur esthétique ; inversement, le caractère théâtral d’une œuvre ne suffit pas à l’invalider. Le diagnostic exige de séparer les procédés, leurs effets et les normes qui servent à les légitimer.",
+  "La conclusion du §12 formule des exigences qui appartiennent à cette polémique précise. Leur intérêt pour nous est de rendre pensable l’autonomie relative des pratiques de création et les conditions collectives de leur évaluation, non d’interdire toute composition hybride. Les deux post-scriptum prolongeront cette enquête en distinguant le cas individuel de la transformation plus large d’un milieu culturel."
+ ],
+ [
+  "cw",
+  "s",
+  [
+   "Décadence",
+   "Évaluation"
+  ],
+  "Le premier post-scriptum montre que le problème de la musique touche aux conditions de formation d’un public et aux ressources collectives que mobilise l’adhésion à une œuvre. Ce que Nietzsche attaque sous le nom de wagnérisme n’est pas seulement une technique de composition, mais un ensemble de critères par lesquels l’intensité et le prestige culturel deviennent mutuellement légitimants. Le cas de Parsifal rappelle qu’un art peut exercer une grande puissance de séduction sans que son orientation philosophique soit pour autant indiscutable.",
+  "Le second post-scriptum refuse d’isoler Wagner comme l’unique cause d’une transformation culturelle. Il distingue le symptôme, l’agent qui amplifie un rapport et la situation dont chacun procède. La confrontation avec Brahms rend également insuffisante l’alternative selon laquelle il suffirait de changer de compositeur préféré pour échapper au problème. C’est la manière de constituer et d’évaluer les effets esthétiques dans un milieu qui demande à être interrogée.",
+  "L’épilogue rend enfin explicite la question de la valeur. Les catégories nietzschéennes d’affirmation, de négation et de décadence ne doivent pas être converties en diagnostics médicaux ou en étiquettes permettant de classifier les auditeurs. Replacées dans l’ensemble polémique, elles désignent des directions possibles de transformation d’une expérience. La question de l’œuvre de 1888 devient : quelles nouvelles possibilités de sentir, de créer et de juger une rencontre esthétique contribue-t-elle à ouvrir ?"
+ ],
+ [
+  "gd",
+  "p",
+  [
+   "Idole",
+   "Diagnostic"
+  ],
+  "Le marteau annoncé dans l’avant-propos n’a pas pour seule fonction de détruire. Nietzsche imagine une manière de faire résonner les principes les plus assurés afin de discerner ce qui s’abrite derrière leur apparente solidité. Le caractère polémique de l’entreprise ne dispense donc pas de différencier une affirmation, sa fonction et les conditions qui lui permettent de rester incontestée.",
+  "Le livre examine à plusieurs échelles la transformation d’une évaluation en principe prétendument indépendant du devenir. Un jugement de condamnation de l’existence, une distinction entre un monde vrai et un monde apparent ou l’imputation d’une faute à un agent supposé absolument libre peuvent s’inscrire dans des opérations différentes. Les chapitres ne doivent pas être réduits à une seule dénonciation indifférenciée.",
+  "L’avant-propos ouvre par là une manière de lire qui concerne aussi Nietzsche : il faut écouter ce que ses propres catégories et images rendent perceptible, puis interroger leurs limites historiques et philosophiques. Les maximes introduisent cette exigence par une succession de changements de perspective."
+ ],
+ [
+  "gd",
+  "m",
+  [
+   "Aphorisme",
+   "Probité"
+  ],
+  "Les quarante-quatre maximes ne construisent pas une démonstration progressive par l’enchaînement de prémisses. Elles mettent les habitudes d’interprétation du lecteur devant des cas différents : ce qu’il croit savoir de ses mobiles, les valeurs qu’il prête à ses gestes, le poids de la réputation et le rapport à ce qu’il a appris. L’aphorisme peut provoquer une modification du regard sans fournir à lui seul une explication complète du phénomène.",
+  "Les formules lapidaires ont parfois un caractère ironique, paradoxal ou excessif. Leur assimilation demande donc de distinguer la proposition littérale, le retournement qu’elle cherche à faire éprouver et les présupposés culturels qu’elle mobilise. Une formule frappante n’est pas nécessairement plus vraie parce qu’elle rend mémorable un déplacement de perspective.",
+  "Ce premier exercice de lecture prépare le chapitre consacré à Socrate. Le texte passera de l’observation des jugements à un diagnostic portant sur l’autorité acquise par une certaine manière de discuter. Les neuf plages de commentaire conservent leur ordre ; elles constituent des accès éditoriaux à la diversité du texte, non des subdivisions posées par Nietzsche."
+ ],
+ [
+  "gd",
+  "s",
+  [
+   "Dialectique",
+   "Valeur de la vie"
+  ],
+  "Le chapitre s’ouvre sur les jugements de sages de différentes époques qui ont déclaré la vie sans valeur. Nietzsche renverse la question : ce consensus permet-il de juger l’existence, ou apprend-il d’abord quelque chose sur les conditions de ceux qui la jugent ? Il déplace l’interrogation d’une conclusion prétendument universelle vers le type de rapport à la vie qui peut rendre cette conclusion désirable.",
+  "Socrate devient ensuite un problème de diagnostic. La dialectique, loin d’être simplement le développement naturel d’une raison intemporelle, est mise en relation avec une transformation des rapports d’autorité et avec une difficulté de maîtrise des instincts. La représentation polémique de Socrate comme remède et symptôme ne dispense pas de contrôler les hypothèses historiques ; ses portraits physiques ne constituent pas une preuve de valeur philosophique.",
+  "La fin du chapitre demande si une rationalité érigée en contre-tyran n’a pas prolongé le problème qu’elle prétendait résoudre. Ce n’est ni une négation de l’argumentation ni une défense de l’irrationalité arbitraire. Le chapitre suivant examinera comment certaines exigences de la raison ont conduit la philosophie à postuler un être immobile au-delà du devenir."
+ ],
+ [
+  "gd",
+  "r",
+  [
+   "Devenir",
+   "Grammaire"
+  ],
+  "Le problème de la raison est ici celui du passage d’une opération de pensée à une affirmation ontologique. La stabilité des concepts, dont nous avons besoin pour reconnaître et comparer des choses, peut être interprétée comme la preuve que seule une réalité immobile possède véritablement l’être. Nietzsche met à l’épreuve cette transformation : que devient le devenir lorsque la connaissance le soumet à ce critère de réalité ?",
+  "Le chapitre oppose à la dépréciation des sens une interrogation sur les opérations par lesquelles les phénomènes sont interprétés. Il ne s’agit pas de déclarer infaillible toute perception immédiate. La critique porte sur la tendance à transformer des formes de langage — sujet, substance, cause, unité — en agents ou réalités que leur seule présence dans notre grammaire ne démontre pas.",
+  "Les quatre propositions finales attaquent la division métaphysique en deux mondes et le jugement de valeur qui en accompagne la constitution. Nietzsche situe notamment l’art par rapport à cette difficulté : de nouvelles formes d’apparition ne réclament pas nécessairement un monde transcendant qui viendrait en garantir la vérité. Le chapitre suivant déploie cette question dans une histoire condensée du monde-vérité."
+ ],
+ [
+  "gd",
+  "v",
+  [
+   "Monde vrai",
+   "Apparence"
+  ],
+  "Le récit en six moments retrace une transformation du rapport entre connaissance, promesse et valeur. Le monde vrai est d’abord représenté comme accessible à certaines figures de sage, puis promis, placé au-delà de l’accès empirique et investi d’une fonction morale. Nietzsche ne prétend pas donner en quelques lignes une histoire exhaustive de la métaphysique occidentale ; il rend lisible la variation de la fonction d’une idée.",
+  "Le mouvement des dernières étapes ne consiste pas simplement à déplacer la vérité vers le monde précédemment nommé apparent. Si la notion de réalité apparente tirait son sens de son opposition à un monde réputé supérieur, l’abandon de cette opposition transforme aussi son statut. Le sixième moment fait donc disparaître simultanément les deux termes de cette hiérarchie.",
+  "On peut continuer à distinguer une erreur de perception d’une connaissance mieux justifiée sans postuler deux mondes ordonnés selon une valeur transcendante. Cette précision empêche de rabattre le chapitre sur un relativisme qui rendrait toute interprétation également valable. La transformation du rapport au sensible prépare l’enquête suivante sur la manière dont la morale évalue les passions."
+ ],
+ [
+  "gd",
+  "n",
+  [
+   "Passion",
+   "Spiritualisation"
+  ],
+  "Le chapitre commence en opposant deux manières de traiter les passions. Lorsque leurs effets nous paraissent dangereux, une pratique peut chercher à en extirper le principe même ou à modifier leurs rapports, leurs conditions d'exercice et leurs expressions. Nietzsche critique la première orientation lorsqu’elle devient condamnation générale des forces qui composent notre existence. Cela n’implique pas que toute expression d’une passion doive être acceptée.",
+  "La spiritualisation de la sensualité et de l’inimitié (§3) donne deux exemples de transformation plutôt que de simple suppression. Une disposition affective peut devenir une ressource dans d’autres rapports si ses formes d’exercice se transforment ; elle n’est ni une essence que l’on devrait conserver intacte ni un mal que l’on pourrait éliminer sans modifier l’ensemble de la vie. Il faut examiner les conditions et les conséquences de cette composition.",
+  "Les derniers paragraphes interrogent la direction des évaluations qui se prétendent indépendantes de la vie. Le fait qu’un jugement procède d’une forme d’existence ne suffit pas à établir sa validité. Cette critique de la morale qui condamne les conditions du devenir prépare l’analyse des causes et des imputations par lesquelles une telle condamnation devient possible."
+ ],
+ [
+  "gd",
+  "e",
+  [
+   "Causalité",
+   "Innocence du devenir"
+  ],
+  "Les quatre grandes erreurs sont quatre opérations distinctes. Dans les deux premières, Nietzsche examine la confusion entre cause et effet et l’attribution d’une efficacité causale à une expérience consciente. Une disposition qui accompagne un état peut en être le résultat, plutôt que le principe producteur. De même, ressentir que l’on veut ne prouve pas qu’une faculté de volonté simple et autonome constitue la cause suffisante de l’action.",
+  "Les causes imaginaires désignent une autre opération : lorsqu’un état est mal compris, une explication familière peut procurer un sentiment de sécurité et être tenue pour vraie à cause de cette fonction. Ce diagnostic ne réfute pas toutes les explications ; il invite à distinguer leur puissance d’apaisement de leur justification. La quatrième erreur rattache l’attribution d’un libre arbitre métaphysique à une histoire des pratiques d’imputation et de culpabilité.",
+  "La notion d’innocence du devenir (§8) clôt le chapitre en déplaçant la question de la responsabilité absolue. Elle ne nie ni les dommages causés par une action ni la nécessité d’intervenir pour protéger les personnes et transformer les circonstances. Elle conteste que la totalité de l’existence puisse être jugée à partir d’un agent situé en dehors de ses déterminations. L’enquête va ensuite porter sur les procédés historiques qui façonnent les conduites sous le nom d’amélioration."
+ ],
+ [
+  "gd",
+  "i",
+  [
+   "Domestication",
+   "Sémiotique morale"
+  ],
+  "Le premier paragraphe introduit un déplacement de lecture : un jugement moral peut être considéré comme un signe dont il faut comprendre la fonction, et pas seulement comme une proposition ayant l’apparence d’une vérité sur le bien. Il devient alors possible d’étudier les pratiques qui façonnent une manière de vivre à partir des valeurs qu’elles déclarent réaliser.",
+  "Les exemples de domestication et de sélection de groupes humains mettent en jeu des institutions et des moyens concrets. Nietzsche oppose des modèles afin d’interroger les rapports entre l’amélioration proclamée et les effets produits par ses procédés. Ses reconstructions historiques, ses hiérarchies et ses représentations des religions ou des castes sont contestables : il ne faut ni les naturaliser ni transformer leurs violences en prescriptions.",
+  "Le dernier mouvement du chapitre rend manifeste l’écart entre le nom moral d’une entreprise et les pratiques qu’elle mobilise. Une transformation des conduites peut contredire la valeur au nom de laquelle elle se justifie. Ce point rend possible le passage suivant : examiner ce que les institutions d’éducation prétendent produire et ce qu’elles rendent réellement possible pour la pensée."
+ ],
+ [
+  "gd",
+  "a",
+  [
+   "Culture",
+   "Formation"
+  ],
+  "Nietzsche distingue la puissance politique d’une société et ses capacités culturelles. Le succès d’une organisation peut mobiliser des ressources qui ne sont plus disponibles pour d’autres activités ; une accumulation de connaissances ne constitue donc pas nécessairement une formation à la pensée. La critique de sa propre société vise le rapport entre ses institutions, les attentes qu’elles suscitent et les capacités qu’elles développent ou empêchent.",
+  "Les dernières sections proposent de différencier apprendre à voir, à penser, à parler et à écrire. Apprendre à voir consiste notamment à rendre possible une suspension de la réaction immédiate, avant que l’objet soit soumis à une interprétation familière. Cette capacité engage le corps, l’attention et les habitudes de travail ; elle ne se contente pas d’ajouter une règle logique à un sujet déjà constitué.",
+  "Les exercices du style et de l’attention relient par là les difficultés de la culture aux formes concrètes de la pensée. Ils ne constituent pas une recette universelle pour sélectionner des personnes supérieures. La longue succession des Flâneries mettra à l’épreuve les facultés de lecture ainsi évoquées sur des objets très différents, de l’esthétique aux institutions modernes."
+ ],
+ [
+  "gd",
+  "f1",
+  [
+   "Diagnostic",
+   "Objectivité"
+  ],
+  "Les premiers portraits des Flâneries examinent des manières de produire un jugement et de présenter celui qui le porte. Renan, Sainte-Beuve, George Eliot ou George Sand sont pris dans un dispositif polémique qui cherche à percevoir, sous certains idéaux de sentiment ou d’objectivité, la direction des affects qu’ils manifestent. Les jugements personnels de Nietzsche ne sont pas eux-mêmes des preuves de ces directions.",
+  "L’intérêt de ces portraits est de différencier un idéal annoncé, les procédés d’écriture qui le rendent séduisant et les dispositions auxquelles ils peuvent correspondre. L’objectivité, par exemple, ne se laisse pas épuiser dans une manière de masquer sa participation à une expérience ; elle peut aussi désigner une exigence de justification. La lecture doit conserver cette pluralité des fonctions.",
+  "Le §7 interroge enfin le regard du psychologue, dont l’observation peut transformer la manière même dont il vit une situation. Le diagnostic des valeurs devient donc un problème de relation entre connaissance, sensibilité et expérience. Cela prépare l’enquête sur les conditions de la création et de la réception esthétiques plutôt qu’une série de jugements définitifs sur des personnes."
+ ],
+ [
+  "gd",
+  "f8",
+  [
+   "Ivresse",
+   "Grand style"
+  ],
+  "L’ivresse au §8 désigne une disposition qui intensifie une certaine capacité de produire des formes et de transformer ce qui est perçu. Elle ne se réduit pas aux effets d'une substance ni à une excitation prise comme valeur en soi. Le texte met en jeu la relation entre les forces d’une existence et ce qu’elle fait apparaître : l’idéalisation artistique peut manifester une orientation plutôt qu’une copie neutre du donné.",
+  "La distinction entre apollinien et dionysien, puis l’analyse du grand style dans l’architecture, prolongent en 1888 des problèmes de jeunesse en les déplaçant. La question de la construction, de la mesure et de la nécessité d’une forme ne se confond pas avec le système métaphysique de La Naissance de la tragédie. Nietzsche examine des rapports entre disposition, organisation et effet sans imposer ici une taxonomie exhaustive des arts.",
+  "Les portraits qui suivent et les remarques sur le darwinisme, l’impersonnalité, le tragique et la conscience intellectuelle reprennent la question de la valeur de nos interprétations. La critique nietzschéenne du darwinisme ne remplace pas les connaissances biologiques sur l’évolution. La suite resserre le problème sur le jugement esthétique : pourquoi certaines formes nous paraissent-elles belles, et que déduisons-nous de ce sentiment ?"
+ ],
+ [
+  "gd",
+  "f19",
+  [
+   "Autonomie esthétique",
+   "Évaluation"
+  ],
+  "Les §§19–20 décomposent l’évidence du beau et du laid en interrogeant la manière dont une évaluation sensible dépend de dispositions, d’associations et de formes de vie. Il ne suffit donc pas d’attribuer la beauté à une qualité isolée de l’objet ni de considérer toute répulsion comme un jugement vrai sur lui. Ces propositions restent des hypothèses philosophiques sur l’évaluation, pas des diagnostics objectifs de la valeur des corps ou des personnes.",
+  "Les confrontations avec Schopenhauer et Platon examinent ensuite des directions hétérogènes de l’interprétation esthétique. Une œuvre peut être comprise comme délivrance provisoire du vouloir, intensification d’une capacité ou transformation d'un désir. Une même expérience de beauté peut être rapportée à ces problèmes différents, sans qu’un seul énoncé sur le plaisir en épuise les fonctions.",
+  "Au §24, la discussion de l’art pour l’art ne suffit pas à opposer création autonome et art moral. Nietzsche demande quelles évaluations persistent dans une œuvre jusque dans le refus d’une fin extérieure déclarée. Cette question rapproche le Crépuscule du Cas Wagner : le problème de la valeur immanente des pratiques artistiques n'est pas réductible à l'intention ni au succès de l’artiste."
+ ],
+ [
+  "gd",
+  "f25",
+  [
+   "Langage",
+   "Conditions d’existence"
+  ],
+  "L’enquête revient vers les médiations par lesquelles des relations et des expériences deviennent reconnaissables. La langue construit des formes communes qui permettent de communiquer mais peuvent aussi réduire ce qui, dans une expérience, ne se laisse pas facilement décrire avec les mêmes catégories. Les réflexions sur l’hospitalité, les portraits des écrivains et l’impersonnalité poursuivent cette interrogation sur l’exposition de soi à autrui.",
+  "Le passage par l’université, le travail et le besoin de distraction invite à étudier les conditions qui rendent une manière de penser disponible. Une activité réglée peut produire certaines compétences et épuiser en même temps les forces que réclame une autre forme d'activité. La fonction récréative de l’art dépend de ces conditions ; cette constatation n’autorise pas à opposer par principe loisirs et création.",
+  "Les observations sur le génie et le désir indiquent aussi que la formation d’une capacité n’est pas toujours réductible à une disposition individuelle innée. Elle procède de rapports historiques, affectifs et matériels, dont l’invention peut modifier certaines règles. Il faut distinguer ce problème des préjugés que les portraits de Nietzsche comportent, notamment ceux qui concernent les femmes et les modèles de grandeur."
+ ],
+ [
+  "gd",
+  "f33",
+  [
+   "Institution",
+   "Liberté"
+  ],
+  "Cette partie des Flâneries interroge les évaluations qui accompagnent les conduites individuelles et les pratiques collectives. La critique de l’individu-atome invite à ne pas considérer l’égoïsme, le désintéressement ou la révolte comme les émanations spontanées d’un sujet indépendant de ses conditions de vie. Les critiques du christianisme et de mouvements politiques appartiennent à la polémique historique de Nietzsche : elles ne constituent pas un savoir définitif sur leurs acteurs.",
+  "Les passages sur la liberté et les institutions rendent nécessaire une autre distinction. Affirmer sa liberté, disposer de conditions effectives d’autonomie et exercer une domination sont des opérations différentes. Une institution peut fournir des ressources à l’activité tout en soumettant certaines conduites à des règles contestables. Décrire ce rapport de formation ne suffit pas à définir la légitimité de ces règles ou le traitement approprié des personnes.",
+  "Les propos de Nietzsche sur la fin de vie, les travailleurs et les croyances politiques présentent des jugements historiquement situés, parfois dangereux ou discriminatoires, qu’il ne faut pas ériger en orientations pratiques. Le problème philosophique qui demeure est celui de la transformation des relations et des évaluations dans une forme de vie, non celui d’un retour à une hiérarchie sociale supposée naturelle."
+ ],
+ [
+  "gd",
+  "f44",
+  [
+   "Devenir",
+   "Métamorphose"
+  ],
+  "Les derniers portrait et confrontations des Flâneries examinent le rapport entre les dispositions singulières et le milieu dans lequel elles se déploient. La formation du génie engage une durée et des occasions que ne résume pas le mérite d’un individu. Les portraits du type criminel et des formes de beauté doivent être interprétés en distinguant les conditions d’une conduite ou d’un regard des étiquettes qui prétendent en révéler la nature définitive.",
+  "Revenir à la nature ne signifie pas revenir à un état historique perdu. La confrontation avec Goethe, Spinoza et d’autres figures permet à Nietzsche de poser la possibilité d’une composition qui ne sépare pas d’emblée la raison et la sensibilité, le vouloir et ses conditions. Ces rapprochements demeurent ses interprétations ; ils ne démontrent pas une identité philosophique entre les auteurs cités.",
+  "L’ultime remarque sur l’aphorisme réinscrit l’écriture du livre dans le temps de la lecture. Une forme brève peut solliciter un travail prolongé d’interprétation, de confrontation et de reprise. Après cette traversée des questions modernes, le chapitre sur les anciens demande enfin ce que Nietzsche entend reprendre de l’Antiquité pour penser le style, le conflit et le tragique."
+ ],
+ [
+  "gd",
+  "c",
+  [
+   "Agôn",
+   "Tragique"
+  ],
+  "Le rapport à l’Antiquité commence par des problèmes de style. Salluste et Horace intéressent Nietzsche par les rapports qu’ils construisent entre densité, forme et efficacité des signes. La lecture des auteurs anciens devient ensuite une confrontation entre des manières de supporter la connaissance du réel, et non une célébration indistincte d’un monde que l’on devrait restaurer.",
+  "Les conflits et les institutions de la culture grecque posent le problème des conditions dans lesquelles la création peut prendre forme. L’évocation des rites dionysiaques donne une portée affirmative au devenir, à la naissance et à la destruction ; les reconstructions historiques qui l’accompagnent ne doivent pas être prises pour une description exhaustive des pratiques antiques ou pour une valorisation de toutes leurs violences.",
+  "Le §5 reprend le problème tragique de 1872 à partir du mouvement tardif de Nietzsche. Il cherche une affirmation qui ne fasse pas dépendre la valeur de la vie d’une justification métaphysique. Cette transformation explique pourquoi les mêmes motifs — tragédie, Dionysos, création — ne portent pas exactement la même thèse dans les deux livres. La dernière page du Crépuscule ouvre la question des conditions de la création après l’épreuve des idoles."
+ ],
+ [
+  "gd",
+  "h",
+  [
+   "Création",
+   "Transmutation"
+  ],
+  "Le marteau de la dernière page ne possède plus exactement la fonction avec laquelle avait commencé l’avant-propos. Il ne suffit plus de faire résonner les anciennes valeurs pour comprendre la manière dont elles se sont imposées ; la question est désormais de savoir comment produire d’autres formes, et supporter les difficultés de cette transformation. La reprise d’un passage de Zarathoustra donne à cette exigence une forme figurée.",
+  "L’image de la dureté doit être lue dans cette situation de création : modifier une valeur enracinée peut rencontrer une résistance, y compris dans les habitudes de celui qui essaie de la transformer. Cela ne justifie nullement une violence contre autrui, pas plus qu’une indifférence à sa souffrance. Distinguer une image, une opération philosophique et un impératif pratique reste nécessaire jusqu’à la fin du texte.",
+  "La composition du livre fait ainsi passer du diagnostic à la création sans déclarer cette dernière accomplie. La critique de la rationalité immobile, de la causalité morale et des critères de la culture prépare la possibilité d’autres évaluations ; elle n’en fournit pas un code définitif. Cette ouverture relie le Crépuscule à Zarathoustra et à la transmutation deleuzienne, tout en préservant la différence entre les textes et leur interprétation."
+ ]
+];
+// V11.64 : cinq mouvements de la lettre de Turin ; lecture des parties du Crépuscule.
+function installNietzscheWagnerCrepusculeConsolidation(c,r){
+ if(!['work-nietzsche-cas-wagner','work-nietzsche-crepuscule'].includes(r))return;
+ const cwGroups={p:['p','1','2'],'3':['3','4'],'5':['5','6','7'],'8':['8','9','10','11','12'],s:['s','t','e']};
+ const flaneries={f1:[1,7,'Interroger les portraits et la position de celui qui juge'],f8:[8,18,'Comprendre les conditions de la création et de la connaissance'],f19:[19,24,'Déplacer le problème du jugement esthétique'],f25:[25,32,'Relier l’expérience aux conditions de vie et de travail'],f33:[33,43,'Évaluer les pratiques et institutions de la modernité'],f44:[44,51,'Penser la formation, le devenir et la lecture']};
+ for(const [b,key,terms,...paras] of nt64Readings){
+  if((b==='cw')!==(r==='work-nietzsche-cas-wagner'))continue;
+  const reading=document.createElement('div');reading.className='bodytext a0-course-body';reading.dataset.nt64Reading=b+'-'+key;reading.innerHTML=paras.map(p=>'<p>'+e(p)+'</p>').join('')+tgTerms(terms.map(t=>[t,b==='cw'?ntCwReg:ntGdReg]));
+  const fold=document.createElement('details');fold.className='a0-inline-chapter';fold.id='a0-nt64-ref-'+b+'-'+key;fold.dataset.nt64Reference=b+'-'+key;
+  const summary=document.createElement('summary');fold.append(summary);
+  if(b==='cw'){
+   const sections=cwGroups[key].map(k=>c.querySelector('[data-nt-cw-book="'+k+'"]'));if(sections.some(n=>!n)||!sections.every(n=>n.parentElement===sections[0].parentElement))continue;
+   const moment=ntCwMoments.find(m=>m[0]===key),group=document.createElement('section');
+   group.className='section-card a0-course-section';group.id='a0-nt64-cw-'+key;group.dataset.a0CourseSection='cw-moment-'+key;
+   const heading=document.createElement('h3');heading.textContent=moment[1]+' — '+moment[2];group.append(heading,reading,fold);
+   summary.textContent='Commentaire suivi : '+moment[1];sections[0].before(group);for(const section of sections)fold.append(section);
+   // Les boutons du tableau des mouvements conduisent au fil principal ; le tableau des parties conserve les ancres originales.
+   const table=c.querySelector('#a0-nt-cw-map table');for(const button of table?.querySelectorAll('[data-a0-course-target="a0-nt-cw-book-'+key+'"]')||[])button.dataset.a0CourseTarget=group.id;
+  }else{
+   const flan=flaneries[key],section=c.querySelector('[data-nt-gd-book="'+(flan?'f':key)+'"]');if(!section)continue;
+   const articles=[...section.children].filter(a=>a.hasAttribute('data-nt-gd-unit')&&(!flan||+a.dataset.ntGdFrom>=flan[0]&&+a.dataset.ntGdTo<=flan[1]));if(!articles.length)continue;
+   if(flan){const heading=document.createElement('h4');heading.textContent=flan[2]+' · §§'+flan[0]+'–'+flan[1];reading.prepend(heading);}
+   summary.textContent=flan?'Commentaire suivi des §§ '+flan[0]+'–'+flan[1]:key==='p'||key==='h'?'Commentaire de ce passage':key==='m'?'Commentaire des 44 maximes':'Commentaire suivi des sections originales';
+   articles[0].before(reading,fold);for(const a of articles)fold.append(a);
+  }
+ }
+ const intro=c.querySelector(r==='work-nietzsche-cas-wagner'?'#a0-nt-cw-reading > .a0-course-body':'#a0-nt-gd-reading > .a0-course-body');
+ if(intro){const p=document.createElement('p');p.textContent=r==='work-nietzsche-cas-wagner'?'Le fil principal suit cinq mouvements : expérience d’écoute, orientation des motifs, diagnostic formel, rapport entre musique et théâtre, puis réception et valeur. Les seize parties originales restent distinctes dans les commentaires locaux ; les deux tableaux donnent accès à chaque niveau.':'Suivez les douze parties originales, en distinguant leur forme et leur problème. Les six mouvements de lecture des Flâneries ne sont pas des chapitres ajoutés au texte : ils donnent accès aux 51 sections d’origine et à leurs commentaires. Dans chaque partie, les textes détaillés restent accessibles dans les volets ou depuis la carte.';intro.append(p)}
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -13579,7 +13853,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
@@ -13783,7 +14057,7 @@ document.addEventListener('toggle',event=>{if(active()&&event.target.matches?.('
 window.addEventListener('scroll',()=>{if(!active()||!document.querySelector('.a0-app'))return;updateProgress();clearTimeout(scrollTimer);scrollTimer=setTimeout(savePosition,130)},{passive:true});
 window.addEventListener('resize',()=>{if(active())requestAnimationFrame(updateProgress)},{passive:true});
 window.addEventListener('pagehide',()=>{if(active())savePosition()});
-window.ATLAS1_V11=Object.freeze({version:'11.63',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
+window.ATLAS1_V11=Object.freeze({version:'11.64',prototype:false,source:'Atlas 1',sourceMain,route,savePosition});
 persist();
 if(active()||baseCurrent().startsWith('atlas0'))render();
 })();
