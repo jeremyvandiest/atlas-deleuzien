@@ -1,0 +1,16 @@
+# Atlas 1 V11.69 — Cahiers de Royaumont, Nietzsche : consolidation DA APP
+
+## Diagnostic
+L'édition V11.38 avait rétabli l'ordre des unités originales et mis les anciens commentaires dans des volets locaux. Les 41 paragraphes initiaux expliquaient surtout le résultat de chaque lecture ; il manquait souvent la question, l'objection, le mécanisme de pensée et les conditions du rapprochement. Le Bergsonisme demeure le seul étalon qualitatif validé par Jérémy. Le présent volume collectif exige une méthode propre : rendre les raisonnements lisibles, sans en tirer un système unifié.
+
+## Sources
+Colloque de Royaumont, Nietzsche, Éditions de Minuit, 1967, réimpression janvier 2000, PDF utilisateur Cahiers De Royaumont - Nietzsche.pdf (144 pages physiques). Les 24 unités et les numéros imprimés suivent la table (PDF p. 143). Relecture directe ciblée : pages physiques 1–7, 13, 21, 37, 41, 46, 50, 55, 60–62, 69, 75, 83, 87, 90–95, 100, 108, 112, 117, 121, 131, 136–144. Tous les seuils de communication ou de discussion sont contrôlés, plusieurs développements (notamment Foucault et Deleuze) également ; ce n'est pas une nouvelle collation de l'intégralité des actes. Ne pas reconstruire les interventions ou échanges non publiés. Le volume privé n'est pas reproduit.
+
+## Intégration
+24 développements dans l'ordre des actes, dont huit discussions ; 61 paragraphes (4 691 mots hors orientations et confrontations). Cinq confrontations réécrites (350 mots) et deux orientations : les intitulés imprimés des trois parties sont indiqués en distinguant les titres pédagogiques. Maintien intégral du fil V11.38 dans le code, des 24 commentaires documentaires originaux, 139 tableaux, 74 occurrences prévues du glossaire, 29 liens carte/index, 20 liens des confrontations et neuf raccords dans les unités. Aucun nouveau tableau ni exercice : les tableaux historiques sont disponibles dans leur contexte. Tests statiques des identifiants, syntaxe et conservation du code ; assertions de navigation enrichies ; CI navigateur et publication non confirmées.
+
+## Difficultés personnalisées
+Ne pas unifier les intervenants. Birault : création et affirmation ; Löwith : nécessité cosmique et situation humaine ; Wahl : tensions et nouveauté ; Marcel : exemplarité ; Colli/Montinari : statut des manuscrits ; études littéraires : influence, transformation, forme ; Foucault : changement du statut des signes et réflexivité de l'interprétation ; Vattimo et Beaufret : deux constructions distinctes de la valeur et de l'ontologie ; Klossowski : oubli/anamnèse et antinomie de la décision ; Deleuze : cinq thèmes, retour intensif et double sélection, intempestif. Les fragments sont considérés dans l'appareil des commentateurs, jamais comme une œuvre autonome de Nietzsche. Pas de prescription hiérarchique ni d'interprétation clinique.
+
+## Suite
+3/3 grandes lectures ont reçu cette consolidation, après 13/13 entrées du corpus autorisé. Passage éditorial réalisé, non homologation DA APP de l'ensemble : effectuer maintenant une seule supervision transversale des six dimensions (auteur, œuvres, routes, interludes, glossaire, rhizome), résoudre divergences et raccords résiduels, puis établir le bilan de Nietzsche. Ne pas rouvrir les œuvres sans écart identifié.
