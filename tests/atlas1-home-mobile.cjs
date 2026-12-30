@@ -35,5 +35,34 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
    console.log(kind,viewport.width+'×'+viewport.height,'6/6 liens verticaux tactiles, pleine hauteur sans défilement');
    await context.close();
   }
+  // Catalogue et corpus primaire : une seule classification visible, les treize routes restent indépendantes.
+  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  const originals=["work-nietzsche-tragedie","work-nietzsche-inactuelles","work-nietzsche-humain","work-nietzsche-aurore","work-nietzsche-gai","work-nietzsche-zarathoustra","work-nietzsche-pardela","work-nietzsche-genealogie","work-nietzsche-cas-wagner","work-nietzsche-crepuscule","work-nietzsche-antechrist","work-nietzsche-contre-wagner","work-nietzsche-dithyrambes"];
+  await page.goto(BASE+'#/works');
+  await page.waitForSelector('.a0-catalog');
+  for(const id of originals)assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+id+'"]').count(),0,'catalogue: '+id);
+  for(const id of ['work-nietzsche','work-klossowski','work-royaumont','work-bergson'])assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+id+'"]').count(),1,'interprétation: '+id);
+  await page.locator('.a0-catalog [data-a0-nav="work-nietzsche"]').click();
+  await page.waitForSelector('#a0-np-work-reading');
+  await page.locator('#a0-np-work-reading [data-a0-np-focus="a0-nietzsche-corpus-registre"]').click();
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-nietzsche-corpus-registre"]').click();
+  await page.waitForFunction(()=>location.hash==='#/author-nietzsche'&&document.querySelector('#a0-nietzsche-corpus-registre')?.open);
+  const register=page.locator('#a0-nietzsche-corpus-registre');
+  assert.equal(await register.locator('tbody tr').count(),13);
+  for(const id of originals){
+   await page.goto(BASE+'#/author-nietzsche');
+   await register.waitFor({state:'attached'});
+   if(!(await register.evaluate(el=>el.open)))await register.locator(':scope > summary').click();
+   await register.locator('[data-a0-np-dest="'+id+'"]').click();
+   await page.locator('#a0-dialog [data-a0-confirm-route="'+id+'"]').click();
+   await page.waitForFunction(r=>location.hash==='#/'+r&&document.querySelector('.a0-app')?.dataset.a0Route===r,id);
+   assert.equal(await page.locator('.a0-breadcrumb [data-a0-nav="authors"]').count(),1);
+   assert.equal(await page.locator('.a0-breadcrumb [data-a0-nav="author-nietzsche"]').count(),1);
+   assert.ok(await page.locator('#a0-content p').count()>0);
+  }
+  assert.deepEqual(errors,[]);
+  console.log(kind,'13/13 dossiers source sous Friedrich Nietzsche, accès depuis Deleuze et catalogue des interprétations vérifiés');
+  await context.close();
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
