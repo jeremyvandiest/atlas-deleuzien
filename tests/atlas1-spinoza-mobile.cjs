@@ -125,6 +125,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
   await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
   console.log(kind,'Éthique IV : 24 moments, 96 paragraphes, 6 tableaux, 24 questions et '+local4.length+' renvois locaux ; propositions et 32 chapitres de l’appendice préservés');
+  // Part V completes the five-part reading; its references are not duplicated.
+  await register.locator(':scope > summary').click();await ethics.locator(':scope > summary').click();
+  if(!(await whole.evaluate(d=>d.open)))await whole.locator(':scope > summary').click();
+  assert.equal(await whole.locator('tbody tr').count(),5);
+  for(const p of ['i','ii','iii','iv','v'])assert.equal(await whole.locator('[data-a0-jump="a0-eth-'+p+'-reading"]').count(),1);
+  await whole.locator('[data-a0-jump="a0-eth-v-reading"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-v-reading');
+  const ec5=ethics.locator('#a0-eth-v-reading');await ec5.waitFor({state:'visible'});
+  assert.equal(await ec5.locator('[data-eth-v-unit]').count(),19);assert.equal(await ec5.locator('[data-eth-v-prose] > p').count(),76);assert.equal(await ec5.locator('[data-eth-v-question]').count(),19);assert.equal(await ec5.locator('table').count(),6);assert.ok(await ec5.locator('[data-a0-context-regime="Éthique V — Spinoza"]').count()>=135);
+  const local5=await ec5.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));assert.deepEqual(await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),local5),[]);
+  assert.equal(await ec5.locator('[data-a0-np-dest]').count(),11);assert.equal(await ethics.locator('[data-a1-spinoza-ethics-v-prop]').count(),42);
+  const part5map=ec5.locator('#a0-eth-v-map');await part5map.locator(':scope > summary').click();assert.equal(await part5map.locator('tbody tr').count(),19);
+  await part5map.locator('[data-a0-jump="a0-eth-v-eternite"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-v-eternite');
+  const refs5=ec5.locator('#a0-eth-v-eternite-refs');await refs5.locator(':scope > summary').click();await refs5.getByRole('button',{name:'V.23',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-v-prop')==='23'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);await page.locator('[data-a0-return]').click();
+  await part5map.locator('[data-a0-jump="a0-eth-v-beatitude"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-v-beatitude');
+  const lastRefs=ec5.locator('#a0-eth-v-beatitude-refs');await lastRefs.locator(':scope > summary').click();await lastRefs.getByRole('button',{name:'V.42',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-v-prop')==='42'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Ethique V overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
+  await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
+  console.log(kind,'Éthique V : 19 moments, 76 paragraphes, 6 tableaux, 19 questions et '+local5.length+' renvois locaux ; les cinq parties et 259 propositions préservées');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
   const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
