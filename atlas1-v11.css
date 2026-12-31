@@ -612,3 +612,11 @@
 .a0-app[data-a0-route="author-spinoza"] #a0-spinoza-corpus-registre > #a1-spinoza-corpus > h3{font-size:clamp(20px,2.4vw,25px);margin:0 0 12px}
 .a0-app[data-a0-route="author-spinoza"] #a0-spinoza-corpus-registre [data-a1-spinoza-text] > summary{overflow-wrap:anywhere}
 .a0-app[data-a0-route="author-spinoza"] #a0-spinoza-author-reference .a0-annex-item > .section-card{max-width:100%;min-width:0;margin:6px 0 16px}
+
+/* Expression — local work hierarchy. Chapters remain open in the continuous reading. */
+.a0-app[data-a0-route="work-spinoza-expression"] .sp-ex-unit{padding:1.05rem 0;scroll-margin-top:98px}
+.a0-app[data-a0-route="work-spinoza-expression"] .sp-ex-unit + .sp-ex-unit{border-top:1px solid var(--a0-line,#d9d4c7)}
+.a0-app[data-a0-route="work-spinoza-expression"] .sp-ex-unit>h4{font-family:Georgia,serif;font-weight:600;font-size:clamp(1.13rem,2.1vw,1.4rem);line-height:1.3;margin:0 0 .45rem}
+.a0-app[data-a0-route="work-spinoza-expression"] .sp-ex-index-group{padding:.45rem 0}
+.a0-app[data-a0-route="work-spinoza-expression"] .sp-ex-index-group>strong{display:block;color:var(--a0-ink,#28251f);font-size:.87rem}
+.a0-app[data-a0-route="work-spinoza-expression"] #a0-sp-ex-map .a1matrix-card{padding:0;border:0;background:transparent}
