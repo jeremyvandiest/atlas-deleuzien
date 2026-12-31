@@ -32,6 +32,37 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await register.locator(':scope > summary').click();
   for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'overflow '+JSON.stringify(w))}
 
+  // TRE: one original work, a continuous reading, and a single intact reference apparatus.
+  await page.setViewportSize({width:390,height:844});
+  const treGuide=page.locator('#a0-spinoza-author-connaissance [data-tre-author-link]');
+  await treGuide.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-tre-reading');
+  const tre=page.locator('#a0-tre-reading'),treArchive=page.locator('#a0-tre-references');
+  assert.ok(await tre.isVisible());assert.equal(await treArchive.evaluate(n=>n.open),false);
+  assert.equal(await tre.locator('[data-tre-unit]').count(),12);assert.equal(await tre.locator('[data-tre-prose] > p').count(),36);assert.equal(await tre.locator('table').count(),4);
+  assert.equal(await tre.locator('[data-a0-context-regime="Traité de l’amendement de l’intellect — Spinoza"]').count(),28);
+  assert.equal(await tre.locator('[data-a0-np-dest]').count(),5);
+  assert.deepEqual(await treArchive.locator('[data-a1-spinoza-tie-paragraph]').evaluateAll(nodes=>nodes.map(n=>Number(n.dataset.a1SpinozaTieParagraph))),Array.from({length:110},(_,i)=>i+1));
+  assert.equal(await treArchive.locator('[data-a1-spinoza-tie-author-note]').count(),31);assert.equal(await treArchive.locator('[data-a1-spinoza-tie-deep-unit]').count(),12);
+  assert.equal(await treArchive.locator('[data-a1-spinoza-tie-concordance]').count(),11);assert.equal(await treArchive.locator('[data-a1-spinoza-tie-confrontation-unit]').count(),4);assert.equal(await treArchive.locator('[data-a1-spinoza-tie-lab]').count(),6);
+  const treLinks=await tre.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));
+  assert.deepEqual(await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),treLinks),[]);
+  assert.equal(await page.locator('[data-tre-local-return]').count(),7);
+  const treMap=tre.locator('#a0-tre-map');await treMap.locator(':scope > summary').click();assert.equal(await treMap.locator('tbody tr').count(),12);
+  await treMap.locator('[data-a0-jump="a0-tre-outils"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-tre-outils');
+  const treRefs=tre.locator('#a0-tre-outils-refs');await treRefs.locator(':scope > summary').click();await treRefs.getByRole('button',{name:'§ 33',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('#a0-tre-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-tie-paragraph')==='33');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-tre-references').open);
+  await treRefs.getByRole('button',{name:'Note 12 (Appuhn 1907)',exact:true}).click();
+  await page.waitForFunction(()=>document.querySelector('#a0-tre-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-tie-author-note')==='12');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-tre-references').open);
+  await tre.locator('#a0-tre-outils [data-a0-jump="a0-eth-ii-reflexivite"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-ii-reflexivite');
+  assert.ok(await page.locator('#a0-eth-ii-reflexivite [data-a0-jump="a0-tre-outils"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-5').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'TRE overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  console.log(kind,'TRE : 12 mouvements, 36 paragraphes, 4 tableaux, 28 occurrences contextualisées, '+treLinks.length+' accès internes, 5 raccords externes, 110 annotations, 31 notes, 12 approfondissements et retour vérifiés');
+
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
