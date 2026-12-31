@@ -1,0 +1,49 @@
+const {chromium,webkit}=require('playwright');
+const assert=require('node:assert/strict');
+const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
+(async()=>{
+ const kind=process.env.ATLAS_BROWSER||'chromium',browser=await ({chromium,webkit}[kind]).launch();
+ try{
+  const ctx=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'}),page=await ctx.newPage(),errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  const open=async id=>{const el=page.locator('#'+id);if(!await el.evaluate(n=>n.open))await el.locator(':scope > summary').click();return el};
+  const go=async route=>{await page.goto(BASE+'#/'+route);await page.waitForFunction(r=>window.ATLAS1_V11&&document.querySelector('.a0-app')?.dataset.a0Route===r,route)};
+  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',5,4,1]];
+  for(const [route,kind,book,count,terms,links] of cases){
+   await go(route);
+   const id='a0-original-'+kind+'-'+book,el=page.locator('#'+id);
+   assert.equal(await el.count(),1);
+   await open(id);
+   assert.equal(await el.locator('[data-sm-unit]').count(),count);
+   assert.equal(await el.locator('[data-sm-prose] > p').count(),count*3);
+   assert.equal(await el.locator('[data-sm-unit] a,[data-sm-unit] button,[data-sm-unit] details').count(),0);
+   assert.equal(await el.locator('#'+id+'-support [data-a0-context-regime]').count(),terms);
+   assert.equal(await el.locator('#'+id+'-support [data-a0-np-dest]').count(),links);
+   assert.equal(await el.locator('#'+id+'-sources a[href^="https://"]').count(),1);
+   assert.equal(await el.locator('#'+id+'-sources').evaluate(n=>n.open),false);
+   const map=await open(id+'-map');
+   assert.equal(await map.locator('tbody tr').count(),count);
+   const last=map.locator('[data-a0-jump]').last(),focus=await last.getAttribute('data-a0-jump');
+   await last.click();await page.waitForFunction(id=>document.activeElement?.id===id,focus);
+   for(const viewport of [{width:390,height:844},{width:844,height:390}]){
+    await page.setViewportSize(viewport);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'no overflow '+id+' '+viewport.width)
+   }
+   await page.setViewportSize({width:390,height:844});
+   await open(id+'-support');
+   const term=el.locator('#'+id+'-support [data-a0-context-regime]').first();
+   assert.ok(await term.evaluate(n=>!!GLOSS_CONTEXTS[n.dataset.a0LocalTerm]?.[n.dataset.a0ContextRegime]?.definition));
+  }
+  await go('author-stoiciens');const id='a0-original-stoic-manuel';
+  await open(id);await open(id+'-support');
+  await page.locator('#'+id+'-support [data-a0-np-dest="work-lds"]').click();
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-la-x-lds-prop"]').click();
+  await page.waitForFunction(()=>document.querySelector('.a0-app')?.dataset.a0Route==='work-lds');
+  const back=page.locator('#a0-la-x-lds-prop [data-sm-return="i-ii"] [data-a0-np-dest="author-stoiciens"]');
+  for(const anc of await back.evaluate(n=>{const a=[];for(let p=n.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS'&&!p.open)a.unshift(p.id);return a}))await open(anc);
+  await back.click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-original-stoic-manuel-i-ii"]').click();
+  await page.waitForFunction(()=>document.querySelector('.a0-app')?.dataset.a0Route==='author-stoiciens'&&document.querySelector('#a0-original-stoic-manuel')?.open);
+  assert.deepEqual(errors,[]);
+  console.log(kind,'Stoïciens / Marx : 3 entrées, 27 mouvements, 81 paragraphes, cartes et retour réciproque, portrait/paysage OK');
+  await ctx.close();
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

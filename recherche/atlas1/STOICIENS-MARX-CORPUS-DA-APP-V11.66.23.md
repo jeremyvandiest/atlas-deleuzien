@@ -1,0 +1,20 @@
+# Atlas 1 — Corpus originaux des Stoïciens et de Marx (V11.66.23)
+Mandat de Jérémy : lire les ouvrages les plus connus de l'école stoïcienne et les livres essentiels de Marx pour renforcer la connaissance de leurs dispositifs, puis leurs rapports à Deleuze et Guattari. Ne pas recommencer Bergson, Nietzsche ou Spinoza sans difficulté identifiée. Le Bergsonisme demeure le seul étalon validé.
+
+## Première livraison et limites
+| Dossier | Périmètre | Mouvements | Paragraphes |
+| --- | --- | ---: | ---: |
+| Épictète, Manuel | I–LIII, dix plages contiguës | 10 | 30 |
+| Marx, Introduction de 1857 | I–IV, sous-sections de II et problèmes de III–IV | 12 | 36 |
+| Marx, Le Capital I | chapitre I, subdivisions I–IV, forme de valeur scindée en deux mouvements | 5 | 15 |
+
+Sources effectivement consultées par passages structurants : Épictète, Manuel, trad. Henri Joly, 1915 (https://fr.wikisource.org/wiki/Manuel_d%E2%80%99%C3%89pict%C3%A8te_(trad._Joly)/Traduction), Marx, Introduction (https://www.marxists.org/francais/marx/works/1857/08/km18570829.htm), Le Capital, section 1, trad. Roy révisée par Marx, chap. I (https://fr.wikisource.org/wiki/Le_Capital/Livre_I/Section_1). Corpus de travail en français, consultation des passages argumentatifs ; ni collation mot à mot du grec/allemand ni lecture achevée du Capital. Les exemples nouveaux sont des constructions éditoriales et non des citations. 
+Le Manuel est un recueil de préceptes composé par Arrien, non un traité de logique dans l'ordre déductif. Séparer la pratique éthique, la doctrine ancienne et la reprise non providentielle de l'événement. Introduction : statut du manuscrit, distinction de l'abstraction rationnelle et du rapport historique, médiations différenciées, opposition entre logique de l'exposé et genèse réelle. Capital I, chap. I : valeur d'usage, valeur, forme de valeur, double caractère du travail, fétichisme ; distinguer encore valeur/prix, quantité matérielle/nouvelle valeur, apparence sociale/illusion subjective.
+
+## Intégration
+Dans Auteurs → Les Stoïciens et Auteurs → Karl Marx, titres directs dans les corpus originaux distincts des dossiers historiques, trois cartes-mères, trois tableaux de distinctions, deux volets finaux par lecture, 12 notices contextualisées et 6 raccords réciproques. Les textes à approfondir sont explicitement distingués de ceux dont une lecture a été intégrée, aucun dossier vide. Aucune question ou atelier ajouté. Les deux anciennes pages restent à la même adresse ; le corpus historique, les ancrages et les renvois restent en place. Les positions antérieures mémorisées par index de détails sur ces deux pages sont réinitialisées (ancre de section stable conservée si disponible).
+
+## Suite, personnalisée
+- Stoïciens : Entretiens d'Épictète (quatre livres conservés), témoignages de l'ancienne Stoa (Diogène Laërce VII, Cicéron, Des fins III et Du destin), Lettres à Lucilius et principaux traités de Sénèque, Pensées de Marc Aurèle (12 livres). Compléter l'articulation physique / logique / éthique avant de rattacher les effets incorporels et la contre-effectuation à Logique du sens. Ne pas assimiler l'éthique impériale à toute la doctrine ancienne.
+- Marx : terminer section I (échanges, fonctions de la monnaie), puis section II du Capital I (transformation de la monnaie en capital), force de travail, plus-value absolue et relative, coopération, machinisme, accumulation. Traiter les Grundrisse, les écrits de 1844–1859, le 18 Brumaire, la Critique du programme de Gotha, les livres II et III du Capital, dont l'édition par Engels est à distinguer du statut du livre I. Suivre leurs architectures propres ; les convergences ne doivent pas faire disparaître les différences avec la production désirante, la plus-value de flux, l'axiomatique ou l'appareil de capture.
+- Contrôler les retours des Routes, les interludes, le glossaire et le rhizome au fil des lectures ; audit transversal complet seulement à la clôture du corpus. Pas de validation DA APP au nom de Jérémy.
