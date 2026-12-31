@@ -31,6 +31,31 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   }
   await register.locator(':scope > summary').click();
   for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'overflow '+JSON.stringify(w))}
+
+  // The text stays in the author register; the continuous reading is not another catalogue entry.
+  await register.locator(':scope > summary').click();
+  const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
+  const ec=ethics.locator('#a0-eth-i-reading');await ec.waitFor({state:'visible'});
+  assert.equal(await ec.locator('[data-eth-i-unit]').count(),10);assert.equal(await ec.locator('[data-eth-i-prose] > p').count(),40);assert.equal(await ec.locator('[data-eth-i-question]').count(),10);
+  assert.equal(await ec.locator('table').count(),3);
+  assert.ok(await ec.locator('[data-a0-context-regime="Éthique I — Spinoza"]').count()>=40);
+  const localLinks=await ec.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));
+  const missingLocal=await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),localLinks);assert.deepEqual(missingLocal,[]);
+  assert.equal(await ec.locator('[data-a0-np-dest]').count(),5);
+  const localMap=ec.locator('#a0-eth-i-map');await localMap.locator(':scope > summary').click();
+  assert.equal(await localMap.locator('tbody tr').count(),10);
+  await localMap.locator('[data-a0-jump="a0-eth-i-finis"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-i-finis');
+  const unit=ec.locator('#a0-eth-i-finis');const refs=unit.locator('#a0-eth-i-finis-refs');
+  await refs.locator(':scope > summary').click();
+  await refs.getByRole('button',{name:'I.28',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-prop')==='28'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();
+  await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Ethique overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();
+  await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
+  console.log(kind,'Éthique I : 10 moments, 40 paragraphes, 3 tableaux, 10 questions et '+localLinks.length+' renvois locaux ; propositions préservées');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
   const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
