@@ -63,6 +63,33 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   console.log(kind,'TRE : 12 mouvements, 36 paragraphes, 4 tableaux, 28 occurrences contextualisées, '+treLinks.length+' accès internes, 5 raccords externes, 110 annotations, 31 notes, 12 approfondissements et retour vérifiés');
 
+  // Court Traité: the two parts, dialogues and appendices remain individually addressable.
+  const ctGuide=page.locator('#a0-spinoza-author-ontologie [data-ct-author-link]');
+  await ctGuide.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ct-reading');
+  const ct=page.locator('#a0-ct-reading'),ctArchive=page.locator('#a0-ct-references');
+  assert.ok(await ct.isVisible());assert.equal(await ctArchive.evaluate(n=>n.open),false);
+  assert.equal(await ct.locator('[data-ct-unit]').count(),16);assert.equal(await ct.locator('[data-ct-prose] > p').count(),48);assert.equal(await ct.locator('table').count(),5);
+  assert.equal(await ct.locator('[data-a0-np-dest]').count(),4);assert.equal(await page.locator('[data-ct-local-return]').count(),9);
+  assert.equal(await ctArchive.locator('[data-a1-spinoza-ct-unit]').count(),12);
+  assert.equal(await ctArchive.locator('[data-a1-spinoza-ct-second-unit]').count(),19);
+  assert.equal(await ctArchive.locator('[data-a1-spinoza-ct-final-unit]').count(),10);
+  assert.equal(await ctArchive.locator('[data-a1-spinoza-ct-chapter-index]').count(),36);
+  assert.equal(await ctArchive.locator('[data-a1-spinoza-ct-quiz],[data-a1-spinoza-ct-second-quiz],[data-a1-spinoza-ct-final-quiz]').count(),18);
+  const ctLinks=await ct.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));
+  assert.deepEqual(await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),ctLinks),[]);
+  const ctMap=ct.locator('#a0-ct-map');await ctMap.locator(':scope > summary').click();assert.equal(await ctMap.locator('tbody tr').count(),16);
+  await ctMap.locator('[data-a0-jump="a0-ct-dialogue"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ct-dialogue');
+  const ctRefs=ct.locator('#a0-ct-dialogue-refs');await ctRefs.locator(':scope > summary').click();await ctRefs.locator('[data-a0-jump]').first().click();
+  await page.waitForFunction(()=>document.querySelector('#a0-ct-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-ct-unit')==='D1');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ct-references').open);
+  await ct.locator('#a0-ct-corps [data-a0-jump="a0-eth-ii-ordre"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-ii-ordre');
+  assert.ok(await page.locator('#a0-eth-ii-ordre [data-a0-jump="a0-ct-corps"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-5').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Court Traité overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  console.log(kind,'Court Traité : 16 mouvements, 48 paragraphes, 5 tableaux, 41 unités historiques, 18 ateliers, '+ctLinks.length+' accès internes et 4 raccords externes');
+
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
