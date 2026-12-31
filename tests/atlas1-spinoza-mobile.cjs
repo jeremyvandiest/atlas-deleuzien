@@ -56,6 +56,30 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();
   await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
   console.log(kind,'Éthique I : 10 moments, 40 paragraphes, 3 tableaux, 10 questions et '+localLinks.length+' renvois locaux ; propositions préservées');
+
+  // Part II is part of the same original book, via the general map.
+  await register.locator(':scope > summary').click();await ethics.locator(':scope > summary').click();
+  const whole=ec.locator('#a0-ethique-part-map');await whole.locator(':scope > summary').click();
+  await whole.locator('[data-a0-jump="a0-eth-ii-reading"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-ii-reading');
+  const ec2=ethics.locator('#a0-eth-ii-reading');await ec2.waitFor({state:'visible'});
+  assert.equal(await ec2.locator('[data-eth-ii-unit]').count(),14);assert.equal(await ec2.locator('[data-eth-ii-prose] > p').count(),56);assert.equal(await ec2.locator('[data-eth-ii-question]').count(),14);assert.equal(await ec2.locator('table').count(),4);assert.ok(await ec2.locator('[data-a0-context-regime="Éthique II — Spinoza"]').count()>=75);
+  const local2=await ec2.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));assert.deepEqual(await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),local2),[]);
+  assert.equal(await ec2.locator('[data-a0-np-dest]').count(),9);
+  const part2map=ec2.locator('#a0-eth-ii-map');await part2map.locator(':scope > summary').click();assert.equal(await part2map.locator('tbody tr').count(),14);
+  await part2map.locator('[data-a0-jump="a0-eth-ii-composition"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-ii-composition');
+  const physics2=ec2.locator('#a0-eth-ii-composition-refs');await physics2.locator(':scope > summary').click();await physics2.getByRole('button',{name:'L4',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-ii-physics-unit')==='L4'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();
+  await part2map.locator('[data-a0-jump="a0-eth-ii-volonte"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-ii-volonte');
+  const refs2=ec2.locator('#a0-eth-ii-volonte-refs');await refs2.locator(':scope > summary').click();await refs2.getByRole('button',{name:'II.49',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-ii-prop')==='49'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Ethique II overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
+  await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
+  console.log(kind,'Éthique II : 14 moments, 56 paragraphes, 4 tableaux, 14 questions et '+local2.length+' renvois locaux ; propositions et physique préservées');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
   const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
