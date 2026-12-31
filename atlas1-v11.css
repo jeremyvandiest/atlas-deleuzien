@@ -606,3 +606,9 @@
 .a0-app[data-a0-route="author-nietzsche"] #a0-content #a0-np-author-reading{padding-bottom:0}
 .a0-app[data-a0-route="author-nietzsche"] #a0-content #a0-nt-tr-corpus{padding-top:0;border-top:0}
 .a0-app[data-a0-route="author-nietzsche"] #a0-nietzsche-corpus-registre>summary>h3{font:inherit!important;line-height:inherit!important;margin:0!important;font-weight:600!important}
+
+/* Spinoza auteur : le registre conserve ses neuf études, dans le parcours principal. */
+.a0-app[data-a0-route="author-spinoza"] #a0-spinoza-corpus-registre > #a1-spinoza-corpus{width:100%;max-width:100%;padding:14px 0!important;margin:0!important;border:0!important;box-shadow:none;background:transparent}
+.a0-app[data-a0-route="author-spinoza"] #a0-spinoza-corpus-registre > #a1-spinoza-corpus > h3{font-size:clamp(20px,2.4vw,25px);margin:0 0 12px}
+.a0-app[data-a0-route="author-spinoza"] #a0-spinoza-corpus-registre [data-a1-spinoza-text] > summary{overflow-wrap:anywhere}
+.a0-app[data-a0-route="author-spinoza"] #a0-spinoza-author-reference .a0-annex-item > .section-card{max-width:100%;min-width:0;margin:6px 0 16px}
