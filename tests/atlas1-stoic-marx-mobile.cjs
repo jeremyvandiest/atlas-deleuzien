@@ -43,7 +43,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await back.click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-original-stoic-manuel-i-ii"]').click();
   await page.waitForFunction(()=>document.querySelector('.a0-app')?.dataset.a0Route==='author-stoiciens'&&document.querySelector('#a0-original-stoic-manuel')?.open);
   assert.deepEqual(errors,[]);
-  console.log(kind,'Stoïciens / Marx : 4 entrées, 78 mouvements, 234 paragraphes, cartes et retour réciproque, portrait/paysage OK');
+  console.log(kind,'Stoïciens / Marx : 4 entrées, 113 mouvements, 339 paragraphes, cartes et retour réciproque, portrait/paysage OK');
   await ctx.close();
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
