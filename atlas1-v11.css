@@ -628,3 +628,15 @@
 .a0-app[data-a0-route="work-spinoza-pratique"] .sp-pr-index-group{padding:.45rem 0}
 .a0-app[data-a0-route="work-spinoza-pratique"] .sp-pr-index-group>strong{display:block;color:var(--a0-ink,#28251f);font-size:.87rem}
 .a0-app[data-a0-route="work-spinoza-pratique"] #a0-sp-pr-map .a1matrix-card{padding:0;border:0;background:transparent}
+
+/* V11.66.21 — lecture spinoziste continue, appareil critique à la fin. */
+#a0-content[data-sp-clean] .a0-sp-inline-term{display:inline;white-space:normal;vertical-align:baseline;font:inherit;color:inherit;background:none;border:0;border-bottom:1px dotted currentColor;border-radius:0;padding:0;min-height:0;min-width:0;box-shadow:none;text-decoration:none;cursor:pointer}
+#a0-content[data-sp-clean] .a0-sp-inline-term:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#a0-content[data-sp-clean] details.a0-inline-chapter>summary,#a0-content[data-sp-clean] details.sp-clean-panel>summary{list-style:none;padding-inline-end:2.1rem;position:relative}
+#a0-content[data-sp-clean] details.a0-inline-chapter>summary::-webkit-details-marker,#a0-content[data-sp-clean] details.sp-clean-panel>summary::-webkit-details-marker{display:none}
+#a0-content[data-sp-clean] details.a0-inline-chapter>summary::marker,#a0-content[data-sp-clean] details.sp-clean-panel>summary::marker{content:""}
+#a0-content[data-sp-clean] details.a0-inline-chapter>summary::before,#a0-content[data-sp-clean] details.sp-clean-panel>summary::before{content:none!important}
+#a0-content[data-sp-clean] details.a0-inline-chapter>summary::after,#a0-content[data-sp-clean] details.sp-clean-panel>summary::after{content:"+";position:absolute;right:.45rem;top:50%;transform:translateY(-50%);font-size:1.35rem;font-weight:400;color:var(--a0-gold,#90723a)}
+#a0-content[data-sp-clean] details.a0-inline-chapter[open]>summary::after,#a0-content[data-sp-clean] details.sp-clean-panel[open]>summary::after{content:"−"}
+#a0-content[data-sp-clean] .sp-clean-panel>article{padding:.75rem 0;border-bottom:1px solid rgba(139,113,63,.18)}
+#a0-content[data-sp-clean] .sp-clean-panel>article:last-of-type{border-bottom:0}

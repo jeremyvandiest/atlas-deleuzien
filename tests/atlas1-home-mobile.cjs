@@ -32,7 +32,7 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
     if(route==='works'){
       assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-bergson"]').count(),1);
       assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza"]').count(),0);
-      for(const path of ['work-spinoza-expression','work-spinoza-pratique'])assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+path+'"]').count(),1);
+      for(const path of ['work-spinoza-expression','work-spinoza-pratique'])assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+path+'"]').count(),0);assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]').count(),1);
     }
    }
    assert.deepEqual(errors,[]);
