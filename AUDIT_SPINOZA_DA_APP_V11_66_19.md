@@ -25,3 +25,11 @@ Sources originales vérifiées de façon ciblée pour la distinction du désir (
 ## Contrôle personnel à proposer
 
 Comparer avec Le Bergsonisme : intelligibilité des transitions, fidélité des distinctions, efficacité des tableaux pour suivre un raisonnement, ouverture des termes dans le bon régime et retours à la lecture. Échantillon conseillé : Éthique II–III, TTP/TP, correspondance sur le mal, puis les deux livres de Deleuze. La décision sur le statut d'étalon ne peut être prise que par Jérémy. Les tests techniques ne sont pas un verdict philosophique.
+
+## V11.66.20 — Catalogue et rangement des notices
+
+Demande de Jérémy : une œuvre, un seul dossier de lecture. L’ancienne entrée « Spinoza selon Deleuze » (1968–1981) ne correspond pas à un troisième livre et est retirée du catalogue Œuvres. Une recherche « Spinoza » dans ce catalogue ne renvoie que les deux ouvrages ; la recherche générale ouvre le dossier auteur ou le livre nommé.
+
+Les 22 notices antérieures d’Expression et les six notices de Philosophie pratique sont désormais accessibles dans le chapitre correspondant de leur dossier autonome, sans dupliquer les entrées de catalogue ni modifier la lecture principale. Leur texte provient du renderer historique conservé. Les matrices et confrontations communes sont accessibles comme archives depuis Auteurs → Spinoza → Approfondissements et raccords. L'ancienne adresse `work-spinoza` est conservée et explicitement titrée « Archives des lectures de Spinoza » pour la compatibilité des anciens liens et passages ; ce n’est plus une entrée d’œuvre. Les ancrages historiques restent intacts.
+
+Aucune modification de fond de la concordance V11.66.19, aucun changement de statut d’étalon.
