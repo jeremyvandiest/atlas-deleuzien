@@ -1,0 +1,46 @@
+const {chromium,webkit}=require('playwright');
+const assert=require('node:assert/strict');
+const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
+(async()=>{
+ const kind=process.env.ATLAS_BROWSER||'chromium',browser=await ({chromium,webkit}[kind]).launch();
+ try{
+  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+  const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
+  await page.goto(BASE+'#/author-spinoza');
+  const guide=page.locator('#a0-spinoza-author-reading');await guide.waitFor();
+  const actual=await page.evaluate(()=>{
+   const c=document.querySelector('#a0-content');const nodes=[...c.querySelectorAll('#a0-spinoza-author-index > summary,#a0-spinoza-author-map > summary,#a0-spinoza-corpus-registre > summary,#a0-spinoza-readings > [data-a0-np-dest]')];
+   const inventory={};for(const sel of ['[data-a1-spinoza-text]','[data-a1-spinoza-tie-paragraph]','[data-a1-spinoza-ethics-prop]','[data-a1-spinoza-ethics-ii-prop]','[data-a1-spinoza-ethics-iii-prop]','[data-a1-spinoza-ethics-iv-prop]','[data-a1-spinoza-ethics-v-prop]','[data-a1-spinoza-tp-article]','[data-a1-spinoza-letter]','[data-a1-spinoza-appendix-entry]','[data-a1-spinoza-synthesis-module]','[data-a1-spinoza-synthesis-chain]','[data-a1-spinoza-synthesis-tension]','[data-a1-spinoza-network-entry]'])inventory[sel]=c.querySelectorAll(sel).length;
+   return {menu:nodes.map(n=>n.textContent.trim()),toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,chapters:[...c.querySelectorAll('[data-sp-author-chapter]')].map(n=>n.querySelectorAll(':scope > .a0-course-body > p').length),inventory,history:c.querySelectorAll('[data-sp-author-preserved]').length,missing:[...c.querySelectorAll('[data-a0-jump]')].filter(n=>n.dataset.a0Jump.startsWith('a0-spinoza-')&&!document.getElementById(n.dataset.a0Jump)).map(n=>n.dataset.a0Jump)};
+  });
+  assert.deepEqual(actual.menu,['Sommaire de la lecture','Carte-mère de la pensée','Œuvres de Spinoza (9)','Spinoza et le problème de l’expression (1968) — Gilles Deleuze','Spinoza. Philosophie pratique (1981) — Gilles Deleuze']);
+  assert.equal(actual.toc,8);assert.deepEqual(actual.chapters,[4,4,4,4,4,4]);assert.ok(actual.history>=95);assert.deepEqual(actual.missing,[]);
+  assert.deepEqual(Object.values(actual.inventory),[9,110,36,49,59,73,42,211,85,6,6,10,6,31]);
+  const cmp=page.locator('#a0-spinoza-readings [data-a0-np-dest]');assert.equal(await cmp.count(),2);for(const l of await cmp.all())assert.ok(await l.isVisible());
+  const register=page.locator('#a0-spinoza-corpus-registre'),map=page.locator('#a0-spinoza-author-map');
+  assert.equal(await register.evaluate(d=>d.open),false);assert.equal(await map.evaluate(d=>d.open),false);
+  await map.locator(':scope > summary').click();assert.equal(await map.locator('tbody tr').count(),6);
+  await map.locator('[data-a0-jump="a0-spinoza-author-individu"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spinoza-author-individu');
+  const physical=page.locator('#a0-spinoza-author-individu [data-a0-jump^="a0-spinoza-source-"]').first();assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.hasAttribute('data-a1-spinoza-ethics-ii-physics'));
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  // Each original work remains an independent titled fold, without dropping any of its content.
+  await register.locator(':scope > summary').click();const books=register.locator('[data-a1-spinoza-text]');
+  for(const book of await books.all()){
+   if(!(await book.evaluate(d=>d.open)))await book.locator(':scope > summary').click();
+   assert.ok(await book.locator(':scope > .bodytext').isVisible());await book.locator(':scope > summary').click();
+  }
+  await register.locator(':scope > summary').click();
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'overflow '+JSON.stringify(w))}
+  // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
+  const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
+  await page.setViewportSize({width:390,height:844});
+  for(const id of ['a0-spinoza-expression-reading','a0-spinoza-pratique-reading']){
+   await cmp.filter({hasText:id.includes('expression')?'expression':'Philosophie pratique'}).click();await page.locator('#a0-dialog [data-a0-confirm-target="'+id+'"]').click();
+   await page.waitForFunction(id=>location.hash==='#/work-spinoza'&&document.activeElement?.id===id,id);
+   assert.equal(await page.locator('[data-a1-spinoza-expression]').count(),22);assert.equal(await page.locator('[data-a1-spinoza-pratique]').count(),6);
+   await page.locator('[data-a0-return]').click();await guide.waitFor();
+  }
+  assert.deepEqual(errors,[]);console.log(kind,'Spinoza : 8 entrées, 6 mouvements, 24 paragraphes, 9 textes, 2 commentaires, intégrité des 259 propositions / 211 articles / 85 lettres et retour vérifiés');
+  await context.close();
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exit(1)});

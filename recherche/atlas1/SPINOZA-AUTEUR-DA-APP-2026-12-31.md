@@ -1,0 +1,13 @@
+# Atlas 1 — Reprise du dossier auteur Spinoza (31 décembre 2026)
+
+Suite de l'[audit DA APP](SPINOZA-AUDIT-DA-APP-2026-12-31.md) ; asset lecteur 11.66.3. Ce passage concerne le dossier auteur, pas encore la relecture autonome des deux monographies.
+
+L'ancien affichage avait 106 entrées de sommaire. L'architecture proposée distingue huit entrées de sommaire (parcours, six mouvements et approfondissements). Dans le parcours, l'ordre est sommaire, carte-mère, registre des neuf textes, puis deux accès directs aux commentaires de Deleuze. Chaque œuvre originale reste dans le dossier auteur ; les deux liens pointent provisoirement vers deux ancres distinctes du dossier historique work-spinoza, sans créer artificiellement deux œuvres rénovées. Celui-ci conserve sa carte LOCK et tous ses anciens raccords.
+
+La lecture principale est rédigée en 24 paragraphes et six mouvements : ontologie ; connaissance ; individuation ; affects ; liberté ; institutions et religion. L'ordre est pédagogique et explicitement distinct de la démonstration géométrique de l'Éthique. Les six modules V10.150 restent présents (replacés comme compléments locaux), avec leurs questions corrigées ; les cartes, chaînes, sources et anciens nœuds sont conservés dans les approfondissements. Les liens depuis les chapitres ouvrent au besoin le registre des œuvres et la partie précise de l'Éthique ou un raccord historique (révélation de tous les ancêtres). Aucun auteur ni aucune œuvre n'est supprimé.
+
+Références : repères textuels des dossiers historiques, Éthique I–V (Appuhn 1913), TRE, Court traité, Traité théologico-politique, Traité politique, correspondance. Les exemples sont éditoriaux et les dépendances sont distinguées d'une preuve par exemple. Pas de nouvelle collation exhaustive des ouvrages.
+
+Contrôles prévus dans le workflow Atlas 1 accueil tactile : deux moteurs (Chromium/WebKit), six mouvements visibles, huit entrées, neuf dossiers ouverts, 110 paragraphes du TRE, 259 propositions de l'Éthique, 211 articles du TP, 85 lettres, six appendices, six modules, dix chaînes, six difficultés, trente et une destinations historiques, deux liens vers les commentaires, retour aux passages, ouverture des ancres historiques et affichages portrait/paysage. Les positions anciennes du dossier auteur, dont la disposition change, sont réinitialisées une fois ; les identifiants historiques sont conservés. Version de cache renouvelée pour rendre la correction accessible.
+
+Le Bergsonisme demeure le seul étalon validé ; la qualité éditoriale de cette reprise reste à évaluer par Jérémy. Prochain chantier : Spinoza et le problème de l'expression, confrontation au sommaire et aux textes accessibles, commentaire continu puis profondeur complémentaire.
