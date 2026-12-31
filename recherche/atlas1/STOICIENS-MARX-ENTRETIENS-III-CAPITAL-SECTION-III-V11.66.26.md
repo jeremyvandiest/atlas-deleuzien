@@ -2,7 +2,7 @@
 
 ## Corpus et méthode
 
-- Épictète, *Entretiens*, III, 1–26, traduction Victor Courdaveaux, Didier, 1862 : [texte](https://fr.wikisource.org/wiki/Entretiens_d%E2%80%99%C3%89pict%C3%A8te/Livre_III). Lecture en 14 mouvements, trois paragraphes par mouvement. Les trois domaines de formation commandent la progression ; la vocation cynique n’est pas assimilée à une prescription universelle.
+- Épictète, *Entretiens*, III, 1–26, traduction Victor Courdaveaux, Didier, 1862 : [texte](https://fr.wikisource.org/wiki/Les_Entretiens_d%E2%80%99%C3%89pict%C3%A8te). Lecture en 14 mouvements, trois paragraphes par mouvement. Les trois domaines de formation commandent la progression ; la vocation cynique n’est pas assimilée à une prescription universelle.
 - Marx, *Le Capital*, livre I, section III, chapitres VII–XI, traduction Joseph Roy : [texte](https://fr.wikisource.org/wiki/Le_Capital/Livre_I/Section_3). Lecture en 21 mouvements, comprenant les sept subdivisions du chapitre X. Distinction procès de travail, procès de valorisation, capital constant et variable, taux et masse, durée du travail et lutte collective. Dans la transcription en ligne du chapitre X.I, le rapport de trois heures à six heures est manifestement 1/2, non 3/4 ; la démonstration conserve le calcul correct, sans prétendre avoir vérifié l’image de l’édition imprimée.
 
 ## Intégration
