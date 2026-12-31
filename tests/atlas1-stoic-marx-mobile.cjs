@@ -8,8 +8,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   page.on('pageerror',e=>errors.push(e.message));
   const open=async id=>{const el=page.locator('#'+id);if(!await el.evaluate(n=>n.open))await el.locator(':scope > summary').click();return el};
   const go=async route=>{await page.goto(BASE+'#/'+route);await page.waitForFunction(r=>window.ATLAS1_V11&&document.querySelector('.a0-app')?.dataset.a0Route===r,route)};
-  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-stoiciens','stoic','entretiens',14,6,3],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',17,12,4]];
-  for(const [route,kind,book,count,terms,links] of cases){
+  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-stoiciens','stoic','entretiens',28,13,6,3],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',28,20,7,2]];
+  for(const [route,kind,book,count,terms,links,sources=1] of cases){
    await go(route);
    const id='a0-original-'+kind+'-'+book,el=page.locator('#'+id);
    assert.equal(await el.count(),1);
@@ -19,7 +19,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    assert.equal(await el.locator('[data-sm-unit] a,[data-sm-unit] button,[data-sm-unit] details').count(),0);
    assert.equal(await el.locator('#'+id+'-support [data-a0-context-regime]').count(),terms);
    assert.equal(await el.locator('#'+id+'-support [data-a0-np-dest]').count(),links);
-   assert.equal(await el.locator('#'+id+'-sources a[href^="https://"]').count(),1);
+   assert.equal(await el.locator('#'+id+'-sources a[href^="https://"]').count(),sources);
    assert.equal(await el.locator('#'+id+'-sources').evaluate(n=>n.open),false);
    const map=await open(id+'-map');
    assert.equal(await map.locator('tbody tr').count(),count);
@@ -43,7 +43,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await back.click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-original-stoic-manuel-i-ii"]').click();
   await page.waitForFunction(()=>document.querySelector('.a0-app')?.dataset.a0Route==='author-stoiciens'&&document.querySelector('#a0-original-stoic-manuel')?.open);
   assert.deepEqual(errors,[]);
-  console.log(kind,'Stoïciens / Marx : 4 entrées, 53 mouvements, 159 paragraphes, cartes et retour réciproque, portrait/paysage OK');
+  console.log(kind,'Stoïciens / Marx : 4 entrées, 78 mouvements, 234 paragraphes, cartes et retour réciproque, portrait/paysage OK');
   await ctx.close();
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
