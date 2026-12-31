@@ -21,7 +21,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await register.evaluate(d=>d.open),false);assert.equal(await map.evaluate(d=>d.open),false);
   await map.locator(':scope > summary').click();assert.equal(await map.locator('tbody tr').count(),6);
   await map.locator('[data-a0-jump="a0-spinoza-author-individu"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spinoza-author-individu');
-  const physical=page.locator('#a0-spinoza-author-individu [data-a0-jump^="a0-spinoza-source-"]').first();assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.hasAttribute('data-a1-spinoza-ethics-ii-physics'));
+  const physical=page.locator('#a0-spinoza-author-individu [data-a0-jump="a0-eth-ii-physique"]');assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.id==='a0-eth-ii-physique');assert.ok(await page.locator('#a0-eth-ii-physique [data-eth-ii-prose]').isVisible());
   await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   // Each original work remains an independent titled fold, without dropping any of its content.
   await register.locator(':scope > summary').click();const books=register.locator('[data-a1-spinoza-text]');
