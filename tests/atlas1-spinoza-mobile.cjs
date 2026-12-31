@@ -126,6 +126,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-pp-local-return]').count(),16);
   console.log(kind,'1663 : 25 mouvements, 75 paragraphes, 8 tableaux, 93 occurrences contextualisées, 60 propositions et 18 chapitres préservés, 16 raccords locaux et 6 externes');
 
+  // The theologico-political treatise: distinct reading, archive, marginal notes and local returns.
+  await page.locator('[data-ttp-author-link]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ttp-reading');
+  const ttp=page.locator('#a0-ttp-reading'),ttpArchive=page.locator('#a0-ttp-references');
+  assert.equal(await ttpArchive.evaluate(n=>n.open),false);assert.equal(await ttp.locator('[data-ttp-read-unit]').count(),21);assert.equal(await ttp.locator('[data-ttp-prose] > p').count(),63);assert.equal(await ttp.locator('table').count(),6);
+  assert.equal(await ttp.locator('[data-a0-context-regime="Traité théologico-politique — Spinoza"]').count(),87);assert.equal(await ttp.locator('[data-a0-np-dest]').count(),7);
+  assert.equal(await ttpArchive.locator('[data-a1-spinoza-ttp-unit]').count(),21);assert.equal(await ttpArchive.locator('[data-a1-spinoza-ttp-lab]').count(),24);
+  assert.deepEqual(await ttp.locator('[data-ttp-note]').evaluateAll(nodes=>nodes.map(n=>Number(n.dataset.ttpNote))),Array.from({length:35},(_,i)=>i+1));
+  assert.equal(await page.locator('[data-ttp-local-return]').count(),13);assert.equal(await page.locator('[data-ttp-note-return]').count(),2);
+  const ttpMap=ttp.locator('#a0-ttp-map');await ttpMap.locator(':scope > summary').click();assert.equal(await ttpMap.locator('tbody tr').count(),21);
+  await ttpMap.locator('[data-a0-jump="a0-ttp-methode"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ttp-methode');
+  const ttpRefs=ttp.locator('#a0-ttp-methode-refs');await ttpRefs.locator(':scope > summary').click();await ttpRefs.locator('[data-a0-jump="a0-ttp-source-7"]').click();
+  await page.waitForFunction(()=>document.querySelector('#a0-ttp-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-ttp-unit')==='7');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ttp-references').open);
+  await ttpRefs.locator('[data-a0-jump="a0-ttp-note-8"]').click();await page.waitForFunction(()=>document.querySelector('#a0-ttp-notes').open&&document.activeElement?.id==='a0-ttp-note-8');
+  assert.ok(await ttp.locator('#a0-ttp-note-8 [data-a0-jump="a0-ttp-methode"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ttp-notes').open);
+  await ttp.locator('#a0-ttp-droit [data-a0-jump="a0-spinoza-tp-II-3"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spinoza-tp-II-3');
+  assert.ok(await page.locator('#a0-spinoza-tp-II-3 [data-a0-jump="a0-ttp-droit"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-6').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'TTP overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  console.log(kind,'TTP : 21 mouvements, 63 paragraphes, 6 tableaux, 87 occurrences, 35 notes et 24 ateliers historiques préservés, 13 raccords locaux, 2 raccords notes, 7 externes');
+
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
