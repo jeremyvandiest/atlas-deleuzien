@@ -221,6 +221,28 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   console.log(kind,'Grammar and documents: 33 chapters, 9 grammar movements, 6 documentary readings, 45 paragraphs, 7 tables, 55 contextual term occurrences, 19 local and 4 remote reciprocal links');
   
+  const finalMap=page.locator('#a0-spinoza-author-map');
+  if(!await finalMap.evaluate(n=>n.open))await finalMap.locator(':scope > summary').click();
+  await finalMap.locator('[data-sp-final-entry] button').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-sp-final-reading');
+  const finalReading=page.locator('#a0-sp-final-reading');
+  assert.equal(await finalReading.locator('[data-sp-final-problem]').count(),8);
+  assert.equal(await finalReading.locator('[data-sp-final-prose] > p').count(),16);
+  assert.equal(await finalReading.locator('[data-a0-context-regime]').count(),23);
+  await finalReading.locator('table [data-a0-jump="a0-sp-final-desir"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-sp-final-desir');
+  await finalReading.locator('#a0-sp-final-desir [data-sp-final-links] [data-a0-jump="a0-eth-iii-conatus"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iii-conatus');
+  assert.ok(await page.locator('#a0-eth-iii-conatus [data-sp-final-local-return="desir"] button').isVisible());
+  await page.locator('[data-a0-return]').click();
+  await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Concordance overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
+  await page.waitForFunction(()=>!document.querySelector('#a0-sp-final-reading').open);
+  if(await finalMap.evaluate(n=>n.open))await finalMap.locator(':scope > summary').click();
+  console.log(kind,'Spinoza concordance: 8 problems, 16 paragraphs, 1 table, 23 contextual terms and local return');
+
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
