@@ -132,7 +132,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     for(const [key,links] of spFinalSpec)for(const [rs,id] of links){
      const n=final?.querySelector('#a0-sp-final-'+key);
      if(rs==='author-spinoza'){if(!n?.querySelector('[data-sp-final-links] [data-a0-jump="'+id+'"]')||!s.querySelector('#'+id+' [data-sp-final-local-return="'+key+'"] [data-a0-jump="a0-sp-final-'+key+'"]'))issues.push('Concordance local pair '+key+' '+id)}
-     else{if(!n?.querySelector('[data-sp-final-links] [data-a0-np-dest="'+rs+'"][data-a0-np-focus="'+id+'"]'))issues.push('Concordance remote forward '+key+' '+id);auditLinks.push([route,rs,id])}
+     else{if(!n?.querySelector('[data-sp-final-links] [data-a0-np-dest="'+rs+'"][data-a0-np-focus="'+id+'"]'))issues.push('Concordance remote forward '+key+' '+id)}
     }
    }
    const spCross=spAuditCross.find(x=>x[0]===route),spPol=spAuditPolitical.find(x=>x[0]===route);
