@@ -15553,6 +15553,181 @@ function installEthiqueV(c,r){
  for(const [id,key,label] of ethVLocal){const target=root.querySelector('#'+id);if(target)target.insertAdjacentHTML('beforeend','<div class="a0-index-list">'+jump('Éthique V · '+ethVCourse.find(u=>u.key===key).title,'a0-eth-v-'+key)+'</div>')}
 }
 
+// Consolidation DA APP : pointage des confrontations historiques, sans nouvelles pages.
+const spAuditCross=[
+ ['route-being-immanence','i-production','ex','xi'],
+ ['route-subject','ii-esprit','ex','xii'],
+ ['route-image-thought','v-connaissance','ex','xvii'],
+ ['route-time','v-eternite','ex','xix'],
+ ['route-law','iv-commun','', ''],
+ ['interlude-emp-rat','ii-communes','ex','xvii'],
+ ['interlude-prag','iv-commun','pr','6'],
+ ['route-difference','i-distinction','ex','ii'],
+ ['work-mp','v-aptitudes','pr','6'],
+ ['work-ao','iii-imitation','pr','2'],
+ ['transversal-anti-judgment','iv-preface','pr','2'],
+ ['route-transc-genesis','i-production','ex','xi'],
+ ['route-sense-event','iii-primitifs','ex','xiv'],
+ ['interlude-phenom','ii-esprit','ex','vi'],
+ ['interlude-struct','ii-composition','ex','xiii'],
+ ['interlude-psy','iii-conatus','pr','2'],
+ ['interlude-french-theory','i-production','ex','xi'],
+ ['interlude-analytic','ii-premisses','ex','viii'],
+ ['work-dr','i-distinction','ex','xi'],
+ ['work-qlp','i-production','ex','xi'],
+ ['work-cc','iv-joie','pr','2'],
+ ['author-descartes','ii-ordre','ex','vi'],
+ ['author-leibniz','i-distinction','ex','ii'],
+ ['author-scot','i-distinction','ex','iii'],
+ ['author-nietzsche','iii-activite','pr','2']
+];
+const spAuditPolitical=[
+ ['route-law','II.13'],
+ ['route-being-immanence','II.3'],
+ ['route-subject','II.9'],
+ ['route-capital-control','VI.5'],
+ ['route-history-becoming','V.7'],
+ ['interlude-emp-rat','II.13'],
+ ['interlude-prag','I.6'],
+ ['author-hume','II.13'],
+ ['work-es','II.12'],
+ ['author-foucault','III.8'],
+ ['work-foucault','III.2'],
+ ['work-ao','V.4'],
+ ['work-mp','II.13']
+];
+const spAuditTerms=[
+ ['Immanence','i-production','ex','xi','Immanence','I'],
+ ['Mode fini','i-finis','ex','xii','Mode','I'],
+ ['Parallélisme','ii-ordre','ex','vi','Parallélisme','II'],
+ ['Puissance','i-puissance','ex','v','Puissance','I'],
+ ['Conatus','iii-conatus','ex','xiv','Conatus','III'],
+ ['Désir','iii-conatus','pr','4','Désir','III'],
+ ['Affection','ii-imagination','ex','xiv','Affection','II'],
+ ['Affect','iii-premisses','ex','xiv','Affect','III'],
+ ['Passion / action','iii-activite','pr','4','Passion','III'],
+ ['Joie / tristesse','iii-primitifs','pr','2','Joie','III'],
+ ['Bon / mauvais','iv-preface','pr','2','Bien','IV'],
+ ['Notion commune','ii-communes','ex','xvii','Notions communes','II'],
+ ['Genres de connaissance','ii-genres','ex','xix','Genres de connaissance','II'],
+ ['Troisième genre','v-science','ex','xix','Troisième genre de connaissance','V'],
+ ['Éternité','v-eternite','ex','xix','Éternité','V'],
+ ['Béatitude','v-beatitude','ex','xix','Béatitude','V'],
+ ['Pouvoir d’être affecté','v-aptitudes','pr','6','Aptitude corporelle','V'],
+ ['Éthologie','v-aptitudes','pr','6','Aptitude corporelle','V']
+];
+const spAuditAuthorTerms={
+ ontologie:[['Substance','I'],['Attribut','I'],['Mode','I'],['Immanence','I'],['Nécessité','I']],
+ connaissance:[['Parallélisme','II'],['Imagination','II'],['Idée adéquate','II'],['Notions communes','II'],['Genres de connaissance','II']],
+ individu:[['Individu','II'],['Rapport de mouvement et de repos','IV'],['Conatus','III'],['Aptitude corporelle','IV']],
+ affects:[['Affection','III'],['Affect','III'],['Conatus','III'],['Désir','III'],['Joie','III'],['Tristesse','III'],['Passion','III'],['Action','III']],
+ liberte:[['Nécessité','V'],['Liberté finie','V'],['Notion commune','V'],['Troisième genre de connaissance','V'],['Éternité','V'],['Béatitude','V']],
+ politique:[['Droit naturel','IV'],['Droit civil','IV'],['Cité','IV'],['Concorde','IV'],['Multitude','TP'],['Souveraineté','TP'],['Liberté de philosopher','TTP']]
+};
+const spAuditLead=[
+ [0,'Le Traité de l’amendement de l’intellect ouvre la recherche philosophique par le problème du vrai bien et d’une méthode de connaissance. Ses quatre modes de perception ne se superposent pas simplement aux trois genres de l’Éthique. Le livre demeure inachevé ; la relecture de Deleuze distingue la progression de la méthode et les hésitations du texte.','a0-eth-ii-genres','Comparer les genres de l’Éthique','pr','5'],
+ [1,'Le Court traité appartient à une phase de formation de la pensée. Ses dialogues, ses arguments sur Dieu et sa théorie de la vie affective doivent être lus dans leur ordre propre : les formulations de l’Éthique ne sont pas toutes déjà constituées.','a0-eth-i-distinction','Comparer le Dieu de l’Éthique','pr','5'],
+ [2,'Les Principes exposent la philosophie de Descartes dans un ordre géométrique : l’usage d’une démonstration par Spinoza ne suffit pas à lui attribuer personnellement ce qui est démontré. L’ouvrage est à lire avec la préface de Meyer et le statut du discours cartésien.','a0-eth-v-preface','Comparer la critique de Descartes','ex','viii'],
+ [3,'Les Pensées métaphysiques accompagnent les Principes mais ne se confondent pas avec leur enchaînement. Les distinctions d’être, de nécessité, de durée et d’attributs divins doivent être rapportées aux tensions entre le cadre cartésien exposé et la philosophie que Spinoza élabore.','a0-eth-i-necessite','Comparer nécessité et causalité dans l’Éthique','ex','i'],
+ [4,'Le Traité théologico-politique articule une théorie de la prophétie et une méthode d’interprétation de l’Écriture à la distinction entre foi et philosophie, puis à la question de la liberté de penser. L’obéissance morale ne se confond pas avec la connaissance adéquate ni la béatitude.','a0-spinoza-author-politique','Revenir au problème de la liberté collective','pr','2'],
+ [5,'La lecture continue suit les cinq parties de l’Éthique et renvoie aux 259 propositions annotées. L’ordre de démonstration ne se confond ni avec la synthèse pédagogique du dossier auteur ni avec l’interprétation de l’expression élaborée par Deleuze.','a0-ethique-part-map','Suivre la carte des cinq parties','ex','intro'],
+ [6,'Le Traité politique reprend des principes de droit et de puissance déjà posés, mais examine l’organisation effective des institutions. L’accord rationnel de l’Éthique IV ne suffit pas à instituer une cité entre humains passionnels ; le texte inachevé sur la démocratie ne doit pas être complété.','a0-eth-iv-commun','Comparer accord rationnel et cité','', ''],
+ [7,'Les lettres constituent une série d’échanges et d’objections, non un traité homogène. La chronologie, les interlocuteurs et la formulation propre à chaque lettre comptent. Les lettres à Blyenbergh soulèvent notamment la difficulté du mal, de l’acte positif et des rapports détruits ; leur lecture doit être distinguée de celle que Deleuze en construit.','a0-eth-iv-preface','Comparer le bien et le mal dans l’Éthique','pr','3'],
+ [8,'Le précis de grammaire relève d’une enquête linguistique et reste traité par notice contextualisée. La méthode d’examen de l’Écriture du Traité théologico-politique éclaire l’enjeu de la connaissance des langues sans réduire toute la grammaire à un argument politique. Les six appendices documentaires sont distincts des œuvres de Spinoza.','a0-spinoza-original-4','Rapprocher le Traité théologico-politique','', '']
+];
+const spAuditTTP='Traité théologico-politique — Spinoza';
+GLOSS_CONTEXT_AUTHORS[spAuditTTP]='Spinoza';
+if(!GLOSS['Liberté de philosopher'])GLOSS['Liberté de philosopher']={hook:'Liberté de penser et de discuter sous des lois communes.',definition:'Distinction entre jugement intellectuel et obéissance civique, défendue par Spinoza dans le TTP.',sources:'TTP XX, Saisset 1861',steps:[],connections:[]};
+(GLOSS_CONTEXTS['Liberté de philosopher'] ||= {})[spAuditTTP]={hook:'Liberté de penser et de discuter sous des lois communes.',definition:'La puissance publique ne peut commander absolument aux jugements ; l’expression libre est distinguée de l’acte qui contredit l’ordre civil. La liberté de philosopher ne se réduit ni au droit naturel comme puissance ni à la béatitude.',sources:'Spinoza, Traité théologico-politique, préface, chap. XVI, XIX–XX, Saisset 1861.'};
+const spAuditRoute=(type)=>type==='ex'?'work-spinoza-expression':'work-spinoza-pratique';
+const spAuditFocus=(type,k)=>type==='ex'?'a0-sp-ex-'+k:'a0-sp-pr-section-'+k;
+const spAuditLabel=(type)=>type==='ex'?'Deleuze · Expression':'Deleuze · Philosophie pratique';
+const spAuditCrossId=r=>'a0-spinoza-cross-'+r;
+const spAuditPolId=r=>'a0-spinoza-pol-'+r;
+const spAuditNetworkId=r=>'a0-spinoza-network-'+r;
+const spAuditTPId=n=>'a0-spinoza-tp-'+n.replace('.','-');
+function installSpinozaAudit(c,r){
+ const jump=(label,id)=>button(label,'data-a0-jump="'+e(id)+'"','a0-index-question');
+ const relation=(label,route,focus,note)=>npRelated(label,route,focus,note);
+ const setRemote=(b,route,focus,label,note)=>{if(!b)return;b.removeAttribute('onclick');b.dataset.a0NpDest=route;b.dataset.a0NpFocus=focus;b.dataset.a0NpSummary=note;if(label)b.textContent=label};
+ const cross=spAuditCross.find(x=>x[0]===r),pol=spAuditPolitical.find(x=>x[0]===r);
+ if(cross){
+  const n=c.querySelector('[data-a1-spinoza-cross-page="'+r+'"]');
+  if(n){
+   const b=n.querySelector(':scope > .bodytext')||n;
+   // Do not change any original section identifier; add the stable focus to its prose.
+   if(!b.id)b.id=spAuditCrossId(r);
+   const originals=[...n.querySelectorAll('button')].find(x=>text(x)==='Spinoza · textes originaux');
+   const del=[...n.querySelectorAll('button')].find(x=>text(x)==='Deleuze · deux commentaires');
+   setRemote(originals,'author-spinoza','a0-eth-'+cross[1],'Lire le passage de l’Éthique','Retour au passage argumentatif auquel se rapporte cette comparaison.');
+   if(cross[2])setRemote(del,spAuditRoute(cross[2]),spAuditFocus(cross[2],cross[3]),spAuditLabel(cross[2])+' · lecture correspondante','Accès à la lecture autonome ; le rapprochement ne constitue pas une filiation.');
+   else setRemote(del,'author-spinoza','a0-spinoza-original-4','Lire le Traité théologico-politique','Distinct de la jurisprudence deleuzienne.');
+   n.insertAdjacentHTML('beforeend','<div class="a0-index-list">'+relation('Revenir au réseau de Spinoza','author-spinoza',spAuditNetworkId(r),'Retrouver ce raccord parmi les autres comparaisons.')+'</div>');
+  }
+ }
+ if(pol){
+  const n=c.querySelector('[data-a1-tp-cross="'+r+'"]');
+  if(n){
+   const b=n.querySelector(':scope > .bodytext')||n;if(!b.id)b.id=spAuditPolId(r);
+   setRemote([...n.querySelectorAll('button')].find(x=>text(x)==='Spinoza · corpus original'),'author-spinoza',spAuditTPId(pol[1]),'Lire le Traité politique · '+pol[1],'Ouvrir le repère annoté de l’article auquel renvoie la comparaison.');
+   setRemote([...n.querySelectorAll('button')].find(x=>text(x)==='Deleuze · commentaires de Spinoza'),'author-spinoza','a0-spinoza-author-politique','Comprendre le problème politique','Revenir au mouvement auteur qui distingue Éthique, TTP et TP.');
+   n.insertAdjacentHTML('beforeend','<div class="a0-index-list">'+relation('Revenir au réseau de Spinoza','author-spinoza',spAuditNetworkId(r),'Retrouver ce raccord parmi les autres comparaisons.')+'</div>');
+  }
+ }
+ if(r!=='author-spinoza'&&r!=='work-spinoza')return;
+ if(r==='author-spinoza'){
+  // Relier le réseau historique (31 destinations) aux panneaux précis de 25 confrontations et 13 rapprochements politiques.
+  for(const n of c.querySelectorAll('[data-a1-spinoza-network="author-spinoza"] [data-a1-spinoza-network-entry]')){
+   const route=n.dataset.a1SpinozaNetworkEntry,cr=spAuditCross.find(a=>a[0]===route),po=spAuditPolitical.find(a=>a[0]===route);if(!cr&&!po)continue;
+   n.id=n.id||spAuditNetworkId(route);
+   const b=n.querySelector('[data-a1-spinoza-network-target]');if(!b)continue;
+   // Preserve the label and historical marker of the existing entry.
+   setRemote(b,route,cr?spAuditCrossId(route):spAuditPolId(route),null,'Ouvrir directement la confrontation, sans chercher dans tout le dossier.');
+   b.setAttribute('data-sp-audit-network-link',cr?'cross':'political');
+   if(cr&&po)n.insertAdjacentHTML('beforeend',' <span data-sp-audit-network-extra>'+relation('Raccord politique',route,spAuditPolId(route),'Voir aussi le rapprochement institutionnel distinct.')+'</span>');
+  }
+  for(const [,article] of spAuditPolitical){const item=c.querySelector('[data-a1-spinoza-tp-article="'+article+'"]');if(item&&!item.id)item.id=spAuditTPId(article)}
+  // Main guide should consistently open the continuous readings, not exclusively the historical apparatus.
+  const retarget={
+   'Lire l’Éthique':'a0-ethique-part-map',
+   'Lire l’Éthique II':'a0-eth-ii-reading',
+   'Lire la physique des individus dans l’Éthique':'a0-eth-ii-physique',
+   'Lire l’Éthique III':'a0-eth-iii-reading',
+   'Lire l’Éthique IV':'a0-eth-iv-reading',
+   'Lire l’Éthique V':'a0-eth-v-reading'
+  };
+  for(const b of c.querySelectorAll('[data-sp-author-chapter] [data-a0-jump]'))if(retarget[text(b)]){b.dataset.a0Jump=retarget[text(b)];b.dataset.spAuditRetarget=''}
+  for(const [key,terms] of Object.entries(spAuditAuthorTerms)){
+   const sec=c.querySelector('#a0-spinoza-author-'+key);if(!sec)continue;
+   const old=sec.querySelector(':scope > .a0-gloss-terms');if(old)old.outerHTML=tgTerms(terms.map(([name,part])=>[name,part==='TP'?'Traité politique — Spinoza':part==='TTP'?spAuditTTP:'Éthique '+part+' — Spinoza']));
+  }
+  // Improve the source register where it already lives, not as a duplicated catalogue.
+  for(const [i,note,id,label,type,key] of spAuditLead){
+   const book=c.querySelector('#a0-spinoza-original-'+i),body=book?.querySelector(':scope > .bodytext');if(!body)continue;
+   const insertion=document.createElement('div');insertion.className='bodytext a0-course-body';insertion.setAttribute('data-sp-audit-source-bridge',i);
+   insertion.innerHTML='<p>'+e(note)+'</p><div class="a0-index-list">'+jump(label,id)+(type?relation(spAuditLabel(type)+' · lecture correspondante',spAuditRoute(type),spAuditFocus(type,key),'Le commentaire de Deleuze ne se confond pas avec l’ouvrage de Spinoza.'):'')+'</div>';
+   const before=[...body.children].find(x=>!x.matches('p'));
+   if(before)before.before(insertion);else body.append(insertion);
+  }
+  // Existing corpus footer led to the legacy dossier instead of the two autonomous works.
+  const footer=[...c.querySelectorAll('#a1-spinoza-corpus button')].find(x=>text(x)==='Revenir aux deux commentaires de Deleuze');
+  if(footer){footer.removeAttribute('onclick');footer.dataset.a0Jump='a0-spinoza-readings';footer.textContent='Revenir aux deux lectures de Deleuze'}
+  const status=c.querySelector('#a0-spinoza-original-5 > .bodytext > .a0-source-ref');
+  if(status)status.textContent='Lecture continue des cinq parties ; 259 propositions annotées, appareil historique conservé.';
+  const words=c.querySelector('#a1-spinoza-corpus > .bodytext');if(words){const p=[...words.querySelectorAll(':scope > p')].find(x=>text(x).startsWith('Mode d’emploi.'));if(p)p.innerHTML='<b>Mode d’emploi.</b> Chaque texte conserve son étude et ses repères d’édition. Les lectures anciennes, approfondissements et notices documentaires ne constituent pas tous une nouvelle collation ni une nouvelle rédaction DA APP.'}
+ }
+ // Preserve the eighteen conceptual comparisons and improve their local references in the original panel.
+ const panel=c.querySelector('[data-a1-spinoza-cross-panel]');
+ if(panel)for(const [name,src,type,key,term,part] of spAuditTerms){
+  const n=[...panel.querySelectorAll('[data-a1-spinoza-cross-term]')].find(x=>x.dataset.a1SpinozaCrossTerm===name);if(!n)continue;
+  const body=n.querySelector(':scope > .bodytext');if(!body)continue;
+  const b=[...body.querySelectorAll('button')].find(x=>text(x)==='Consulter la notion');
+  const original='a0-eth-'+src;
+  body.insertAdjacentHTML('beforeend','<div data-sp-audit-term-links class="a0-index-list">'+(r==='author-spinoza'?jump('Spinoza · démonstration',original):relation('Spinoza · démonstration','author-spinoza',original,'Ouvrir le texte original étudié.'))+relation(spAuditLabel(type)+' · commentaire',spAuditRoute(type),spAuditFocus(type,key),'Étudier l’interprétation et ses déplacements propres.')+'</div>'+tgTerms([[term,'Éthique '+part+' — Spinoza']]));
+  if(b){const regime=name==='Éthologie'?'Spinoza. Philosophie pratique':'Éthique — Spinoza';if(getConceptRecord(name).regimes[regime]){b.removeAttribute('onclick');b.dataset.a0LocalTerm=name;b.dataset.a0ContextRegime=regime;b.textContent='Comparer les régimes de la notion'}}
+ }
+}
+
 function decorateReader(r){
  const c=main();if(!c)return;
  const hero=c.querySelector(':scope > .page-intro,:scope > .work-hero,:scope > .author-hero,:scope > .concept-hero');
@@ -15563,7 +15738,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
