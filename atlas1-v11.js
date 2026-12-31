@@ -14028,6 +14028,15 @@ function spExSource(){
  return shell(intro+opening+sections+sources,{title:'Spinoza et le problème de l’expression',sub:'Gilles Deleuze · 1968'});
 }
 function installSpinozaExpressionLinks(c,r){
+ if(r===spExRoute){
+  // The generic renderer appends a concepts list. Keep it available in the reference section,
+  // rather than adding a ninth main heading or a second glossary in the reading.
+  const concepts=c.querySelector(':scope > .work-concepts'),sources=c.querySelector('#a0-sp-ex-sources');
+  if(concepts&&sources){const fold=document.createElement('details');fold.id='a0-sp-ex-concepts';fold.className='a0-inline-chapter';fold.innerHTML='<summary>Concepts transversaux de l’œuvre</summary>';concepts.removeAttribute('data-a0-section');fold.append(concepts);sources.append(fold)}
+  // Avoid nested glossary buttons in headings and disclosure summaries.
+  c.querySelectorAll('summary .auto-term-link,h2 .auto-term-link,h3 .auto-term-link,h4 .auto-term-link').forEach(n=>n.replaceWith(document.createTextNode(n.textContent)));
+  setToc();return;
+ }
  if(r==='work-spinoza'){
   const legacy=[...c.querySelectorAll('#a1-spinoza-deleuze [data-a1-spinoza-expression]')];
   for(const [i,n] of legacy.entries()){const u=spExUnits[i];if(!u)continue;n.id='a0-sp-ex-legacy-'+u[0];n.insertAdjacentHTML('beforeend',npRelated('Lire le chapitre dans le dossier autonome',spExRoute,spExId(u[0]),u[4]));}
