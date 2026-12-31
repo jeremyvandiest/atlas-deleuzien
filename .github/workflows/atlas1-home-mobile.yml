@@ -6,6 +6,7 @@ on:
       - 'atlas1-v11.*'
       - 'tests/atlas1-home-mobile.cjs'
       - 'tests/atlas1-spinoza-mobile.cjs'
+      - 'tests/atlas1-stoic-marx-mobile.cjs'
       - '.github/workflows/atlas1-home-mobile.yml'
   workflow_dispatch:
 permissions:
@@ -33,5 +34,6 @@ jobs:
           python3 -m http.server 8000 --bind 127.0.0.1 >/tmp/atlas-home-http.log 2>&1 &
           trap 'kill $!' EXIT
           for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          node tests/atlas1-stoic-marx-mobile.cjs
           node tests/atlas1-spinoza-mobile.cjs
           node tests/atlas1-home-mobile.cjs

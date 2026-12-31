@@ -652,3 +652,15 @@
 #a0-content[data-sp-clean] #a0-spinoza-corpus-registre details>summary::after{content:"+";position:absolute;right:.45rem;top:50%;transform:translateY(-50%);font-size:1.35rem;font-weight:400;color:var(--a0-gold,#90723a)}
 #a0-content[data-sp-clean] #a0-spinoza-corpus-registre details[open]>summary::after{content:"−"}
 #a0-content[data-sp-clean] .sp-original-question-title{font:inherit;font-weight:600;line-height:1.5;margin:.65rem 0}
+
+/* V11.66.23 : textes originaux des Stoïciens et de Marx, lecture continue. */
+#a0-content .sm-library details.a0-inline-chapter > summary{list-style:none;padding-inline-end:2.1rem;position:relative}
+#a0-content .sm-library details.a0-inline-chapter > summary::-webkit-details-marker{display:none}
+#a0-content .sm-library details.a0-inline-chapter > summary::marker{content:""}
+#a0-content .sm-library details.a0-inline-chapter > summary::before{content:none!important}
+#a0-content .sm-library details.a0-inline-chapter > summary::after{content:"+";position:absolute;right:.45rem;top:50%;transform:translateY(-50%);font-size:1.35rem;font-weight:400;color:var(--a0-gold,#90723a)}
+#a0-content .sm-library details.a0-inline-chapter[open] > summary::after{content:"−"}
+#a0-content .sm-library .sm-unit{padding:1rem 0;scroll-margin-top:98px}
+#a0-content .sm-library .sm-unit + .sm-unit{border-top:1px solid rgba(139,113,63,.18)}
+#a0-content .sm-library .sm-unit > h4{font-family:Georgia,serif;font-size:clamp(1.13rem,2.1vw,1.4rem);line-height:1.3;margin:0 0 .45rem}
+#a0-content .sm-library .sm-original-book > summary{font-weight:600;overflow-wrap:anywhere}
