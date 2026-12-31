@@ -169,6 +169,26 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   console.log(kind,'TP : 38 mouvements, 114 paragraphes, 8 tableaux, 152 occurrences, 211 articles, 33 chaînes et 32 ateliers préservés, 20 raccords locaux, 10 externes');
 
+  // The correspondence: all letters retain direct access and return links, including earlier anchors.
+  await page.locator('[data-spl-author-link]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spl-reading');
+  const spl=page.locator('#a0-spl-reading'),splArchive=page.locator('#a0-spl-references');
+  assert.equal(await splArchive.evaluate(n=>n.open),false);assert.equal(await spl.locator('[data-spl-unit]').count(),39);assert.equal(await spl.locator('[data-spl-prose] > p').count(),117);assert.equal(await spl.locator('table').count(),9);
+  assert.equal(await spl.locator('[data-a0-context-regime="Correspondance — Spinoza"]').count(),184);assert.equal(await spl.locator('[data-a0-np-dest]').count(),10);
+  assert.equal(await splArchive.locator('[data-a1-spinoza-letter]').count(),85);assert.equal(await splArchive.locator('[data-a1-spinoza-letter-lab]').count(),29);assert.equal(await splArchive.locator('[data-a1-spinoza-letter-chain]').count(),29);assert.equal(await splArchive.locator('[data-spl-source-return]').count(),85);
+  assert.equal(await page.locator('[data-spl-local-return]').count(),29);
+  const splMap=spl.locator('#a0-spl-map');await splMap.locator(':scope > summary').click();assert.equal(await splMap.locator('tbody tr').count(),7);
+  await splMap.locator('[data-a0-jump="a0-spl-substance"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spl-substance');
+  const splRefs=spl.locator('#a0-spl-substance-refs');await splRefs.locator(':scope > summary').click();
+  await splRefs.locator('[data-a0-jump="a0-spl-letter-2"]').click();await page.waitForFunction(()=>document.querySelector('#a0-spl-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-letter')==='2');
+  assert.ok(await splArchive.locator('#a0-spl-letter-2 [data-spl-source-return] [data-a0-jump="a0-spl-substance"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spl-references').open);
+  await spl.locator('#a0-spl-substance [data-a0-jump="a0-eth-i-premisses"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-i-premisses');
+  assert.ok(await page.locator('#a0-eth-i-premisses [data-spl-local-return] [data-a0-jump="a0-spl-substance"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-5').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Letters overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  console.log(kind,'Letters: 39 moments, 117 paragraphs, 9 tables, 184 term occurrences, 85 letters, 29 chains and 29 historical questions preserved, 29 local and 10 external reciprocal links');
+
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
