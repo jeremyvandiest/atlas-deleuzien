@@ -72,7 +72,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.waitForFunction(()=>location.hash==='#/work-spinoza'&&document.activeElement?.id==='a0-sp-pr-legacy-3');
   assert.equal(await page.locator('[data-a1-spinoza-pratique]').count(),6);assert.equal(await page.locator('[data-a1-spinoza-pratique] [data-a0-np-dest="work-spinoza-pratique"]').count(),6);
   await page.locator('[data-a0-return]').click();await practical.waitFor();await page.locator('[data-a0-return]').click();await guide.waitFor();
-  await page.goto(BASE+'#/works');const ppCatalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-pratique"]');assert.equal(await ppCatalogue.count(),1);await ppCatalogue.click();await practical.waitFor();
+  await page.goto(BASE+'#/works');const ppCatalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-pratique"]');await ppCatalogue.waitFor({state:'visible'});assert.equal(await ppCatalogue.count(),1);await ppCatalogue.click();await practical.waitFor();
   const ppLinks=await page.locator('#a0-content [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
   const ppInvalid=await page.evaluate(links=>{
    const original=location.hash;const miss=[];
@@ -81,7 +81,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   },ppLinks);assert.deepEqual(ppInvalid,[]);
   console.log(kind,'Philosophie pratique : 28 unités, 84 paragraphes, 10 tableaux, 59 notions contextualisées, 10 questions corrigées et '+ppLinks.length+' liens vérifiés');
   // Catalogue entry is unique. Check all chapter-to-source destinations exist, including old and reciprocal links.
-  await page.goto(BASE+'#/works');const catalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-expression"]');assert.equal(await catalogue.count(),1);
+  await page.goto(BASE+'#/works');const catalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-expression"]');await catalogue.waitFor({state:'visible'});assert.equal(await catalogue.count(),1);
   await catalogue.click();await expression.waitFor();
   const links=await page.locator('[data-sp-ex-unit] [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
   const valid=await page.evaluate(links=>{
