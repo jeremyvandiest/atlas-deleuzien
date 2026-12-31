@@ -29,7 +29,11 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
     await tile.tap({position:{x:box.width-6,y:box.height-6}});
     await page.waitForFunction(r=>location.hash==='#/'+r&&document.querySelector('.a0-app')?.dataset.a0Route===r,route);
     assert.equal(await page.locator('.a0-active-title').innerText(),title);
-    if(route==='works')assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-bergson"]').count(),1);
+    if(route==='works'){
+      assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-bergson"]').count(),1);
+      assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza"]').count(),0);
+      for(const path of ['work-spinoza-expression','work-spinoza-pratique'])assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+path+'"]').count(),1);
+    }
    }
    assert.deepEqual(errors,[]);
    console.log(kind,viewport.width+'×'+viewport.height,'6/6 liens verticaux tactiles, pleine hauteur sans défilement');
@@ -70,7 +74,7 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
   assert.equal(menu.ordered,true);
   assert.deepEqual(menu.labels,['Sommaire de la lecture','Carte-mère de la pensée','Œuvres de Nietzsche (13)','Nietzsche et la philosophie (1962) — Gilles Deleuze','Nietzsche et le cercle vicieux (1969) — Pierre Klossowski','Cahiers de Royaumont : Nietzsche (1967)']);
   assert.equal(menu.duplicate,1);
-  assert.equal(menu.reader,'./atlas1-v11.js?v=11.66.19');
+  assert.equal(menu.reader,'./atlas1-v11.js?v=11.66.20');
   for(const id of ['work-nietzsche','work-klossowski','work-royaumont']){
    await page.goto(BASE+'#/author-nietzsche');
    const reading=readings.locator('[data-a0-np-dest="'+id+'"]');

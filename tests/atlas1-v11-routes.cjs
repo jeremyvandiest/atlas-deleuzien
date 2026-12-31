@@ -148,6 +148,21 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     for(const [key,terms] of Object.entries(spAuditAuthorTerms)){const part=s.querySelector('#a0-spinoza-author-'+key);if(part?.querySelectorAll(':scope > .a0-gloss-terms [data-a0-context-regime]').length!==terms.length)issues.push('Spinoza context '+key);}
     for(const [name,src,type,key,term,part] of spAuditTerms){const n=[...cp.querySelectorAll('[data-a1-spinoza-cross-term]')].find(x=>x.dataset.a1SpinozaCrossTerm===name);if(!n?.querySelector('[data-a0-jump="a0-eth-'+src+'"]')||!n.querySelector('[data-a0-np-dest="'+spAuditRoute(type)+'"][data-a0-np-focus="'+spAuditFocus(type,key)+'"]')||!n.querySelector('[data-a0-local-term="'+term+'"][data-a0-context-regime="Éthique '+part+' — Spinoza"]'))issues.push('Spinoza conceptual comparison '+name);}
    }
+   if(route==='works'){
+    if(s.querySelector('.a0-catalog [data-a0-nav="work-spinoza"]')||s.querySelectorAll('.a0-catalog [data-a0-nav="work-spinoza-expression"]').length!==1||s.querySelectorAll('.a0-catalog [data-a0-nav="work-spinoza-pratique"]').length!==1)issues.push('Spinoza two real work entries, no combined archive');
+   }
+   if(route==='author-spinoza'&&!s.querySelector('#a0-spinoza-author-reference #a0-spinoza-common-archives [data-a0-np-dest="work-spinoza"][data-a0-np-focus="a1-spinoza-deleuze"]'))issues.push('Spinoza shared archive in author references');
+   if(route==='work-spinoza'){
+    if(s.querySelectorAll('[data-sp-archive-intro]').length!==1||document.querySelector('.a0-active-title')?.textContent!=='Archives des lectures de Spinoza'||s.querySelectorAll('[data-a1-spinoza-expression]').length!==22||s.querySelectorAll('[data-a1-spinoza-pratique]').length!==6)issues.push('Spinoza historical URL and preserved notices');
+   }
+   if(route==='work-spinoza-expression'||route==='work-spinoza-pratique'){
+    const ex=route==='work-spinoza-expression',ids=ex?['intro','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','conclusion','appendice']:[1,2,3,4,5,6];
+    for(const k of ids){
+     const target=ex?'a0-sp-ex-depth-'+k:'a0-sp-pr-section-'+k,id=(ex?'a0-sp-ex-legacy-':'a0-sp-pr-legacy-')+k,section=s.querySelector('#'+target),notice=section?.querySelector('#'+id+'[data-sp-archive-local]');
+     if(!notice||notice.open||notice.querySelectorAll(':scope > .bodytext > p').length!==3||!section.querySelector('[data-a0-jump="'+id+'"]'))issues.push('Exact historical notice in own work '+id);
+    }
+    if(s.querySelectorAll('[data-sp-archive-local]').length!==ids.length||s.querySelector(ex?'[data-a1-spinoza-pratique]':'[data-a1-spinoza-expression]'))issues.push('Cross-book duplication');
+   }
    const broken=[...s.querySelectorAll('[data-a1-anchor],[data-a0-jump]')].map(n=>n.dataset.a1Anchor||n.dataset.a0Jump).filter(x=>!document.getElementById(x));
    if(broken.length)issues.push('anchors '+broken.join(','));
    // The validated Bergsonisme and Whitehead have been rewritten; compare table counts
