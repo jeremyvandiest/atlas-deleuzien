@@ -3064,6 +3064,106 @@ function spCleanInline(body,terms){
   }
  }
 }
+// V11.66.22 — the originals retain their own order, with a terminal documentary
+// apparatus. The five demonstrations of the Ethics share one such apparatus.
+const spOriginalSpecs=[
+ ['tre','a0-tre-references',['a0-tre-reading']],
+ ['ct','a0-ct-references',['a0-ct-reading']],
+ ['ppd','a0-ppd-references',['a0-ppd-reading']],
+ ['pm','a0-pm-references',['a0-pm-reading']],
+ ['ttp','a0-ttp-references',['a0-ttp-reading']],
+ ['ethique','a0-ethique-references',['a0-eth-i-reading','a0-eth-ii-reading','a0-eth-iii-reading','a0-eth-iv-reading','a0-eth-v-reading']],
+ ['tpc','a0-tpc-references',['a0-tpc-reading']],
+ ['spl','a0-spl-references',['a0-spl-reading']],
+ ['spg','a0-spg-references',['a0-spg-reading']],
+ ['spdoc','a0-spdoc-references',['a0-spdoc-reading']]
+];
+function installSpinozaOriginalEpuration(c,r){
+ if(r!=='author-spinoza')return;
+ const find=id=>c.querySelector('#'+id),unitSelector='[data-tre-unit],[data-ct-unit],[data-pp-unit],[data-ttp-read-unit],[data-eth-i-unit],[data-eth-ii-unit],[data-eth-iii-unit],[data-eth-iv-unit],[data-eth-v-unit],[data-tpc-unit],[data-spl-unit],[data-spg-unit],[data-spdoc-unit]';
+ const plain=n=>{for(const a of n?.querySelectorAll('.auto-term-link')||[])a.replaceWith(document.createTextNode(a.textContent))};
+ const isRef=n=>n.matches('.a0-source-ref')||/-(refs|chapters)$/.test(n.id)||n.id==='a0-ttp-notes';
+ const heading=(parent,label,tag='h4')=>{const h=document.createElement(tag);h.textContent=label;parent.append(h);return h};
+ const titleForPart=(course,idx,common)=>common?(idx===0?'I · De Dieu':text(course.querySelector(':scope > h3'))):'';
+ const panelGroup=(panel,course,idx,common)=>{
+  const panelPart=common?spCleanPanel(panel.id+'-'+(idx+1),titleForPart(course,idx,common)):document.createElement('div');
+  panelPart.dataset.spOriginalPart=course.id;panel.append(panelPart);return panelPart
+ };
+ for(const [key,archiveId,courseIds] of spOriginalSpecs){
+  const archive=find(archiveId),courses=courseIds.map(find);
+  if(!archive||courses.some(n=>!n))continue;
+  const end=document.createElement('div');end.id='a0-'+key+'-final-apparatus';end.dataset.spOriginalApparatus=key;end.className='sp-original-apparatus';
+  const refs=spCleanPanel('a0-'+key+'-final-sources','Sources et références'),extra=spCleanPanel('a0-'+key+'-final-support','Notions, tableaux et approfondissements');
+  end.append(refs,extra);archive.before(end);
+  const common=courses.length>1;
+  for(const [idx,course] of courses.entries()){
+   course.dataset.spOriginalCourse=key;
+   const sourcePart=panelGroup(refs,course,idx,common),supportPart=panelGroup(extra,course,idx,common);
+   const mainHeading=course.querySelector(':scope > h3');plain(mainHeading);
+   // Edition and scope of verification are preserved, but no longer interrupt the introduction.
+   for(const body of course.querySelectorAll(':scope > .a0-course-body')){
+    for(const n of body.querySelectorAll(':scope > .a0-source-ref'))sourcePart.append(n);
+    plain(body)
+   }
+   for(const unit of [...course.querySelectorAll(':scope > '+unitSelector.replaceAll(',',',:scope > '))]){
+    const h=unit.querySelector(':scope > h4,:scope > h3');if(!h)continue;plain(h);
+    const label=text(h),source=document.createElement('article'),support=document.createElement('article');
+    source.id=unit.id+'-sources';support.id=unit.id+'-support';
+    source.dataset.spOriginalUnitSources=unit.id;support.dataset.spOriginalUnitSupport=unit.id;
+    heading(source,label);heading(support,label);
+    const terms=unit.querySelector(':scope > .a0-gloss-terms'),prose=unit.querySelector(':scope > .a0-course-body');
+    spCleanInline(prose,terms);
+    // Several reciprocal links were appended to the prose wrapper by older
+    // installers. Move those blocks too, without touching its paragraphs.
+    for(const n of [...prose?.children||[]])if(!n.matches('p')||n.matches('.a0-source-ref'))(isRef(n)?source:support).append(n);
+    for(const n of [...unit.children]){
+     if(n===h||n.matches('.a0-course-body'))continue;
+     (isRef(n)?source:support).append(n);
+    }
+    if(source.children.length>1)sourcePart.append(source);
+    if(support.children.length>1)supportPart.append(support);
+   }
+   // Retain genuine navigation aids, not every secondary route or thematic table.
+   // In the Ethics, a single button to the next part remains where it is needed.
+   for(const n of [...course.children]){
+    if(n.matches('h3,h4,.a0-course-body,'+unitSelector))continue;
+    if(n.matches('details')&&(/-(map|index|movements)$/.test(n.id)||n.id==='a0-ethique-part-map'))continue;
+    const nav=n.matches('.a0-index-list')?[...n.querySelectorAll('[data-a0-jump]')]:[];
+    if(common&&nav.length===1&&/^a0-(eth-[iv]+-reading|ethique-part-map)$/.test(nav[0].dataset.a0Jump))continue;
+    (isRef(n)?sourcePart:supportPart).append(n)
+   }
+  }
+  // Existing annotated corpus remains a separate fold INSIDE the terminal source
+  // panel, with its original id and all deep targets/return links unchanged.
+  refs.append(archive);
+  // One shortcut is available inside the work's folded main map, rather than
+  // a series of invitations at each stage. The actual apparatus stays last.
+  const mainMap=find(common?'a0-ethique-part-map':'a0-'+key+'-map');
+  if(mainMap)mainMap.insertAdjacentHTML('beforeend','<div class="a0-index-list">'+button('Sources et approfondissements','data-sp-original-end-shortcut data-a0-jump="'+e(end.id)+'"','a0-index-question')+'</div>');
+  const originalBook=end.closest('[data-a1-spinoza-text]');
+  if(originalBook){
+   const bookBody=originalBook.querySelector(':scope > .bodytext');
+   if(bookBody){
+    for(const n of [...bookBody.querySelectorAll(':scope > .a0-source-ref')])refs.prepend(n);
+    for(const n of [...bookBody.querySelectorAll(':scope > [data-sp-audit-source-bridge]')])extra.append(n);
+   }
+  }
+  // Preserve direct historical links from each reference panel, while making
+  // old question-fold captions declarative. The questions remain in their bodies.
+  for(const q of extra.querySelectorAll('details.a1kant-question')){
+   const sum=q.querySelector(':scope > summary');if(!sum)continue;
+   const original=text(sum);if(!original)continue;
+   if(!q.querySelector(':scope > [data-sp-original-question-title]')){
+    const p=document.createElement('p');p.dataset.spOriginalQuestionTitle='';p.className='sp-original-question-title';p.textContent=original;
+    sum.after(p);sum.textContent='Approfondissement corrigé'
+   }
+  }
+ }
+ // Remove glossary buttons from all summary headings of the original works.
+ for(const n of c.querySelectorAll('#a0-spinoza-corpus-registre summary .auto-term-link'))n.replaceWith(document.createTextNode(n.textContent));
+}
+
+
 function installSpinozaEpuration(c,r){
  const author=r==='author-spinoza',ex=r===spExRoute,pr=r===spPrRoute,unified=r===spUnifiedRoute;
  if(!author&&!ex&&!pr&&!unified){c.removeAttribute('data-sp-clean');return}
@@ -17973,7 +18073,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);installSpinozaTRE(c,r);installSpinozaCT(c,r);installSpinozaPPDPM(c,r);installSpinozaTTP(c,r);installSpinozaTPReading(c,r);installSpinozaLettersReading(c,r);installSpinozaComplements(c,r);installSpinozaConcordance(c,r);installSpinozaLocalNotices(c,r);installSpinozaEpuration(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);installSpinozaTRE(c,r);installSpinozaCT(c,r);installSpinozaPPDPM(c,r);installSpinozaTTP(c,r);installSpinozaTPReading(c,r);installSpinozaLettersReading(c,r);installSpinozaComplements(c,r);installSpinozaConcordance(c,r);installSpinozaLocalNotices(c,r);installSpinozaEpuration(c,r);installSpinozaOriginalEpuration(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
