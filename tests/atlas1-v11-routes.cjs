@@ -738,7 +738,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  });
  await page.waitForTimeout(300);
  const eg=report.editorialGloss,er=report.editorialRows;
- assert.equal(er.filter(r=>r.type==='author').length,107);assert.equal(er.filter(r=>r.type==='work').length,39);assert.equal(er.filter(r=>r.type==='interlude').length,7);
+ assert.equal(er.filter(r=>r.type==='author').length,107);assert.equal(er.filter(r=>r.type==='work').length,40);assert.equal(er.filter(r=>r.type==='interlude').length,7);
  assert.deepEqual(Object.fromEntries(['essential','major','secondary'].map(t=>[t,er.filter(r=>r.tier===t).length])),{essential:8,major:30,secondary:69});
  for(const k of ['definitionsWithoutText','definitionsWithoutSource','definitionsWithoutContext','missingConceptDefinitions','contextsWithoutText'])assert.deepEqual(eg[k],[],k);
  assert.equal(eg.concepts,154);
