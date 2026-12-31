@@ -2989,7 +2989,122 @@ for(const [name,[definition,refs]] of Object.entries(ethVGloss)){
 
 // Historical combined Spinoza dossier is a compatibility archive, not a third work.
 const spinozaArchiveRoute='work-spinoza',spinozaArchiveTitle='Archives des lectures de Spinoza';
-const catalogs={authors:AUTHORS,works:WORKS.filter(x=>!nietzscheOriginalWorks.has(x.page)&&x.page!==spinozaArchiveRoute),routes:ROUTES,interludes:INTERLUDES};
+const spUnifiedRoute='work-spinoza-synthesis',spUnifiedTitle='Spinoza — lecture de Gilles Deleuze';
+// A single editorial itinerary, with the two independent source readings preserved.
+const spUnifiedStages=[
+ ['expression','L’expression et la différence réelle','Comprendre comment l’unité de la substance n’efface pas la diversité.',
+ ['Deleuze part en 1968 d’une difficulté : si Dieu est l’unique substance, comment comprendre la multiplicité réelle des attributs sans diviser cette substance en plusieurs êtres ? L’expression permet de penser ensemble ces deux exigences. Un attribut n’est pas un aspect arbitraire que notre esprit donnerait à Dieu ; il exprime une essence éternelle et infinie.',
+ 'La distinction entre pensée et étendue est donc réelle, mais elle n’est pas numérique : elle ne fait pas deux substances. Il faut renoncer à imaginer la substance comme un objet qui se cacherait derrière ses attributs. Les attributs expriment ce qu’elle est, chacun suivant son genre propre.',
+ 'Ce déplacement distingue Deleuze d’une lecture du spinozisme comme absorption de toute différence dans l’unité. L’unité n’est pas obtenue en supprimant des différences : elle se dit de ce qui s’exprime dans les différents attributs. On peut ainsi expliquer une différence qui n’est pas la séparation entre deux substances.',
+ 'Ce premier geste détermine la suite. Si tout ce qui existe appartient à une même nature, il faut comprendre comment les êtres singuliers y sont produits et comment ils possèdent une puissance propre, sans leur attribuer une indépendance absolue.'],
+ [['Distinction réelle',spExReg],['Expression',spExReg]],'1968 : introduction et chapitres I–III ; Éthique I, définitions 3–6 et propositions 5, 10, 14.', [['1968 · Introduction',spExRoute,'a0-sp-ex-intro'],['1968 · Chapitre I',spExRoute,'a0-sp-ex-i']]],
+ ['immanence','La causalité immanente','Faire dériver la production du fini de la nécessité de la nature.',
+ ['La substance n’agit pas comme un artisan extérieur à ses objets. La cause immanente ne quitte pas les effets qu’elle produit. Les modes existent dans la substance et ne peuvent être conçus indépendamment d’elle ; ils ne sont pourtant ni des fragments de Dieu ni des apparences sans réalité.',
+ 'Il faut distinguer la puissance infinie de la nature et la puissance déterminée d’un être fini. Les modes finis existent au sein d’une chaîne de causes déterminées. L’infinité de la cause n’autorise donc pas à attribuer l’infinité à chaque existence particulière.',
+ 'Dans sa reconstruction, Deleuze distingue l’essence d’un mode et les conditions de son existence effective. Une essence singulière ne se confond pas avec la rencontre des parties qui réalisent provisoirement son rapport. La nécessité universelle n’empêche pas que certaines rencontres assurent une existence et que d’autres la détruisent.',
+ 'La conséquence est décisive pour l’éthique : il n’y a pas lieu de juger les êtres à partir d’une finalité qui leur serait imposée du dehors. Il faut chercher, dans chaque situation, de quelles relations dépend leur existence et ce que ces relations rendent possible.'],
+ [['Immanence',spExReg],['Mode',spPrReg]],'1968 : chapitres VI, XI–XIII ; Éthique I, propositions 15–18 et 28–29.', [['1968 · La causalité immanente',spExRoute,'a0-sp-ex-xi'],['1968 · Les essences modales',spExRoute,'a0-sp-ex-xii']]],
+ ['individu','Le corps et la constitution d’un individu','Comprendre ce qui fait tenir ensemble un être singulier.',
+ ['Un corps n’est pas d’abord défini par une forme visible ou par la liste de ses organes. Il est constitué lorsque des parties communiquent suivant un certain rapport de mouvement et de repos. Des parties peuvent être remplacées sans que l’individu disparaisse, si ce rapport caractéristique se conserve.',
+ 'Le conatus ne désigne pas un projet conscient de survie. Il est l’effort par lequel une chose persévère dans son être, c’est-à-dire son essence actuelle. Ce qui lui arrive dépend pourtant d’une pluralité de causes extérieures : sa puissance n’est pas une réserve indépendante du milieu.',
+ 'Considérons une personne qui apprend un mouvement. Son corps se compose autrement avec le sol, l’espace, les objets ou d’autres corps. Il ne suffit pas de décrire sa forme anatomique : il faut comprendre les rapports qu’elle est désormais capable de soutenir et les nouvelles actions qui deviennent possibles.',
+ 'Le livre de 1981 met cette conséquence au premier plan. Une définition éthologique complète la description du rapport constitutif par celle des capacités d’affecter et d’être affecté. Cette ouverture ne remplace pas l’analyse de 1968 : elle en transforme les possibilités d’usage.'],
+ [['Conatus',spPrReg],['Rapport caractéristique',spPrReg]],'1968 : chapitres XII–XIV ; 1981 : chapitre VI ; Éthique II, abrégé de physique ; III, propositions 6–9.', [['1968 · Le mode existant',spExRoute,'a0-sp-ex-xiii'],['1981 · Spinoza et nous',spPrRoute,'a0-sp-pr-section-6']]],
+ ['connaissance','De l’expérience subie à la connaissance adéquate','Expliquer comment un mode fini devient cause adéquate.',
+ ['La pensée et l’étendue n’agissent pas causalement l’une sur l’autre. Une modification du corps et l’idée de cette modification s’expriment sous des attributs différents. Cette identité d’ordre ne signifie ni que l’esprit commande au corps, ni que l’esprit soit un simple reflet de l’étendue.',
+ 'Dans la perception ordinaire, l’idée d’une affection nous renseigne d’abord sur l’effet d’une rencontre. Elle ne contient pas nécessairement la connaissance suffisante de ses causes. L’inadéquation n’est donc pas une faute morale : elle marque une connaissance partielle de ce qui nous détermine.',
+ 'Les notions communes permettent de comprendre ce qui est réellement commun à des corps et par quoi leurs rapports peuvent se composer. Elles ne sont pas des catégories abstraites obtenues en effaçant les particularités. Une rencontre favorable peut donner l’occasion de former une notion commune, et ainsi une connaissance adéquate de la composition elle-même.',
+ 'La raison devient ainsi un problème de genèse concrète. Deleuze insiste sur le passage qui permet de former les notions communes à partir des situations vécues. La connaissance intuitive, enfin, ne se confond pas avec cette connaissance des propriétés communes : elle saisit les essences singulières à partir de Dieu.'],
+ [['Notion commune',spExReg],['Idée adéquate',spExReg]],'1968 : chapitres VI, XV–XVII et XIX ; 1981 : chapitres IV–V ; Éthique II, propositions 38–40.', [['1968 · Les notions communes',spExRoute,'a0-sp-ex-xvii'],['1981 · Évolution de Spinoza',spPrRoute,'a0-sp-pr-section-5']]],
+ ['affects','Les affects comme variations de puissance','Distinguer ce qui arrive à un mode et ce qu’il peut en faire.',
+ ['L’affection désigne notamment l’état d’un corps modifié dans une rencontre ; l’affect engage le passage d’un état à un autre, en tant que la puissance d’agir augmente ou diminue. Il faut donc distinguer un état, l’idée de cet état et la variation qui s’y effectue, plutôt que ranger toutes ces réalités sous le nom de sentiment.',
+ 'La joie et la tristesse indiquent respectivement un passage vers une perfection plus grande et vers une moindre perfection. Une joie peut néanmoins rester une passion lorsqu’elle dépend principalement d’une cause extérieure. L’augmentation vécue de puissance n’est pas encore identique à l’activité.',
+ 'Le désir appartient à l’essence actuelle de l’individu. Il ne naît pas d’abord d’un manque auquel un objet prédéterminé devrait répondre. Mais il peut être déterminé par des rencontres qui nous rendent passifs autant que par des idées adéquates qui nous rendent plus actifs.',
+ 'Comprendre ces différences transforme l’enquête sur l’existence. Au lieu de demander si une émotion est vertueuse ou coupable, on cherche quels rapports la produisent, quelles possibilités d’action elle ouvre et dans quelle mesure l’individu en est une cause adéquate.'],
+ [['Affection',spPrReg],['Affect',spPrReg]],'1968 : chapitres XIV–XVI ; 1981 : chapitres II et IV ; Éthique III, définitions et propositions 6–11.', [['1968 · Les affects',spExRoute,'a0-sp-ex-xiv'],['1981 · Éthique et morale',spPrRoute,'a0-sp-pr-section-2']]],
+ ['ethique','L’éthique, le mal et la liberté','Passer du jugement à l’évaluation des rapports.',
+ ['Dans les lettres à Blyenbergh, Spinoza affronte le problème du mal sans recourir à une faute inscrite dans la nature. Deleuze montre pourquoi l’exemple du poison est instructif : une rencontre peut décomposer le rapport constitutif d’un corps. La destruction est bien réelle pour cet individu, sans que le mal soit une substance ou une essence en soi.',
+ 'Il ne s’ensuit pas que tout soit équivalent. Nous pouvons distinguer les rencontres qui composent nos rapports de celles qui les décomposent. Une éthique évalue de telles relations au lieu de soumettre toute existence à une loi transcendante du Bien et du Mal.',
+ 'Être libre ne revient pas à interrompre la nécessité naturelle par une décision sans cause. Un être gagne en liberté lorsqu’il agit davantage par la nécessité de sa propre nature, à travers des idées adéquates. La connaissance des causes modifie sa manière d’être déterminé ; elle ne le soustrait pas au monde.',
+ 'La cinquième partie de l’Éthique porte cette transformation au niveau de la connaissance intuitive, de l’amour intellectuel de Dieu et de la béatitude. L’éternité n’est pas une durée qui se prolongerait indéfiniment après la mort. La liberté et la béatitude ne sont pas non plus une récompense promise pour une conduite obéissante.'],
+ [['Bon / mauvais',spPrReg],['Béatitude',spPrReg]],'1968 : chapitres XVIII–XIX ; 1981 : chapitres II–III ; Éthique IV–V ; lettres 18–24 et 27.', [['1981 · Les lettres sur le mal',spPrRoute,'a0-sp-pr-section-3'],['1968 · Le troisième genre',spExRoute,'a0-sp-ex-xix']]],
+ ['ethologie','L’éthologie et les compositions collectives','Déplacer l’analyse vers les manières de vivre ensemble.',
+ ['En 1981, Deleuze propose une manière de définir les êtres par leurs rapports de vitesse et de lenteur et par leurs capacités affectives. Il ne s’agit pas seulement de décrire un organisme isolé. Un corps peut constituer avec d’autres corps un individu plus complexe, si leurs rapports se composent.',
+ 'Ce déplacement permet d’interroger une institution, un groupe ou une pratique collective. Quelles relations y deviennent possibles ? Quelles puissances y sont soutenues, entravées ou décomposées ? La quantité d’actions d’un individu ne suffit pas à mesurer sa liberté ; il faut considérer les relations qui en rendent possible l’activité.',
+ 'La lecture deleuzienne du plan d’immanence fait apparaître une continuité entre ontologie et expérimentation. Elle invite à étudier les rapports effectivement formés, sans supposer que toutes les rencontres sont bonnes ou que toute composition doit être poursuivie. L’éthique demande de discerner les conditions et les limites de chaque composition.',
+ 'Le passage aux agencements chez Deleuze et Guattari prolonge ce geste sans être déjà contenu tout entier dans Spinoza. Il faut distinguer la théorie spinoziste des modes, la reconstruction de l’expression en 1968, l’éthologie mise en avant en 1981 et les problèmes propres aux œuvres collectives. C’est précisément cette continuité avec transformations que l’Atlas veut rendre lisible.'],
+ [['Éthologie',spPrReg],['Plan d’immanence',spPrReg]],'1981 : chapitre VI ; Éthique IV, propositions 18 et 35–37 ; 1968 : chapitres XIII–XVI.', [['1981 · Spinoza et nous',spPrRoute,'a0-sp-pr-section-6'],['Spinoza · Vie collective','author-spinoza','a0-spinoza-author-politique']]]
+];
+function spUnifiedSource(){
+ const id=k=>'a0-sp-unified-'+k;
+ const jump=(k,label)=>button(label,'data-a0-jump="'+id(k)+'"','a0-index-question');
+ const read='<section id="'+id('reading')+'" class="section-card a0-course-section" data-a0-course-section="reading"><h3>Parcours de lecture</h3><div class="bodytext a0-course-body"><p>Pourquoi Deleuze consacra-t-il deux livres à Spinoza ? Celui de 1968 reconstruit l’architecture conceptuelle de l’immanence et de l’expression ; l’édition de 1981 (augmentant le livre de 1970) met l’accent sur les conséquences pratiques, la transformation des affects et l’éthologie. Le passage de l’un à l’autre ne signifie pas un abandon de l’ontologie : il en rend perceptibles les conséquences pour l’existence.</p><p>Cette lecture suivie de l’Atlas articule les deux livres autour d’une seule progression. Elle ne les présente pas comme un troisième ouvrage écrit par Deleuze. Les deux commentaires complets et leurs repères restent accessibles dans les références finales.</p></div><details id="'+id('index')+'" class="a0-inline-chapter"><summary>Sommaire de la lecture</summary><div class="a0-index-list">'+spUnifiedStages.map(s=>jump(s[0],s[1])).join('')+'</div></details><details id="'+id('map')+'" class="a0-inline-chapter"><summary>Carte-mère</summary>'+whTable(['Mouvement','Enjeu'],spUnifiedStages.map(s=>[jump(s[0],s[1]),s[2]]))+'</details></section>';
+ const sections=spUnifiedStages.map(s=>'<section id="'+id(s[0])+'" class="section-card a0-course-section" data-a0-course-section="'+s[0]+'" data-sp-unified-stage><h3>'+e(s[1])+'</h3><div class="bodytext a0-course-body">'+s[3].map(p=>'<p>'+e(p)+'</p>').join('')+'</div></section>').join('');
+ const sources='<section id="'+id('apparatus')+'" class="section-card a0-source-index" data-a0-course-section="sources"><h3>Pour approfondir</h3><details id="'+id('references')+'" class="a0-inline-chapter"><summary>Sources et références</summary><div class="bodytext"><p>Deux œuvres distinctes de Gilles Deleuze, conservées avec leur lecture intégrale dans l’Atlas.</p></div><div class="a0-index-list">'+npRelated('Spinoza et le problème de l’expression (1968)',spExRoute,'a0-sp-ex-reading','Lecture suivie des dix-neuf chapitres, introduction, conclusion et appendice.')+npRelated('Spinoza. Philosophie pratique (1981)',spPrRoute,'a0-sp-pr-reading','Lecture suivie des six chapitres de l’édition augmentée.')+'</div>'+spUnifiedStages.map(s=>'<article><h4>'+e(s[1])+'</h4><p class="a0-source-ref">'+e(s[5])+'</p><div class="a0-index-list">'+s[6].map(([label,r,target])=>npRelated(label,r,target,'Retrouver le passage correspondant dans sa lecture propre.')).join('')+'</div></article>').join('')+'</details><details id="'+id('raccords')+'" class="a0-inline-chapter"><summary>Notions et prolongements</summary>'+spUnifiedStages.map(s=>'<article id="'+id(s[0])+'-support"><h4>'+e(s[1])+'</h4>'+tgTerms(s[4])+'</article>').join('')+'<div class="a0-index-list">'+npRelated('Spinoza · pensée et œuvres originales','author-spinoza','a0-spinoza-author-reading','Lire Spinoza lui-même, sans confondre son texte et le commentaire.')+npRelated('Archives des lectures de Spinoza',spinozaArchiveRoute,'a1-spinoza-deleuze','Matrices et analyses historiques préservées.')+'</div></details></section>';
+ return shell('<section class="work-hero"><div class="eyebrow">Gilles Deleuze · 1968–1981</div><h2>'+e(spUnifiedTitle)+'</h2><p>De l’expression de l’être à l’expérimentation des manières de vivre.</p></section>'+read+sections+sources,{title:spUnifiedTitle,sub:'Lecture unifiée de l’Atlas'});
+}
+// Only the reading text stays in the uninterrupted course. Move, rather than duplicate or delete, all documentary nodes.
+function spCleanPanel(id,label){const d=document.createElement('details');d.id=id;d.className='a0-inline-chapter sp-clean-panel';d.innerHTML='<summary>'+e(label)+'</summary>';return d}
+function spCleanInline(body,terms){
+ if(!body)return;
+ for(const a of body.querySelectorAll('.auto-term-link'))a.replaceWith(document.createTextNode(a.textContent));
+ if(!terms)return;
+ let count=0;
+ for(const b of terms.querySelectorAll('[data-a0-local-term]')){
+  if(count>=2)break;
+  const name=b.dataset.a0LocalTerm;if(!name)continue;
+  const re=new RegExp('(^|[^\\p{L}\\p{N}])('+name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')(?![\\p{L}\\p{N}])','iu');
+  for(const p of body.querySelectorAll(':scope > p')){
+   let hit=false;
+   for(const node of [...p.childNodes]){if(node.nodeType!==3)continue;const m=node.textContent.match(re);if(!m)continue;
+    const i=m.index+m[1].length,bt=b.cloneNode(true);bt.className='a0-sp-inline-term';bt.dataset.spInlineTerm='';bt.textContent=m[2];
+    node.replaceWith(document.createTextNode(node.textContent.slice(0,i)),bt,document.createTextNode(node.textContent.slice(i+m[2].length)));hit=true;count++;break
+   }
+   if(hit)break;
+  }
+ }
+}
+function installSpinozaEpuration(c,r){
+ const author=r==='author-spinoza',ex=r===spExRoute,pr=r===spPrRoute,unified=r===spUnifiedRoute;
+ if(!author&&!ex&&!pr&&!unified){c.removeAttribute('data-sp-clean');return}
+ c.dataset.spClean='';
+ for(const a of c.querySelectorAll('summary .auto-term-link,.work-hero .auto-term-link,:scope > section[data-a0-course-section="reading"] .a0-course-body .auto-term-link'))a.replaceWith(document.createTextNode(a.textContent));
+ if(unified){
+  for(const s of c.querySelectorAll('[data-sp-unified-stage]')){for(const a of s.querySelectorAll('h3 .auto-term-link'))a.replaceWith(document.createTextNode(a.textContent));spCleanInline(s.querySelector('.a0-course-body'),c.querySelector('#'+s.id+'-support'))}
+  const generated=c.querySelector(':scope > .derived-concepts');if(generated){generated.removeAttribute('data-a0-section');c.querySelector('#a0-sp-unified-raccords').append(generated);setToc()}
+  return
+ }
+ const prefix=author?'a0-spinoza':ex?'a0-sp-ex':'a0-sp-pr',end=c.querySelector(author?'#a0-spinoza-author-reference':'#'+prefix+'-sources');
+ if(!end)return;
+ const refs=spCleanPanel(prefix+'-references','Sources et références'),extra=spCleanPanel(prefix+'-raccords','Notions, raccords et approfondissements');
+ const originals=[...end.children].filter(n=>!n.matches('h3'));
+ end.append(refs,extra);
+ end.querySelector(':scope > h3').textContent='Pour approfondir';
+ for(const n of originals)(n.matches('.bodytext')?refs:extra).append(n);
+ const units=author?[...c.querySelectorAll('[data-sp-author-chapter]')]:[...c.querySelectorAll(ex?'[data-sp-ex-unit]':'[data-sp-pr-unit]')];
+ if(!author)units.push(...[...c.querySelectorAll('section[data-a0-course-section]')].filter(s=>s.id.startsWith(prefix+'-section-')));
+ for(const u of units){
+  const heading=u.querySelector(':scope > h3,:scope > h4');
+  if(!heading)continue;
+  for(const a of heading.querySelectorAll('.auto-term-link'))a.replaceWith(document.createTextNode(a.textContent));
+  const reference=document.createElement('article'),support=document.createElement('article');reference.id=u.id+'-sources';support.id=u.id+'-support';
+  for(const a of [reference,support]){const h=document.createElement('h4');h.textContent=text(heading);a.append(h)}
+  const terms=u.querySelector(':scope > .a0-gloss-terms');spCleanInline(u.querySelector(':scope > .a0-course-body'),terms);
+  for(const n of [...u.children]){
+   if(n===heading||n.matches('.a0-course-body,[data-sp-ex-unit],[data-sp-pr-unit]'))continue;
+   (n.matches('.a0-source-ref')?reference:support).append(n)
+  }
+  if(reference.children.length>1)refs.append(reference);
+  if(support.children.length>1)extra.append(support);
+ }
+ if(!author)refs.insertAdjacentHTML('afterbegin','<div class="a0-index-list">'+npRelated('Revenir à la lecture unifiée de Deleuze',spUnifiedRoute,'a0-sp-unified-reading','Retrouver la progression commune des deux œuvres.')+'</div>');
+ setToc();
+}
+
+WORKS.push({id:'spinoza-synthesis',title:spUnifiedTitle,year:'1968–1981',desc:'Lecture unifiée des deux ouvrages : de l’immanence à l’éthologie, avec les deux lectures sources conservées.',page:spUnifiedRoute});
+PAGE_HANDLERS[spUnifiedRoute]=spUnifiedSource;
+WORK_GLOSS_CONTEXT[spUnifiedRoute]=[spExReg,spPrReg];
+const catalogs={authors:AUTHORS,works:WORKS.filter(x=>!nietzscheOriginalWorks.has(x.page)&&![spinozaArchiveRoute,spExRoute,spPrRoute].includes(x.page)),routes:ROUTES,interludes:INTERLUDES};
 const transversalMeta={
  'transversal-critique-clinique':['Critique et clinique','Suivre les signes, symptômes, forces et possibilités de vie.'],
  'transversal-language':['Langue, variation et devenir-mineur','Suivre les variations créatrices de la langue.'],
@@ -3054,7 +3169,7 @@ function breadcrumb(r){
 const spinozaBaseSearch=searchGlobal;
 searchGlobal=function(v){
  const q=norm(v);if(q.includes('spinoza')){
-  const r=q.includes('expression')||q.includes('1968')?spExRoute:q.includes('philosophie pratique')||q.includes('1981')||q.includes('1970')?spPrRoute:'author-spinoza';
+  const r=q.includes('expression')||q.includes('1968')?spExRoute:q.includes('philosophie pratique')||q.includes('1981')||q.includes('1970')?spPrRoute:q.includes('deleuze')?spUnifiedRoute:'author-spinoza';
   go(r);return
  }
  return spinozaBaseSearch.apply(this,arguments)
@@ -3846,7 +3961,7 @@ function installBergsonCourse(c,hero){
 
 function targetBySelector(selector){try{return main()?.querySelector(selector)||null}catch{return null}}
 function destinationText(r,subject=''){return (r===activeRoute?'Dans ce dossier':'Vers un autre dossier')+' · '+titleFor(r)+(subject?' · '+subject:'')}
-function summaryOf(r){const [p]=split(r);if(p===spinozaArchiveRoute)return 'Archives des matrices, confrontations et notices antérieures ; les deux livres se lisent séparément.';return records.find(x=>x.page===p)?.desc||''}
+function summaryOf(r){const [p]=split(r);if(p===spinozaArchiveRoute)return 'Archives des matrices, confrontations et notices antérieures ; la lecture unifiée conserve les deux livres dans leurs dossiers propres.';return records.find(x=>x.page===p)?.desc||''}
 function previewDestination({title,summary='',target='',route:dest=activeRoute,action=''}){
  const local=dest===activeRoute;
  dialog(title,'<p class="a0-destination" role="status">'+e(destinationText(dest,local&&document.getElementById(target)?.closest('.a0-annexes')?'Annexes':''))+'</p>'+(summary?'<p class="a0-preview-summary">'+e(summary)+'</p>':'')+button(action||(local?'Accéder au passage':'Ouvrir le dossier'),'data-a0-confirm-route="'+e(dest)+'" data-a0-confirm-target="'+e(target)+'"','a0-primary'));
@@ -14637,7 +14752,7 @@ function installSpinozaAuthor(c,r,hero){
   d.id=d.id||'a0-spinoza-original-'+i;const s=d.querySelector(':scope > summary'),body=d.querySelector(':scope > .bodytext');if(s&&body){const words=text(s),cut=words.indexOf(' · ');if(cut>0){const status=document.createElement('p');status.className='a0-source-ref';status.textContent=words.slice(cut+3);s.textContent=words.slice(0,cut);body.prepend(status)}}
  }
  register.append(corpus);start.append(register);
- start.insertAdjacentHTML('beforeend','<div id="a0-spinoza-readings" class="a0-index-list">'+npRelated('Spinoza et le problème de l’expression (1968) — Gilles Deleuze',spExRoute,'a0-sp-ex-reading','Lire les dix-neuf chapitres, l’introduction, la conclusion et l’appendice dans leur dossier autonome.')+npRelated('Spinoza. Philosophie pratique (1981) — Gilles Deleuze',spPrRoute,'a0-sp-pr-reading','Lire le commentaire continu des six chapitres : vie, morale et éthique, mal, concepts, évolution et éthologie.')+'</div>');
+ start.insertAdjacentHTML('beforeend','<div id="a0-spinoza-readings" class="a0-index-list">'+npRelated(spUnifiedTitle,spUnifiedRoute,'a0-sp-unified-reading','Une seule progression : de l’expression à l’éthologie. Les deux livres restent accessibles dans les références finales.')+'</div>');
  const target=(n,selector)=>{const el=selector?books[n].querySelector(selector):books[n];if(!el)return books[n].id;if(!el.id)el.id='a0-spinoza-source-'+selector.replace(/[\[\]]/g,'');return el.id};
  const fragment=document.createDocumentFragment();fragment.append(start);
  for(const [i,ch] of spAuthorCourse.entries()){
@@ -14647,7 +14762,7 @@ function installSpinozaAuthor(c,r,hero){
   const related=[['a0-oi-x-spauthor','Raccord · causalité immanente'],['a0-sc-x-spinoza','Raccord · ordre des raisons'],['a0-in-x-spinoza','Raccord · individuation'],['a0-de-x-spinoza','Raccord · désir et production'],['a0-et-x-spinoza','Raccord · éthique et jugement'],['a0-co-x-spinoza','Raccord · puissance collective']][i];if(c.querySelector('#'+related[0]))sec.querySelector('.a0-index-list').insertAdjacentHTML('beforeend',button(related[1],'data-a0-jump="'+e(related[0])+'"','a0-index-question'));
   const d=modules[i];d.id=d.id||'a0-spinoza-depth-'+ch.key;d.classList.add('a0-inline-chapter');d.open=false;const oldTitle=d.querySelector(':scope > summary'),oldBody=d.querySelector(':scope > .bodytext');if(oldTitle&&oldBody){const q=document.createElement('p');q.className='a0-source-ref';q.textContent=text(oldTitle);oldBody.prepend(q);oldTitle.textContent='Repères, distinctions et difficultés'}sec.append(d);fragment.append(sec);
  }
- const archive=document.createElement('section');archive.id='a0-spinoza-author-reference';archive.className='section-card a0-source-index';archive.innerHTML='<h3>Approfondissements et raccords</h3><div id="a0-spinoza-common-archives" class="a0-index-list">'+npRelated('Archives communes des lectures de Deleuze',spinozaArchiveRoute,'a1-spinoza-deleuze','Matrices, confrontations et anciens repères accessibles en archive. Les livres de 1968 et 1981 se lisent dans leurs deux dossiers distincts.')+'</div>';
+ const archive=document.createElement('section');archive.id='a0-spinoza-author-reference';archive.className='section-card a0-source-index';archive.innerHTML='<h3>Approfondissements et raccords</h3><div id="a0-spinoza-common-archives" class="a0-index-list">'+npRelated('Archives communes des lectures de Deleuze',spinozaArchiveRoute,'a1-spinoza-deleuze','Matrices, confrontations et anciens repères accessibles en archive. Les lectures intégrales de 1968 et 1981 restent accessibles depuis la lecture unifiée.')+'</div>';
  const groupTitles=['Analyses et chaînes du dossier historique','Confrontations et transformations dans Atlas 1','Sources, notions et outils de lecture'];
  const groups=groupTitles.map((label,i)=>{const d=document.createElement('details');d.id='a0-spinoza-reference-'+i;d.className='a0-inline-chapter';d.innerHTML='<summary>'+e(label)+'</summary>';archive.append(d);return d});
  // Preserve each original node and its id. Rerouting an old preview opens its enclosing details through reveal().
@@ -17858,7 +17973,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);installSpinozaTRE(c,r);installSpinozaCT(c,r);installSpinozaPPDPM(c,r);installSpinozaTTP(c,r);installSpinozaTPReading(c,r);installSpinozaLettersReading(c,r);installSpinozaComplements(c,r);installSpinozaConcordance(c,r);installSpinozaLocalNotices(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);installSpinozaTRE(c,r);installSpinozaCT(c,r);installSpinozaPPDPM(c,r);installSpinozaTTP(c,r);installSpinozaTPReading(c,r);installSpinozaLettersReading(c,r);installSpinozaComplements(c,r);installSpinozaConcordance(c,r);installSpinozaLocalNotices(c,r);installSpinozaEpuration(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }

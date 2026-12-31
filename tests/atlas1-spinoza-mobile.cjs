@@ -13,15 +13,17 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    const inventory={};for(const sel of ['[data-a1-spinoza-text]','[data-a1-spinoza-tie-paragraph]','[data-a1-spinoza-ethics-prop]','[data-a1-spinoza-ethics-ii-prop]','[data-a1-spinoza-ethics-iii-prop]','[data-a1-spinoza-ethics-iv-prop]','[data-a1-spinoza-ethics-v-prop]','[data-a1-spinoza-tp-article]','[data-a1-spinoza-letter]','[data-a1-spinoza-appendix-entry]','[data-a1-spinoza-synthesis-module]','[data-a1-spinoza-synthesis-chain]','[data-a1-spinoza-synthesis-tension]','[data-a1-spinoza-network-entry]'])inventory[sel]=c.querySelectorAll(sel).length;
    return {menu:nodes.map(n=>n.textContent.trim()),toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,chapters:[...c.querySelectorAll('[data-sp-author-chapter]')].map(n=>n.querySelectorAll(':scope > .a0-course-body > p').length),inventory,history:c.querySelectorAll('[data-sp-author-preserved]').length,missing:[...c.querySelectorAll('[data-a0-jump]')].filter(n=>n.dataset.a0Jump.startsWith('a0-spinoza-')&&!document.getElementById(n.dataset.a0Jump)).map(n=>n.dataset.a0Jump)};
   });
-  assert.deepEqual(actual.menu,['Sommaire de la lecture','Carte-mère de la pensée','Œuvres de Spinoza (9)','Spinoza et le problème de l’expression (1968) — Gilles Deleuze','Spinoza. Philosophie pratique (1981) — Gilles Deleuze']);
+  assert.deepEqual(actual.menu,['Sommaire de la lecture','Carte-mère de la pensée','Œuvres de Spinoza (9)','Spinoza — lecture de Gilles Deleuze']);
   assert.equal(actual.toc,8);assert.deepEqual(actual.chapters,[4,4,4,4,4,4]);assert.ok(actual.history>=95);assert.deepEqual(actual.missing,[]);
   assert.deepEqual(Object.values(actual.inventory),[9,110,36,49,59,73,42,211,85,6,6,10,6,31]);
-  const cmp=page.locator('#a0-spinoza-readings [data-a0-np-dest]');assert.equal(await cmp.count(),2);for(const l of await cmp.all())assert.ok(await l.isVisible());
+  const cmp=page.locator('#a0-spinoza-readings [data-a0-np-dest]');assert.equal(await cmp.count(),1);for(const l of await cmp.all())assert.ok(await l.isVisible());
+  const openPanel=async id=>{const panel=page.locator('#'+id);if(!await panel.evaluate(n=>n.open))await panel.locator(':scope > summary').click()};
   const register=page.locator('#a0-spinoza-corpus-registre'),map=page.locator('#a0-spinoza-author-map');
   assert.equal(await register.evaluate(d=>d.open),false);assert.equal(await map.evaluate(d=>d.open),false);
   await map.locator(':scope > summary').click();assert.equal(await map.locator('tbody tr').count(),6);
   await map.locator('[data-a0-jump="a0-spinoza-author-individu"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spinoza-author-individu');
-  const physical=page.locator('#a0-spinoza-author-individu [data-a0-jump="a0-eth-ii-physique"]');assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.id==='a0-eth-ii-physique');assert.ok(await page.locator('#a0-eth-ii-physique [data-eth-ii-prose]').isVisible());
+  await openPanel('a0-spinoza-raccords');
+  const physical=page.locator('#a0-spinoza-author-individu-support [data-a0-jump="a0-eth-ii-physique"]');assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.id==='a0-eth-ii-physique');assert.ok(await page.locator('#a0-eth-ii-physique [data-eth-ii-prose]').isVisible());
   await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   // Each original work remains an independent titled fold, without dropping any of its content.
   await register.locator(':scope > summary').click();const books=register.locator('[data-a1-spinoza-text]');
@@ -34,7 +36,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
 
   // TRE: one original work, a continuous reading, and a single intact reference apparatus.
   await page.setViewportSize({width:390,height:844});
-  const treGuide=page.locator('#a0-spinoza-author-connaissance [data-tre-author-link]');
+  await openPanel('a0-spinoza-raccords');
+  const treGuide=page.locator('#a0-spinoza-author-connaissance-support [data-tre-author-link]');
   await treGuide.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-tre-reading');
   const tre=page.locator('#a0-tre-reading'),treArchive=page.locator('#a0-tre-references');
   assert.ok(await tre.isVisible());assert.equal(await treArchive.evaluate(n=>n.open),false);
@@ -64,7 +67,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   console.log(kind,'TRE : 12 mouvements, 36 paragraphes, 4 tableaux, 28 occurrences contextualisées, '+treLinks.length+' accès internes, 5 raccords externes, 110 annotations, 31 notes, 12 approfondissements et retour vérifiés');
 
   // Court Traité: the two parts, dialogues and appendices remain individually addressable.
-  const ctGuide=page.locator('#a0-spinoza-author-ontologie [data-ct-author-link]');
+  await openPanel('a0-spinoza-raccords');
+  const ctGuide=page.locator('#a0-spinoza-author-ontologie-support [data-ct-author-link]');
   await ctGuide.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ct-reading');
   const ct=page.locator('#a0-ct-reading'),ctArchive=page.locator('#a0-ct-references');
   assert.ok(await ct.isVisible());assert.equal(await ctArchive.evaluate(n=>n.open),false);
@@ -374,16 +378,23 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('[data-a0-return]').click();await guide.waitFor();
   console.log(kind,'Spinoza transversal : 31 destinations, 38 accès ciblés, 18 confrontations, 9 raccords corpus et retour interlude/texte validés');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
-  const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
+  await openPanel('a0-spinoza-raccords');
+  const old=page.locator('#a0-spinoza-author-affects-support [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
 
-  // Expression is an autonomous work, reached from both the author and the catalogue.
-  await cmp.filter({hasText:'expression'}).click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-ex-reading"]').click();
+  // One primary reading, both complete source works accessible at the end.
+  await cmp.click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-unified-reading"]').click();
+  await page.waitForFunction(()=>location.hash==='#/work-spinoza-synthesis'&&document.activeElement?.id==='a0-sp-unified-reading');
+  assert.equal(await page.locator('[data-sp-unified-stage]').count(),7);assert.equal(await page.locator('[data-sp-unified-stage] .a0-course-body > p').count(),28);
+  assert.equal(await page.locator('#a0-sp-unified-references').evaluate(n=>n.open),false);
+  assert.equal(await page.locator('[data-sp-unified-stage] .a0-source-ref,[data-sp-unified-stage] .a0-gloss-terms,[data-sp-unified-stage] .a0-index-list').count(),0);
+  await openPanel('a0-sp-unified-references');
+  await page.locator('#a0-sp-unified-references [data-a0-np-dest="work-spinoza-expression"][data-a0-np-focus="a0-sp-ex-reading"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-ex-reading"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-spinoza-expression'&&document.activeElement?.id==='a0-sp-ex-reading');
   const expression=page.locator('#a0-sp-ex-reading');await expression.waitFor();
   const book=await page.evaluate(()=>{
    const c=document.querySelector('#a0-content'),units=[...c.querySelectorAll('[data-sp-ex-unit]')];
-   return {toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,ids:units.map(u=>u.dataset.spExUnit),paragraphs:units.map(u=>u.querySelectorAll(':scope > .a0-course-body > p').length),depth:c.querySelectorAll('[data-sp-ex-depth]').length,cases:c.querySelectorAll('[data-sp-ex-case]').length,tables:c.querySelectorAll('table').length,terms:c.querySelectorAll('[data-a0-context-regime="Spinoza et le problème de l’expression"]').length,refs:units.every(u=>u.querySelector(':scope > .a0-source-ref')?.textContent.includes('PDF')),hidden:units.some(n=>!!n.closest('details')),missing:[...c.querySelectorAll('[data-a0-jump]')].map(n=>n.dataset.a0Jump).filter(x=>!document.getElementById(x))};
+   return {toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,ids:units.map(u=>u.dataset.spExUnit),paragraphs:units.map(u=>u.querySelectorAll(':scope > .a0-course-body > p').length),depth:c.querySelectorAll('[data-sp-ex-depth]').length,cases:c.querySelectorAll('[data-sp-ex-case]').length,tables:c.querySelectorAll('table').length,terms:c.querySelectorAll('[data-a0-context-regime="Spinoza et le problème de l’expression"]:not([data-sp-inline-term])').length,refs:units.every(u=>document.getElementById(u.id+'-sources')?.textContent.includes('PDF')),hidden:units.some(n=>!!n.closest('details')),missing:[...c.querySelectorAll('[data-a0-jump]')].map(n=>n.dataset.a0Jump).filter(x=>!document.getElementById(x))};
   });
   assert.equal(book.toc,8);assert.deepEqual(book.ids,['intro','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','conclusion','appendice']);
   assert.ok(book.paragraphs.every(n=>n===3));assert.equal(book.depth,22);assert.equal(book.cases,8);assert.equal(book.tables,6);assert.equal(book.terms,66);assert.ok(book.refs);assert.equal(book.hidden,false);assert.deepEqual(book.missing,[]);
@@ -391,6 +402,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await exprMap.locator('[data-a0-jump="a0-sp-ex-xvii"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-sp-ex-xvii');
   for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Expression overflow '+JSON.stringify(w))}
   await page.locator('[data-a0-return]').click();
+  await openPanel('a0-sp-ex-raccords');
   const depth=page.locator('#a0-sp-ex-depth-xvii');await depth.locator(':scope > summary').click();
   await depth.locator('[data-a0-jump="a0-sp-ex-legacy-xvii"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-spinoza-expression'&&document.activeElement?.id==='a0-sp-ex-legacy-xvii'&&document.activeElement.open);
@@ -398,28 +410,30 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-spinoza-pratique]').count(),0);
   assert.ok(await depth.locator('#a0-sp-ex-legacy-xvii .bodytext p').count()===3);
   await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-sp-ex-legacy-xvii').open);await expression.waitFor();
-  await page.locator('[data-a0-return]').click();await guide.waitFor();
-  await cmp.filter({hasText:'Philosophie pratique'}).click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-pr-reading"]').click();
+  await page.locator('[data-a0-return]').click();await page.locator('#a0-sp-unified-reading').waitFor();
+  await openPanel('a0-sp-unified-references');await page.locator('#a0-sp-unified-references [data-a0-np-dest="work-spinoza-pratique"][data-a0-np-focus="a0-sp-pr-reading"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-pr-reading"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-spinoza-pratique'&&document.activeElement?.id==='a0-sp-pr-reading');
   const practical=page.locator('#a0-sp-pr-reading');await practical.waitFor();
   const pp=await page.evaluate(()=>{
    const c=document.querySelector('#a0-content'),units=[...c.querySelectorAll('[data-sp-pr-unit]')];
-   return {toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,units:units.length,paragraphs:units.map(u=>u.querySelectorAll(':scope > .a0-course-body > p').length),depth:c.querySelectorAll('[data-sp-pr-depth]').length,cases:c.querySelectorAll('[data-sp-pr-case]').length,tables:c.querySelectorAll('table').length,terms:c.querySelectorAll('[data-a0-context-regime="Spinoza. Philosophie pratique"]').length,hidden:units.some(n=>!!n.closest('details')),missing:[...c.querySelectorAll('[data-a0-jump]')].map(n=>n.dataset.a0Jump).filter(x=>!document.getElementById(x))};
+   return {toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,units:units.length,paragraphs:units.map(u=>u.querySelectorAll(':scope > .a0-course-body > p').length),depth:c.querySelectorAll('[data-sp-pr-depth]').length,cases:c.querySelectorAll('[data-sp-pr-case]').length,tables:c.querySelectorAll('table').length,terms:c.querySelectorAll('[data-a0-context-regime="Spinoza. Philosophie pratique"]:not([data-sp-inline-term])').length,hidden:units.some(n=>!!n.closest('details')),missing:[...c.querySelectorAll('[data-a0-jump]')].map(n=>n.dataset.a0Jump).filter(x=>!document.getElementById(x))};
   });
   assert.equal(pp.toc,8);assert.equal(pp.units,28);assert.ok(pp.paragraphs.every(n=>n===3));assert.equal(pp.depth,28);assert.equal(pp.cases,10);assert.equal(pp.tables,10);assert.equal(pp.terms,101);assert.equal(pp.hidden,false);assert.deepEqual(pp.missing,[]);
   const ppMap=page.locator('#a0-sp-pr-map');await ppMap.locator(':scope > summary').click();assert.equal(await ppMap.locator('tbody tr').count(),6);
   await ppMap.locator('[data-a0-jump="a0-sp-pr-section-3"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-sp-pr-section-3');
   for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Pratique overflow '+JSON.stringify(w))}
   await page.locator('[data-a0-return]').click();
-  const legacyBtn=page.locator('#a0-sp-pr-section-3 > [data-a0-jump="a0-sp-pr-legacy-3"]');await legacyBtn.click();
+  await openPanel('a0-sp-pr-raccords');
+  const legacyBtn=page.locator('#a0-sp-pr-section-3-support > [data-a0-jump="a0-sp-pr-legacy-3"]');await legacyBtn.click();
   await page.waitForFunction(()=>location.hash==='#/work-spinoza-pratique'&&document.activeElement?.id==='a0-sp-pr-legacy-3'&&document.activeElement.open);
   assert.equal(await page.locator('[data-sp-archive-local][data-a1-spinoza-pratique]').count(),6);
   assert.equal(await page.locator('[data-a1-spinoza-expression]').count(),0);
   assert.ok(await page.locator('#a0-sp-pr-legacy-3 .bodytext p').count()===3);
   for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Legacy notice overflow '+JSON.stringify(w))}
   await page.setViewportSize({width:390,height:844});
-  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-sp-pr-legacy-3').open);await practical.waitFor();await page.locator('[data-a0-return]').click();await guide.waitFor();
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-sp-pr-legacy-3').open);await practical.waitFor();await page.locator('[data-a0-return]').click();await page.locator('#a0-sp-unified-reading').waitFor();await page.locator('[data-a0-return]').click();await guide.waitFor();
   // The old URL is retained only as a labelled archive, accessible from the author references.
+  await openPanel('a0-spinoza-raccords');
   await page.locator('#a0-spinoza-common-archives [data-a0-np-dest="work-spinoza"]').click();
   await page.locator('#a0-dialog [data-a0-confirm-target="a1-spinoza-deleuze"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-spinoza'&&document.activeElement?.id==='a1-spinoza-deleuze');
@@ -429,13 +443,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-spinoza-expression] [data-a0-np-dest="work-spinoza-expression"]').count(),22);
   assert.equal(await page.locator('[data-a1-spinoza-pratique] [data-a0-np-dest="work-spinoza-pratique"]').count(),6);
   await page.locator('[data-a0-return]').click();await guide.waitFor();
-  await page.goto(BASE+'#/works');const ppCatalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-pratique"]');await ppCatalogue.waitFor({state:'visible'});assert.equal(await ppCatalogue.count(),1);
+  await page.goto(BASE+'#/works');const ppCatalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-synthesis"]');await ppCatalogue.waitFor({state:'visible'});assert.equal(await ppCatalogue.count(),1);
   assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza"]').count(),0);
-  assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza-expression"]').count(),1);
+  assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza-expression"]').count(),0);assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza-pratique"]').count(),0);
   assert.equal(await page.locator('.a0-catalog').getByText('Spinoza selon Deleuze',{exact:true}).count(),0);
   await page.locator('#a0-search').fill('Spinoza');
-  assert.equal(await page.locator('.a0-list-card:visible').count(),2);
-  await ppCatalogue.click();await practical.waitFor();
+  assert.equal(await page.locator('.a0-list-card:visible').count(),1);
+  await ppCatalogue.click();await page.locator('#a0-sp-unified-reading').waitFor();await page.goto(BASE+'#/work-spinoza-pratique');await practical.waitFor();
   const ppLinks=await page.locator('#a0-content [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
   const ppInvalid=await page.evaluate(links=>{
    const original=location.hash;const miss=[];
@@ -444,9 +458,8 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   },ppLinks);assert.deepEqual(ppInvalid,[]);
   console.log(kind,'Philosophie pratique : 28 unités, 84 paragraphes, 10 tableaux, 59 notions contextualisées, 10 questions corrigées et '+ppLinks.length+' liens vérifiés');
   // Catalogue entry is unique. Check all chapter-to-source destinations exist, including old and reciprocal links.
-  await page.goto(BASE+'#/works');const catalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-expression"]');await catalogue.waitFor({state:'visible'});assert.equal(await catalogue.count(),1);
-  await catalogue.click();await expression.waitFor();
-  const links=await page.locator('[data-sp-ex-unit] [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
+  await page.goto(BASE+'#/work-spinoza-expression');await expression.waitFor();
+  const links=await page.locator('#a0-sp-ex-raccords [data-a0-np-dest],#a0-sp-ex-references [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
   const valid=await page.evaluate(links=>{
    const original=location.hash;const miss=[];
    for(const [r,anchor] of links){history.replaceState(null,'','#/'+r);render();if(!document.getElementById(anchor))miss.push([r,anchor])}

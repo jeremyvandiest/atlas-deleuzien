@@ -32,7 +32,7 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
     if(route==='works'){
       assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-bergson"]').count(),1);
       assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza"]').count(),0);
-      for(const path of ['work-spinoza-expression','work-spinoza-pratique'])assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+path+'"]').count(),1);
+      for(const path of ['work-spinoza-expression','work-spinoza-pratique'])assert.equal(await page.locator('.a0-catalog [data-a0-nav="'+path+'"]').count(),0);assert.equal(await page.locator('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]').count(),1);
     }
    }
    assert.deepEqual(errors,[]);
@@ -74,7 +74,7 @@ const routes=[['authors','Auteurs'],['works','Œuvres'],['concepts','Concepts'],
   assert.equal(menu.ordered,true);
   assert.deepEqual(menu.labels,['Sommaire de la lecture','Carte-mère de la pensée','Œuvres de Nietzsche (13)','Nietzsche et la philosophie (1962) — Gilles Deleuze','Nietzsche et le cercle vicieux (1969) — Pierre Klossowski','Cahiers de Royaumont : Nietzsche (1967)']);
   assert.equal(menu.duplicate,1);
-  assert.equal(menu.reader,'./atlas1-v11.js?v=11.66.20');
+  assert.equal(menu.reader,'./atlas1-v11.js?v=11.66.21');
   for(const id of ['work-nietzsche','work-klossowski','work-royaumont']){
    await page.goto(BASE+'#/author-nietzsche');
    const reading=readings.locator('[data-a0-np-dest="'+id+'"]');
