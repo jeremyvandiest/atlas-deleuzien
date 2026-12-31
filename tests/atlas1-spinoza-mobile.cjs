@@ -80,6 +80,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
   await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
   console.log(kind,'Éthique II : 14 moments, 56 paragraphes, 4 tableaux, 14 questions et '+local2.length+' renvois locaux ; propositions et physique préservées');
+
+  // The new reading remains in the same original book, and both routes to a definition reach its unique historical node.
+  await register.locator(':scope > summary').click();await ethics.locator(':scope > summary').click();
+  if(!(await whole.evaluate(d=>d.open)))await whole.locator(':scope > summary').click();await whole.locator('[data-a0-jump="a0-eth-iii-reading"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iii-reading');
+  const ec3=ethics.locator('#a0-eth-iii-reading');await ec3.waitFor({state:'visible'});
+  assert.equal(await ec3.locator('[data-eth-iii-unit]').count(),17);assert.equal(await ec3.locator('[data-eth-iii-prose] > p').count(),68);assert.equal(await ec3.locator('[data-eth-iii-question]').count(),17);assert.equal(await ec3.locator('table').count(),4);assert.ok(await ec3.locator('[data-a0-context-regime="Éthique III — Spinoza"]').count()>=120);
+  const local3=await ec3.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));assert.deepEqual(await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),local3),[]);
+  assert.equal(await ec3.locator('[data-a0-np-dest]').count(),10);assert.equal(await ethics.locator('[data-a1-spinoza-affect-def]').count(),48);
+  const part3map=ec3.locator('#a0-eth-iii-map');await part3map.locator(':scope > summary').click();assert.equal(await part3map.locator('tbody tr').count(),17);
+  await part3map.locator('[data-a0-jump="a0-eth-iii-conatus"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iii-conatus');
+  const refs3=ec3.locator('#a0-eth-iii-conatus-refs');await refs3.locator(':scope > summary').click();await refs3.getByRole('button',{name:'III.7',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-iii-prop')==='7'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);await page.locator('[data-a0-return]').click();
+  await part3map.locator('[data-a0-jump="a0-eth-iii-definitions"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iii-definitions');
+  const defRefs=ec3.locator('#a0-eth-iii-definitions-refs');await defRefs.locator(':scope > summary').click();
+  await defRefs.locator('details > summary').filter({hasText:'DA.45–48'}).click();await defRefs.getByRole('button',{name:'DA.48 · Lubricité',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-affect-def')==='48'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Ethique III overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
+  await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
+  console.log(kind,'Éthique III : 17 moments, 68 paragraphes, 4 tableaux, 17 questions et '+local3.length+' renvois locaux ; propositions et 48 définitions préservées');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
   const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
