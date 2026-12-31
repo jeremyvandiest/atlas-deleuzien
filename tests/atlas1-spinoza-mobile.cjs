@@ -189,6 +189,38 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   console.log(kind,'Letters: 39 moments, 117 paragraphs, 9 tables, 184 term occurrences, 85 letters, 29 chains and 29 historical questions preserved, 29 local and 10 external reciprocal links');
 
+  // The linguistic reading is indexed by actual chapters; documents preserve their own authorship and source cards.
+  await page.locator('[data-spc-guide] [data-a0-jump="a0-spg-reading"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spg-reading');
+  const gr=page.locator('#a0-spg-reading'),gArch=page.locator('#a0-spg-references');
+  assert.equal(await gArch.evaluate(n=>n.open),false);assert.equal(await gr.locator('[data-spg-unit]').count(),9);assert.equal(await gr.locator('[data-spg-prose] > p').count(),27);assert.equal(await gr.locator('table').count(),4);assert.equal(await gr.locator('[data-spg-chapter]').count(),33);assert.equal(await gr.locator('[data-a0-context-regime="Précis de grammaire hébraïque — Spinoza"]').count(),36);
+  assert.equal(await gArch.locator('[data-a1-spinoza-grammar-row]').count(),4);
+  const grMap=gr.locator('#a0-spg-map');await grMap.locator(':scope > summary').click();assert.equal(await grMap.locator('tbody tr').count(),9);
+  await grMap.locator('[data-a0-jump="a0-spg-nom"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spg-nom');
+  await gr.locator('#a0-spg-nom [data-a0-jump="a0-eth-i-distinction"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-i-distinction');
+  assert.ok(await page.locator('#a0-eth-i-distinction [data-spc-local-return="g-nom"] [data-a0-jump="a0-spg-nom"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-5').open);
+  await page.locator('[data-a0-return]').click();
+  const chapterIndex=gr.locator('#a0-spg-chapters');await chapterIndex.locator(':scope > summary').click();assert.equal(await chapterIndex.locator('tbody tr').count(),33);
+  await chapterIndex.locator('[data-a0-jump="a0-spg-ch-XXXIII"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spg-ch-XXXIII'&&document.querySelector('#a0-spg-participe-chapters').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spg-participe-chapters').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Grammar overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  await page.locator('[data-spc-guide] [data-a0-jump="a0-spdoc-reading"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spdoc-reading');
+  const docs=page.locator('#a0-spdoc-reading'),docArch=page.locator('#a0-spdoc-references');
+  assert.equal(await docArch.evaluate(n=>n.open),false);assert.equal(await docs.locator('[data-spdoc-unit]').count(),6);assert.equal(await docs.locator('[data-spdoc-prose] > p').count(),18);assert.equal(await docs.locator('table').count(),3);assert.equal(await docArch.locator('[data-a1-spinoza-appendix-entry]').count(),6);assert.equal(await docs.locator('[data-a0-context-regime="Appendices documentaires — dossier Spinoza"]').count(),19);
+  assert.equal(await page.locator('[data-spc-local-return]').count(),19);
+  const dm=docs.locator('#a0-spdoc-map');await dm.locator(':scope > summary').click();assert.equal(await dm.locator('tbody tr').count(),6);
+  await dm.locator('[data-a0-jump="a0-spdoc-jelles"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spdoc-jelles');
+  await docs.locator('#a0-spdoc-jelles [data-a0-jump="a0-spdoc-source-jelles"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spdoc-source-jelles'&&document.querySelector('#a0-spdoc-references').open);
+  assert.ok(await docArch.locator('#a0-spdoc-source-jelles [data-spdoc-source-return] [data-a0-jump="a0-spdoc-jelles"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spdoc-references').open);
+  await docs.locator('#a0-spdoc-jelles [data-a0-jump="a0-ttp-foi"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ttp-foi');
+  assert.ok(await page.locator('#a0-ttp-foi [data-spc-local-return="d-jelles"] [data-a0-jump="a0-spdoc-jelles"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-4').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Documents overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  console.log(kind,'Grammar and documents: 33 chapters, 9 grammar movements, 6 documentary readings, 45 paragraphs, 7 tables, 55 contextual term occurrences, 19 local and 4 remote reciprocal links');
+  
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
