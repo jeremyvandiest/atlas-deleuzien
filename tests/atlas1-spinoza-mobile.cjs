@@ -5,9 +5,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  const kind=process.env.ATLAS_BROWSER||'chromium',browser=await ({chromium,webkit}[kind]).launch();
  try{
   const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,serviceWorkers:'block'});
+  // A returning reader may have open panels saved by the preceding layout.
+  // The migration clears positional panel IDs while preserving the main anchor.
+  await context.addInitScript(()=>{if(!localStorage.getItem('atlas1-v11-reading'))localStorage.setItem('atlas1-v11-reading',JSON.stringify({spinozaAuthorLayout:1,'author-spinoza':{anchor:'a0-spinoza-author-reading',y:400,open:['d0','d1','d2','d10','d22']},trail:[{route:'author-spinoza'}]}))});
   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));
   await page.goto(BASE+'#/author-spinoza');
-  const guide=page.locator('#a0-spinoza-author-reading');await guide.waitFor();
+  const guide=page.locator('#a0-spinoza-author-reading');await guide.waitFor();assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('atlas1-v11-reading')).spinozaAuthorLayout),2);
   const actual=await page.evaluate(()=>{
    const c=document.querySelector('#a0-content');const nodes=[...c.querySelectorAll('#a0-spinoza-author-index > summary,#a0-spinoza-author-map > summary,#a0-spinoza-corpus-registre > summary,#a0-spinoza-readings > [data-a0-np-dest]')];
    const inventory={};for(const sel of ['[data-a1-spinoza-text]','[data-a1-spinoza-tie-paragraph]','[data-a1-spinoza-ethics-prop]','[data-a1-spinoza-ethics-ii-prop]','[data-a1-spinoza-ethics-iii-prop]','[data-a1-spinoza-ethics-iv-prop]','[data-a1-spinoza-ethics-v-prop]','[data-a1-spinoza-tp-article]','[data-a1-spinoza-letter]','[data-a1-spinoza-appendix-entry]','[data-a1-spinoza-synthesis-module]','[data-a1-spinoza-synthesis-chain]','[data-a1-spinoza-synthesis-tension]','[data-a1-spinoza-network-entry]'])inventory[sel]=c.querySelectorAll(sel).length;

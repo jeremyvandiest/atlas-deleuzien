@@ -14,7 +14,7 @@ if(store.kantLayout!==1){for(const r of ['author-kant','work-kant'])delete store
 if(store.nietzscheLayout!==1){for(const r of ['author-nietzsche','work-nietzsche'])delete store[r];store.trail=store.trail.filter(t=>!['author-nietzsche','work-nietzsche'].includes(t.route));store.nietzscheLayout=1;persist()}
 if(store.royLayout!==1){delete store['work-royaumont'];store.trail=store.trail.filter(t=>t.route!=='work-royaumont');store.royLayout=1;persist()}
 if(store.klLayout!==1){delete store['author-klossowski'];store.trail=store.trail.filter(t=>t.route!=='author-klossowski');store.klLayout=1;persist()}
-if(store.spinozaAuthorLayout!==1){delete store['author-spinoza'];store.trail=store.trail.filter(t=>t.route!=='author-spinoza');store.spinozaAuthorLayout=1;persist()}
+if(store.spinozaAuthorLayout!==2){const r='author-spinoza',old=store[r];delete store[r];if(old?.anchor&&/^a0-spinoza-author-(reading|ontologie|connaissance|individu|affects|liberte|politique|reference)$/.test(old.anchor))store[r]={...old,open:[],y:0,resumeAnchor:true};store.trail=store.trail.filter(t=>t.route!==r);store.spinozaAuthorLayout=2;persist()}
 let state={};
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=n=>String(n?.textContent||'').replace(/\s+/g,' ').trim();
@@ -3144,7 +3144,7 @@ function installSpinozaOriginalEpuration(c,r){
   if(originalBook){
    const bookBody=originalBook.querySelector(':scope > .bodytext');
    if(bookBody){
-    for(const n of [...bookBody.querySelectorAll(':scope > .a0-source-ref')])refs.prepend(n);
+    for(const n of [...bookBody.querySelectorAll(':scope > .a0-source-ref')])refs.querySelector(':scope > summary').after(n);
     for(const n of [...bookBody.querySelectorAll(':scope > [data-sp-audit-source-bridge]')])extra.append(n);
    }
   }
