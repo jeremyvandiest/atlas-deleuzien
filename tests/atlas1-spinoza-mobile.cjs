@@ -43,7 +43,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    const c=document.querySelector('#a0-content'),units=[...c.querySelectorAll('[data-sp-ex-unit]')];
    return {toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,ids:units.map(u=>u.dataset.spExUnit),paragraphs:units.map(u=>u.querySelectorAll(':scope > .a0-course-body > p').length),depth:c.querySelectorAll('[data-sp-ex-depth]').length,cases:c.querySelectorAll('[data-sp-ex-case]').length,tables:c.querySelectorAll('table').length,terms:c.querySelectorAll('[data-a0-context-regime="Spinoza et le problème de l’expression"]').length,refs:units.every(u=>u.querySelector(':scope > .a0-source-ref')?.textContent.includes('PDF')),hidden:units.some(n=>!!n.closest('details')),missing:[...c.querySelectorAll('[data-a0-jump]')].map(n=>n.dataset.a0Jump).filter(x=>!document.getElementById(x))};
   });
-  console.log('Expression inventory',JSON.stringify(book));assert.equal(book.toc,8);assert.deepEqual(book.ids,['intro','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','conclusion','appendice']);
+  assert.equal(book.toc,8);assert.deepEqual(book.ids,['intro','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','conclusion','appendice']);
   assert.ok(book.paragraphs.every(n=>n===3));assert.equal(book.depth,22);assert.equal(book.cases,8);assert.equal(book.tables,6);assert.equal(book.terms,66);assert.ok(book.refs);assert.equal(book.hidden,false);assert.deepEqual(book.missing,[]);
   const exprMap=page.locator('#a0-sp-ex-map');await exprMap.locator(':scope > summary').click();assert.equal(await exprMap.locator('tbody tr').count(),22);
   await exprMap.locator('[data-a0-jump="a0-sp-ex-xvii"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-sp-ex-xvii');
@@ -56,11 +56,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await page.locator('[data-a1-spinoza-expression] [data-a0-np-dest="work-spinoza-expression"]').count(),22);
   await page.locator('[data-a0-return]').click();await expression.waitFor();
   await page.locator('[data-a0-return]').click();await guide.waitFor();
-  await cmp.filter({hasText:'Philosophie pratique'}).click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-spinoza-pratique-reading"]').click();
-  await page.waitForFunction(()=>location.hash==='#/work-spinoza'&&document.activeElement?.id==='a0-spinoza-pratique-reading');
-  assert.equal(await page.locator('[data-a1-spinoza-pratique]').count(),6);await page.locator('[data-a0-return]').click();await guide.waitFor();
+  await cmp.filter({hasText:'Philosophie pratique'}).click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-pr-reading"]').click();
+  await page.waitForFunction(()=>location.hash==='#/work-spinoza-pratique'&&document.activeElement?.id==='a0-sp-pr-reading');
+  const practical=page.locator('#a0-sp-pr-reading');await practical.waitFor();
+  const pp=await page.evaluate(()=>{
+   const c=document.querySelector('#a0-content'),units=[...c.querySelectorAll('[data-sp-pr-unit]')];
+   return {toc:document.querySelectorAll('#a0-toc .a0-toc-item').length,units:units.length,paragraphs:units.map(u=>u.querySelectorAll(':scope > .a0-course-body > p').length),depth:c.querySelectorAll('[data-sp-pr-depth]').length,cases:c.querySelectorAll('[data-sp-pr-case]').length,tables:c.querySelectorAll('table').length,terms:c.querySelectorAll('[data-a0-context-regime="Spinoza. Philosophie pratique"]').length,hidden:units.some(n=>!!n.closest('details')),missing:[...c.querySelectorAll('[data-a0-jump]')].map(n=>n.dataset.a0Jump).filter(x=>!document.getElementById(x))};
+  });
+  assert.equal(pp.toc,8);assert.equal(pp.units,28);assert.ok(pp.paragraphs.every(n=>n===3));assert.equal(pp.depth,28);assert.equal(pp.cases,10);assert.equal(pp.tables,10);assert.equal(pp.terms,101);assert.equal(pp.hidden,false);assert.deepEqual(pp.missing,[]);
+  const ppMap=page.locator('#a0-sp-pr-map');await ppMap.locator(':scope > summary').click();assert.equal(await ppMap.locator('tbody tr').count(),6);
+  await ppMap.locator('[data-a0-jump="a0-sp-pr-section-3"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-sp-pr-section-3');
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Pratique overflow '+JSON.stringify(w))}
+  await page.locator('[data-a0-return]').click();
+  const legacyBtn=page.locator('#a0-sp-pr-section-3 > [data-a0-np-dest="work-spinoza"]');await legacyBtn.click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-sp-pr-legacy-3"]').click();
+  await page.waitForFunction(()=>location.hash==='#/work-spinoza'&&document.activeElement?.id==='a0-sp-pr-legacy-3');
+  assert.equal(await page.locator('[data-a1-spinoza-pratique]').count(),6);assert.equal(await page.locator('[data-a1-spinoza-pratique] [data-a0-np-dest="work-spinoza-pratique"]').count(),6);
+  await page.locator('[data-a0-return]').click();await practical.waitFor();await page.locator('[data-a0-return]').click();await guide.waitFor();
+  await page.goto(BASE+'#/works');const ppCatalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-pratique"]');assert.equal(await ppCatalogue.count(),1);await ppCatalogue.click();await practical.waitFor();
+  const ppLinks=await page.locator('#a0-content [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
+  const ppInvalid=await page.evaluate(links=>{
+   const original=location.hash;const miss=[];
+   for(const [r,anchor] of links){history.replaceState(null,'','#/'+r);render();if(!document.getElementById(anchor))miss.push([r,anchor])}
+   history.replaceState(null,'',original);render();return miss;
+  },ppLinks);assert.deepEqual(ppInvalid,[]);
+  console.log(kind,'Philosophie pratique : 28 unités, 84 paragraphes, 10 tableaux, 59 notions contextualisées, 10 questions corrigées et '+ppLinks.length+' liens vérifiés');
   // Catalogue entry is unique. Check all chapter-to-source destinations exist, including old and reciprocal links.
-  await page.goto(BASE+'#/works');const catalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-expression"]');await catalogue.waitFor();assert.equal(await catalogue.count(),1);
+  await page.goto(BASE+'#/works');const catalogue=page.locator('#a0-content [data-a0-nav="work-spinoza-expression"]');assert.equal(await catalogue.count(),1);
   await catalogue.click();await expression.waitFor();
   const links=await page.locator('[data-sp-ex-unit] [data-a0-np-dest]').evaluateAll(nodes=>nodes.map(n=>[n.dataset.a0NpDest,n.dataset.a0NpFocus]));
   const valid=await page.evaluate(links=>{
