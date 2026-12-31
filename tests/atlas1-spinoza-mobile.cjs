@@ -90,6 +90,42 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   console.log(kind,'Court Traité : 16 mouvements, 48 paragraphes, 5 tableaux, 41 unités historiques, 18 ateliers, '+ctLinks.length+' accès internes et 4 raccords externes');
 
+  // The two editions of 1663 have separate reading architectures and intact source archives.
+  await page.locator('[data-pp-author-link="ppd"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ppd-reading');
+  const ppd=page.locator('#a0-ppd-reading'),ppdArchive=page.locator('#a0-ppd-references');
+  assert.equal(await ppdArchive.evaluate(n=>n.open),false);assert.equal(await ppd.locator('[data-pp-unit]').count(),14);assert.equal(await ppd.locator('[data-pp-prose] > p').count(),42);assert.equal(await ppd.locator('table').count(),4);assert.equal(await ppd.locator('[data-a0-context-regime="Principes de la philosophie de Descartes — Spinoza"]').count(),49);assert.equal(await ppd.locator('[data-a0-np-dest]').count(),3);
+  assert.deepEqual(await ppdArchive.locator('[data-a1-spinoza-ppd-prop]').evaluateAll(nodes=>nodes.map(n=>Number(n.getAttribute('data-a1-spinoza-ppd-prop')))),Array.from({length:21},(_,i)=>i+1));
+  assert.deepEqual(await ppdArchive.locator('[data-a1-spinoza-ppd-second-prop]').evaluateAll(nodes=>nodes.map(n=>Number(n.getAttribute('data-a1-spinoza-ppd-second-prop')))),Array.from({length:37},(_,i)=>i+1));
+  assert.equal(await ppdArchive.locator('[data-a1-spinoza-ppd-fragment-unit]').count(),5);
+  assert.equal(await ppdArchive.locator('[data-a1-spinoza-ppd-quiz],[data-a1-spinoza-ppd-second-lab],[data-a1-spinoza-ppd-fragment-lab]').count(),8);
+  const ppdMap=ppd.locator('#a0-ppd-map');await ppdMap.locator(':scope > summary').click();assert.equal(await ppdMap.locator('tbody tr').count(),14);
+  await ppdMap.locator('[data-a0-jump="a0-ppd-preuves"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-ppd-preuves');
+  const ppdRefs=ppd.locator('#a0-ppd-preuves-refs');await ppdRefs.locator(':scope > summary').click();await ppdRefs.locator('[data-a0-jump="a0-ppd-source-I-7"]').click();
+  await page.waitForFunction(()=>document.querySelector('#a0-ppd-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-ppd-prop')==='7');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ppd-references').open);
+  await ppd.locator('#a0-ppd-mouvement [data-a0-jump="a0-pm-ordre"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-pm-ordre');
+  assert.ok(await page.locator('#a0-pm-ordre [data-a0-jump="a0-ppd-mouvement"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-3').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Principles overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  await page.locator('[data-pp-author-link="pm"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-pm-reading');
+  const pm=page.locator('#a0-pm-reading'),pmArchive=page.locator('#a0-pm-references');
+  assert.equal(await pmArchive.evaluate(n=>n.open),false);assert.equal(await pm.locator('[data-pp-unit]').count(),11);assert.equal(await pm.locator('[data-pp-prose] > p').count(),33);assert.equal(await pm.locator('table').count(),4);assert.equal(await pm.locator('[data-a0-context-regime="Pensées métaphysiques — Spinoza"]').count(),44);assert.equal(await pm.locator('[data-a0-np-dest]').count(),3);
+  assert.equal(await pmArchive.locator('[data-a1-spinoza-pm-index]').count(),18);assert.equal(await pmArchive.locator('[data-a1-spinoza-pm-first]:not([data-a1-spinoza-pm-first=""])').count(),5);assert.equal(await pmArchive.locator('[data-a1-spinoza-pm-unit]').count(),1);assert.equal(await pmArchive.locator('[data-a1-spinoza-pm-second-unit]').count(),12);
+  assert.equal(await pmArchive.locator('[data-a1-spinoza-pm-first-lab],[data-a1-spinoza-pm-second-lab],[data-a1-spinoza-pm-quiz]').count(),9);assert.equal(await pmArchive.locator('[data-a1-spinoza-pm-tension]').count(),5);
+  const pmMap=pm.locator('#a0-pm-map');await pmMap.locator(':scope > summary').click();assert.equal(await pmMap.locator('tbody tr').count(),11);
+  await pmMap.locator('[data-a0-jump="a0-pm-creation"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-pm-creation');
+  const pmRefs=pm.locator('#a0-pm-creation-refs');await pmRefs.locator(':scope > summary').click();await pmRefs.locator('[data-a0-jump="a0-pm-source-II-10"]').click();
+  await page.waitForFunction(()=>document.querySelector('#a0-pm-references').open&&document.activeElement?.getAttribute('data-a1-spinoza-pm-second-unit')==='10');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-pm-references').open);
+  await pm.locator('#a0-pm-creation [data-a0-jump="a0-eth-i-production"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-i-production');
+  assert.ok(await page.locator('#a0-eth-i-production [data-a0-jump="a0-pm-creation"]').isVisible());
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-original-5').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Pensées overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
+  assert.equal(await page.locator('[data-pp-local-return]').count(),16);
+  console.log(kind,'1663 : 25 mouvements, 75 paragraphes, 8 tableaux, 93 occurrences contextualisées, 60 propositions et 18 chapitres préservés, 16 raccords locaux et 6 externes');
+
   // The text stays in the author register; the continuous reading is not another catalogue entry.
   await register.locator(':scope > summary').click();
   const ethics=register.locator('[data-a1-spinoza-text="5"]');await ethics.locator(':scope > summary').click();
