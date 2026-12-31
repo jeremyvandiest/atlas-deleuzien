@@ -103,6 +103,28 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
   await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
   console.log(kind,'Éthique III : 17 moments, 68 paragraphes, 4 tableaux, 17 questions et '+local3.length+' renvois locaux ; propositions et 48 définitions préservées');
+  // Part IV: all propositions and chapters of the appendix remain unique historical targets.
+  await register.locator(':scope > summary').click();await ethics.locator(':scope > summary').click();
+  if(!(await whole.evaluate(d=>d.open)))await whole.locator(':scope > summary').click();await whole.locator('[data-a0-jump="a0-eth-iv-reading"]').click();
+  await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iv-reading');
+  const ec4=ethics.locator('#a0-eth-iv-reading');await ec4.waitFor({state:'visible'});
+  assert.equal(await ec4.locator('[data-eth-iv-unit]').count(),24);assert.equal(await ec4.locator('[data-eth-iv-prose] > p').count(),96);assert.equal(await ec4.locator('[data-eth-iv-question]').count(),24);assert.equal(await ec4.locator('table').count(),6);assert.ok(await ec4.locator('[data-a0-context-regime="Éthique IV — Spinoza"]').count()>=170);
+  const local4=await ec4.locator('[data-a0-jump]').evaluateAll(nodes=>nodes.map(n=>n.dataset.a0Jump));assert.deepEqual(await page.evaluate(ids=>ids.filter(id=>!document.getElementById(id)),local4),[]);
+  assert.equal(await ec4.locator('[data-a0-np-dest]').count(),13);assert.equal(await ethics.locator('[data-a1-spinoza-ethics-iv-appendix-chapter]').count(),32);
+  const part4map=ec4.locator('#a0-eth-iv-map');await part4map.locator(':scope > summary').click();assert.equal(await part4map.locator('tbody tr').count(),24);
+  await part4map.locator('[data-a0-jump="a0-eth-iv-verite"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iv-verite');
+  const refs4=ec4.locator('#a0-eth-iv-verite-refs');await refs4.locator(':scope > summary').click();await refs4.getByRole('button',{name:'IV.14',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-iv-prop')==='14'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);await page.locator('[data-a0-return]').click();
+  await part4map.locator('[data-a0-jump="a0-eth-iv-app-5"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-eth-iv-app-5');
+  const appRefs=ec4.locator('#a0-eth-iv-app-5-refs');await appRefs.locator(':scope > summary').click();
+  await appRefs.getByRole('button',{name:'Ch. 32 · Finitude et accord avec la nécessité',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement?.getAttribute('data-a1-spinoza-ethics-iv-appendix-chapter')==='32'&&document.querySelector('#a0-ethique-references').open);
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-ethique-references').open);
+  for(const w of [{width:390,height:844},{width:844,height:390}]){await page.setViewportSize(w);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'Ethique IV overflow '+JSON.stringify(w))}
+  await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
+  await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
+  console.log(kind,'Éthique IV : 24 moments, 96 paragraphes, 6 tableaux, 24 questions et '+local4.length+' renvois locaux ; propositions et 32 chapitres de l’appendice préservés');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
   const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
