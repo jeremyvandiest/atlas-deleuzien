@@ -17382,6 +17382,285 @@ function installSpinozaLettersReading(c,r){
  for(const [key,id,label] of splLocal){const target=c.querySelector('#'+id);if(!target)continue;const box=document.createElement('div');box.className='a0-index-list';box.dataset.splLocalReturn=key;box.innerHTML=jump('Correspondance · '+titleOf(key),spLettersId(key));(target.querySelector(':scope > .bodytext')||target).append(box)}
 }
 
+const spGrReg='Précis de grammaire hébraïque — Spinoza',spDocReg='Appendices documentaires — dossier Spinoza',spGrId=k=>'a0-spg-'+k,spDocId=k=>'a0-spdoc-'+k;
+// Lecture éditoriale de l'architecture conservée, distincte d'une grammaire moderne ou d'une collation du latin.
+const spGrRead=[
+ ['lettres',1,4,'Distinguer ce que la voix fait et ce que l’écriture indique','Comment remonter du signe écrit à la formation de la parole ?','La description part des gestes, des sons, de leur notation et de ce qui change dans l’énoncé.',[
+  'Nous rencontrons une langue ancienne le plus souvent sous la forme d’un écrit. Mais la grammaire ne peut pas commencer en traitant chaque caractère comme une unité de son identique aux lettres du français ou du latin. Spinoza ouvre son ouvrage en distinguant la formation articulatoire indiquée par les lettres et la détermination du son par les voyelles. Il se donne ainsi des éléments de description avant de construire les formes des mots.',
+  'Les trois chapitres suivants examinent les caractères, les voyelles et les accents, avec leurs différences et leurs conditions d’emploi. Ce n’est pas un simple alphabet à mémoriser : la variation des sons et des marques doit être comprise relativement aux unités qu’elle contribue à former. La vocalisation ou l’accentuation d’un texte participe à sa lecture et ne sont donc pas des données que l’interprète peut systématiquement négliger.',
+  'La portée philosophique de cette entrée est méthodologique. Pour établir une signification, il faut d’abord identifier les conditions de production et de transmission d’un signe. Mais les analyses phonétiques et les classifications particulières appartiennent à une grammaire du XVIIe siècle ; elles ne sont ni une linguistique moderne ni une démonstration de la théorie spinoziste des attributs.'
+ ],['Signe','Vocalisation','Accent','Usage linguistique']],
+ ['nom',5,5,'Faire du nom une catégorie directrice','Pourquoi une action peut-elle être exprimée par une forme nominale ?','Le nom reçoit une extension qui dépasse la désignation d’une chose séparée.',[
+  'Une grammaire peut partir de la distinction familière entre des mots qui désignent les choses et des verbes qui expriment des actions. Spinoza choisit une autre unité d’analyse : il donne au nom une fonction très étendue, capable de faire comprendre aussi des qualités, des déterminations et des rapports. Le verbe sera à son tour étudié à partir de formes nominales de l’action.',
+  'Prenons une comparaison en français : le voyage, le voyageur, voyager et voyageant ne jouent pas le même rôle dans la phrase, bien qu’ils permettent de décrire un même domaine d’activité. Cet exemple est un moyen de saisir le problème, pas un paradigme hébraïque. Il permet de comprendre pourquoi la dénomination d’une action et l’attribution de cette action à quelqu’un doivent être distinguées.',
+  'La proximité du vocabulaire nominal avec les catégories de substance, d’attribut et de mode invite à comparer les deux démarches mais n’autorise pas à les identifier. Un pronom ou un nom ne devient pas une substance métaphysique. Le chapitre V doit être retenu pour sa décision grammaticale, dont l’interprétation philosophique reste une question à examiner.'
+ ],['Nom grammatical','Catégorie grammaticale','Substance','Mode']],
+ ['flexions',6,9,'Passer du nom isolé à ses variations et ses relations','Que devons-nous connaître pour expliquer une forme rencontrée dans un texte ?','Les formes se comprennent par leurs modifications et leur emploi, pas seulement par leur entrée de dictionnaire.',[
+  'Les chapitres VI à IX prolongent la catégorie nominale par les variations de forme, les genres et les usages du nom. Il ne suffit plus de reconnaître une unité lexicalement : il faut comprendre ce que font ses changements. Dans les langues, la manière d’exprimer une relation peut modifier un mot, la distribution de ses marques ou son rapport au mot voisin.',
+  'La distinction entre forme autonome et état construit donne un exemple central. Une série de formes nominales ne présente pas simplement plusieurs objets ; elle indique aussi comment un nom s’inscrit dans une relation, notamment celle qui l’unit à un complément. Une traduction qui ferait disparaître cette relation pourrait changer la lecture du passage.',
+  'La difficulté est de retrouver les régularités sans les supposer uniformes. Les formes rencontrées dans les textes servent à éprouver la classification, tandis que les tableaux aident à reconstruire les relations. Ce travail relève de la morphologie et de l’usage : il ne suffit pas à affirmer une nécessité absolue au sens de l’Éthique.'
+ ],['Morphologie','Flexion','Genre grammatical','État construit']],
+ ['relations',10,11,'Exprimer les relations et reprendre un terme','Comment plusieurs expressions peuvent-elles se rapporter au même être ou à une même situation ?','Les prépositions et pronoms rendent lisibles des dépendances que les mots isolés ne peuvent pas donner.',[
+  'Dans un texte, ce n’est pas seulement la signification d’un mot qui importe ; il faut aussi établir ce qui se rapporte à quoi. Les chapitres X et XI étudient les éléments relationnels, les adverbes et les pronoms. Les classes grammaticales contribuent ainsi à distinguer la chose dont on parle, la relation dont il est question et les participants à l’action.',
+  'Dans la phrase française « son livre », connaître le mot livre n’indique pas de qui il est question. Il faut relier le possessif au contexte. À l’inverse, la forme du possessif peut donner une indication sur la personne concernée sans décrire cette personne. Ce genre de distinction montre pourquoi la forme et l’usage doivent se compléter. La comparaison est illustrative, non une traduction d’un exemple de Spinoza.',
+  'Nous rejoignons ici l’exigence du TTP VII : comprendre une parole selon la langue dans laquelle elle a été transmise. La grammaire contribue à lever certaines ambiguïtés ; elle ne permet pas à elle seule de trancher une intention historique incertaine ni de déterminer si l’affirmation comprise est vraie.'
+ ],['Relation grammaticale','Pronom','Sens','Interprétation']],
+ ['infinitifs',12,13,'De la forme infinitive au verbe conjugué','Comment construire les formes d’une action à partir de relations déterminées ?','La forme nominale de l’action devient un verbe par les déterminations de personne, de temps et de mode.',[
+  'Les chapitres XII et XIII sont le pivot de l’ouvrage. Spinoza analyse les formes infinitives comme des expressions de l’action, puis explique comment les modifications qui les affectent construisent les formes conjuguées. Il ne commence donc pas par une liste autonome de verbes qu’il faudrait mémoriser avant de pouvoir les comparer.',
+  'Le lecteur peut penser à la différence entre « aider », « être aidé », « faire aider » et « s’aider soi-même ». Ces formulations françaises ne décrivent pas les paradigmes hébreux, mais elles isolent plusieurs relations possibles dans le champ d’une action : l’activité, la passivité, la causalité et le retour de l’action sur un même participant. Le chapitre XII distingue aussi des formes simples ou intensives ; le XIII ajoute les variations de temps, de mode et de personne.',
+  'La classification propre à Spinoza distingue les espèces de formes d’action et les familles de conjugaison selon les modifications de leurs éléments. Il répartit ces dernières en huit classes pour son exposition. Il faut garder ces deux axes distincts : ce ne sont ni huit voix ni une reprise des classifications hébraïques actuelles.'
+ ],['Nom infinitif','Voix grammaticale','Conjugaison','Mode grammatical']],
+ ['paradigmes',14,21,'Suivre les opérations sur l’action','Comment les différents rapports de l’action deviennent-ils des séries de formes ?','Une première famille de conjugaison sert de base explicative pour comparer les voix et leurs variations.',[
+  'Les chapitres XIV à XXI font travailler le modèle sur des paradigmes. Le premier groupe de conjugaison est présenté au moyen d’une forme verbale de référence ; les chapitres distinguent ensuite les formes passives, intensives, dérivées et réfléchies. L’enjeu est d’expliciter l’opération qui permet de passer d’une relation à l’autre, au lieu de ranger toutes les formes sous une seule appellation.',
+  'Une même action descriptive peut changer quand le rôle grammatical de ses participants change, ou lorsqu’une expression en indique la causalité ou la répétition. On ne peut pourtant pas remplacer mécaniquement chaque forme par une seule interprétation française : les rapports sémantiques et les conditions propres d’attestation importent. La classification est un instrument d’enquête, pas une machine de traduction universelle.',
+  'Ces séries illustrent ce que signifie expliquer des transformations dans la grammaire. Le cas relativement régulier sert de terme de comparaison aux cas qui suivent. La valeur de cette méthode tient à la capacité de rendre les formes intelligibles ; la comparaison avec la construction géométrique ne fait pas des formes verbales des conséquences a priori de la substance.'
+ ],['Paradigme','Voix grammaticale','Conjugaison','Analogie']],
+ ['variations',22,29,'Comparer les classes de conjugaison','Que fait-on quand une forme ne suit pas le premier paradigme ?','On cherche les modifications spécifiques à d’autres familles plutôt que de recommencer toute la description.',[
+  'Le traité parcourt ensuite les autres familles de conjugaison. Spinoza compare leurs formes aux tableaux déjà construits et signale les différences qui requièrent une autre explication, notamment les variations liées à certaines lettres. Au chapitre XXVI, il isole des formes relevant de plusieurs familles déjà introduites, au lieu de multiplier automatiquement les nouvelles classes.',
+  'Une difficulté fréquente pour le lecteur est de prendre l’exception apparente pour un phénomène sans relation avec ce qui précède. Le parcours invite au contraire à demander si une variation s’explique par une transformation identifiable, un rapport avec une autre famille ou une attestation différente. Ces chapitres sont techniques en eux-mêmes ; leur intérêt pour Atlas 1 est l’organisation de l’enquête, non la maîtrise pratique de leurs tableaux.',
+  'Mais l’analogie a une limite : une ressemblance entre deux formes ne prouve pas qu’elles aient la même histoire ou le même sens. Il faut donc conserver les cas qui résistent à la description et ne pas projeter une régularité abstraite sur une langue dont le corpus ancien est incomplet.'
+ ],['Conjugaison','Racine grammaticale','Analogie','Attestation']],
+ ['exceptions',30,32,'Traiter la forme lacunaire et le cas problématique','Une irrégularité oblige-t-elle à renoncer à toute explication ?','On distingue la variation graphique, la structure de la forme et les limites du témoignage textuel.',[
+  'Les chapitres XXX et XXXI examinent des verbes dits défectifs, notamment lorsque certaines lettres attendues ne sont pas présentes dans une forme. Le problème est plus précis que celui d’un mot irrégulier : il faut comprendre la relation entre la forme observée, la racine dont elle relève et les modifications qui en rendent compte.',
+  'Le chapitre XXXII étend l’examen à des verbes dont la forme et la valeur ne s’accordent pas avec les classements attendus, ainsi qu’à certains verbes de structure particulière ou analysés comme composés. Spinoza peut discuter une explication grammaticale reçue, proposer une analogie et signaler qu’une attestation est insuffisante. Il importe de lire ces opérations sans les assimiler à des certitudes uniformes.',
+  'On trouve ici une discipline de l’incertitude particulièrement utile pour notre lecture du TTP : une singularité peut avoir une cause intelligible sans que celle-ci soit connue avec certitude. La différence entre expliquer un cas et combler une lacune de façon conjecturale doit rester visible. Les hypothèses grammaticales ne deviennent pas des démonstrations du seul fait qu’elles sont rationnellement formulées.'
+ ],['Racine grammaticale','Attestation','Régularité grammaticale','Conjecture']],
+ ['participe',33,33,'Le participe et la limite du texte conservé','Comment une forme peut-elle qualifier une chose à partir de l’action ?','Le dernier chapitre revient à l’articulation du nom, de la modification et du rapport temporel.',[
+  'Le chapitre XXXIII étudie les participes. Une forme peut faire intervenir l’action pour qualifier ce dont on parle, sans se comporter exactement comme un verbe conjugué. Spinoza expose leurs familles en liaison avec les types verbaux déjà étudiés : le dernier mouvement réemploie ainsi une partie importante de la construction précédente.',
+  'Cette articulation permet de revenir au rôle initial du nom. Les catégories ne sont pas des boîtes indépendantes ; elles permettent de décrire comment une action, une qualité et une relation deviennent exprimables. Mais l’analyse des participes reste grammaticale. Elle ne démontre ni l’identité de toutes les choses ni une théorie philosophique du langage achevée.',
+  'Le livre s’interrompt à trente-trois chapitres. Il annonce par endroits un travail syntaxique que le texte conservé ne développe pas sous la forme d’un traité complet. Le bon résultat de lecture est donc de comprendre la construction effectivement disponible et son programme, non d’inventer la partie manquante. C’est aussi la précaution que nous appliquons aux autres écrits inachevés de Spinoza.'
+ ],['Participe','Nom grammatical','Syntaxe','Inachèvement']]
+];
+// Le tableau indexe chaque chapitre sans feindre un commentaire des paradigmes hébreux ligne par ligne.
+const spGrChapters=[
+ ['I','Lettres et voyelles','Poser la différence entre articulation indiquée et détermination sonore.','lettres'],
+ ['II','Lettres','Décrire les caractères et les particularités articulatoires.','lettres'],
+ ['III','Voyelles','Organiser les marques vocaliques et leurs variations.','lettres'],
+ ['IV','Accents','Étudier les fonctions des marques d’accentuation.','lettres'],
+ ['V','Le nom','Élargir la catégorie nominale aux déterminations et relations.','nom'],
+ ['VI','Flexions nominales','Comparer les modifications des noms.','flexions'],
+ ['VII','Genre','Examiner le masculin, le féminin et leurs usages.','flexions'],
+ ['VIII','État construit','Décrire les formes du nom dans la relation à un autre terme.','flexions'],
+ ['IX','Usages du nom','Distinguer les fonctions du nom dans l’expression.','flexions'],
+ ['X','Prépositions et adverbes','Identifier les marques qui modifient ou relient les termes.','relations'],
+ ['XI','Pronoms','Comprendre les formes relatives à une personne ou à un référent.','relations'],
+ ['XII','Noms infinitifs','Distinguer les relations de l’action et leurs formes.','infinitifs'],
+ ['XIII','Conjugaison','Construire le verbe conjugué et distinguer familles et espèces.','infinitifs'],
+ ['XIV','Première conjugaison','Établir le paradigme verbal de référence.','paradigmes'],
+ ['XV','Passif','Décrire les formes où l’action est rapportée au patient.','paradigmes'],
+ ['XVI','Actif intensif','Étudier une modification de la forme active.','paradigmes'],
+ ['XVII','Passif intensif','Comparer la forme intensive rapportée au patient.','paradigmes'],
+ ['XVIII','Actif dérivé','Examiner les formes actives dérivées.','paradigmes'],
+ ['XIX','Passif dérivé','Construire le pendant passif des formes dérivées.','paradigmes'],
+ ['XX','Réfléchi actif','Décrire l’action rapportée au sujet lui-même.','paradigmes'],
+ ['XXI','Réfléchi passif','Poursuivre la distinction des rapports réfléchis.','paradigmes'],
+ ['XXII','Deuxième famille','Comparer ses modifications au modèle déjà introduit.','variations'],
+ ['XXIII','Troisième famille','Isoler les variations propres à cette classe.','variations'],
+ ['XXIV','Quatrième famille','Poursuivre la comparaison des paradigmes.','variations'],
+ ['XXV','Cinquième famille','Identifier les particularités de la famille.','variations'],
+ ['XXVI','Formes combinées','Examiner des variations qui relèvent de plusieurs familles.','variations'],
+ ['XXVII','Sixième famille','Exposer les nouvelles variations par contraste.','variations'],
+ ['XXVIII','Septième famille','Reprendre le modèle en tenant compte des différences.','variations'],
+ ['XXIX','Huitième famille','Achever le parcours des familles de conjugaison.','variations'],
+ ['XXX','Formes défectives','Expliquer certaines absences de lettre dans les formes.','exceptions'],
+ ['XXXI','Autres formes défectives','Examiner notamment les racines à lettres répétées.','exceptions'],
+ ['XXXII','Verbes déponents et autres cas','Discuter formes, sens, racines particulières et compositions.','exceptions'],
+ ['XXXIII','Participe','Revenir à la qualification d’une chose par l’action.','participe']
+];
+// Documents d'autres auteurs : la reconstruction indique ce que la source permet d'inférer, non ce que Spinoza aurait dit.
+const spDocRead=[
+ ['inventaire','Inventaire après décès et bibliothèque','1349–1368','Archives de 1677','Indication matérielle du milieu de travail',[
+  'L’inventaire dressé après la mort de Spinoza permet de partir de traces matérielles plutôt que d’une image préconçue du philosophe. Les titres recensés ouvrent l’enquête sur les ressources intellectuelles dont il disposait : études bibliques, sciences, philosophie et réflexion politique. La reconstruction actuelle d’une bibliothèque à partir de cet inventaire ne signifie pas que les exemplaires conservés soient tous les siens.',
+  'Un titre de livre est un indice susceptible de conduire à une comparaison. Ainsi les écrits des frères De la Court constituent une piste pour aborder les rapports entre intérêts, passions et institutions dans le Traité politique. La comparaison devient philosophiquement utile si elle décrit effectivement ce que le problème politique de Spinoza reprend ou transforme. L’inventaire ne démontre aucune reprise à lui seul.',
+  'Le dossier doit donc distinguer trois niveaux : possession documentée, lecture attestée par un autre indice et influence argumentée par une confrontation textuelle. Une absence dans l’inventaire ne prouve pas que le livre n’a jamais été lu ; une inscription ne suffit pas à établir l’adhésion. Cette règle vaut pour tout le corpus des sources intellectuelles.'
+ ],['Trace documentaire','Influence','Attestation']],
+ ['jelles','Préface de Jarig Jelles aux Opera posthuma','1369–1389','Texte éditorial de 1677','Construction d’une défense de la philosophie',[
+  'La publication posthume fait intervenir des proches de Spinoza qui prennent en charge la présentation de l’ensemble. La préface de Jelles, traduite en latin par Meyer, introduit une lecture favorable de l’auteur, de sa vie et de la portée de son travail. Elle est précieuse pour comprendre comment la pensée devient accessible à un public au-delà du cercle de correspondants.',
+  'Jelles cherche notamment à montrer la compatibilité des conclusions morales de la philosophie avec ce qu’il tient pour essentiel au christianisme. Cette stratégie pose une question précise lorsqu’on la compare au Traité théologico-politique : une convergence pratique sur certaines conduites ne signifie pas que la foi et la philosophie tirent leur autorité de la même source. Le texte de Spinoza doit rester le lieu de contrôle de cette distinction.',
+  'Jelles connaît personnellement Spinoza, ce qui donne à son récit un intérêt documentaire sans en faire un observateur sans point de vue. Lire la préface avec les lettres 44 et 48 bis puis les discussions religieuses permet d’articuler proximité, transmission et différence des positions. Nous ne transformons pas une préface en chapitre supplémentaire de l’Éthique.'
+ ],['Réception','Préface éditoriale','Foi','Interprétation']],
+ ['index','Index des Opera posthuma','1390–1440','Instrument de repérage de 1677, attribué à Meyer','Retour aux passages sans confusion des ordres',[
+  'L’index des œuvres posthumes rend possible un autre mode de lecture : au lieu de suivre un livre depuis sa première proposition, on part d’une matière et on retrouve différents passages. Son insertion dans l’édition de 1677 montre que la transmission philosophique suppose aussi des instruments de repérage.',
+  'Un index ne peut cependant pas être substitué à l’ordre d’un ouvrage. Trouver un mot dans deux textes ne suffit pas à établir l’identité de ses emplois. Dans l’Éthique, une proposition peut dépendre de définitions et d’autres propositions ; dans une lettre, la même notion peut répondre à une objection. Le trajet par les occurrences doit donc revenir aux problèmes et aux relations de démonstration.',
+  'Ce dossier permet de rendre explicite la justification de notre glossaire contextualisé : un outil référentiel est utile parce qu’il reconduit au texte et aux distinctions, pas parce qu’il substitue un classement général à la pensée. L’index historique, attribué à Meyer, est un objet documentaire en propre ; nous n’en reproduisons pas le relevé entrée par entrée.'
+ ],['Index','Occurrence','Contexte conceptuel']],
+ ['lucas','Vie de Spinoza attribuée à Lucas','1441–1455','Récit biographique publié en 1719 ; attribution discutée','Formation d’une figure exemplaire',[
+  'Le récit favorable attribué à Jean-Maximilien Lucas présente la conduite de Spinoza de manière exemplaire. Sa valeur pour comprendre la réception initiale tient à cette construction : l’existence du philosophe apparaît comme une manière de soutenir les exigences de la raison, dans un milieu où sa pensée suscite des oppositions.',
+  'Il faut séparer le récit d’une scène, le sens que le biographe lui donne et le fait que l’on peut établir indépendamment. Une anecdote admirable n’a pas davantage valeur de preuve qu’une anecdote infamante. La publication tardive et les incertitudes d’attribution interdisent de traiter toute parole rapportée comme une déclaration authentique de Spinoza.',
+  'Le chapitre sur la vie dans Spinoza. Philosophie pratique de Deleuze pose un autre problème : comment une philosophie engage-t-elle un mode de vie ? La biographie ancienne fournit des matériaux pour la comparaison ; la lecture deleuzienne est une construction philosophique à étudier en propre. Les deux plans peuvent s’éclairer mais ne se garantissent pas mutuellement.'
+ ],['Biographie','Réception','Mode de vie']],
+ ['kortholt','Préface de Sébastien Kortholt','1456–1458','Préface de 1700 à une réédition de Christian Kortholt','Réception hostile et qualification confessionnelle',[
+  'La préface de Sébastien Kortholt appartient à un contexte de contestation religieuse et philosophique. Le livre auquel elle est jointe réunit plusieurs adversaires désignés par son auteur. Le titre n’est pas celui du traité clandestin homonyme des trois imposteurs : le rapprochement des expressions ne suffit pas à identifier deux livres.',
+  'Un texte polémique fournit deux types d’information à séparer : ce qu’il affirme à propos de faits ou d’événements, et la manière dont son auteur construit un adversaire. Même lorsqu’une qualification exprime fidèlement l’hostilité de son époque, elle ne permet pas de décider à elle seule du contenu doctrinal de la philosophie visée.',
+  'La confrontation avec Jelles et les objections religieuses adressées à Spinoza montre que la réception comporte des conflits d’interprétation. Nous pouvons établir comment une doctrine est présentée ou accusée, sans accepter le vocabulaire du débat comme définition de l’œuvre. La traduction de cette préface dans la Pléiade n’a pas été collationnée ici dans son intégralité.'
+ ],['Polémique','Réception','Témoignage']],
+ ['colerus','Vie de Spinoza par Jean Colerus','1459–1493','Biographie par un pasteur luthérien ; première édition en néerlandais en 1705','Témoignages et enquête sur la vie',[
+  'Colerus, pasteur luthérien établi à La Haye après la mort de Spinoza, rapporte des informations recueillies auprès de personnes qui avaient connu le philosophe, ainsi que des éléments de sa vie matérielle. Ses propres divergences doctrinales ne rendent pas ces renseignements inutiles : certaines de ses indications peuvent orienter l’enquête historique.',
+  'Il faut examiner chaque affirmation selon sa provenance. Une information tirée d’un document, le récit d’un témoin, une tradition répétée et une appréciation personnelle n’ont pas la même valeur. Les récits de Colerus et de Lucas peuvent être rapprochés sur un point précis, mais leur accord ne devient pas une confirmation indépendante si les deux dépendent d’une même rumeur.',
+  'La valeur de la biographie est donc de rendre possibles des questions historiques contrôlables et de faire apparaître la constitution d’une figure du philosophe. L’ultime critère pour comprendre une thèse de Spinoza reste l’argumentation du texte concerné. Ni l’adhésion d’un proche ni l’hostilité d’un adversaire ne permettent de déduire ce que dit l’Éthique.'
+ ],['Témoignage','Biographie','Confrontation des sources']]
+];
+const spGrGloss=[
+ ['Signe','I–IV','Marque qui donne à lire ou à reconnaître un élément de la parole ; son rôle graphique et articulatoire doit être situé dans les usages d’une langue.'],
+ ['Vocalisation','I–III','Détermination des éléments sonores et leur notation ; une forme écrite et la lecture vocalisée que l’on en fait ne doivent pas être confondues.'],
+ ['Accent','IV','Marque qui intervient dans l’organisation de la prononciation et de la lecture ; les accents et leurs effets doivent être compris dans le système de la langue étudiée.'],
+ ['Usage linguistique','I–IV, V–IX','Manière attestée dont une communauté forme et emploie les expressions. Les régularités reconstruites doivent être rapportées aux usages disponibles.'],
+ ['Nom grammatical','V, XII, XXXIII','Catégorie très étendue chez Spinoza, à partir de laquelle il étudie aussi qualités, relations et actions. Elle ne désigne pas nécessairement une chose indépendante.'],
+ ['Catégorie grammaticale','V','Classe organisée d’expressions définie par certains rapports de forme ou de fonction, à ne pas confondre avec une catégorie de l’être.'],
+ ['Substance','V (comparaison)','Dans la comparaison entre grammaire et philosophie, le terme désigne un problème ontologique distinct de la catégorie du substantif. La décision grammaticale ne prouve pas l’ontologie de l’Éthique.'],
+ ['Mode','V (comparaison)','La modification grammaticale d’un nom ou d’une forme ne s’identifie pas au mode ontologique, affection de la substance dans l’Éthique.'],
+ ['Morphologie','VI–IX','Description des formes et de leurs transformations : genre, nombre, relations, modifications des éléments. Le terme est un outil de description moderne de ce chantier.'],
+ ['Flexion','VI–IX','Variation formelle d’une expression selon son emploi ou ses relations, distincte du sens lexical et de la création d’un mot entièrement différent.'],
+ ['Genre grammatical','VII','Classification nominale dont les usages ne se réduisent pas à une description des êtres désignés.'],
+ ['État construit','VIII','Forme du nom dans certaines relations avec un autre terme, notamment de complémentation, distincte de sa forme dite absolue.'],
+ ['Relation grammaticale','VIII–XI','Rapport entre unités de l’expression, marqué notamment par certaines formes nominales, prépositions ou pronoms ; il permet de déterminer ce qui se rapporte à quoi.'],
+ ['Pronom','XI','Expression qui renvoie à une personne, un référent ou une relation selon son emploi ; sa compréhension dépend de la forme et du contexte.'],
+ ['Sens','X–XI','Ce qu’une expression donne à entendre dans ses usages et son contexte ; le sens linguistique ne suffit pas à démontrer la vérité philosophique de l’énoncé.'],
+ ['Interprétation','X–XI (raccord TTP VII)','Opération qui établit la signification d’un texte à partir notamment de ses conditions linguistiques ; l’enquête historique et la question de sa vérité sont distinctes.'],
+ ['Nom infinitif','XII–XIII','Forme nominale qui exprime l’action selon un certain rapport ; sa variation de personne, temps et mode intervient dans la construction du verbe conjugué.'],
+ ['Voix grammaticale','XII, XIV–XXI','Organisation du rapport entre l’action exprimée et ses participants, à distinguer des classes de conjugaison établies selon les modifications formelles.'],
+ ['Conjugaison','XIII–XXIX','Système de modifications des formes verbales ; Spinoza distingue huit familles d’exposition, non huit significations de l’action.'],
+ ['Mode grammatical','XIII','Détermination de la manière dont une action est exprimée, comme l’assertion, l’interrogation ou l’ordre ; sans identité avec le mode ontologique.'],
+ ['Paradigme','XIV–XXI','Série organisée de formes d’une même famille. Elle sert de modèle de comparaison, non de preuve que toutes les langues obéissent à une règle identique.'],
+ ['Analogie','XIV–XXIX','Comparaison de transformations entre formes ou familles, qui aide à proposer une régularité à confronter aux usages et aux exceptions.'],
+ ['Racine grammaticale','XXII–XXXII','Éléments d’une forme à partir desquels différentes expressions sont analysées ; une racine reconstruite ne doit pas être confondue avec chaque occurrence écrite.'],
+ ['Attestation','XXII–XXXII','Présence repérable d’une forme dans les documents dont dispose le grammairien ; une forme reconstruite par analogie et une forme attestée n’ont pas le même statut.'],
+ ['Régularité grammaticale','XXX–XXXII','Organisation des variations permettant de comprendre plusieurs formes selon des rapports ; elle doit conserver les cas problématiques et dépend des preuves linguistiques.'],
+ ['Conjecture','XXX–XXXII','Hypothèse d’explication d’une forme dont l’attestation ne suffit pas à décider de façon certaine ; elle n’équivaut pas à une démonstration.'],
+ ['Participe','XXXIII','Forme qui qualifie une chose à partir de l’action, liée aux familles verbales étudiées précédemment ; sa place dans l’expression ne se réduit pas à celle d’un verbe conjugué.'],
+ ['Syntaxe','XXXIII et annonces antérieures','Étude des rapports et de la construction des expressions dans l’énoncé. Le Compendium conservé ne fournit pas le traité syntaxique complet annoncé.'],
+ ['Inachèvement','XXXIII','Limite de ce qui a été conservé du projet ; les parties annoncées ne peuvent être attribuées à Spinoza comme des développements effectivement rédigés.']
+];
+const spDocGloss=[
+ ['Trace documentaire','Inventaire','Élément matériel ou archivistique susceptible d’établir un aspect du contexte de travail, à distinguer d’une reconstruction de la doctrine.'],
+ ['Influence','Inventaire','Rapport intellectuel à démontrer par des indices de transmission et des confrontations précises ; la seule présence d’un titre dans une bibliothèque ne suffit pas.'],
+ ['Attestation','Inventaire','Établissement documentaire d’une présence ou d’un fait dans une source identifiable ; sa portée doit être limitée à ce que cette source permet effectivement d’inférer.'],
+ ['Réception','Jelles, Lucas, Kortholt','Manière dont un lecteur, un éditeur ou un biographe présente et interprète une œuvre en fonction de problèmes et d’intérêts propres.'],
+ ['Préface éditoriale','Jelles','Texte qui introduit et oriente une édition ; sa fonction de transmission et son jugement ne sont pas assimilables à la parole de l’auteur édité.'],
+ ['Foi','Jelles','Catégorie dont l’interprétation par Jelles doit rester distincte de la distinction entre foi et philosophie argumentée dans le TTP.'],
+ ['Interprétation','Jelles','Lecture située d’une pensée par un commentateur ou un proche ; il convient de la comparer à l’argumentation du texte plutôt que de l’identifier à elle.'],
+ ['Index','Index des Opera posthuma','Instrument qui sélectionne et classe des matières pour ramener le lecteur à leurs occurrences. Il ne constitue pas un ordre philosophique de démonstration.'],
+ ['Occurrence','Index des Opera posthuma','Présence d’un terme dans un passage déterminé ; la récurrence d’un terme ne garantit pas l’identité de son emploi.'],
+ ['Contexte conceptuel','Index des Opera posthuma','Problème, passage et enchaînement dans lesquels une notion acquiert sa fonction. L’index ou le glossaire doit reconduire à ce contexte.'],
+ ['Biographie','Lucas, Colerus','Récit d’une existence composé à partir de documents, souvenirs ou interprétations. Sa valeur historique est distincte de la force des arguments philosophiques de l’auteur étudié.'],
+ ['Mode de vie','Lucas (confrontation)','Manière dont la conduite est rendue exemplaire dans un récit ; ne pas confondre ce récit avec l’analyse éthologique propre au commentaire de Deleuze.'],
+ ['Polémique','Kortholt','Discours qui construit et critique un adversaire. Une qualification hostile renseigne sur la réception, non nécessairement sur l’exactitude d’une doctrine attribuée.'],
+ ['Témoignage','Kortholt, Colerus','Information rapportée par une personne ou relayée par d’autres. Sa proximité, sa provenance et son indépendance déterminent ce que l’on peut en tirer.'],
+ ['Confrontation des sources','Colerus','Comparaison critique de sources sur un même problème ou fait, en vérifiant si leurs informations sont indépendantes et de quel statut elles relèvent.']
+];
+for(const [reg,records,author] of [[spGrReg,spGrGloss,'Spinoza'],[spDocReg,spDocGloss,'Spinoza — documents de réception']]){
+ GLOSS_CONTEXT_AUTHORS[reg]=author;
+ for(const [term,ref,definition] of records){
+  const sources=(reg===spGrReg?'Spinoza, Compendium (1677), ch. ':'Appendices documentaires, Pléiade 2022 : ')+ref;
+  if(!GLOSS[term])GLOSS[term]={hook:definition,definition,sources,steps:[],connections:[]};
+  (GLOSS_CONTEXTS[term] ||= {})[reg]={hook:definition,definition,sources};
+ }
+}
+const spComplementLocal=[
+ ['g','lettres','a0-eth-ii-imagination','Éthique II · imagination et signes'],
+ ['g','nom','a0-eth-i-distinction','Éthique I · substance, attribut, mode : comparaison'],
+ ['g','flexions','a0-ttp-methode','TTP VII · enquête linguistique et historique'],
+ ['g','relations','a0-ttp-methode','TTP VII · comprendre le texte'],
+ ['g','relations','a0-ttp-foi','TTP XIV–XV · sens et statut de la foi'],
+ ['g','infinitifs','a0-spl-definition-genetique','Lettres 59–60 · définition génétique : comparaison de méthode'],
+ ['g','paradigmes','a0-tre-ordre','TRE · ordre de la recherche'],
+ ['g','exceptions','a0-spl-boxel1','Correspondance · attestation et démonstration'],
+ ['g','participe','a0-tpc-projet','Traité politique · autre texte inachevé'],
+ ['d','inventaire','a0-tpc-instituer','TP · principe d’organisation institutionnelle'],
+ ['d','jelles','a0-spl-souverain-bien','Lettre 44 · souverain bien et publication'],
+ ['d','jelles','a0-spl-documents','48 bis et 49 · transmission et fragments'],
+ ['d','jelles','a0-ttp-foi','TTP · distinction entre foi et philosophie'],
+ ['d','index','a0-ethique-part-map','Éthique · ordre des cinq parties'],
+ ['d','index','a0-spl-reading','Correspondance · autre forme de lecture'],
+ ['d','lucas','a0-spinoza-author-liberte','Dossier auteur · liberté et puissance d’agir'],
+ ['d','kortholt','a0-spl-velthuysen','Lettres 42–43 · accusation d’athéisme et réponse'],
+ ['d','kortholt','a0-spl-burgh2','Lettres 67 et 76 · autorité et philosophie'],
+ ['d','colerus','a0-spl-heidelberg','Lettres 47–48 · liberté de la recherche']
+];
+const spComplementRemote=[
+ ['g','lettres','route-language-signs-enunciation','a0-la-map','Route · langage, signes et énonciation','Distinguer description grammaticale historique et théories philosophiques du signe ; ne pas projeter une linguistique moderne sur Spinoza.'],
+ ['g','paradigmes','interlude-emp-rat','a0-spinoza-cross-interlude-emp-rat','Interlude · empirisme et rationalisme','Comparer les usages de la construction et de l’attestation, sans réduire la grammaire à une déduction pure.'],
+ ['d','index','work-spinoza-pratique','a0-sp-pr-section-4','Deleuze · index des principaux concepts','Comparer l’outil de consultation d’une édition posthume et un lexique philosophique construit par Deleuze.'],
+ ['d','lucas','work-spinoza-pratique','a0-sp-pr-section-1','Deleuze · vie de Spinoza','Identifier ce que la biographie transmet et ce que Deleuze construit philosophiquement à partir d’un mode de vie.']
+];
+const spComplementPairs=[
+ ['g','lettres','relations','Du signe à la lecture des relations'],
+ ['g','nom','infinitifs','Catégorie nominale et action'],
+ ['g','flexions','relations','Formes nominales et rapports exprimés'],
+ ['g','infinitifs','paradigmes','De la définition au paradigme'],
+ ['g','paradigmes','variations','Du paradigme de référence aux familles'],
+ ['g','variations','exceptions','De la variation organisée au cas problématique'],
+ ['g','nom','participe','Du nom à la qualification par l’action'],
+ ['d','inventaire','colerus','Trace matérielle et témoignage'],
+ ['d','jelles','kortholt','Défense et polémique confessionnelle'],
+ ['d','jelles','index','Présentation et instrument de lecture'],
+ ['d','lucas','colerus','Deux récits et leurs sources']
+];
+function installSpinozaComplements(c,r){
+ const jump=(label,id,cls='a0-index-question')=>button(label,'data-a0-jump="'+e(id)+'"',cls),id=(kind,k)=>(kind==='g'?spGrId:spDocId)(k),name=(kind,k)=>(kind==='g'?spGrRead:spDocRead).find(x=>x[0]===k)[kind==='g'?3:1];
+ for(const [kind,k,route,focus,label,note] of spComplementRemote){
+  if(r!==route)continue;const dest=c.querySelector('#'+focus);if(!dest)continue;
+  const box=document.createElement('div');box.className='a0-index-list';box.dataset.spcRemoteReturn=kind+'-'+k;box.innerHTML=npRelated((kind==='g'?'Spinoza · Grammaire — ':'Documents · ')+name(kind,k),'author-spinoza',id(kind,k),note);dest.append(box);
+ }
+ if(r!=='author-spinoza')return;
+ const root=c.querySelector('[data-a1-spinoza-grammar]'),book=c.querySelector('#a0-spinoza-original-8'),doc=c.querySelector('[data-a1-spinoza-appendix-panel]');
+ if(!root||!book?.contains(root)||!doc)return;
+ const table=(kind,key,label,heads,rows)=>'<details class="a0-inline-chapter a0-map-shell" id="'+id(kind,key)+'"><summary>'+e(label)+'</summary>'+whTable(heads,rows)+'</details>';
+ const rel=(kind,k)=>spComplementPairs.filter(x=>x[0]===kind&&(x[1]===k||x[2]===k)).map(([,a,b,label])=>jump(label,id(kind,a===k?b:a))).join('')+spComplementLocal.filter(x=>x[0]===kind&&x[1]===k).map(([,k,target,label])=>jump(label,target)).join('')+spComplementRemote.filter(x=>x[0]===kind&&x[1]===k).map(([,k,route,focus,label,note])=>npRelated(label,route,focus,note)).join('');
+ const grammar=document.createElement('section');grammar.className='a0-course-section';grammar.id=spGrId('reading');grammar.dataset.a0CourseSection='spg-reading';
+ const range=(a,b)=>a===b?spGrChapters[a-1][0]:spGrChapters[a-1][0]+'–'+spGrChapters[b-1][0];
+ const gramBase='https://homepages.uc.edu/~martinj/Spinoza_%26_Hobbes/English/Spinoza%20-%20Complete%20Works%20%282002%29.pdf#page=608';
+ grammar.innerHTML='<h3>Précis de grammaire hébraïque — l’ordre d’une enquête linguistique</h3><div class="bodytext a0-course-body"><p>Pourquoi un philosophe de la connaissance et de la liberté de penser écrit-il une grammaire ? Il faut lire le projet selon son objet propre. Comprendre une langue est une activité de description, de comparaison et de reconstruction des formes et de leurs usages. Cette démarche rend plus intelligible une partie des conditions de lecture des textes du Traité théologico-politique, sans réduire la grammaire à ce seul but.</p><p class="a0-source-ref">Compendium, publié en latin dans les Opera posthuma (1677) ; 33 chapitres conservés. Appareil d’orientation établi à partir de l’architecture du texte et de vérifications ciblées : <a href="'+gramBase+'" target="_blank" rel="noopener noreferrer">traduction anglaise de Maurice J. Bloom, Complete Works (2002), table et passages</a> · <a href="https://www.cnrseditions.fr/catalogue/philosophie-et-histoire-des-idees/spinoza-philosophe-grammairien/" target="_blank" rel="noopener noreferrer">contexte de recherche, CNRS Éditions</a>. Pas de collation intégrale du latin, de réédition des tableaux techniques ou de cours pratique d’hébreu moderne.</p></div>'+
+ table('g','map','Carte-mère — neuf mouvements de la grammaire',['Passage','Question directrice','Transformation'],spGrRead.map(([k,a,b,t,q,res])=>[jump(range(a,b)+' · '+t,spGrId(k),'a0-map-title'),q,res]))+
+ table('g','chapters','Index des 33 chapitres',['Chapitre','Objet','Opération de lecture'],spGrChapters.map(([n,t,res,k])=>[jump(n,spGrId('ch-'+n),'a0-map-title'),t,res]));
+ const grammarExtra={
+  nom:table('g','categories','Tableau · grammatical et philosophique',['Catégorie','Dans la grammaire','Dans l’Éthique'],[['Nom / substance','Une catégorie d’expressions peut désigner des déterminations et des rapports.','Substance : ce qui se conçoit par soi ; une notion ontologique.'],['Qualification / attribut','Une forme peut qualifier ce dont on parle.','Attribut : ce par quoi l’intellect perçoit l’essence de la substance.'],['Modification / mode','Un mot peut changer de forme ou de fonction.','Mode : affection de la substance ; ne pas identifier les deux plans.']]),
+  infinitifs:table('g','operations','Tableau · opérations de description de l’action',['Opération','Exemple français illustratif','Ce que la comparaison fait saisir'],[['Expression nominale','Aider ; l’aide.','Distinguer le champ de l’action de son attribution à une personne.'],['Rapport actif et passif','Aider quelqu’un / être aidé.','Le rapport des participants à l’action.'],['Rapport dérivé','Faire aider quelqu’un.','La relation causative, distincte d’une simple répétition.'],['Rapport réfléchi','S’aider soi-même.','L’action rapportée au même participant.'],['Conjugaison','J’aide / nous aidons ; aide-moi.','Les déterminations de personne, temps et mode ; non les huit familles de Spinoza.']])
+ };
+ for(const [k,a,b,title,question,result,paras,terms] of spGrRead){
+  const sec=document.createElement('section');sec.id=spGrId(k);sec.className='a0-course-section';sec.dataset.spgUnit=k;sec.dataset.a0CourseSection=k;
+  const refs=spGrChapters.slice(a-1,b).map(([n,t,p])=>'<li id="'+spGrId('ch-'+n)+'" data-spg-chapter="'+e(n)+'"><b>'+e(n+' · '+t)+'</b> — '+e(p)+'</li>').join('');
+  sec.innerHTML='<h4>'+e(title)+'</h4><p class="a0-source-ref">Chapitres '+e(range(a,b))+'</p><div class="bodytext a0-course-body" data-spg-prose>'+paras.map(v=>'<p>'+e(v)+'</p>').join('')+'</div>'+tgTerms(terms.map(t=>[t,spGrReg]))+(grammarExtra[k]||'')+'<details class="a0-inline-chapter" id="'+spGrId(k+'-chapters')+'"><summary>Repères des chapitres</summary><ul>'+refs+'</ul></details><div class="a0-index-list">'+rel('g',k)+'</div>';
+  if(['lettres','nom','relations','paradigmes'].includes(k))sec.querySelector('.a0-index-list').insertAdjacentHTML('beforeend',jump('Notice historique de la grammaire',spGrId('references')));
+  grammar.append(sec);
+ }
+ const hist=[...root.childNodes],gArchive=document.createElement('details');gArchive.id=spGrId('references');gArchive.className='a0-inline-chapter';gArchive.innerHTML='<summary>Notice historique, quatre problèmes et atelier conservés</summary>';
+ root.prepend(grammar);root.append(gArchive);gArchive.append(...hist);
+ const sourceBridge=book.querySelector('[data-sp-audit-source-bridge="8"]');
+ if(sourceBridge){const p=sourceBridge.querySelector('p');if(p)p.textContent='La grammaire est lue dans son ordre propre : neuf mouvements couvrant les 33 chapitres, dont les formes nominales, infinitives, verbales et leurs variations. Le rapprochement avec le TTP est méthodologique ; les appendices documentaires restent séparés.';const b=sourceBridge.querySelector('[data-a0-jump]');if(b){b.dataset.a0Jump=spGrId('map');b.textContent='Carte-mère de la grammaire'}}
+ const stat=book.querySelector(':scope > .bodytext > .a0-source-ref');if(stat)stat.textContent='Neuf mouvements couvrant les 33 chapitres ; orientation philosophique et chapitres repérés, sans nouvelle collation du latin.';
+ const docBody=doc.querySelector(':scope > .bodytext');if(!docBody)return;
+ doc.id=doc.id||spDocId('register');
+ const docSummary=doc.querySelector(':scope > summary');if(docSummary)docSummary.textContent='Appendices documentaires · vie, bibliothèque et transmission (6)';
+ const old=[...docBody.childNodes],original=[...docBody.querySelectorAll('[data-a1-spinoza-appendix-entry]')];
+ const docs=document.createElement('section');docs.id=spDocId('reading');docs.className='a0-course-section';docs.dataset.a0CourseSection='spdoc-reading';
+ docs.innerHTML='<h3>Lire les six documents sans confondre leurs voix avec celle de Spinoza</h3><div class="bodytext a0-course-body"><p>Les six annexes de l’édition de 2022 ne sont pas six œuvres de Spinoza. Elles permettent de reconstruire les conditions de travail et d’édition, puis de comprendre comment des lecteurs, amis et adversaires ont constitué la figure du philosophe. Elles sont présentées ici comme documents de réception, non comme prolongements doctrinaux du système.</p><p class="a0-source-ref">Périmètre et pagination : <a href="https://www.catalogue-pleiade.fr/Spinoza.FE.htm" target="_blank" rel="noopener noreferrer">composition du volume Pléiade 2022</a>. Sources et notices complémentaires préservées dans chaque fiche. Les textes modernes et les inventaires ne sont pas collationnés intégralement.</p></div>'+
+ table('d','map','Carte des six documents',['Document','Statut','Ce qu’il permet d’étudier'],spDocRead.map(([k,title,page,status,question])=>[jump(title,spDocId(k),'a0-map-title'),status,question]))+
+ table('d','preuves','Tableau · du document à ce que l’on peut inférer',['Indice','Inférence recevable','Inférence non autorisée'],[['Inventaire','Présence d’un titre ou de biens documentée.','Lecture exhaustive, adhésion ou influence certaine.'],['Préface, index','Intention éditoriale, mode de présentation et de repérage.','Ordre démonstratif attribué automatiquement à Spinoza.'],['Biographie et polémique','Témoignages à vérifier, image du philosophe, conflit de réception.','Authenticité de toutes les anecdotes ou définition de la doctrine.'],['Texte de Spinoza','Reconstituer la thèse à partir du passage argumenté.','Réduire sa pensée à sa réception favorable ou hostile.']])+
+ table('d','temoins','Tableau · quatre positions de réception',['Document','Position','Question à poser'],[['Jelles (1677)','Ami et éditeur, défense du philosophe.','Où s’arrête le récit documenté et où commence son interprétation ?'],['Lucas (1719)','Récit favorable, attribution discutée.','Qu’est-ce qui établit la provenance d’une anecdote ?'],['Kortholt (1700)','Registre polémique et confessionnel.','Que peut-on vérifier indépendamment du jugement ?'],['Colerus (1705)','Biographe et adversaire doctrinal.','Quelle est la provenance de chaque information ?']]);
+ const newDocSource={
+  inventaire:['https://www.amsterdamsespinozakring.nl/spinoza/bibliotheek','Catalogue de la bibliothèque · Amsterdamse Spinoza Kring'],
+  jelles:['https://www.cambridge.org/core/books/abs/cambridge-spinoza-lexicon/jelles-jarig-1619201683/F75B2A7D43E48152CA9BF9C01180663A','Cambridge Spinoza Lexicon · Jelles'],
+  index:['https://spinoza.hab.de/index.php?action=show_detail&id=8610&module=Bibliografie&origin=show_results&reference=true','Notice bibliographique des Opera posthuma'],
+  lucas:['https://muse.jhu.edu/pub/56/article/652823','Van Bunge · histoire de la réception biographique'],
+  colerus:['https://fr.wikisource.org/wiki/%C5%92uvres_de_Spinoza/Vie_de_Beno%C3%AEt_de_Spinoza','Colerus · ancienne traduction française']
+ };
+ for(const [i,[k,title,pages,status,question,paras,terms]] of spDocRead.entries()){
+  const sec=document.createElement('section');sec.id=spDocId(k);sec.className='a0-course-section';sec.dataset.spdocUnit=k;sec.dataset.a0CourseSection=k;
+  const n=original[i];if(n&&!n.id)n.id=spDocId('source-'+k);
+  const external=newDocSource[k],sourceLink=external?' · <a href="'+e(external[0])+'" target="_blank" rel="noopener noreferrer">'+e(external[1])+'</a>':'';
+  sec.innerHTML='<h4>'+e(title)+'</h4><p class="a0-source-ref">'+e(status+' · Pléiade 2022, p. '+pages)+sourceLink+'</p><div class="bodytext a0-course-body" data-spdoc-prose>'+paras.map(v=>'<p>'+e(v)+'</p>').join('')+'</div>'+tgTerms(terms.map(t=>[t,spDocReg]))+'<div class="a0-index-list">'+(n?jump('Fiche documentaire et sources',n.id):'')+rel('d',k)+'</div>';
+  if(n){const box=document.createElement('div');box.dataset.spdocSourceReturn=k;box.className='a0-index-list';box.innerHTML=jump('Revenir à la lecture · '+title,sec.id);(n.querySelector(':scope > .bodytext')||n).append(box)}
+  docs.append(sec);
+ }
+ const archive=document.createElement('details');archive.id=spDocId('references');archive.className='a0-inline-chapter';archive.innerHTML='<summary>Six fiches documentaires, références et atelier historiques</summary>';
+ docBody.prepend(docs);docBody.append(archive);archive.append(...old);
+ // Two direct links within existing author chapter; keep distinct works and documentary sources in the same register.
+ const guide=c.querySelector('#a0-spinoza-author-politique > .a0-index-list');
+ if(guide){const box=document.createElement('div');box.dataset.spcGuide='';box.className='a0-index-list';box.innerHTML=jump('Lire la grammaire hébraïque',grammar.id)+jump('Vie et transmission · les six appendices',docs.id);guide.append(box)}
+ for(const [kind,k,target,label] of spComplementLocal){const n=c.querySelector('#'+target);if(!n)continue;const back=document.createElement('div');back.dataset.spcLocalReturn=kind+'-'+k;back.className='a0-index-list';back.innerHTML=jump((kind==='g'?'Grammaire · ':'Appendices · ')+name(kind,k),id(kind,k));(n.querySelector(':scope > .bodytext')||n).append(back)}
+}
+
 function installSpinozaAudit(c,r){
  const jump=(label,id)=>button(label,'data-a0-jump="'+e(id)+'"','a0-index-question');
  const relation=(label,route,focus,note)=>npRelated(label,route,focus,note);
@@ -17474,7 +17753,7 @@ function decorateReader(r){
  arrangeAnnexes(c,r);prepareBergsonPanel(c,r,map);
  c.querySelectorAll('.atlas-internal-note').forEach(n=>{if(n.closest('details'))return;const d=document.createElement('details');d.className='a0-editorial-note';d.innerHTML='<summary>Note éditoriale</summary>';n.before(d);d.append(n)});
  for(const b of c.querySelectorAll('button[data-a1-bergson-target]'))if(text(b)==='Retour au choix de lecture')b.textContent='Retour au parcours de lecture';
- deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);installSpinozaTRE(c,r);installSpinozaCT(c,r);installSpinozaPPDPM(c,r);installSpinozaTTP(c,r);installSpinozaTPReading(c,r);installSpinozaLettersReading(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
+ deNoiseTerms(c);if(r==='work-bergson')installBergsonCourse(c,hero);if(r==='author-whitehead')installWhiteheadCourse(c,hero);if(r==='author-peirce')installPeirceCourse(c,hero);if(r==='author-riemann')installRiemannCourse(c,hero);if(r==='author-lautman')installLautmanCourse(c,hero);if(r==='author-maimon')installMaimonCourse(c,hero);categorize(c);setToc();installWhiteheadNetwork(c,r);installPeirceNetwork(c,r);installRiemannNetwork(c,r);installLautmanNetwork(c,r);installMaimonNetwork(c,r);installTg(c,r);installTe(c,r);installOi(c,r);installLo(c,r);installCa(c,r);installHi(c,r);installSu(c,r);installDi(c,r);installIm(c,r);installAf(c,r);installDe(c,r);installMu(c,r);installAr(c,r);installLa(c,r);installIn(c,r);installGe(c,r);installEt(c,r);installSc(c,r);installCo(c,r);installRouteComparisons(c,r);installHumeReading(c,r,hero);installKantReading(c,r,hero);installNietzscheReading(c,r,hero);installRoyaumontReading(c,r,hero);installNietzscheComparisons(c,r);installRoyaumontComparisons(c,r);installKlossowski(c,r,hero);installNietzscheTragedie(c,r);installNietzscheInactuelles(c,r);installNietzscheHumain(c,r);installNietzscheAurore(c,r);installNietzscheGai(c,r);installNietzscheZarathoustra(c,r);installNietzschePardela(c,r);installNietzscheGenealogie(c,r);installNietzscheCasWagner(c,r);installNietzscheCrepuscule(c,r);installNietzscheAntechrist(c,r);installNietzscheContreWagner(c,r);installNietzscheDithyrambes(c,r);installNietzscheConsolidation(c,r);installNietzscheAphorismes(c,r);installNietzscheGaiZarathoustra(c,r);installNietzscheGenealogieConsolidation(c,r);installNietzscheWagnerCrepusculeConsolidation(c,r);installNietzscheAntechristWagnerConsolidation(c,r);installNietzscheDithyrambesConsolidation(c,r);installSpinozaAuthor(c,r,hero);installSpinozaExpressionLinks(c,r);installSpinozaPratiqueLinks(c,r);installEthiqueI(c,r);installEthiqueII(c,r);installEthiqueIII(c,r);installEthiqueIV(c,r);installEthiqueV(c,r);installSpinozaAudit(c,r);installSpinozaTRE(c,r);installSpinozaCT(c,r);installSpinozaPPDPM(c,r);installSpinozaTTP(c,r);installSpinozaTPReading(c,r);installSpinozaLettersReading(c,r);installSpinozaComplements(c,r);decorateTables(c);installKantMapTargets(c,r);installNietzscheMap(c,r);installRoyaumontMap(c,r);decorateDetails(c);
  // Give each remaining source anchor a DOM identifier, without changing its destination.
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
