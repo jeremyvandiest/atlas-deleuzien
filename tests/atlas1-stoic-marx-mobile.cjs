@@ -8,7 +8,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   page.on('pageerror',e=>errors.push(e.message));
   const open=async id=>{const el=page.locator('#'+id);if(!await el.evaluate(n=>n.open))await el.locator(':scope > summary').click();return el};
   const go=async route=>{await page.goto(BASE+'#/'+route);await page.waitForFunction(r=>window.ATLAS1_V11&&document.querySelector('.a0-app')?.dataset.a0Route===r,route)};
-  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-stoiciens','stoic','entretiens',28,13,6,3],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',28,20,7,2]];
+  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-stoiciens','stoic','entretiens',42,21,9,3],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',49,30,10,3]];
   for(const [route,kind,book,count,terms,links,sources=1] of cases){
    await go(route);
    const id='a0-original-'+kind+'-'+book,el=page.locator('#'+id);
