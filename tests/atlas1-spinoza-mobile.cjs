@@ -21,7 +21,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   assert.equal(await register.evaluate(d=>d.open),false);assert.equal(await map.evaluate(d=>d.open),false);
   await map.locator(':scope > summary').click();assert.equal(await map.locator('tbody tr').count(),6);
   await map.locator('[data-a0-jump="a0-spinoza-author-individu"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-spinoza-author-individu');
-  const physical=page.locator('#a0-spinoza-author-individu [data-a0-jump^="a0-spinoza-source-"]').first();assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.hasAttribute('data-a1-spinoza-ethics-ii-physics'));
+  const physical=page.locator('#a0-spinoza-author-individu [data-a0-jump="a0-eth-ii-physique"]');assert.ok(await physical.isVisible());await physical.click();await page.waitForFunction(()=>document.querySelector('#a0-spinoza-corpus-registre').open&&document.querySelector('[data-a1-spinoza-text="5"]').open&&document.activeElement?.id==='a0-eth-ii-physique');assert.ok(await page.locator('#a0-eth-ii-physique [data-eth-ii-prose]').isVisible());
   await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>!document.querySelector('#a0-spinoza-corpus-registre').open);
   // Each original work remains an independent titled fold, without dropping any of its content.
   await register.locator(':scope > summary').click();const books=register.locator('[data-a1-spinoza-text]');
@@ -148,6 +148,20 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await page.setViewportSize({width:390,height:844});await page.locator('[data-a0-return]').click();await page.locator('[data-a0-return]').click();
   await ethics.locator(':scope > summary').click();await register.locator(':scope > summary').click();
   console.log(kind,'Éthique V : 19 moments, 76 paragraphes, 6 tableaux, 19 questions et '+local5.length+' renvois locaux ; les cinq parties et 259 propositions préservées');
+  // Targeted network round trip, in both touch engines: an existing interlude comparison, then its original text.
+  assert.equal(await page.locator('[data-sp-audit-source-bridge]').count(),9);
+  assert.equal(await page.locator('[data-sp-audit-retarget]').count(),7);
+  const network=page.locator('[data-a1-spinoza-network="author-spinoza"]');assert.equal(await network.locator('[data-sp-audit-network-link]').count(),31);assert.equal(await network.locator('[data-sp-audit-network-extra]').count(),7);
+  const exact=network.locator('#a0-spinoza-network-interlude-psy [data-sp-audit-network-link]');
+  await exact.evaluate(el=>{for(let a=el.parentElement;a;a=a.parentElement)if(a.tagName==='DETAILS')a.open=true;});await exact.click();
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-spinoza-cross-interlude-psy"]').click();
+  await page.waitForFunction(()=>location.hash==='#/interlude-psy'&&document.activeElement?.id==='a0-spinoza-cross-interlude-psy');
+  await page.locator('[data-a1-spinoza-cross-page="interlude-psy"] [data-a0-np-focus="a0-eth-iii-conatus"]').click();
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-eth-iii-conatus"]').click();
+  await page.waitForFunction(()=>location.hash==='#/author-spinoza'&&document.activeElement?.id==='a0-eth-iii-conatus');
+  await page.locator('[data-a0-return]').click();await page.waitForFunction(()=>location.hash==='#/interlude-psy');
+  await page.locator('[data-a0-return]').click();await guide.waitFor();
+  console.log(kind,'Spinoza transversal : 31 destinations, 38 accès ciblés, 18 confrontations, 9 raccords corpus et retour interlude/texte validés');
   // Old cross-links still reach the preserved passages in their local annex, not a missing or hidden anchor.
   const old=page.locator('#a0-spinoza-author-affects [data-a0-jump="a0-de-x-spinoza"]');await old.click();await page.waitForFunction(()=>document.activeElement?.id==='a0-de-x-spinoza'&&!!document.activeElement.closest('details[open]'));await page.locator('[data-a0-return]').click();
   await page.setViewportSize({width:390,height:844});
