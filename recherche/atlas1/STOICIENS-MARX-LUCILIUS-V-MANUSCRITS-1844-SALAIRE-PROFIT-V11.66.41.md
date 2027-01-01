@@ -17,3 +17,5 @@ Sénèque : 52/124 lettres ; 61 mouvements. Marx : 2/4 rubriques du premier manu
 ## Validation
 
 Syntaxe des scripts, cardinalités, groupes, unicité des unités et termes, présence des sources et rattachement des liens contrôlés localement. Les nouveaux raccords sortants et réciproques sont ajoutés au test des routes ; les tests navigateur sont à confirmer sur GitHub.
+
+CI initiale : accueil tactile réussi ; contrôle global des tableaux en défaut sur le dossier Marx (30 constatés, 28 attendus). Le nouveau livre apporte exactement deux tableaux : carte-mère et distinctions. Attente du test corrigée de +4 à +6, sans modification de l’exigence d’égalité ; relance CI en cours.
