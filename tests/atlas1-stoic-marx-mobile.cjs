@@ -8,7 +8,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   page.on('pageerror',e=>errors.push(e.message));
   const open=async id=>{const el=page.locator('#'+id);if(!await el.evaluate(n=>n.open))await el.locator(':scope > summary').click();return el};
   const go=async route=>{await page.goto(BASE+'#/'+route);await page.waitForFunction(r=>window.ATLAS1_V11&&document.querySelector('.a0-app')?.dataset.a0Route===r,route)};
-  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-stoiciens','stoic','entretiens',61,27,12,3],['author-stoiciens','stoic','pensees',78,32,12,13],['author-stoiciens','stoic','breviete',20,8,3],['author-stoiciens','stoic','tranquillite',21,8,3,3],['author-stoiciens','stoic','colere',70,24,9,6],['author-stoiciens','stoic','heureuse',24,8,3,2],['author-stoiciens','stoic','providence',13,8,3,2],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',244,130,46,8]];
+  const cases=[['author-stoiciens','stoic','manuel',10,4,2],['author-stoiciens','stoic','entretiens',61,27,12,3],['author-stoiciens','stoic','pensees',78,32,12,13],['author-stoiciens','stoic','breviete',20,8,3],['author-stoiciens','stoic','tranquillite',21,8,3,3],['author-stoiciens','stoic','colere',70,24,9,6],['author-stoiciens','stoic','heureuse',24,8,3,2],['author-stoiciens','stoic','providence',13,8,3,2],['author-stoiciens','stoic','lucilius',24,8,3,3],['author-marx','marx','introduction',12,4,3],['author-marx','marx','capital-i',267,138,49,9]];
   for(const [route,kind,book,count,terms,links,sources=1] of cases){
    await go(route);
    const id='a0-original-'+kind+'-'+book,el=page.locator('#'+id);
@@ -43,7 +43,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   await back.click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-original-stoic-manuel-i-ii"]').click();
   await page.waitForFunction(()=>document.querySelector('.a0-app')?.dataset.a0Route==='author-stoiciens'&&document.querySelector('#a0-original-stoic-manuel')?.open);
   assert.deepEqual(errors,[]);
-  console.log(kind,'Stoïciens / Marx : 10 entrées, 553 mouvements, 1659 paragraphes, cartes et retour réciproque, portrait/paysage OK');
+  console.log(kind,'Stoïciens / Marx : 11 entrées, 600 mouvements, 1800 paragraphes, cartes et retour réciproque, portrait/paysage OK');
   await ctx.close();
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});
