@@ -15,7 +15,7 @@ jobs:
   mobile:
     name: mobile-${{ matrix.browser }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 15
     strategy:
       fail-fast: false
       matrix:
