@@ -1,0 +1,17 @@
+# Atlas 1 — V11.66.43 — Sénèque VII–VIII ; Marx, deuxième manuscrit et troisième manuscrit I–XI
+
+## Sources et périmètre
+
+- Sénèque, [Lettres à Lucilius](https://fr.wikisource.org/wiki/Lettres_%C3%A0_Lucilius), Joseph Baillard, Hachette, 1914, tome II, lettres LXIII–LXIX et LXX–LXXIV, p. 145–197. Passages consultés individuellement (lettres 63 à 74). La lettre LXX est exposée dans son contexte historique sans reproduire les récits détaillés de mort volontaire ni transformer la doctrine en prescription.
+- Marx, [Deuxième manuscrit, fragment XL–XLIII](https://www.marxists.org/francais/marx/works/1844/00/km18440000/km18440000_4.htm), [allemand](https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/2_prveig.htm) ; seules ces quatre pages subsistent, aucune reconstruction des pages I–XXXIX perdues. [Troisième manuscrit, traduction française](https://www.marxists.org/francais/marx/works/1844/00/km18440000/km18440000_5.htm), [Propriété privée et travail](https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/3-1_prar.htm), [Propriété privée et communisme](https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/3-2_prkm.htm) — allemand, I–XI, compléments aux pages XXXVI et XXXIX du deuxième manuscrit. [État matériel du texte](https://www.marxists.org/deutsch/archiv/marx-engels/1844/oek-phil/index.htm). Vérification textuelle ciblée ; pas de collation intégrale des traductions.
+
+## Intégration
+
+- Sénèque : 12 lettres, 23 mouvements, 69 paragraphes, 10 notions, 4 raccords réciproques. Deuil et autocritique (LXIII) ; héritage et application (LXIV) ; comparaison de la causalité antique et de l'étude de la nature (LXV) ; valeur de la vertu et solidarité des vertus (LXVI–LXVII) ; retraite et continuité (LXVIII–LXIX) ; finitude et évaluation (LXX–LXXI) ; formation du jugement (LXXII) ; conditions communes de la liberté et du loisir (LXXIII) ; incertitude et vulnérabilité relationnelle (LXXIV). Distinctions avec Spinoza et Deleuze.
+- Marx : 25 mouvements, 75 paragraphes, 10 notions, 4 raccords réciproques. Deuxième manuscrit (7) : reproduction du rapport capital-travail, subsistance et salaire, capitalisation foncière, polémiques et contradiction. Troisième manuscrit, propriété privée et travail (5) : Smith, analogie avec Luther, physiocratie, travail en général et puissance du rapport de propriété. Propriété privée et communisme (13) : contradiction, communisme grossier, réification et formes politiques, appropriation positive, histoire, individu social, sens de l'avoir, formation sensible, industrie, nature et question de l'origine, communisme comme moment. La distinction entre communisme grossier et appropriation positive est rapprochée de la critique de la production dans L'Anti-Œdipe, sans confondre dialectique anthropologique et ontologie du désir.
+
+## Avancement et contrôles
+
+74/124 lettres (102 mouvements) ; Marx 66 mouvements sur les Manuscrits de 1844 (préface 2, premier manuscrit 39, deuxième 7, troisième 18). Le Capital I (33/33 chapitres, 291 mouvements) inchangé. Total corpus stoïcien et marxien : 12 entrées, 768 mouvements, 2 304 paragraphes, 337 notions contextualisées et 128 paires de raccords.
+
+Contrôle local : syntaxe JavaScript, diff, unicité des unités/notions, trois paragraphes par unité, appartenance des nouveaux mouvements aux groupes, couverture des 74 lettres, cardinalité des dossiers, comptage des sources et correspondance des raccords. Tests navigateur GitHub à confirmer ; intégration dépend de la fusion de V11.66.42 (#464).
