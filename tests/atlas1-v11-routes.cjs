@@ -203,13 +203,29 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    const epuExpectedBacks=Object.entries(A1_EPU_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
    const epuActualBacks=[...s.querySelectorAll('[data-a1-epu-back] [data-a1-epu-dest="work-epuise"][data-epu-da-bridge]')];
    if(epuActualBacks.length!==epuExpectedBacks.length||epuExpectedBacks.some(([id])=>!epuActualBacks.some(b=>b.dataset.a1EpuFocus==='a1-epu-depth-'+id&&b.dataset.epuDaBridge==='a0-epu-moment-'+id)))issues.push('Epuise reciprocal moments '+route);
+   const baudExpectedBacks=A1_BAUD_AGENDA.filter(([id])=>A1_BAUD_DEPTH[id].links.some(row=>row[0]===route));
+   const baudActualBacks=[...s.querySelectorAll('[data-a1-baud-back] [data-a1-baud-dest="work-baudrillard"][data-baud-da-bridge]')];
+   if(baudActualBacks.length!==baudExpectedBacks.length||baudExpectedBacks.some(([id])=>!baudActualBacks.some(b=>b.dataset.a1BaudFocus==='a1-baud-depth-'+id&&b.dataset.baudDaBridge==='a0-baud-moment-'+id)))issues.push('Baudrillard reciprocal moments '+route);
+   for(const b of s.querySelectorAll('[data-a1-baud-dest="work-baudrillard"][data-a1-baud-focus]')){
+    const match=/^a1-baud-depth-(.+)$/.exec(b.dataset.a1BaudFocus||'');
+    if(match&&A1_BAUD_DEPTH[match[1]]&&b.dataset.baudDaBridge!=='a0-baud-moment-'+match[1])issues.push('Baudrillard precise two-level return '+b.dataset.a1BaudFocus);
+   }
+   if(route==='author-baudrillard'){
+    const historical=s.querySelector('#a0-baud-author-original'),fold=s.querySelector('#a0-baud-author-backlinks');
+    if(!historical||historical.open||historical.querySelectorAll('[data-baud-da-bridge]').length!==26||!fold||fold.open||fold.querySelectorAll('[data-a1-baud-back]').length!==26||s.querySelectorAll('[data-baud-da-author-entry]').length!==1)issues.push('Baudrillard author reading entrance');
+   }
    if(route==='work-baudrillard'){
+    const commentary=s.querySelector('#a0-baud-archives #a0-baud-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-baud-da-comparison]').length!==17||commentary.querySelectorAll('[data-baud-da-comparison] p').length!==34||commentary.querySelectorAll('[data-baud-da-comparison-link]').length!==17)issues.push('Baudrillard comparative commentary');
+    const baudTerms=new Set(Object.values(A1_BAUD_DEPTH).flatMap(d=>d.g.map(row=>row[0])));
+    if(baudTerms.size!==133||[...baudTerms].some(n=>!GLOSS_CONTEXTS[n]?.[A1_BAUD_REGIME]))issues.push('Baudrillard situated glossary regimes');
+
     const ids=A1_BAUD_AGENDA.map(a=>a[0]),moments=[...s.querySelectorAll('[data-baud-da-moment]')],rows=[...s.querySelectorAll('#a1-lock-work-baudrillard [data-baud-da-map-group]')],plan=[...s.querySelectorAll('#a0-baud-index [data-a0-course-target]')];
     const groups=[['1-b','1-c','2','6'],['8','9','11','17'],['1-g','10','11','18'],['1-h','4','6','7','8'],['7','8','9','10'],['14','15','17','18'],['14','15','16','18']];
     if(moments.length!==26||moments.some((n,i)=>n.dataset.baudDaMoment!==ids[i]||n.querySelectorAll('[data-baud-da-prose]>p').length!==4||!n.querySelector('#a0-baud-fold-'+ids[i]+' #a1-baud-depth-'+ids[i]))||plan.length!==26||plan.some((b,i)=>b.dataset.a0CourseTarget!=='a0-baud-moment-'+ids[i]||!s.querySelector('#'+b.dataset.a0CourseTarget))||rows.length!==7||rows.some((b,i)=>JSON.stringify(JSON.parse(b.dataset.a0MapTargets))!==JSON.stringify(groups[i].map(id=>'a0-baud-moment-'+id))))issues.push('Baudrillard continuous reading and LOCK');
     if(s.querySelectorAll('[data-baud-da-apparatus]').length!==26||s.querySelectorAll('[data-baud-da-apparatus][open]').length||s.querySelectorAll('[data-baud-da-terms] dt').length!==261||s.querySelectorAll('[data-a1-baud-depth]').length!==26||s.querySelectorAll('[data-a1-baud-unit]').length!==555||s.querySelectorAll('[data-a1-baud-lab]').length!==228||s.querySelectorAll('[data-a1-baud-depth] [data-a1-lds-depth-table]').length!==116||s.querySelectorAll('[data-a1-baud-depth] [data-a1-baud-focus^="a1-baud-back-"]').length!==261||s.querySelectorAll('[data-a1-baud-depth] [data-a1-baud-term]').length!==261||s.querySelectorAll('[data-baud-da-ref]').length!==26)issues.push('Baudrillard apparatus preservation');
     const paths=[...s.querySelectorAll('#a0-baud-paths [data-a1-baud-path]')],pathButtons=[...s.querySelectorAll('#a0-baud-paths [data-a0-course-target]')];
-    if(paths.length!==6||pathButtons.length!==A1_BAUD_PATHS.reduce((n,r)=>n+r[2].length,0)||pathButtons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)||!s.querySelector('#'+b.dataset.a1BaudFocus)))issues.push('Baudrillard thematic paths');
+    if(paths.length!==6||pathButtons.length!==A1_BAUD_PATHS.reduce((n,r)=>n+r[2].length,0)||pathButtons.some(b=>b.dataset.baudDaBridge!==b.dataset.a0CourseTarget||!s.querySelector('#'+b.dataset.a0CourseTarget)||!s.querySelector('#'+b.dataset.a1BaudFocus)))issues.push('Baudrillard thematic paths');
     if(!s.querySelector('#a0-baud-archives #a1-baud-agenda')||!s.querySelector('#a0-baud-archives #a1-baud-network')||Array.from({length:18},(_,i)=>i+1).some(i=>!s.querySelector('#a0-baud-archives #baud-ch-'+i)))issues.push('Baudrillard historical anchors');
    }
    if(route==='work-epuise'){
