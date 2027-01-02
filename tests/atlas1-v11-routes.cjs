@@ -57,7 +57,32 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-a1-ao-unit]').length!==1104||s.querySelectorAll('[data-a1-ao-lab]').length!==407||s.querySelectorAll('[data-a1-ao-depth] [data-a1-lds-depth-table]').length!==232||s.querySelectorAll('[data-a1-ao-depth] [data-a1-ao-focus^="a1-ao-back-"]').length!==781||s.querySelectorAll('[data-a1-ao-gloss]').length!==846||s.querySelectorAll('[data-a1-ao-panel-body]').length!==32)issues.push('AO historical depth corpus');
     if(!s.querySelector('#a0-ao-fold-III9 #a1-ao-depth-III9')||!s.querySelector('#a0-ao-fold-A #a1-ao-depth-A')||!s.querySelector('#a0-ao-archives #a1-ao-network-index')||s.querySelectorAll('#a0-ao-source-index li a').length!==32)issues.push('AO original anchors, network or edition access');
    }
+   for(const b of s.querySelectorAll('[data-a1-mp-dest="work-mp"][data-a1-mp-focus]')){
+    const match=/^a1-mp-depth-(0|[1-9]|1[0-5])$/.exec(b.dataset.a1MpFocus||'');
+    if(match&&b.dataset.mpDaBridge!=='a0-mp-plateau-'+match[1])issues.push('MP precise two-level return '+b.dataset.a1MpFocus);
+   }
+   const mpExpectedBacks=A1_MP_DEPTH_DATA.agenda.slice(1).filter(([id])=>mpDepthData(id).links.some(row=>row[0]===route));
+   if(mpExpectedBacks.length!==s.querySelectorAll('[data-a1-mp-back] [data-a1-mp-dest="work-mp"][data-mp-da-bridge]').length)issues.push('MP reciprocal panels '+route);
+   const mpExpectedTargets={
+ 'a0-riemann-x-mp':14,'a0-lautman-x-mp12':12,'a0-lautman-x-mp14':14,
+ 'a0-oi-x-mp':10,'a0-ca-x-capture':13,'a0-ca-x-axiom':13,'a0-hi-x-mp':10,'a0-su-x-mp':5,
+ 'a0-af-x-mpbecome':10,'a0-af-x-mpterritory':11,'a0-af-x-mpcso':6,'a0-de-x-mp':15,
+ 'a0-mu-x-mp-rhizome':1,'a0-mu-x-mp-axes':15,'a0-mu-x-mp-strates':3,'a0-mu-x-mp-lines':9,'a0-mu-x-mp-territory':11,'a0-mu-x-mp-lisse':14,
+ 'a0-ar-x-mp-cso':6,'a0-la-x-mp3':3,'a0-la-x-mp4':4,'a0-la-x-mp5':5,
+ 'a0-in-x-mp10':10,'a0-in-x-mp12':12,
+ 'a0-ge-x-mp11':11,'a0-ge-x-mp10':10,'a0-ge-x-mp14':14,'a0-ge-x-mp4':4,'a0-ge-x-mp12':12,'a0-ge-x-mp13':13,
+ 'a0-et-x-mp6':6,'a0-et-x-mp9':9,'a0-et-x-mp10':10,'a0-sc-x-mp3':3,'a0-sc-x-mp12':12,'a0-sc-x-mp14':14,
+ 'a0-co-x-mp4':4,'a0-co-x-mp9':9,'a0-co-x-mp10':10
+};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^a0.+Dest$/.test(k)&&a[k]==='work-mp'&&Object.hasOwn(mpExpectedTargets,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.mpDaV11!==id||a.mpDaBridge!=='a0-mp-plateau-'+mpExpectedTargets[id])issues.push('MP V11 precise two-level return '+id)}
+   }
+   for(const [rr,id] of [['work-bergson','a1-mp-back-14-work-bergson'],['author-hjelmslev','a1-mp-back-3-author-hjelmslev'],['work-lds','a1-mp-back-4-work-lds'],['work-ao','a1-mp-back-6-work-ao'],['author-spinoza','a1-mp-back-10-author-spinoza'],['author-simondon','a1-mp-back-12-author-simondon'],['author-foucault','a1-mp-back-13-author-foucault'],['author-marx','a0-original-marx-capital-i-ch27-enclosures'],['author-riemann','a1-mp-back-14-author-riemann']])if(route===rr&&!s.querySelector('#'+id))issues.push('MP comparative destination '+id);
    if(route==='work-mp'){
+    const commentary=s.querySelector('#a0-mp-concordance');
+    if(!commentary||commentary.querySelectorAll('[data-mp-da-comparison]').length!==9||commentary.querySelectorAll('[data-mp-da-comparison] p').length!==18||commentary.querySelectorAll('[data-mp-da-comparison-link]').length!==9||commentary.open)issues.push('MP focused comparative commentary');
+    for(const [id,n] of Object.entries(mpExpectedTargets))if(!s.querySelector('#'+id)||!s.querySelector('#a0-mp-plateau-'+n))issues.push('MP V11 historical comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-mp .a0-map-title')],paths=[...s.querySelectorAll('#a0-mp-paths [data-a0-course-target]')],plan=[...s.querySelectorAll('#a0-mp-index [data-a0-course-target]')];
     if(rows.length!==20||paths.length!==23||plan.length!==16||[...rows,...paths,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-mp-da-plateau]').length!==16||s.querySelectorAll('[data-mp-da-prose]>p').length!==32||s.querySelectorAll('[data-mp-da-apparatus]').length!==16||s.querySelectorAll('[data-mp-da-terms]').length!==15||s.querySelectorAll('[data-a1-mp-path]').length!==5)issues.push('MP continuous reading / map / problems / local terms');
     if(s.querySelectorAll('[data-a1-mp-unit]').length!==806||s.querySelectorAll('[data-a1-mp-lab]').length!==163||s.querySelectorAll('[data-a1-mp-depth] [data-a1-lds-depth-table]').length!==103||s.querySelectorAll('[data-a1-mp-depth] [data-a1-mp-focus^="a1-mp-back-"]').length!==260||s.querySelectorAll('[data-a1-mp-depth] [data-a1-mp-gloss]').length!==347||s.querySelectorAll('[data-a1-mp-panel-body]').length!==16)issues.push('MP historical depth corpus');

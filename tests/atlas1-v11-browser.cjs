@@ -1004,7 +1004,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   }
   await page.setViewportSize({width:390,height:844});
   await page.locator('#a0-mu-axes [data-a0-mu-focus="a0-mu-x-mp-axes"]').click();
-  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-route]').click();
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);assert.equal(await page.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-15"]').count(),1);await page.locator('#a0-dialog [data-a0-confirm-target="a0-mu-x-mp-axes"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a0-mu-x-mp-axes');
   await page.locator('#a0-mu-x-mp-axes [data-a0-mu-focus="a0-mu-map"]').click();await page.locator('[data-a0-confirm-route]').click();
   await page.waitForFunction(()=>location.hash==='#/route-multiplicities-assemblages'&&document.activeElement?.id==='a0-mu-map');
@@ -1038,7 +1038,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await page.setViewportSize({width,height});assert.equal(await page.locator('#a0-la-deep-11 table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.locator('#a0-la-deep-11 table').scrollIntoViewIfNeeded();await page.screenshot({path:'atlas1-language-'+width+'.png'});
   }
   await page.setViewportSize({width:390,height:844});await page.locator('#a0-la-mp-order [data-a0-la-focus="a0-la-x-mp4"]').click();
-  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a0-la-x-mp4');
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);assert.equal(await page.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-4"]').count(),1);await page.locator('#a0-dialog [data-a0-confirm-target="a0-la-x-mp4"]').click();await page.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a0-la-x-mp4');
   await page.locator('#a0-la-x-mp4 [data-a0-la-focus="a0-la-mp-order"]').click();await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/route-language-signs-enunciation'&&document.activeElement?.id==='a0-la-mp-order');
   // V11.26: individuation, contexts, responsive tables and precise reciprocal links.
   await page.evaluate(()=>go('routes'));await page.waitForSelector('[data-a0-nav="route-individuation-intensity-form"]');
@@ -1070,7 +1070,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await page.setViewportSize({width,height});assert.equal(await page.locator('#a0-ge-deep-5 table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.locator('#a0-ge-deep-5 table').scrollIntoViewIfNeeded();await page.screenshot({path:'atlas1-territory-'+width+'.png'});
   }
   await page.setViewportSize({width:390,height:844});await page.locator('#a0-ge-refrain [data-a0-ge-focus="a0-ge-x-mp11"]').click();
-  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a0-ge-x-mp11');
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);assert.equal(await page.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-11"]').count(),1);await page.locator('#a0-dialog [data-a0-confirm-target="a0-ge-x-mp11"]').click();await page.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a0-ge-x-mp11');
   await page.locator('#a0-ge-x-mp11 [data-a0-ge-focus="a0-ge-refrain"]').click();await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/route-territory-space-geophilosophy'&&document.activeElement?.id==='a0-ge-refrain');
   // V11.28: ethics, evaluation, contextual definitions and reciprocal destinations.
   await page.evaluate(()=>go('routes'));await page.waitForSelector('[data-a0-nav="route-ethics-evaluation-judgment"]');
@@ -1718,6 +1718,16 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    const mpPath=mpPaths.locator('[data-a1-mp-path="0"]');await mpPath.locator(':scope > summary').click();const mpFirst=mpPath.locator('[data-a0-course-target]').first();const mpTarget=await mpFirst.getAttribute('data-a0-course-target');await mpFirst.click();await dr.locator('#a0-dialog [data-a0-confirm-target="'+mpTarget+'"]').click();await dr.waitForFunction(id=>document.activeElement?.id===id,mpTarget);
    const mpPlan=dr.locator('#a0-mp-index');if(!(await mpPlan.evaluate(n=>n.open)))await mpPlan.locator(':scope > summary').click();await mpPlan.locator('[data-a0-course-target="a0-mp-plateau-15"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-15"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mp-plateau-15');
    for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'MP overflow '+w)}
+   const mpConcordance=dr.locator('#a0-mp-concordance');assert.equal(await mpConcordance.evaluate(n=>n.open),false);
+   await mpConcordance.locator(':scope > summary').click();assert.equal(await mpConcordance.locator('[data-mp-da-comparison]').count(),9);assert.equal(await mpConcordance.locator('[data-mp-da-comparison] p').count(),18);
+   await mpConcordance.locator('[data-mp-da-comparison-link="capture"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-original-marx-capital-i-ch27-enclosures"]').click();await dr.waitForFunction(()=>location.hash==='#/author-marx'&&document.activeElement?.id==='a0-original-marx-capital-i-ch27-enclosures');
+   const mpBack=dr.locator('#a1-mp-back-13-author-marx [data-a1-mp-dest="work-mp"]');await mpBack.waitFor({state:'attached'});
+   await mpBack.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await mpBack.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-mp-depth-13"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-13"]').click();await dr.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a0-mp-plateau-13');
+   assert.equal(await dr.locator('#a0-mp-fold-13').evaluate(n=>n.open),false);
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Axiomatique');await dr.locator('#a0-filter').selectOption('Mille Plateaux');
+   await dr.locator('[data-a0-term="Axiomatique"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-mp-da-gloss="Axiomatique"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-13"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mp-plateau-13');
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
