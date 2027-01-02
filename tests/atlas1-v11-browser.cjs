@@ -1662,6 +1662,22 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    const ldsFold=dr.locator('#a0-lds-fold-15');await ldsFold.locator(':scope > summary').click();assert.ok(await dr.locator('#a1-lds-depth-15').isVisible());await ldsFold.locator(':scope > [data-a0-close]').click();assert.equal(await ldsFold.evaluate(n=>n.open),false);
    const ldsPlan=dr.locator('#a0-lds-index');if(!(await ldsPlan.evaluate(n=>n.open)))await ldsPlan.locator(':scope > summary').click();await ldsPlan.locator('[data-a0-course-target="a0-lds-series-A5"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-A5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-lds-series-A5');
    for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'LDS overflow '+w)}
+   const ldsComments=dr.locator('#a0-lds-concordance');assert.equal(await ldsComments.evaluate(n=>n.open),false);
+   await ldsComments.locator(':scope > summary').click();assert.equal(await ldsComments.locator('[data-lds-da-depth]').count(),7);assert.equal(await ldsComments.locator('[data-lds-da-depth] p').count(),21);
+   await ldsComments.locator('[data-lds-da-depth="genese"] [data-a0-jump="a0-su-x-lds"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-su-x-lds');
+   await dr.evaluate(()=>go('route-sense-event'));const ldsBack=dr.locator('#a1-lds-back-21-route-sense-event [data-a1-lds-dest="work-lds"]');await ldsBack.waitFor({state:'attached'});
+   await ldsBack.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
+   assert.equal(await ldsBack.getAttribute('data-a1-lds-focus'),'a1-lds-depth-21');assert.equal(await ldsBack.getAttribute('data-lds-da-bridge'),'a0-lds-series-21');
+   await ldsBack.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-21"]').count(),1);assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-lds-depth-21"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-21"]').click();await dr.waitForFunction(()=>location.hash==='#/work-lds'&&document.activeElement?.id==='a0-lds-series-21');
+   assert.equal(await dr.locator('#a0-lds-fold-21').evaluate(n=>n.open),false);
+   const ldsPath=dr.locator('[data-a1-lds-cross-path="temps"] [data-a1-lds-target="a1-lds-depth-22"]');await ldsPath.waitFor({state:'attached'});
+   await ldsPath.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
+   await ldsPath.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-22"]').count(),1);assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-lds-depth-22"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a1-lds-depth-22"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a1-lds-depth-22');assert.ok(await dr.locator('#a0-lds-fold-22').evaluate(n=>n.open));
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Fêlure');await dr.locator('#a0-filter').selectOption('Logique du sens');
+   await dr.locator('[data-a0-term="Fêlure"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-lds-da-gloss="Fêlure"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-22"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-lds-series-22');
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});

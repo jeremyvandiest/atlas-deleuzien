@@ -27,7 +27,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(match&&b.dataset.drDaBridge!=='a0-dr-'+(match[1]==='opening'?'intro':match[1]))issues.push('DR precise two-level return '+b.dataset.a1DrFocus);
    }
 
+   for(const b of s.querySelectorAll('[data-a1-lds-dest="work-lds"][data-a1-lds-focus]')){
+    const match=/^a1-lds-depth-([1-9]|[12]\d|3[0-4]|A[1-5])$/.exec(b.dataset.a1LdsFocus||'');
+    if(match&&b.dataset.ldsDaBridge!=='a0-lds-series-'+match[1])issues.push('LDS precise two-level return '+b.dataset.a1LdsFocus);
+   }
    if(route==='work-lds'){
+    const commentary=s.querySelector('#a0-lds-concordance'),steps=[...s.querySelectorAll('[data-a1-lds-cross-path] [data-a1-lds-target]')];
+    if(!commentary||commentary.querySelectorAll('[data-lds-da-depth]').length!==7||commentary.querySelectorAll('[data-lds-da-depth] p').length!==21||[...commentary.querySelectorAll('[data-a0-jump]')].some(b=>!s.querySelector('#'+b.dataset.a0Jump)))issues.push('LDS commentary or contextual targets');
+    if(steps.length!==60||new Set(steps.map(b=>b.dataset.a1LdsTarget)).size!==39||steps.some(b=>!b.dataset.ldsDaBridge||!s.querySelector('#'+b.dataset.ldsDaBridge)||!s.querySelector('#'+b.dataset.a1LdsTarget)))issues.push('LDS concordance of eight historical thematic paths');
     const rows=[...s.querySelectorAll('#a1-lock-work-lds .a0-map-title')],sources=[...s.querySelectorAll('[data-lds-da-series]')];
     if(rows.length!==8||rows.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||sources.length!==40||s.querySelectorAll('[data-lds-da-prose]>p').length!==40||s.querySelectorAll('[data-lds-da-apparatus]').length!==40)issues.push('LDS continuous reading / map / preservation of 40 sections');
     if(s.querySelectorAll('[data-a1-lds-depth-unit]').length!==812||s.querySelectorAll('[data-a1-lds-depth-lab]').length!==210||s.querySelectorAll('[data-a1-lds-depth-table]').length!==130||s.querySelectorAll('[data-a1-lds-related]').length!==488||s.querySelectorAll('[data-a1-lds-gloss]').length!==451||s.querySelectorAll('[data-a1-lds-panel-body]').length!==39)issues.push('LDS historical depth corpus');
