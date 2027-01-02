@@ -1898,6 +1898,19 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
 
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   await dr.evaluate(()=>go('work-bacon'));await dr.waitForSelector('#a0-bacon-reading');
+   assert.equal(await dr.locator('[data-bacon-da-chapter]').count(),17);assert.equal(await dr.locator('[data-bacon-da-prose]>p').count(),68);
+   assert.equal(await dr.locator('[data-bacon-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-bacon-unit]').count(),139);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-bacon [data-bacon-da-map-group="5"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-bacon-chapter-"]').count(),2);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-bacon-chapter-10"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-bacon-chapter-10');
+   await dr.locator('#a0-bacon-fold-10 > summary').click();assert.equal(await dr.locator('#a0-bacon-fold-10 #a1-bacon-depth-10').isVisible(),true);await dr.locator('#a0-bacon-fold-10 > summary').click();
+   await dr.locator('#a0-bacon-index > summary').click();await dr.locator('#a0-bacon-index [data-a0-course-target="a0-bacon-chapter-17"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-bacon-chapter-17"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-bacon-chapter-17');
+   await dr.locator('#a0-bacon-paths > summary').click();await dr.locator('#a0-bacon-path-diagramme > summary').click();await dr.locator('#a1-bacon-syn-diagramme > [data-a1-lds-panel-body] > summary').click();await dr.locator('#a0-bacon-path-diagramme [data-a0-course-target="a0-bacon-chapter-12"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-bacon-chapter-12"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-bacon-chapter-12');
+   await dr.locator('#a0-bacon-documents > summary').click();assert.equal(await dr.locator('#a0-bacon-documents #a1-bacon-docs').isVisible(),true);await dr.locator('#a0-bacon-documents > summary').click();
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
