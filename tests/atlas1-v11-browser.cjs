@@ -1629,6 +1629,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    assert.equal(await drMap.locator('[data-a0-course-target^="a0-dr-"]').count(),9);
    await drMap.locator('[data-a0-course-target="a0-dr-four"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-dr-four');
+
    const drLocal=dr.locator('#a0-dr-fold-four');assert.equal(await drLocal.evaluate(n=>n.open),false);
    await drLocal.locator(':scope > summary').click();assert.ok(await dr.locator('#a1-dr-four').isVisible());
    await drLocal.locator(':scope > [data-a0-close]').click();assert.equal(await drLocal.evaluate(n=>n.open),false);
@@ -1646,10 +1647,21 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    assert.equal(await historicalDR.getAttribute('data-dr-da-bridge'),'a0-dr-four');assert.equal(await historicalDR.getAttribute('data-a1-dr-focus'),'a1-dr-four');
    await historicalDR.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').count(),1);assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-dr-four"]').count(),1);
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').click();await dr.waitForFunction(()=>location.hash==='#/work-dr'&&document.activeElement?.id==='a0-dr-four');
-   await dr.evaluate(()=>go('glossary/'+encodeURIComponent('Virtuel')));await dr.locator('#a0-filter').selectOption('Différence et répétition');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Virtuel');await dr.locator('#a0-filter').selectOption('Différence et répétition');
    await dr.locator('[data-a0-term="Virtuel"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-dr-da-gloss="Virtuel"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-dr-four');
 
+   await dr.evaluate(()=>go('work-lds'));await dr.waitForSelector('#a0-lds-reading');
+   assert.equal(await dr.locator('[data-lds-da-block]').count(),8);assert.equal(await dr.locator('[data-lds-da-series]').count(),40);assert.equal(await dr.locator('[data-lds-da-prose]>p').count(),40);
+   assert.equal(await dr.locator('[data-lds-da-apparatus]').count(),40);assert.equal(await dr.locator('[data-lds-da-apparatus][open],[data-lds-da-archive][open]').count(),0);
+   assert.equal(await dr.locator('[data-a1-lds-panel-body]').count(),39);assert.equal(await dr.locator('[data-a1-lds-depth-unit]').count(),812);
+   assert.equal(await dr.locator('[data-a1-lds-depth-lab]').count(),210);assert.equal(await dr.locator('[data-a1-lds-depth-table]').count(),130);
+   assert.equal(await dr.locator('[data-a1-lds-related]').count(),488);assert.equal(await dr.locator('[data-a1-lds-gloss]').count(),451);
+   const ldsMap=dr.locator('#a0-map-shell');if(!(await ldsMap.evaluate(n=>n.open)))await ldsMap.locator(':scope > summary').click();assert.equal(await ldsMap.locator('[data-a0-course-target^="a0-lds-block-"]').count(),8);
+   await ldsMap.locator('[data-a0-course-target="a0-lds-block-d"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-block-d"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-lds-block-d');
+   const ldsFold=dr.locator('#a0-lds-fold-15');await ldsFold.locator(':scope > summary').click();assert.ok(await dr.locator('#a1-lds-depth-15').isVisible());await ldsFold.locator(':scope > [data-a0-close]').click();assert.equal(await ldsFold.evaluate(n=>n.open),false);
+   const ldsPlan=dr.locator('#a0-lds-index');if(!(await ldsPlan.evaluate(n=>n.open)))await ldsPlan.locator(':scope > summary').click();await ldsPlan.locator('[data-a0-course-target="a0-lds-series-A5"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-A5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-lds-series-A5');
+   for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'LDS overflow '+w)}
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});

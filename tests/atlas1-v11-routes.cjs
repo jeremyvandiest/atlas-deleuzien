@@ -27,6 +27,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(match&&b.dataset.drDaBridge!=='a0-dr-'+(match[1]==='opening'?'intro':match[1]))issues.push('DR precise two-level return '+b.dataset.a1DrFocus);
    }
 
+   if(route==='work-lds'){
+    const rows=[...s.querySelectorAll('#a1-lock-work-lds .a0-map-title')],sources=[...s.querySelectorAll('[data-lds-da-series]')];
+    if(rows.length!==8||rows.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||sources.length!==40||s.querySelectorAll('[data-lds-da-prose]>p').length!==40||s.querySelectorAll('[data-lds-da-apparatus]').length!==40)issues.push('LDS continuous reading / map / preservation of 40 sections');
+    if(s.querySelectorAll('[data-a1-lds-depth-unit]').length!==812||s.querySelectorAll('[data-a1-lds-depth-lab]').length!==210||s.querySelectorAll('[data-a1-lds-depth-table]').length!==130||s.querySelectorAll('[data-a1-lds-related]').length!==488||s.querySelectorAll('[data-a1-lds-gloss]').length!==451||s.querySelectorAll('[data-a1-lds-panel-body]').length!==39)issues.push('LDS historical depth corpus');
+    if(!s.querySelector('#a0-lds-fold-15 #a1-lds-depth-15')||!s.querySelector('#a0-lds-fold-A5 #a1-lds-depth-A5')||!s.querySelector('#a0-lds-archives [data-a1-lds-cross-paths]')||!s.querySelector('#a0-lds-source-index a'))issues.push('LDS original anchors, paths or source access');
+   }
    if(route==='work-dr'){
     const chapters=[...s.querySelectorAll('[data-dr-da-chapter]')],map=[...s.querySelectorAll('#a1-lock-work-dr .a0-map-title')];
     if(chapters.length!==8||s.querySelectorAll('[data-dr-da-prose]>p').length!==41||map.length!==9||map.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)))issues.push('DR continuous reading or LOCK destinations');
