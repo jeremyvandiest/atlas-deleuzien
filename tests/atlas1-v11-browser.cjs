@@ -1800,6 +1800,15 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-9"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mas-chapter-9');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   const mConcordance=dr.locator('#a0-mas-concordance');await mConcordance.locator(':scope > summary').click();assert.equal(await mConcordance.locator('[data-mas-da-comparison]').count(),12);
+   await mConcordance.locator('[data-mas-da-comparison-link="kant"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-mas-back-8-work-kant"]').click();await dr.waitForFunction(()=>location.hash==='#/work-kant'&&document.activeElement?.id==='a1-mas-back-8-work-kant');
+   await dr.locator('#a1-mas-back-8-work-kant [data-a1-mas-dest="work-masoch"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-mas-depth-8"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-8"]').click();await dr.waitForFunction(()=>location.hash==='#/work-masoch'&&document.activeElement?.id==='a0-mas-chapter-8');
+   await dr.evaluate(()=>go('route-law'));const mV11=dr.locator('[data-mas-da-v11="a0-lo-x-mas"]').first();await mV11.waitFor({state:'attached'});await mV11.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await mV11.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-8"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lo-x-mas"]').click();await dr.waitForFunction(()=>location.hash==='#/work-masoch'&&document.activeElement?.id==='a0-lo-x-mas');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Ironie / humour (Masoch)');await dr.locator('#a0-filter').selectOption('Présentation de Sacher-Masoch');
+   await dr.locator('[data-a0-term="Ironie / humour (Masoch)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-mas-da-gloss="Ironie / humour (Masoch)"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mas-chapter-8');
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
