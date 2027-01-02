@@ -314,7 +314,8 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.waitForFunction(()=>document.activeElement?.id==='a0-peirce-film-terms');
   assert.match(await page.locator('#a0-peirce-film-terms').innerText(),/Le rhème de Peirce/);
   await page.locator('#a0-peirce-film-terms [data-a0-peirce-dest="work-cinema"]').click();
-  await page.locator('[data-a0-confirm-route]').click();
+  assert.equal(await page.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-2-2"]').count(),1);
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-peirce-x-cinema2"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-cinema'&&document.activeElement?.id==='a0-peirce-x-cinema2');
   await page.locator('#a0-peirce-x-cinema2 [data-a0-peirce-focus="a0-peirce-classes"]').click();
   await page.locator('[data-a0-confirm-route]').click();
@@ -346,7 +347,8 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.waitForFunction(()=>document.activeElement?.id==='a0-peirce-late-film');
   assert.equal(await page.locator('#a0-toc [data-a0-jump="a0-peirce-late-film"]').count(),0);
   await page.locator('#a0-peirce-late-film [data-a0-peirce-dest="work-cinema"]').click();
-  await page.locator('[data-a0-confirm-route]').click();
+  assert.equal(await page.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-2-2"]').count(),1);
+  await page.locator('#a0-dialog [data-a0-confirm-target="a0-peirce-x-late"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-cinema'&&document.activeElement?.id==='a0-peirce-x-late');
   await page.locator('#a0-peirce-x-late [data-a0-peirce-focus="a0-peirce-late-classes"]').click();
   await page.locator('[data-a0-confirm-route]').click();
@@ -1945,6 +1947,16 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-cinema-volume2-guide > summary').click();await dr.locator('#a1-cinema-volume-2 [data-a1-cinema-focus="a1-cinema-depth-2-4"]').click();
    await dr.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-2-4');
    assert.equal(await dr.locator('#a0-cinema-fold-2-4').evaluate(d=>d.open),true);
+   await dr.locator('#a1-lock-work-cinema [data-cinema-da-joint-group="6"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-cinema-chapter-"]').count(),3);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-cinema-chapter-2-5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-2-5');
+   const cinemaConcordance=dr.locator('#a0-cinema-concordance');await cinemaConcordance.locator(':scope > summary').click();assert.equal(await cinemaConcordance.locator('[data-cinema-da-comparison]').count(),14);
+   await cinemaConcordance.locator('[data-cinema-da-comparison-link="incompossibilite"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-cinema-back-2-6-author-leibniz"]').click();await dr.waitForFunction(()=>location.hash==='#/author-leibniz'&&document.activeElement?.id==='a1-cinema-back-2-6-author-leibniz');
+   await dr.locator('#a1-cinema-back-2-6-author-leibniz [data-a1-cinema-dest="work-cinema"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-cinema-depth-2-6"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-2-6"]').click();await dr.waitForFunction(()=>location.hash==='#/work-cinema'&&document.activeElement?.id==='a0-cinema-chapter-2-6');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Image-cristal');await dr.locator('#a0-filter').selectOption('Cinéma 2. L’image-temps');
+   await dr.locator('[data-a0-term="Image-cristal"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-cinema-da-gloss="Image-cristal"][data-cinema-da-gloss-volume="2"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-2-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-2-4');
+
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}

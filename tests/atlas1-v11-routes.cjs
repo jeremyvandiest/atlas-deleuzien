@@ -192,7 +192,20 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.baconDaV11!==id||a.baconDaBridge!=='a0-bacon-chapter-'+baconV11[id])issues.push('Bacon V11 bridge '+id)}
    }
 
+   const cinemaExpectedBacks=Object.entries(A1_CINEMA_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const cinemaActualBacks=[...s.querySelectorAll('[data-a1-cinema-back] [data-a1-cinema-dest="work-cinema"][data-cinema-da-bridge]')];
+   if(cinemaActualBacks.length!==cinemaExpectedBacks.length||cinemaExpectedBacks.some(([id])=>!cinemaActualBacks.some(b=>b.dataset.a1CinemaFocus==='a1-cinema-depth-'+id&&b.dataset.cinemaDaBridge==='a0-cinema-chapter-'+id)))issues.push('Cinema reciprocal chapters '+route);
+   const cinemaV11={'a0-peirce-x-cinema1':'1-4','a0-peirce-x-cinema12':'1-12','a0-peirce-x-cinema2':'2-2','a0-peirce-x-late':'2-2','a0-te-x-c1':'1-3','a0-te-x-c2':'2-4','a0-im-x-cinema':'2-7','a0-af-x-cinema':'1-6','a0-ar-x-cinema-mov':'1-4','a0-ar-x-cinema-action':'1-12','a0-ar-x-cinema-time':'2-2','a0-ar-x-cinema-crystal':'2-4','a0-la-x-cinema':'1-4','a0-la-x-cinema2':'2-2','a0-sc-x-cinema':'1-4','a0-sc-x-cinema2':'2-2','a0-co-x-cinema2':'2-8'};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-cinema'&&Object.hasOwn(cinemaV11,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.cinemaDaV11!==id||a.cinemaDaBridge!=='a0-cinema-chapter-'+cinemaV11[id])issues.push('Cinema V11 bridge '+id)}
+   }
    if(route==='work-cinema'){
+    const commentary=s.querySelector('#a0-cinema-archives #a0-cinema-concordance'),joint=[['1-4','1-12','2-1'],['1-9','1-12','2-1'],['1-3','2-7','2-9'],['1-12','2-7','2-9'],['1-3','2-2'],['1-3','2-4','2-5'],['1-12','2-1','2-7']];
+    const jointRows=[...s.querySelectorAll('#a1-lock-work-cinema [data-cinema-da-joint-group]')];
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-cinema-da-comparison]').length!==14||commentary.querySelectorAll('[data-cinema-da-comparison] p').length!==28||commentary.querySelectorAll('[data-cinema-da-comparison-link]').length!==14)issues.push('Cinema comparative commentary');
+    if(jointRows.length!==7||jointRows.some((b,i)=>JSON.stringify(JSON.parse(b.dataset.a0MapTargets))!==JSON.stringify(joint[i].map(id=>'a0-cinema-chapter-'+id))))issues.push('Cinema joint map');
+    for(const [id,k] of Object.entries(cinemaV11))if(!s.querySelector('#'+id)||!s.querySelector('#a0-cinema-chapter-'+k))issues.push('Cinema V11 comparison anchor '+id);
     const chapters=[...s.querySelectorAll('[data-cinema-da-chapter]')];
     const ids=[...Array.from({length:12},(_,i)=>'1-'+(i+1)),...Array.from({length:10},(_,i)=>'2-'+(i+1))];
     if(chapters.length!==22||chapters.some((n,i)=>n.dataset.cinemaDaChapter!==ids[i]||n.querySelectorAll('[data-cinema-da-prose]>p').length!==(i<12?5:6)||!n.querySelector('#a0-cinema-fold-'+ids[i]+' #a1-cinema-depth-'+ids[i])))issues.push('Cinema two continuous readings');
