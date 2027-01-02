@@ -398,6 +398,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     editorialRows.push({route,type,tier:record.tier||'',proseParagraphs:mainText.length,proseWords:mainText.join(' ').split(/\s+/).filter(Boolean).length,tables:s.querySelectorAll('table').length,maps:maps.length,mapTables:maps.reduce((sum,n)=>sum+n.querySelectorAll('table').length,0),mapReachable:maps.some(n=>!!n.getClientRects().length),linkedDossiers:targets.size,explicitQuestionPanels:[...s.querySelectorAll('details > summary')].filter(n=>/^Question de (travail|compréhension)/.test(n.textContent.trim())).length});
    }
+   const coreSourceSpec={'work-es':['[data-hume-reading]',7],'work-kant':['[data-kant-reading]',5],'work-nietzsche':['[data-np-reading]',6],'work-royaumont':['[data-roy-unit]',24]}[route];
+   if(coreSourceSpec){
+    const [selector,count]=coreSourceSpec,passages=[...s.querySelectorAll(selector)],index=s.querySelector('#a0-core-source-index'),fold=index?.querySelector('#a0-core-source-fold'),items=[...(fold?.querySelectorAll('[data-core-source-passage]')||[])];
+    if(passages.length!==count||passages.some(n=>n.querySelector(':scope > .a0-source-ref'))||!index||!fold||fold.open||items.length!==count||items.some((n,i)=>n.dataset.coreSourcePassage!==passages[i]?.id||!n.querySelector('.a0-source-ref')?.textContent.trim()||n.querySelector('h4')?.textContent.trim()!==passages[i]?.querySelector(':scope > h3,:scope > h4')?.textContent.trim()))issues.push('Core reading source index: '+route);
+    if(index&&index!==s.lastElementChild)issues.push('Core reading source index not last: '+route);
+    if(route==='work-royaumont'){const plan=s.querySelector('#a0-roy-index');if(!plan||plan.open||plan.querySelectorAll('[data-a0-course-target]').length!==5)issues.push('Royaumont compact plan')}
+   }
 
    for(const [rs,anchor,key] of [['route-being-immanence','a0-oi-map','ordre'],['route-subject','a0-su-map','reflexivite'],['route-body-affects','a0-af-map','composition'],['route-individuation-intensity-form','a0-in-map','composition'],['route-image-thought','a0-im-map','imagination'],['route-science-mathematics-philosophy','a0-sc-map','communes'],['route-ethics-evaluation-judgment','a0-et-map','volonte'],['work-spinoza-expression','a0-sp-ex-xvii','communes'],['work-spinoza-pratique','a0-sp-pr-section-6','composition']])if(route===rs&&!spScope('#'+anchor+' [data-a0-np-dest="author-spinoza"][data-a0-np-focus="a0-eth-ii-'+key+'"]'))issues.push('Ethique II reverse link '+anchor);
    for(const [rs,anchor,key] of [['route-body-affects','a0-af-map','primitifs'],['route-desire-production','a0-de-map','conatus'],['route-subject','a0-su-map','activite'],['route-image-thought','a0-im-map','association'],['route-time','a0-te-time-map','fluctuation'],['route-ethics-evaluation-judgment','a0-et-map','raison'],['route-community-resistance-people','a0-co-map','social'],['route-being-immanence','a0-oi-map','conatus'],['work-spinoza-expression','a0-sp-ex-xix','raison'],['work-spinoza-pratique','a0-sp-pr-section-2','primitifs']])if(route===rs&&!spScope('#'+anchor+' [data-a0-np-dest="author-spinoza"][data-a0-np-focus="a0-eth-iii-'+key+'"]'))issues.push('Ethique III reverse link '+anchor);
@@ -1125,6 +1132,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  assert.deepEqual(Object.fromEntries(['essential','major','secondary'].map(t=>[t,er.filter(r=>r.tier===t).length])),{essential:8,major:30,secondary:69});
  for(const k of ['definitionsWithoutText','definitionsWithoutSource','definitionsWithoutContext','missingConceptDefinitions','contextsWithoutText'])assert.deepEqual(eg[k],[],k);
  assert.equal(eg.concepts,154);
+ const coreRoutes=["work-artaud-theatre", "work-es", "work-nietzsche", "work-kant", "work-proust", "work-bergson", "work-masoch", "work-royaumont", "work-spinoza", "work-dr", "work-lds", "work-foucault-archeologie", "work-ao", "work-kafka", "work-mp", "work-bacon", "work-baudrillard", "work-cinema", "work-foucault", "work-pli", "work-qlp", "work-epuise", "work-cc"];
+ const core=coreRoutes.map(route=>er.find(r=>r.route===route));
+ assert.equal(core.length,23);assert.ok(core.every(r=>r&&r.type==='work'&&r.proseParagraphs>0&&r.tables>0&&r.mapReachable),'23 historical dossiers: reachable matrix and reading');
+ console.log('V11.66.126 CORE AUDIT',JSON.stringify({historical:core.length,allWorks:er.filter(r=>r.type==='work').length,core}));
  console.log('V11.33 EDITORIAL INVENTORY',JSON.stringify({gloss:eg,rows:er}));
  const totals=Object.values(report.auditRoutes).reduce((a,r)=>{for(const k of Object.keys(r))a[k]=(a[k]||0)+r[k];return a;},{});
  console.log('V11.33 AUDIT',JSON.stringify({totals,routes:report.auditRoutes,catalog:report.auditCatalog,comparisons:report.auditLinks.length,failures:report.failures}));

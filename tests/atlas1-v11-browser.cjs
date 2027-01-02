@@ -2060,6 +2060,18 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-2"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-moment-2');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   // V11.66.126: source references are retained in a final, optional panel.
+   for(const [route,selector,count] of [['work-es','[data-hume-reading]',7],['work-kant','[data-kant-reading]',5],['work-nietzsche','[data-np-reading]',6],['work-royaumont','[data-roy-unit]',24]]){
+    await dr.evaluate(r=>go(r),route);const source=dr.locator('#a0-core-source-fold');await source.waitFor({state:'attached'});
+    assert.equal(await dr.locator(selector+' > .a0-source-ref').count(),0);
+    assert.equal(await source.evaluate(n=>n.open),false);
+    assert.equal(await source.locator('[data-core-source-passage] > .a0-source-ref').count(),count);
+    assert.equal(await source.locator('.a0-source-ref').first().isVisible(),false);
+    await source.locator(':scope > summary').click();assert.equal(await source.locator('.a0-source-ref').first().isVisible(),true);
+    assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
+    await source.locator(':scope > summary').click();
+    if(route==='work-royaumont'){const plan=dr.locator('#a0-roy-index');assert.equal(await plan.evaluate(n=>n.open),false);await plan.locator(':scope > summary').click();assert.equal(await plan.locator('[data-a0-course-target]').count(),5);assert.equal(await plan.locator('[data-a0-course-target]').first().isVisible(),true)}
+   }
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
