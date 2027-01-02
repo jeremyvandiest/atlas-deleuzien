@@ -151,7 +151,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-foucault'&&Object.hasOwn(fV11,a[k.slice(0,-4)+'Focus']));
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.fouDaV11!==id||a.fouDaBridge!=='a0-fou-chapter-'+fV11[id])issues.push('Foucault V11 bridge '+id)}
    }
+   const archExpectedBacks=Object.entries(A1_ARCH_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const archActualBacks=[...s.querySelectorAll('[data-a1-arch-back] [data-a1-arch-dest="work-foucault-archeologie"][data-arch-da-bridge]')];
+   if(archActualBacks.length!==archExpectedBacks.length||archExpectedBacks.some(([id])=>!archActualBacks.some(b=>b.dataset.a1ArchFocus==='a1-arch-depth-'+id&&b.dataset.archDaBridge==='a0-arch-chapter-'+id)))issues.push('Archeologie reciprocal chapters '+route);
+   for(const b of s.querySelectorAll('[data-a1-arch-dest="work-foucault-archeologie"][data-a1-arch-focus],[data-a1-fh-dest="work-foucault-archeologie"][data-a1-fh-focus]')){
+    const id=b.dataset.a1ArchFocus||b.dataset.a1FhFocus,match=/^a1-arch-depth-([1-9]|1\d|20)$/.exec(id);
+    if(match?b.dataset.archDaBridge!=='a0-arch-chapter-'+match[1]:!!b.dataset.archDaBridge)issues.push('Archeologie precise two-level return '+id);
+   }
+   const archV11={'a0-lo-x-arch':13,'a0-hi-x-arch':18,'a0-la-x-arch':10,'a0-co-x-fouarch':7};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-foucault-archeologie'&&Object.hasOwn(archV11,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.archDaV11!==id||a.archDaBridge!=='a0-arch-chapter-'+archV11[id])issues.push('Archeologie V11 bridge '+id)}
+   }
    if(route==='work-foucault-archeologie'){
+    const commentary=s.querySelector('#a0-arch-archives #a0-arch-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-arch-da-comparison]').length!==6||commentary.querySelectorAll('[data-arch-da-comparison] p').length!==12||commentary.querySelectorAll('[data-arch-da-comparison-link]').length!==6)issues.push('Archeologie focused comparative commentary');
+    for(const [id,k] of Object.entries(archV11))if(!s.querySelector('#'+id)||!s.querySelector('#a0-arch-chapter-'+k))issues.push('Archeologie V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-foucault-archeologie [data-arch-da-map-group]')],plan=[...s.querySelectorAll('#a0-arch-index [data-a0-course-target]')],groups=[[1,2],[3,4,5,6,7,8],[9,10,11],[12],[13],[14,15,16,17],[18],[19,20]];
     if(rows.length!==8||rows.some((b,i)=>JSON.stringify(JSON.parse(b.dataset.a0MapTargets))!==JSON.stringify(groups[i].map(id=>'a0-arch-chapter-'+id)))||plan.length!==20||plan.some((b,i)=>b.dataset.a0CourseTarget!=='a0-arch-chapter-'+(i+1)||!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-arch-da-chapter]').length!==20||s.querySelectorAll('[data-arch-da-prose]>p').length!==80||s.querySelectorAll('[data-arch-da-terms] dt').length!==120||s.querySelectorAll('[data-arch-da-apparatus]').length!==20||s.querySelectorAll('[data-arch-da-apparatus][open]').length)issues.push('Archeologie continuous reading / plan / map / local terms');
     if(s.querySelectorAll('[data-a1-arch-unit]').length!==368||s.querySelectorAll('[data-a1-arch-lab]').length!==136||s.querySelectorAll('[data-a1-arch-depth] [data-a1-lds-depth-table]').length!==74||s.querySelectorAll('[data-a1-arch-depth] [data-a1-arch-focus^="a1-arch-back-"]').length!==134||s.querySelectorAll('[data-a1-arch-depth] [data-a1-arch-term]').length!==164||s.querySelectorAll('[data-a1-arch-depth] [data-a1-lds-panel-body]').length!==20||s.querySelectorAll('[data-a1-fh-chapter-bridge^="A"]').length!==20)issues.push('Archeologie historical apparatus and two-work chapter bridges');

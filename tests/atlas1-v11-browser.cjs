@@ -1860,6 +1860,19 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-arch-fold-4 > summary').click();assert.equal(await dr.locator('#a0-arch-fold-4 #a1-arch-depth-4').isVisible(),true);await dr.locator('#a0-arch-fold-4 > summary').click();
    await dr.locator('#a0-arch-index > summary').click();await dr.locator('#a0-arch-index [data-a0-course-target="a0-arch-chapter-13"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-arch-chapter-13"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-arch-chapter-13');
    await dr.locator('#a0-arch-comparison > summary').click();assert.equal(await dr.locator('#a0-arch-comparison #a1-fh-work-A').isVisible(),true);await dr.locator('#a0-arch-comparison > summary').click();
+   const archConcordance=dr.locator('#a0-arch-concordance');await archConcordance.locator(':scope > summary').click();assert.equal(await archConcordance.locator('[data-arch-da-comparison]').count(),6);
+   await archConcordance.locator('[data-arch-da-comparison-link="contradiction"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-arch-back-16-author-hegel"]').click();await dr.waitForFunction(()=>location.hash==='#/author-hegel'&&document.activeElement?.id==='a1-arch-back-16-author-hegel');
+   await dr.locator('#a1-arch-back-16-author-hegel [data-a1-arch-dest="work-foucault-archeologie"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-arch-depth-16"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-arch-chapter-16"]').click();await dr.waitForFunction(()=>location.hash==='#/work-foucault-archeologie'&&document.activeElement?.id==='a0-arch-chapter-16');
+   await dr.evaluate(()=>go('author-foucault'));const archFh=dr.locator('#a1-fh-orientation [data-a1-fh-focus="a1-arch-depth-1"]').first();await archFh.waitFor({state:'attached'});await archFh.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await archFh.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-arch-chapter-1"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a1-arch-depth-1"]').click();await dr.waitForFunction(()=>location.hash==='#/work-foucault-archeologie'&&document.activeElement?.id==='a1-arch-depth-1');
+   await dr.evaluate(()=>go('route-language-signs-enunciation'));const archV11=dr.locator('[data-arch-da-v11="a0-la-x-arch"]').first();await archV11.waitFor({state:'attached'});await archV11.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await archV11.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-arch-chapter-10"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-la-x-arch"]').click();await dr.waitForFunction(()=>location.hash==='#/work-foucault-archeologie'&&document.activeElement?.id==='a0-la-x-arch');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Référentiel (Archéologie)');await dr.locator('#a0-filter').selectOption('L’Archéologie du savoir');
+   await dr.locator('[data-a0-term="Référentiel (Archéologie)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-arch-da-gloss="Référentiel (Archéologie)"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-arch-chapter-10"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-arch-chapter-10');
+
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
