@@ -172,6 +172,26 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-gloss-results');
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
+  // Supplementary works remain discoverable without duplicating cards.
+  await page.evaluate(()=>go('authors'));await page.locator('#a0-search').waitFor();
+  for(const q of ['Aurore','Dithyrambes de Dionysos','Nietzsche contre Wagner']){
+   await page.locator('#a0-search').fill(q);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav="author-nietzsche"]').count(),1);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav^="work-nietzsche-"]').count(),0);
+  }
+  await page.locator('#a0-search').fill('');await page.evaluate(()=>go('works'));await page.locator('#a0-search').waitFor();
+  for(const q of ["Spinoza et le problème de l'expression","Spinoza philosophie pratique","Philosophie pratique"]){
+   await page.locator('#a0-search').fill(q);
+   assert.equal(await page.locator('.a0-list-card:visible').count(),1);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav="work-spinoza-synthesis"]').count(),1);
+  }
+  await page.locator('#a0-search').fill('');
+  await page.evaluate(()=>go('work-spinoza-pratique'));await page.locator('#a0-sp-pr-reading').waitFor();
+  await page.locator('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]').click();await page.locator('#a0-sp-unified-reading').waitFor();
+  const unifiedMap=page.locator('#a0-sp-unified-map');if(!await unifiedMap.evaluate(d=>d.open))await unifiedMap.locator(':scope > summary').click();
+  assert.equal(await unifiedMap.locator('tbody tr').count(),7);
+  await page.evaluate(()=>go('work-spinoza-expression'));await page.locator('#a0-sp-ex-reading').waitFor();
+  await page.locator('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]').click();await page.locator('#a0-sp-unified-reading').waitFor();
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
   await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.66'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);

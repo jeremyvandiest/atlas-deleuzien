@@ -391,7 +391,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(/^(author|work|interlude)-/.test(route)&&catalogueMap.has(route)){
     const record=catalogueMap.get(route),type=route.split('-')[0];
     const mainText=[...s.querySelectorAll('p')].filter(n=>!n.closest('details')&&!n.matches('.source-note,.a0-origin')).map(n=>n.textContent.trim()).filter(Boolean);
-    const maps=[...s.querySelectorAll('.a1matrix-card,#a0-map-shell')];
+    const maps=[...s.querySelectorAll('.a1matrix-card,.a0-map-shell,#a0-map-shell,#a0-sp-unified-map')];
     const targets=new Set();for(const n of s.querySelectorAll('button,a')){
      const nav=n.dataset.a0Nav||n.getAttribute('onclick')?.match(/go\(['"]([^'"]+)['"]\)/)?.[1];if(nav&&catalogueMap.has(nav)&&nav!==route)targets.add(nav);
      for(const [key,val] of Object.entries(n.dataset))if(/^a0.+Dest$/.test(key)&&catalogueMap.has(val)&&val!==route)targets.add(val);
@@ -534,9 +534,18 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     for(const [name,src,type,key,term,part] of spAuditTerms){const n=[...cp.querySelectorAll('[data-a1-spinoza-cross-term]')].find(x=>x.dataset.a1SpinozaCrossTerm===name);if(!n?.querySelector('[data-a0-jump="a0-eth-'+src+'"]')||!n.querySelector('[data-a0-np-dest="'+spAuditRoute(type)+'"][data-a0-np-focus="'+spAuditFocus(type,key)+'"]')||!n.querySelector('[data-a0-local-term="'+term+'"][data-a0-context-regime="Éthique '+part+' — Spinoza"]'))issues.push('Spinoza conceptual comparison '+name);}
    }
    if(route==='works'){
+
+    const visibleEntries=[...s.querySelectorAll('.a0-catalog [data-a0-nav]')].map(n=>n.dataset.a0Nav);
+    if(visibleEntries.length!==24||new Set(visibleEntries).size!==24||visibleEntries.some(r=>nietzscheOriginalWorks.has(r))||!visibleEntries.includes('work-klossowski'))issues.push('24 distinct work catalogue entries');
+    const card=s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]')?.closest('.a0-list-card');
+    for(const title of ['Spinoza et le problème de l’expression','Spinoza. Philosophie pratique'])if(!card?.dataset.a0FilterText.includes(catalogueKey(title)))issues.push('Spinoza source title alias: '+title);
     if(s.querySelector('.a0-catalog [data-a0-nav="work-spinoza"]')||s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-expression"]')||s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-pratique"]')||s.querySelectorAll('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]').length!==1)issues.push('Spinoza unique reading entry');
    }
    if(route==='author-spinoza'&&!s.querySelector('#a0-spinoza-author-reference #a0-spinoza-common-archives [data-a0-np-dest="work-spinoza"][data-a0-np-focus="a1-spinoza-deleuze"]'))issues.push('Spinoza shared archive in author references');
+   const sourceMapSpec={'work-spinoza-synthesis':['a0-sp-unified-map',7],'work-spinoza-expression':['a0-sp-ex-map',22],'work-spinoza-pratique':['a0-sp-pr-map',6]}[route];
+   if(sourceMapSpec){const [id,count]=sourceMapSpec,map=s.querySelector('#'+id);if(!map||!map.getClientRects().length||map.querySelectorAll('tbody tr').length!==count)issues.push('Spinoza reachable source matrix '+route)}
+   if(['work-spinoza-expression','work-spinoza-pratique'].includes(route)&&!root.querySelector('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]'))issues.push('Spinoza source breadcrumb parent');
+   if(route==='work-spinoza'&&!root.querySelector('.a0-breadcrumb [data-a0-nav="author-spinoza"]'))issues.push('Spinoza archive breadcrumb parent');
    if(route==='work-spinoza-synthesis'){if(s.querySelectorAll('[data-sp-unified-stage]').length!==7||s.querySelectorAll('[data-sp-unified-stage] .a0-course-body > p').length!==28||!s.querySelector('#a0-sp-unified-references [data-a0-np-dest="work-spinoza-expression"]')||!s.querySelector('#a0-sp-unified-references [data-a0-np-dest="work-spinoza-pratique"]'))issues.push('Spinoza unified reading and preserved sources');}
    if(route==='work-spinoza'){
     if(s.querySelectorAll('[data-sp-archive-intro]').length!==1||document.querySelector('.a0-active-title')?.textContent!=='Archives des lectures de Spinoza'||s.querySelectorAll('[data-a1-spinoza-expression]').length!==22||s.querySelectorAll('[data-a1-spinoza-pratique]').length!==6)issues.push('Spinoza historical URL and preserved notices');
@@ -689,7 +698,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-nt-tr-unit] [data-a0-np-dest]').length!==11)issues.push('Tragédie reciprocal links');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-tragedie"]'))issues.push('Nietzsche corpus original access');
+   if(route==='authors'){
+    const card=s.querySelector('.a0-catalog [data-a0-nav="author-nietzsche"]')?.closest('.a0-list-card');
+    if(!card||[...nietzscheOriginalWorks].some(r=>!card.dataset.a0FilterText.includes(catalogueKey(WORKS.find(x=>x.page===r)?.title))))issues.push('13 Nietzsche titles indexed in author catalogue');
+   }
    if(route==='author-nietzsche'){
+    const destinations=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th [data-a0-np-dest]')].map(n=>n.dataset.a0NpDest);
+    if(destinations.length!==13||new Set(destinations).size!==13||destinations.some(r=>!nietzscheOriginalWorks.has(r)))issues.push('13 unique original Nietzsche reading destinations');
     const titles=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th')].map(n=>n.textContent.trim());
     const expected=['La Naissance de la tragédie','Considérations inactuelles','Humain, trop humain','Aurore','Le Gai savoir','Ainsi parlait Zarathoustra','Par-delà bien et mal','La Généalogie de la morale','Le Cas Wagner','Le Crépuscule des idoles','L’Antéchrist','Nietzsche contre Wagner','Dithyrambes de Dionysos'];
     if(JSON.stringify(titles)!==JSON.stringify(expected))issues.push('Nietzsche corpus agreed exclusions and order');
@@ -1136,6 +1151,11 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  const core=coreRoutes.map(route=>er.find(r=>r.route===route));
  assert.equal(core.length,23);assert.ok(core.every(r=>r&&r.type==='work'&&r.proseParagraphs>0&&r.tables>0&&r.mapReachable),'23 historical dossiers: reachable matrix and reading');
  console.log('V11.66.126 CORE AUDIT',JSON.stringify({historical:core.length,allWorks:er.filter(r=>r.type==='work').length,core}));
+ const extensions=er.filter(r=>r.type==='work'&&!coreRoutes.includes(r.route));
+ assert.equal(extensions.length,17);
+ assert.ok(extensions.every(r=>r.proseParagraphs>0&&r.tables>0&&r.mapReachable),'17 extensions: reachable matrix and reading');
+ console.log('V11.66.127 EXTENSION AUDIT',JSON.stringify({extensions:extensions.length,rows:extensions}));
+
  console.log('V11.33 EDITORIAL INVENTORY',JSON.stringify({gloss:eg,rows:er}));
  const totals=Object.values(report.auditRoutes).reduce((a,r)=>{for(const k of Object.keys(r))a[k]=(a[k]||0)+r[k];return a;},{});
  console.log('V11.33 AUDIT',JSON.stringify({totals,routes:report.auditRoutes,catalog:report.auditCatalog,comparisons:report.auditLinks.length,failures:report.failures}));

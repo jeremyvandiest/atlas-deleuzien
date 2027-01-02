@@ -3272,6 +3272,9 @@ function navGroup(r){
 function viewTitle(r){const [p,arg]=split(r);return p==='glossary'&&arg?'Glossaire · '+arg:titleFor(r)}
 function breadcrumb(r){
  const g=group(r),[p,arg]=split(r);
+ // V11.66.127 — les deux lectures sources appartiennent à la synthèse, pas au catalogue principal.
+ if(p===spExRoute||p===spPrRoute)return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 1')+'<span aria-hidden="true">/</span>'+link('works','Œuvres')+'<span aria-hidden="true">/</span>'+link(spUnifiedRoute,spUnifiedTitle)+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span></nav>';
+ if(p===spinozaArchiveRoute)return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 1')+'<span aria-hidden="true">/</span>'+link('authors','Auteurs')+'<span aria-hidden="true">/</span>'+link('author-spinoza','Baruch Spinoza')+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span></nav>';
  if(nietzscheOriginalWorks.has(p))return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 1')+'<span aria-hidden="true">/</span>'+link('authors','Auteurs')+'<span aria-hidden="true">/</span>'+link('author-nietzsche','Friedrich Nietzsche')+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span></nav>';
  return '<nav class="a0-breadcrumb" aria-label="Fil d’Ariane">'+button('Atlas','data-a0-exit','a0-link')+'<span aria-hidden="true">/</span>'+link('lab','Atlas 1')+(g?'<span aria-hidden="true">/</span>'+((p===g&&!arg)?'<span aria-current="page">'+e(groupName(r))+'</span>':link(g,groupName(r))+'<span aria-hidden="true">/</span><span aria-current="page">'+e(titleFor(r))+'</span>'):'')+'</nav>';
 }
@@ -3303,12 +3306,18 @@ function installRouteComparisons(c,r){
  });
  sec.innerHTML='<summary>Comparer avec un autre parcours</summary><ul>'+peers.join('')+'</ul>';closing.append(sec);
 }
+// Les cartes restent uniques : les titres des lectures rattachées sont seulement des alias de recherche.
+const catalogueKey=s=>norm(s).replace(/[’'.,:;–—-]+/g,' ').replace(/\s+/g,' ').trim();
+function catalogueFilterText(record){
+ const children=record.page==='author-nietzsche'?WORKS.filter(x=>nietzscheOriginalWorks.has(x.page)):record.page===spUnifiedRoute?WORKS.filter(x=>[spExRoute,spPrRoute].includes(x.page)):[];
+ return catalogueKey([record.name||record.title,record.desc,...children.map(x=>x.title+' '+(x.year||''))].filter(Boolean).join(' '));
+}
 function listMarkup(r){
  if(r==='routes')return routeDirectory();
  const label=groupName(r),desc=types.find(t=>t[0]===r)?.[2]||'';
  const tier=r==='authors'?'<option value="">Tous les auteurs</option><option value="essential">Essentiels</option><option value="major">Majeurs</option><option value="secondary">Secondaires</option>':'';
  const list=r==='concepts'?CONCEPT_NAV_TERMS.map(n=>({name:n,desc:getConceptRecord(n).hook,page:'concept/'+encodeURIComponent(n)})):(r==='routes'?[...catalogs[r],...transversalRecords]:catalogs[r]);
- const cards=list.map(x=>'<article class="a0-list-card" data-a0-filter-text="'+e(norm((x.name||x.title)+' '+(x.desc||'')))+'" data-a0-tier="'+e(x.tier||'')+'">'+(x.year?'<span class="a0-card-meta">'+e(x.year)+'</span>':'')+'<h3>'+link(x.page,x.name||x.title,'a0-entry-link')+'</h3><p>'+e(x.desc||'')+'</p></article>').join('');
+ const cards=list.map(x=>'<article class="a0-list-card" data-a0-filter-text="'+e(catalogueFilterText(x))+'" data-a0-tier="'+e(x.tier||'')+'">'+(x.year?'<span class="a0-card-meta">'+e(x.year)+'</span>':'')+'<h3>'+link(x.page,x.name||x.title,'a0-entry-link')+'</h3><p>'+e(x.desc||'')+'</p></article>').join('');
  return '<div class="a0-list-intro"><span class="a0-kicker">'+e(desc)+'</span><h2>'+e(label)+'</h2>'+(r==='concepts'?'<p>Étudier la genèse et les transformations d’une grande notion. Pour une définition locale rapide : '+link('glossary','Glossaire')+'.</p>':'')+'</div><div class="a0-list-controls"><label>Rechercher<input id="a0-search" type="search" placeholder="Rechercher dans '+e(label.toLowerCase())+'"></label>'+(tier?'<label>Catégorie<select id="a0-filter">'+tier+'</select></label>':'')+'<button type="button" class="a0-button" data-a0-compact aria-pressed="false">Vue compacte</button></div><p class="a0-count" aria-live="polite"></p><div class="a0-catalog">'+cards+'</div>';
 }
 function glossaryMarkup(arg){
@@ -25505,8 +25514,8 @@ function decorateReader(r){
  for(const b of c.querySelectorAll('[data-a1-bergson-target]')){const t=targetBySelector(b.dataset.a1BergsonTarget);if(t&&!t.id)t.id='a0-bergson-target-'+Array.from(c.querySelectorAll('section,details,article,div')).indexOf(t)}
 }
 function filterList(){
- const q=norm(document.getElementById('a0-search')?.value),tier=document.getElementById('a0-filter')?.value||'';
- let count=0;main().querySelectorAll('[data-a0-filter-text]').forEach(n=>{const show=(!q||n.dataset.a0FilterText.includes(q))&&(!tier||n.dataset.a0Tier===tier);n.hidden=!show;if(show)count++});
+ const q=catalogueKey(document.getElementById('a0-search')?.value),tier=document.getElementById('a0-filter')?.value||'';
+ let count=0;main().querySelectorAll('[data-a0-filter-text]').forEach(n=>{const show=(!q||catalogueKey(n.dataset.a0FilterText).includes(q))&&(!tier||n.dataset.a0Tier===tier);n.hidden=!show;if(show)count++});
  const c=main().querySelector('.a0-count');
  if(activeRoute==='routes'){
   main().querySelectorAll('[data-a0-route-group]').forEach(n=>n.hidden=![...n.querySelectorAll('[data-a0-filter-text]')].some(card=>!card.hidden));
