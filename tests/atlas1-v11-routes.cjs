@@ -128,6 +128,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-masoch'&&Object.hasOwn(mV11,a[k.slice(0,-4)+'Focus']));
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.masDaV11!==id||a.masDaBridge!=='a0-mas-chapter-'+mV11[id])issues.push('Masoch V11 bridge '+id)}
    }
+   if(route==='work-cc'){
+    const rows=[...s.querySelectorAll('#a1-lock-work-cc [data-cc-da-map-group]')],paths=[...s.querySelectorAll('#a0-cc-paths [data-a0-course-target]')],plan=[...s.querySelectorAll('#a0-cc-index [data-a0-course-target]')];
+    const expected=[[1,2,3,4],[5,6,7,8],[9,10,11,12],[13,14,15,16,17]];
+    if(rows.length!==4||rows.some((b,i)=>JSON.stringify(JSON.parse(b.dataset.a0MapTargets))!==JSON.stringify(expected[i].map(id=>'a0-cc-chapter-'+id)))||paths.length!==21||plan.length!==18||[...paths,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-cc-da-chapter]').length!==18||s.querySelectorAll('[data-cc-da-prose]>p').length!==72||s.querySelectorAll('[data-cc-da-apparatus]').length!==18||s.querySelectorAll('[data-cc-da-apparatus][open]').length||s.querySelectorAll('[data-cc-da-terms] dt').length!==108||s.querySelectorAll('[data-cc-da-path]').length!==5)issues.push('CC continuous reading / map / themed paths / local terms');
+    if(s.querySelectorAll('[data-a1-cc-unit]').length!==993||s.querySelectorAll('[data-a1-cc-lab]').length!==348||s.querySelectorAll('[data-a1-cc-depth] [data-a1-lds-depth-table]').length!==156||s.querySelectorAll('[data-a1-cc-depth] [data-a1-cc-focus^="a1-cc-back-"]').length!==819||s.querySelectorAll('[data-a1-cc-depth] [data-a1-cc-term]').length!==742||s.querySelectorAll('[data-a1-cc-depth] [data-a1-lds-panel-body]').length!==18)issues.push('CC historical depth corpus');
+    if(!s.querySelector('#a0-cc-fold-0 #a1-cc-depth-0')||!s.querySelector('#a0-cc-fold-17 #a1-cc-depth-17')||!s.querySelector('#a0-cc-archives #a1-cc-history')||!s.querySelector('#a0-cc-archives #a1-cc-agenda')||!s.querySelector('#a0-cc-archives #a1-cc-synthesis')||s.querySelectorAll('#a0-cc-source-index [data-cc-da-ref]').length!==18)issues.push('CC original anchors, synthesis or edition');
+   }
    if(route==='work-masoch'){
     const commentary=s.querySelector('#a0-mas-archives #a0-mas-concordance');
     if(!commentary||commentary.open||commentary.querySelectorAll('[data-mas-da-comparison]').length!==12||commentary.querySelectorAll('[data-mas-da-comparison] p').length!==24||commentary.querySelectorAll('[data-mas-da-comparison-link]').length!==12)issues.push('Masoch focused comparative commentary');

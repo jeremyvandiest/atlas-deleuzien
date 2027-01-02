@@ -1809,6 +1809,17 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lo-x-mas"]').click();await dr.waitForFunction(()=>location.hash==='#/work-masoch'&&document.activeElement?.id==='a0-lo-x-mas');
    await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Ironie / humour (Masoch)');await dr.locator('#a0-filter').selectOption('Présentation de Sacher-Masoch');
    await dr.locator('[data-a0-term="Ironie / humour (Masoch)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-mas-da-gloss="Ironie / humour (Masoch)"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mas-chapter-8');
+   await dr.evaluate(()=>go('work-cc'));await dr.waitForSelector('#a0-cc-reading');
+   assert.equal(await dr.locator('[data-cc-da-chapter]').count(),18);assert.equal(await dr.locator('[data-cc-da-prose]>p').count(),72);
+   assert.equal(await dr.locator('[data-cc-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-cc-unit]').count(),993);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-cc [data-cc-da-map-group="4"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-cc-chapter-"]').count(),5);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-cc-chapter-17"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cc-chapter-17');
+   await dr.locator('#a0-cc-fold-17 > summary').click();assert.equal(await dr.locator('#a0-cc-fold-17 #a1-cc-depth-17').isVisible(),true);await dr.locator('#a0-cc-fold-17 > summary').click();
+   await dr.locator('#a0-cc-paths > summary').click();await dr.locator('[data-cc-da-path="2"] > summary').click();
+   await dr.locator('[data-cc-da-path="2"] [data-a0-course-target="a0-cc-chapter-10"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cc-chapter-10"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cc-chapter-10');
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
