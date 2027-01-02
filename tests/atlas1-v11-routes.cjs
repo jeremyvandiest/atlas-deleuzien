@@ -163,7 +163,24 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-foucault-archeologie'&&Object.hasOwn(archV11,a[k.slice(0,-4)+'Focus']));
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.archDaV11!==id||a.archDaBridge!=='a0-arch-chapter-'+archV11[id])issues.push('Archeologie V11 bridge '+id)}
    }
+   const pliExpectedBacks=Object.entries(A1_PLI_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const pliActualBacks=[...s.querySelectorAll('[data-a1-pli-back] [data-a1-pli-dest="work-pli"][data-pli-da-bridge]')];
+   if(pliActualBacks.length!==pliExpectedBacks.length||pliExpectedBacks.some(([id])=>!pliActualBacks.some(b=>b.dataset.a1PliFocus==='a1-pli-depth-'+id&&b.dataset.pliDaBridge==='a0-pli-chapter-'+id)))issues.push('Pli reciprocal chapters '+route);
+   const pliCrossExpected=A1_PLI_CROSS_EDGES.find(e=>e[1]===route)?.[3]||[],pliCrossActual=[...s.querySelectorAll('[data-a1-pli-cross-back] [data-a1-pli-dest="work-pli"][data-pli-da-bridge]')];
+   if(pliCrossExpected.length!==pliCrossActual.length||pliCrossExpected.some(id=>!pliCrossActual.some(b=>b.dataset.a1PliFocus==='a1-pli-depth-'+id&&b.dataset.pliDaBridge==='a0-pli-chapter-'+id)))issues.push('Pli reciprocal rhizome '+route);
+   for(const b of s.querySelectorAll('[data-a1-pli-dest="work-pli"][data-a1-pli-focus]')){
+    const id=b.dataset.a1PliFocus,match=/^a1-pli-depth-([1-9])$/.exec(id);
+    if(match?b.dataset.pliDaBridge!=='a0-pli-chapter-'+match[1]:!!b.dataset.pliDaBridge)issues.push('Pli precise two-level return '+id);
+   }
+   const pliV11={'a0-whx-pli':6,'a0-te-x-pli':6,'a0-section-13':2,'a0-mu-x-pli':6,'a0-in-x-pli':2,'a0-sc-x-pli':2};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-pli'&&Object.hasOwn(pliV11,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.pliDaV11!==id||a.pliDaBridge!=='a0-pli-chapter-'+pliV11[id])issues.push('Pli V11 bridge '+id)}
+   }
    if(route==='work-pli'){
+    const commentary=s.querySelector('#a0-pli-archives #a0-pli-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-pli-da-comparison]').length!==9||commentary.querySelectorAll('[data-pli-da-comparison] p').length!==18||commentary.querySelectorAll('[data-pli-da-comparison-link]').length!==9)issues.push('Pli focused comparative commentary');
+    for(const [id,k] of Object.entries(pliV11))if(!s.querySelector('#'+id)||!s.querySelector('#a0-pli-chapter-'+k))issues.push('Pli V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-pli [data-pli-da-map-group]')],plan=[...s.querySelectorAll('#a0-pli-index [data-a0-course-target]')],paths=[...s.querySelectorAll('#a0-pli-paths [data-a0-course-target]')],groups=[[1],[2],[2,3],[2,4,5],[4,5,6],[5],[7],[8],[9]];
     if(rows.length!==9||rows.some((b,i)=>JSON.stringify(b.dataset.a0MapTargets?JSON.parse(b.dataset.a0MapTargets):[b.dataset.a0CourseTarget])!==JSON.stringify(groups[i].map(id=>'a0-pli-chapter-'+id)))||plan.length!==9||paths.length!==26||[...plan,...paths].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-pli-da-chapter]').length!==9||s.querySelectorAll('[data-pli-da-prose]>p').length!==72||s.querySelectorAll('[data-pli-da-terms] dt').length!==72||s.querySelectorAll('[data-pli-da-apparatus]').length!==9||s.querySelectorAll('[data-pli-da-apparatus][open]').length||s.querySelectorAll('[data-pli-da-path]').length!==6)issues.push('Pli continuous reading / plan / map / themed paths / local terms');
     if(s.querySelectorAll('[data-a1-pli-unit]').length!==538||s.querySelectorAll('[data-a1-pli-lab]').length!==143||s.querySelectorAll('[data-a1-pli-depth] [data-a1-lds-depth-table]').length!==55||s.querySelectorAll('[data-a1-pli-depth] [data-a1-pli-focus^="a1-pli-back-"]').length!==240||s.querySelectorAll('[data-a1-pli-depth] [data-a1-pli-term]').length!==386||s.querySelectorAll('[data-a1-pli-depth] [data-a1-lds-panel-body]').length!==9||s.querySelectorAll('[data-a1-pli-dist]').length!==12||s.querySelectorAll('[data-a1-pli-edge]').length!==31)issues.push('Pli historical apparatus / distinctions / rhizome');
