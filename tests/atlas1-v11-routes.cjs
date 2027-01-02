@@ -214,7 +214,28 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const historical=s.querySelector('#a0-baud-author-original'),fold=s.querySelector('#a0-baud-author-backlinks');
     if(!historical||historical.open||historical.querySelectorAll('[data-baud-da-bridge]').length!==26||!fold||fold.open||fold.querySelectorAll('[data-a1-baud-back]').length!==26||s.querySelectorAll('[data-baud-da-author-entry]').length!==1)issues.push('Baudrillard author reading entrance');
    }
+   const artExpectedBacks=artEntries().filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const artActualBacks=[...s.querySelectorAll('[data-a1-art-back] [data-a1-art-dest="work-artaud-theatre"][data-art-da-bridge]')];
+   if(artActualBacks.length!==artExpectedBacks.length||artExpectedBacks.some(([id])=>!artActualBacks.some(b=>b.dataset.a1ArtFocus==='a1-art-depth-'+id&&b.dataset.artDaBridge==='a0-art-moment-'+id)))issues.push('Artaud reciprocal moments '+route);
+   for(const b of s.querySelectorAll('[data-a1-art-dest="work-artaud-theatre"][data-a1-art-focus]')){
+    const match=/^a1-art-depth-(.+)$/.exec(b.dataset.a1ArtFocus||'');
+    if(match&&A1_ART_DEPTH[match[1]]&&b.dataset.artDaBridge!=='a0-art-moment-'+match[1])issues.push('Artaud precise two-level return '+b.dataset.a1ArtFocus);
+   }
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-artaud-theatre'&&a[k.slice(0,-4)+'Focus']==='a0-ar-x-theatre');
+    if(k&&(a.artDaV11!=='a0-ar-x-theatre'||a.artDaBridge!=='a0-art-moment-2'))issues.push('Artaud V11 bridge');
+   }
+   if(route==='author-artaud'){
+    const historical=s.querySelector('#a0-art-author-original'),fold=s.querySelector('#a0-art-author-backlinks');
+    if(!historical||historical.open||historical.querySelectorAll('[data-art-da-bridge]').length!==15||!fold||fold.open||fold.querySelectorAll('[data-a1-art-back]').length!==15||s.querySelectorAll('[data-art-da-author-entry]').length!==1)issues.push('Artaud author reading entrance');
+   }
    if(route==='work-artaud-theatre'){
+    const commentary=s.querySelector('#a0-art-archives #a0-art-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-art-da-comparison]').length!==17||commentary.querySelectorAll('[data-art-da-comparison] p').length!==34||commentary.querySelectorAll('[data-art-da-comparison-link]').length!==17||!commentary.querySelector('[data-art-da-related-moment="S"]'))issues.push('Artaud comparative commentary');
+    const artTerms=new Set(Object.values(A1_ART_DEPTH).flatMap(d=>d.g.map(row=>row[0])));
+    if(artTerms.size!==80||[...artTerms].some(n=>!GLOSS_CONTEXTS[n]?.[A1_ART_REGIME]))issues.push('Artaud situated glossary regimes');
+    if(!s.querySelector('#a0-art-archives #a0-ar-x-theatre'))issues.push('Artaud V11 historical anchor');
+
     const ids=A1_ART_AGENDA.map(a=>a[0]),moments=[...s.querySelectorAll('[data-art-da-moment]')],rows=[...s.querySelectorAll('#a1-lock-work-artaud-theatre [data-art-da-map-group]')],plan=[...s.querySelectorAll('#a0-art-index [data-a0-course-target]')];
     const groups=[['P'],['1'],['2','4','5','8','10'],['3','4','12'],['6'],['7','9'],['8','10','11'],['11'],['12','13']];
     if(moments.length!==14||moments.some((n,i)=>n.dataset.artDaMoment!==ids[i]||n.querySelectorAll('[data-art-da-prose]>p').length!==(['8','10','12'].includes(ids[i])?6:5)||!n.querySelector('#a0-art-fold-'+ids[i]+' #a1-art-depth-'+ids[i]))||plan.length!==14||plan.some((b,i)=>b.dataset.a0CourseTarget!=='a0-art-moment-'+ids[i]||!s.querySelector('#'+b.dataset.a0CourseTarget))||rows.length!==9||rows.some((b,i)=>JSON.stringify(b.dataset.a0MapTargets?JSON.parse(b.dataset.a0MapTargets):[b.dataset.a0CourseTarget])!==JSON.stringify(groups[i].map(id=>'a0-art-moment-'+id))))issues.push('Artaud continuous reading and LOCK');
@@ -222,7 +243,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const supplement=s.querySelector('#a0-art-supplement #a0-art-supplement-reading'),extra=s.querySelector('#a0-art-supplement [data-art-da-supplement="S"]');
     if(!supplement||supplement.open||!extra||extra.querySelectorAll('[data-art-da-prose]>p').length!==5||!extra.querySelector('#a0-art-fold-S #a1-art-depth-S[data-a1-art-supplement]')||extra.querySelectorAll('[data-a1-art-supplement-unit]').length!==16||extra.querySelectorAll('[data-a1-art-supplement-lab]').length!==7||extra.querySelectorAll('[data-a1-art-supplement] [data-a1-lds-depth-table]').length!==3||extra.querySelectorAll('[data-a1-art-supplement] [data-a1-art-focus^="a1-art-back-"]').length!==7||extra.querySelectorAll('[data-a1-art-supplement] [data-a1-art-term]').length!==10)issues.push('Artaud distinct editorial supplement');
     const paths=[...s.querySelectorAll('#a0-art-paths [data-a1-art-path]')],pathButtons=[...s.querySelectorAll('#a0-art-paths [data-a0-course-target]')];
-    if(paths.length!==6||pathButtons.length!==33||pathButtons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)||!s.querySelector('#'+b.dataset.a1ArtFocus)))issues.push('Artaud thematic paths');
+    if(paths.length!==6||pathButtons.length!==33||pathButtons.some(b=>b.dataset.artDaBridge!==b.dataset.a0CourseTarget||!s.querySelector('#'+b.dataset.a0CourseTarget)||!s.querySelector('#'+b.dataset.a1ArtFocus)))issues.push('Artaud thematic paths');
     if(!s.querySelector('#a0-art-archives #a1-art-agenda')||!s.querySelector('#a0-art-archives #a1-art-network')||!s.querySelector('#a0-art-sources #a0-art-source-document')||!s.querySelector('#a0-art-sources #a0-art-corpus')||s.querySelectorAll('[data-art-da-moment] [data-art-da-prose]>p').length!==73||s.querySelectorAll('[data-art-da-prose]>p').length!==78)issues.push('Artaud historical anchors and source index');
    }
    if(route==='work-baudrillard'){

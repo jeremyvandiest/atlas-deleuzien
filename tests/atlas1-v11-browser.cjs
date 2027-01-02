@@ -2030,11 +2030,34 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-13"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-13');
    assert.equal(await dr.locator('#a0-art-supplement-reading').evaluate(d=>d.open),false);
    await dr.locator('#a0-art-paths > summary').click();const artPath=dr.locator('#a0-art-paths [data-a1-art-path]').first();await artPath.locator(':scope > summary').click();
-   await artPath.locator('[data-a0-course-target="a0-art-moment-P"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-P"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-P');
-   await dr.locator('#a0-art-paths [data-a0-course-target="a0-art-moment-S"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-S"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-S');
+   await artPath.locator('[data-a0-course-target="a0-art-moment-P"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-depth-P"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-P"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-P');
+   await dr.locator('#a0-art-paths [data-a0-course-target="a0-art-moment-S"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-depth-S"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-S"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-S');
    assert.equal(await dr.locator('#a0-art-supplement-reading').evaluate(d=>d.open),true);assert.equal(await dr.locator('#a0-art-fold-S').evaluate(d=>d.open),false);
    await dr.locator('#a0-art-fold-S > summary').click();assert.equal(await dr.locator('#a0-art-fold-S #a1-art-depth-S').isVisible(),true);await dr.locator('#a0-art-fold-S > summary').click();
    await dr.locator('#a0-art-source-index > summary').click();assert.equal(await dr.locator('#a0-art-source-document').isVisible(),true);await dr.locator('#a0-art-source-index > summary').click();
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
+   const artConcordance=dr.locator('#a0-art-concordance');await artConcordance.locator(':scope > summary').click();assert.equal(await artConcordance.locator('[data-art-da-comparison]').count(),17);
+   await artConcordance.locator('[data-art-da-comparison-link="cso"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-back-12-work-mp"]').click();await dr.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a1-art-back-12-work-mp');
+   await dr.locator('#a1-art-back-12-work-mp [data-a1-art-dest="work-artaud-theatre"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-depth-12"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-12"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-moment-12');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Athlétisme affectif');await dr.locator('#a0-filter').selectOption('Le Théâtre et son Double');
+   await dr.locator('[data-a0-term="Athlétisme affectif"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-art-da-gloss="Athlétisme affectif"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-12"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-12');
+   const artFold=dr.locator('#a0-art-fold-7');if(!await artFold.evaluate(d=>d.open))await artFold.locator(':scope > summary').click();
+   const artBody=artFold.locator('[data-a1-lds-panel-body]');if(!await artBody.evaluate(d=>d.open))await artBody.locator(':scope > summary').click();
+   await artBody.locator('[data-a1-art-term="Cruauté"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/Le Théâtre et son Double/i);
+   assert.equal(await dr.locator('#a0-dialog [data-art-da-gloss="Cruauté"][data-a0-guide-focus="a0-art-moment-7"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
+   const artSup=dr.locator('#a0-art-supplement-reading');if(!await artSup.evaluate(d=>d.open))await artSup.locator(':scope > summary').click();
+   const artSupFold=dr.locator('#a0-art-fold-S');if(!await artSupFold.evaluate(d=>d.open))await artSupFold.locator(':scope > summary').click();
+   const artSupBody=artSupFold.locator('[data-a1-lds-panel-body]');if(!await artSupBody.evaluate(d=>d.open))await artSupBody.locator(':scope > summary').click();
+   await artSupBody.locator('[data-a1-art-term="Partition scénique (Artaud)"]').click();assert.equal(await dr.locator('#a0-dialog [data-art-da-gloss="Partition scénique (Artaud)"][data-a0-guide-focus="a0-art-moment-S"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
+   await dr.evaluate(()=>go('author-artaud'));await dr.waitForSelector('#a0-art-author-original',{state:'attached'});
+   assert.equal(await dr.locator('#a0-art-author-original').evaluate(d=>d.open),false);assert.equal(await dr.locator('#a0-art-author-backlinks').evaluate(d=>d.open),false);
+   await dr.locator('[data-art-da-author-entry]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-reading"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-reading');
+   await dr.evaluate(()=>go('route-art-sensation-creation'));const artV11=dr.locator('[data-art-da-v11="a0-ar-x-theatre"]').first();await artV11.waitFor({state:'attached'});await artV11.evaluate(b=>{for(let n=b.parentElement;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true});
+   await artV11.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ar-x-theatre"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-2"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-moment-2');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
