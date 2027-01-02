@@ -14,6 +14,10 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
   const failures=[],whLinks=[],whDestinations={},whNotes=[],peirceLinks=[],peirceNotes=[],riemannLinks=[],riemannNotes=[],lautmanLinks=[],lautmanNotes=[],maimonLinks=[],maimonNotes=[],tgLinks=[],tgSides=[],tgNotes=[],tgAnnexes={},teLinks=[],teNotes=[],teSides=[],teAnnexes={},teStages={},teTermButtons={},oiLinks=[],oiNotes=[],oiAnnexes={},oiStages={},oiTerms={},loLinks=[],loNotes=[],loAnnexes={},loStages={},loTerms={},caLinks=[],caNotes=[],caAnnexes={},caStages={},caTerms={},hiLinks=[],hiNotes=[],hiAnnexes={},hiStages={},hiTerms={},suLinks=[],suNotes=[],suAnnexes={},suStages={},suTerms={},diLinks=[],diNotes=[],diAnnexes={},diStages={},diTerms={},imLinks=[],imNotes=[],imAnnexes={},imStages={},imTerms={},afLinks=[],afNotes=[],afStages={},afTerms={},deLinks=[],deNotes=[],deStages={},deTerms={},muLinks=[],muNotes=[],muStages={},muTerms={},arLinks=[],arNotes=[],arStages={},arTerms={},laLinks=[],laNotes=[],laStages={},laTerms={},inLinks=[],inNotes=[],inStages={},inTerms={},geLinks=[],geNotes=[],geStages={},geTerms={},etLinks=[],etNotes=[],etStages={},etTerms={},scLinks=[],scNotes=[],scStages={},scTerms={},coLinks=[],coNotes=[],coStages={},coTerms={};
   const auditSpecs={"route-transc-genesis": ["a0-tg-map", 4, "tg"], "route-difference": ["a0-di-map", 12, "di"], "route-being-immanence": ["a0-oi-map", 7, "oi"], "route-individuation-intensity-form": ["a0-in-map", 14, "in"], "route-science-mathematics-philosophy": ["a0-sc-map", 14, "sc"], "route-subject": ["a0-su-map", 10, "su"], "route-sense-event": ["a0-te-sense-map", 5, "te-sense"], "route-image-thought": ["a0-im-map", 12, "im"], "route-time": ["a0-te-time-map", 8, "te-time"], "route-body-affects": ["a0-af-map", 12, "af"], "route-multiplicities-assemblages": ["a0-mu-map", 13, "mu"], "route-art-sensation-creation": ["a0-ar-map", 14, "ar"], "route-language-signs-enunciation": ["a0-la-map", 14, "la"], "route-territory-space-geophilosophy": ["a0-ge-map", 14, "ge"], "route-history-becoming": ["a0-hi-map", 9, "hi"], "route-law": ["a0-lo-map", 8, "lo"], "route-capital-control": ["a0-ca-map", 9, "ca"], "route-desire-production": ["a0-de-map", 14, "de"], "route-ethics-evaluation-judgment": ["a0-et-map", 14, "et"], "route-community-resistance-people": ["a0-co-map", 14, "co"]},auditRoutes={},auditLinks=[],auditCatalog={};
   const editorialRows=[],catalogueMap=new Map(records.map(rec=>[rec.page,rec]));
+  // Independent expected catalogue; the reader's implementation is private to its closure.
+  const originalNietzscheRoutes=new Set(['tragedie','inactuelles','humain','aurore','gai','zarathoustra','pardela','genealogie','cas-wagner','crepuscule','antechrist','contre-wagner','dithyrambes'].map(x=>'work-nietzsche-'+x));
+  const auditCatalogueKey=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('fr').replace(/[’'.,:;–—-]+/g,' ').replace(/\s+/g,' ').trim();
+
   const editorialGloss={raw:Object.keys(GLOSS).length,rawContexts:Object.values(GLOSS_CONTEXTS).reduce((sum,r)=>sum+Object.keys(r).length,0),contextRegimes:new Set(Object.values(GLOSS_CONTEXTS).flatMap(r=>Object.keys(r))).size,definitionsWithoutText:Object.keys(GLOSS).filter(n=>!GLOSS[n].definition?.trim()),definitionsWithoutSource:Object.keys(GLOSS).filter(n=>!GLOSS[n].sources?.trim()),definitionsWithoutContext:Object.keys(GLOSS).filter(n=>!Object.keys(glossaryRegimes(n)).length),missingConceptDefinitions:CONCEPT_NAV_TERMS.filter(n=>!GLOSS[n]),concepts:new Set(CONCEPT_NAV_TERMS).size,contextsWithoutText:Object.entries(GLOSS_CONTEXTS).flatMap(([term,regimes])=>Object.entries(regimes).filter(([r,c])=>!c.definition?.trim()||!c.sources?.trim()).map(([r])=>[term,r]))};
   for(const route of paths){try{
    history.replaceState(null,'','#/'+route);render();
@@ -398,7 +402,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     }
     editorialRows.push({route,type,tier:record.tier||'',proseParagraphs:mainText.length,proseWords:mainText.join(' ').split(/\s+/).filter(Boolean).length,tables:s.querySelectorAll('table').length,maps:maps.length,mapTables:maps.reduce((sum,n)=>sum+n.querySelectorAll('table').length,0),mapReachable:maps.some(n=>!!n.getClientRects().length),linkedDossiers:targets.size,explicitQuestionPanels:[...s.querySelectorAll('details > summary')].filter(n=>/^Question de (travail|compréhension)/.test(n.textContent.trim())).length});
    }
-   const coreSourceSpec={'work-es':['[data-hume-reading]',7],'work-kant':['[data-kant-reading]',5],'work-nietzsche':['[data-np-reading]',6],'work-royaumont':['[data-roy-unit]',24]}[route];
+   const coreSourceSpec={'work-es':['[data-hume-reading]',7],'work-kant':['[data-kant-reading]',5],'work-nietzsche':['[data-np-reading]',6],'work-royaumont':['[data-roy-unit]',24],'author-hume':['[data-hume-reading]',5],'author-kant':['[data-kant-reading]',6],'author-nietzsche':['[data-np-reading]',7]}[route];
    if(coreSourceSpec){
     const [selector,count]=coreSourceSpec,passages=[...s.querySelectorAll(selector)],index=s.querySelector('#a0-core-source-index'),fold=index?.querySelector('#a0-core-source-fold'),items=[...(fold?.querySelectorAll('[data-core-source-passage]')||[])];
     if(passages.length!==count||passages.some(n=>n.querySelector(':scope > .a0-source-ref'))||!index||!fold||fold.open||items.length!==count||items.some((n,i)=>n.dataset.coreSourcePassage!==passages[i]?.id||!n.querySelector('.a0-source-ref')?.textContent.trim()||n.querySelector('h4')?.textContent.trim()!==passages[i]?.querySelector(':scope > h3,:scope > h4')?.textContent.trim()))issues.push('Core reading source index: '+route);
@@ -536,9 +540,9 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(route==='works'){
 
     const visibleEntries=[...s.querySelectorAll('.a0-catalog [data-a0-nav]')].map(n=>n.dataset.a0Nav);
-    if(visibleEntries.length!==24||new Set(visibleEntries).size!==24||visibleEntries.some(r=>nietzscheOriginalWorks.has(r))||!visibleEntries.includes('work-klossowski'))issues.push('24 distinct work catalogue entries');
+    if(visibleEntries.length!==24||new Set(visibleEntries).size!==24||visibleEntries.some(r=>originalNietzscheRoutes.has(r))||!visibleEntries.includes('work-klossowski'))issues.push('24 distinct work catalogue entries');
     const card=s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]')?.closest('.a0-list-card');
-    for(const title of ['Spinoza et le problème de l’expression','Spinoza. Philosophie pratique'])if(!card?.dataset.a0FilterText.includes(catalogueKey(title)))issues.push('Spinoza source title alias: '+title);
+    for(const title of ['Spinoza et le problème de l’expression','Spinoza. Philosophie pratique'])if(!card?.dataset.a0FilterText.includes(auditCatalogueKey(title)))issues.push('Spinoza source title alias: '+title);
     if(s.querySelector('.a0-catalog [data-a0-nav="work-spinoza"]')||s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-expression"]')||s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-pratique"]')||s.querySelectorAll('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]').length!==1)issues.push('Spinoza unique reading entry');
    }
    if(route==='author-spinoza'&&!s.querySelector('#a0-spinoza-author-reference #a0-spinoza-common-archives [data-a0-np-dest="work-spinoza"][data-a0-np-focus="a1-spinoza-deleuze"]'))issues.push('Spinoza shared archive in author references');
@@ -597,7 +601,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       if(s.querySelectorAll('[data-a1-spinoza-ethics-prop]').length!==36||s.querySelectorAll('[data-a1-spinoza-ethics-ii-prop]').length!==49||s.querySelectorAll('[data-a1-spinoza-ethics-iii-prop]').length!==59||s.querySelectorAll('[data-a1-spinoza-ethics-iv-prop]').length!==73||s.querySelectorAll('[data-a1-spinoza-ethics-v-prop]').length!==42)issues.push('Ethique corpus preservation');
     }
     if(route==='author-spinoza'&&s.querySelectorAll('#a0-spinoza-author-map table').length!==1)issues.push('missing Spinoza author map table');
-    if(expected+(route==='author-nietzsche'?2:route==='author-spinoza'?72:['author-stoiciens','author-marx'].includes(route)?2*smSpecs.filter(spec=>spec[0]===route).length:route==='author-hume'||route==='author-kant'||route==='work-dr'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
+    if(expected+(route==='author-nietzsche'?2:route==='author-spinoza'?72:['author-stoiciens','author-marx'].includes(route)?2*smSpecs.filter(spec=>spec[0]===route).length:route==='author-hume'||route==='author-kant'||route==='author-klossowski'||route==='work-dr'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
    }
    if(['author-hume','work-es'].includes(route)){
     const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);
@@ -670,10 +674,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(route==='author-klossowski'){
     const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);const lost=[...src.content.querySelectorAll('[id^=a1-],[id^=a1ped-]')].map(n=>n.id).filter(id=>!document.getElementById(id));if(lost.length)issues.push('Klossowski source anchors '+lost.join(','));
     if(s.querySelectorAll('[data-kl-author]').length!==4||!s.querySelector('[data-kl-historic]')||s.querySelectorAll('[data-kl-author] [data-a0-np-dest="work-klossowski"]').length!==2)issues.push('Klossowski author and original work');
+    const moments=[...s.querySelectorAll('[data-kl-author]')],map=s.querySelector('#a0-kl-author-map'),links=[...(map?.querySelectorAll('[data-a0-jump]')||[])],notions=s.querySelector('#a0-kl-author-notions');
+    if(moments.some(n=>n.querySelectorAll(':scope > .a0-course-body > p').length!==4)||!map||map.open||links.length!==4||links.some((b,i)=>b.dataset.a0Jump!==moments[i]?.id)||map.querySelectorAll('tbody tr').length!==4||!notions||notions.open||notions.querySelectorAll('[data-a0-context-regime="Nietzsche et le cercle vicieux"]').length!==8)issues.push('Klossowski four linked movements and optional contextual notions');
+
    }
    if(route==='work-klossowski'){
     const pages=[9,17,37,89,113,139,177,251,285,301,357];
-    const chapters=[...s.querySelectorAll('[data-kl-chapter]')];if(chapters.length!==11||chapters.some((n,i)=>!n.querySelector('.a0-source-ref')?.textContent.endsWith('p. '+pages[i])))issues.push('Klossowski structure and pagination');
+    const chapters=[...s.querySelectorAll('[data-kl-chapter]')],sourceFold=s.querySelector('#a0-kl-source-fold'),refs=[...(sourceFold?.querySelectorAll('[data-kl-source]')||[])];if(chapters.length!==11||!sourceFold||sourceFold.open||refs.length!==11||chapters.some((n,i)=>n.querySelector(':scope > .a0-source-ref')||refs[i]?.dataset.klSource!==n.dataset.klChapter||!refs[i]?.querySelector('.a0-source-ref')?.textContent.endsWith('p. '+pages[i])))issues.push('Klossowski structure and final pagination');
     if(s.querySelectorAll('[data-kl-depth]').length!==8||s.querySelectorAll('table').length!==7||s.querySelectorAll('[data-kl-chapter] [data-a0-context-regime="Nietzsche et le cercle vicieux"]').length!==47)issues.push('Klossowski commentary and contextual glossary');
     const links=[...s.querySelectorAll('#a0-kl-map [data-a0-course-target]')];if(links.length!==11||links.some(n=>!s.querySelector('#'+n.dataset.a0CourseTarget)))issues.push('Klossowski map destinations');
     if(s.querySelectorAll('[data-kl-chapter] [data-a0-np-dest]').length!==21||s.querySelectorAll('[data-kl-depth][open]').length)issues.push('Klossowski cross references and depth');
@@ -700,11 +707,11 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-tragedie"]'))issues.push('Nietzsche corpus original access');
    if(route==='authors'){
     const card=s.querySelector('.a0-catalog [data-a0-nav="author-nietzsche"]')?.closest('.a0-list-card');
-    if(!card||[...nietzscheOriginalWorks].some(r=>!card.dataset.a0FilterText.includes(catalogueKey(WORKS.find(x=>x.page===r)?.title))))issues.push('13 Nietzsche titles indexed in author catalogue');
+    if(!card||[...originalNietzscheRoutes].some(r=>!card.dataset.a0FilterText.includes(auditCatalogueKey(WORKS.find(x=>x.page===r)?.title))))issues.push('13 Nietzsche titles indexed in author catalogue');
    }
    if(route==='author-nietzsche'){
     const destinations=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th [data-a0-np-dest]')].map(n=>n.dataset.a0NpDest);
-    if(destinations.length!==13||new Set(destinations).size!==13||destinations.some(r=>!nietzscheOriginalWorks.has(r)))issues.push('13 unique original Nietzsche reading destinations');
+    if(destinations.length!==13||new Set(destinations).size!==13||destinations.some(r=>!originalNietzscheRoutes.has(r)))issues.push('13 unique original Nietzsche reading destinations');
     const titles=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th')].map(n=>n.textContent.trim());
     const expected=['La Naissance de la tragédie','Considérations inactuelles','Humain, trop humain','Aurore','Le Gai savoir','Ainsi parlait Zarathoustra','Par-delà bien et mal','La Généalogie de la morale','Le Cas Wagner','Le Crépuscule des idoles','L’Antéchrist','Nietzsche contre Wagner','Dithyrambes de Dionysos'];
     if(JSON.stringify(titles)!==JSON.stringify(expected))issues.push('Nietzsche corpus agreed exclusions and order');
@@ -1155,6 +1162,11 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  assert.equal(extensions.length,17);
  assert.ok(extensions.every(r=>r.proseParagraphs>0&&r.tables>0&&r.mapReachable),'17 extensions: reachable matrix and reading');
  console.log('V11.66.127 EXTENSION AUDIT',JSON.stringify({extensions:extensions.length,rows:extensions}));
+ const essential=er.filter(r=>r.type==='author'&&r.tier==='essential');
+ assert.equal(essential.length,8);assert.ok(essential.every(r=>r.proseParagraphs>0));
+ assert.ok(essential.find(r=>r.route==='author-klossowski')?.mapReachable);
+ console.log('V11.66.128 ESSENTIAL AUDIT',JSON.stringify({authors:essential.length,rows:essential}));
+
 
  console.log('V11.33 EDITORIAL INVENTORY',JSON.stringify({gloss:eg,rows:er}));
  const totals=Object.values(report.auditRoutes).reduce((a,r)=>{for(const k of Object.keys(r))a[k]=(a[k]||0)+r[k];return a;},{});
