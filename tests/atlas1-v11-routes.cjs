@@ -191,6 +191,14 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-bacon'&&Object.hasOwn(baconV11,a[k.slice(0,-4)+'Focus']));
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.baconDaV11!==id||a.baconDaBridge!=='a0-bacon-chapter-'+baconV11[id])issues.push('Bacon V11 bridge '+id)}
    }
+
+   if(route==='work-cinema'){
+    const chapters=[...s.querySelectorAll('[data-cinema-da-chapter]')],rows=[...s.querySelectorAll('#a1-lock-work-cinema [data-cinema-da-map-group]')],groups=[[1,2,3,4],[5,6,7,8],[9,10,11],[12]];
+    const plan=[...s.querySelectorAll('#a0-cinema-index [data-a0-course-target]')],secondPlan=[...s.querySelectorAll('#a0-cinema-index-2 [data-a0-course-target]')];
+    if(chapters.length!==12||chapters.some((n,i)=>n.dataset.cinemaDaChapter!=='1-'+(i+1)||n.querySelectorAll('[data-cinema-da-prose]>p').length!==5||!n.querySelector('#a0-cinema-fold-1-'+(i+1)+' #a1-cinema-depth-1-'+(i+1)))||plan.length!==12||secondPlan.length!==10||[...plan,...secondPlan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||rows.length!==4||rows.some((b,i)=>JSON.stringify(b.dataset.a0MapTargets?JSON.parse(b.dataset.a0MapTargets):[b.dataset.a0CourseTarget])!==JSON.stringify(groups[i].map(id=>'a0-cinema-chapter-1-'+id))))issues.push('Cinema 1 reading and LOCK');
+    if(s.querySelectorAll('[data-cinema-da-apparatus][open]').length||s.querySelectorAll('[data-cinema-da-terms] dt').length!==92||s.querySelectorAll('#a0-cinema-volume2 [data-cinema-da-volume2-chapter]').length!==10||s.querySelectorAll('[data-a1-cinema-depth]').length!==22||s.querySelectorAll('[data-a1-cinema-unit]').length!==404||s.querySelectorAll('[data-a1-cinema-lab]').length!==101||s.querySelectorAll('[data-a1-cinema-depth] [data-a1-lds-depth-table]').length!==22||s.querySelectorAll('[data-a1-cinema-depth] [data-a1-cinema-focus^="a1-cinema-back-"]').length!==204||s.querySelectorAll('[data-a1-cinema-depth] [data-a1-cinema-term]').length!==251||s.querySelectorAll('[data-cinema-da-ref]').length!==22)issues.push('Cinema apparatus preservation');
+    if(!s.querySelector('#a0-cinema-archives #a1-cinema-history')||!s.querySelector('#a0-cinema-archives #a1-cinema-agenda')||!s.querySelector('#a0-cinema-archives #a1-cinema-synthesis')||!s.querySelector('#a0-cinema-volume2 #a1-cinema-volume-2')||!s.querySelector('#a0-cinema-volume2 #a1-cinema-depth-2-10')||!s.querySelector('#a0-peirce-x-cinema2')||!s.querySelector('#a0-peirce-x-late'))issues.push('Cinema historical anchors');
+   }
    if(route==='work-bacon'){
     const commentary=s.querySelector('#a0-bacon-archives #a0-bacon-concordance');
     if(!commentary||commentary.open||commentary.querySelectorAll('[data-bacon-da-comparison]').length!==9||commentary.querySelectorAll('[data-bacon-da-comparison] p').length!==18||commentary.querySelectorAll('[data-bacon-da-comparison-link]').length!==9)issues.push('Bacon focused comparative commentary');
