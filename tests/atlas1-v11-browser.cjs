@@ -1972,6 +1972,21 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-epu-note-audit > summary').click();assert.equal(await dr.locator('#a0-epu-note-audit [data-a1-epu-page-audit]').isVisible(),true);
    assert.match(await dr.locator('#a0-epu-note-audit [data-a1-epu-page-audit]').textContent(),/21 pages.*211 repères/);
    await dr.locator('#a0-epu-note-audit > summary').click();
+
+   await dr.locator('#a0-epu-paths > summary').click();await dr.locator('#a0-epu-path-3 > summary').click();
+   await dr.locator('#a0-epu-path-3 [data-a1-epu-focus="a1-epu-depth-6"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-epu-depth-6"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-epu-moment-6"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-epu-moment-6');
+   const epuConcordance=dr.locator('#a0-epu-concordance');await epuConcordance.locator(':scope > summary').click();assert.equal(await epuConcordance.locator('[data-epu-da-comparison]').count(),11);
+   await epuConcordance.locator('[data-epu-da-comparison-link="virtuel"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-epu-back-1-work-dr"]').click();await dr.waitForFunction(()=>location.hash==='#/work-dr'&&document.activeElement?.id==='a1-epu-back-1-work-dr');
+   await dr.locator('#a1-epu-back-1-work-dr [data-a1-epu-dest="work-epuise"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-epu-depth-1"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-epu-moment-1"]').click();await dr.waitForFunction(()=>location.hash==='#/work-epuise'&&document.activeElement?.id==='a0-epu-moment-1');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Dépotentialisation');await dr.locator('#a0-filter').selectOption('L’Épuisé');
+   await dr.locator('[data-a0-term="Dépotentialisation (Épuisé)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-epu-da-gloss="Dépotentialisation (Épuisé)"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-epu-moment-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-epu-moment-4');
+   const epuFold=dr.locator('#a0-epu-fold-4');if(!await epuFold.evaluate(d=>d.open))await epuFold.locator(':scope > summary').click();
+   const epuBody=epuFold.locator('[data-a1-lds-panel-body]');if(!await epuBody.evaluate(d=>d.open))await epuBody.locator(':scope > summary').click();
+   await epuBody.locator('[data-a1-epu-term="Dépotentialisation (Épuisé)"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/L’Épuisé/);
+   assert.equal(await dr.locator('#a0-dialog [data-epu-da-gloss="Dépotentialisation (Épuisé)"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
