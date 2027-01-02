@@ -139,7 +139,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-cc'&&Object.hasOwn(ccV11,a[k.slice(0,-4)+'Focus']));
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.ccDaV11!==id||a.ccDaBridge!=='a0-cc-chapter-'+ccV11[id])issues.push('CC V11 bridge '+id)}
    }
+   const fExpectedBacks=Object.entries(A1_FOUCAULT_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const fActualBacks=[...s.querySelectorAll('[data-a1-foucault-back] [data-a1-foucault-dest="work-foucault"][data-fou-da-bridge]')];
+   if(fActualBacks.length!==fExpectedBacks.length||fExpectedBacks.some(([id])=>!fActualBacks.some(b=>b.dataset.a1FoucaultFocus==='a1-foucault-depth-'+id&&b.dataset.fouDaBridge==='a0-fou-chapter-'+id)))issues.push('Foucault reciprocal chapters '+route);
+   for(const b of s.querySelectorAll('[data-a1-foucault-dest="work-foucault"][data-a1-foucault-focus],[data-a1-fh-dest="work-foucault"][data-a1-fh-focus]')){
+    const id=b.dataset.a1FoucaultFocus||b.dataset.a1FhFocus,match=/^a1-foucault-depth-([1-6])$/.exec(id);
+    if(match?b.dataset.fouDaBridge!=='a0-fou-chapter-'+match[1]:!!b.dataset.fouDaBridge)issues.push('Foucault precise two-level return '+id);
+   }
+   const fV11={'a0-lo-x-fou':2,'a0-ca-x-foubook':4,'a0-hi-x-foubook':3,'a0-su-x-foubook':5,'a0-im-x-foubook':4,'a0-af-x-foubook':4,'a0-la-x-foucaultwork':3,'a0-ge-x-foulivre':2,'a0-et-x-foucaultwork':5,'a0-co-x-fouwork':5};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-foucault'&&Object.hasOwn(fV11,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.fouDaV11!==id||a.fouDaBridge!=='a0-fou-chapter-'+fV11[id])issues.push('Foucault V11 bridge '+id)}
+   }
    if(route==='work-foucault'){
+    const commentary=s.querySelector('#a0-fou-archives #a0-fou-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-fou-da-comparison]').length!==6||commentary.querySelectorAll('[data-fou-da-comparison] p').length!==12||commentary.querySelectorAll('[data-fou-da-comparison-link]').length!==6)issues.push('Foucault focused comparative commentary');
+    for(const [id,k] of Object.entries(fV11))if(!s.querySelector('#'+id)||!s.querySelector('#a0-fou-chapter-'+k))issues.push('Foucault V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-foucault .a0-map-title')],plan=[...s.querySelectorAll('#a0-fou-index [data-a0-course-target]')],ids=[1,3,2,4,5,6];
     if(rows.length!==6||rows.some((b,i)=>b.dataset.a0CourseTarget!=='a0-fou-chapter-'+ids[i])||plan.length!==6||[...rows,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-fou-da-chapter]').length!==6||s.querySelectorAll('[data-fou-da-prose]>p').length!==36||s.querySelectorAll('[data-fou-da-apparatus]').length!==6||s.querySelectorAll('[data-fou-da-apparatus][open]').length||s.querySelectorAll('[data-fou-da-terms] dt').length!==48)issues.push('Foucault continuous reading / map / plan / local terms');
     if(s.querySelectorAll('[data-a1-foucault-unit]').length!==229||s.querySelectorAll('[data-a1-foucault-lab]').length!==63||s.querySelectorAll('[data-a1-foucault-depth] [data-a1-lds-depth-table]').length!==26||s.querySelectorAll('[data-a1-foucault-depth] [data-a1-foucault-focus^="a1-foucault-back-"]').length!==153||s.querySelectorAll('[data-a1-foucault-depth] [data-a1-foucault-term]').length!==194||s.querySelectorAll('[data-a1-foucault-depth] [data-a1-lds-panel-body]').length!==6||s.querySelectorAll('[data-a1-fh-chapter-bridge^="F"]').length!==6)issues.push('Foucault historical depth corpus and chapter bridges');

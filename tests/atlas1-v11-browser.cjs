@@ -1836,6 +1836,19 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-fou-fold-3 > summary').click();assert.equal(await dr.locator('#a0-fou-fold-3 #a1-foucault-depth-3').isVisible(),true);await dr.locator('#a0-fou-fold-3 > summary').click();
    await dr.locator('#a0-fou-index > summary').click();await dr.locator('#a0-fou-index [data-a0-course-target="a0-fou-chapter-5"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-fou-chapter-5');
    await dr.locator('#a0-fou-comparison > summary').click();assert.equal(await dr.locator('#a0-fou-comparison #a1-fh-work-F').isVisible(),true);await dr.locator('#a0-fou-comparison > summary').click();
+   const fouConcordance=dr.locator('#a0-fou-concordance');await fouConcordance.locator(':scope > summary').click();assert.equal(await fouConcordance.locator('[data-fou-da-comparison]').count(),6);
+   await fouConcordance.locator('[data-fou-da-comparison-link="pli"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-foucault-back-5-work-pli"]').click();await dr.waitForFunction(()=>location.hash==='#/work-pli'&&document.activeElement?.id==='a1-foucault-back-5-work-pli');
+   await dr.locator('#a1-foucault-back-5-work-pli [data-a1-foucault-dest="work-foucault"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-foucault-depth-5"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-5"]').click();await dr.waitForFunction(()=>location.hash==='#/work-foucault'&&document.activeElement?.id==='a0-fou-chapter-5');
+   await dr.evaluate(()=>go('author-foucault'));const fh=dr.locator('#a1-fh-orientation [data-a1-fh-focus="a1-foucault-depth-1"]').first();await fh.waitFor({state:'attached'});await fh.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await fh.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-1"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a1-foucault-depth-1"]').click();await dr.waitForFunction(()=>location.hash==='#/work-foucault'&&document.activeElement?.id==='a1-foucault-depth-1');
+   await dr.evaluate(()=>go('route-body-affects'));const fouV11=dr.locator('[data-fou-da-v11="a0-af-x-foubook"]').first();await fouV11.waitFor({state:'attached'});await fouV11.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await fouV11.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-4"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-af-x-foubook"]').click();await dr.waitForFunction(()=>location.hash==='#/work-foucault'&&document.activeElement?.id==='a0-af-x-foubook');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Rareté énonciative');await dr.locator('#a0-filter').selectOption('Foucault');
+   await dr.locator('[data-a0-term="Rareté énonciative"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-fou-da-gloss="Rareté énonciative"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-1"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-fou-chapter-1');
+
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
