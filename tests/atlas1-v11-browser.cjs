@@ -172,6 +172,26 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-gloss-results');
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
+  // Supplementary works remain discoverable without duplicating cards.
+  await page.evaluate(()=>go('authors'));await page.locator('#a0-search').waitFor();
+  for(const q of ['Aurore','Dithyrambes de Dionysos','Nietzsche contre Wagner']){
+   await page.locator('#a0-search').fill(q);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav="author-nietzsche"]').count(),1);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav^="work-nietzsche-"]').count(),0);
+  }
+  await page.locator('#a0-search').fill('');await page.evaluate(()=>go('works'));await page.locator('#a0-search').waitFor();
+  for(const q of ["Spinoza et le problème de l'expression","Spinoza philosophie pratique","Philosophie pratique"]){
+   await page.locator('#a0-search').fill(q);
+   assert.equal(await page.locator('.a0-list-card:visible').count(),1);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav="work-spinoza-synthesis"]').count(),1);
+  }
+  await page.locator('#a0-search').fill('');
+  await page.evaluate(()=>go('work-spinoza-pratique'));await page.locator('#a0-sp-pr-reading').waitFor();
+  await page.locator('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]').click();await page.locator('#a0-sp-unified-reading').waitFor();
+  const unifiedMap=page.locator('#a0-sp-unified-map');if(!await unifiedMap.evaluate(d=>d.open))await unifiedMap.locator(':scope > summary').click();
+  assert.equal(await unifiedMap.locator('tbody tr').count(),7);
+  await page.evaluate(()=>go('work-spinoza-expression'));await page.locator('#a0-sp-ex-reading').waitFor();
+  await page.locator('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]').click();await page.locator('#a0-sp-unified-reading').waitFor();
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
   await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.66'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
@@ -1280,8 +1300,14 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-np-deep-retouraffirmatif [data-a0-np-focus="a0-roy-unit-24"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-roy-unit-24"]').click();await page.waitForFunction(()=>location.hash==='#/work-royaumont'&&!!document.getElementById('a0-roy-unit-24'));
   // Klossowski: book added to the catalogue and author promoted; chapter map, local gloss and reciprocal reading.
   await page.evaluate(()=>go('author-klossowski'));await page.locator('#a0-kl-author-geste').waitFor();
+  const klAuthorMap=page.locator('#a0-kl-author-map');assert.equal(await klAuthorMap.evaluate(n=>n.open),false);await klAuthorMap.locator(':scope > summary').click();assert.equal(await klAuthorMap.locator('tbody tr').count(),4);
+  await klAuthorMap.locator('[data-a0-jump="a0-kl-author-formes"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-kl-author-formes');await page.locator('.a0-returnbar button').click();
+  assert.equal(await page.locator('[data-kl-author] > .a0-course-body > p').count(),16);
+
   await page.locator('#a0-kl-author-geste [data-a0-np-dest="work-klossowski"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-kl-reading"]').click();await page.waitForFunction(()=>location.hash==='#/work-klossowski'&&!!document.getElementById('a0-kl-reading'));
   assert.equal(await page.locator('[data-kl-chapter]').count(),11);assert.equal(await page.locator('[data-kl-depth]').count(),8);
+  const klSource=page.locator('#a0-kl-source-fold');assert.equal(await klSource.evaluate(n=>n.open),false);await klSource.locator(':scope > summary').click();assert.equal(await klSource.locator('[data-kl-source]').count(),11);assert.equal(await klSource.locator('.a0-source-ref').first().isVisible(),true);await klSource.locator(':scope > summary').click();
+
   const klMap=page.locator('#a0-map-shell');if(!(await klMap.evaluate(d=>d.open)))await klMap.locator(':scope > summary').click();
   for(const [width,height] of [[320,844],[390,844],[844,390]]){await page.setViewportSize({width,height});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2))}
   await page.setViewportSize({width:390,height:844});await klMap.locator('[data-a0-course-target="a0-kl-retour"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-kl-retour"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-kl-retour');
@@ -2060,6 +2086,18 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-2"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-moment-2');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   // V11.66.126: source references are retained in a final, optional panel.
+   for(const [route,selector,count] of [['work-es','[data-hume-reading]',7],['work-kant','[data-kant-reading]',5],['work-nietzsche','[data-np-reading]',6],['work-royaumont','[data-roy-unit]',24],['author-hume','[data-hume-reading]',5],['author-kant','[data-kant-reading]',6],['author-nietzsche','[data-np-reading]',7]]){
+    await dr.evaluate(r=>go(r),route);const source=dr.locator('#a0-core-source-fold');await source.waitFor({state:'attached'});
+    assert.equal(await dr.locator(selector+' > .a0-source-ref').count(),0);
+    assert.equal(await source.evaluate(n=>n.open),false);
+    assert.equal(await source.locator('[data-core-source-passage] > .a0-source-ref').count(),count);
+    assert.equal(await source.locator('.a0-source-ref').first().isVisible(),false);
+    await source.locator(':scope > summary').click();assert.equal(await source.locator('.a0-source-ref').first().isVisible(),true);
+    assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
+    await source.locator(':scope > summary').click();
+    if(route==='work-royaumont'){const plan=dr.locator('#a0-roy-index');assert.equal(await plan.evaluate(n=>n.open),false);await plan.locator(':scope > summary').click();assert.equal(await plan.locator('[data-a0-course-target]').count(),5);assert.equal(await plan.locator('[data-a0-course-target]').first().isVisible(),true)}
+   }
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
