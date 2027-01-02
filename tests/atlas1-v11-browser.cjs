@@ -1820,6 +1820,15 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cc-chapter-10"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cc-chapter-10');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   const ccConcordance=dr.locator('#a0-cc-concordance');await ccConcordance.locator(':scope > summary').click();assert.equal(await ccConcordance.locator('[data-cc-da-comparison]').count(),18);
+   await ccConcordance.locator('[data-cc-da-comparison-link="ethiques"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-cc-back-17-work-spinoza"]').click();await dr.waitForFunction(()=>location.hash==='#/work-spinoza'&&document.activeElement?.id==='a1-cc-back-17-work-spinoza');
+   await dr.locator('#a1-cc-back-17-work-spinoza [data-a1-cc-dest="work-cc"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-cc-depth-17"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cc-chapter-17"]').click();await dr.waitForFunction(()=>location.hash==='#/work-cc'&&document.activeElement?.id==='a0-cc-chapter-17');
+   await dr.evaluate(()=>go('route-body-affects'));const ccV11=dr.locator('[data-cc-da-v11="a0-af-x-cc"]').first();await ccV11.waitFor({state:'attached'});await ccV11.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await ccV11.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cc-chapter-15"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-af-x-cc"]').click();await dr.waitForFunction(()=>location.hash==='#/work-cc'&&document.activeElement?.id==='a0-af-x-cc');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Trois Éthiques (CC)');await dr.locator('#a0-filter').selectOption('Critique et clinique');
+   await dr.locator('[data-a0-term="Trois Éthiques (CC)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-cc-da-gloss="Trois Éthiques (CC)"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cc-chapter-17"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cc-chapter-17');
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
