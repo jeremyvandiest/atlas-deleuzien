@@ -1999,8 +1999,24 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-baud-index > summary').click();await dr.locator('#a0-baud-index [data-a0-course-target="a0-baud-moment-18"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-baud-moment-18"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-baud-moment-18');
    await dr.locator('#a0-baud-paths > summary').click();const baudPath=dr.locator('#a0-baud-paths [data-a1-baud-path]').first();await baudPath.locator(':scope > summary').click();
-   const baudPathButton=baudPath.locator('[data-a0-course-target]').first();const baudTarget=await baudPathButton.getAttribute('data-a0-course-target');await baudPathButton.click();
+   const baudPathButton=baudPath.locator('[data-a0-course-target]').first();const baudTarget=await baudPathButton.getAttribute('data-a0-course-target');await baudPathButton.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="'+await baudPathButton.getAttribute('data-a1-baud-focus')+'"]').count(),1);
    await dr.locator('#a0-dialog [data-a0-confirm-target="'+baudTarget+'"]').click();await dr.waitForFunction(id=>document.activeElement?.id===id,baudTarget);
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
+   const baudConcordance=dr.locator('#a0-baud-concordance');await baudConcordance.locator(':scope > summary').click();assert.equal(await baudConcordance.locator('[data-baud-da-comparison]').count(),17);
+   await baudConcordance.locator('[data-baud-da-comparison-link="difference"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-baud-back-1-0-work-dr"]').click();await dr.waitForFunction(()=>location.hash==='#/work-dr'&&document.activeElement?.id==='a1-baud-back-1-0-work-dr');
+   await dr.locator('#a1-baud-back-1-0-work-dr [data-a1-baud-dest="work-baudrillard"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-baud-depth-1-0"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-baud-moment-1-0"]').click();await dr.waitForFunction(()=>location.hash==='#/work-baudrillard'&&document.activeElement?.id==='a0-baud-moment-1-0');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Nihilisme de la neutralisation');await dr.locator('#a0-filter').selectOption('Simulacres et simulation');
+   await dr.locator('[data-a0-term="Nihilisme de la neutralisation (Baudrillard)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-baud-da-gloss="Nihilisme de la neutralisation (Baudrillard)"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-baud-moment-18"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-baud-moment-18');
+   const baudFold=dr.locator('#a0-baud-fold-7');if(!await baudFold.evaluate(d=>d.open))await baudFold.locator(':scope > summary').click();
+   const baudBody=baudFold.locator('[data-a1-lds-panel-body]');if(!await baudBody.evaluate(d=>d.open))await baudBody.locator(':scope > summary').click();
+   await baudBody.locator('[data-a1-baud-term="Simulation"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/Simulacres et simulation/i);
+   assert.equal(await dr.locator('#a0-dialog [data-baud-da-gloss="Simulation"][data-a0-guide-focus="a0-baud-moment-7"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
+   await dr.evaluate(()=>go('author-baudrillard'));await dr.waitForSelector('#a0-baud-author-original',{state:'attached'});
+   assert.equal(await dr.locator('#a0-baud-author-original').evaluate(d=>d.open),false);assert.equal(await dr.locator('#a0-baud-author-backlinks').evaluate(d=>d.open),false);
+   await dr.locator('[data-baud-da-author-entry]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-baud-reading"]').click();await dr.waitForFunction(()=>location.hash==='#/work-baudrillard'&&document.activeElement?.id==='a0-baud-reading');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
