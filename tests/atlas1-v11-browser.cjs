@@ -1922,6 +1922,22 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
 
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+
+   await dr.evaluate(()=>go('work-cinema'));await dr.waitForSelector('#a0-cinema-reading');
+   assert.equal(await dr.locator('[data-cinema-da-chapter]').count(),12);assert.equal(await dr.locator('[data-cinema-da-prose]>p').count(),60);
+   assert.equal(await dr.locator('[data-cinema-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-cinema-unit]').count(),404);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-cinema [data-cinema-da-map-group="2"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-cinema-chapter-1-"]').count(),4);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-cinema-chapter-1-6"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-1-6');
+   await dr.locator('#a0-cinema-fold-1-6 > summary').click();assert.equal(await dr.locator('#a0-cinema-fold-1-6 #a1-cinema-depth-1-6').isVisible(),true);await dr.locator('#a0-cinema-fold-1-6 > summary').click();
+   await dr.locator('#a0-cinema-index > summary').click();await dr.locator('#a0-cinema-index [data-a0-course-target="a0-cinema-chapter-1-12"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-1-12"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-1-12');
+   await dr.locator('#a0-cinema-reading [data-a0-jump="a0-cinema-volume2"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-volume2');
+   await dr.locator('#a0-cinema-index-2 > summary').click();await dr.locator('#a0-cinema-index-2 [data-a0-course-target="a1-cinema-depth-2-4"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a1-cinema-depth-2-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-2-4');
+   assert.equal(await dr.locator('#a0-cinema-fold-2-4').evaluate(d=>d.open),true);
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
