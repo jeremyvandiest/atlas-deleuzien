@@ -22,6 +22,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    const originalScope=id=>{const reading=s.querySelector('#'+id);if(!reading)return null;const roots=[reading,...s.querySelectorAll('[data-sp-original-part="'+id+'"]')];return {querySelectorAll:sel=>roots.flatMap(n=>[...n.querySelectorAll(sel)]),querySelector:sel=>roots.map(n=>n.querySelector(sel)).find(Boolean)||spScope(sel)}};
    if(!root||!s||!s.textContent.trim())issues.push('missing reader');
    if(document.documentElement.scrollWidth>innerWidth+2)issues.push('overflow '+document.documentElement.scrollWidth);
+   if(route==='work-dr'){
+    const chapters=[...s.querySelectorAll('[data-dr-da-chapter]')],map=[...s.querySelectorAll('#a1-lock-work-dr .a0-map-title')];
+    if(chapters.length!==8||s.querySelectorAll('[data-dr-da-prose]>p').length!==41||map.length!==9||map.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)))issues.push('DR continuous reading or LOCK destinations');
+    if(s.querySelectorAll('[data-dr-da-chapter]>details[data-dr-da-apparatus]').length!==7||s.querySelectorAll('[data-a1-dr-opening-unit],[data-a1-dr-one-unit],[data-a1-dr-two-unit],[data-a1-dr-three-unit],[data-a1-dr-four-unit],[data-a1-dr-five-unit],[data-a1-dr-conclusion-unit]').length!==276||s.querySelectorAll('[data-a1-dr-opening-lab],[data-a1-dr-one-lab],[data-a1-dr-two-lab],[data-a1-dr-three-lab],[data-a1-dr-four-lab],[data-a1-dr-five-lab],[data-a1-dr-conclusion-lab]').length!==73)issues.push('DR historical chapter preservation');
+    if(!s.querySelector('#a0-dr-fold-intro #a1-dr-intro')||!s.querySelector('#a0-dr-fold-four #a1-dr-four')||!s.querySelector('#a0-dr-archives [data-a1-dr-network]')||s.querySelectorAll('#a0-dr-sources a[href]').length<2)issues.push('DR original anchors, reciprocal network or sources');
+   }
+
    if(/^(author|work|interlude)-/.test(route)&&catalogueMap.has(route)){
     const record=catalogueMap.get(route),type=route.split('-')[0];
     const mainText=[...s.querySelectorAll('p')].filter(n=>!n.closest('details')&&!n.matches('.source-note,.a0-origin')).map(n=>n.textContent.trim()).filter(Boolean);

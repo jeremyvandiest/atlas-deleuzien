@@ -1610,6 +1610,34 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('#a0-nt-dd-unit-g3 [data-a0-np-focus="a0-nt-za-unit-u7"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-za-unit-u7"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-zarathoustra'&&!!document.getElementById('a0-nt-za-unit-u7'));
   await page.locator('#a0-nt-za-unit-u7 [data-a0-np-focus="a0-nt-dd-unit-g3"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-dd-unit-g3"]').click();await page.waitForFunction(()=>location.hash==='#/work-nietzsche-dithyrambes'&&!!document.getElementById('a0-nt-dd-unit-g3'));
   await page.locator('[data-nt66-motif="3"] [data-a0-course-target="a0-nt-dd-unit-f3"]').click();await page.locator('#a0-dialog [data-a0-confirm-target="a0-nt-dd-unit-f3"]').click();await page.waitForFunction(()=>document.activeElement?.id==='a0-nt-dd-unit-f3');assert.ok(await page.locator('#a0-nt66-ref-f').evaluate(d=>d.open));
+  // V11.66.91: the DA APP reading coexists with the original 276 movements and their links.
+  const drContext=await browser.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});
+  try{
+   const dr=await drContext.newPage();dr.on('pageerror',e=>errors.push(e.message));
+   await dr.goto(BASE);await dr.waitForFunction(()=>window.ATLAS1_V11?.version==='11.66');
+   await dr.evaluate(()=>go('work-dr'));await dr.waitForSelector('#a0-dr-reading');
+   assert.deepEqual(await dr.locator('[data-dr-da-chapter]').evaluateAll(ns=>ns.map(n=>n.dataset.drDaChapter)),['preface','intro','one','two','three','four','five','conclusion']);
+   assert.equal(await dr.locator('[data-dr-da-prose]>p').count(),41);
+   assert.equal(await dr.locator('[data-dr-da-apparatus][open],[data-dr-da-archive-item][open]').count(),0);
+   assert.equal(await dr.locator('[data-dr-da-chapter]>details[data-dr-da-apparatus]').count(),7);
+   assert.equal(await dr.locator('[data-a1-dr-opening-unit],[data-a1-dr-one-unit],[data-a1-dr-two-unit],[data-a1-dr-three-unit],[data-a1-dr-four-unit],[data-a1-dr-five-unit],[data-a1-dr-conclusion-unit]').count(),276);
+   assert.equal(await dr.locator('[data-a1-dr-opening-lab],[data-a1-dr-one-lab],[data-a1-dr-two-lab],[data-a1-dr-three-lab],[data-a1-dr-four-lab],[data-a1-dr-five-lab],[data-a1-dr-conclusion-lab]').count(),73);
+   assert.equal(await dr.locator('[data-a1-dr-network-page]').count(),58);assert.equal(await dr.locator('[data-a1-dr-network] [data-a1-dr-dest]').count(),165);
+   assert.equal(await dr.locator('#a1-lock-work-dr tbody tr').count(),9);
+   assert.ok(await dr.locator('[data-dr-da-chapter] [data-a0-context-regime="Différence et répétition"]').count()>15);
+   const drMap=dr.locator('#a0-map-shell');if(!(await drMap.evaluate(n=>n.open)))await drMap.locator(':scope > summary').click();
+   assert.equal(await drMap.locator('[data-a0-course-target^="a0-dr-"]').count(),9);
+   await drMap.locator('[data-a0-course-target="a0-dr-four"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-dr-four');
+   const drLocal=dr.locator('#a0-dr-fold-four');assert.equal(await drLocal.evaluate(n=>n.open),false);
+   await drLocal.locator(':scope > summary').click();assert.ok(await dr.locator('#a1-dr-four').isVisible());
+   await drLocal.locator(':scope > [data-a0-close]').click();assert.equal(await drLocal.evaluate(n=>n.open),false);
+   const drTerms=dr.locator('#a0-dr-terms-four');await drTerms.locator(':scope > summary').click();
+   await drTerms.locator('[data-a0-local-term="Virtuel"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/Différence et répétition/i);await dr.locator('#a0-dialog [data-a0-close-dialog]').click();
+   for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'DR overflow '+w)}
+   await dr.locator('#a0-dr-index > summary').click();await dr.locator('#a0-dr-index [data-a0-course-target="a0-dr-two"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-two"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-dr-two');
+   await dr.locator('.a0-returnbar button').click();assert.ok(await dr.locator('#a0-dr-index').evaluate(d=>d.open));
+  }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
   await page.evaluate(()=>navigator.serviceWorker.ready);await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
