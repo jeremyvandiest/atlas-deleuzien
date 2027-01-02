@@ -1637,6 +1637,19 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'DR overflow '+w)}
    await dr.locator('#a0-dr-index > summary').click();await dr.locator('#a0-dr-index [data-a0-course-target="a0-dr-two"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-two"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-dr-two');
    await dr.locator('.a0-returnbar button').click();assert.ok(await dr.locator('#a0-dr-index').evaluate(d=>d.open));
+   const concordance=dr.locator('#a0-dr-concordance');assert.equal(await concordance.evaluate(n=>n.open),false);
+   await concordance.locator(':scope > summary').click();assert.equal(await concordance.locator('[data-dr-da-depth]').count(),6);assert.equal(await concordance.locator('[data-dr-da-depth] p').count(),18);
+   await concordance.locator('[data-dr-da-depth="four"] [data-a0-jump="a0-maimon-x-dr4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-maimon-x-dr4');
+   // The existing 165 historical destinations keep their precise target while offering the new reading.
+   await dr.evaluate(()=>go('author-maimon'));const historicalDR=dr.locator('#a1-dr-back-four-author-maimon [data-a1-dr-dest="work-dr"]');await historicalDR.waitFor({state:'attached'});
+   await historicalDR.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
+   assert.equal(await historicalDR.getAttribute('data-dr-da-bridge'),'a0-dr-four');assert.equal(await historicalDR.getAttribute('data-a1-dr-focus'),'a1-dr-four');
+   await historicalDR.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').count(),1);assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-dr-four"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').click();await dr.waitForFunction(()=>location.hash==='#/work-dr'&&document.activeElement?.id==='a0-dr-four');
+   await dr.evaluate(()=>go('glossary/'+encodeURIComponent('Virtuel')));await dr.locator('#a0-filter').selectOption('Différence et répétition');
+   await dr.locator('[data-a0-term="Virtuel"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-dr-da-gloss="Virtuel"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-dr-four"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-dr-four');
+
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
