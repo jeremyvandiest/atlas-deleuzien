@@ -1789,6 +1789,17 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('[data-a0-term="Fonctif"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-qlp-da-gloss="Fonctif"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-qlp-chapter-5');
 
 
+   await dr.evaluate(()=>go('work-masoch'));await dr.waitForSelector('#a0-mas-reading');
+   assert.equal(await dr.locator('[data-mas-da-chapter]').count(),12);assert.equal(await dr.locator('[data-mas-da-prose]>p').count(),48);
+   assert.equal(await dr.locator('[data-mas-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-mas-unit]').count(),350);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-masoch [data-a0-course-target="a0-mas-chapter-8"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mas-chapter-8');
+   await dr.locator('#a0-mas-fold-8 > summary').click();assert.equal(await dr.locator('#a0-mas-fold-8 #a1-mas-depth-8').isVisible(),true);await dr.locator('#a0-mas-fold-8 > summary').click();
+   await dr.locator('#a0-mas-paths > summary').click();await dr.locator('[data-mas-da-path="3"] > summary').click();
+   await dr.locator('[data-mas-da-path="3"] [data-a0-course-target="a0-mas-chapter-9"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mas-chapter-9"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mas-chapter-9');
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
