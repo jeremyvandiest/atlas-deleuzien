@@ -275,7 +275,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.waitForFunction(()=>document.activeElement?.id==='a0-whx-contemplation');
   assert.match(await page.locator('#a0-whx-contemplation').innerText(),/p. 12/);
   await page.locator('#a0-whx-contemplation [data-a0-wh-dest="work-qlp"]').click();
-  await page.locator('[data-a0-confirm-route]').click();
+  await page.locator('[data-a0-confirm-target="a0-whx-qlp"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-whx-qlp');
   assert.match(await page.locator('#a0-whx-qlp').innerText(),/pp. 198–201/);
   assert.match(await page.locator('#a0-whx-qlp').innerText(),/auto-jouissance/);
@@ -618,7 +618,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.locator('[data-a0-confirm-route]').click();
   await page.waitForFunction(()=>location.hash==='#/route-being-immanence'&&document.activeElement?.id==='a0-oi-map');
   await page.locator('#a0-oi-qlp [data-a0-oi-dest="work-qlp"]').click();
-  await page.locator('[data-a0-confirm-route]').click();
+  await page.locator('[data-a0-confirm-target="a0-oi-x-qlp"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-oi-x-qlp');
   await page.locator('#a0-oi-x-qlp [data-a0-oi-focus="a0-section-6"]').click();
   await page.locator('[data-a0-confirm-route]').click();
@@ -1102,7 +1102,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await page.setViewportSize({width,height});assert.equal(await page.locator('#a0-sc-deep-12 table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.locator('#a0-sc-deep-12 table').scrollIntoViewIfNeeded();await page.screenshot({path:'atlas1-science-'+width+'.png'});
   }
   await page.setViewportSize({width:390,height:844});await page.locator('#a0-sc-qlp [data-a0-sc-focus="a0-sc-x-qlp5"]').click();
-  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-sc-x-qlp5');
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-target="a0-sc-x-qlp5"]').click();await page.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-sc-x-qlp5');
   await page.locator('#a0-sc-x-qlp5 [data-a0-sc-focus="a0-sc-qlp"]').click();await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/route-science-mathematics-philosophy'&&document.activeElement?.id==='a0-sc-qlp');
   // V11.30: community, resistance, contextual definitions and reciprocal destinations.
   await page.evaluate(()=>go('routes'));await page.waitForSelector('[data-a0-nav="route-community-resistance-people"]');
@@ -1776,6 +1776,18 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    const qPaths=dr.locator('#a0-qlp-paths');await qPaths.locator(':scope > summary').click();assert.equal(await qPaths.locator('[data-a0-course-target]').count(),17);const qPath=qPaths.locator('[data-qlp-da-path="3"]');await qPath.locator('[data-a0-course-target="a0-qlp-chapter-7"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-7"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-qlp-chapter-7');
    const qPlan=dr.locator('#a0-qlp-index');if(!(await qPlan.evaluate(n=>n.open)))await qPlan.locator(':scope > summary').click();await qPlan.locator('[data-a0-course-target="a0-qlp-chapter-8"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-qlp-chapter-8');assert.equal(await dr.locator('#a0-qlp-fold-8').evaluate(n=>n.open),false);
    for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'QLP overflow '+w)}
+   const qConcordance=dr.locator('#a0-qlp-concordance');assert.equal(await qConcordance.evaluate(n=>n.open),false);
+   await qConcordance.locator(':scope > summary').click();assert.equal(await qConcordance.locator('[data-qlp-da-comparison]').count(),10);assert.equal(await qConcordance.locator('[data-qlp-da-comparison] p').count(),20);
+   await qConcordance.locator('[data-qlp-da-comparison-link="bergson"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-qlp-back-1-work-bergson"]').click();await dr.waitForFunction(()=>location.hash==='#/work-bergson'&&document.activeElement?.id==='a1-qlp-back-1-work-bergson');
+   const qBack=dr.locator('#a1-qlp-back-1-work-bergson [data-a1-qlp-dest="work-qlp"]');await qBack.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-qlp-depth-1"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-1"]').click();await dr.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-qlp-chapter-1');assert.equal(await dr.locator('#a0-qlp-fold-1').evaluate(n=>n.open),false);
+   await dr.evaluate(()=>go('author-whitehead'));const qV11=dr.locator('[data-qlp-da-v11="a0-whx-qlp"]').first();await qV11.waitFor({state:'attached'});await qV11.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await qV11.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-8"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-whx-qlp"]').click();await dr.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-whx-qlp');
+   await dr.evaluate(()=>go('work-kafka'));const qHarm=dr.locator('#a1-qlp-harm-back-work-kafka [data-a1-qlp-harm-focus="a1-qlp-depth-7"]');await qHarm.waitFor({state:'attached'});await qHarm.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await qHarm.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-qlp-depth-7"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-7"]').click();await dr.waitForFunction(()=>location.hash==='#/work-qlp'&&document.activeElement?.id==='a0-qlp-chapter-7');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Fonctif');await dr.locator('#a0-filter').selectOption('Qu’est-ce que la philosophie ?');
+   await dr.locator('[data-a0-term="Fonctif"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-qlp-da-gloss="Fonctif"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-qlp-chapter-5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-qlp-chapter-5');
+
 
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
