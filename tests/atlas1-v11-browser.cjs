@@ -1706,6 +1706,18 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Axiomatique');await dr.locator('#a0-filter').selectOption('L’Anti-Œdipe');
    await dr.locator('[data-a0-term="Axiomatique"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-ao-da-gloss="Axiomatique"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-III9"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-ao-passage-III9');
+   await dr.evaluate(()=>go('work-mp'));await dr.waitForSelector('#a0-mp-reading');
+   assert.equal(await dr.locator('[data-mp-da-plateau]').count(),16);assert.equal(await dr.locator('[data-mp-da-prose]>p').count(),32);
+   assert.equal(await dr.locator('[data-mp-da-apparatus]').count(),16);assert.equal(await dr.locator('[data-mp-da-apparatus][open]').count(),0);
+   assert.equal(await dr.locator('[data-a1-mp-unit]').count(),806);assert.equal(await dr.locator('[data-a1-mp-lab]').count(),163);
+   assert.equal(await dr.locator('[data-a1-mp-depth] [data-a1-lds-depth-table]').count(),103);
+   const mpMap=dr.locator('#a0-map-shell');if(!(await mpMap.evaluate(n=>n.open)))await mpMap.locator(':scope > summary').click();assert.equal(await mpMap.locator('[data-a0-course-target^="a0-mp-plateau-"]').count(),20);
+   await mpMap.locator('[data-a0-course-target="a0-mp-plateau-6"]').first().click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-6"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mp-plateau-6');
+   const mpFold=dr.locator('#a0-mp-fold-6');assert.equal(await mpFold.evaluate(n=>n.open),false);await mpFold.locator(':scope > summary').click();assert.ok(await dr.locator('#a1-mp-depth-6').isVisible());await mpFold.locator(':scope > [data-a0-close]').click();
+   const mpPaths=dr.locator('#a0-mp-paths');await mpPaths.locator(':scope > summary').click();
+   const mpPath=mpPaths.locator('[data-a1-mp-path="0"]');await mpPath.locator(':scope > summary').click();const mpFirst=mpPath.locator('[data-a0-course-target]').first();const mpTarget=await mpFirst.getAttribute('data-a0-course-target');await mpFirst.click();await dr.locator('#a0-dialog [data-a0-confirm-target="'+mpTarget+'"]').click();await dr.waitForFunction(id=>document.activeElement?.id===id,mpTarget);
+   const mpPlan=dr.locator('#a0-mp-index');if(!(await mpPlan.evaluate(n=>n.open)))await mpPlan.locator(':scope > summary').click();await mpPlan.locator('[data-a0-course-target="a0-mp-plateau-15"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-mp-plateau-15"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-mp-plateau-15');
+   for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'MP overflow '+w)}
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
