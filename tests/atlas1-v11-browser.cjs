@@ -1678,6 +1678,17 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Fêlure');await dr.locator('#a0-filter').selectOption('Logique du sens');
    await dr.locator('[data-a0-term="Fêlure"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-lds-da-gloss="Fêlure"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-lds-series-22"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-lds-series-22');
+   await dr.evaluate(()=>go('work-ao'));await dr.waitForSelector('#a0-ao-reading');
+   assert.equal(await dr.locator('[data-ao-da-chapter]').count(),5);assert.equal(await dr.locator('[data-ao-da-passage]').count(),32);assert.equal(await dr.locator('[data-ao-da-prose]>p').count(),32);
+   assert.equal(await dr.locator('[data-ao-da-apparatus]').count(),32);assert.equal(await dr.locator('[data-ao-da-apparatus][open]').count(),0);
+   assert.equal(await dr.locator('[data-ao-da-chapter-map]').count(),4);assert.equal(await dr.locator('[data-a1-ao-unit]').count(),1104);assert.equal(await dr.locator('[data-a1-ao-lab]').count(),407);
+   assert.equal(await dr.locator('[data-a1-ao-depth] [data-a1-lds-depth-table]').count(),232);assert.equal(await dr.locator('[data-a1-ao-gloss]').count(),846);assert.equal(await dr.locator('[data-a1-ao-depth] [data-a1-ao-focus^="a1-ao-back-"]').count(),781);
+   const aoMap=dr.locator('#a0-map-shell');if(!(await aoMap.evaluate(n=>n.open)))await aoMap.locator(':scope > summary').click();assert.equal(await aoMap.locator('[data-a0-course-target^="a0-ao-passage-"]').count(),6);
+   await aoMap.locator('[data-a0-course-target="a0-ao-passage-III9"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-III9"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-ao-passage-III9');
+   const aoFold=dr.locator('#a0-ao-fold-III9');assert.equal(await aoFold.evaluate(n=>n.open),false);await aoFold.locator(':scope > summary').click();
+   assert.ok(await dr.locator('#a1-ao-depth-III9').isVisible());await aoFold.locator(':scope > [data-a0-close]').click();assert.equal(await aoFold.evaluate(n=>n.open),false);
+   const aoPlan=dr.locator('#a0-ao-index');if(!(await aoPlan.evaluate(n=>n.open)))await aoPlan.locator(':scope > summary').click();await aoPlan.locator('[data-a0-course-target="a0-ao-passage-A"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-A"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-ao-passage-A');
+   for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'AO overflow '+w)}
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});

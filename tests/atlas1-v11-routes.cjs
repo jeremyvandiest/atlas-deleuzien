@@ -40,6 +40,12 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-a1-lds-depth-unit]').length!==812||s.querySelectorAll('[data-a1-lds-depth-lab]').length!==210||s.querySelectorAll('[data-a1-lds-depth-table]').length!==130||s.querySelectorAll('[data-a1-lds-related]').length!==488||s.querySelectorAll('[data-a1-lds-gloss]').length!==451||s.querySelectorAll('[data-a1-lds-panel-body]').length!==39)issues.push('LDS historical depth corpus');
     if(!s.querySelector('#a0-lds-fold-15 #a1-lds-depth-15')||!s.querySelector('#a0-lds-fold-A5 #a1-lds-depth-A5')||!s.querySelector('#a0-lds-archives [data-a1-lds-cross-paths]')||!s.querySelector('#a0-lds-source-index a'))issues.push('LDS original anchors, paths or source access');
    }
+   if(route==='work-ao'){
+    const rows=[...s.querySelectorAll('#a1-lock-work-ao .a0-map-title')],sources=[...s.querySelectorAll('[data-ao-da-passage]')];
+    if(rows.length!==6||rows.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||sources.length!==32||s.querySelectorAll('[data-ao-da-chapter]').length!==5||s.querySelectorAll('[data-ao-da-prose]>p').length!==32||s.querySelectorAll('[data-ao-da-apparatus]').length!==32||s.querySelectorAll('[data-ao-da-chapter-map]').length!==4)issues.push('AO continuous reading / map / preservation of 32 units');
+    if(s.querySelectorAll('[data-a1-ao-unit]').length!==1104||s.querySelectorAll('[data-a1-ao-lab]').length!==407||s.querySelectorAll('[data-a1-ao-depth] [data-a1-lds-depth-table]').length!==232||s.querySelectorAll('[data-a1-ao-depth] [data-a1-ao-focus^="a1-ao-back-"]').length!==781||s.querySelectorAll('[data-a1-ao-gloss]').length!==846||s.querySelectorAll('[data-a1-ao-panel-body]').length!==32)issues.push('AO historical depth corpus');
+    if(!s.querySelector('#a0-ao-fold-III9 #a1-ao-depth-III9')||!s.querySelector('#a0-ao-fold-A #a1-ao-depth-A')||!s.querySelector('#a0-ao-archives #a1-ao-network-index')||s.querySelectorAll('#a0-ao-source-index li a').length!==32)issues.push('AO original anchors, network or edition access');
+   }
    if(route==='work-dr'){
     const chapters=[...s.querySelectorAll('[data-dr-da-chapter]')],map=[...s.querySelectorAll('#a1-lock-work-dr .a0-map-title')];
     if(chapters.length!==8||s.querySelectorAll('[data-dr-da-prose]>p').length!==41||map.length!==9||map.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)))issues.push('DR continuous reading or LOCK destinations');
