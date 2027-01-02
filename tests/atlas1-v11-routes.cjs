@@ -177,7 +177,24 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-pli'&&Object.hasOwn(pliV11,a[k.slice(0,-4)+'Focus']));
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.pliDaV11!==id||a.pliDaBridge!=='a0-pli-chapter-'+pliV11[id])issues.push('Pli V11 bridge '+id)}
    }
+   const baconExpectedBacks=Object.entries(A1_BACON_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const baconActualBacks=[...s.querySelectorAll('[data-a1-bacon-back] [data-a1-bacon-dest="work-bacon"][data-bacon-da-bridge]')];
+   if(baconActualBacks.length!==baconExpectedBacks.length||baconExpectedBacks.some(([id])=>!baconActualBacks.some(b=>b.dataset.a1BaconFocus==='a1-bacon-depth-'+id&&b.dataset.baconDaBridge==='a0-bacon-chapter-'+id)))issues.push('Bacon reciprocal chapters '+route);
+   const baconSynExpected=A1_BACON_SYN_PATHS.filter(p=>p.targets.includes(route)),baconSynActual=[...s.querySelectorAll('[data-a1-bacon-syn-target] [data-a1-bacon-dest="work-bacon"][data-bacon-da-path-bridge]')];
+   if(baconSynExpected.length!==baconSynActual.length||baconSynExpected.some(p=>!baconSynActual.some(b=>b.dataset.a1BaconFocus==='a1-bacon-syn-'+p.id&&b.dataset.baconDaPathBridge===p.id)))issues.push('Bacon reciprocal paths '+route);
+   for(const b of s.querySelectorAll('[data-a1-bacon-dest="work-bacon"][data-a1-bacon-focus]')){
+    const id=b.dataset.a1BaconFocus,match=/^a1-bacon-depth-([1-9]|1[0-7])$/.exec(id);
+    if(match?b.dataset.baconDaBridge!=='a0-bacon-chapter-'+match[1]:!!b.dataset.baconDaBridge)issues.push('Bacon precise two-level return '+id);
+   }
+   const baconV11={'a0-ar-x-bacon-fig':1,'a0-ar-x-bacon-force':8,'a0-ar-x-bacon-rhythm':9,'a0-ar-x-bacon-diagram':12,'a0-ar-x-bacon-color':16,'a0-in-x-bacon':12};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-bacon'&&Object.hasOwn(baconV11,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.baconDaV11!==id||a.baconDaBridge!=='a0-bacon-chapter-'+baconV11[id])issues.push('Bacon V11 bridge '+id)}
+   }
    if(route==='work-bacon'){
+    const commentary=s.querySelector('#a0-bacon-archives #a0-bacon-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-bacon-da-comparison]').length!==9||commentary.querySelectorAll('[data-bacon-da-comparison] p').length!==18||commentary.querySelectorAll('[data-bacon-da-comparison-link]').length!==9)issues.push('Bacon focused comparative commentary');
+    for(const [id,k] of Object.entries(baconV11))if(!s.querySelector('#'+id)||!s.querySelector('#a0-bacon-chapter-'+k))issues.push('Bacon V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-bacon [data-bacon-da-map-group]')],plan=[...s.querySelectorAll('#a0-bacon-index [data-a0-course-target]')],paths=[...s.querySelectorAll('#a0-bacon-paths [data-a0-course-target]')],groups=[[1,2,3,4,5],[6],[7],[8],[9,10],[11,12],[13,15],[15,16],[14,17]];
     if(rows.length!==9||rows.some((b,i)=>JSON.stringify(b.dataset.a0MapTargets?JSON.parse(b.dataset.a0MapTargets):[b.dataset.a0CourseTarget])!==JSON.stringify(groups[i].map(id=>'a0-bacon-chapter-'+id)))||plan.length!==17||paths.length!==28||[...plan,...paths].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-bacon-da-chapter]').length!==17||s.querySelectorAll('[data-bacon-da-prose]>p').length!==68||s.querySelectorAll('[data-bacon-da-terms] dt').length!==61||s.querySelectorAll('[data-bacon-da-apparatus]').length!==17||s.querySelectorAll('[data-bacon-da-apparatus][open]').length||s.querySelectorAll('[data-bacon-da-path]').length!==6)issues.push('Bacon continuous reading / plan / map / themed paths / local terms');
     if(s.querySelectorAll('[data-a1-bacon-unit]').length!==139||s.querySelectorAll('[data-a1-bacon-lab]').length!==44||s.querySelectorAll('[data-a1-bacon-depth] [data-a1-lds-depth-table]').length!==17||s.querySelectorAll('[data-a1-bacon-depth] [data-a1-bacon-focus^="a1-bacon-back-"]').length!==73||s.querySelectorAll('[data-a1-bacon-depth] [data-a1-bacon-term]').length!==61||s.querySelectorAll('[data-a1-bacon-depth] [data-a1-lds-panel-body]').length!==17||s.querySelectorAll('[data-a1-bacon-art]').length!==10||s.querySelectorAll('[data-a1-bacon-syn-lab]').length!==6)issues.push('Bacon original apparatus / art notices / synthesis');
