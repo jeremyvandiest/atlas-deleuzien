@@ -1959,6 +1959,21 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
 
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+
+   await dr.evaluate(()=>go('work-epuise'));await dr.waitForSelector('#a0-epu-reading');
+   assert.equal(await dr.locator('[data-epu-da-moment]').count(),8);assert.equal(await dr.locator('[data-epu-da-prose]>p').count(),48);
+   assert.equal(await dr.locator('[data-epu-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-epu-unit]').count(),211);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-epuise [data-epu-da-map-group="3"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-epu-moment-"]').count(),3);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-epu-moment-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-epu-moment-4');
+   await dr.locator('#a0-epu-fold-4 > summary').click();assert.equal(await dr.locator('#a0-epu-fold-4 #a1-epu-depth-4').isVisible(),true);await dr.locator('#a0-epu-fold-4 > summary').click();
+   await dr.locator('#a0-epu-index > summary').click();await dr.locator('#a0-epu-index [data-a0-course-target="a0-epu-moment-8"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-epu-moment-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-epu-moment-8');
+   await dr.locator('#a0-epu-note-audit > summary').click();assert.equal(await dr.locator('#a0-epu-note-audit [data-a1-epu-page-audit]').isVisible(),true);
+   assert.match(await dr.locator('#a0-epu-note-audit [data-a1-epu-page-audit]').textContent(),/21 pages.*211 repères/);
+   await dr.locator('#a0-epu-note-audit > summary').click();
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
