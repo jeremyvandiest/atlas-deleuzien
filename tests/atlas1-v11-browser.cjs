@@ -2019,6 +2019,24 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('[data-baud-da-author-entry]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-baud-reading"]').click();await dr.waitForFunction(()=>location.hash==='#/work-baudrillard'&&document.activeElement?.id==='a0-baud-reading');
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   await dr.evaluate(()=>go('work-artaud-theatre'));await dr.waitForSelector('#a0-art-reading');
+   assert.equal(await dr.locator('[data-art-da-moment]').count(),14);assert.equal(await dr.locator('[data-art-da-prose]>p').count(),78);
+   assert.equal(await dr.locator('[data-art-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-art-unit]').count(),385);assert.equal(await dr.locator('[data-a1-art-supplement-unit]').count(),16);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-artaud-theatre [data-art-da-map-group="3"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-art-moment-"]').count(),5);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-art-moment-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-8');
+   await dr.locator('#a0-art-fold-8 > summary').click();assert.equal(await dr.locator('#a0-art-fold-8 #a1-art-depth-8').isVisible(),true);await dr.locator('#a0-art-fold-8 > summary').click();
+   await dr.locator('#a0-art-index > summary').click();await dr.locator('#a0-art-index [data-a0-course-target="a0-art-moment-13"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-13"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-13');
+   assert.equal(await dr.locator('#a0-art-supplement-reading').evaluate(d=>d.open),false);
+   await dr.locator('#a0-art-paths > summary').click();const artPath=dr.locator('#a0-art-paths [data-a1-art-path]').first();await artPath.locator(':scope > summary').click();
+   await artPath.locator('[data-a0-course-target="a0-art-moment-P"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-P"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-P');
+   await dr.locator('#a0-art-paths [data-a0-course-target="a0-art-moment-S"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-S"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-S');
+   assert.equal(await dr.locator('#a0-art-supplement-reading').evaluate(d=>d.open),true);assert.equal(await dr.locator('#a0-art-fold-S').evaluate(d=>d.open),false);
+   await dr.locator('#a0-art-fold-S > summary').click();assert.equal(await dr.locator('#a0-art-fold-S #a1-art-depth-S').isVisible(),true);await dr.locator('#a0-art-fold-S > summary').click();
+   await dr.locator('#a0-art-source-index > summary').click();assert.equal(await dr.locator('#a0-art-source-document').isVisible(),true);await dr.locator('#a0-art-source-index > summary').click();
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
