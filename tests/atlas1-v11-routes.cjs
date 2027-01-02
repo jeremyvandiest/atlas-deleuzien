@@ -214,7 +214,28 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const historical=s.querySelector('#a0-baud-author-original'),fold=s.querySelector('#a0-baud-author-backlinks');
     if(!historical||historical.open||historical.querySelectorAll('[data-baud-da-bridge]').length!==26||!fold||fold.open||fold.querySelectorAll('[data-a1-baud-back]').length!==26||s.querySelectorAll('[data-baud-da-author-entry]').length!==1)issues.push('Baudrillard author reading entrance');
    }
+   const artExpectedBacks=artEntries().filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const artActualBacks=[...s.querySelectorAll('[data-a1-art-back] [data-a1-art-dest="work-artaud-theatre"][data-art-da-bridge]')];
+   if(artActualBacks.length!==artExpectedBacks.length||artExpectedBacks.some(([id])=>!artActualBacks.some(b=>b.dataset.a1ArtFocus==='a1-art-depth-'+id&&b.dataset.artDaBridge==='a0-art-moment-'+id)))issues.push('Artaud reciprocal moments '+route);
+   for(const b of s.querySelectorAll('[data-a1-art-dest="work-artaud-theatre"][data-a1-art-focus]')){
+    const match=/^a1-art-depth-(.+)$/.exec(b.dataset.a1ArtFocus||'');
+    if(match&&A1_ART_DEPTH[match[1]]&&b.dataset.artDaBridge!=='a0-art-moment-'+match[1])issues.push('Artaud precise two-level return '+b.dataset.a1ArtFocus);
+   }
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-artaud-theatre'&&a[k.slice(0,-4)+'Focus']==='a0-ar-x-theatre');
+    if(k&&(a.artDaV11!=='a0-ar-x-theatre'||a.artDaBridge!=='a0-art-moment-2'))issues.push('Artaud V11 bridge');
+   }
+   if(route==='author-artaud'){
+    const historical=s.querySelector('#a0-art-author-original'),fold=s.querySelector('#a0-art-author-backlinks');
+    if(!historical||historical.open||historical.querySelectorAll('[data-art-da-bridge]').length!==15||!fold||fold.open||fold.querySelectorAll('[data-a1-art-back]').length!==15||s.querySelectorAll('[data-art-da-author-entry]').length!==1)issues.push('Artaud author reading entrance');
+   }
    if(route==='work-artaud-theatre'){
+    const commentary=s.querySelector('#a0-art-archives #a0-art-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-art-da-comparison]').length!==17||commentary.querySelectorAll('[data-art-da-comparison] p').length!==34||commentary.querySelectorAll('[data-art-da-comparison-link]').length!==17||!commentary.querySelector('[data-art-da-related-moment="S"]'))issues.push('Artaud comparative commentary');
+    const artTerms=new Set(Object.values(A1_ART_DEPTH).flatMap(d=>d.g.map(row=>row[0])));
+    if(artTerms.size!==80||[...artTerms].some(n=>!GLOSS_CONTEXTS[n]?.[A1_ART_REGIME]))issues.push('Artaud situated glossary regimes');
+    if(!s.querySelector('#a0-art-archives #a0-ar-x-theatre'))issues.push('Artaud V11 historical anchor');
+
     const ids=A1_ART_AGENDA.map(a=>a[0]),moments=[...s.querySelectorAll('[data-art-da-moment]')],rows=[...s.querySelectorAll('#a1-lock-work-artaud-theatre [data-art-da-map-group]')],plan=[...s.querySelectorAll('#a0-art-index [data-a0-course-target]')];
     const groups=[['P'],['1'],['2','4','5','8','10'],['3','4','12'],['6'],['7','9'],['8','10','11'],['11'],['12','13']];
     if(moments.length!==14||moments.some((n,i)=>n.dataset.artDaMoment!==ids[i]||n.querySelectorAll('[data-art-da-prose]>p').length!==(['8','10','12'].includes(ids[i])?6:5)||!n.querySelector('#a0-art-fold-'+ids[i]+' #a1-art-depth-'+ids[i]))||plan.length!==14||plan.some((b,i)=>b.dataset.a0CourseTarget!=='a0-art-moment-'+ids[i]||!s.querySelector('#'+b.dataset.a0CourseTarget))||rows.length!==9||rows.some((b,i)=>JSON.stringify(b.dataset.a0MapTargets?JSON.parse(b.dataset.a0MapTargets):[b.dataset.a0CourseTarget])!==JSON.stringify(groups[i].map(id=>'a0-art-moment-'+id))))issues.push('Artaud continuous reading and LOCK');
@@ -222,7 +243,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     const supplement=s.querySelector('#a0-art-supplement #a0-art-supplement-reading'),extra=s.querySelector('#a0-art-supplement [data-art-da-supplement="S"]');
     if(!supplement||supplement.open||!extra||extra.querySelectorAll('[data-art-da-prose]>p').length!==5||!extra.querySelector('#a0-art-fold-S #a1-art-depth-S[data-a1-art-supplement]')||extra.querySelectorAll('[data-a1-art-supplement-unit]').length!==16||extra.querySelectorAll('[data-a1-art-supplement-lab]').length!==7||extra.querySelectorAll('[data-a1-art-supplement] [data-a1-lds-depth-table]').length!==3||extra.querySelectorAll('[data-a1-art-supplement] [data-a1-art-focus^="a1-art-back-"]').length!==7||extra.querySelectorAll('[data-a1-art-supplement] [data-a1-art-term]').length!==10)issues.push('Artaud distinct editorial supplement');
     const paths=[...s.querySelectorAll('#a0-art-paths [data-a1-art-path]')],pathButtons=[...s.querySelectorAll('#a0-art-paths [data-a0-course-target]')];
-    if(paths.length!==6||pathButtons.length!==33||pathButtons.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)||!s.querySelector('#'+b.dataset.a1ArtFocus)))issues.push('Artaud thematic paths');
+    if(paths.length!==6||pathButtons.length!==33||pathButtons.some(b=>b.dataset.artDaBridge!==b.dataset.a0CourseTarget||!s.querySelector('#'+b.dataset.a0CourseTarget)||!s.querySelector('#'+b.dataset.a1ArtFocus)))issues.push('Artaud thematic paths');
     if(!s.querySelector('#a0-art-archives #a1-art-agenda')||!s.querySelector('#a0-art-archives #a1-art-network')||!s.querySelector('#a0-art-sources #a0-art-source-document')||!s.querySelector('#a0-art-sources #a0-art-corpus')||s.querySelectorAll('[data-art-da-moment] [data-art-da-prose]>p').length!==73||s.querySelectorAll('[data-art-da-prose]>p').length!==78)issues.push('Artaud historical anchors and source index');
    }
    if(route==='work-baudrillard'){
@@ -370,12 +391,19 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    if(/^(author|work|interlude)-/.test(route)&&catalogueMap.has(route)){
     const record=catalogueMap.get(route),type=route.split('-')[0];
     const mainText=[...s.querySelectorAll('p')].filter(n=>!n.closest('details')&&!n.matches('.source-note,.a0-origin')).map(n=>n.textContent.trim()).filter(Boolean);
-    const maps=[...s.querySelectorAll('.a1matrix-card,#a0-map-shell')];
+    const maps=[...s.querySelectorAll('.a1matrix-card,.a0-map-shell,#a0-map-shell,#a0-sp-unified-map')];
     const targets=new Set();for(const n of s.querySelectorAll('button,a')){
      const nav=n.dataset.a0Nav||n.getAttribute('onclick')?.match(/go\(['"]([^'"]+)['"]\)/)?.[1];if(nav&&catalogueMap.has(nav)&&nav!==route)targets.add(nav);
      for(const [key,val] of Object.entries(n.dataset))if(/^a0.+Dest$/.test(key)&&catalogueMap.has(val)&&val!==route)targets.add(val);
     }
     editorialRows.push({route,type,tier:record.tier||'',proseParagraphs:mainText.length,proseWords:mainText.join(' ').split(/\s+/).filter(Boolean).length,tables:s.querySelectorAll('table').length,maps:maps.length,mapTables:maps.reduce((sum,n)=>sum+n.querySelectorAll('table').length,0),mapReachable:maps.some(n=>!!n.getClientRects().length),linkedDossiers:targets.size,explicitQuestionPanels:[...s.querySelectorAll('details > summary')].filter(n=>/^Question de (travail|compréhension)/.test(n.textContent.trim())).length});
+   }
+   const coreSourceSpec={'work-es':['[data-hume-reading]',7],'work-kant':['[data-kant-reading]',5],'work-nietzsche':['[data-np-reading]',6],'work-royaumont':['[data-roy-unit]',24]}[route];
+   if(coreSourceSpec){
+    const [selector,count]=coreSourceSpec,passages=[...s.querySelectorAll(selector)],index=s.querySelector('#a0-core-source-index'),fold=index?.querySelector('#a0-core-source-fold'),items=[...(fold?.querySelectorAll('[data-core-source-passage]')||[])];
+    if(passages.length!==count||passages.some(n=>n.querySelector(':scope > .a0-source-ref'))||!index||!fold||fold.open||items.length!==count||items.some((n,i)=>n.dataset.coreSourcePassage!==passages[i]?.id||!n.querySelector('.a0-source-ref')?.textContent.trim()||n.querySelector('h4')?.textContent.trim()!==passages[i]?.querySelector(':scope > h3,:scope > h4')?.textContent.trim()))issues.push('Core reading source index: '+route);
+    if(index&&index!==s.lastElementChild)issues.push('Core reading source index not last: '+route);
+    if(route==='work-royaumont'){const plan=s.querySelector('#a0-roy-index');if(!plan||plan.open||plan.querySelectorAll('[data-a0-course-target]').length!==5)issues.push('Royaumont compact plan')}
    }
 
    for(const [rs,anchor,key] of [['route-being-immanence','a0-oi-map','ordre'],['route-subject','a0-su-map','reflexivite'],['route-body-affects','a0-af-map','composition'],['route-individuation-intensity-form','a0-in-map','composition'],['route-image-thought','a0-im-map','imagination'],['route-science-mathematics-philosophy','a0-sc-map','communes'],['route-ethics-evaluation-judgment','a0-et-map','volonte'],['work-spinoza-expression','a0-sp-ex-xvii','communes'],['work-spinoza-pratique','a0-sp-pr-section-6','composition']])if(route===rs&&!spScope('#'+anchor+' [data-a0-np-dest="author-spinoza"][data-a0-np-focus="a0-eth-ii-'+key+'"]'))issues.push('Ethique II reverse link '+anchor);
@@ -506,9 +534,18 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     for(const [name,src,type,key,term,part] of spAuditTerms){const n=[...cp.querySelectorAll('[data-a1-spinoza-cross-term]')].find(x=>x.dataset.a1SpinozaCrossTerm===name);if(!n?.querySelector('[data-a0-jump="a0-eth-'+src+'"]')||!n.querySelector('[data-a0-np-dest="'+spAuditRoute(type)+'"][data-a0-np-focus="'+spAuditFocus(type,key)+'"]')||!n.querySelector('[data-a0-local-term="'+term+'"][data-a0-context-regime="Éthique '+part+' — Spinoza"]'))issues.push('Spinoza conceptual comparison '+name);}
    }
    if(route==='works'){
+
+    const visibleEntries=[...s.querySelectorAll('.a0-catalog [data-a0-nav]')].map(n=>n.dataset.a0Nav);
+    if(visibleEntries.length!==24||new Set(visibleEntries).size!==24||visibleEntries.some(r=>nietzscheOriginalWorks.has(r))||!visibleEntries.includes('work-klossowski'))issues.push('24 distinct work catalogue entries');
+    const card=s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]')?.closest('.a0-list-card');
+    for(const title of ['Spinoza et le problème de l’expression','Spinoza. Philosophie pratique'])if(!card?.dataset.a0FilterText.includes(catalogueKey(title)))issues.push('Spinoza source title alias: '+title);
     if(s.querySelector('.a0-catalog [data-a0-nav="work-spinoza"]')||s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-expression"]')||s.querySelector('.a0-catalog [data-a0-nav="work-spinoza-pratique"]')||s.querySelectorAll('.a0-catalog [data-a0-nav="work-spinoza-synthesis"]').length!==1)issues.push('Spinoza unique reading entry');
    }
    if(route==='author-spinoza'&&!s.querySelector('#a0-spinoza-author-reference #a0-spinoza-common-archives [data-a0-np-dest="work-spinoza"][data-a0-np-focus="a1-spinoza-deleuze"]'))issues.push('Spinoza shared archive in author references');
+   const sourceMapSpec={'work-spinoza-synthesis':['a0-sp-unified-map',7],'work-spinoza-expression':['a0-sp-ex-map',22],'work-spinoza-pratique':['a0-sp-pr-map',6]}[route];
+   if(sourceMapSpec){const [id,count]=sourceMapSpec,map=s.querySelector('#'+id);if(!map||!map.getClientRects().length||map.querySelectorAll('tbody tr').length!==count)issues.push('Spinoza reachable source matrix '+route)}
+   if(['work-spinoza-expression','work-spinoza-pratique'].includes(route)&&!root.querySelector('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]'))issues.push('Spinoza source breadcrumb parent');
+   if(route==='work-spinoza'&&!root.querySelector('.a0-breadcrumb [data-a0-nav="author-spinoza"]'))issues.push('Spinoza archive breadcrumb parent');
    if(route==='work-spinoza-synthesis'){if(s.querySelectorAll('[data-sp-unified-stage]').length!==7||s.querySelectorAll('[data-sp-unified-stage] .a0-course-body > p').length!==28||!s.querySelector('#a0-sp-unified-references [data-a0-np-dest="work-spinoza-expression"]')||!s.querySelector('#a0-sp-unified-references [data-a0-np-dest="work-spinoza-pratique"]'))issues.push('Spinoza unified reading and preserved sources');}
    if(route==='work-spinoza'){
     if(s.querySelectorAll('[data-sp-archive-intro]').length!==1||document.querySelector('.a0-active-title')?.textContent!=='Archives des lectures de Spinoza'||s.querySelectorAll('[data-a1-spinoza-expression]').length!==22||s.querySelectorAll('[data-a1-spinoza-pratique]').length!==6)issues.push('Spinoza historical URL and preserved notices');
@@ -661,7 +698,13 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-nt-tr-unit] [data-a0-np-dest]').length!==11)issues.push('Tragédie reciprocal links');
    }
    if(route==='author-nietzsche'&&!s.querySelector('#a0-nt-tr-corpus [data-a0-np-dest="work-nietzsche-tragedie"]'))issues.push('Nietzsche corpus original access');
+   if(route==='authors'){
+    const card=s.querySelector('.a0-catalog [data-a0-nav="author-nietzsche"]')?.closest('.a0-list-card');
+    if(!card||[...nietzscheOriginalWorks].some(r=>!card.dataset.a0FilterText.includes(catalogueKey(WORKS.find(x=>x.page===r)?.title))))issues.push('13 Nietzsche titles indexed in author catalogue');
+   }
    if(route==='author-nietzsche'){
+    const destinations=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th [data-a0-np-dest]')].map(n=>n.dataset.a0NpDest);
+    if(destinations.length!==13||new Set(destinations).size!==13||destinations.some(r=>!nietzscheOriginalWorks.has(r)))issues.push('13 unique original Nietzsche reading destinations');
     const titles=[...s.querySelectorAll('#a0-nietzsche-corpus-registre tbody th')].map(n=>n.textContent.trim());
     const expected=['La Naissance de la tragédie','Considérations inactuelles','Humain, trop humain','Aurore','Le Gai savoir','Ainsi parlait Zarathoustra','Par-delà bien et mal','La Généalogie de la morale','Le Cas Wagner','Le Crépuscule des idoles','L’Antéchrist','Nietzsche contre Wagner','Dithyrambes de Dionysos'];
     if(JSON.stringify(titles)!==JSON.stringify(expected))issues.push('Nietzsche corpus agreed exclusions and order');
@@ -1104,6 +1147,15 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
  assert.deepEqual(Object.fromEntries(['essential','major','secondary'].map(t=>[t,er.filter(r=>r.tier===t).length])),{essential:8,major:30,secondary:69});
  for(const k of ['definitionsWithoutText','definitionsWithoutSource','definitionsWithoutContext','missingConceptDefinitions','contextsWithoutText'])assert.deepEqual(eg[k],[],k);
  assert.equal(eg.concepts,154);
+ const coreRoutes=["work-artaud-theatre", "work-es", "work-nietzsche", "work-kant", "work-proust", "work-bergson", "work-masoch", "work-royaumont", "work-spinoza", "work-dr", "work-lds", "work-foucault-archeologie", "work-ao", "work-kafka", "work-mp", "work-bacon", "work-baudrillard", "work-cinema", "work-foucault", "work-pli", "work-qlp", "work-epuise", "work-cc"];
+ const core=coreRoutes.map(route=>er.find(r=>r.route===route));
+ assert.equal(core.length,23);assert.ok(core.every(r=>r&&r.type==='work'&&r.proseParagraphs>0&&r.tables>0&&r.mapReachable),'23 historical dossiers: reachable matrix and reading');
+ console.log('V11.66.126 CORE AUDIT',JSON.stringify({historical:core.length,allWorks:er.filter(r=>r.type==='work').length,core}));
+ const extensions=er.filter(r=>r.type==='work'&&!coreRoutes.includes(r.route));
+ assert.equal(extensions.length,17);
+ assert.ok(extensions.every(r=>r.proseParagraphs>0&&r.tables>0&&r.mapReachable),'17 extensions: reachable matrix and reading');
+ console.log('V11.66.127 EXTENSION AUDIT',JSON.stringify({extensions:extensions.length,rows:extensions}));
+
  console.log('V11.33 EDITORIAL INVENTORY',JSON.stringify({gloss:eg,rows:er}));
  const totals=Object.values(report.auditRoutes).reduce((a,r)=>{for(const k of Object.keys(r))a[k]=(a[k]||0)+r[k];return a;},{});
  console.log('V11.33 AUDIT',JSON.stringify({totals,routes:report.auditRoutes,catalog:report.auditCatalog,comparisons:report.auditLinks.length,failures:report.failures}));

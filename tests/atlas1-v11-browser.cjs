@@ -172,6 +172,26 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   await page.evaluate(()=>go('glossary'));await page.waitForSelector('#a0-gloss-results');
   await page.locator('#a0-search').fill('Durée');await page.locator('[data-a0-gloss-open="Durée"]').click();assert.ok(await page.locator('#a0-dialog').evaluate(d=>d.open));await page.locator('[data-a0-close-dialog]').click();
   for(const r of ['authors','works','concepts','routes','interludes']){await page.evaluate(x=>go(x),r);await page.waitForFunction(x=>location.hash==='#/'+x&&!!document.querySelector('.a0-catalog'),r);assert.ok(await page.locator('.a0-list-card').count()>0)}
+  // Supplementary works remain discoverable without duplicating cards.
+  await page.evaluate(()=>go('authors'));await page.locator('#a0-search').waitFor();
+  for(const q of ['Aurore','Dithyrambes de Dionysos','Nietzsche contre Wagner']){
+   await page.locator('#a0-search').fill(q);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav="author-nietzsche"]').count(),1);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav^="work-nietzsche-"]').count(),0);
+  }
+  await page.locator('#a0-search').fill('');await page.evaluate(()=>go('works'));await page.locator('#a0-search').waitFor();
+  for(const q of ["Spinoza et le problème de l'expression","Spinoza philosophie pratique","Philosophie pratique"]){
+   await page.locator('#a0-search').fill(q);
+   assert.equal(await page.locator('.a0-list-card:visible').count(),1);
+   assert.equal(await page.locator('.a0-list-card:visible [data-a0-nav="work-spinoza-synthesis"]').count(),1);
+  }
+  await page.locator('#a0-search').fill('');
+  await page.evaluate(()=>go('work-spinoza-pratique'));await page.locator('#a0-sp-pr-reading').waitFor();
+  await page.locator('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]').click();await page.locator('#a0-sp-unified-reading').waitFor();
+  const unifiedMap=page.locator('#a0-sp-unified-map');if(!await unifiedMap.evaluate(d=>d.open))await unifiedMap.locator(':scope > summary').click();
+  assert.equal(await unifiedMap.locator('tbody tr').count(),7);
+  await page.evaluate(()=>go('work-spinoza-expression'));await page.locator('#a0-sp-ex-reading').waitFor();
+  await page.locator('.a0-breadcrumb [data-a0-nav="work-spinoza-synthesis"]').click();await page.locator('#a0-sp-unified-reading').waitFor();
   // Legacy public links redirect to the one canonical dossier, never a separate Atlas.
   await page.goto(BASE+'#/atlas0/work-bergson');await page.waitForFunction(()=>window.ATLAS1_V11?.version==='11.66'&&location.hash==='#/work-bergson');
   assert.equal(await page.locator('[data-a0-chapter] .a0-reference-list li').count(),78);
@@ -2030,13 +2050,48 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-13"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-13');
    assert.equal(await dr.locator('#a0-art-supplement-reading').evaluate(d=>d.open),false);
    await dr.locator('#a0-art-paths > summary').click();const artPath=dr.locator('#a0-art-paths [data-a1-art-path]').first();await artPath.locator(':scope > summary').click();
-   await artPath.locator('[data-a0-course-target="a0-art-moment-P"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-P"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-P');
-   await dr.locator('#a0-art-paths [data-a0-course-target="a0-art-moment-S"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-S"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-S');
+   await artPath.locator('[data-a0-course-target="a0-art-moment-P"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-depth-P"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-P"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-P');
+   await dr.locator('#a0-art-paths [data-a0-course-target="a0-art-moment-S"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-depth-S"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-S"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-S');
    assert.equal(await dr.locator('#a0-art-supplement-reading').evaluate(d=>d.open),true);assert.equal(await dr.locator('#a0-art-fold-S').evaluate(d=>d.open),false);
    await dr.locator('#a0-art-fold-S > summary').click();assert.equal(await dr.locator('#a0-art-fold-S #a1-art-depth-S').isVisible(),true);await dr.locator('#a0-art-fold-S > summary').click();
    await dr.locator('#a0-art-source-index > summary').click();assert.equal(await dr.locator('#a0-art-source-document').isVisible(),true);await dr.locator('#a0-art-source-index > summary').click();
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
+   const artConcordance=dr.locator('#a0-art-concordance');await artConcordance.locator(':scope > summary').click();assert.equal(await artConcordance.locator('[data-art-da-comparison]').count(),17);
+   await artConcordance.locator('[data-art-da-comparison-link="cso"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-back-12-work-mp"]').click();await dr.waitForFunction(()=>location.hash==='#/work-mp'&&document.activeElement?.id==='a1-art-back-12-work-mp');
+   await dr.locator('#a1-art-back-12-work-mp [data-a1-art-dest="work-artaud-theatre"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-art-depth-12"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-12"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-moment-12');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Athlétisme affectif');await dr.locator('#a0-filter').selectOption('Le Théâtre et son Double');
+   await dr.locator('[data-a0-term="Athlétisme affectif"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-art-da-gloss="Athlétisme affectif"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-12"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-art-moment-12');
+   const artFold=dr.locator('#a0-art-fold-7');if(!await artFold.evaluate(d=>d.open))await artFold.locator(':scope > summary').click();
+   const artBody=artFold.locator('[data-a1-lds-panel-body]');if(!await artBody.evaluate(d=>d.open))await artBody.locator(':scope > summary').click();
+   await artBody.locator('[data-a1-art-term="Cruauté"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/Le Théâtre et son Double/i);
+   assert.equal(await dr.locator('#a0-dialog [data-art-da-gloss="Cruauté"][data-a0-guide-focus="a0-art-moment-7"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
+   const artSup=dr.locator('#a0-art-supplement-reading');if(!await artSup.evaluate(d=>d.open))await artSup.locator(':scope > summary').click();
+   const artSupFold=dr.locator('#a0-art-fold-S');if(!await artSupFold.evaluate(d=>d.open))await artSupFold.locator(':scope > summary').click();
+   const artSupBody=artSupFold.locator('[data-a1-lds-panel-body]');if(!await artSupBody.evaluate(d=>d.open))await artSupBody.locator(':scope > summary').click();
+   await artSupBody.locator('[data-a1-art-term="Partition scénique (Artaud)"]').click();assert.equal(await dr.locator('#a0-dialog [data-art-da-gloss="Partition scénique (Artaud)"][data-a0-guide-focus="a0-art-moment-S"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
+   await dr.evaluate(()=>go('author-artaud'));await dr.waitForSelector('#a0-art-author-original',{state:'attached'});
+   assert.equal(await dr.locator('#a0-art-author-original').evaluate(d=>d.open),false);assert.equal(await dr.locator('#a0-art-author-backlinks').evaluate(d=>d.open),false);
+   await dr.locator('[data-art-da-author-entry]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-reading"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-reading');
+   await dr.evaluate(()=>go('route-art-sensation-creation'));const artV11=dr.locator('[data-art-da-v11="a0-ar-x-theatre"]').first();await artV11.waitFor({state:'attached'});await artV11.evaluate(b=>{for(let n=b.parentElement;n;n=n.parentElement)if(n.tagName==='DETAILS')n.open=true});
+   await artV11.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ar-x-theatre"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-art-moment-2"]').click();await dr.waitForFunction(()=>location.hash==='#/work-artaud-theatre'&&document.activeElement?.id==='a0-art-moment-2');
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
+   // V11.66.126: source references are retained in a final, optional panel.
+   for(const [route,selector,count] of [['work-es','[data-hume-reading]',7],['work-kant','[data-kant-reading]',5],['work-nietzsche','[data-np-reading]',6],['work-royaumont','[data-roy-unit]',24]]){
+    await dr.evaluate(r=>go(r),route);const source=dr.locator('#a0-core-source-fold');await source.waitFor({state:'attached'});
+    assert.equal(await dr.locator(selector+' > .a0-source-ref').count(),0);
+    assert.equal(await source.evaluate(n=>n.open),false);
+    assert.equal(await source.locator('[data-core-source-passage] > .a0-source-ref').count(),count);
+    assert.equal(await source.locator('.a0-source-ref').first().isVisible(),false);
+    await source.locator(':scope > summary').click();assert.equal(await source.locator('.a0-source-ref').first().isVisible(),true);
+    assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true);
+    await source.locator(':scope > summary').click();
+    if(route==='work-royaumont'){const plan=dr.locator('#a0-roy-index');assert.equal(await plan.evaluate(n=>n.open),false);await plan.locator(':scope > summary').click();assert.equal(await plan.locator('[data-a0-course-target]').count(),5);assert.equal(await plan.locator('[data-a0-course-target]').first().isVisible(),true)}
+   }
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
