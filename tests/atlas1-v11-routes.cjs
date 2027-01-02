@@ -103,7 +103,24 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.kafkaDaV11!==id||a.kafkaDaBridge!=='a0-kafka-chapter-'+kExpectedTargets[id])issues.push('Kafka V11 precise two-level return '+id)}
    }
    for(const [rr,id] of [['work-ao','a1-kafka-back-2-work-ao'],['author-guattari','a1-kafka-back-3-author-guattari'],['work-proust','a1-kafka-back-7-work-proust'],['work-foucault','a1-kafka-back-6-work-foucault'],['author-marx','a1-kafka-back-6-author-marx'],['work-bergson','a1-kafka-back-8-work-bergson'],['author-hjelmslev','a1-kafka-back-9-author-hjelmslev'],['work-mp','a1-kafka-back-9-work-mp']])if(route===rr&&!s.querySelector('#'+id))issues.push('Kafka comparative destination '+id);
+   for(const b of s.querySelectorAll('[data-a1-qlp-dest="work-qlp"][data-a1-qlp-focus],[data-a1-qlp-harm-dest="work-qlp"][data-a1-qlp-harm-focus]')){
+    const id=b.dataset.a1QlpFocus||b.dataset.a1QlpHarmFocus,match=/^a1-qlp-depth-([0-8])$/.exec(id||'');
+    if(match&&b.dataset.qlpDaBridge!=='a0-qlp-chapter-'+match[1])issues.push('QLP precise two-level return '+id);
+   }
+   const qExpectedBacks=Object.entries(A1_QLP_DEPTH).filter(([id,data])=>data.links.some(row=>row[0]===route));
+   if(qExpectedBacks.length!==s.querySelectorAll('[data-a1-qlp-back] [data-a1-qlp-dest="work-qlp"][data-qlp-da-bridge]').length)issues.push('QLP reciprocal panels '+route);
+   const qExpectedNode=qlpHarmonyNodes().find(n=>n.route===route);
+   if((qExpectedNode?.ids.length||0)!==s.querySelectorAll('[data-a1-qlp-harm-back] [data-a1-qlp-harm-dest="work-qlp"][data-qlp-da-bridge]').length)issues.push('QLP harmonized reciprocal chapter associations '+route);
+   const qExpectedTargets={'a0-whx-qlp':8,'a0-te-x-history':2,'a0-oi-x-qlp':2,'a0-ca-x-qlp':4,'a0-hi-x-geo':4,'a0-hi-x-strati':2,'a0-im-x-qlp':2,'a0-af-x-qlp':7,'a0-ar-x-qlp':7,'a0-ar-x-qlp-plan':2,'a0-ge-x-qlp4':4,'a0-ge-x-qlp7':7,'a0-sc-x-qlp5':5,'a0-sc-x-qlp6':6,'a0-sc-x-qlp7':7,'a0-co-x-qlp4':4,'a0-co-x-qlp7':7};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-qlp'&&Object.hasOwn(qExpectedTargets,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.qlpDaV11!==id||a.qlpDaBridge!=='a0-qlp-chapter-'+qExpectedTargets[id])issues.push('QLP V11 precise two-level return '+id)}
+   }
+   for(const [rr,id] of [['author-guattari','a1-qlp-back-0-author-guattari'],['work-bergson','a1-qlp-back-1-work-bergson'],['author-spinoza','a1-qlp-back-2-author-spinoza'],['author-nietzsche','a1-qlp-back-3-author-nietzsche'],['author-marx','a1-qlp-back-4-author-marx'],['work-foucault','a1-qlp-back-4-work-foucault'],['author-riemann','a1-qlp-back-5-author-riemann'],['work-lds','a1-qlp-back-6-work-lds'],['work-bacon','a1-qlp-back-7-work-bacon'],['author-whitehead','a1-qlp-back-8-author-whitehead']])if(route===rr&&!s.querySelector('#'+id))issues.push('QLP comparative destination '+id);
    if(route==='work-qlp'){
+    const commentary=s.querySelector('#a0-qlp-archives #a0-qlp-concordance');
+    if(!commentary||commentary.querySelectorAll('[data-qlp-da-comparison]').length!==10||commentary.querySelectorAll('[data-qlp-da-comparison] p').length!==20||commentary.querySelectorAll('[data-qlp-da-comparison-link]').length!==10||commentary.open)issues.push('QLP focused comparative commentary');
+    for(const [id,k] of Object.entries(qExpectedTargets))if(!s.querySelector('#'+id)||!s.querySelector('#a0-qlp-chapter-'+k))issues.push('QLP V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-qlp .a0-map-title')],paths=[...s.querySelectorAll('#a0-qlp-paths [data-a0-course-target]')],plan=[...s.querySelectorAll('#a0-qlp-index [data-a0-course-target]')];
     if(rows.length!==8||rows.some(b=>b.closest('td')?.cellIndex!==1)||paths.length!==17||plan.length!==9||[...rows,...paths,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-qlp-da-chapter]').length!==9||s.querySelectorAll('[data-qlp-da-prose]>p').length!==45||s.querySelectorAll('[data-qlp-da-apparatus]').length!==9||s.querySelectorAll('[data-qlp-da-apparatus][open]').length||s.querySelectorAll('[data-qlp-da-terms]').length!==9||s.querySelectorAll('[data-qlp-da-path]').length!==3)issues.push('QLP continuous reading / map / themed paths / local terms');
     if(s.querySelectorAll('[data-a1-qlp-unit]').length!==794||s.querySelectorAll('[data-a1-qlp-lab]').length!==162||s.querySelectorAll('[data-a1-qlp-depth] [data-a1-lds-depth-table]').length!==95||s.querySelectorAll('[data-a1-qlp-depth] [data-a1-qlp-focus^="a1-qlp-back-"]').length!==385||s.querySelectorAll('[data-a1-qlp-depth] [data-a1-qlp-term]').length!==580||s.querySelectorAll('[data-a1-qlp-depth] [data-a1-lds-panel-body]').length!==9)issues.push('QLP historical depth corpus');
