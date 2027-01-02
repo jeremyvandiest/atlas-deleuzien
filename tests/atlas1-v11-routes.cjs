@@ -22,6 +22,25 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
    const originalScope=id=>{const reading=s.querySelector('#'+id);if(!reading)return null;const roots=[reading,...s.querySelectorAll('[data-sp-original-part="'+id+'"]')];return {querySelectorAll:sel=>roots.flatMap(n=>[...n.querySelectorAll(sel)]),querySelector:sel=>roots.map(n=>n.querySelector(sel)).find(Boolean)||spScope(sel)}};
    if(!root||!s||!s.textContent.trim())issues.push('missing reader');
    if(document.documentElement.scrollWidth>innerWidth+2)issues.push('overflow '+document.documentElement.scrollWidth);
+   for(const b of s.querySelectorAll('[data-a1-dr-dest="work-dr"][data-a1-dr-focus]')){
+    const match=/^a1-dr-(opening|preface|intro|one|two|three|four|five|conclusion)$/.exec(b.dataset.a1DrFocus||'');
+    if(match&&b.dataset.drDaBridge!=='a0-dr-'+(match[1]==='opening'?'intro':match[1]))issues.push('DR precise two-level return '+b.dataset.a1DrFocus);
+   }
+
+   if(route==='work-lds'){
+    const rows=[...s.querySelectorAll('#a1-lock-work-lds .a0-map-title')],sources=[...s.querySelectorAll('[data-lds-da-series]')];
+    if(rows.length!==8||rows.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||sources.length!==40||s.querySelectorAll('[data-lds-da-prose]>p').length!==40||s.querySelectorAll('[data-lds-da-apparatus]').length!==40)issues.push('LDS continuous reading / map / preservation of 40 sections');
+    if(s.querySelectorAll('[data-a1-lds-depth-unit]').length!==812||s.querySelectorAll('[data-a1-lds-depth-lab]').length!==210||s.querySelectorAll('[data-a1-lds-depth-table]').length!==130||s.querySelectorAll('[data-a1-lds-related]').length!==488||s.querySelectorAll('[data-a1-lds-gloss]').length!==451||s.querySelectorAll('[data-a1-lds-panel-body]').length!==39)issues.push('LDS historical depth corpus');
+    if(!s.querySelector('#a0-lds-fold-15 #a1-lds-depth-15')||!s.querySelector('#a0-lds-fold-A5 #a1-lds-depth-A5')||!s.querySelector('#a0-lds-archives [data-a1-lds-cross-paths]')||!s.querySelector('#a0-lds-source-index a'))issues.push('LDS original anchors, paths or source access');
+   }
+   if(route==='work-dr'){
+    const chapters=[...s.querySelectorAll('[data-dr-da-chapter]')],map=[...s.querySelectorAll('#a1-lock-work-dr .a0-map-title')];
+    if(chapters.length!==8||s.querySelectorAll('[data-dr-da-prose]>p').length!==41||map.length!==9||map.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget)))issues.push('DR continuous reading or LOCK destinations');
+    if(s.querySelectorAll('[data-dr-da-chapter]>details[data-dr-da-apparatus]').length!==7||s.querySelectorAll('[data-a1-dr-opening-unit],[data-a1-dr-one-unit],[data-a1-dr-two-unit],[data-a1-dr-three-unit],[data-a1-dr-four-unit],[data-a1-dr-five-unit],[data-a1-dr-conclusion-unit]').length!==276||s.querySelectorAll('[data-a1-dr-opening-lab],[data-a1-dr-one-lab],[data-a1-dr-two-lab],[data-a1-dr-three-lab],[data-a1-dr-four-lab],[data-a1-dr-five-lab],[data-a1-dr-conclusion-lab]').length!==73)issues.push('DR historical chapter preservation');
+    if(s.querySelectorAll('#a0-dr-dependencies-table table').length!==1||s.querySelectorAll('#a0-dr-concordance [data-dr-da-depth]').length!==6||s.querySelectorAll('#a0-dr-concordance [data-dr-da-depth] p').length!==18||[...s.querySelectorAll('#a0-dr-concordance [data-a0-jump]')].some(b=>!document.getElementById(b.dataset.a0Jump)))issues.push('DR new commentary, source targets or synoptic table');
+    if(!s.querySelector('#a0-dr-fold-intro #a1-dr-intro')||!s.querySelector('#a0-dr-fold-four #a1-dr-four')||!s.querySelector('#a0-dr-archives [data-a1-dr-network]')||s.querySelectorAll('#a0-dr-sources a[href]').length<2)issues.push('DR original anchors, reciprocal network or sources');
+   }
+
    if(/^(author|work|interlude)-/.test(route)&&catalogueMap.has(route)){
     const record=catalogueMap.get(route),type=route.split('-')[0];
     const mainText=[...s.querySelectorAll('p')].filter(n=>!n.closest('details')&&!n.matches('.source-note,.a0-origin')).map(n=>n.textContent.trim()).filter(Boolean);
@@ -215,7 +234,7 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
       if(s.querySelectorAll('[data-a1-spinoza-ethics-prop]').length!==36||s.querySelectorAll('[data-a1-spinoza-ethics-ii-prop]').length!==49||s.querySelectorAll('[data-a1-spinoza-ethics-iii-prop]').length!==59||s.querySelectorAll('[data-a1-spinoza-ethics-iv-prop]').length!==73||s.querySelectorAll('[data-a1-spinoza-ethics-v-prop]').length!==42)issues.push('Ethique corpus preservation');
     }
     if(route==='author-spinoza'&&s.querySelectorAll('#a0-spinoza-author-map table').length!==1)issues.push('missing Spinoza author map table');
-    if(expected+(route==='author-nietzsche'?2:route==='author-spinoza'?72:['author-stoiciens','author-marx'].includes(route)?2*smSpecs.filter(spec=>spec[0]===route).length:route==='author-hume'||route==='author-kant'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
+    if(expected+(route==='author-nietzsche'?2:route==='author-spinoza'?72:['author-stoiciens','author-marx'].includes(route)?2*smSpecs.filter(spec=>spec[0]===route).length:route==='author-hume'||route==='author-kant'||route==='work-dr'?1:route==='route-transc-genesis'?5:route==='route-time'?9:route==='route-sense-event'?6:route==='route-being-immanence'?8:route==='author-scot'?4:route==='route-law'?9:route==='route-capital-control'?10:route==='route-history-becoming'?10:route==='route-subject'?11:route==='route-difference'?13:route==='route-image-thought'?13:route==='route-body-affects'?13:route==='route-desire-production'?15:route==='route-multiplicities-assemblages'?14:route==='route-art-sensation-creation'?15:route==='route-language-signs-enunciation'?15:route==='route-individuation-intensity-form'?15:route==='route-territory-space-geophilosophy'?15:route==='route-ethics-evaluation-judgment'?15:route==='route-science-mathematics-philosophy'?15:route==='route-community-resistance-people'?15:0)!==actual)issues.push('tables '+expected+'/'+actual);
    }
    if(['author-hume','work-es'].includes(route)){
     const src=document.createElement('template');src.innerHTML=ATLAS1_V11.sourceMain(route);
