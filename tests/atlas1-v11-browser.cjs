@@ -250,7 +250,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
   assert.equal(await page.locator('#a0-whx-route-event').evaluate(n=>n.open),true);
   assert.match(await page.locator('.route-stage').filter({has:page.locator('h3',{hasText:'Whitehead'})}).innerText(),/actualité accomplie/);
   assert.doesNotMatch(await page.locator('#a0-content').innerText(),/toute préhension devient à son tour donnée/i);
-  await page.locator('#a0-whx-route-event [data-a0-wh-dest="work-pli"]').click();await page.locator('[data-a0-confirm-route]').click();
+  await page.locator('#a0-whx-route-event [data-a0-wh-dest="work-pli"]').click();await page.locator('[data-a0-confirm-target="a0-whx-pli"]').click();
   await page.waitForFunction(()=>location.hash==='#/work-pli'&&document.activeElement?.id==='a0-whx-pli');
   assert.ok(await page.locator('#a0-whx-pli').evaluate(n=>n.open));
   assert.doesNotMatch(await page.locator('#a0-content').innerText(),/toute préhension devient donnée/i);
@@ -1885,6 +1885,17 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-pli-index > summary').click();await dr.locator('#a0-pli-index [data-a0-course-target="a0-pli-chapter-7"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-pli-chapter-7"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-pli-chapter-7');
    await dr.locator('#a0-pli-paths > summary').click();await dr.locator('#a0-pli-path-evenement > summary').click();await dr.locator('#a0-pli-path-evenement [data-a0-course-target="a0-pli-chapter-9"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-pli-chapter-9"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-pli-chapter-9');
+   const pliConcordance=dr.locator('#a0-pli-concordance');await pliConcordance.locator(':scope > summary').click();assert.equal(await pliConcordance.locator('[data-pli-da-comparison]').count(),9);
+   await pliConcordance.locator('[data-pli-da-comparison-link="maimon"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a1-pli-back-7-author-maimon"]').click();await dr.waitForFunction(()=>location.hash==='#/author-maimon'&&document.activeElement?.id==='a1-pli-back-7-author-maimon');
+   await dr.locator('#a1-pli-back-7-author-maimon [data-a1-pli-dest="work-pli"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-pli-depth-7"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-pli-chapter-7"]').click();await dr.waitForFunction(()=>location.hash==='#/work-pli'&&document.activeElement?.id==='a0-pli-chapter-7');
+   await dr.evaluate(()=>go('author-leibniz'));const pliCross=dr.locator('#a1-pli-cross-back-author-leibniz [data-a1-pli-focus="a1-pli-depth-8"]');await pliCross.waitFor({state:'attached'});await pliCross.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await pliCross.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-pli-chapter-8"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a1-pli-depth-8"]').click();await dr.waitForFunction(()=>location.hash==='#/work-pli'&&document.activeElement?.id==='a1-pli-depth-8');
+   await dr.evaluate(()=>go('route-sense-event'));const pliV11=dr.locator('[data-pli-da-v11="a0-whx-pli"]').first();await pliV11.waitFor({state:'attached'});await pliV11.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.matches('details'))p.open=true});await pliV11.click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-pli-chapter-6"]').count(),1);await dr.locator('#a0-dialog [data-a0-confirm-target="a0-whx-pli"]').click();await dr.waitForFunction(()=>location.hash==='#/work-pli'&&document.activeElement?.id==='a0-whx-pli');
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Vinculum');await dr.locator('#a0-filter').selectOption('Le Pli. Leibniz et le Baroque');
+   await dr.locator('[data-a0-term="Vinculum"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-pli-da-gloss="Vinculum"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-pli-chapter-8"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-pli-chapter-8');
+
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
