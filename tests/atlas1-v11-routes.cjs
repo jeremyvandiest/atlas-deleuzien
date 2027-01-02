@@ -79,7 +79,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.mpDaV11!==id||a.mpDaBridge!=='a0-mp-plateau-'+mpExpectedTargets[id])issues.push('MP V11 precise two-level return '+id)}
    }
    for(const [rr,id] of [['work-bergson','a1-mp-back-14-work-bergson'],['author-hjelmslev','a1-mp-back-3-author-hjelmslev'],['work-lds','a1-mp-back-4-work-lds'],['work-ao','a1-mp-back-6-work-ao'],['author-spinoza','a1-mp-back-10-author-spinoza'],['author-simondon','a1-mp-back-12-author-simondon'],['author-foucault','a1-mp-back-13-author-foucault'],['author-marx','a0-original-marx-capital-i-ch27-enclosures'],['author-riemann','a1-mp-back-14-author-riemann']])if(route===rr&&!s.querySelector('#'+id))issues.push('MP comparative destination '+id);
+   for(const b of s.querySelectorAll('[data-a1-proust-dest="work-proust"][data-a1-proust-focus]')){
+    const match=/^a1-proust-depth-(P|I[1-7]|IC|II[1-5]|IIC)$/.exec(b.dataset.a1ProustFocus||'');
+    if(match&&b.dataset.proustDaBridge!=='a0-proust-passage-'+match[1])issues.push('Proust precise two-level return '+b.dataset.a1ProustFocus);
+   }
+   const psExpectedBacks=A1_PROUST_LINKS.filter(([k,r])=>r===route);
+   if(psExpectedBacks.length!==s.querySelectorAll('[data-a1-proust-back] [data-a1-proust-dest="work-proust"][data-proust-da-bridge]').length)issues.push('Proust reciprocal panels '+route);
+   const psExpectedTargets={'a0-im-x-ps':'IC','a0-ar-x-ps-signs':'I1','a0-ar-x-ps-art':'I4','a0-ar-x-ps-machine':'II5'};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^a0.+Dest$/.test(k)&&a[k]==='work-proust'&&Object.hasOwn(psExpectedTargets,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.proustDaV11!==id||a.proustDaBridge!=='a0-proust-passage-'+psExpectedTargets[id])issues.push('Proust V11 precise two-level return '+id)}
+   }
+   for(const [rr,id] of [['work-bergson','a1-proust-back-I5-work-bergson'],['author-leibniz','a1-proust-back-II5-author-leibniz'],['work-dr','a1-proust-back-IC-work-dr'],['work-lds','a1-proust-back-I7-work-lds'],['work-kafka','a1-proust-back-II3-work-kafka'],['author-guattari','a1-proust-back-II5-author-guattari']])if(route===rr&&!s.querySelector('#'+id))issues.push('Proust comparative destination '+id);
    if(route==='work-proust'){
+    const commentary=s.querySelector('#a0-proust-archives #a0-proust-concordance');
+    if(!commentary||commentary.querySelectorAll('[data-proust-da-comparison]').length!==6||commentary.querySelectorAll('[data-proust-da-comparison] p').length!==12||commentary.querySelectorAll('[data-proust-da-comparison-link]').length!==6||commentary.open)issues.push('Proust focused comparative commentary');
+    for(const [id,k] of Object.entries(psExpectedTargets))if(!s.querySelector('#'+id)||!s.querySelector('#a0-proust-passage-'+k))issues.push('Proust V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-proust .a0-map-title')],themes=[...s.querySelectorAll('#a0-proust-themes [data-a0-course-target]')],plan=[...s.querySelectorAll('#a0-proust-index [data-a0-course-target]')];
     if(rows.length!==8||themes.length!==18||plan.length!==15||[...rows,...themes,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-proust-da-part]').length!==3||s.querySelectorAll('[data-proust-da-passage]').length!==15||s.querySelectorAll('[data-proust-da-prose]>p').length!==44||s.querySelectorAll('[data-proust-da-apparatus]').length!==15||s.querySelectorAll('[data-proust-da-terms]').length!==14||s.querySelectorAll('[data-a1-proust-theme]').length!==6)issues.push('Proust continuous reading / map / themes / local terms');
     if(s.querySelectorAll('[data-a1-proust-unit]').length!==287||s.querySelectorAll('[data-a1-proust-lab]').length!==112||s.querySelectorAll('[data-a1-proust-depth] [data-a1-lds-depth-table]').length!==69||s.querySelectorAll('[data-a1-proust-depth] [data-a1-proust-focus^="a1-proust-back-"]').length!==240||s.querySelectorAll('[data-a1-proust-depth] [data-a1-proust-gloss]').length!==178)issues.push('Proust historical depth corpus');
