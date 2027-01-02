@@ -117,6 +117,27 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.qlpDaV11!==id||a.qlpDaBridge!=='a0-qlp-chapter-'+qExpectedTargets[id])issues.push('QLP V11 precise two-level return '+id)}
    }
    for(const [rr,id] of [['author-guattari','a1-qlp-back-0-author-guattari'],['work-bergson','a1-qlp-back-1-work-bergson'],['author-spinoza','a1-qlp-back-2-author-spinoza'],['author-nietzsche','a1-qlp-back-3-author-nietzsche'],['author-marx','a1-qlp-back-4-author-marx'],['work-foucault','a1-qlp-back-4-work-foucault'],['author-riemann','a1-qlp-back-5-author-riemann'],['work-lds','a1-qlp-back-6-work-lds'],['work-bacon','a1-qlp-back-7-work-bacon'],['author-whitehead','a1-qlp-back-8-author-whitehead']])if(route===rr&&!s.querySelector('#'+id))issues.push('QLP comparative destination '+id);
+   const mExpectedBacks=Object.entries(A1_MAS_DEPTH).filter(([id,d])=>d.links.some(row=>row[0]===route));
+   const mActualBacks=[...s.querySelectorAll('[data-a1-mas-back] [data-a1-mas-dest="work-masoch"][data-mas-da-bridge]')];
+   if(mActualBacks.length!==mExpectedBacks.length||mExpectedBacks.some(([id])=>!mActualBacks.some(b=>b.dataset.a1MasFocus==='a1-mas-depth-'+id&&b.dataset.masDaBridge==='a0-mas-chapter-'+id)))issues.push('Masoch reciprocal chapters '+route);
+   for(const b of s.querySelectorAll('[data-a1-mas-dest="work-masoch"][data-a1-mas-focus]')){
+    const match=/^a1-mas-depth-([1-9]|1[012])$/.exec(b.dataset.a1MasFocus);if(match&&b.dataset.masDaBridge!=='a0-mas-chapter-'+match[1])issues.push('Masoch precise two-level return '+b.dataset.a1MasFocus);
+   }
+   const mV11={'a0-lo-x-mas':8,'a0-de-x-masoch':11,'a0-et-x-masoch':8};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-masoch'&&Object.hasOwn(mV11,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.masDaV11!==id||a.masDaBridge!=='a0-mas-chapter-'+mV11[id])issues.push('Masoch V11 bridge '+id)}
+   }
+   if(route==='work-masoch'){
+    const commentary=s.querySelector('#a0-mas-archives #a0-mas-concordance');
+    if(!commentary||commentary.open||commentary.querySelectorAll('[data-mas-da-comparison]').length!==12||commentary.querySelectorAll('[data-mas-da-comparison] p').length!==24||commentary.querySelectorAll('[data-mas-da-comparison-link]').length!==12)issues.push('Masoch focused comparative commentary');
+    for(const [id,k] of Object.entries(mV11))if(!s.querySelector('#'+id)||!s.querySelector('#a0-mas-chapter-'+k))issues.push('Masoch V11 comparison anchor '+id);
+
+    const rows=[...s.querySelectorAll('#a1-lock-work-masoch .a0-map-title')],paths=[...s.querySelectorAll('#a0-mas-paths [data-a0-course-target]')],plan=[...s.querySelectorAll('#a0-mas-index [data-a0-course-target]')];
+    if(rows.length!==11||paths.length!==28||plan.length!==12||[...rows,...paths,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-mas-da-chapter]').length!==12||s.querySelectorAll('[data-mas-da-prose]>p').length!==48||s.querySelectorAll('[data-mas-da-apparatus]').length!==12||s.querySelectorAll('[data-mas-da-apparatus][open]').length||s.querySelectorAll('[data-mas-da-terms] dt').length!==72||s.querySelectorAll('[data-mas-da-path]').length!==5)issues.push('Masoch continuous reading / map / themed paths / local terms');
+    if(s.querySelectorAll('[data-a1-mas-unit]').length!==350||s.querySelectorAll('[data-a1-mas-lab]').length!==135||s.querySelectorAll('[data-a1-mas-depth] [data-a1-lds-depth-table]').length!==59||s.querySelectorAll('[data-a1-mas-depth] [data-a1-mas-focus^="a1-mas-back-"]').length!==256||s.querySelectorAll('[data-a1-mas-depth] [data-a1-mas-term]').length!==282||s.querySelectorAll('[data-a1-mas-depth] [data-a1-lds-panel-body]').length!==12)issues.push('Masoch historical depth corpus');
+    if(!s.querySelector('#a0-mas-fold-1 #a1-mas-depth-1')||!s.querySelector('#a0-mas-fold-12 #a1-mas-depth-12')||!s.querySelector('#a0-mas-archives #a1-mas-history')||!s.querySelector('#a0-mas-archives #a1-mas-agenda')||!s.querySelector('#a0-mas-archives #a1-mas-synthesis')||s.querySelectorAll('#a0-mas-source-index [data-mas-da-ref]').length!==12)issues.push('Masoch original anchors, synthesis or edition');
+   }
    if(route==='work-qlp'){
     const commentary=s.querySelector('#a0-qlp-archives #a0-qlp-concordance');
     if(!commentary||commentary.querySelectorAll('[data-qlp-da-comparison]').length!==10||commentary.querySelectorAll('[data-qlp-da-comparison] p').length!==20||commentary.querySelectorAll('[data-qlp-da-comparison-link]').length!==10||commentary.open)issues.push('QLP focused comparative commentary');
