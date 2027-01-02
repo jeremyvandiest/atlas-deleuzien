@@ -1985,8 +1985,22 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-epu-moment-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-epu-moment-4');
    const epuFold=dr.locator('#a0-epu-fold-4');if(!await epuFold.evaluate(d=>d.open))await epuFold.locator(':scope > summary').click();
    const epuBody=epuFold.locator('[data-a1-lds-panel-body]');if(!await epuBody.evaluate(d=>d.open))await epuBody.locator(':scope > summary').click();
-   await epuBody.locator('[data-a1-epu-term="Dépotentialisation (Épuisé)"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/L’Épuisé/);
+   await epuBody.locator('[data-a1-epu-term="Dépotentialisation (Épuisé)"]').click();assert.match(await dr.locator('#a0-dialog .a0-context-label').innerText(),/L’Épuisé/i);
    assert.equal(await dr.locator('#a0-dialog [data-epu-da-gloss="Dépotentialisation (Épuisé)"]').count(),1);await dr.locator('[data-a0-close-dialog]').click();
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
+   await dr.evaluate(()=>go('work-baudrillard'));await dr.waitForSelector('#a0-baud-reading');
+   assert.equal(await dr.locator('[data-baud-da-moment]').count(),26);assert.equal(await dr.locator('[data-baud-da-prose]>p').count(),104);
+   assert.equal(await dr.locator('[data-baud-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-baud-unit]').count(),555);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-baudrillard [data-baud-da-map-group="1"]').click();
+   assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-baud-moment-"]').count(),4);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-baud-moment-1-b"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-baud-moment-1-b');
+   await dr.locator('#a0-baud-fold-1-b > summary').click();assert.equal(await dr.locator('#a0-baud-fold-1-b #a1-baud-depth-1-b').isVisible(),true);await dr.locator('#a0-baud-fold-1-b > summary').click();
+   await dr.locator('#a0-baud-index > summary').click();await dr.locator('#a0-baud-index [data-a0-course-target="a0-baud-moment-18"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-baud-moment-18"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-baud-moment-18');
+   await dr.locator('#a0-baud-paths > summary').click();const baudPath=dr.locator('#a0-baud-paths [data-a1-baud-path]').first();await baudPath.locator(':scope > summary').click();
+   const baudPathButton=baudPath.locator('[data-a0-course-target]').first();const baudTarget=await baudPathButton.getAttribute('data-a0-course-target');await baudPathButton.click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="'+baudTarget+'"]').click();await dr.waitForFunction(id=>document.activeElement?.id===id,baudTarget);
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
