@@ -91,7 +91,22 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.proustDaV11!==id||a.proustDaBridge!=='a0-proust-passage-'+psExpectedTargets[id])issues.push('Proust V11 precise two-level return '+id)}
    }
    for(const [rr,id] of [['work-bergson','a1-proust-back-I5-work-bergson'],['author-leibniz','a1-proust-back-II5-author-leibniz'],['work-dr','a1-proust-back-IC-work-dr'],['work-lds','a1-proust-back-I7-work-lds'],['work-kafka','a1-proust-back-II3-work-kafka'],['author-guattari','a1-proust-back-II5-author-guattari']])if(route===rr&&!s.querySelector('#'+id))issues.push('Proust comparative destination '+id);
+   for(const b of s.querySelectorAll('[data-a1-kafka-dest="work-kafka"][data-a1-kafka-focus]')){
+    const match=/^a1-kafka-depth-([1-9])$/.exec(b.dataset.a1KafkaFocus||'');
+    if(match&&b.dataset.kafkaDaBridge!=='a0-kafka-chapter-'+match[1])issues.push('Kafka precise two-level return '+b.dataset.a1KafkaFocus);
+   }
+   const kExpectedBacks=Object.entries(A1_KAFKA_CHAPTERS).filter(([id,data])=>data.links.some(row=>row[0]===route));
+   if(kExpectedBacks.length!==s.querySelectorAll('[data-a1-kafka-back] [data-a1-kafka-dest="work-kafka"][data-kafka-da-bridge]').length)issues.push('Kafka reciprocal panels '+route);
+   const kExpectedTargets={'a0-lo-x-kafka':5,'a0-de-x-kafka':9,'a0-mu-x-kafka':9,'a0-la-x-kafkawork':3,'a0-ge-x-kafkawork':3,'a0-co-x-kafkawork':3,'a1-proust-back-II3-work-kafka':5};
+   for(const b of s.querySelectorAll('button')){
+    const a=b.dataset,k=Object.keys(a).find(k=>/^(a0|a1).+Dest$/.test(k)&&a[k]==='work-kafka'&&Object.hasOwn(kExpectedTargets,a[k.slice(0,-4)+'Focus']));
+    if(k){const id=a[k.slice(0,-4)+'Focus'];if(a.kafkaDaV11!==id||a.kafkaDaBridge!=='a0-kafka-chapter-'+kExpectedTargets[id])issues.push('Kafka V11 precise two-level return '+id)}
+   }
+   for(const [rr,id] of [['work-ao','a1-kafka-back-2-work-ao'],['author-guattari','a1-kafka-back-3-author-guattari'],['work-proust','a1-kafka-back-7-work-proust'],['work-foucault','a1-kafka-back-6-work-foucault'],['author-marx','a1-kafka-back-6-author-marx'],['work-bergson','a1-kafka-back-8-work-bergson'],['author-hjelmslev','a1-kafka-back-9-author-hjelmslev'],['work-mp','a1-kafka-back-9-work-mp']])if(route===rr&&!s.querySelector('#'+id))issues.push('Kafka comparative destination '+id);
    if(route==='work-kafka'){
+    const commentary=s.querySelector('#a0-kafka-archives #a0-kafka-concordance');
+    if(!commentary||commentary.querySelectorAll('[data-kafka-da-comparison]').length!==8||commentary.querySelectorAll('[data-kafka-da-comparison] p').length!==16||commentary.querySelectorAll('[data-kafka-da-comparison-link]').length!==8||commentary.open)issues.push('Kafka focused comparative commentary');
+    for(const [id,k] of Object.entries(kExpectedTargets))if(!s.querySelector('#'+id)||!s.querySelector('#a0-kafka-chapter-'+k))issues.push('Kafka V11 comparison anchor '+id);
     const rows=[...s.querySelectorAll('#a1-lock-work-kafka .a0-map-title')],paths=[...s.querySelectorAll('#a0-kafka-paths [data-a0-course-target]')],plan=[...s.querySelectorAll('#a0-kafka-index [data-a0-course-target]')];
     if(rows.length!==10||paths.length!==19||plan.length!==9||[...rows,...paths,...plan].some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||s.querySelectorAll('[data-kafka-da-chapter]').length!==9||s.querySelectorAll('[data-kafka-da-prose]>p').length!==36||s.querySelectorAll('[data-kafka-da-apparatus]').length!==9||s.querySelectorAll('[data-kafka-da-terms]').length!==9||s.querySelectorAll('[data-a1-kafka-path]').length!==6)issues.push('Kafka continuous reading / map / themed paths / local terms');
     if(s.querySelectorAll('[data-a1-kafka-unit]').length!==349||s.querySelectorAll('[data-a1-kafka-lab]').length!==112||s.querySelectorAll('[data-a1-kafka-depth] [data-a1-lds-depth-table]').length!==54||s.querySelectorAll('[data-a1-kafka-depth] [data-a1-kafka-focus^="a1-kafka-back-"]').length!==245||s.querySelectorAll('[data-a1-kafka-depth] [data-a1-kafka-gloss]').length!==242||s.querySelectorAll('[data-a1-kafka-panel-body]').length!==9)issues.push('Kafka historical depth corpus');
