@@ -1689,6 +1689,23 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    assert.ok(await dr.locator('#a1-ao-depth-III9').isVisible());await aoFold.locator(':scope > [data-a0-close]').click();assert.equal(await aoFold.evaluate(n=>n.open),false);
    const aoPlan=dr.locator('#a0-ao-index');if(!(await aoPlan.evaluate(n=>n.open)))await aoPlan.locator(':scope > summary').click();await aoPlan.locator('[data-a0-course-target="a0-ao-passage-A"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-A"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-ao-passage-A');
    for(const [w,h] of [[320,844],[390,844],[844,390],[1280,900]]){await dr.setViewportSize({width:w,height:h});assert.ok(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),'AO overflow '+w)}
+   const aoComments=dr.locator('#a0-ao-concordance');assert.equal(await aoComments.evaluate(n=>n.open),false);
+   await aoComments.locator(':scope > summary').click();assert.equal(await aoComments.locator('[data-ao-da-depth]').count(),8);assert.equal(await aoComments.locator('[data-ao-da-depth] p').count(),24);
+   await aoComments.locator('[data-ao-da-depth="critique"] [data-a0-jump="a1-ao-depth-II6"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a1-ao-depth-II6');
+   await aoComments.locator('[data-ao-da-marx-passage="production"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-original-marx-introduction-ii-a-besoin"]').click();await dr.waitForFunction(()=>location.hash==='#/author-marx'&&document.activeElement?.id==='a0-original-marx-introduction-ii-a-besoin');
+   const aoMarxGroup=dr.locator('#a0-original-marx-capital-i-support [data-ao-da-marx-bridge][data-a0-np-focus="a0-de-x-ao-production"]');await aoMarxGroup.waitFor({state:'attached'});
+   await aoMarxGroup.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
+   assert.equal(await dr.locator('[data-ao-da-marx-bridge]').count(),15);await aoMarxGroup.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-part-III"]').count(),1);assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-de-x-ao-production"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-part-III"]').click();await dr.waitForFunction(()=>location.hash==='#/work-ao'&&document.activeElement?.id==='a0-ao-part-III');
+   await dr.evaluate(()=>go('author-marx'));const aoBack=dr.locator('#a1-ao-back-I1-author-marx [data-a1-ao-dest="work-ao"]');await aoBack.waitFor({state:'attached'});
+   await aoBack.evaluate(b=>{for(let p=b.parentElement;p;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;});
+   assert.equal(await aoBack.getAttribute('data-a1-ao-focus'),'a1-ao-depth-I1');assert.equal(await aoBack.getAttribute('data-ao-da-bridge'),'a0-ao-passage-I1');
+   await aoBack.click();assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-I1"]').count(),1);assert.equal(await dr.locator('#a0-dialog [data-a0-confirm-target="a1-ao-depth-I1"]').count(),1);
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-I1"]').click();await dr.waitForFunction(()=>location.hash==='#/work-ao'&&document.activeElement?.id==='a0-ao-passage-I1');
+   assert.equal(await dr.locator('#a0-ao-fold-I1').evaluate(n=>n.open),false);
+   await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Axiomatique');await dr.locator('#a0-filter').selectOption('L’Anti-Œdipe');
+   await dr.locator('[data-a0-term="Axiomatique"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-ao-da-gloss="Axiomatique"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-ao-passage-III9"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-ao-passage-III9');
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});

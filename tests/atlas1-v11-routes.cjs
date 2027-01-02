@@ -40,7 +40,18 @@ const BASE=process.env.ATLAS_TEST_URL||'http://127.0.0.1:8000/';
     if(s.querySelectorAll('[data-a1-lds-depth-unit]').length!==812||s.querySelectorAll('[data-a1-lds-depth-lab]').length!==210||s.querySelectorAll('[data-a1-lds-depth-table]').length!==130||s.querySelectorAll('[data-a1-lds-related]').length!==488||s.querySelectorAll('[data-a1-lds-gloss]').length!==451||s.querySelectorAll('[data-a1-lds-panel-body]').length!==39)issues.push('LDS historical depth corpus');
     if(!s.querySelector('#a0-lds-fold-15 #a1-lds-depth-15')||!s.querySelector('#a0-lds-fold-A5 #a1-lds-depth-A5')||!s.querySelector('#a0-lds-archives [data-a1-lds-cross-paths]')||!s.querySelector('#a0-lds-source-index a'))issues.push('LDS original anchors, paths or source access');
    }
+   for(const b of s.querySelectorAll('[data-a1-ao-dest="work-ao"][data-a1-ao-focus]')){
+    const match=/^a1-ao-depth-(I[1-6]|II[1-9]|III(?:[1-9]|1[01])|IV[1-5]|A)$/.exec(b.dataset.a1AoFocus||'');
+    if(match&&b.dataset.aoDaBridge!=='a0-ao-passage-'+match[1])issues.push('AO precise two-level return '+b.dataset.a1AoFocus);
+   }
+   if(route==='author-marx'){
+    const links=[...s.querySelectorAll('[data-sm-link-count] [data-a0-np-dest="work-ao"]')];
+    if(links.length!==15||links.reduce((n,b)=>n+Number(b.closest('[data-sm-link-count]').dataset.smLinkCount),0)!==82||links.some(b=>!/^a0-ao-part-(I|III)$/.test(b.dataset.aoDaMarxBridge||'')))issues.push('AO concordance of the 82 grouped Marx comparisons');
+    for(const id of ['a0-original-marx-introduction-ii-a-besoin','a0-original-marx-capital-iii-ii-mystification','a0-original-marx-capital-i-ch26-separation','a0-original-marx-capital-i-ch7-ii-plus-value','a0-original-marx-capital-ii-xxi-raccord','a0-original-marx-grundrisse-m8-interets','a0-original-marx-grundrisse-n6-science'])if(!s.querySelector('#'+id))issues.push('AO integrated Marx passage '+id);
+   }
    if(route==='work-ao'){
+    const commentary=s.querySelector('#a0-ao-concordance');
+    if(!commentary||commentary.querySelectorAll('[data-ao-da-depth]').length!==8||commentary.querySelectorAll('[data-ao-da-depth] p').length!==24||commentary.querySelectorAll('[data-ao-da-marx-passage][data-a0-guide-dest="author-marx"]').length!==7||[...commentary.querySelectorAll('[data-a0-jump]')].some(b=>!s.querySelector('#'+b.dataset.a0Jump)))issues.push('AO articulations or integrated Marx destinations');
     const rows=[...s.querySelectorAll('#a1-lock-work-ao .a0-map-title')],sources=[...s.querySelectorAll('[data-ao-da-passage]')];
     if(rows.length!==6||rows.some(b=>!s.querySelector('#'+b.dataset.a0CourseTarget))||sources.length!==32||s.querySelectorAll('[data-ao-da-chapter]').length!==5||s.querySelectorAll('[data-ao-da-prose]>p').length!==32||s.querySelectorAll('[data-ao-da-apparatus]').length!==32||s.querySelectorAll('[data-ao-da-chapter-map]').length!==4)issues.push('AO continuous reading / map / preservation of 32 units');
     if(s.querySelectorAll('[data-a1-ao-unit]').length!==1104||s.querySelectorAll('[data-a1-ao-lab]').length!==407||s.querySelectorAll('[data-a1-ao-depth] [data-a1-lds-depth-table]').length!==232||s.querySelectorAll('[data-a1-ao-depth] [data-a1-ao-focus^="a1-ao-back-"]').length!==781||s.querySelectorAll('[data-a1-ao-gloss]').length!==846||s.querySelectorAll('[data-a1-ao-panel-body]').length!==32)issues.push('AO historical depth corpus');
