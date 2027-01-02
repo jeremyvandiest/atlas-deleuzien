@@ -1086,7 +1086,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await page.setViewportSize({width,height});assert.equal(await page.locator('#a0-et-deep-10 table').evaluate(n=>getComputedStyle(n).display),mode);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2));await page.locator('#a0-et-deep-10 table').scrollIntoViewIfNeeded();await page.screenshot({path:'atlas1-ethics-'+width+'.png'});
   }
   await page.setViewportSize({width:390,height:844});await page.locator('#a0-et-jugement [data-a0-et-focus="a0-et-x-cc"]').click();
-  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/work-cc'&&document.activeElement?.id==='a0-et-x-cc');
+  assert.match(await page.locator('.a0-destination').innerText(),/Vers un autre dossier/);assert.equal(await page.locator('[data-a0-confirm-target="a0-cc-chapter-15"]').count(),1);await page.locator('[data-a0-confirm-target="a0-et-x-cc"]').click();await page.waitForFunction(()=>location.hash==='#/work-cc'&&document.activeElement?.id==='a0-et-x-cc');
   await page.locator('#a0-et-x-cc [data-a0-et-focus="a0-et-jugement"]').click();await page.locator('[data-a0-confirm-route]').click();await page.waitForFunction(()=>location.hash==='#/route-ethics-evaluation-judgment'&&document.activeElement?.id==='a0-et-jugement');
   // V11.29: science, mathematics, contextual definitions and reciprocal destinations.
   await page.evaluate(()=>go('routes'));await page.waitForSelector('[data-a0-nav="route-science-mathematics-philosophy"]');
@@ -1829,6 +1829,15 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-af-x-cc"]').click();await dr.waitForFunction(()=>location.hash==='#/work-cc'&&document.activeElement?.id==='a0-af-x-cc');
    await dr.evaluate(()=>go('glossary'));await dr.locator('#a0-search').fill('Trois Éthiques (CC)');await dr.locator('#a0-filter').selectOption('Critique et clinique');
    await dr.locator('[data-a0-term="Trois Éthiques (CC)"] [data-a0-gloss-open]').click();await dr.locator('#a0-dialog [data-cc-da-gloss="Trois Éthiques (CC)"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cc-chapter-17"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cc-chapter-17');
+   await dr.evaluate(()=>go('work-foucault'));await dr.waitForSelector('#a0-fou-reading');
+   assert.equal(await dr.locator('[data-fou-da-chapter]').count(),6);assert.equal(await dr.locator('[data-fou-da-prose]>p').count(),36);
+   assert.equal(await dr.locator('[data-fou-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-foucault-unit]').count(),229);
+   await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-foucault [data-a0-course-target="a0-fou-chapter-3"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-3"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-fou-chapter-3');
+   await dr.locator('#a0-fou-fold-3 > summary').click();assert.equal(await dr.locator('#a0-fou-fold-3 #a1-foucault-depth-3').isVisible(),true);await dr.locator('#a0-fou-fold-3 > summary').click();
+   await dr.locator('#a0-fou-index > summary').click();await dr.locator('#a0-fou-index [data-a0-course-target="a0-fou-chapter-5"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-fou-chapter-5"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-fou-chapter-5');
+   await dr.locator('#a0-fou-comparison > summary').click();assert.equal(await dr.locator('#a0-fou-comparison #a1-fh-work-F').isVisible(),true);await dr.locator('#a0-fou-comparison > summary').click();
+   for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
+   await dr.setViewportSize({width:390,height:844});
   }finally{await drContext.close()}
   // A previously installed application retains the canonical reader offline.
   await page.evaluate(()=>go('work-bergson'));await page.waitForSelector('#a0-depth-index',{state:'attached'});
