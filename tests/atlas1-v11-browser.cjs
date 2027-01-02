@@ -1924,7 +1924,7 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.setViewportSize({width:390,height:844});
 
    await dr.evaluate(()=>go('work-cinema'));await dr.waitForSelector('#a0-cinema-reading');
-   assert.equal(await dr.locator('[data-cinema-da-chapter]').count(),12);assert.equal(await dr.locator('[data-cinema-da-prose]>p').count(),60);
+   assert.equal(await dr.locator('[data-cinema-da-chapter]').count(),22);assert.equal(await dr.locator('[data-cinema-da-prose]>p').count(),120);
    assert.equal(await dr.locator('[data-cinema-da-apparatus][open]').count(),0);assert.equal(await dr.locator('[data-a1-cinema-unit]').count(),404);
    await dr.locator('#a0-map-shell > summary').click();await dr.locator('#a1-lock-work-cinema [data-cinema-da-map-group="2"]').click();
    assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-cinema-chapter-1-"]').count(),4);
@@ -1933,8 +1933,17 @@ const keys=['one','two','three','four','five'],unitCounts=[16,14,20,12,16],labCo
    await dr.locator('#a0-cinema-index > summary').click();await dr.locator('#a0-cinema-index [data-a0-course-target="a0-cinema-chapter-1-12"]').click();
    await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-1-12"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-1-12');
    await dr.locator('#a0-cinema-reading [data-a0-jump="a0-cinema-volume2"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-volume2');
-   await dr.locator('#a0-cinema-index-2 > summary').click();await dr.locator('#a0-cinema-index-2 [data-a0-course-target="a1-cinema-depth-2-4"]').click();
-   await dr.locator('#a0-dialog [data-a0-confirm-target="a1-cinema-depth-2-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-2-4');
+   await dr.locator('#a0-cinema-index-2 > summary').click();await dr.locator('#a0-cinema-index-2 [data-a0-course-target="a0-cinema-chapter-2-4"]').click();
+   await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-2-4"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-2-4');
+   assert.equal(await dr.locator('#a0-cinema-fold-2-4').evaluate(d=>d.open),false);
+   await dr.locator('#a0-cinema-fold-2-4 > summary').click();assert.equal(await dr.locator('#a0-cinema-fold-2-4 #a1-cinema-depth-2-4').isVisible(),true);await dr.locator('#a0-cinema-fold-2-4 > summary').click();
+   await dr.locator('#a1-lock-work-cinema [data-cinema-da-map-group2="3"]').click();assert.equal(await dr.locator('#a0-dialog [data-a0-jump^="a0-cinema-chapter-2-"]').count(),2);
+   await dr.locator('#a0-dialog [data-a0-jump="a0-cinema-chapter-2-6"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-2-6');
+   await dr.locator('#a1-lock-work-cinema [data-cinema-da-map-group2="6"]').click();await dr.locator('#a0-dialog [data-a0-confirm-target="a0-cinema-chapter-2-10"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-chapter-2-10');
+   await dr.locator('#a0-cinema-volume2 [data-a0-jump="a0-cinema-reading"]').click();await dr.waitForFunction(()=>document.activeElement?.id==='a0-cinema-reading');
+   // The former chapter destination remains independently navigable through the preserved volume guide.
+   await dr.locator('#a0-cinema-volume2-guide > summary').click();await dr.locator('#a1-cinema-volume-2 [data-a1-cinema-focus="a1-cinema-depth-2-4"]').click();
+   await dr.waitForFunction(()=>document.activeElement?.id==='a1-cinema-depth-2-4');
    assert.equal(await dr.locator('#a0-cinema-fold-2-4').evaluate(d=>d.open),true);
    for(const width of [320,390,844,1280]){await dr.setViewportSize({width,height:844});assert.equal(await dr.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+2),true)}
    await dr.setViewportSize({width:390,height:844});
